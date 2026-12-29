@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Authors>nabil</Authors>
+    <AssemblyName>Xivid</AssemblyName>
+    <RootNamespace>Xivid</RootNamespace>
+    <PackageProjectUrl>https://github.com/klerikdust/xivid</PackageProjectUrl>
+    <PackageLicenseExpression>AGPL-3.0-only</PackageLicenseExpression>
+    <IsPackable>false</IsPackable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- This repository has SHA-256 commit ids, and Source Link stops the build on them. -->
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+
+  <!-- A Debug build reads the text straight from the repository, so edits show up in game.
+       A Release build carries its own copy. -->
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <Content Include="..\..\corpus\**\*" LinkBase="corpus" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

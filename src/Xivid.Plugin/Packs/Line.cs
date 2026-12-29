@@ -1,0 +1,85 @@
+// Copyright (C) 2026 nabil. SPDX-License-Identifier: AGPL-3.0-only
+
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace Xivid.Packs;
+
+/// <summary>The types of text that can be switched on and off.</summary>
+public enum TextKind
+{
+    Dialogue,
+    Choice,
+    Journal,
+    Objective,
+    System,
+    QuestTitle,
+}
+
+public enum LineStatus
+{
+    Todo,
+    Draft,
+    Reviewed,
+}
+
+/// <summary>One line of the game's text with its Indonesian.</summary>
+public sealed class Line
+{
+    public required string Quest { get; init; }
+
+    /// <summary>The game's own name for the line.</summary>
+    public required string Key { get; init; }
+
+    public required TextKind Kind { get; init; }
+
+    public required string Speaker { get; init; }
+
+    public required LineStatus Status { get; init; }
+
+    /// <summary>The game's sheet, in lower case.</summary>
+    public required string Sheet { get; init; }
+
+    public required uint Row { get; init; }
+
+    /// <summary>Where the row keeps the text: the offset of its column in the game's files.</summary>
+    public required int Offset { get; init; }
+
+    /// <summary>The bytes the game holds. The line is only shown where they are exactly these.</summary>
+    public required byte[] English { get; init; }
+
+    public required byte[] Indonesian { get; init; }
+
+    public required string EnglishText { get; init; }
+
+    public required string IndonesianText { get; init; }
+
+    /// <summary>How many loaded copies of this line show the Indonesian now. Written by the engine.</summary>
+    public int InUse;
+
+    /// <summary>The game loaded this line with other English than expected, so it was left alone.</summary>
+    public bool Differs;
+}
+
+/// <summary>The lines that are switched on, by sheet and row. Never changes once built.</summary>
+internal sealed class LineIndex
+{
+    public static readonly LineIndex Empty = new([]);
+
+    private readonly Dictionary<string, Dictionary<uint, Line[]>> _sheets;
+
+    public LineIndex(IReadOnlyCollection<Line> lines)
+    {
+        Count = lines.Count;
+        _sheets = lines.GroupBy(line => line.Sheet, StringComparer.Ordinal).ToDictionary(
+            sheet => sheet.Key,
+            sheet => sheet.GroupBy(line => line.Row).ToDictionary(row => row.Key, row => row.ToArray()),
+            StringComparer.Ordinal);
+    }
+
+    public int Count { get; }
+
+    /// <param name="name">In lower case.</param>
+    public IReadOnlyDictionary<uint, Line[]>? Sheet(string name) => _sheets.GetValueOrDefault(name);
+}
