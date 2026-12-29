@@ -16,6 +16,9 @@ public enum TextKind
     System,
     QuestTitle,
     SkillDescription,
+
+    /// <summary>The only type that is not Indonesian: see <see cref="EnglishNames"/>.</summary>
+    SkillName,
 }
 
 public enum LineStatus
@@ -25,7 +28,7 @@ public enum LineStatus
     Reviewed,
 }
 
-/// <summary>One line of the game's text with its Indonesian.</summary>
+/// <summary>One line of the game's text and what xivid shows instead.</summary>
 public sealed class Line
 {
     /// <summary>What the line belongs to, for the window: a quest, or the pack for a list such as the skills.</summary>
@@ -49,20 +52,21 @@ public sealed class Line
     /// <summary>Where the row keeps the text: the offset of its column in the game's files.</summary>
     public required int Offset { get; init; }
 
-    /// <summary>The bytes the game holds. The line is only shown where they are exactly these.</summary>
-    public required byte[] English { get; init; }
+    /// <summary>The bytes the game holds, in the language it runs in. The line is only shown where they are exactly these.</summary>
+    public required byte[] Original { get; init; }
 
-    public required byte[] Indonesian { get; init; }
+    /// <summary>What xivid shows instead: the Indonesian, or the English name of a skill.</summary>
+    public required byte[] Replacement { get; init; }
 
-    /// <summary>The same two for the window.</summary>
+    /// <summary>For the window, always the English, whatever language the game runs in.</summary>
     public required string EnglishText { get; init; }
 
     public required string IndonesianText { get; init; }
 
-    /// <summary>How many loaded copies of this line show the Indonesian now. Written by the engine.</summary>
+    /// <summary>How many loaded copies of this line show the replacement now. Written by the engine.</summary>
     public int InUse;
 
-    /// <summary>The game loaded this line with other English than expected, so it was left alone.</summary>
+    /// <summary>The game loaded this line with another text than expected, so it was left alone.</summary>
     public bool Differs;
 }
 

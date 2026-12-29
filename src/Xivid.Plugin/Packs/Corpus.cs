@@ -83,8 +83,9 @@ internal static partial class Corpus
         return null;
     }
 
-    /// <summary>A line with a problem is left out, so the game keeps its English. The others are not affected.</summary>
-    public static (List<Pack> Packs, List<string> Problems) Read(string folder, ExcelModule excel, IReadOnlySet<string> packsOff, bool markDrafts)
+    /// <summary>A line with a problem is left out, so the game keeps its own text. The others are not affected.</summary>
+    /// <param name="language">The language the game runs in. The text files follow the English in every language.</param>
+    public static (List<Pack> Packs, List<string> Problems) Read(string folder, ExcelModule excel, Language language, IReadOnlySet<string> packsOff, bool markDrafts)
     {
         List<Pack> packs = [];
         List<string> problems = [];
@@ -93,7 +94,7 @@ internal static partial class Corpus
             try
             {
                 var pack = JsonSerializer.Deserialize<Pack>(File.ReadAllText(file), Json) ?? throw new InvalidDataException("The file is empty.");
-                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(pack, Path.GetDirectoryName(file)!, excel, markDrafts, problems) });
+                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(pack, Path.GetDirectoryName(file)!, excel, language, markDrafts, problems) });
             }
             catch (Exception exception)
             {
@@ -104,7 +105,7 @@ internal static partial class Corpus
         return (packs, problems);
     }
 
-    private static List<Line> ReadLines(Pack pack, string folder, ExcelModule excel, bool markDrafts, List<string> problems)
+    private static List<Line> ReadLines(Pack pack, string folder, ExcelModule excel, Language language, bool markDrafts, List<string> problems)
     {
         List<Line> lines = [];
         foreach (var file in Directory.EnumerateFiles(folder, "*.jsonl").Order(StringComparer.Ordinal))
@@ -132,7 +133,7 @@ internal static partial class Corpus
 
                 try
                 {
-                    lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, source, markDrafts));
+                    lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, source, excel, language, markDrafts));
                 }
                 catch (Exception exception)
                 {
@@ -144,11 +145,10 @@ internal static partial class Corpus
         return lines;
     }
 
-    private static Line Match(Entry entry, Source source, bool markDrafts)
+    private static Line Match(Entry entry, Source source, ExcelModule excel, Language language, bool markDrafts)
     {
         var found = source.Find(entry.Key) ?? throw new InvalidDataException($"The game has no text {entry.Key} in {source.Name}.");
-        var english = found.English.Data.ToArray();
-        if (Fingerprint(english) != entry.Src)
+        if (Fingerprint(found.English.Data.Span) != entry.Src)
         {
             throw new InvalidDataException($"The English of {entry.Key} is not the one that was translated. It needs another look.");
         }
@@ -175,11 +175,11 @@ internal static partial class Corpus
             Kind = found.Kind,
             Label = found.Label,
             Status = entry.Status,
-            Sheet = found.Sheet,
+            Sheet = found.Sheet.ToLowerInvariant(),
             Row = found.Row,
             Offset = found.Offset,
-            English = english,
-            Indonesian = ReadOnlySeString.FromMacroString(text.AsSpan(), Strict).Data.ToArray(),
+            Original = excel.GetSheet<RawRow>(language, found.Sheet).GetRow(found.Row).ReadString((nuint)found.Offset).Data.ToArray(),
+            Replacement = ReadOnlySeString.FromMacroString(text.AsSpan(), Strict).Data.ToArray(),
             EnglishText = Readable(englishText),
             IndonesianText = Readable(entry.Text),
         };
@@ -226,7 +226,7 @@ internal static partial class Corpus
     /// <summary>The first two texts of a row, or its only one.</summary>
     private static GameText[] FirstTexts(RawRow row, string sheet)
         => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(2)
-            .Select(column => new GameText(sheet.ToLowerInvariant(), row.RowId, column.Offset, row.ReadString((nuint)column.Offset)))];
+            .Select(column => new GameText(sheet, row.RowId, column.Offset, row.ReadString((nuint)column.Offset)))];
 
     internal static string Fingerprint(ReadOnlySpan<byte> english) => Convert.ToHexStringLower(SHA256.HashData(english))[..16];
 

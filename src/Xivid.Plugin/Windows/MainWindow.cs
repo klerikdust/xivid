@@ -86,6 +86,16 @@ internal sealed class MainWindow : Window
             var (kind, label) = Kinds[i];
             Switch(label, !_configuration.KindsOff.Contains(kind), on => Set(_configuration.KindsOff, kind, on));
         }
+
+        // An English game has these names already.
+        if (_translation.SkillNames is { Count: > 0 } names)
+        {
+            Switch(
+                $"English skill names ({names.Count(name => name.InUse > 0):N0} of {names.Count:N0} in use)###{TextKind.SkillName}",
+                !_configuration.KindsOff.Contains(TextKind.SkillName),
+                on => Set(_configuration.KindsOff, TextKind.SkillName, on));
+            Wrapped("Macros find a skill by the name the game shows, so they need the English name while this is on.", ImGuiColors.DalamudGrey);
+        }
     }
 
     private void DrawReview()
@@ -110,7 +120,7 @@ internal sealed class MainWindow : Window
             return;
         }
 
-        Header($"Problems in the text files: {problems.Count}. These lines stay in English.");
+        Header($"Problems in the text files: {problems.Count}. These lines are not translated.");
         foreach (var problem in problems.Take(10))
         {
             Wrapped(problem, ImGuiColors.DalamudOrange);
@@ -161,7 +171,7 @@ internal sealed class MainWindow : Window
             Cell(line.EnglishText);
             Cell(line.IndonesianText);
             Cell(line.Status.ToString());
-            Cell(line.InUse > 0 ? "Shown" : line.Differs ? "English differs" : "Not loaded");
+            Cell(line.InUse > 0 ? "Shown" : line.Differs ? "Text differs" : "Not loaded");
         }
     }
 

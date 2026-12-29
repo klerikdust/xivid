@@ -2,7 +2,7 @@
 
 Draft for review, 29 December 2026.
 
-Narration is neutral. Characters speak in their own style. Names stay in English.
+Narration is neutral. Characters speak in their own style. Names stay in English, whatever language the client runs in.
 
 ## Who says "aku", "saya", "kamu" and "kau"
 
@@ -61,14 +61,16 @@ These are read in the middle of a fight, so they are short, exact and the same f
 
 | English | Indonesian |
 |---|---|
-| potency, damage, enmity, combo, stack, charge, recast, party, hotbar, weaponskill, spell, ability, HP, MP, KO | unchanged: players, guides and the interface use them |
+| names of skills, effects and gauges | unchanged, also on a Japanese client |
+| damage, enmity, combo, stack, charge, recast, party, hotbar, weaponskill, spell, ability, HP, MP, KO | unchanged: players, guides and the interface use them |
+| potency | potensi |
 | unaspected damage | damage tanpa elemen |
 | physical damage, magic damage | damage fisik, damage sihir |
 | barrier | pelindung |
 | action | aksi |
 | Additional Effect, Duration | Efek Tambahan, Durasi |
-| Cure Potency | Potency Pemulihan |
-| Combo Action, Combo Potency, Combo Bonus | Aksi Combo, Potency Combo, Bonus Combo |
+| Cure Potency | Potensi Pemulihan |
+| Combo Action, Combo Potency, Combo Bonus | Aksi Combo, Potensi Combo, Bonus Combo |
 | Maximum Charges, Blood Gauge Cost | Charge Maksimum, Biaya Blood Gauge |
 | under the effect of X | selama X aktif |
 | 30s, 1,200 | 30 detik, 1.200 |

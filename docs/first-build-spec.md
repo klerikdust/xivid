@@ -13,7 +13,7 @@ Play the opening story of Limsa Lominsa in Bahasa Indonesia, with every part of 
 | Licence | AGPL-3.0-only instead of MIT, so we can adapt the in-memory engine of [FFXIV-Spanish-Patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher) v0.7.5, with credit |
 | Translation | Drafted by AI, reviewed by nabil. Unreviewed lines are marked |
 | Tone | Neutral narration, characters in their own style. See the [style guide](style-guide.md) |
-| Names | Actions, items, jobs, places and characters stay in English |
+| Names | Actions, items, jobs, places and characters stay in English, on every client |
 | First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy" |
 | Holding a key to see English | Not in this build |
 
@@ -40,11 +40,11 @@ Not included: idle NPC chatter, FATEs, sidequests, class quests and the interfac
 
 1. Everything on or off.
 2. **Packs**, which decide what content is translated. This build has one: *A Realm Reborn / Main story / Limsa Lominsa*.
-3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions.
+3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions. A client that is not in English has one more: English skill names.
 4. Reviewed lines only.
 5. Mark drafts on screen, which puts a small symbol before each unreviewed line.
 
-A pack that is off is not opened. When no pack is on, the plugin installs no hooks and leaves the game alone. Changes apply without a restart, but text already on screen changes only when the game draws it again.
+A pack that is off is not opened. When nothing is on, the plugin installs no hooks and leaves the game alone. Changes apply without a restart, but text already on screen changes only when the game draws it again.
 
 ## Parts of the project
 
@@ -114,9 +114,9 @@ A **warning** only lists the line:
 ## Engine
 
 1. At start it looks for four code patterns in the game. Each must be found exactly once. Otherwise the plugin changes nothing and says so in its window.
-2. When the game loads a row that an active pack covers, the engine compares the fingerprint. It then gives the game a copy of the row that holds both languages and points the line at the Indonesian.
+2. When the game loads a row that an active pack covers, the engine compares its text with the client's own files. It then gives the game a copy of the row that holds both languages and points the line at the Indonesian.
 3. Rows loaded before the plugin started are found in small steps of at most 2 ms per frame. After that, nothing runs every frame, except the line viewer while it is open.
-4. Switching off points the lines back to English. Unloading the plugin does the same for everything.
+4. Switching off points the lines back to the client's own text. Unloading the plugin does the same for everything.
 
 Packs are ready to use, so there is no build step inside the game. Repeated live reloads while testing use a little extra memory until the game restarts.
 
@@ -124,7 +124,9 @@ Packs are ready to use, so there is no build step inside the game. Repeated live
 
 **Not taken:** the in-game build step, the show-original key with its extra hooks, the screen refresher, textures, the Penumbra migration, and all Spanish text.
 
-Only the English client is supported. With any other language the plugin stays off.
+The plugin runs on the English, Japanese, German and French clients. The fingerprint and the names inside the Indonesian text follow the English on each of them; only the text that gets replaced is the client's own.
+
+On a Japanese, German or French client the engine also puts the English names into the game's six lists of skill names. They come from the English files that every client has, so they need no text files here. The game finds a skill in commands such as `/ac`, `/pvpac` and `/micon` by comparing the typed name with these lists in memory. Macros with English names therefore work on those clients, and macros with names typed in the client's own language do not while this is on. The names of effects, items, mounts, minions and enemies' skills stay as the client has them.
 
 ## Windows
 
@@ -137,7 +139,7 @@ Only the English client is supported. With any other language the plugin stays o
 
 - Packs read back exactly what was written.
 - The checks catch a missing value, a doubled value, a changed English line and an overlong line.
-- On fake game memory, switching on, off, reloading and unloading always restores the exact English bytes.
+- On fake game memory, switching on, off, reloading and unloading always restores the exact bytes the client had.
 - The four code patterns are found exactly once in the installed game. This test is skipped where the game is not installed.
 
 **In game**

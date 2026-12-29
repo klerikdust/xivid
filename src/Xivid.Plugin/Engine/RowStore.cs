@@ -2,7 +2,7 @@
 // (https://github.com/JadeArkadian/FFXIV-Spanish-Patcher).
 // Copyright (C) 2027 Jade Arkadian and contributors. SPDX-License-Identifier: AGPL-3.0-only
 // Changes: rewritten around single lines that can be switched and replaced; no search index; a line is only
-// used where the game's English is exactly the expected one; every row is checked before it is copied.
+// used where the game's text is exactly the expected one; every row is checked before it is copied.
 
 using System;
 using System.Collections.Generic;
@@ -22,7 +22,7 @@ internal interface IGameHeap
 }
 
 /// <summary>
-/// The loaded rows that have a translation. Each gets a larger block that holds both languages, so switching
+/// The loaded rows that have a line. Each gets a larger block that holds both texts, so switching
 /// rewrites one number per line and no pointer the game may still hold is ever left dangling.
 /// Not thread safe: <see cref="LoadedRows"/> holds the lock.
 /// </summary>
@@ -34,8 +34,8 @@ internal sealed unsafe class RowStore(IGameHeap heap)
 
     private struct Cell
     {
-        public uint English;
-        public uint Indonesian;
+        public uint Original;
+        public uint Replacement;
         public Line Line;
         public bool Shown;
     }
@@ -44,7 +44,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
 
     private readonly Dictionary<nint, Entry> _rows = [];
 
-    /// <summary>Memory the Indonesian takes in the rows held now.</summary>
+    /// <summary>Memory the replacements take in the rows held now.</summary>
     public long AddedBytes { get; private set; }
 
     /// <summary>
@@ -74,7 +74,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
     /// Only for a row the game has not used yet. Elsewhere the game may hold pointers into the old block,
     /// which is then left allocated.
     /// </param>
-    /// <returns>Whether the row now shows any Indonesian.</returns>
+    /// <returns>Whether the row now shows any replacement.</returns>
     public bool Adopt(nint row, string sheet, uint rowId, int fixedSize, ushort[] textColumns, Line[] lines, bool releaseOld)
     {
         var data = *(byte**)row;
@@ -99,11 +99,11 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         var added = 0;
         foreach (var line in lines)
         {
-            line.Differs = !textColumns.Contains((ushort)line.Offset) || !Read(TextAt(data + line.Offset)).SequenceEqual(line.English);
+            line.Differs = !textColumns.Contains((ushort)line.Offset) || !Read(TextAt(data + line.Offset)).SequenceEqual(line.Original);
             if (!line.Differs)
             {
                 usable.Add(line);
-                added += line.Indonesian.Length + 1;
+                added += line.Replacement.Length + 1;
             }
         }
 
@@ -124,16 +124,16 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         for (var i = 0; i < cells.Length; i++)
         {
             var line = usable[i];
-            line.Indonesian.CopyTo(new Span<byte>(block + position, line.Indonesian.Length));
-            block[position + line.Indonesian.Length] = 0;
+            line.Replacement.CopyTo(new Span<byte>(block + position, line.Replacement.Length));
+            block[position + line.Replacement.Length] = 0;
             cells[i] = new Cell
             {
-                English = *(uint*)(block + line.Offset),
-                Indonesian = (uint)(position - line.Offset) | ((uint)GameHash(line.Indonesian) << 24),
+                Original = *(uint*)(block + line.Offset),
+                Replacement = (uint)(position - line.Offset) | ((uint)GameHash(line.Replacement) << 24),
                 Line = line,
             };
             Show(ref cells[i], (nint)block, true);
-            position += line.Indonesian.Length + 1;
+            position += line.Replacement.Length + 1;
         }
 
         _rows[row] = new Entry(sheet, rowId, fixedSize, textColumns, (nint)block, added, cells);
@@ -169,7 +169,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
             {
                 Show(ref cell, entry.Block, false);
                 var held = cell.Line;
-                if (Array.Find(lines, line => line.Offset == held.Offset && line.Indonesian.AsSpan().SequenceEqual(held.Indonesian)) is { } line)
+                if (Array.Find(lines, line => line.Offset == held.Offset && line.Replacement.AsSpan().SequenceEqual(held.Replacement)) is { } line)
                 {
                     cell.Line = line;
                     Show(ref cell, entry.Block, true);
@@ -182,7 +182,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
                 continue;
             }
 
-            // A text this block does not have needs a new block, made from the English. The game may still
+            // A text this block does not have needs a new block, made from the game's. The game may still
             // hold pointers into this one, so it stays allocated.
             foreach (ref var cell in entry.Cells.AsSpan())
             {
@@ -194,7 +194,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         }
     }
 
-    /// <summary>Gives every row its English back and lets go of them. The game frees the blocks as usual.</summary>
+    /// <summary>Gives every row its own text back and lets go of them. The game frees the blocks as usual.</summary>
     public void Release()
     {
         foreach (var (row, entry) in Live())
@@ -242,16 +242,16 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         }
     }
 
-    private static void Show(ref Cell cell, nint block, bool indonesian)
+    private static void Show(ref Cell cell, nint block, bool replaced)
     {
-        if (cell.Shown == indonesian)
+        if (cell.Shown == replaced)
         {
             return;
         }
 
-        Volatile.Write(ref *(uint*)(block + cell.Line.Offset), indonesian ? cell.Indonesian : cell.English);
-        cell.Shown = indonesian;
-        cell.Line.InUse += indonesian ? 1 : -1;
+        Volatile.Write(ref *(uint*)(block + cell.Line.Offset), replaced ? cell.Replacement : cell.Original);
+        cell.Shown = replaced;
+        cell.Line.InUse += replaced ? 1 : -1;
     }
 
     private static byte* TextAt(byte* cell) => cell + (*(uint*)cell & DistanceMask);

@@ -2,7 +2,7 @@
 // GameHooks.Adoption.cs (https://github.com/JadeArkadian/FFXIV-Spanish-Patcher).
 // Copyright (C) 2027 Jade Arkadian and contributors. SPDX-License-Identifier: AGPL-3.0-only
 // Changes: split from the hooks; sheets without lines are skipped unread; the lines can change while the game runs;
-// every row that is found by searching is checked.
+// every row that is found by searching is checked; a search can stop and go on within a sheet.
 
 using System;
 using System.Collections.Generic;
@@ -18,10 +18,10 @@ using Xivid.Packs;
 namespace Xivid.Engine;
 
 /// <summary>
-/// Follows the game's rows while they are in memory: puts the Indonesian in as the game stores a row, lets go as
+/// Follows the game's rows while they are in memory: puts the replacements in as the game stores a row, lets go as
 /// it frees one, and finds the rows that were there before. Nothing here runs when the game reads a text.
 /// </summary>
-internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPluginLog log)
+internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage language, IGameHeap heap, IPluginLog log)
 {
     // Beyond these the memory is not what the layout says: the search stops instead of reading on.
     private const int MaxSheets = 100_000;
@@ -42,9 +42,11 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
     private int _checkedCalls;
     private long _ticks;
 
-    // Where the search goes on in the next frame, and what this round of it has found.
+    // Where the search goes on in the next frame, what this round of it has found, and when this frame's part ends.
     private int _nextSheet;
+    private int _nextRow;
     private int _foundThisRound;
+    private long _deadline;
 
     /// <summary>Why no more rows are translated. Rows already translated keep working.</summary>
     public string? Failure { get; private set; }
@@ -77,10 +79,10 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
             _rows.Apply(lines);
         }
 
-        (_nextSheet, _foundThisRound, Searching) = (0, 0, Failure is null);
+        (_nextSheet, _nextRow, _foundThisRound, Searching) = (0, 0, 0, Failure is null);
     }
 
-    /// <summary>Gives every row its English back and lets go of all of them.</summary>
+    /// <summary>Gives every row its own text back and lets go of all of them.</summary>
     public void Release()
     {
         lock (_gate)
@@ -150,9 +152,10 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
     public void Search(byte* excelModule, double budgetMs)
     {
         SafeMemory.Forget();
+        _deadline = Stopwatch.GetTimestamp() + (long)(budgetMs / 1000 * Stopwatch.Frequency);
         try
         {
-            Continue(excelModule + layout.Sheets.Lists, Stopwatch.GetTimestamp(), budgetMs);
+            Continue(excelModule + layout.Sheets.Lists);
         }
         catch (Exception exception)
         {
@@ -162,7 +165,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
         Searching &= Failure is null;
     }
 
-    private void Continue(byte* lists, long started, double budgetMs)
+    private void Continue(byte* lists)
     {
         if (!SafeMemory.Readable((nint)lists, layout.Sheets.Buckets * layout.Sheets.Stride))
         {
@@ -193,9 +196,13 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
                 var next = sheet->Base.Next;
                 if (position >= _nextSheet)
                 {
-                    SearchSheet(sheet);
-                    _nextSheet = position + 1;
-                    if (Failure is not null || Stopwatch.GetElapsedTime(started).TotalMilliseconds > budgetMs)
+                    if (!SearchSheet(sheet))
+                    {
+                        return;
+                    }
+
+                    (_nextSheet, _nextRow) = (position + 1, 0);
+                    if (Stopwatch.GetTimestamp() > _deadline)
                     {
                         return;
                     }
@@ -206,15 +213,16 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
         }
 
         Searching = _foundThisRound > 0;
-        (_nextSheet, _foundThisRound) = (0, 0);
+        (_nextSheet, _nextRow, _foundThisRound) = (0, 0, 0);
     }
 
-    private void SearchSheet(ExcelSheet* sheet)
+    /// <returns>False when the search has to stop here: the time is up, or something is wrong.</returns>
+    private bool SearchSheet(ExcelSheet* sheet)
     {
         var resolver = (byte*)sheet->RowResolver;
         if (resolver == null || !SafeMemory.IsSheet(sheet))
         {
-            return;
+            return true;
         }
 
         IReadOnlyDictionary<uint, Line[]>? lines;
@@ -225,13 +233,13 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
 
         if (lines is null)
         {
-            return;
+            return true;
         }
 
         if (!SafeMemory.Readable((nint)resolver, sizeof(RingBufferExcelPageRowResolver)) || !SafeMemory.Readable(*(nint*)resolver, 4 * sizeof(nint)))
         {
             Unexpected("the rows of a sheet");
-            return;
+            return false;
         }
 
         // How a sheet keeps its rows is told by its own function for storing one, which is one of the two hooked.
@@ -239,24 +247,24 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
         var store = (*(nint**)resolver)[3];
         if (store == layout.StoreTable)
         {
-            SearchTable(resolver, lines);
+            return SearchTable(resolver, lines);
         }
-        else if (store == layout.StoreRing)
-        {
-            SearchRing((RingBufferExcelPageRowResolver*)resolver, lines);
-        }
+
+        return store != layout.StoreRing || SearchRing((RingBufferExcelPageRowResolver*)resolver, lines);
     }
 
-    private void SearchTable(byte* resolver, IReadOnlyDictionary<uint, Line[]> lines)
+    private bool SearchTable(byte* resolver, IReadOnlyDictionary<uint, Line[]> lines)
     {
         var blocks = *(uint*)(resolver + layout.Table.Blocks);
         var pages = *(byte**)(resolver + layout.Table.Pages);
         if (blocks > MaxBlocks || (blocks > 0 && !SafeMemory.Readable((nint)pages, (int)blocks * layout.Table.PageSize)))
         {
             Unexpected($"a table of {blocks} blocks");
-            return;
+            return false;
         }
 
+        // Rows are counted across all pages, to go on at the same one in the next frame.
+        var position = 0;
         for (var block = 0; block < blocks; block++)
         {
             var page = pages + (block * layout.Table.PageSize);
@@ -265,49 +273,66 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
             if (count > MaxSlots || (count > 0 && !SafeMemory.Readable((nint)slots, (int)count * GameCode.TableLayout.SlotSize)))
             {
                 Unexpected($"a page of {count} rows");
-                return;
+                return false;
             }
 
-            for (var i = 0; i < count && Failure is null; i++)
+            for (var i = Math.Max(0, _nextRow - position); i < count; i++)
             {
                 var slot = slots + (i * GameCode.TableLayout.SlotSize);
-                Found((uint*)(slot + layout.Table.SlotDescriptor), *(nint*)(slot + layout.Table.SlotRow), lines);
+                if (!Found((uint*)(slot + layout.Table.SlotDescriptor), *(nint*)(slot + layout.Table.SlotRow), lines))
+                {
+                    _nextRow = position + i + 1;
+                    return false;
+                }
             }
+
+            position += (int)count;
         }
+
+        return true;
     }
 
-    private void SearchRing(RingBufferExcelPageRowResolver* ring, IReadOnlyDictionary<uint, Line[]> lines)
+    private bool SearchRing(RingBufferExcelPageRowResolver* ring, IReadOnlyDictionary<uint, Line[]> lines)
     {
         var count = ring->RowsAllocated;
         if (count > MaxRingRows)
         {
             Unexpected($"a ring of {count} rows");
-            return;
+            return false;
         }
 
-        for (var node = ring->First.Next; count > 0 && node != null && Failure is null; count--, node = node->LinkedList.Next)
+        // Going on starts at the first row again. That costs little: the game's largest ring holds 600 rows.
+        var position = 0;
+        for (var node = ring->First.Next; position < count && node != null; position++, node = node->LinkedList.Next)
         {
             if (!SafeMemory.Readable((nint)node, sizeof(RingBufferExcelPageRowResolver.RowWrapperList)))
             {
                 Unexpected("a row in a ring");
-                return;
+                return false;
             }
 
-            Found((uint*)&node->RowDescriptor, (nint)node->RowWrapper.Row, lines);
+            if (position >= _nextRow && !Found((uint*)&node->RowDescriptor, (nint)node->RowWrapper.Row, lines))
+            {
+                _nextRow = position + 1;
+                return false;
+            }
         }
+
+        return true;
     }
 
-    private void Found(uint* descriptor, nint row, IReadOnlyDictionary<uint, Line[]> lines)
+    /// <returns>False when the search has to stop here: the time is up, or something is wrong.</returns>
+    private bool Found(uint* descriptor, nint row, IReadOnlyDictionary<uint, Line[]> lines)
     {
         if (row == 0 || !lines.ContainsKey(*descriptor))
         {
-            return;
+            return true;
         }
 
         if (!IsRow(descriptor, row))
         {
             Unexpected("a loaded row");
-            return;
+            return false;
         }
 
         lock (_gate)
@@ -315,6 +340,8 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
             // The game may have this row on screen, so its old block is left allocated.
             _foundThisRound += Adopt(descriptor, row, releaseOld: false) ? 1 : 0;
         }
+
+        return Stopwatch.GetTimestamp() < _deadline;
     }
 
     private static bool IsRow(uint* descriptor, nint row)
@@ -329,7 +356,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, IGameHeap heap, IPlug
         // Bit 0 marks a row without data. The memory layout is only known for files of version 3 and later, and
         // sheets with several rows per id are not translated.
         if (sheet == null || data == 0 || (data & 1) != 0 || sheet->Version < 3 || ((ExcelRowDescriptor*)descriptor)->SubRowCount != 0
-            || sheet->Language is not (ExcelLanguage.None or ExcelLanguage.English))
+            || (sheet->Language != ExcelLanguage.None && sheet->Language != language))
         {
             return false;
         }

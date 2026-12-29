@@ -7,6 +7,7 @@ using System;
 using Dalamud.Hooking;
 using Dalamud.Plugin.Services;
 using FFXIVClientStructs.FFXIV.Client.System.Framework;
+using FFXIVClientStructs.FFXIV.Common.Component.Excel;
 using Xivid.Packs;
 
 namespace Xivid.Engine;
@@ -25,10 +26,10 @@ internal sealed unsafe class GameHooks : IGameHeap, IDisposable
     private readonly Hook<StoreRowDelegate> _storeRing;
     private readonly Hook<ClearDelegate> _clear;
 
-    public GameHooks(GameLayout layout, IGameInteropProvider interop, IPluginLog log)
+    public GameHooks(GameLayout layout, ExcelLanguage language, IGameInteropProvider interop, IPluginLog log)
     {
         _allocator = (nint*)layout.Allocator;
-        Rows = new LoadedRows(layout, this, log);
+        Rows = new LoadedRows(layout, language, this, log);
         _storeTable = interop.HookFromAddress<StoreRowDelegate>(layout.StoreTable, StoreTable);
         _storeRing = interop.HookFromAddress<StoreRowDelegate>(layout.StoreRing, StoreRing);
         _clear = interop.HookFromAddress<ClearDelegate>(layout.Clear, Clear);
@@ -36,7 +37,7 @@ internal sealed unsafe class GameHooks : IGameHeap, IDisposable
 
     public LoadedRows Rows { get; }
 
-    /// <summary>Framework thread. With no lines, the rows get their English back and the hooks are switched off.</summary>
+    /// <summary>Framework thread. With no lines, the rows get their own text back and the hooks are switched off.</summary>
     public void Show(LineIndex lines)
     {
         if (lines.Count > 0)

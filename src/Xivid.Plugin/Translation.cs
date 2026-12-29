@@ -6,9 +6,10 @@ using System.IO;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
-using Dalamud.Game;
 using Dalamud.Plugin;
 using Dalamud.Plugin.Services;
+using Dalamud.Utility;
+using FFXIVClientStructs.FFXIV.Common.Component.Excel;
 using Xivid.Engine;
 using Xivid.Packs;
 
@@ -32,10 +33,13 @@ internal sealed class Translation(
 
     public IReadOnlyList<Pack> Packs { get; private set; } = [];
 
+    /// <summary>The English names of skills, where the game runs in another language.</summary>
+    public IReadOnlyList<Line> SkillNames { get; private set; } = [];
+
     /// <summary>What is wrong in the text files.</summary>
     public IReadOnlyList<string> Problems { get; private set; } = [];
 
-    /// <summary>Why the game stays in English, if something other than a switch is the reason.</summary>
+    /// <summary>Why the game keeps its own text, if something other than a switch is the reason.</summary>
     public string? Failure => _failure ?? _hooks?.Rows.Failure;
 
     /// <summary>What the plugin does right now, for the window.</summary>
@@ -48,25 +52,19 @@ internal sealed class Translation(
                 return "Reading the text files...";
             }
 
-            var on = configuration.Enabled ? Packs.SelectMany(pack => pack.Lines).Where(configuration.IsOn).ToList() : [];
+            var on = LinesOn();
             if (on.Count == 0 || _hooks is null)
             {
                 return "Nothing is switched on. xivid is not touching the game.";
             }
 
-            return $"{on.Count} lines on. The game has {on.Count(line => line.InUse > 0)} of them loaded, using {_hooks.Rows.AddedBytes / 1024.0:F1} KB. Time spent so far: {_hooks.Rows.TimeSpent.TotalMilliseconds:F1} ms.";
+            return $"{on.Count:N0} lines on. The game has {on.Count(line => line.InUse > 0):N0} of them loaded, using {_hooks.Rows.AddedBytes / 1024.0:F1} KB. Time spent so far: {_hooks.Rows.TimeSpent.TotalMilliseconds:F1} ms.";
         }
     }
 
     /// <summary>Reads the text files again, then shows what is switched on.</summary>
     public void Reload()
     {
-        if (data.Language != ClientLanguage.English)
-        {
-            _failure = "xivid needs the game's language set to English.";
-            return;
-        }
-
         var read = Interlocked.Increment(ref _lastRead);
         var packsOff = configuration.PacksOff.ToHashSet();
         var markDrafts = configuration.MarkDrafts;
@@ -76,13 +74,23 @@ internal sealed class Translation(
             {
                 var folder = Corpus.Find(pluginInterface.AssemblyLocation.DirectoryName)
                     ?? throw new DirectoryNotFoundException("The folder \"corpus\" was not found, neither beside the plugin nor in the repository it was built from.");
-                var (packs, problems) = Corpus.Read(folder, data.Excel, packsOff, markDrafts);
+                var (packs, problems) = Corpus.Read(folder, data.Excel, data.Language.ToLumina(), packsOff, markDrafts);
+                List<Line> names = [];
+                try
+                {
+                    names = EnglishNames.Read(data.Excel, data.Language.ToLumina());
+                }
+                catch (Exception exception)
+                {
+                    problems.Add($"The English names of skills could not be read: {exception.Message}");
+                }
+
                 if (read != Volatile.Read(ref _lastRead))
                 {
                     return;
                 }
 
-                (Packs, Problems) = (packs, problems);
+                (Packs, SkillNames, Problems) = (packs, names, problems);
                 foreach (var problem in problems)
                 {
                     log.Warning(problem);
@@ -114,6 +122,9 @@ internal sealed class Translation(
         }
     }
 
+    private List<Line> LinesOn()
+        => configuration.Enabled ? [.. Packs.SelectMany(pack => pack.Lines).Concat(SkillNames).Where(configuration.IsOn)] : [];
+
     /// <summary>Framework thread.</summary>
     private void Apply()
     {
@@ -125,10 +136,10 @@ internal sealed class Translation(
 
         try
         {
-            var lines = configuration.Enabled ? Packs.SelectMany(pack => pack.Lines).Where(configuration.IsOn).ToList() : [];
+            var lines = LinesOn();
             if (lines.Count > 0)
             {
-                _hooks ??= new GameHooks(_layout, interop, log);
+                _hooks ??= new GameHooks(_layout, (ExcelLanguage)data.Language.ToLumina(), interop, log);
             }
 
             _hooks?.Show(new LineIndex(lines));
@@ -158,7 +169,7 @@ internal sealed class Translation(
     private void Fail(Exception exception)
     {
         _failure = exception.Message;
-        log.Error(exception, "The game stays in English.");
+        log.Error(exception, "The game keeps its own text.");
     }
 
     /// <summary>Framework thread.</summary>
