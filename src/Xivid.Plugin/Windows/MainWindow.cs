@@ -23,11 +23,12 @@ internal sealed class MainWindow : Window
         (TextKind.Objective, "Objectives"),
         (TextKind.System, "System messages"),
         (TextKind.QuestTitle, "Quest titles"),
+        (TextKind.SkillDescription, "Skill descriptions"),
     ];
 
     private readonly Translation _translation;
     private readonly Configuration _configuration;
-    private string _quest = "";
+    private string _source = "";
 
     public MainWindow(Translation translation, Configuration configuration)
         : base("xivid")
@@ -118,24 +119,24 @@ internal sealed class MainWindow : Window
 
     private void DrawLines()
     {
-        var quests = _translation.Packs.SelectMany(pack => pack.Lines).GroupBy(line => line.Quest).ToList();
-        if (quests.Count == 0)
+        var sources = _translation.Packs.SelectMany(pack => pack.Lines).GroupBy(line => line.Source).ToList();
+        if (sources.Count == 0)
         {
             return;
         }
 
         Header("Lines");
-        var chosen = quests.Find(quest => quest.Key == _quest) ?? quests[0];
+        var chosen = sources.Find(source => source.Key == _source) ?? sources[0];
         ImGui.SetNextItemWidth(-1);
-        using (var combo = ImRaii.Combo("##quest", chosen.Key))
+        using (var combo = ImRaii.Combo("##source", chosen.Key))
         {
             if (combo)
             {
-                foreach (var quest in quests)
+                foreach (var source in sources)
                 {
-                    if (ImGui.Selectable(quest.Key, quest == chosen))
+                    if (ImGui.Selectable(source.Key, source == chosen))
                     {
-                        _quest = quest.Key;
+                        _source = source.Key;
                     }
                 }
             }
@@ -156,7 +157,7 @@ internal sealed class MainWindow : Window
         ImGui.TableHeadersRow();
         foreach (var line in chosen)
         {
-            Cell(line.Speaker.Length > 0 ? line.Speaker : Array.Find(Kinds, kind => kind.Kind == line.Kind).Label);
+            Cell(line.Label.Length > 0 ? line.Label : Array.Find(Kinds, kind => kind.Kind == line.Kind).Label);
             Cell(line.EnglishText);
             Cell(line.IndonesianText);
             Cell(line.Status.ToString());

@@ -40,7 +40,7 @@ Not included: idle NPC chatter, FATEs, sidequests, class quests and the interfac
 
 1. Everything on or off.
 2. **Packs**, which decide what content is translated. This build has one: *A Realm Reborn / Main story / Limsa Lominsa*.
-3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles.
+3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions.
 4. Reviewed lines only.
 5. Mark drafts on screen, which puts a small symbol before each unreviewed line.
 
@@ -70,6 +70,7 @@ One line of text per row, so a review shows exactly what changed:
 ```
 
 - `key` is the game's own name for the line. It also gives the type of text and the speaker.
+- Skills have no such names. Their file is named after the game's list, `ActionTransient.jsonl`, and `key` is the row number of the skill.
 - `src` is a fingerprint of the English line. If a patch changes the English, the line stays English until someone looks at it again.
 - `status` is `todo`, `draft` or `reviewed`. Lines marked `todo` are never shown.
 - `text` is the Indonesian. Inserted values use Lumina's readable form, such as `<string(gstr1)>` for the player's name. This form rebuilt all 1,624,527 English strings in the game byte for byte.

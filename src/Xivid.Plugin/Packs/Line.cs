@@ -15,6 +15,7 @@ public enum TextKind
     Objective,
     System,
     QuestTitle,
+    SkillDescription,
 }
 
 public enum LineStatus
@@ -27,14 +28,16 @@ public enum LineStatus
 /// <summary>One line of the game's text with its Indonesian.</summary>
 public sealed class Line
 {
-    public required string Quest { get; init; }
+    /// <summary>What the line belongs to, for the window: a quest, or the pack for a list such as the skills.</summary>
+    public required string Source { get; init; }
 
-    /// <summary>The game's own name for the line.</summary>
+    /// <summary>The game's own name for the line, or its row number in a list.</summary>
     public required string Key { get; init; }
 
     public required TextKind Kind { get; init; }
 
-    public required string Speaker { get; init; }
+    /// <summary>Who says the line or which skill it describes, for the window. Empty for the other types.</summary>
+    public required string Label { get; init; }
 
     public required LineStatus Status { get; init; }
 
@@ -51,6 +54,7 @@ public sealed class Line
 
     public required byte[] Indonesian { get; init; }
 
+    /// <summary>The same two for the window.</summary>
     public required string EnglishText { get; init; }
 
     public required string IndonesianText { get; init; }

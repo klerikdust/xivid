@@ -35,6 +35,15 @@ internal static partial class Corpus
     /// <summary>The key of a quest's title. The game gives keys only to the lines inside a quest.</summary>
     private const string TitleKey = "TITLE";
 
+    /// <summary>
+    /// The game's lists that a file can translate, by the file's name. The keys are row numbers. The first text of a
+    /// row is translated, and the row with the same number in a second list has the name it belongs to.
+    /// </summary>
+    private static readonly Dictionary<string, (TextKind Kind, string Names)> Lists = new()
+    {
+        ["ActionTransient"] = (TextKind.SkillDescription, "Action"),
+    };
+
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web)
     {
         Converters = { new JsonStringEnumConverter() },
@@ -47,7 +56,17 @@ internal static partial class Corpus
     /// <param name="Src">Fingerprint of the English this was translated from.</param>
     private sealed record Entry(string Key, string Src, LineStatus Status, string Text);
 
-    private sealed record GameText(string Sheet, uint Row, int Offset, ReadOnlySeString English);
+    private sealed record GameText(string Sheet, uint Row, int Offset, ReadOnlySeString English)
+    {
+        public TextKind Kind { get; init; }
+
+        public string Label { get; init; } = "";
+    }
+
+    /// <summary>The part of the game that one text file translates.</summary>
+    /// <param name="Name">For the window.</param>
+    /// <param name="Find">The game's text for a key, or null where it has none.</param>
+    private sealed record Source(string Name, Func<string, GameText?> Find);
 
     /// <summary>The "corpus" folder beside the plugin, or in the repository it was built from.</summary>
     public static string? Find(string? folder)
@@ -74,7 +93,7 @@ internal static partial class Corpus
             try
             {
                 var pack = JsonSerializer.Deserialize<Pack>(File.ReadAllText(file), Json) ?? throw new InvalidDataException("The file is empty.");
-                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(Path.GetDirectoryName(file)!, excel, markDrafts, problems) });
+                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(pack, Path.GetDirectoryName(file)!, excel, markDrafts, problems) });
             }
             catch (Exception exception)
             {
@@ -85,17 +104,17 @@ internal static partial class Corpus
         return (packs, problems);
     }
 
-    private static List<Line> ReadLines(string folder, ExcelModule excel, bool markDrafts, List<string> problems)
+    private static List<Line> ReadLines(Pack pack, string folder, ExcelModule excel, bool markDrafts, List<string> problems)
     {
         List<Line> lines = [];
         foreach (var file in Directory.EnumerateFiles(folder, "*.jsonl").Order(StringComparer.Ordinal))
         {
-            var quest = Path.GetFileNameWithoutExtension(file);
-            Dictionary<string, GameText> game;
+            var name = Path.GetFileNameWithoutExtension(file);
+            Source source;
             string[] entries;
             try
             {
-                game = GameTexts(excel, quest);
+                source = Lists.ContainsKey(name) ? ListSource(excel, name, pack) : QuestSource(excel, name);
                 entries = File.ReadAllLines(file);
             }
             catch (Exception exception)
@@ -113,7 +132,7 @@ internal static partial class Corpus
 
                 try
                 {
-                    lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, quest, game, markDrafts));
+                    lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, source, markDrafts));
                 }
                 catch (Exception exception)
                 {
@@ -125,13 +144,9 @@ internal static partial class Corpus
         return lines;
     }
 
-    private static Line Match(Entry entry, string quest, Dictionary<string, GameText> game, bool markDrafts)
+    private static Line Match(Entry entry, Source source, bool markDrafts)
     {
-        if (!game.TryGetValue(entry.Key, out var found))
-        {
-            throw new InvalidDataException($"The game has no line {entry.Key} in this quest.");
-        }
-
+        var found = source.Find(entry.Key) ?? throw new InvalidDataException($"The game has no text {entry.Key} in {source.Name}.");
         var english = found.English.Data.ToArray();
         if (Fingerprint(english) != entry.Src)
         {
@@ -142,7 +157,7 @@ internal static partial class Corpus
         var englishText = found.English.ToMacroString();
         if (Codes(entry.Text).Except(Codes(englishText)).FirstOrDefault() is { } code)
         {
-            throw new InvalidDataException($"{entry.Key} uses <{code}>, which its English does not have.");
+            throw new InvalidDataException($"{entry.Key} uses \"{code}\", which its English does not have.");
         }
 
         var text = entry.Text;
@@ -153,26 +168,25 @@ internal static partial class Corpus
             text = text.Insert(start, DraftMark);
         }
 
-        var (kind, speaker) = Describe(entry.Key);
         return new Line
         {
-            Quest = $"{game[TitleKey].English.ExtractText()} ({quest})",
+            Source = source.Name,
             Key = entry.Key,
-            Kind = kind,
-            Speaker = speaker,
+            Kind = found.Kind,
+            Label = found.Label,
             Status = entry.Status,
             Sheet = found.Sheet,
             Row = found.Row,
             Offset = found.Offset,
             English = english,
             Indonesian = ReadOnlySeString.FromMacroString(text.AsSpan(), Strict).Data.ToArray(),
-            EnglishText = englishText,
-            IndonesianText = entry.Text,
+            EnglishText = Readable(englishText),
+            IndonesianText = Readable(entry.Text),
         };
     }
 
-    /// <summary>Every line of the quest by its key, straight from the game files.</summary>
-    private static Dictionary<string, GameText> GameTexts(ExcelModule excel, string quest)
+    /// <summary>A quest's title and lines, straight from the game files.</summary>
+    private static Source QuestSource(ExcelModule excel, string quest)
     {
         // The lines of "ManSea001_00107" are in the sheet "quest/001/ManSea001_00107", as pairs of key and text.
         // Its title is in row 0x10000 + 107 of the sheet "Quest", as the first text, followed by the quest's name.
@@ -180,25 +194,46 @@ internal static partial class Corpus
         var sheet = $"quest/{quest[^5..^2]}/{quest}";
         foreach (var row in excel.GetSheet<RawRow>(Language.English, sheet))
         {
-            var (key, text) = FirstTexts(row, sheet);
-            texts[key.English.ExtractText()] = text;
+            var line = FirstTexts(row, sheet);
+            texts[line[0].English.ExtractText()] = line[1];
         }
 
-        var (title, name) = FirstTexts(excel.GetSheet<RawRow>(Language.English, "Quest").GetRow(0x10000 + uint.Parse(quest[^5..], CultureInfo.InvariantCulture)), "Quest");
-        texts[TitleKey] = name.English.ExtractText() == quest ? title : throw new InvalidDataException("The quest's title was not found.");
-        return texts;
+        var title = FirstTexts(excel.GetSheet<RawRow>(Language.English, "Quest").GetRow(0x10000 + uint.Parse(quest[^5..], CultureInfo.InvariantCulture)), "Quest");
+        texts[TitleKey] = title[1].English.ExtractText() == quest ? title[0] : throw new InvalidDataException("The quest's title was not found.");
+        return new Source($"{title[0].English.ExtractText()} ({quest})", key =>
+        {
+            if (!texts.TryGetValue(key, out var text))
+            {
+                return null;
+            }
+
+            var (kind, speaker) = Describe(key);
+            return text with { Kind = kind, Label = speaker };
+        });
     }
 
-    private static (GameText First, GameText Second) FirstTexts(RawRow row, string sheet)
+    /// <summary>The texts of one of the <see cref="Lists"/>, straight from the game files.</summary>
+    private static Source ListSource(ExcelModule excel, string list, Pack pack)
     {
-        var offsets = row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Select(column => column.Offset).Take(2).ToArray();
-        GameText At(int offset) => new(sheet.ToLowerInvariant(), row.RowId, offset, row.ReadString((nuint)offset));
-        return (At(offsets[0]), At(offsets[1]));
+        var (kind, names) = Lists[list];
+        GameText? First(string sheet, uint id) => excel.GetSheet<RawRow>(Language.English, sheet).TryGetRow(id, out var row) ? FirstTexts(row, sheet)[0] : null;
+        return new Source($"{pack.Name} ({list})", key =>
+            uint.TryParse(key, NumberStyles.None, CultureInfo.InvariantCulture, out var id) && First(list, id) is { } text
+                ? text with { Kind = kind, Label = First(names, id)?.English.ExtractText() ?? "" }
+                : null);
     }
+
+    /// <summary>The first two texts of a row, or its only one.</summary>
+    private static GameText[] FirstTexts(RawRow row, string sheet)
+        => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(2)
+            .Select(column => new GameText(sheet.ToLowerInvariant(), row.RowId, column.Offset, row.ReadString((nuint)column.Offset)))];
 
     internal static string Fingerprint(ReadOnlySpan<byte> english) => Convert.ToHexStringLower(SHA256.HashData(english))[..16];
 
-    private static IEnumerable<string> Codes(string text) => CodePattern().Matches(text).Select(match => match.Groups[1].Value);
+    private static IEnumerable<string> Codes(string text) => CodePattern().Matches(text).Select(match => match.Value);
+
+    /// <summary>For the window: real line breaks, and no colour codes, which would bury the text of a skill.</summary>
+    private static string Readable(string text) => ColourPattern().Replace(text, "").Replace("<br>", "\n", StringComparison.Ordinal);
 
     /// <summary>The type of text and the speaker, from a key such as "TEXT_MANSEA001_00107_BADERON_000_5".</summary>
     private static (TextKind Kind, string Speaker) Describe(string key)
@@ -222,7 +257,11 @@ internal static partial class Corpus
     [GeneratedRegex(@"^TEXT_[A-Z0-9]+_\d+_(.+?)(?:_\d+)*$")]
     private static partial Regex KeyPattern();
 
+    // The codes, and the values they take from the game, such as "if" and "gnum72" in "<if([gnum72>=84],180,150)>".
     // "\<sigh>" is plain text: only an unescaped bracket starts a code.
-    [GeneratedRegex(@"(?<!\\)<(-->|[a-z0-9]+)")]
+    [GeneratedRegex(@"(?<=(?<!\\)<)(?:-->|[a-z0-9]+)|\b[gl](?:num|str)\d+\b")]
     private static partial Regex CodePattern();
+
+    [GeneratedRegex(@"<(?:edge)?colortype\(\d+\)>")]
+    private static partial Regex ColourPattern();
 }

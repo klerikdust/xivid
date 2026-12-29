@@ -13,6 +13,9 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Pirates and dock workers (Sevrin, corsairs) | aku | kau | Rough and short, swears |
 | Staelwyrn | aku | kau, Nak | Gruff older boss, protective, little slang |
 | Yellowjackets, Reyner | saya | Anda (*kau* to suspects) | Official and polite |
+| Miounne | aku | kamu | Warm, motherly and refined, teases gently, no slang |
+| Wood Wailers such as Bertennant | saya | Anda | Stiff and wary of outsiders. The hostile ones say *aku* and *kau* |
+| Galfrid | saya | Anda | Courteous soldier, solemn about the forest |
 | Merlwyb | aku | kau | Formal and commanding, no slang |
 | Y'shtola | aku | kau | Precise, slightly literary |
 | Kan-E-Senna | saya | Anda | Gentle and formal |
@@ -52,6 +55,26 @@ These are real lines from the first pack. Each one was encoded with the same lib
 7. **Length.** Aim for no more than 20% longer than the English. Shorten the sentence before shortening the character.
 8. **Quest titles** are translated and have their own switch.
 
+## Skill descriptions
+
+These are read in the middle of a fight, so they are short, exact and the same for every skill. Each line of the English stays one line, and every number stays.
+
+| English | Indonesian |
+|---|---|
+| potency, damage, enmity, combo, stack, charge, recast, party, hotbar, weaponskill, spell, ability, HP, MP, KO | unchanged: players, guides and the interface use them |
+| unaspected damage | damage tanpa elemen |
+| physical damage, magic damage | damage fisik, damage sihir |
+| barrier | pelindung |
+| action | aksi |
+| Additional Effect, Duration | Efek Tambahan, Durasi |
+| Cure Potency | Potency Pemulihan |
+| Combo Action, Combo Potency, Combo Bonus | Aksi Combo, Potency Combo, Bonus Combo |
+| Maximum Charges, Blood Gauge Cost | Charge Maksimum, Biaya Blood Gauge |
+| under the effect of X | selama X aktif |
+| 30s, 1,200 | 30 detik, 1.200 |
+
+A code such as `<if([gnum68==32],<if([gnum72>=94],600,500)>,500)>` gives the number for the player's job and level. Copy it whole.
+
 ## Markup
 
 - Inserted values such as `<string(gstr1)>` (the player's name) must all be kept. They can move anywhere in the sentence.
@@ -64,13 +87,15 @@ These are real lines from the first pack. Each one was encoded with the same lib
 
 | English | Indonesian | Why |
 |---|---|---|
-| Actions, items, jobs, places, characters, organisations | unchanged | Matches the interface, macros and guides |
-| Calamity, Echo, Ascian, primal, aether, beast tribe | unchanged | World terms that players look up |
+| Actions, status effects, gauges, items, jobs, places, characters, organisations | unchanged | Matches the interface, macros and guides |
+| Calamity, Echo, Ascian, primal, aether, beast tribe, elemental, Seventh Umbral Era | unchanged | World terms that players look up |
 | quest, level, guild | unchanged | Already normal among Indonesian players |
 | duty list, map and other interface labels | unchanged | They must match what is on screen while the interface is English |
 | adventurer | petualang | |
 | city-state | negara-kota | |
 | pirate | bajak laut | |
 | Admiral, Commodore, Captain | Laksamana, Komodor, Kapten | Ranks are ordinary words; the name after them is unchanged |
+| Mother Miounne | Ibu Miounne | What people call her, not part of her name |
+| seventh hell | neraka ketujuh | A curse, not a place on the map |
 | madam, sir | Nona, Tuan | |
 | lass, lad | Nona, Bung (Baderon); Nak (older characters) | |
