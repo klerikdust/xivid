@@ -31,7 +31,10 @@ internal sealed class MainWindow : Window
         (TextKind.Spellbook, "Blue magic spellbook"),
         (TextKind.Interface, "Other windows and menus"),
         (TextKind.Notification, "Notifications and errors"),
+        (TextKind.DutyDescription, "Duty descriptions"),
     ];
+
+    private const int KindColumns = 3;
 
     /// <summary>The table draws every row it is given, on every frame, and a pack can have more than a thousand.</summary>
     private const int MostRows = 200;
@@ -137,11 +140,21 @@ internal sealed class MainWindow : Window
     private void DrawKinds()
     {
         Header("Types of text");
+        var style = ImGui.GetStyle();
+        var left = 0f;
         for (var i = 0; i < Kinds.Length; i++)
         {
-            if (i % 3 != 0)
+            // Each column starts after the longest label of the one before it.
+            var column = i % KindColumns;
+            if (column == 0)
             {
-                ImGui.SameLine(i % 3 * 200 * ImGui.GetIO().FontGlobalScale);
+                left = style.WindowPadding.X;
+            }
+            else
+            {
+                left += ImGui.GetFrameHeight() + style.ItemInnerSpacing.X + (style.ItemSpacing.X * 2)
+                    + Kinds.Where((_, at) => at % KindColumns == column - 1).Max(kind => ImGui.CalcTextSize(kind.Label).X);
+                ImGui.SameLine(left);
             }
 
             var (kind, label) = Kinds[i];

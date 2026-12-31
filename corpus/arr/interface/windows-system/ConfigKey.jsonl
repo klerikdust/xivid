@@ -166,7 +166,7 @@
 {"key":"253","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
 {"key":"254","src":"8df14bfcec32ee3a","status":"draft","text":"Item Penting"}
 {"key":"255","src":"119e66d117ae8f0c","status":"draft","text":"Peta"}
-{"key":"256","src":"eda38f24b06e4e59","status":"draft","text":"Aksi & Pasif"}
+{"key":"256","src":"eda38f24b06e4e59","status":"draft","text":"Skill & Pasif"}
 {"key":"257","src":"25521701981e1ad3","status":"draft","text":"Emote"}
 {"key":"258","src":"1a459d497dbff12e","status":"draft","text":"Panduan Mount"}
 {"key":"259","src":"02a60b9a5a38c331","status":"draft","text":"Panduan Minion"}
@@ -174,7 +174,7 @@
 {"key":"261","src":"f1b7505afa5c9e2b","status":"draft","text":"Sosial"}
 {"key":"262","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
 {"key":"263","src":"ce64ffc939bf162d","status":"draft","text":"Daftar Teman"}
-{"key":"264","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"264","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
 {"key":"265","src":"4438d1ae0c587770","status":"draft","text":"Cari Pemain"}
 {"key":"266","src":"8dbede6e7a350950","status":"draft","text":"Pencari Party"}
 {"key":"267","src":"4d2ab3a1c036794f","status":"draft","text":"Cek Kesiapan"}
@@ -219,8 +219,8 @@
 {"key":"430","src":"7f3d69a8f855f0fd","status":"draft","text":"Hotbar Pet - Slot 10"}
 {"key":"431","src":"c28c24de0083063d","status":"draft","text":"Hotbar Pet - Slot 11"}
 {"key":"432","src":"6c57ad95b124aa8a","status":"draft","text":"Hotbar Pet - Slot 12"}
-{"key":"433","src":"2cb8d9cc70868c86","status":"draft","text":"Aksi Duty II"}
-{"key":"434","src":"038a95045a390972","status":"draft","text":"Aksi Duty I"}
+{"key":"433","src":"2cb8d9cc70868c86","status":"draft","text":"Skill Duty II"}
+{"key":"434","src":"038a95045a390972","status":"draft","text":"Skill Duty I"}
 {"key":"451","src":"fa736153a3b7dc8a","status":"draft","text":"<icon(1)> <headall(<if([gnum75==0],<if(gnum114,<switch(gnum114,tombol arah,tombol arah,tombol arah,D-pad,tombol arah)>,tombol arah)>,<switchplatform(61)>)>)>"}
 {"key":"452","src":"45ae2bd9a0a0a09d","status":"draft","text":"<icon(2)> <headall(<if([gnum75==0],<if(gnum114,<switch(gnum114,tombol arah,tombol arah,tombol arah,D-pad,tombol arah)>,tombol arah)>,<switchplatform(61)>)>)>"}
 {"key":"453","src":"a4b0c0a616052d6c","status":"draft","text":"<icon(3)> <headall(<if([gnum75==0],<if(gnum114,<switch(gnum114,tombol arah,tombol arah,tombol arah,D-pad,tombol arah)>,tombol arah)>,<switchplatform(61)>)>)>"}
@@ -267,10 +267,9 @@
 {"key":"513","src":"e5662582ec7fa4f0","status":"draft","text":"Situs Resmi"}
 {"key":"514","src":"16bd26d05ee0aa48","status":"draft","text":"Potret"}
 {"key":"515","src":"ff652496e088805f","status":"draft","text":"Dukungan Duty"}
-{"key":"516","src":"6df3ad961d23e4b7","status":"draft","text":"Kartu Petualang"}
 {"key":"517","src":"5f357d5ef3f5988f","status":"draft","text":"Pencari Dungeon V&C"}
 {"key":"518","src":"af854ac129ca6190","status":"draft","text":"Aksesori Wajah"}
-{"key":"519","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Bisu"}
+{"key":"519","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Mute"}
 {"key":"520","src":"97f77366a00f0963","status":"draft","text":"Filter Kata"}
 {"key":"521","src":"280347a9519d1928","status":"draft","text":"Panel Perintah"}
 {"key":"522","src":"aebbabb741a0c82d","status":"draft","text":"Papan Strategi"}
@@ -300,6 +299,6 @@
 {"key":"572","src":"a7dfaf8b2eb1a749","status":"draft","text":"Ganti Mode Chat ke LS Lintas World [7]"}
 {"key":"573","src":"65c266473e8b3b4f","status":"draft","text":"Ganti Mode Chat ke LS Lintas World [8]"}
 {"key":"591","src":"bcedc6ec221a02ea","status":"draft","text":"Zoom Jendela Log"}
-{"key":"592","src":"568a6a6d3e24846f","status":"draft","text":"Panduan Skenario: Main Scenario"}
+{"key":"592","src":"568a6a6d3e24846f","status":"draft","text":"Panduan Skenario: Skenario Utama"}
 {"key":"593","src":"d313a5b42abc2f96","status":"draft","text":"Panduan Skenario: Sidequest"}
 {"key":"594","src":"b2b723e529e7b1af","status":"draft","text":"Alihkan Pengaturan Filter Warna"}

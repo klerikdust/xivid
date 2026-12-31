@@ -186,15 +186,15 @@
 {"key":"4994","src":"55d4b36c4e73aca0","status":"draft","text":"Tidak ada perlengkapan."}
 {"key":"4995","src":"6fd7cac6d7913ae5","status":"draft","text":"Naik/Turun Mount"}
 {"key":"4996","src":"3907fa7f80722a6f","status":"draft","text":"Penampilan"}
-{"key":"4997","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"4997","src":"ff8059dc6752afdd","status":"draft","text":"Skill"}
 {"key":"4998","src":"66d0f523a379b2de","status":"draft","text":"Skill"}
-{"key":"5462","src":"cfc562df96fbe752","status":"draft","text":"Aksi Role PvP<br>Pasang ikon ini di hotbar, dan ikonnya otomatis berubah menjadi aksi role yang kamu pilih."}
+{"key":"5462","src":"cfc562df96fbe752","status":"draft","text":"Skill Role PvP<br>Pasang ikon ini di hotbar, dan ikonnya otomatis berubah menjadi skill role yang kamu pilih."}
 {"key":"5539","src":"11212c398ccd178d","status":"draft","text":"Combo"}
-{"key":"5540","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"5540","src":"ff8059dc6752afdd","status":"draft","text":"Skill"}
 {"key":"5541","src":"35322b5bb5a218a1","status":"draft","text":"Simpan"}
 {"key":"5542","src":"a2006a2fe16feb3b","status":"draft","text":"Jika dilanjutkan, perubahan yang belum disimpan akan hilang. Lanjutkan?"}
-{"key":"5543","src":"0e151f53d6f8870f","status":"draft","text":"Pasang aksi ini di hotbar PvP untuk digunakan hanya saat PvP."}
-{"key":"5544","src":"fdff6aa7c4d914fd","status":"draft","text":"Pilih aksi role PvP yang ingin kamu gunakan. Hanya satu aksi yang bisa digunakan per role, dan hanya berlaku di duty PvP skala besar (Frontline dan Rival Wings)."}
+{"key":"5543","src":"0e151f53d6f8870f","status":"draft","text":"Pasang skill ini di hotbar PvP untuk digunakan hanya saat PvP."}
+{"key":"5544","src":"fdff6aa7c4d914fd","status":"draft","text":"Pilih skill role PvP yang ingin kamu gunakan. Hanya satu skill yang bisa digunakan per role, dan hanya berlaku di duty PvP skala besar (Frontline dan Rival Wings)."}
 {"key":"5545","src":"83c96135184c14c8","status":"draft","text":"Pilih 3 pasif. Pasif ini hanya aktif saat PvP."}
 {"key":"5546","src":"caa33a75ea5077a4","status":"draft","text":"Quick Chat hanya bisa digunakan saat bertanding di Crystalline Conflict."}
 {"key":"5760","src":"50ec146abbb2cde2","status":"draft","text":"Pengaturan Mata Uang"}
@@ -386,20 +386,20 @@
 {"key":"12241","src":"af8a7461de512a0f","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini. Buka lagi untuk hasil terbaru."}
 {"key":"12242","src":"16f6dd1840fd5e71","status":"draft","text":"Menampilkan hasil terbaru."}
 {"key":"12244","src":"83137c4135804963","status":"draft","text":"Beberapa hasil pencarian perlu kamu periksa sendiri. Hasil bertanda <colortype(508)><edgecolortype(509)>?<edgecolortype(0)><colortype(0)> didasarkan pada informasi saat terakhir diakses. Untuk hasil terbaru, akses lagi menu yang bersangkutan."}
-{"key":"12246","src":"b354991afa88932b","status":"draft","text":"Aksi Aktif"}
+{"key":"12246","src":"b354991afa88932b","status":"draft","text":"Skill Aktif"}
 {"key":"12247","src":"c6c094bc0054f9cb","status":"draft","text":"Kosong"}
 {"key":"12248","src":"8b77f84bcbecb92e","status":"draft","text":"Muat Set Aktif"}
 {"key":"12249","src":"757040c25fac647e","status":"draft","text":"Simpan Set Aktif"}
 {"key":"12250","src":"f46eecdc2088083b","status":"draft","text":"Buku Spell Blue Magic"}
-{"key":"12251","src":"19455ed7fccc4bc2","status":"draft","text":"Centang aksi yang ingin kamu tambahkan ke set aktif."}
+{"key":"12251","src":"19455ed7fccc4bc2","status":"draft","text":"Centang skill yang ingin kamu tambahkan ke set aktif."}
 {"key":"12252","src":"ce5e08c20e04db95","status":"draft","text":"Detail Spell"}
-{"key":"12254","src":"07761b9f276a3fb1","status":"draft","text":"Simpan aksi ke “<string(lstr1)>”? "}
+{"key":"12254","src":"07761b9f276a3fb1","status":"draft","text":"Simpan skill ke “<string(lstr1)>”? "}
 {"key":"12255","src":"9db3c2c55414b9ad","status":"draft","text":"Muat set aktif “<string(lstr1)>”?"}
 {"key":"12256","src":"a6c41e8e1b4d7337","status":"draft","text":"Tempat Belajar"}
 {"key":"12258","src":"b79d11abff4ba9dd","status":"draft","text":"Cara Belajar"}
-{"key":"12259","src":"4bd3c859212ec94a","status":"draft","text":"Total Aksi"}
-{"key":"12260","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
-{"key":"12261","src":"4ea667d2ddae6884","status":"draft","text":"Aksi ini belum dipelajari."}
+{"key":"12259","src":"4bd3c859212ec94a","status":"draft","text":"Total Skill"}
+{"key":"12260","src":"ff8059dc6752afdd","status":"draft","text":"Skill"}
+{"key":"12261","src":"4ea667d2ddae6884","status":"draft","text":"Skill ini belum dipelajari."}
 {"key":"12265","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
 {"key":"12266","src":"a4c49739a4cf7b85","status":"draft","text":"Hapus Semua"}
 {"key":"12267","src":"0a48c115f0b01fdb","status":"draft","text":"Tambah ke Hotbar"}
@@ -535,11 +535,11 @@
 {"key":"14650","src":"16bd26d05ee0aa48","status":"draft","text":"Potret"}
 {"key":"14653","src":"b39cb24477b8d0e0","status":"draft","text":"Opsi Karakter"}
 {"key":"14654","src":"d058893e553d380f","status":"draft","text":"Opsi Desain"}
-{"key":"14658","src":"61c59d552fd2bd3b","status":"draft","text":"Tampilkan Kartu Petualang"}
+{"key":"14658","src":"61c59d552fd2bd3b","status":"draft","text":"Tampilkan Adventurer Plate"}
 {"key":"14659","src":"b8519ddb245bd23c","status":"draft","text":"Tampilkan panduan potret."}
 {"key":"14660","src":"4ac8cbea6c7a7d26","status":"draft","text":"Potret yang dipilih akan dihapus. Lanjutkan?"}
 {"key":"14661","src":"673ca07e145eb7a3","status":"draft","text":"Edit Potret"}
-{"key":"14662","src":"f37e502601aec874","status":"draft","text":"Terapkan ke Kartu Petualang"}
+{"key":"14662","src":"f37e502601aec874","status":"draft","text":"Terapkan ke Adventurer Plate"}
 {"key":"14663","src":"8a434f81b750bfd1","status":"draft","text":"Hubungkan dengan Gear Set"}
 {"key":"14664","src":"1359626e7b696434","status":"draft","text":"Naikkan"}
 {"key":"14665","src":"b58330ac25057a44","status":"draft","text":"Turunkan"}
@@ -549,7 +549,7 @@
 {"key":"14669","src":"e7b9e9c24d91045f","status":"draft","text":"Buat Baru"}
 {"key":"14670","src":"1cef2c79b3436574","status":"draft","text":"Buat dari Potret Utama"}
 {"key":"14671","src":"95f0c17a4472535c","status":"draft","text":"Buat dari Potret Instan"}
-{"key":"14672","src":"27847a128a620198","status":"draft","text":"Potret yang dipilih akan diterapkan ke kartu petualangmu. Lanjutkan?"}
+{"key":"14672","src":"27847a128a620198","status":"draft","text":"Potret yang dipilih akan diterapkan ke Adventurer Plate-mu. Lanjutkan?"}
 {"key":"14673","src":"0bf031ea1e7ad0ad","status":"draft","text":"Hubungkan Potret dengan Gear Set"}
 {"key":"14674","src":"e236a2dd7fea38cf","status":"draft","text":"Saat kamu berganti ke gear set yang dipilih, potret ini otomatis diterapkan sebagai potret instan. Potret instan ditampilkan kepada petarung lain saat pertandingan Crystalline Conflict dimulai."}
 {"key":"14675","src":"6f96a0e0b356f231","status":"draft","text":"Gear Set Terkait"}
@@ -596,7 +596,7 @@
 {"key":"14720","src":"21abba83f3dd4187","status":"draft","text":"Belum Didapat"}
 {"key":"14721","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
 {"key":"14722","src":"25521701981e1ad3","status":"draft","text":"Emote"}
-{"key":"14723","src":"839b48ecebe8ae46","status":"draft","text":"Aksi Job"}
+{"key":"14723","src":"839b48ecebe8ae46","status":"draft","text":"Skill Job"}
 {"key":"14724","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
 {"key":"14725","src":"994bf569bc11ea60","status":"draft","text":"Gunakan sebagai Potret Instan"}
 {"key":"14726","src":"9ec4fa9891bdf6c2","status":"draft","text":"Potret yang dipilih akan tampil sebagai potret instanmu. Lanjutkan?"}
@@ -629,9 +629,8 @@
 {"key":"14755","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"14756","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"14758","src":"342501a2f58f4be8","status":"draft","text":"Pengaturan tidak bisa disimpan saat gerakan berjalan."}
-{"key":"14759","src":"4492c38c0986a1a2","status":"draft","text":"Impor Pengaturan dari Kartu Petualang"}
-{"key":"14760","src":"a81bbee64a92e772","status":"draft","text":"Semua pengaturan potret kartu petualang akan disalin dan diimpor.<br><br>※Pose yang tidak cocok dengan class/job akan kembali ke bawaan."}
-{"key":"14761","src":"6df3ad961d23e4b7","status":"draft","text":"Kartu Petualang"}
+{"key":"14759","src":"4492c38c0986a1a2","status":"draft","text":"Impor Pengaturan dari Adventurer Plate"}
+{"key":"14760","src":"a81bbee64a92e772","status":"draft","text":"Semua pengaturan potret Adventurer Plate akan disalin dan diimpor.<br><br>※Pose yang tidak cocok dengan class/job akan kembali ke bawaan."}
 {"key":"14762","src":"cd937f73167fc82a","status":"draft","text":"Kamu belum menyimpan gear set."}
 {"key":"14763","src":"a770fe62af94ca3c","status":"draft","text":"Ada perbedaan tampilan pada perlengkapan yang sedang dipakai. Agar potret pilihanmu tampil dengan benar, pastikan penampilan item dalam kategori berikut sesuai dengan gear set dan glamour plate yang terdaftar:<if(lnum1,<br>Main Hand,)><if(lnum2,<br>Off Hand,)><if(lnum3,<br>Kepala,)><if(lnum4,<br>Badan,)><if(lnum5,<br>Tangan,)><if(lnum7,<br>Kaki,)><if(lnum8,<br>Alas Kaki,)><if(lnum9,<br>Telinga,)><if(lnum10,<br>Leher,)><if(lnum11,<br>Pergelangan,)><if(lnum12,<br>Cincin Kanan,)><if(lnum13,<br>Cincin Kiri,)><if(lnum14,<br>Soul Crystal,)><if(lnum15,<br>Aksesori Wajah,)>"}
 {"key":"14764","src":"d104d00a9ebbff29","status":"draft","text":"Pratinjau Pembaruan Potret"}
@@ -656,39 +655,38 @@
 {"key":"15011","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
 {"key":"15012","src":"93dcf1d1d25ef25b","status":"draft","text":"Akhir Pekan"}
 {"key":"15013","src":"c37cf2d2935adee3","status":"draft","text":"Semua perubahan yang belum disimpan akan hilang. Lanjutkan?"}
-{"key":"15014","src":"6fe4675a1a90b1e5","status":"draft","text":"Edit Kartu"}
 {"key":"15016","src":"1509f561f2416598","status":"draft","text":"Simpan"}
 {"key":"15017","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"15018","src":"0072e6b934945d5b","status":"draft","text":"Desain"}
 {"key":"15019","src":"f8e8b5cb5259f7f2","status":"draft","text":"Simpan/Muat"}
-{"key":"15021","src":"ddc5abb091f46066","status":"draft","text":"Dasar Kartu"}
+{"key":"15021","src":"ddc5abb091f46066","status":"draft","text":"Dasar Plate"}
 {"key":"15022","src":"6af4ba4a5ff99274","status":"draft","text":"Lapisan Pola"}
 {"key":"15023","src":"bf1366396ac7868c","status":"draft","text":"Alas"}
 {"key":"15024","src":"0ae5ae6a45efc8a0","status":"draft","text":"Tepi Atas"}
 {"key":"15025","src":"f3734eac169a02a8","status":"draft","text":"Tepi Bawah"}
 {"key":"15026","src":"1d0903765e638dbb","status":"draft","text":"Bingkai Potret"}
-{"key":"15027","src":"c55218143f4954d3","status":"draft","text":"Bingkai Kartu"}
+{"key":"15027","src":"c55218143f4954d3","status":"draft","text":"Bingkai Plate"}
 {"key":"15028","src":"a5c6fb18c9af89b2","status":"draft","text":"Aksen"}
 {"key":"15029","src":"a511909161e1b84f","status":"draft","text":"Tata Letak"}
 {"key":"15031","src":"ed059fe4e0d0ec25","status":"draft","text":"Dicerminkan"}
 {"key":"15032","src":"fac3ef90a6385f17","status":"draft","text":"Simpan/Muat Desain"}
-{"key":"15033","src":"a3abcd740dabf13f","status":"draft","text":"Pilihan Dasar Kartu"}
+{"key":"15033","src":"a3abcd740dabf13f","status":"draft","text":"Pilihan Dasar Plate"}
 {"key":"15034","src":"5368a4b0eec5647a","status":"draft","text":"Pilihan Lapisan Pola"}
 {"key":"15035","src":"a8affbeff63a57e6","status":"draft","text":"Pilihan Alas"}
 {"key":"15036","src":"6b18a62cda9c42f5","status":"draft","text":"Pilihan Tepi Atas"}
 {"key":"15037","src":"4889caeaf7b06753","status":"draft","text":"Pilihan Tepi Bawah"}
 {"key":"15038","src":"6207787f65814d73","status":"draft","text":"Pilihan Bingkai Potret"}
-{"key":"15039","src":"2ed04f357018b68e","status":"draft","text":"Pilihan Bingkai Kartu"}
+{"key":"15039","src":"2ed04f357018b68e","status":"draft","text":"Pilihan Bingkai Plate"}
 {"key":"15040","src":"01c39f2312411bcf","status":"draft","text":"Pilihan Aksen"}
 {"key":"15041","src":"c37cf2d2935adee3","status":"draft","text":"Semua perubahan yang belum disimpan akan hilang. Lanjutkan?"}
 {"key":"15042","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
-{"key":"15043","src":"41c1cc22e8b420fe","status":"draft","text":"Tampilkan Daftar Dasar Kartu"}
+{"key":"15043","src":"41c1cc22e8b420fe","status":"draft","text":"Tampilkan Daftar Dasar Plate"}
 {"key":"15044","src":"2b80c7ca6ba9f186","status":"draft","text":"Tampilkan Daftar Lapisan Pola"}
 {"key":"15045","src":"ad579e85eda7107e","status":"draft","text":"Tampilkan Daftar Alas"}
 {"key":"15046","src":"5aade92c22a67823","status":"draft","text":"Tampilkan Daftar Tepi Atas"}
 {"key":"15047","src":"16890203bdc47008","status":"draft","text":"Tampilkan Daftar Tepi Bawah"}
 {"key":"15048","src":"30ef342ff45abce2","status":"draft","text":"Tampilkan Daftar Bingkai Potret"}
-{"key":"15049","src":"f085b914346cf2e4","status":"draft","text":"Tampilkan Daftar Bingkai Kartu"}
+{"key":"15049","src":"f085b914346cf2e4","status":"draft","text":"Tampilkan Daftar Bingkai Plate"}
 {"key":"15050","src":"8c92a5d1993b86b3","status":"draft","text":"Tampilkan Daftar Aksen"}
 {"key":"15051","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
 {"key":"15052","src":"15d44d1ff3334302","status":"draft","text":"Sudah Didapat"}
@@ -701,9 +699,9 @@
 {"key":"15060","src":"eefad6ba6a22ca99","status":"draft","text":"Pengaturan Privasi"}
 {"key":"15062","src":"5b77f919bda08c4b","status":"draft","text":"Terlihat oleh:"}
 {"key":"15063","src":"d6ebf1f9b7d7fc50","status":"draft","text":"Hanya Teman"}
-{"key":"15065","src":"423ca3abe6590543","status":"draft","text":"Pengaturan ini menentukan siapa yang boleh melihat kartu petualangmu.<br><br>“Semua Orang” memberi akses kepada semua pemain, sedangkan “Hanya Teman” membatasi akses untuk pemain di daftar temanmu. Jika kamu memilih “Tidak Seorang Pun”, hanya kamu yang bisa melihat kartumu."}
-{"key":"15066","src":"a14dc0974f887e83","status":"draft","text":"Pilih class/job favorit. Pilihanmu akan tampil di kartu petualangmu."}
-{"key":"15067","src":"cc10438381a37f7f","status":"draft","text":"Pilih gelar favorit. Pilihanmu akan tampil di kartu petualangmu."}
+{"key":"15065","src":"423ca3abe6590543","status":"draft","text":"Pengaturan ini menentukan siapa yang boleh melihat Adventurer Plate-mu.<br><br>“Semua Orang” memberi akses kepada semua pemain, sedangkan “Hanya Teman” membatasi akses untuk pemain di daftar temanmu. Jika kamu memilih “Tidak Seorang Pun”, hanya kamu yang bisa melihat plate-mu."}
+{"key":"15066","src":"a14dc0974f887e83","status":"draft","text":"Pilih class/job favorit. Pilihanmu akan tampil di Adventurer Plate-mu."}
+{"key":"15067","src":"cc10438381a37f7f","status":"draft","text":"Pilih gelar favorit. Pilihanmu akan tampil di Adventurer Plate-mu."}
 {"key":"15068","src":"fac7e9bf288332f8","status":"draft","text":"Pilih jenis permainan favoritmu. Maksimal 6 pilihan."}
 {"key":"15070","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
 {"key":"15071","src":"93dcf1d1d25ef25b","status":"draft","text":"Akhir Pekan"}
@@ -715,13 +713,18 @@
 {"key":"15078","src":"59ac530c400a32c4","status":"draft","text":"Pilihan Class/Job"}
 {"key":"15080","src":"a30d45017e363da2","status":"draft","text":"Pilihan Gaya Bermain"}
 {"key":"15082","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
-{"key":"15083","src":"9c0f5f6dda798eb2","status":"draft","text":"Lihat Kartu Petualang"}
-{"key":"15084","src":"fb2b09c52185db8c","status":"draft","text":"Kartu petualang berisi informasi karaktermu dalam profil rancanganmu sendiri. Kartu petualang lain bisa dilihat lewat subperintah, dengan menarget karakter atau mengklik kanan namanya di daftar teman dan sebagainya.<br>※Kartumu saat ini tidak terlihat oleh pemain lain. Ubah penampilan atau pengaturannya agar terlihat."}
+{"key":"15083","src":"9c0f5f6dda798eb2","status":"draft","text":"Lihat Adventurer Plate"}
+{"key":"15084","src":"fb2b09c52185db8c","status":"draft","text":"Adventurer Plate berisi informasi karaktermu dalam profil rancanganmu sendiri. Adventurer Plate pemain lain bisa dilihat lewat subperintah, dengan menarget karakter atau mengklik kanan namanya di daftar teman dan sebagainya.<br>※Plate-mu saat ini tidak terlihat oleh pemain lain. Ubah penampilan atau pengaturannya agar terlihat."}
 {"key":"15086","src":"efd4c6334d0f4878","status":"draft","text":"<if([gnum80==0],Subperintah,<icon2(10)>Subperintah)>"}
 {"key":"15087","src":"da2e5dc515b188dc","status":"draft","text":"Semua Orang"}
 {"key":"15088","src":"2fa477d764942243","status":"draft","text":"Tidak Seorang Pun"}
 {"key":"15089","src":"22d4f6088b718aa4","status":"draft","text":"Pengaturan Lanjutan"}
 {"key":"15090","src":"7ebf58abbc57e4bb","status":"draft","text":"Balik Posisi Potret"}
+{"key":"15091","src":"b1155cdbb371b282","status":"draft","text":"Adventurer Plate berisi informasi karaktermu dalam profil rancanganmu sendiri. Adventurer Plate pemain lain bisa dilihat lewat subperintah, dengan menarget karakter atau mengklik kanan namanya di daftar temanmu."}
+{"key":"15092","src":"5dc9a0d8cfeccbb3","status":"draft","text":"Adventurer Plate-mu tidak bisa dilihat pemain lain karena belum kamu buat.<br>※Perbarui penampilan atau pengaturan plate-mu agar terlihat oleh pemain lain."}
+{"key":"15093","src":"753fd0be13191220","status":"draft","text":"Adventurer Plate-mu tidak bisa dilihat pemain lain karena potretmu di-reset setelah memakai Fantasia.<br>※Perbarui penampilan atau pengaturan plate-mu agar terlihat oleh pemain lain."}
+{"key":"15096","src":"7fc3b69fdfd8f461","status":"draft","text":"Edit Komentar Pencarian"}
+{"key":"15097","src":"673ca07e145eb7a3","status":"draft","text":"Edit Potret"}
 {"key":"15470","src":"aa17aa1033f4d538","status":"draft","text":"Pengaturan Potret Anggota Party"}
 {"key":"15471","src":"1904ab5f751b276c","status":"draft","text":"Tampilkan potret anggota party di awal duty."}
 {"key":"15472","src":"e92c55f89f237555","status":"draft","text":"Tampilkan notifikasi potret party."}
@@ -769,8 +772,8 @@
 {"key":"17618","src":"c3ab0c16fbd4cb3c","status":"draft","text":"Menyerah dan keluar dari Crucible of the Unbroken?"}
 {"key":"17619","src":"a35800f804aa7212","status":"draft","text":"Jeda progres dan keluar dari Crucible of the Unbroken?<br><colortype(506)><edgecolortype(507)>Pilih “Lanjutkan Progres” saat berbicara dengan Lauda untuk kembali ke Crucible dari titik ini.<edgecolortype(0)><colortype(0)>"}
 {"key":"17620","src":"fbbbf4992fa5817c","status":"draft","text":"Harta Karun"}
-{"key":"17622","src":"1a2d0c950379f194","status":"draft","text":"Peti harta karun terbuka. Pilih item sementara yang kamu inginkan."}
-{"key":"17623","src":"7aa2a0f5fdcfa68c","status":"draft","text":"Peti harta karun terbuka. Pisau thief milikmu membujuknya menyerahkan <num(lnum1)> item sementara."}
+{"key":"17622","src":"1a2d0c950379f194","status":"draft","text":"Peti harta terbuka. Pilih item sementara yang kamu inginkan."}
+{"key":"17623","src":"7aa2a0f5fdcfa68c","status":"draft","text":"Peti harta terbuka. Pisau thief milikmu membujuknya menyerahkan <num(lnum1)> item sementara."}
 {"key":"17624","src":"28a3d07775a6d07a","status":"draft","text":"Didapat."}
 {"key":"17625","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"17626","src":"9972d7f69604bf8c","status":"draft","text":"Pilih <ennoun(XBMItem,3,lnum1,1,1)>?"}
@@ -780,7 +783,7 @@
 {"key":"17630","src":"ae67535dc8c70fb3","status":"draft","text":"Item Crucible Terpilih"}
 {"key":"17631","src":"dfb84e57bc0a5b20","status":"draft","text":"Beast Gear Terpilih"}
 {"key":"17632","src":"8f5e7e63eb418637","status":"draft","text":"Buang <ennoun(XBMItem,3,lnum1,1,1)> milikmu untuk ditukar dengan <ennoun(XBMItem,3,lnum2,1,1)>?"}
-{"key":"17633","src":"dd064f860c9f0337","status":"draft","text":"Tutup peti tanpa menerima item?<br><colortype(506)><edgecolortype(507)>Peti harta karun tidak bisa dibuka lagi setelah ditutup.<edgecolortype(0)><colortype(0)>"}
+{"key":"17633","src":"dd064f860c9f0337","status":"draft","text":"Tutup peti tanpa menerima item?<br><colortype(506)><edgecolortype(507)>Peti harta tidak bisa dibuka lagi setelah ditutup.<edgecolortype(0)><colortype(0)>"}
 {"key":"17634","src":"4c629e5d131d7b23","status":"draft","text":"Kabur"}
 {"key":"17635","src":"d00aae6b7fbf77a4","status":"draft","text":"Toko"}
 {"key":"17637","src":"5af8e42efd7ca9b4","status":"draft","text":"Di toko yang ganjil ini, beragam item sementara dipajang. Pilih yang ingin kamu beli, atau jual dari inventarismu."}
@@ -923,7 +926,7 @@
 {"key":"17909","src":"ea4f87b94a5bda93","status":"draft","text":"Urutkan menurut parameter yang ditentukan."}
 {"key":"17910","src":"888aab18996c0135","status":"draft","text":"Filter familiar."}
 {"key":"17911","src":"33d480be6e2afa79","status":"draft","text":"Rank Beast: <num(lnum1)>"}
-{"key":"17912","src":"7a9b34fc385ccece","status":"draft","text":"Level: <num(lnum1)> (Sync ke <num(lnum1)>)<br>Rerata Item Level: <num(lnum5)><br><if(lnum2,Sync Item Level: <num(lnum2)><br>,)>Rank Beast yang Disarankan: <num(lnum3)> (Sync dari <num(lnum4)>)"}
+{"key":"17912","src":"7a9b34fc385ccece","status":"draft","text":"Level: <num(lnum1)> (Sinkron ke <num(lnum1)>)<br>Rerata Item Level: <num(lnum5)><br><if(lnum2,Sinkron Item Level: <num(lnum2)><br>,)>Rank Beast yang Disarankan: <num(lnum3)> (Sinkron dari <num(lnum4)>)"}
 {"key":"17914","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
 {"key":"17916","src":"04e193875e53f968","status":"draft","text":"Tim yang Disarankan"}
 {"key":"102512","src":"d11e6e7899feb37d","status":"draft","text":"Reputasi"}

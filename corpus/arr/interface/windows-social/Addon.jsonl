@@ -1,7 +1,7 @@
 {"key":"292","src":"ef02d5ab1198620f","status":"draft","text":"Syarat Pencarian"}
 {"key":"296","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
 {"key":"299","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
-{"key":"300","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"300","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
 {"key":"302","src":"9fd728c66c9a256b","status":"draft","text":"Tambah"}
 {"key":"303","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"304","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
@@ -22,7 +22,7 @@
 {"key":"344","src":"0e669f6b93df4ac4","status":"draft","text":"Huruf yang disorot menunjukkan bahasa yang dikuasai pemain: Jepang (J), Inggris (E), Jerman (D), Prancis (F). Huruf bergaris bawah menunjukkan bahasa client saat ini."}
 {"key":"345","src":"9fd728c66c9a256b","status":"draft","text":"Tambah"}
 {"key":"346","src":"c1c1009d3f37ec05","status":"draft","text":"Perbarui"}
-{"key":"347","src":"19cad59cc37af75a","status":"draft","text":"Tambah Pemain ke Daftar Hitam"}
+{"key":"347","src":"19cad59cc37af75a","status":"draft","text":"Tambah Pemain ke Daftar Blacklist"}
 {"key":"348","src":"c27003879357b961","status":"draft","text":"Tambah Pemain ke Daftar Teman"}
 {"key":"349","src":"4280e4ad57cbcfcf","status":"draft","text":"Taruh pemain online paling atas."}
 {"key":"410","src":"b8f8c8667761fdd0","status":"draft","text":"Linkshell"}
@@ -33,8 +33,9 @@
 {"key":"780","src":"25521701981e1ad3","status":"draft","text":"Emote"}
 {"key":"960","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
 {"key":"961","src":"ce64ffc939bf162d","status":"draft","text":"Daftar Teman"}
-{"key":"962","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"962","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
 {"key":"963","src":"4438d1ae0c587770","status":"draft","text":"Cari Pemain"}
+{"key":"966","src":"34d56a9f6ce84bfb","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(11)> Tambah ke Daftar Blacklist"}
 {"key":"1165","src":"0e76960093379060","status":"draft","text":"Riwayat"}
 {"key":"1166","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
 {"key":"1286","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
@@ -83,7 +84,7 @@
 {"key":"2562","src":"f1a921b46cf0ba9f","status":"draft","text":"<sheet(GrandCompany,lnum1,0)><br> <colortype(lnum3)>\\<Reputasi: <sheet(FCReputation,lnum2,4)>><colortype(0)>"}
 {"key":"2564","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
 {"key":"2565","src":"bb4e21632349ef41","status":"draft","text":"Anggota Online dan di Home World: <num(lnum1)>/<num(lnum2)>"}
-{"key":"2566","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"2566","src":"ff8059dc6752afdd","status":"draft","text":"Skill"}
 {"key":"2569","src":"2af06c9f5c477ec0","status":"draft","text":"Level: <num(lnum1)> (Sync ke <num(lnum1)>)"}
 {"key":"2571","src":"775bbfa65b1d3a81","status":"draft","text":"Pesan Singkat"}
 {"key":"2572","src":"63b17becd812dfd3","status":"draft","text":"Diundang"}
@@ -232,14 +233,14 @@
 {"key":"2976","src":"822bab8d41bca8d7","status":"draft","text":"Jumlah"}
 {"key":"2977","src":"99c40ab405926cb5","status":"draft","text":"Tanggal"}
 {"key":"2978","src":"ac42a705cdcf29ad","status":"draft","text":"Tidak ada riwayat yang bisa ditampilkan."}
-{"key":"3423","src":"b3d2b1751b2e7615","status":"draft","text":"Company-mu belum menjalankan aksi apa pun."}
-{"key":"3424","src":"a3f11de20bfaabf7","status":"draft","text":"Company-mu tidak punya aksi apa pun."}
-{"key":"3425","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
-{"key":"3430","src":"b354991afa88932b","status":"draft","text":"Aksi Aktif"}
-{"key":"3431","src":"45c9b76ea95552dc","status":"draft","text":"Aksi Nonaktif"}
-{"key":"3432","src":"57cb6908a99be92c","status":"draft","text":"Tidak ada aksi aktif."}
-{"key":"3433","src":"b9c929f5dde169fa","status":"draft","text":"Tidak ada aksi nonaktif."}
-{"key":"3434","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
+{"key":"3423","src":"b3d2b1751b2e7615","status":"draft","text":"Company-mu belum menjalankan skill apa pun."}
+{"key":"3424","src":"a3f11de20bfaabf7","status":"draft","text":"Company-mu tidak punya skill apa pun."}
+{"key":"3425","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan skill company."}
+{"key":"3430","src":"b354991afa88932b","status":"draft","text":"Skill Aktif"}
+{"key":"3431","src":"45c9b76ea95552dc","status":"draft","text":"Skill Nonaktif"}
+{"key":"3432","src":"57cb6908a99be92c","status":"draft","text":"Tidak ada skill aktif."}
+{"key":"3433","src":"b9c929f5dde169fa","status":"draft","text":"Tidak ada skill nonaktif."}
+{"key":"3434","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan skill company."}
 {"key":"3440","src":"be29963156b45aa5","status":"draft","text":"Warna Pola"}
 {"key":"3442","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"3443","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
@@ -253,11 +254,11 @@
 {"key":"3457","src":"f842c3e1858df8c8","status":"draft","text":"Biaya"}
 {"key":"3459","src":"cd325cc65218dd61","status":"draft","text":"Kamu tidak punya perlengkapan yang bisa dipasangi lambang."}
 {"key":"3460","src":"26e5c2219c06e6ca","status":"draft","text":"Penukaran Credit"}
-{"key":"3463","src":"58831ac31717fb32","status":"draft","text":"Aksi Company"}
+{"key":"3463","src":"58831ac31717fb32","status":"draft","text":"Skill Company"}
 {"key":"3465","src":"2a6b24ad28722034","status":"draft","text":"Credit"}
 {"key":"3466","src":"3ebce331da8003d1","status":"draft","text":"Kamu tidak punya izin untuk memakai company credit."}
-{"key":"3467","src":"2d3ca042df572d41","status":"draft","text":"Aksi Aktif"}
-{"key":"3468","src":"45c9b76ea95552dc","status":"draft","text":"Aksi Nonaktif"}
+{"key":"3467","src":"2d3ca042df572d41","status":"draft","text":"Skill Aktif"}
+{"key":"3468","src":"45c9b76ea95552dc","status":"draft","text":"Skill Nonaktif"}
 {"key":"3520","src":"383e48d47e37752f","status":"draft","text":"Tidak ada lambang di perlengkapanmu."}
 {"key":"3540","src":"7f129f1b8168ed71","status":"draft","text":"Warna Simbol"}
 {"key":"3542","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
@@ -273,10 +274,10 @@
 {"key":"4132","src":"348ae8dd71245069","status":"draft","text":"Anggota Online dan di Home World"}
 {"key":"4134","src":"3bf8f391abe2b507","status":"draft","text":"Kamu tidak punya izin untuk mengedit papan company."}
 {"key":"4135","src":"ce33bd134bcb1c24","status":"draft","text":"Tidak ada pesan."}
-{"key":"4136","src":"b354991afa88932b","status":"draft","text":"Aksi Aktif"}
-{"key":"4137","src":"57cb6908a99be92c","status":"draft","text":"Tidak ada aksi aktif."}
-{"key":"4138","src":"b9c929f5dde169fa","status":"draft","text":"Tidak ada aksi nonaktif."}
-{"key":"4139","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
+{"key":"4136","src":"b354991afa88932b","status":"draft","text":"Skill Aktif"}
+{"key":"4137","src":"57cb6908a99be92c","status":"draft","text":"Tidak ada skill aktif."}
+{"key":"4138","src":"b9c929f5dde169fa","status":"draft","text":"Tidak ada skill nonaktif."}
+{"key":"4139","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan skill company."}
 {"key":"4784","src":"72e8825dea3b0030","status":"draft","text":"Profil Company"}
 {"key":"4785","src":"2cc79c9e300d3cb5","status":"draft","text":"Hak Istimewa"}
 {"key":"4786","src":"0e76960093379060","status":"draft","text":"Riwayat"}
@@ -502,7 +503,7 @@
 {"key":"6501","src":"1301998acd8c646c","status":"draft","text":"Ubah Nama"}
 {"key":"6502","src":"66951ea9c4364344","status":"draft","text":"Beri chocobo hadiah atas perilaku baiknya."}
 {"key":"6503","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
-{"key":"6504","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"6504","src":"55ac8cbae095aacc","status":"draft","text":"Beri Hadiah"}
 {"key":"6505","src":"d089c8a9fc28e4e5","status":"draft","text":"Tanpa Izin"}
 {"key":"6506","src":"1cecaa6b3db9fa83","status":"draft","text":"Chocobo Pribadi"}
 {"key":"6507","src":"652c02a53c042ad8","status":"draft","text":"Kamu belum mengandangkan chocobo."}
@@ -585,7 +586,7 @@
 {"key":"10942","src":"70c32bd2b1d11b4b","status":"draft","text":"Daftar 50 pemain yang terakhir satu party denganmu. Class/Job yang tampil adalah class/job pemain saat party dibentuk."}
 {"key":"10943","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"10945","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"10946","src":"3b59a9ad3edef2e7","status":"draft","text":"<colortype(506)><edgecolortype(507)>Nama pemain dari World lain yang masuk daftar hitam akan disimpan di PC kamu.<edgecolortype(0)><colortype(0)><br><br>Tambah <string(lstr1)> ke daftar hitam?"}
+{"key":"10946","src":"3b59a9ad3edef2e7","status":"draft","text":"<colortype(506)><edgecolortype(507)>Nama pemain dari World lain yang masuk daftar blacklist akan disimpan di PC kamu.<edgecolortype(0)><colortype(0)><br><br>Tambah <string(lstr1)> ke daftar blacklist?"}
 {"key":"10947","src":"2dbe953e36e95459","status":"draft","text":"Tidak ada pemain yang bisa ditampilkan."}
 {"key":"11435","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
 {"key":"11720","src":"153d6f2991e150e2","status":"draft","text":"Papan Tim PvP"}
@@ -749,16 +750,16 @@
 {"key":"12819","src":"439f17bb397f5730","status":"draft","text":"Ubah Nama Fellowship"}
 {"key":"12820","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
 {"key":"12821","src":"eb814be3ca3b78c0","status":"draft","text":"Utama"}
-{"key":"12824","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"12824","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
 {"key":"12825","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
 {"key":"12826","src":"475513d36619321b","status":"draft","text":"Bubarkan Fellowship"}
 {"key":"12827","src":"f2a9142052ab7a95","status":"draft","text":"Bubarkan"}
 {"key":"12828","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"12829","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"12830","src":"ffcf674321105322","status":"draft","text":"Daftar Hitam Fellowship"}
+{"key":"12830","src":"ffcf674321105322","status":"draft","text":"Daftar Blacklist Fellowship"}
 {"key":"12832","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"12835","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"12836","src":"84b9f66f8788c846","status":"draft","text":"Hapus dari Daftar Hitam"}
+{"key":"12836","src":"84b9f66f8788c846","status":"draft","text":"Hapus dari Daftar Blacklist"}
 {"key":"12837","src":"b1cfc03b62681a0d","status":"draft","text":"Kamu akan membubarkan <string(lstr1)>. Yakin ingin melanjutkan?"}
 {"key":"12838","src":"f2a9142052ab7a95","status":"draft","text":"Bubarkan"}
 {"key":"12839","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
@@ -817,7 +818,7 @@
 {"key":"12913","src":"4f33b796bdf494b6","status":"draft","text":"Keluarkan dari Fellowship"}
 {"key":"12914","src":"3a62ee73c146ec31","status":"draft","text":"Alihkan Hak Master"}
 {"key":"12915","src":"23c6b967e3cf1f3e","status":"draft","text":"Tunjuk Admin Fellowship"}
-{"key":"12916","src":"2a993d3fec9eda06","status":"draft","text":"Tambah ke Daftar Hitam Fellowship"}
+{"key":"12916","src":"2a993d3fec9eda06","status":"draft","text":"Tambah ke Daftar Blacklist Fellowship"}
 {"key":"12917","src":"742cf9035625c96c","status":"draft","text":"Berhenti Jadi Admin Fellowship"}
 {"key":"12918","src":"c2b3965738fcaa6d","status":"draft","text":"Keluar dari Fellowship"}
 {"key":"12919","src":"0d28bff54e0d269a","status":"draft","text":"Tampilkan Semua"}
@@ -882,6 +883,17 @@
 {"key":"12993","src":"6f12a288275d63d1","status":"draft","text":"Bantuan Fellowship"}
 {"key":"12995","src":"6f12a288275d63d1","status":"draft","text":"Bantuan Fellowship"}
 {"key":"12997","src":"43700c6beea1e5b5","status":"draft","text":"Bantuan Pencari Fellowship"}
+{"key":"13300","src":"6fc0be64ae3be5b9","status":"draft","text":"Hapus <string(lstr1)> dari daftar blacklist fellowship?"}
+{"key":"13301","src":"1f8145b03fab7225","status":"draft","text":"Keluarkan <string(lstr1)> dari fellowship?"}
+{"key":"13302","src":"82c1010a906802aa","status":"draft","text":"Jadikan <string(lstr1)> master fellowship?"}
+{"key":"13303","src":"4003828e086edca6","status":"draft","text":"Jadikan <string(lstr1)> admin fellowship?"}
+{"key":"13304","src":"f9426e5c2e9e935b","status":"draft","text":"Copot <string(lstr1)> dari admin fellowship?"}
+{"key":"13305","src":"23464e46da47bce4","status":"draft","text":"Berhenti jadi admin fellowship?"}
+{"key":"13306","src":"9f5bdfe3fa69397f","status":"draft","text":"Tambahkan <string(lstr1)> ke daftar blacklist fellowship?"}
+{"key":"13307","src":"95a0d3020b0dddfb","status":"draft","text":"Isi pilihan jawaban untuk polling ini."}
+{"key":"13308","src":"07037ac27a52ad2c","status":"draft","text":"Pilih jawaban."}
+{"key":"13309","src":"227c1abd6d9316fb","status":"draft","text":"Kamu tidak bisa lagi menjawab polling ini."}
+{"key":"13310","src":"7db4aaef83664d60","status":"draft","text":"Polling ini sudah dihapus."}
 {"key":"13311","src":"d7f47f471b60383d","status":"draft","text":"Master Fellowship"}
 {"key":"13312","src":"b25031e25d454b7d","status":"draft","text":"Perekrut"}
 {"key":"13313","src":"0d28bff54e0d269a","status":"draft","text":"Tampilkan Semua"}
@@ -925,18 +937,18 @@
 {"key":"14825","src":"c923f21427826d2d","status":"draft","text":"Komentar (Disimpan lokal)"}
 {"key":"14826","src":"1509f561f2416598","status":"draft","text":"Simpan"}
 {"key":"14827","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"14828","src":"80064cecdacdc820","status":"draft","text":"(Pesan ini dari karakter di daftar hitam.)"}
+{"key":"14828","src":"80064cecdacdc820","status":"draft","text":"(Pesan ini dari karakter di daftar blacklist.)"}
 {"key":"14829","src":"c2fc88ce366a7475","status":"draft","text":"Tampilkan Pesan untuk Sementara"}
 {"key":"14830","src":"2aa4a3e2d983a904","status":"draft","text":"Sembunyikan Pesan Lagi"}
 {"key":"14831","src":"295233e87d8743de","status":"draft","text":"Tidak Dikenal <if([lnum1>0],<digit(lnum1,2)>,)>"}
-{"key":"14832","src":"d5df0ecaf61dba3a","status":"draft","text":"(Pesan ini dari karakter di daftar bisu.)"}
-{"key":"14833","src":"a31961a95d4a2c3f","status":"draft","text":"Daftarkan ke Daftar Bisu"}
-{"key":"14834","src":"09f2cea9d21f10a1","status":"draft","text":"Hapus dari Daftar Bisu"}
-{"key":"14835","src":"1c05bc0b33cf9510","status":"draft","text":"<string(lstr1)> akan didaftarkan ke daftar bisu. Pesan dari karakter ini tidak akan ditampilkan lagi.<br><colortype(506)><edgecolortype(507)>※Daftar bisu hanya disimpan secara lokal.<br>※Untuk menyembunyikan model karakter ini selain pesannya, tambahkan ke daftar hitam.<edgecolortype(0)><colortype(0)>"}
-{"key":"14836","src":"f6f068808ca6528d","status":"draft","text":"Hapus <string(lstr1)> dari daftar bisu?"}
-{"key":"14837","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Bisu"}
-{"key":"14839","src":"0541b20cd4266fe5","status":"draft","text":"Pesan dari karakter di daftar bisu tidak akan ditampilkan."}
-{"key":"14840","src":"baaca6bf81062f78","status":"draft","text":"Pesan dari karakter di daftar hitam tidak akan ditampilkan. Model karakternya juga akan disembunyikan."}
+{"key":"14832","src":"d5df0ecaf61dba3a","status":"draft","text":"(Pesan ini dari karakter di daftar mute.)"}
+{"key":"14833","src":"a31961a95d4a2c3f","status":"draft","text":"Daftarkan ke Daftar Mute"}
+{"key":"14834","src":"09f2cea9d21f10a1","status":"draft","text":"Hapus dari Daftar Mute"}
+{"key":"14835","src":"1c05bc0b33cf9510","status":"draft","text":"<string(lstr1)> akan didaftarkan ke daftar mute. Pesan dari karakter ini tidak akan ditampilkan lagi.<br><colortype(506)><edgecolortype(507)>※Daftar mute hanya disimpan secara lokal.<br>※Untuk menyembunyikan model karakter ini selain pesannya, tambahkan ke daftar blacklist.<edgecolortype(0)><colortype(0)>"}
+{"key":"14836","src":"f6f068808ca6528d","status":"draft","text":"Hapus <string(lstr1)> dari daftar mute?"}
+{"key":"14837","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Mute"}
+{"key":"14839","src":"0541b20cd4266fe5","status":"draft","text":"Pesan dari karakter di daftar mute tidak akan ditampilkan."}
+{"key":"14840","src":"baaca6bf81062f78","status":"draft","text":"Pesan dari karakter di daftar blacklist tidak akan ditampilkan. Model karakternya juga akan disembunyikan."}
 {"key":"15094","src":"7fc3b69fdfd8f461","status":"draft","text":"Edit Komentar Pencarian"}
 {"key":"16062","src":"e0f4c5b4bb7d1522","status":"draft","text":"Editor Filter Kata"}
 {"key":"16064","src":"8f29c7a73b56da83","status":"draft","text":"Kata yang Difilter"}
@@ -960,7 +972,7 @@
 {"key":"16085","src":"1fbc0a2ed6a786d7","status":"draft","text":"(Pesan tidak bisa ditampilkan karena Filter Kata <num(lnum1)>.)"}
 {"key":"16086","src":"f4f493b843f6e9b6","status":"draft","text":"Daftarkan Kata yang Difilter"}
 {"key":"16087","src":"751a23ae20cdab02","status":"draft","text":"Edit Kata yang Difilter"}
-{"key":"16100","src":"7bfdee809babf9e6","status":"draft","text":"Atur resolusi aset UI.<br>Beberapa widget HUD, jendela, atau ikon aksi bisa berubah sesuai pengaturan yang dipilih.<br>※Game harus dimulai ulang sebelum perubahan diterapkan.<br><br>Standar<br>Render aset UI dengan pengaturan resolusi HD atau Full HD.<br><br>Tinggi<br>Render aset UI dengan pengaturan resolusi WQHD atau 4K."}
+{"key":"16100","src":"7bfdee809babf9e6","status":"draft","text":"Atur resolusi aset UI.<br>Beberapa widget HUD, jendela, atau ikon skill bisa berubah sesuai pengaturan yang dipilih.<br>※Game harus dimulai ulang sebelum perubahan diterapkan.<br><br>Standar<br>Render aset UI dengan pengaturan resolusi HD atau Full HD.<br><br>Tinggi<br>Render aset UI dengan pengaturan resolusi WQHD atau 4K."}
 {"key":"16101","src":"8a58cd8aad7e6485","status":"draft","text":"Ubah skala resolusi tiap render target secara dinamis untuk mengurangi beban GPU dan menjaga frame rate tetap stabil.<if([gnum78==2],<br>※Saat NVIDIA DLSS dipilih\\, upscaling grafis diproses secara otomatis.<br>※Target frame rate tetap bisa dipilih.,)><if([gnum78==3],<br>※Target frame rate tetap bisa dipilih.,)>"}
 {"key":"16102","src":"ad7cc3a1a884175c","status":"draft","text":"Atur kualitas penskalaan grafis.<br>Tingkatkan performa dengan memilih nilai antara 50% dan 100%.<if([gnum78==2],<br>※Saat NVIDIA DLSS dipilih\\, upscaling grafis diproses secara otomatis.,)>"}
 {"key":"16103","src":"7efa759a25766233","status":"draft","text":"Pilih upscaling grafis NVIDIA atau AMD.<br><br>NVIDIA DLSS (Deep Learning Super Sampling)<br>Menggunakan teknologi deep learning untuk menaikkan resolusi rendah ke pengaturan tampilan yang diinginkan.<br>※Kartu grafis GeForce RTX diperlukan untuk mengaktifkan pengaturan ini.<br><br>AMD FSR (FidelityFX Super Resolution)<br>Menggunakan teknologi upscaling canggih untuk menaikkan resolusi rendah ke pengaturan tampilan yang diinginkan."}
@@ -1017,7 +1029,7 @@
 {"key":"16204","src":"88ce5cbe81f1e94b","status":"draft","text":"Pengaturan Pemegang Hak"}
 {"key":"16205","src":"9812d7f3f2450c0a","status":"draft","text":"Pemegang Hak Utama"}
 {"key":"16206","src":"21e5558f4adb8c15","status":"draft","text":"Pemegang Hak Sekunder"}
-{"key":"16207","src":"6125dc26cb5f96de","status":"draft","text":"Hapus centang untuk menonaktifkan rujukan daftar hitam."}
+{"key":"16207","src":"6125dc26cb5f96de","status":"draft","text":"Hapus centang untuk menonaktifkan rujukan daftar blacklist."}
 {"key":"16208","src":"2023ead7dec44e28","status":"draft","text":"Hapus karakter terpilih dari pemegang hak sekunder."}
 {"key":"16209","src":"06df35468a952aff","status":"draft","text":"Tambah Pemegang Hak Sekunder"}
 {"key":"16210","src":"3e2e414a018ecb6b","status":"draft","text":"Karakter yang Dilarang Masuk"}

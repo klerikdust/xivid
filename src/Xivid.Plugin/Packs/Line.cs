@@ -38,6 +38,9 @@ public enum TextKind
 
     /// <summary>What the game reports in the chat log and on the screen, errors included.</summary>
     Notification,
+
+    /// <summary>What the Duty Finder tells about a dungeon, trial or raid.</summary>
+    DutyDescription,
 }
 
 public enum LineStatus

@@ -168,7 +168,7 @@
 {"key":"1919","src":"46cc8f367eea8e88","status":"draft","text":"Naik Level"}
 {"key":"1923","src":"275fa2ff290dce43","status":"draft","text":"Damage Diberikan"}
 {"key":"1924","src":"e9b940457792534c","status":"draft","text":"Serangan Meleset"}
-{"key":"1925","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"1925","src":"ff8059dc6752afdd","status":"draft","text":"Skill"}
 {"key":"1926","src":"fb8e7a1a3cb7b25d","status":"draft","text":"Item"}
 {"key":"1927","src":"44bc3799892c50fa","status":"draft","text":"Pemulihan"}
 {"key":"1928","src":"efbf647b54732709","status":"draft","text":"Efek Buff"}
@@ -664,8 +664,8 @@
 {"key":"5983","src":"0577f84285ecd0b9","status":"draft","text":"Pengaturan Kamera"}
 {"key":"5984","src":"bc89e4cdc9ee20e6","status":"draft","text":"Pengaturan Layar"}
 {"key":"5985","src":"352f7b3720a59cce","status":"draft","text":"Pengaturan Pencahayaan"}
-{"key":"5986","src":"3676800cd56a15b0","status":"draft","text":"Pilih Aksi"}
-{"key":"5987","src":"cd21fa0ea019b334","status":"draft","text":"※Keluar dari pose bersama untuk menerapkan perubahan aksi pertarungan."}
+{"key":"5986","src":"3676800cd56a15b0","status":"draft","text":"Pilih Skill"}
+{"key":"5987","src":"cd21fa0ea019b334","status":"draft","text":"※Keluar dari pose bersama untuk menerapkan perubahan skill pertarungan."}
 {"key":"5988","src":"f23a55ad8f1dfbcc","status":"draft","text":"※Status tidak bisa ditambah<br>　saat gerakan target nonaktif."}
 {"key":"5989","src":"56a670cdb82ac2f9","status":"draft","text":"Pengaturan Gerakan"}
 {"key":"5990","src":"49ba63e89af69e4d","status":"draft","text":"Gerakan"}
@@ -688,11 +688,15 @@
 {"key":"6079","src":"07607d609f9a3592","status":"draft","text":"Pencahayaan"}
 {"key":"6080","src":"4eb4e46faf301f27","status":"draft","text":"Posisi Karakter"}
 {"key":"6081","src":"48022fd1373dfa6a","status":"draft","text":"Posisi Kamera"}
+{"key":"6082","src":"1be2018be573dacf","status":"draft","text":"Pengaturan yang disimpan:<br>・Posisi, zoom, sudut pandang, dan sudut kemiringan"}
+{"key":"6083","src":"624da0efa2fe1071","status":"draft","text":"Pengaturan yang disimpan:<br>・Pencahayaan 1-3 (posisi, tipe, dan warna)<br>・Pencahayaan karakter<br>・Pengaturan kecerahan manual"}
 {"key":"6140","src":"3c970309beaa1d7c","status":"draft","text":"Muat Pengaturan"}
 {"key":"6141","src":"0577f84285ecd0b9","status":"draft","text":"Pengaturan Kamera"}
 {"key":"6143","src":"8a6bdb6b18da586f","status":"draft","text":"Muat"}
 {"key":"6144","src":"352f7b3720a59cce","status":"draft","text":"Pengaturan Pencahayaan"}
 {"key":"6146","src":"8a6bdb6b18da586f","status":"draft","text":"Muat"}
+{"key":"6147","src":"426afa970e273777","status":"draft","text":"Pengaturan yang dimuat:<br>・Posisi, zoom, sudut pandang, dan sudut kemiringan"}
+{"key":"6148","src":"9e5a6bcc2f758ed8","status":"draft","text":"Pengaturan yang dimuat:<br>・Pencahayaan 1-3 (posisi, tipe, dan warna)<br>・Pencahayaan karakter<br>・Pengaturan kecerahan manual"}
 {"key":"7500","src":"86a4bfc9ca467dc7","status":"draft","text":"Konfigurasi Karakter"}
 {"key":"7502","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
 {"key":"7503","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
@@ -749,10 +753,10 @@
 {"key":"7566","src":"d034c85c69022e00","status":"draft","text":"Pengaturan Mode Chat"}
 {"key":"7567","src":"5e40712b86c8ab13","status":"draft","text":"Aktifkan chat langsung."}
 {"key":"7568","src":"a877a22f59a1bece","status":"draft","text":"Penyesuaian Otomatis Kamera Orang Pertama"}
-{"key":"7569","src":"f0cd122b4a478279","status":"draft","text":"Aktifkan efek kamera saat menjalankan aksi."}
+{"key":"7569","src":"f0cd122b4a478279","status":"draft","text":"Aktifkan efek kamera saat menjalankan skill."}
 {"key":"7570","src":"732e063901a19e33","status":"draft","text":"Pengaturan Target"}
 {"key":"7571","src":"b664c5df32accd5a","status":"draft","text":"Kunci target otomatis saat memulai auto-attack."}
-{"key":"7572","src":"c6041811a67dc8f0","status":"draft","text":"Hadap target otomatis saat menggunakan aksi."}
+{"key":"7572","src":"c6041811a67dc8f0","status":"draft","text":"Hadap target otomatis saat menggunakan skill."}
 {"key":"7573","src":"2492c639c12150d6","status":"draft","text":"Pengaturan Tampilan Target"}
 {"key":"7574","src":"dd2004ac53cd5b97","status":"draft","text":"Tampilkan cincin target."}
 {"key":"7575","src":"7df5244189762f7d","status":"draft","text":"Tampilkan garis target."}
@@ -840,7 +844,7 @@
 {"key":"7661","src":"69eb9343d286abbb","status":"draft","text":"Tampilkan informasi focus target."}
 {"key":"7662","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
 {"key":"7663","src":"a4d3b53c45e1d915","status":"draft","text":"Tampilkan bantuan item."}
-{"key":"7665","src":"1a7cb67727874fdf","status":"draft","text":"Tampilkan bantuan aksi."}
+{"key":"7665","src":"1a7cb67727874fdf","status":"draft","text":"Tampilkan bantuan skill."}
 {"key":"7666","src":"e879306bb5b6027d","status":"draft","text":"Tampilkan bantuan pop-up."}
 {"key":"7667","src":"384486d5c43bcedc","status":"draft","text":"Tampilkan jendela Bantuan Aktif."}
 {"key":"7668","src":"21304abd0f630452","status":"draft","text":"Tampilkan info server."}
@@ -932,7 +936,7 @@
 {"key":"7770","src":"90e8700933961dc7","status":"draft","text":"Hotbar Bersama"}
 {"key":"7786","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
 {"key":"7787","src":"76e7a5c3508186ac","status":"draft","text":"Tampilkan waktu cooldown."}
-{"key":"7788","src":"6dc84915f3285ae6","status":"draft","text":"Gunakan hotbar pet untuk aksi mount dan aksesori fashion."}
+{"key":"7788","src":"6dc84915f3285ae6","status":"draft","text":"Gunakan hotbar pet untuk skill mount dan aksesori fashion."}
 {"key":"7789","src":"37c684c5ec77f62f","status":"draft","text":"Gunakan hotbar pet."}
 {"key":"7790","src":"de322f87b5f5957b","status":"draft","text":"Pengaturan Umum"}
 {"key":"7791","src":"bf5654b41968240a","status":"draft","text":"Tampilkan bantuan hotbar."}
@@ -1208,7 +1212,7 @@
 {"key":"8228","src":"f793de205ead5ac3","status":"draft","text":"Rendah"}
 {"key":"8230","src":"1d8b360466a7b8fa","status":"draft","text":"Pengaturan Layar Judul"}
 {"key":"8231","src":"e8635dca3bcd8d72","status":"draft","text":"Layar Judul Saat Game Dibuka"}
-{"key":"8232","src":"078396239ab910f4","status":"draft","text":"Progres Main Scenario"}
+{"key":"8232","src":"078396239ab910f4","status":"draft","text":"Progres Skenario Utama"}
 {"key":"8235","src":"21fe469443dd8c9e","status":"draft","text":"Gilir Komponen HUD (Maju)"}
 {"key":"8236","src":"8361a12736e8c48e","status":"draft","text":"Gilir Komponen HUD (Mundur)"}
 {"key":"8237","src":"3996db4138ac225e","status":"draft","text":"Tidak Ditetapkan"}
@@ -1221,7 +1225,7 @@
 {"key":"8255","src":"cddf40697854def2","status":"draft","text":"Aktifkan cross hotbar."}
 {"key":"8256","src":"5d3f9ff25c6e7106","status":"draft","text":"Tampilkan pesan error cooldown."}
 {"key":"8257","src":"0d58220d2f0836e9","status":"draft","text":"Acak animasi berdiri idle."}
-{"key":"8258","src":"f791bb9efd4c049b","status":"draft","text":"Tampilkan pesan error saat aksi gagal."}
+{"key":"8258","src":"f791bb9efd4c049b","status":"draft","text":"Tampilkan pesan error saat skill gagal."}
 {"key":"8259","src":"f95bcd30f11b6c52","status":"draft","text":"Tampilkan pesan error ketinggian."}
 {"key":"8260","src":"8d7bbcea31d7fefb","status":"draft","text":"Terkunci ke Kursor"}
 {"key":"8261","src":"bb9bdd3b906b92b3","status":"draft","text":"Tak Terkunci (<icon2(13)>+<icon2(20)> untuk Geser)"}
@@ -1230,8 +1234,8 @@
 {"key":"8265","src":"f288738f604233a7","status":"draft","text":"Absolut"}
 {"key":"8266","src":"8e99cd986fa2ec26","status":"draft","text":"Relatif"}
 {"key":"8267","src":"668cd84626abc121","status":"draft","text":"Batasi gerakan cincin ke jarak target."}
-{"key":"8268","src":"093a975190511f7e","status":"draft","text":"Tekan aksi dua kali untuk menjalankan."}
-{"key":"8269","src":"b5388d9b00d4f363","status":"draft","text":"Jalankan aksi tanpa mode GT."}
+{"key":"8268","src":"093a975190511f7e","status":"draft","text":"Tekan skill dua kali untuk menjalankan."}
+{"key":"8269","src":"b5388d9b00d4f363","status":"draft","text":"Jalankan skill tanpa mode GT."}
 {"key":"8271","src":"8976c5581a6c97e8","status":"draft","text":"Standar: Mainkan game dalam HD."}
 {"key":"8272","src":"e7da582feb3da027","status":"draft","text":"Ukuran UI Bawaan"}
 {"key":"8273","src":"0bbc8130e0ea66fc","status":"draft","text":"Terapkan Semua"}
@@ -1370,9 +1374,9 @@
 {"key":"10274","src":"031ca793dcd1bbe2","status":"draft","text":"Aktifkan pintasan yang bisa digeser."}
 {"key":"10275","src":"5d7afe117980e941","status":"draft","text":"Pengaturan Nama Tampilan Companion"}
 {"key":"10276","src":"439ff992a948a0de","status":"draft","text":"Pengaturan Bar HP Companion"}
-{"key":"10277","src":"c2e3ac9171f19089","status":"draft","text":"Tampilkan Panduan Main Scenario."}
+{"key":"10277","src":"c2e3ac9171f19089","status":"draft","text":"Tampilkan Panduan Skenario Utama."}
 {"key":"10278","src":"509f72b83769938b","status":"draft","text":"Sembunyikan saat semua quest selesai."}
-{"key":"10279","src":"ba67b0d1e0fee79e","status":"draft","text":"Aktifkan input aksi duty."}
+{"key":"10279","src":"ba67b0d1e0fee79e","status":"draft","text":"Aktifkan input skill duty."}
 {"key":"10280","src":"fe4c81675d6ff13c","status":"draft","text":"Jumlah Maksimum Ikon Status"}
 {"key":"10287","src":"970ecb34e5134b2b","status":"draft","text":"Informasi Target"}
 {"key":"10288","src":"d9b79704aa5bab11","status":"draft","text":"Tipe Target: Targetkan Musuh Terdekat"}
@@ -1482,7 +1486,7 @@
 {"key":"13096","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
 {"key":"13097","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"13138","src":"41a4c99b9994a1c0","status":"draft","text":"Pose Bersama"}
-{"key":"13139","src":"f2ba476a2d27127b","status":"draft","text":"Sendiri atau bersama teman, mode ini bisa dipakai untuk berpose sambil terus mengulang emote atau aksi terakhirmu. Atur kamera, pencahayaan, dan filter warna untuk foto yang sempurna!"}
+{"key":"13139","src":"f2ba476a2d27127b","status":"draft","text":"Sendiri atau bersama teman, mode ini bisa dipakai untuk berpose sambil terus mengulang emote atau skill terakhirmu. Atur kamera, pencahayaan, dan filter warna untuk foto yang sempurna!"}
 {"key":"13140","src":"5408f6de5fe2b437","status":"draft","text":"Pengaturan Tampilan Karakter"}
 {"key":"13141","src":"36d638746e570845","status":"draft","text":"Karakter yang Dikendalikan"}
 {"key":"13142","src":"f72e64f8aeeec07f","status":"draft","text":"Karakter Tak Dikendalikan"}
@@ -1611,7 +1615,7 @@
 {"key":"15488","src":"10f517fb7f483622","status":"draft","text":"Transfer Pengaturan Hotbar"}
 {"key":"15490","src":"4228ebba720e5105","status":"draft","text":"Dengan mengganti job ke <sheet(ClassJob,lnum1,0)>, kamu bisa membawa pengaturan hotbar dan cross hotbar dari <sheet(ClassJob,<sheet(ClassJob,lnum1,29)>,0)>."}
 {"key":"15492","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"15493","src":"6884d959d003d3bf","status":"draft","text":"Karena aksi dari <sheet(ClassJob,<sheet(ClassJob,lnum1,29)>,0)> juga bisa digunakan saat bermain sebagai <sheet(ClassJob,lnum1,0)>, transfer pengaturan ini membuatmu bisa langsung bermain dengan cara yang serupa.<br><br>Opsi ini disarankan bagi yang belum atau baru sedikit berpengalaman dengan <sheet(ClassJob,lnum1,0)>.<br><br>Jika kamu perlu waktu untuk berpikir, jendela ini akan terbuka lagi saat kamu mengganti job ke <sheet(ClassJob,lnum1,0)> berikutnya.<br>※Jendela ini tidak akan tampil lagi setelah kamu melanjutkan quest job."}
+{"key":"15493","src":"6884d959d003d3bf","status":"draft","text":"Karena skill dari <sheet(ClassJob,<sheet(ClassJob,lnum1,29)>,0)> juga bisa digunakan saat bermain sebagai <sheet(ClassJob,lnum1,0)>, transfer pengaturan ini membuatmu bisa langsung bermain dengan cara yang serupa.<br><br>Opsi ini disarankan bagi yang belum atau baru sedikit berpengalaman dengan <sheet(ClassJob,lnum1,0)>.<br><br>Jika kamu perlu waktu untuk berpikir, jendela ini akan terbuka lagi saat kamu mengganti job ke <sheet(ClassJob,lnum1,0)> berikutnya.<br>※Jendela ini tidak akan tampil lagi setelah kamu melanjutkan quest job."}
 {"key":"15494","src":"400ed65d3150aae9","status":"draft","text":"Lanjutkan tanpa mentransfer pengaturan hotbar?"}
 {"key":"15495","src":"26b83994dca8b4b4","status":"draft","text":"Tunggu"}
 {"key":"15496","src":"0e570ca6fabe24f9","status":"draft","text":"Asal"}
@@ -1642,7 +1646,7 @@
 {"key":"16282","src":"8e80b2b4b22af3a7","status":"draft","text":"Lonceng"}
 {"key":"16283","src":"a4d782b91ff34512","status":"draft","text":"Bisa digunakan sebagai perintah teks atau disimpan sebagai makro."}
 {"key":"16284","src":"747d3e68250bd0f3","status":"draft","text":"Bisukan suara selama di duty."}
-{"key":"16700","src":"ad99e81adbfb97dc","status":"draft","text":"Tutup panel setelah menjalankan aksi."}
+{"key":"16700","src":"ad99e81adbfb97dc","status":"draft","text":"Tutup panel setelah menjalankan skill."}
 {"key":"16702","src":"4fa8269f9de3c15b","status":"draft","text":"Buka panel yang terakhir digunakan."}
 {"key":"16704","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
 {"key":"16705","src":"6ecc3df6bffdd06c","status":"draft","text":"Pindahkan"}

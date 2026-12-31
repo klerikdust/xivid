@@ -69,11 +69,11 @@ These are read in the middle of a fight, so they are short, exact and the same f
 | barrier | pelindung |
 | recast, recast time | cooldown |
 | cast time and recast time | waktu cast dan cooldown |
-| action | aksi |
+| action | skill. Only an act that is not a skill has another word: "tindakan", or "tombol aksi" for the four buttons of a gamepad |
 | Additional Effect, Duration | Efek Tambahan, Durasi |
 | Cure Potency, X Potency | Potensi Pemulihan, Potensi X |
 | X Effect, X Duration, X Cost | Efek X, Durasi X, Biaya X |
-| Combo Action, Combo Potency, Combo Bonus | Aksi Combo, Potensi Combo, Bonus Combo |
+| Combo Action, Combo Potency, Combo Bonus | Skill Combo, Potensi Combo, Bonus Combo |
 | Maximum Charges, Blood Gauge Cost | Charge Maksimum, Biaya Blood Gauge |
 | under the effect of X | selama X aktif |
 | fire, ice, wind, earth, lightning, water damage | damage elemen api, es, angin, tanah, petir, air |
@@ -121,8 +121,8 @@ These say what is happening to the player now, so most have no subject: "Damage 
 | significantly, greatly, dramatically | drastis |
 | sustaining, taking, suffering damage over time | menerima damage berkala |
 | regenerating HP over time | HP pulih secara bertahap |
-| HP recovery via healing actions | pemulihan HP dari aksi penyembuhan |
-| unable to execute actions, unable to move | tidak bisa menggunakan aksi, tidak bisa bergerak |
+| HP recovery via healing actions | pemulihan HP dari skill penyembuhan |
+| unable to execute actions, unable to move | tidak bisa menggunakan skill, tidak bisa bergerak |
 | able to execute X | bisa menggunakan X |
 | next X will require no time to cast | X berikutnya dirapal seketika |
 | when this effect expires | saat efek ini habis |
@@ -158,7 +158,7 @@ A tab has room for 172 pixels in the game's large font, about 16 letters. The na
 
 | English | Indonesian |
 |---|---|
-| Actions & Traits | Aksi & Pasif |
+| Actions & Traits | Skill & Pasif |
 | Role, Class, Job, Pet, Companion, Squadron, Specialist, Spearfishing | unchanged |
 | Weaponskills, Spells, Abilities, Duties | Weaponskill, Spell, Ability, Duty |
 | General, Extras, Other | Umum, Ekstra, Lainnya |
@@ -169,7 +169,8 @@ A tab has room for 172 pixels in the game's large font, about 16 letters. The na
 | ... Log | Log ...: Log Perburuan, Log Crafting, Log Tantangan |
 | ... Finder | Pencari ...: Pencari Duty, Pencari Party, Pencari Raid |
 | ... Guide | Panduan ...: Panduan Mount, Panduan Ikan |
-| Friend List, Blacklist, Mute List | Daftar Teman, Daftar Hitam, Daftar Bisu |
+| Friend List, Blacklist, Mute List | Daftar Teman, Daftar Blacklist, Daftar Mute |
+| muted (a character), muted (sound) | di-mute, dibisukan |
 | ... Configuration | Konfigurasi ...: Konfigurasi Sistem, Konfigurasi Karakter |
 | fashion accessory, facewear | aksesori fashion, aksesori wajah |
 | Free Company, Linkshell, Fellowship, Gold Saucer, Hall of the Novice, New Game+, Trust | unchanged |
@@ -199,10 +200,64 @@ A tab has room for 172 pixels in the game's large font, about 16 letters. The na
 | crest, furnishing, fixture, storeroom | lambang, perabot, komponen, gudang |
 | company chest, saddlebag, treasure coffer | peti company, tas pelana, peti harta |
 | waymark, strategy board, share code | penanda lokasi, papan strategi, kode berbagi |
-| portrait, adventurer plate, frame, accent | potret, kartu petualang, bingkai, aksen |
+| portrait, frame, accent | potret, bingkai, aksen |
 | unconscious, incapacitated | KO |
+| Adventurer Plate, and "plate" in its editor (Base Plate = Dasar Plate) | unchanged |
 | gear set, glamour, glamour plate, hotbar, party, duty, retainer, venture, orchestrion, market board, estate hall | unchanged |
 | h, m after a number | unchanged, as in the timers the game draws itself |
+
+### Right-click menus
+
+A command is a verb without "me-", as on a button.
+
+| English | Indonesian |
+|---|---|
+| Send Tell, Examine, Follow, Mark | Kirim Tell, Periksa, Ikuti, Tandai |
+| Trade (with a player), Trade (an item) | Ajak Trade, Masukkan ke Trade |
+| Invite to X, Kick from X, Quit X, Disband X | Undang ke X, Keluarkan dari X, Keluar dari X, Bubarkan X |
+| Promote to Leader, Demote from Leader | Jadikan Leader, Copot dari Leader |
+| Equip, Unequip, Use, Discard, Split, Sort | Pakai, Lepas, Gunakan, Buang, Bagi, Urutkan |
+| Try On, Dye, Link, Repair | Coba Pakai, Warnai, Tautkan, Perbaiki |
+| Meld, Extract Materia, Retrieve Materia | Pasang Materia, Ekstrak Materia, Lepas Materia |
+| Entrust to Retainer, Retrieve from Retainer | Titipkan ke Retainer, Ambil dari Retainer |
+| Mount, Dismount, Ride Pillion | Naik, Turun dari Mount, Naik Boncengan |
+| Summon, Dismiss (minion) | Panggil, Pulangkan |
+| outfit (glamour) | setelan |
+| Emote, Focus Target, Target, Status, Edit | unchanged |
+| Away, Withdraw, Desynthesis, Aetherial Reduction, Decipher | unchanged: names of orders and actions |
+
+## Duty descriptions
+
+- A storyteller speaks to the player as *kamu*. The text may be a little literary, but never stiff. It stays within about 115% of the English.
+- Names have no "the" before them: "Vault", "di Omphalos". "the Twelve" is the exception.
+- A rank before a name is Indonesian (Uskup Agung Thordan VII, Laksamana Merlwyb, Kapten Carvallain), unless the game uses it as the name of an enemy or a person players know by it (King Thordan, Queen Eternal, Lord Hien).
+- Sentences that return in several duties are the same each time.
+
+| English | Indonesian |
+|---|---|
+| wandering minstrel | penyair pengelana |
+| your mind's eye | mata batinmu |
+| realm, star (the planet) | negeri ini, bintang ini |
+| aetherial sea | lautan aether |
+| great wyrm, dragonkind | wyrm agung, kaum naga |
+| Light, Darkness (as powers) | Cahaya, Kegelapan |
+| the Empire, imperial | Kekaisaran, kekaisaran; Garlean Empire is unchanged |
+| the Far East | Timur Jauh |
+| sky pirate, airship | bajak langit, kapal udara |
+| simulacrum | tiruan |
+| fiend, foe, comrades | makhluk jahat, musuh, rekan-rekan |
+| cave | gua |
+| Duty Roulette | Tugas Harian: "Tugas Harian: Leveling" |
+| Daily Challenge | PvP: "PvP: Frontline" |
+| Main Scenario | Skenario Utama, in a sentence "skenario utama" |
+| Alliance Raid, Chaotic Alliance Raid | Raid Aliansi, Raid Aliansi Chaotic, in a sentence "raid aliansi" |
+| quest battle, dungeon, trial, raid | unchanged; Raid Normal, Raid Savage, Raid Ultimate, Trial High-end |
+| level sync, item level sync | sinkron level, sinkron item level |
+| Explorer Mode, Silence Echo, World Visit | Mode Penjelajah, Echo Senyap, Kunjungan World |
+| Unrestricted Party, Minimum IL, Greed Only, Lootmaster | unchanged |
+| Limited Leveling Roulette | Tugas Harian Leveling Terbatas |
+| adventurer in need | Role Dibutuhkan |
+| casual, ranked, custom match | pertandingan santai, ranked, kustom |
 
 ## Names and terms
 

@@ -14,25 +14,25 @@
 {"key":"50","src":"b49a5cdec9116fd4","status":"draft","text":"Pesan ke <string(lstr1)> tidak bisa dikirim."}
 {"key":"51","src":"502ce5e0cc41e996","status":"draft","text":"Pemain tidak ditemukan."}
 {"key":"54","src":"1e18c19d62028c8c","status":"draft","text":"Trade tidak bisa diselesaikan."}
-{"key":"55","src":"b2f569436dd44a2b","status":"draft","text":"Tidak bisa mengirim tell. Pemain itu ada di daftar hitammu."}
-{"key":"56","src":"64d7dea44ed219bd","status":"draft","text":"Tidak bisa memulai trade. Pemain itu ada di daftar hitammu."}
-{"key":"57","src":"098a74b1ea57337d","status":"draft","text":"Tidak bisa mengundang ke party. Pemain itu ada di daftar hitammu."}
-{"key":"58","src":"c3376572234f66c9","status":"draft","text":"Tidak bisa mengundang ke linkshell. Pemain itu ada di daftar hitammu."}
+{"key":"55","src":"b2f569436dd44a2b","status":"draft","text":"Tidak bisa mengirim tell. Pemain itu ada di daftar blacklist-mu."}
+{"key":"56","src":"64d7dea44ed219bd","status":"draft","text":"Tidak bisa memulai trade. Pemain itu ada di daftar blacklist-mu."}
+{"key":"57","src":"098a74b1ea57337d","status":"draft","text":"Tidak bisa mengundang ke party. Pemain itu ada di daftar blacklist-mu."}
+{"key":"58","src":"c3376572234f66c9","status":"draft","text":"Tidak bisa mengundang ke linkshell. Pemain itu ada di daftar blacklist-mu."}
 {"key":"59","src":"f80275a7c4d54296","status":"draft","text":"Tersisa <num(lnum1)> slot di inventarismu."}
-{"key":"86","src":"a874c95b24ad0afc","status":"draft","text":"Tidak bisa menerima permintaan pemasangan materia. Pemain itu ada di daftar hitammu."}
+{"key":"86","src":"a874c95b24ad0afc","status":"draft","text":"Tidak bisa menerima permintaan pemasangan materia. Pemain itu ada di daftar blacklist-mu."}
 {"key":"87","src":"391bdd524f2a1521","status":"draft","text":"Tidak bisa menerima permintaan pemasangan materia. Kamu bukan Disciple of the Land."}
 {"key":"89","src":"04aba0ee6c0a5d62","status":"draft","text":"Daftar karakter tidak bisa diperbarui. Coba data center lain, atau coba lagi nanti."}
 {"key":"93","src":"802cf790042995df","status":"draft","text":"Mengambil surat. Tunggu sebentar."}
 {"key":"96","src":"064b3ceb79e269de","status":"draft","text":"Gaya rambut atau lukisan wajah khusus aesthetician tidak bisa digunakan. Kembali ke bawaan."}
-{"key":"99","src":"088ae3d811193375","status":"draft","text":"Tidak bisa bergabung dengan party. Perekrutnya ada di daftar hitammu."}
+{"key":"99","src":"088ae3d811193375","status":"draft","text":"Tidak bisa bergabung dengan party. Perekrutnya ada di daftar blacklist-mu."}
 {"key":"181","src":"71a8ab1c7711821e","status":"draft","text":"Hanya Lalafell yang boleh memasuki area ini."}
 {"key":"281","src":"eecde46c74fa0f7d","status":"draft","text":"Kamu mundur ke tempat yang lebih cocok untuk orang seukuranmu."}
-{"key":"300","src":"a1575272c0ebcbb8","status":"draft","text":"Perintah daftar hitam tidak bisa diproses."}
-{"key":"301","src":"751d8b5e8156cdba","status":"draft","text":"Tidak bisa menambahkan ke daftar hitam."}
-{"key":"302","src":"5a4e9611e7035d2f","status":"draft","text":"Tidak bisa menghapus dari daftar hitam."}
-{"key":"303","src":"b51b13ecaa5f845a","status":"draft","text":"Daftar hitammu penuh."}
-{"key":"304","src":"89301dde7d754863","status":"draft","text":"Pemain itu sudah ada di daftar hitam."}
-{"key":"305","src":"4f364ff1be8b9a9b","status":"draft","text":"Teman tidak bisa dimasukkan ke daftar hitam. Hapus dari daftar teman, lalu coba lagi."}
+{"key":"300","src":"a1575272c0ebcbb8","status":"draft","text":"Perintah daftar blacklist tidak bisa diproses."}
+{"key":"301","src":"751d8b5e8156cdba","status":"draft","text":"Tidak bisa menambahkan ke daftar blacklist."}
+{"key":"302","src":"5a4e9611e7035d2f","status":"draft","text":"Tidak bisa menghapus dari daftar blacklist."}
+{"key":"303","src":"b51b13ecaa5f845a","status":"draft","text":"Daftar blacklist-mu penuh."}
+{"key":"304","src":"89301dde7d754863","status":"draft","text":"Pemain itu sudah ada di daftar blacklist."}
+{"key":"305","src":"4f364ff1be8b9a9b","status":"draft","text":"Teman tidak bisa dimasukkan ke daftar blacklist. Hapus dari daftar teman, lalu coba lagi."}
 {"key":"306","src":"98ef4a203661d539","status":"draft","text":"Permintaan pertemanan tidak bisa dikirim lebih dari tujuh kali per hari."}
 {"key":"307","src":"621671c76dc316e7","status":"draft","text":"Tidak bisa mengundang teman untuk kembali. Hanya lima undangan yang bisa dikirim sekaligus."}
 {"key":"309","src":"5ff9c32239464290","status":"draft","text":"Fitur ini hanya tersedia selama periode yang ditentukan."}
@@ -41,7 +41,7 @@
 {"key":"312","src":"27ce2dc4b78ee15a","status":"draft","text":"Pemain itu sudah menjadi teman atau sudah dikirimi permintaan."}
 {"key":"313","src":"79360054767bd54b","status":"draft","text":"Daftar temanmu penuh."}
 {"key":"314","src":"ba5c0061eb92a36e","status":"draft","text":"Tidak bisa mengirim permintaan pertemanan. Daftar teman pemain itu penuh."}
-{"key":"315","src":"974637628c6c988e","status":"draft","text":"Pemain di daftar hitam tidak bisa dijadikan teman. Hapus dari daftar hitam, lalu coba lagi."}
+{"key":"315","src":"974637628c6c988e","status":"draft","text":"Pemain di daftar blacklist tidak bisa dijadikan teman. Hapus dari daftar blacklist, lalu coba lagi."}
 {"key":"316","src":"4392d7c0b9cabf68","status":"draft","text":"Tidak bisa mengirim permintaan pertemanan. Status online pemain itu Busy."}
 {"key":"319","src":"310aef6b0081effd","status":"draft","text":"Argumen tidak valid. Tentukan placeholder yang valid."}
 {"key":"320","src":"94c77704b4575b48","status":"draft","text":"Perintah party tidak bisa diproses."}
@@ -119,7 +119,7 @@
 {"key":"407","src":"ab7d4929b19376c3","status":"draft","text":"Nama hanya boleh berisi satu spasi."}
 {"key":"414","src":"b95db1d6a7c512ef","status":"draft","text":"Tidak bisa mengirim laporan. Coba lagi."}
 {"key":"415","src":"efdce3e10506ad38","status":"draft","text":"<sound(0,45)>Kamu sedang bertarung! Perhatikan HP-mu!"}
-{"key":"416","src":"706d7f84a742dcad","status":"draft","text":"Aksi terhenti. Tidak bisa bertindak."}
+{"key":"416","src":"706d7f84a742dcad","status":"draft","text":"Skill terhenti. Tidak bisa bertindak."}
 {"key":"419","src":"7d3efd8d6d40e570","status":"draft","text":"Duty itu tidak bisa diakses di free trial."}
 {"key":"420","src":"14e3172f9c995f5c","status":"draft","text":"Tidak bisa menjual item. Retainer-mu tidak bisa membawa gil lagi."}
 {"key":"421","src":"a604561f3c8c306a","status":"draft","text":"Data ekspansi yang sesuai harus dipasang untuk mengakses konten ini."}
@@ -127,12 +127,12 @@
 {"key":"428","src":"38edd78421a95ce0","status":"draft","text":"Tidak bisa menghapus karakter. Kamu harus log out dari Home World-mu dulu."}
 {"key":"429","src":"8311f72960509949","status":"draft","text":"Hasil tidak bisa diambil."}
 {"key":"430","src":"ff43f011d2611023","status":"draft","text":"Tunggu sebentar, lalu coba login lagi nanti."}
-{"key":"433","src":"d9b8294ad62df435","status":"draft","text":"Aksi tidak bisa digunakan dengan class saat ini."}
-{"key":"434","src":"9bb39858d628949d","status":"draft","text":"Aksi tidak bisa digunakan pada fase ini."}
+{"key":"433","src":"d9b8294ad62df435","status":"draft","text":"Skill tidak bisa digunakan dengan class saat ini."}
+{"key":"434","src":"9bb39858d628949d","status":"draft","text":"Skill tidak bisa digunakan pada fase ini."}
 {"key":"438","src":"f6951f194c97b893","status":"draft","text":"Daftar favoritmu penuh. Hapus minimal satu item sebelum menambah lagi."}
 {"key":"441","src":"e27239f6ab4e20b1","status":"draft","text":"Tidak bisa menerima Teleport. Ada syarat yang belum kamu penuhi."}
 {"key":"444","src":"4da609e439b4d64b","status":"draft","text":"Role tidak bisa diganti selama cooldown masih berjalan."}
-{"key":"445","src":"e2a7cacb6fd016a8","status":"draft","text":"Aksi role tidak bisa dihapus selama cooldown masih berjalan."}
+{"key":"445","src":"e2a7cacb6fd016a8","status":"draft","text":"Skill role tidak bisa dihapus selama cooldown masih berjalan."}
 {"key":"456","src":"050d5851486a7c23","status":"draft","text":"Hotbar pet tidak bisa diedit."}
 {"key":"457","src":"8ad331a9aa0e9e14","status":"draft","text":"Perintah tidak bisa dijalankan karena kesalahan tak terduga."}
 {"key":"458","src":"ef96c3b12d009b47","status":"draft","text":"Perintah itu tidak ada."}
@@ -184,7 +184,7 @@
 {"key":"570","src":"1752047cdddd7651","status":"draft","text":"GP tidak cukup."}
 {"key":"571","src":"1e159ba20e593b18","status":"draft","text":"CP tidak cukup."}
 {"key":"572","src":"ef7f3b794b0a55ef","status":"draft","text":"Belum bisa digunakan."}
-{"key":"573","src":"c2f99d479f12959b","status":"draft","text":"Aksi belum dipelajari."}
+{"key":"573","src":"c2f99d479f12959b","status":"draft","text":"Skill belum dipelajari."}
 {"key":"574","src":"358c5dd6f642c75b","status":"draft","text":"Tidak bisa digunakan dengan class saat ini."}
 {"key":"575","src":"9c77f926ab92b580","status":"draft","text":"Tidak bisa digunakan saat bertarung."}
 {"key":"576","src":"21d692f99db9ca4f","status":"draft","text":"Tidak bisa cast sambil bergerak."}
@@ -202,7 +202,7 @@
 {"key":"597","src":"96db31c81c6b8ea2","status":"draft","text":"Target di luar jangkauan."}
 {"key":"598","src":"96db31c81c6b8ea2","status":"draft","text":"Target di luar jangkauan."}
 {"key":"599","src":"f4e31d30418bb3a8","status":"draft","text":"Target tidak terlihat."}
-{"key":"606","src":"f028d8c054c8652a","status":"draft","text":"Aksi itu tidak bisa digunakan pada target saat ini."}
+{"key":"606","src":"f028d8c054c8652a","status":"draft","text":"Skill itu tidak bisa digunakan pada target saat ini."}
 {"key":"608","src":"6531983aadbf0c51","status":"draft","text":"Kamu sudah punya minion itu."}
 {"key":"613","src":"b4f950320ab5ab3f","status":"draft","text":"Kamu tidak bisa menggunakan <string(lstr1)>."}
 {"key":"614","src":"ab29e4defaf0b6cb","status":"draft","text":"Item tidak bisa digunakan. Level target terlalu tinggi."}
@@ -214,11 +214,11 @@
 {"key":"628","src":"904cf178c4fd6c38","status":"draft","text":"Item tidak bisa diambil kembali. Setiap item unik hanya boleh dimiliki satu."}
 {"key":"629","src":"da03a0142e4f8088","status":"draft","text":"Perlengkapan yang sedang dipakai tidak bisa disimpan."}
 {"key":"633","src":"94526ca7b272a515","status":"draft","text":"Kamu sedang diserang. Logout dibatalkan."}
-{"key":"634","src":"137ac4dc6475d61d","status":"draft","text":"Aksi baru tidak bisa digunakan sebelum aksi saat ini selesai."}
-{"key":"635","src":"2729a505b373de7e","status":"draft","text":"Aksi tidak bisa digunakan. Tidak ada pet yang dipanggil."}
-{"key":"636","src":"71e2fcc7bddd1474","status":"draft","text":"Pet-mu saat ini tidak bisa menggunakan aksi itu."}
+{"key":"634","src":"137ac4dc6475d61d","status":"draft","text":"Skill baru tidak bisa digunakan sebelum skill saat ini selesai."}
+{"key":"635","src":"2729a505b373de7e","status":"draft","text":"Skill tidak bisa digunakan. Tidak ada pet yang dipanggil."}
+{"key":"636","src":"71e2fcc7bddd1474","status":"draft","text":"Pet-mu saat ini tidak bisa menggunakan skill itu."}
 {"key":"637","src":"651042e50137b494","status":"draft","text":"Perintah itu tidak bisa diberikan."}
-{"key":"638","src":"28be826eb6398468","status":"draft","text":"Pet-mu sedang dalam stance bebas. Aksi tidak bisa diperintahkan."}
+{"key":"638","src":"28be826eb6398468","status":"draft","text":"Pet-mu sedang dalam stance bebas. Skill tidak bisa diperintahkan."}
 {"key":"639","src":"7a923d98a4f9ceff","status":"draft","text":"Tidak bisa digunakan di area PvP."}
 {"key":"641","src":"1305ac46aa7fec4b","status":"draft","text":"Perintah itu sudah diberikan."}
 {"key":"643","src":"59eacb9a942fd6d6","status":"draft","text":"Kamu sudah punya mount itu."}
@@ -232,7 +232,7 @@
 {"key":"653","src":"8d9f037b59263602","status":"draft","text":"Tidak punya izin untuk memanggil mount."}
 {"key":"654","src":"9806a597f42118b2","status":"draft","text":"Mount tidak tersedia di lokasi ini."}
 {"key":"655","src":"e7919e35387ee1bf","status":"draft","text":"Untuk turun dari mount, pilih<br>perintahnya di hotbar pet-mu."}
-{"key":"656","src":"1fa2a43a3210d850","status":"draft","text":"Aksi tidak bisa digunakan di luar PvP."}
+{"key":"656","src":"1fa2a43a3210d850","status":"draft","text":"Skill tidak bisa digunakan di luar PvP."}
 {"key":"658","src":"61ac098ea0cada00","status":"draft","text":"Kamu tidak bisa menerima <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"661","src":"0f181b945c570048","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> tidak bisa dibuang."}
 {"key":"662","src":"632942664f15c2b9","status":"draft","text":"Tidak bisa dipakai dengan rank PvP saat ini."}
@@ -254,7 +254,7 @@
 {"key":"684","src":"f64585677ba26fad","status":"draft","text":"Daftar keinginanmu sudah kosong."}
 {"key":"685","src":"955033be88868683","status":"draft","text":"Untuk memakai <ennoun(Item,3,lnum3,1,1)>, ganti dulu class-mu ke <sheet(ClassJob,lnum4,0)>."}
 {"key":"686","src":"78be376111d5e296","status":"draft","text":"Tidak bisa mengganti job ke <sheet(ClassJob,lnum2,0)>. Ganti class-mu ke <sheet(ClassJob,lnum3,0)> dan pakai senjata yang bisa digunakan <sheet(ClassJob,lnum2,0)>."}
-{"key":"688","src":"bedc36906180969e","status":"draft","text":"Aksi PvP tidak bisa dipulihkan ke bawaan di area PvP."}
+{"key":"688","src":"bedc36906180969e","status":"draft","text":"Skill PvP tidak bisa dipulihkan ke bawaan di area PvP."}
 {"key":"689","src":"2b5f250aa47cac29","status":"draft","text":"Senjata tidak bisa diganti saat ini."}
 {"key":"690","src":"d2269f7878ebd990","status":"draft","text":"/tell tidak tersedia saat terikat duty."}
 {"key":"691","src":"65c41c61c7dc7ace","status":"draft","text":"Penerima sedang terikat duty dan tidak bisa menerima /tell."}
@@ -413,7 +413,7 @@
 {"key":"949","src":"df2fa51f97eb47cf","status":"draft","text":"Pendaftaran dibatalkan karena kustomisasi karakter dimulai."}
 {"key":"951","src":"da8cb5b399c85213","status":"draft","text":"Tidak bisa mendapatkan data pencapaian. Coba lagi nanti."}
 {"key":"954","src":"d49e804b89344de8","status":"draft","text":"Pencari Duty dan Pencari Party tidak bisa digunakan bersamaan."}
-{"key":"955","src":"b33d368af68555ff","status":"draft","text":"Pertarungan quest tidak bisa dimulai saat menggunakan Pencari Party."}
+{"key":"955","src":"b33d368af68555ff","status":"draft","text":"Quest battle tidak bisa dimulai saat menggunakan Pencari Party."}
 {"key":"956","src":"a3b6f9e13fa9bd81","status":"draft","text":"Komentar Pencari Party tidak bisa diproses."}
 {"key":"957","src":"d49e804b89344de8","status":"draft","text":"Pencari Duty dan Pencari Party tidak bisa digunakan bersamaan."}
 {"key":"958","src":"ebb9c9e47fe669f0","status":"draft","text":"Informasi anggota party tidak bisa diambil."}
@@ -441,7 +441,7 @@
 {"key":"997","src":"fa3e48dcace9958d","status":"draft","text":"Kamu tidak memenuhi syarat rata-rata item level."}
 {"key":"998","src":"698f58518fed88ff","status":"draft","text":"Kamu tidak memenuhi syarat level untuk duty yang ditentukan."}
 {"key":"999","src":"9b6f684342171055","status":"draft","text":"Pemain yang akan dikeluarkan sudah tidak ada di instance. Vote pengeluaran ditolak."}
-{"key":"1021","src":"d0b6572ea0844541","status":"draft","text":"Aksi tidak bisa digunakan. Karakter itu sudah tidak ada."}
+{"key":"1021","src":"d0b6572ea0844541","status":"draft","text":"Skill tidak bisa digunakan. Karakter itu sudah tidak ada."}
 {"key":"1025","src":"63053f0e7a2f18b6","status":"draft","text":"Mengambil item dari inventaris. Tunggu sebentar."}
 {"key":"1026","src":"01a816da6db63ece","status":"draft","text":"Pendaftaran perekrutan party tidak bisa diselesaikan. Ada anggota party yang bukan dari tim PvP yang sama."}
 {"key":"1027","src":"ee27b3b76daae73d","status":"draft","text":"Pendaftaran perekrutan party tidak bisa diselesaikan. Kamu tidak tergabung dalam tim PvP."}
@@ -476,7 +476,7 @@
 {"key":"1109","src":"91d5f0e830830818","status":"draft","text":"Tidak bisa memancing saat ini."}
 {"key":"1123","src":"9ecb15f38e94ee25","status":"draft","text":"Tidak bisa memancing. Umpan belum ditentukan."}
 {"key":"1124","src":"65fc49fa91511355","status":"draft","text":"Kamu merasakan sesuatu berenang di bawah sana, tetapi harus mempelajari <sheet(Trait,lnum1,0)> dulu sebelum bisa mencoba menangkapnya."}
-{"key":"1128","src":"6d98dd14e70f34dd","status":"draft","text":"Aksi itu tidak bisa digunakan saat ini."}
+{"key":"1128","src":"6d98dd14e70f34dd","status":"draft","text":"Skill itu tidak bisa digunakan saat ini."}
 {"key":"1131","src":"ecff46d65793eada","status":"draft","text":"Status merugikan membuatmu tidak bisa crafting."}
 {"key":"1134","src":"c66282537276b97b","status":"draft","text":"Tidak bisa crafting. Ruang inventaris tidak cukup."}
 {"key":"1135","src":"8e0085e2807bff95","status":"draft","text":"Tidak bisa crafting. Class saat ini bukan Carpenter."}
@@ -559,7 +559,7 @@
 {"key":"1302","src":"e68460c46ca38711","status":"draft","text":"Loot diterima. Kamu tidak bisa roll lagi sampai reset berikutnya."}
 {"key":"1303","src":"59efb92833cf7cdf","status":"draft","text":"Kamu sudah menerima loot dan tidak bisa roll lagi sampai reset berikutnya."}
 {"key":"1305","src":"46c0932b3fdd0f8f","status":"draft","text":"Kamu sudah menerima <ennoun(Item,3,lnum1,1,1)> dan tidak bisa mendapatkannya lagi sampai reset berikutnya."}
-{"key":"1308","src":"d739e74c7d00adb9","status":"draft","text":"Aksi tidak bisa digunakan dari lokasi ini."}
+{"key":"1308","src":"d739e74c7d00adb9","status":"draft","text":"Skill tidak bisa digunakan dari lokasi ini."}
 {"key":"1309","src":"b5dba8d5539b7437","status":"draft","text":"Serangan meleset."}
 {"key":"1310","src":"50f22273fb041d40","status":"draft","text":"Terlalu jauh."}
 {"key":"1311","src":"e06cf33268e13dae","status":"draft","text":"Terjadi kesalahan sistem saat gerakan event."}
@@ -568,14 +568,14 @@
 {"key":"1317","src":"92f5c888fbcf7966","status":"draft","text":"Target terlalu jauh di bawahmu."}
 {"key":"1319","src":"fdf356f13d1c5ff3","status":"draft","text":"Tidak bisa memulai cutscene."}
 {"key":"1320","src":"a5d6d54f6b55e1e5","status":"draft","text":"Tidak bisa pindah ke area itu. Data ekspansi yang sesuai harus terpasang."}
-{"key":"1322","src":"57da31c895c845e8","status":"draft","text":"Aksi tidak bisa digunakan. Level skill companion terlalu rendah."}
+{"key":"1322","src":"57da31c895c845e8","status":"draft","text":"Skill tidak bisa digunakan. Level skill companion terlalu rendah."}
 {"key":"1325","src":"ad3a2f367111e0a8","status":"draft","text":"Tidak bisa memanggil minion di sini."}
 {"key":"1329","src":"9602fa02bbc2cc27","status":"draft","text":"Tidak bisa memanggil companion di sini."}
 {"key":"1330","src":"a40c755ef66609a6","status":"draft","text":"Companion sudah dipanggil."}
 {"key":"1331","src":"be2c33be44772fcf","status":"draft","text":"Tidak bisa memanggil minion selama companion hadir."}
 {"key":"1332","src":"d5edc616f7e78db1","status":"draft","text":"Party penuh. Tidak bisa memanggil companion."}
 {"key":"1333","src":"d55f50d3b82476ab","status":"draft","text":"Tidak bisa memanggil companion."}
-{"key":"1334","src":"6ffb4f83726f4d66","status":"draft","text":"Aksi ini tidak tersedia jika companion tidak dipanggil."}
+{"key":"1334","src":"6ffb4f83726f4d66","status":"draft","text":"Skill ini tidak tersedia jika companion tidak dipanggil."}
 {"key":"1335","src":"3862723c9bdcccba","status":"draft","text":"Nama itu tidak tersedia."}
 {"key":"1337","src":"5e34e2ef94dd8a0b","status":"draft","text":"Waktu/cuaca tidak bisa dihentikan di area ini."}
 {"key":"1338","src":"f373f8aed606397a","status":"draft","text":"Kamu sudah punya barding itu."}
@@ -634,13 +634,13 @@
 {"key":"1436","src":"19100737d4417771","status":"draft","text":"Tidak bisa memulai perekrutan party. Ada anggota party yang sedang sibuk."}
 {"key":"1437","src":"d63729d7605aef9f","status":"draft","text":"Tidak bisa memulai perekrutan party. Susunan party berubah."}
 {"key":"1453","src":"05bf0643d4b6b821","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini."}
-{"key":"1456","src":"9bb39858d628949d","status":"draft","text":"Aksi tidak bisa digunakan pada fase ini."}
+{"key":"1456","src":"9bb39858d628949d","status":"draft","text":"Skill tidak bisa digunakan pada fase ini."}
 {"key":"1466","src":"e40599ed9f61d97d","status":"draft","text":"Untuk ikut serta dalam FATE ini, tekan tombol Gabung FATE di daftar duty."}
 {"key":"1467","src":"e40599ed9f61d97d","status":"draft","text":"Untuk ikut serta dalam FATE ini, tekan tombol Gabung FATE di daftar duty."}
 {"key":"1468","src":"cab07760a37e1539","status":"draft","text":"Class atau job berikut dibutuhkan untuk ikut serta dalam FATE ini:<br><sheet(ClassJobCategory,lnum1,0)>"}
 {"key":"1469","src":"56bb0ea980ac6160","status":"draft","text":"Aetheromatic clipper tidak bisa digunakan. Bulu yak ini sudah cukup pendek untuk saat ini."}
-{"key":"1470","src":"38af572913ede3ee","status":"draft","text":"Tidak bisa dijalankan. Tidak ada aksi yang diatur."}
-{"key":"1471","src":"9a44b6765cee5322","status":"draft","text":"Tidak bisa dijalankan. Tidak ada aksi tambahan yang diatur."}
+{"key":"1470","src":"38af572913ede3ee","status":"draft","text":"Tidak bisa dijalankan. Tidak ada skill yang diatur."}
+{"key":"1471","src":"9a44b6765cee5322","status":"draft","text":"Tidak bisa dijalankan. Tidak ada skill tambahan yang diatur."}
 {"key":"1473","src":"df43b4cfca842b2c","status":"draft","text":"Ruang inventaris tidak cukup. Item tidak bisa diambil."}
 {"key":"1476","src":"d552bead07234268","status":"draft","text":"Tidak bisa roll. Kamu sudah punya item berikut:<br><sheet(Item,lnum1,9)>"}
 {"key":"1477","src":"608326672a40675a","status":"draft","text":"Tidak bisa teleport. Kamu belum menyelaraskan diri dengan tujuan Aethernet itu."}
@@ -694,7 +694,7 @@
 {"key":"1651","src":"ff487e6809a23540","status":"draft","text":"Perintah tidak bisa dijalankan."}
 {"key":"1652","src":"fcc4e6c60c73d256","status":"draft","text":"Kamu harus menunggu sebelum menggunakan Return lagi."}
 {"key":"1653","src":"855842a7937e48b1","status":"draft","text":"Return tidak bisa digunakan saat ini."}
-{"key":"1656","src":"c71de5f27c4f2f76","status":"draft","text":"Sebuah aksi duty akan ditempatkan di hotbar-mu saat kamu bergabung dengan FATE ini. Pilih Gabung FATE untuk melanjutkan."}
+{"key":"1656","src":"c71de5f27c4f2f76","status":"draft","text":"Sebuah skill duty akan ditempatkan di hotbar-mu saat kamu bergabung dengan FATE ini. Pilih Gabung FATE untuk melanjutkan."}
 {"key":"1657","src":"4bbf930db9ccdb92","status":"draft","text":"Tidak bisa memulai levequest. Ada anggota party yang sedang menonton cutscene."}
 {"key":"1661","src":"ff487e6809a23540","status":"draft","text":"Perintah tidak bisa dijalankan."}
 {"key":"1662","src":"39b232d1cce20ca4","status":"draft","text":"Ada anggota party yang tidak bisa teleport."}
@@ -764,19 +764,19 @@
 {"key":"1878","src":"9cfb9074cf74c209","status":"draft","text":"Gil-mu tidak cukup untuk memasang lambang company pada perlengkapanmu."}
 {"key":"1879","src":"6596914424191d8a","status":"draft","text":"Gagal melepas lambang."}
 {"key":"1880","src":"d5eebaffa518e71c","status":"draft","text":"Kamu tidak bisa mengambil screenshot saat bermain lewat Xbox Cloud Gaming."}
-{"key":"1911","src":"a5c30c96b8374372","status":"draft","text":"Gagal membeli aksi."}
+{"key":"1911","src":"a5c30c96b8374372","status":"draft","text":"Gagal membeli skill."}
 {"key":"1912","src":"3ebce331da8003d1","status":"draft","text":"Kamu tidak punya izin untuk memakai company credit."}
-{"key":"1913","src":"c8fb5053cf4bb222","status":"draft","text":"Rank company-mu terlalu rendah untuk membeli aksi itu."}
-{"key":"1914","src":"6b8dd31f580f50e5","status":"draft","text":"Company-mu tidak bisa mendapatkan aksi lagi."}
-{"key":"1915","src":"3222ea7c9e60fc22","status":"draft","text":"Credit company-mu tidak cukup untuk membeli aksi itu."}
-{"key":"1916","src":"489ac6531b404f04","status":"draft","text":"Gagal membuang aksi."}
-{"key":"1917","src":"cd08d85228069764","status":"draft","text":"Kamu tidak punya izin untuk membuang aksi company."}
-{"key":"1918","src":"95463ed2d8105ae3","status":"draft","text":"Gagal menjalankan aksi."}
-{"key":"1919","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
-{"key":"1920","src":"66be511d2a1641a4","status":"draft","text":"Company-mu tidak bisa menjalankan aksi lagi."}
-{"key":"1921","src":"c988b730b736601b","status":"draft","text":"Aksi itu sudah aktif."}
-{"key":"1922","src":"0680d85528a6ead9","status":"draft","text":"Gagal menonaktifkan aksi."}
-{"key":"1923","src":"75d509ac2bd32df8","status":"draft","text":"Kamu tidak punya izin untuk menonaktifkan aksi company."}
+{"key":"1913","src":"c8fb5053cf4bb222","status":"draft","text":"Rank company-mu terlalu rendah untuk membeli skill itu."}
+{"key":"1914","src":"6b8dd31f580f50e5","status":"draft","text":"Company-mu tidak bisa mendapatkan skill lagi."}
+{"key":"1915","src":"3222ea7c9e60fc22","status":"draft","text":"Credit company-mu tidak cukup untuk membeli skill itu."}
+{"key":"1916","src":"489ac6531b404f04","status":"draft","text":"Gagal membuang skill."}
+{"key":"1917","src":"cd08d85228069764","status":"draft","text":"Kamu tidak punya izin untuk membuang skill company."}
+{"key":"1918","src":"95463ed2d8105ae3","status":"draft","text":"Gagal menjalankan skill."}
+{"key":"1919","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan skill company."}
+{"key":"1920","src":"66be511d2a1641a4","status":"draft","text":"Company-mu tidak bisa menjalankan skill lagi."}
+{"key":"1921","src":"c988b730b736601b","status":"draft","text":"Skill itu sudah aktif."}
+{"key":"1922","src":"0680d85528a6ead9","status":"draft","text":"Gagal menonaktifkan skill."}
+{"key":"1923","src":"75d509ac2bd32df8","status":"draft","text":"Kamu tidak punya izin untuk menonaktifkan skill company."}
 {"key":"1924","src":"fe623c48ce4f6a96","status":"draft","text":"Credit company-mu tidak cukup untuk menyelesaikan penukaran."}
 {"key":"1925","src":"0dcc5c7c17275ec3","status":"draft","text":"Gagal memperbarui pesan singkat."}
 {"key":"1926","src":"0dcc5c7c17275ec3","status":"draft","text":"Gagal memperbarui pesan singkat."}
@@ -839,8 +839,8 @@
 {"key":"2173","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"2174","src":"a5fff6206526e5b3","status":"draft","text":"Kamu tidak bisa menerima <ennoun(Item,3,lnum1,1,1)> lagi minggu ini."}
 {"key":"2175","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
-{"key":"2288","src":"eb9763a7c44c1db7","status":"draft","text":"Aksi tidak bisa digunakan karena gangguan aether."}
-{"key":"2345","src":"35709b54d797581a","status":"draft","text":"Aksi tidak bisa digunakan. Kamu tidak punya efek status yang sesuai."}
+{"key":"2288","src":"eb9763a7c44c1db7","status":"draft","text":"Skill tidak bisa digunakan karena gangguan aether."}
+{"key":"2345","src":"35709b54d797581a","status":"draft","text":"Skill tidak bisa digunakan. Kamu tidak punya efek status yang sesuai."}
 {"key":"2651","src":"0698f972568a2459","status":"draft","text":"Item itu tidak bisa digunakan di area ini."}
 {"key":"2908","src":"5f7506f8b46adae1","status":"draft","text":"Kamu sudah memilih kartu."}
 {"key":"2909","src":"154b6569e779ab3b","status":"draft","text":"Kartu ini sudah dipilih."}
@@ -883,10 +883,10 @@
 {"key":"3036","src":"0d9346d827e2f0c9","status":"draft","text":"Tidak bisa bergabung dengan company."}
 {"key":"3037","src":"6fc7d16208501064","status":"draft","text":"Tidak bisa mengundang pemain. Free company-mu tidak bisa menerima anggota lagi."}
 {"key":"3038","src":"d9fdf1d09f87c897","status":"draft","text":"Tidak bisa meminta tanda tangan. Jumlah yang dibutuhkan sudah terpenuhi."}
-{"key":"3039","src":"b87b4915183a49ac","status":"draft","text":"Tidak bisa mengundang pemain yang ada di daftar hitammu."}
+{"key":"3039","src":"b87b4915183a49ac","status":"draft","text":"Tidak bisa mengundang pemain yang ada di daftar blacklist-mu."}
 {"key":"3040","src":"b0a67e9ddc6e81b5","status":"draft","text":"Tanda tangan tidak cukup untuk mendirikan free company."}
 {"key":"3051","src":"1a8b896facf3cea2","status":"draft","text":"Nama itu sudah digunakan."}
-{"key":"3052","src":"c360820026b555c3","status":"draft","text":"Aksi ini tidak bisa dilakukan sebagai Disciple of the Hand atau Land."}
+{"key":"3052","src":"c360820026b555c3","status":"draft","text":"Skill ini tidak bisa digunakan sebagai Disciple of the Hand atau Land."}
 {"key":"3064","src":"de45db9fb8c32ac8","status":"draft","text":"Nama free company baru bisa diubah setelah minimal 30 hari sejak perubahan terakhir."}
 {"key":"3089","src":"0fc06ff2b5b66fc9","status":"draft","text":"Papan company tidak bisa diperbarui."}
 {"key":"3090","src":"898e25e04d4a9f05","status":"draft","text":"Kamu tidak punya izin untuk memperbarui papan company."}
@@ -1082,11 +1082,11 @@
 {"key":"3539","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"3540","src":"a45ffdbc8768acf8","status":"draft","text":"Kamu tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)> lagi minggu ini."}
 {"key":"3546","src":"461a2bbb51c428e5","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)> lagi."}
-{"key":"3547","src":"a941e858632c45f4","status":"draft","text":"Aksi gatherer seperti <colortype(500)><edgecolortype(501)>Scour<edgecolortype(0)><colortype(0)> harus digunakan untuk menaikkan collectability sebelum mengumpulkan collectable."}
+{"key":"3547","src":"a941e858632c45f4","status":"draft","text":"Skill gatherer seperti <colortype(500)><edgecolortype(501)>Scour<edgecolortype(0)><colortype(0)> harus digunakan untuk menaikkan collectability sebelum mengumpulkan collectable."}
 {"key":"3550","src":"114798f32c75333a","status":"draft","text":"Item ini tidak bisa dikumpulkan sebagai collectable."}
 {"key":"3556","src":"b79ce0a5b092c694","status":"draft","text":"Kamu tidak bisa melakukan aetherial reduction lagi."}
 {"key":"3557","src":"c9326ba7ee637a27","status":"draft","text":"Kamu tidak bisa melakukan pengiriman ke Rowena lagi."}
-{"key":"3558","src":"de08f3fc9232e17c","status":"draft","text":"Aksi itu tidak bisa digunakan saat mooch."}
+{"key":"3558","src":"de08f3fc9232e17c","status":"draft","text":"Skill itu tidak bisa digunakan saat mooch."}
 {"key":"3570","src":"5fe959502a01499b","status":"draft","text":"Tidak bisa spearfishing lagi di titik ini."}
 {"key":"3574","src":"714ece314ab50d04","status":"draft","text":"Tidak bisa spearfishing. Alat off hand yang sesuai belum dipakai."}
 {"key":"3575","src":"ad363cc379e72bdc","status":"draft","text":"Tidak bisa spearfishing. Class-mu bukan fisher."}
@@ -1128,16 +1128,16 @@
 {"key":"3801","src":"e446ff6f6693c4f8","status":"draft","text":"Inventaris retainer tidak bisa diurutkan. Panggil retainer-mu dulu."}
 {"key":"3802","src":"948b848b0ae889e8","status":"draft","text":"“<string(lstr3)>” membutuhkan <string(lstr2)> yang valid."}
 {"key":"3803","src":"b321719a9a0d2858","status":"draft","text":"“<string(lstr3)>” bukan <string(lstr2)> yang valid."}
-{"key":"3804","src":"52c1042058f847fd","status":"draft","text":"<head(<string(lstr1)>)> sudah dipasang sebagai aksi tambahan."}
-{"key":"3805","src":"e9c80d47ef457e8f","status":"draft","text":"<string(lstr1)> tidak bisa dipasang. Slot aksi tambahan sudah habis."}
-{"key":"3806","src":"f98793ced6735172","status":"draft","text":"<head(<string(lstr1)>)> tidak bisa dipasang sebagai aksi tambahan."}
-{"key":"3807","src":"c750814b833d5d79","status":"draft","text":"<head(<string(lstr1)>)> belum bisa dipasang sebagai aksi tambahan."}
+{"key":"3804","src":"52c1042058f847fd","status":"draft","text":"<head(<string(lstr1)>)> sudah dipasang sebagai skill tambahan."}
+{"key":"3805","src":"e9c80d47ef457e8f","status":"draft","text":"<string(lstr1)> tidak bisa dipasang. Slot skill tambahan sudah habis."}
+{"key":"3806","src":"f98793ced6735172","status":"draft","text":"<head(<string(lstr1)>)> tidak bisa dipasang sebagai skill tambahan."}
+{"key":"3807","src":"c750814b833d5d79","status":"draft","text":"<head(<string(lstr1)>)> belum bisa dipasang sebagai skill tambahan."}
 {"key":"3808","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"3809","src":"6bb54a60fbac71cb","status":"draft","text":"Makro tidak bisa dijalankan sebelum makro saat ini selesai."}
 {"key":"3810","src":"950fed71d3c9ff46","status":"draft","text":"Input perintah teks berturut-turut sedang dibatasi."}
 {"key":"3812","src":"39a1309d8cfb29a4","status":"draft","text":"Tidak bisa mendapatkan <string(lstr1)>. Action Point tidak cukup."}
 {"key":"3813","src":"e8ac80ad70d6496a","status":"draft","text":"Kamu sudah punya <string(lstr1)>."}
-{"key":"3814","src":"1b8dc887dd70e716","status":"draft","text":"Aksi itu tidak bisa dipasang. Class/job tidak sesuai."}
+{"key":"3814","src":"1b8dc887dd70e716","status":"draft","text":"Skill itu tidak bisa dipasang. Class/job tidak sesuai."}
 {"key":"3816","src":"3e7a35f5c365e586","status":"draft","text":"Status New Adventurer tidak bisa dihapus."}
 {"key":"3818","src":"2eed4d240da2c347","status":"draft","text":"Status New Adventurer tidak bisa diubah."}
 {"key":"3819","src":"7432a492d23bff39","status":"draft","text":"Kamu tidak memenuhi syarat untuk mengubah status."}
@@ -1157,7 +1157,7 @@
 {"key":"3839","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"3842","src":"137408254bc419b8","status":"draft","text":"Perintah tidak bisa dijalankan. Syarat “<string(lstr1)>” belum terpenuhi."}
 {"key":"3843","src":"3d44d345667ffc7f","status":"draft","text":"Perintah tidak bisa dijalankan di luar area PvP."}
-{"key":"3844","src":"6f4e43da6962828a","status":"draft","text":"Aksi itu tidak bisa didapatkan karena pilihannya bertumpukan."}
+{"key":"3844","src":"6f4e43da6962828a","status":"draft","text":"Skill itu tidak bisa didapatkan karena pilihannya bertumpukan."}
 {"key":"3848","src":"b7f4a76e47397afc","status":"draft","text":"Gelar itu tidak bisa digunakan."}
 {"key":"3868","src":"a6aa5c1583cd9940","status":"draft","text":"Nomor glamour plate salah."}
 {"key":"3872","src":"adf88a5224097dd4","status":"draft","text":"Tidak bisa mengirim /tell. Penerima tidak berada di duty yang sama."}
@@ -1166,9 +1166,9 @@
 {"key":"3875","src":"1839a314e2b989ec","status":"draft","text":"Perintah berikut sedang tidak tersedia: <string(lstr1)>."}
 {"key":"3876","src":"90d464b4c8fcef62","status":"draft","text":"Tidak bisa mengirim pesan. Chat sedang dibisukan."}
 {"key":"3877","src":"47b8a0130efa01b6","status":"draft","text":"Untuk menggunakan perintah itu, tambahkan nama World pada nama pemain (Nama Pemain@Nama World). <string(lstr1)>"}
-{"key":"3878","src":"90d4422216ddb606","status":"draft","text":"<head(<string(lstr1)>)> sudah terpasang di aksi aktifmu."}
-{"key":"3879","src":"42ff3b14bf19d696","status":"draft","text":"<head(<string(lstr1)>)> tidak terpasang di aksi aktifmu."}
-{"key":"3880","src":"8baa1bcfea40e509","status":"draft","text":"<string(lstr1)> tidak bisa dipasang di aksi aktifmu. Tidak ada slot yang tersedia."}
+{"key":"3878","src":"90d4422216ddb606","status":"draft","text":"<head(<string(lstr1)>)> sudah terpasang di skill aktifmu."}
+{"key":"3879","src":"42ff3b14bf19d696","status":"draft","text":"<head(<string(lstr1)>)> tidak terpasang di skill aktifmu."}
+{"key":"3880","src":"8baa1bcfea40e509","status":"draft","text":"<string(lstr1)> tidak bisa dipasang di skill aktifmu. Tidak ada slot yang tersedia."}
 {"key":"3881","src":"4101917e928d4e9a","status":"draft","text":"Tidak bisa mengirim pesan. Muat ulang data daftar teman, lalu coba lagi."}
 {"key":"3888","src":"479e1db1060a64ed","status":"draft","text":"Nomor yang sama tidak bisa dipasang dua kali."}
 {"key":"3895","src":"40531ebf67e8bee9","status":"draft","text":"Perintah “<string(lstr1)>” tidak bisa dijalankan."}
@@ -1206,7 +1206,7 @@
 {"key":"3960","src":"d6d92ae376c8d352","status":"draft","text":"Tidak bisa memulai misi. Syarat susunan unit tidak terpenuhi."}
 {"key":"3961","src":"d031ba245a3be82c","status":"draft","text":"Pilih tiga anggota squadron untuk memulai misi."}
 {"key":"3962","src":"17f2093d3f715586","status":"draft","text":"Tidak bisa memulai misi. Kamu harus keluar dari party dulu."}
-{"key":"3964","src":"e3606a5d563492e4","status":"draft","text":"Aksi tidak bisa digunakan. Grand Company-mu tidak sesuai."}
+{"key":"3964","src":"e3606a5d563492e4","status":"draft","text":"Skill tidak bisa digunakan. Grand Company-mu tidak sesuai."}
 {"key":"3965","src":"8a311c641e0971c3","status":"draft","text":"Tidak bisa memulai misi."}
 {"key":"3966","src":"033160006a9ce624","status":"draft","text":"Glamour tidak bisa digunakan. Level anggota squadron tidak boleh lebih rendah dari level glamour."}
 {"key":"3967","src":"aa5f5a6788751f72","status":"draft","text":"Taktik bertarung tidak bisa diperintahkan."}
@@ -1427,14 +1427,14 @@
 {"key":"4378","src":"c7efa3d398b74e4c","status":"draft","text":"Glamour plate <num(lnum1)> tidak bisa diterapkan sepenuhnya.<br>Mungkin ada item yang kategorinya tidak cocok atau tidak sesuai dengan ras dan jenis kelamin karakter."}
 {"key":"4379","src":"5e30745a8061d6c0","status":"draft","text":"Perintah tidak bisa dijalankan saat melakukan aetherial reduction."}
 {"key":"4387","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
-{"key":"4389","src":"f73cbf459951b8f5","status":"draft","text":"Tidak bisa menambah aksi lagi ke favoritmu."}
+{"key":"4389","src":"f73cbf459951b8f5","status":"draft","text":"Tidak bisa menambah skill lagi ke favoritmu."}
 {"key":"4391","src":"122ba42b26b53344","status":"draft","text":"Terlalu banyak hasil untuk ditampilkan.<br>Tambahkan huruf untuk mempersempit pencarian."}
 {"key":"4392","src":"8c61978b0ce91888","status":"draft","text":"Hanya bisa dilihat sebagai <string(lstr1)>."}
 {"key":"4393","src":"a2a21f22a6fcbfea","status":"draft","text":"Desynthesis terputus. Coba lagi."}
 {"key":"4394","src":"58411bf3a6515b86","status":"draft","text":"Tidak bisa mendaftar. Jumlah duty melebihi batas maksimum."}
 {"key":"4396","src":"01f79b86d0682142","status":"draft","text":"Aetherial reduction dibatalkan. Coba lagi."}
-{"key":"4397","src":"ec944548687f856e","status":"draft","text":"Tidak bisa mendaftar di Explorer Mode. Kamu belum menyelesaikan duty ini. "}
-{"key":"4398","src":"6876aea24458a650","status":"draft","text":"Kamu hanya bisa mengikuti Explorer Mode untuk duty yang sudah kamu selesaikan."}
+{"key":"4397","src":"ec944548687f856e","status":"draft","text":"Tidak bisa mendaftar di Mode Penjelajah. Kamu belum menyelesaikan duty ini. "}
+{"key":"4398","src":"6876aea24458a650","status":"draft","text":"Kamu hanya bisa mengikuti Mode Penjelajah untuk duty yang sudah kamu selesaikan."}
 {"key":"4407","src":"3929984de4444c8f","status":"draft","text":"Zodiac glass tidak bisa digunakan. Kamu tidak memakai senjata yang cocok."}
 {"key":"4410","src":"f6554d709f1da635","status":"draft","text":"Kamu tidak punya izin untuk mengikuti the Hunt."}
 {"key":"4414","src":"24bee4f9e51ef24a","status":"draft","text":"Kamu tidak bisa menerima bill dari papan Hunt Grand Company ini."}
@@ -1446,7 +1446,7 @@
 {"key":"4443","src":"d498158b63fa45fc","status":"draft","text":"Quick desynthesis dibatalkan. Ruang inventaris tidak cukup."}
 {"key":"4455","src":"204096b8474e9d7d","status":"draft","text":"Kamu tidak memenuhi syarat level untuk aetherial reduction."}
 {"key":"4456","src":"aea6fa015f19f56e","status":"draft","text":"Striking dummy tidak bisa dipanggil di lokasi ini."}
-{"key":"4457","src":"0b3de48492c82f81","status":"draft","text":"Pendaftaran dibatalkan. Roulette leveling tidak tersedia jika kurang dari dua duty memenuhi syarat yang kamu pilih.<br>Ubah pengaturan Pencari Duty-mu, lalu coba lagi."}
+{"key":"4457","src":"0b3de48492c82f81","status":"draft","text":"Pendaftaran dibatalkan. Tugas Harian Leveling tidak tersedia jika kurang dari dua duty memenuhi syarat yang kamu pilih.<br>Ubah pengaturan Pencari Duty-mu, lalu coba lagi."}
 {"key":"4458","src":"ed0a646a0a973f19","status":"draft","text":"Penugasan venture dibatalkan karena masalah prosedur."}
 {"key":"4460","src":"5312e33bbb0eefcc","status":"draft","text":"Kamu belum dilatih memelihara chocobo."}
 {"key":"4461","src":"9ce20c50601fa6a5","status":"draft","text":"Kamu bukan anggota free company pemilik kandang ini."}
@@ -1476,7 +1476,7 @@
 {"key":"4501","src":"caeddfb81e42daca","status":"draft","text":"Tidak bisa menambah minion lagi ke favoritmu."}
 {"key":"4503","src":"f61a0d27a39acab9","status":"draft","text":"Tidak bisa menambah mount lagi ke favoritmu."}
 {"key":"4508","src":"f5819ba8f23b8ec7","status":"draft","text":"Tidak bisa naik mount. Tidak ada kursi kosong."}
-{"key":"4510","src":"b072fe89491296c9","status":"draft","text":"Aksi itu tidak bisa digunakan saat dibonceng."}
+{"key":"4510","src":"b072fe89491296c9","status":"draft","text":"Skill itu tidak bisa digunakan saat dibonceng."}
 {"key":"4511","src":"b815b9157c661e53","status":"draft","text":"Tidak bisa mendaftar duty ini di luar Home Data Center-mu."}
 {"key":"4512","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"4515","src":"c8c2dcbf2e669d1d","status":"draft","text":"Kamu tidak bisa memeriksa kenang-kenangan ini."}
@@ -1522,7 +1522,7 @@
 {"key":"4610","src":"0d5e123fff73fab4","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party-mu."}
 {"key":"4611","src":"16314050705ffa9d","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party mereka."}
 {"key":"4612","src":"eef5e403a6e01f0b","status":"draft","text":"Tidak bisa mengundang ke alliance."}
-{"key":"4613","src":"570980c184d141db","status":"draft","text":"Tidak bisa mengundang. Pemain itu ada di daftar hitammu."}
+{"key":"4613","src":"570980c184d141db","status":"draft","text":"Tidak bisa mengundang. Pemain itu ada di daftar blacklist-mu."}
 {"key":"4614","src":"496747f919393d05","status":"draft","text":"Tidak bisa mengundang. Tidak ada karakter dengan nama itu yang online atau berada di area yang ditentukan."}
 {"key":"4615","src":"1311e68d1c9a5cda","status":"draft","text":"Tidak bisa membentuk alliance. Kamu bukan alliance leader."}
 {"key":"4621","src":"bb4977993df8f3ec","status":"draft","text":"Tidak bisa mengundang. Status online-mu diatur ke Busy."}
@@ -1578,7 +1578,7 @@
 {"key":"4773","src":"1404b757870252e0","status":"draft","text":"Item balap tidak bisa digunakan saat ini."}
 {"key":"4774","src":"c63c46ec84aeef20","status":"draft","text":"Ability balap tidak bisa digunakan saat ini."}
 {"key":"4776","src":"c2c45f63b35d0425","status":"draft","text":"Undangan party tidak tersedia selama terdaftar di balapan chocobo."}
-{"key":"4777","src":"83f390b837ca3bf0","status":"draft","text":"Tidak bisa menantang. Pemain itu ada di daftar hitammu."}
+{"key":"4777","src":"83f390b837ca3bf0","status":"draft","text":"Tidak bisa menantang. Pemain itu ada di daftar blacklist-mu."}
 {"key":"4781","src":"af440d14e54d4b12","status":"draft","text":"Tidak bisa mendapatkan data peringkat. Turnamen sudah berakhir."}
 {"key":"4782","src":"4f85e4a5bd410f50","status":"draft","text":"Kamu tidak punya deck yang sesuai. Pertandingan dibatalkan."}
 {"key":"4783","src":"902bbe464d9394e6","status":"draft","text":"Perintah tidak bisa dijalankan saat mendaftar duty."}
@@ -1638,8 +1638,8 @@
 {"key":"5199","src":"f73de7b7b00ebcdd","status":"draft","text":"Tidak bisa menampilkan semua hadiah. <head(<if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>)> tertimpa oleh <if([lnum4==1],<ennoun(Item,3,lnum3,1,1)>,<num(lnum4)> <ennoun(Item,3,lnum3,1,1)>)>."}
 {"key":"5201","src":"c7ee754c71140b52","status":"draft","text":"Tidak bisa menerima hadiah. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"5203","src":"c7ee754c71140b52","status":"draft","text":"Tidak bisa menerima hadiah. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
-{"key":"5205","src":"d08fdbc6415a39b3","status":"draft","text":"Aksi tidak bisa digunakan. EP tidak cukup."}
-{"key":"5209","src":"95b38a470a994e51","status":"draft","text":"Aksi event itu tidak bisa digunakan lagi."}
+{"key":"5205","src":"d08fdbc6415a39b3","status":"draft","text":"Skill tidak bisa digunakan. EP tidak cukup."}
+{"key":"5209","src":"95b38a470a994e51","status":"draft","text":"Skill event itu tidak bisa digunakan lagi."}
 {"key":"5210","src":"869409d3121e233f","status":"draft","text":"Konten tidak bisa dilihat. <sheet(ExVersion,lnum1,0)> belum terdaftar."}
 {"key":"5212","src":"c996eb877224a09c","status":"draft","text":"Kamu sudah menguasai pengetahuan dalam kitab itu."}
 {"key":"5215","src":"69cacf84bc99a5bf","status":"draft","text":"Tidak bisa memasang materia tambahan pada item ini."}
@@ -1651,11 +1651,11 @@
 {"key":"5232","src":"b39c65eb43d821f1","status":"draft","text":"Tidak bisa memulai trial saat sedang terikat duty lain."}
 {"key":"5235","src":"5b29d4d65611f978","status":"draft","text":"Kamu terlalu jauh dari striking dummy. Segera kembali atau trial akan berakhir."}
 {"key":"5236","src":"e5c11c69b8a0d8a3","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
-{"key":"5240","src":"7518e1a77e77158e","status":"draft","text":"Tidak bisa mengubah preset aksi PvP. Class/Job tidak cocok."}
-{"key":"5241","src":"9390b276179dd8b8","status":"draft","text":"Tidak bisa mengubah preset aksi PvP saat ini."}
-{"key":"5242","src":"23e552bfbae70566","status":"draft","text":"Perubahan preset aksi PvP terhenti."}
-{"key":"5243","src":"16abcd5f294f9f89","status":"draft","text":"Tidak bisa mengubah preset aksi PvP di area PvP."}
-{"key":"5252","src":"f26ff2076302ee63","status":"draft","text":"Tidak bisa mengubah preset aksi PvP. Action Point tidak cukup."}
+{"key":"5240","src":"7518e1a77e77158e","status":"draft","text":"Tidak bisa mengubah preset skill PvP. Class/Job tidak cocok."}
+{"key":"5241","src":"9390b276179dd8b8","status":"draft","text":"Tidak bisa mengubah preset skill PvP saat ini."}
+{"key":"5242","src":"23e552bfbae70566","status":"draft","text":"Perubahan preset skill PvP terhenti."}
+{"key":"5243","src":"16abcd5f294f9f89","status":"draft","text":"Tidak bisa mengubah preset skill PvP di area PvP."}
+{"key":"5252","src":"f26ff2076302ee63","status":"draft","text":"Tidak bisa mengubah preset skill PvP. Action Point tidak cukup."}
 {"key":"5254","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"5258","src":"97a14148b4eecda6","status":"draft","text":"Tidak bisa memulai hitung mundur saat bertarung."}
 {"key":"5259","src":"701d8c3ef44e98f6","status":"draft","text":"Tidak bisa memulai hitung mundur."}
@@ -1673,52 +1673,52 @@
 {"key":"5287","src":"03be4406a7951b1a","status":"draft","text":"Quest yang dipilih belum diterima atau belum diselesaikan."}
 {"key":"5288","src":"3465d65402589503","status":"draft","text":"Tidak bisa menampilkan jurnal."}
 {"key":"5290","src":"2ad80cb4bbc327c0","status":"draft","text":"Tidak bisa membuka Medallium tanpa Yo-kai Watch."}
-{"key":"5298","src":"0c067d121b1148f3","status":"draft","text":"Tidak bisa dijalankan. Belum ada aksi tambahan PvP yang diatur."}
+{"key":"5298","src":"0c067d121b1148f3","status":"draft","text":"Tidak bisa dijalankan. Belum ada skill tambahan PvP yang diatur."}
 {"key":"5299","src":"711cbf86732e5b18","status":"draft","text":"Tidak bisa merekrut anggota tim PvP baru setelah musim dimulai."}
 {"key":"5300","src":"cb8cb779808fc4fe","status":"draft","text":"Role action hanya bisa diubah di area awal."}
 {"key":"5409","src":"3982fe6ec8351ee7","status":"draft","text":"Kamu harus menyelesaikan quest “<sheet(Quest,lnum1,0)>” untuk melanjutkan."}
 {"key":"5410","src":"40293c5470fee18b","status":"draft","text":"Target sedang sibuk. Tidak bisa berinteraksi."}
-{"key":"5520","src":"d9a93ac876ca82b3","status":"draft","text":"Aksi tidak bisa digunakan. Item sudah mencapai collectability maksimum."}
+{"key":"5520","src":"d9a93ac876ca82b3","status":"draft","text":"Skill tidak bisa digunakan. Item sudah mencapai collectability maksimum."}
 {"key":"5521","src":"bad04337d3177e13","status":"draft","text":"Ikan yang belum tercatat di panduan ikanmu tidak bisa dipilih di daftar lepas."}
 {"key":"5522","src":"eb650479e4b3acaf","status":"draft","text":"Tidak bisa memakai daftar lepas di lokasi memancing yang belum ditemukan."}
 {"key":"5527","src":"9bab545d474dc370","status":"draft","text":"Daftar lepas hanya bisa dipakai di lokasi memancing yang ikannya tercatat di panduan ikan."}
 {"key":"5529","src":"190bdb4bfd0a53b9","status":"draft","text":"Kamu tidak memenuhi syarat untuk mengambil item ini."}
 {"key":"5530","src":"d7265f96c8dfeedf","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Ruang inventaris tidak cukup."}
-{"key":"5532","src":"d559bdc144d5332b","status":"draft","text":"Aksi tidak bisa digunakan. Stack <colortype(506)><edgecolortype(507)><sheet(Status,2778,0)><edgecolortype(0)><colortype(0)> tidak cukup."}
-{"key":"5534","src":"bc928eb742e2189c","status":"draft","text":"Tidak bisa meninggalkan spearfishing saat melakukan aksi."}
+{"key":"5532","src":"d559bdc144d5332b","status":"draft","text":"Skill tidak bisa digunakan. Stack <colortype(506)><edgecolortype(507)><sheet(Status,2778,0)><edgecolortype(0)><colortype(0)> tidak cukup."}
+{"key":"5534","src":"bc928eb742e2189c","status":"draft","text":"Tidak bisa meninggalkan spearfishing saat menggunakan skill."}
 {"key":"5537","src":"5189863bef41ce2c","status":"draft","text":"Tidak bisa menangkap ikan besar. <colortype(500)><edgecolortype(501)>Perception<edgecolortype(0)><colortype(0)> tidak cukup."}
 {"key":"5538","src":"2bd146fa7266a41f","status":"draft","text":"Tidak bisa menonaktifkan <sheet(Status,lnum1,0)> saat gathering."}
-{"key":"5539","src":"b60dbf9566df5185","status":"draft","text":"Tidak bisa meninggalkan titik gathering saat melakukan aksi."}
+{"key":"5539","src":"b60dbf9566df5185","status":"draft","text":"Tidak bisa meninggalkan titik gathering saat menggunakan skill."}
 {"key":"5544","src":"936cd35309b36254","status":"draft","text":"Kamu tidak bisa lagi mengambil <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"5545","src":"05c5d92dd9d1a7ee","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Gathering rate item ini 0%."}
-{"key":"5562","src":"f40331d701b906a2","status":"draft","text":"Aksi tidak bisa digunakan. <colortype(500)><edgecolortype(501)>Ambitious Lure<edgecolortype(0)><colortype(0)> tidak bisa digunakan setelah <colortype(500)><edgecolortype(501)>Modest Lure<edgecolortype(0)><colortype(0)>."}
-{"key":"5563","src":"0602139ca9e34f80","status":"draft","text":"Aksi tidak bisa digunakan. <colortype(500)><edgecolortype(501)>Modest Lure<edgecolortype(0)><colortype(0)> tidak bisa digunakan setelah <colortype(500)><edgecolortype(501)>Ambitious Lure<edgecolortype(0)><colortype(0)>."}
+{"key":"5562","src":"f40331d701b906a2","status":"draft","text":"Skill tidak bisa digunakan. <colortype(500)><edgecolortype(501)>Ambitious Lure<edgecolortype(0)><colortype(0)> tidak bisa digunakan setelah <colortype(500)><edgecolortype(501)>Modest Lure<edgecolortype(0)><colortype(0)>."}
+{"key":"5563","src":"0602139ca9e34f80","status":"draft","text":"Skill tidak bisa digunakan. <colortype(500)><edgecolortype(501)>Modest Lure<edgecolortype(0)><colortype(0)> tidak bisa digunakan setelah <colortype(500)><edgecolortype(501)>Ambitious Lure<edgecolortype(0)><colortype(0)>."}
 {"key":"5576","src":"09bb0303e6b5c54d","status":"draft","text":"Belum ada umpan yang dipilih. Umpan terakhir sudah tidak tersedia."}
-{"key":"5577","src":"bc45b9c30061a2f9","status":"draft","text":"Aksi ini tidak bisa digunakan saat memancing dengan swimbait."}
-{"key":"5578","src":"07883e1a1c2b934d","status":"draft","text":"Aksi ini tidak bisa digunakan selama <colortype(500)><edgecolortype(501)>Identical Cast<edgecolortype(0)><colortype(0)> aktif."}
-{"key":"5580","src":"476343798f362595","status":"draft","text":"Aksi ini tampaknya tidak berpengaruh."}
+{"key":"5577","src":"bc45b9c30061a2f9","status":"draft","text":"Skill ini tidak bisa digunakan saat memancing dengan swimbait."}
+{"key":"5578","src":"07883e1a1c2b934d","status":"draft","text":"Skill ini tidak bisa digunakan selama <colortype(500)><edgecolortype(501)>Identical Cast<edgecolortype(0)><colortype(0)> aktif."}
+{"key":"5580","src":"476343798f362595","status":"draft","text":"Skill ini tampaknya tidak berpengaruh."}
 {"key":"5585","src":"32eb8802ccff3822","status":"draft","text":"Tidak bisa memilih swimbait."}
 {"key":"5589","src":"79c7d245a3e65775","status":"draft","text":"Kamu tidak bisa menerima <ennoun(Item,3,lnum1,1,1)> dan melepas tangkapanmu."}
-{"key":"5601","src":"eb0a504b00c6bf65","status":"draft","text":"Tidak bisa mengundang ke fellowship. Pemain itu ada di daftar hitammu."}
+{"key":"5601","src":"eb0a504b00c6bf65","status":"draft","text":"Tidak bisa mengundang ke fellowship. Pemain itu ada di daftar blacklist-mu."}
 {"key":"5602","src":"86010c018a03fa35","status":"draft","text":"Terjadi kesalahan."}
 {"key":"5603","src":"11bb8ad44210395c","status":"draft","text":"Kamu tidak bisa membuat fellowship lagi."}
 {"key":"5604","src":"8a6be64c7ff618bf","status":"draft","text":"Nama fellowship melanggar aturan penamaan. Masukkan nama lain."}
 {"key":"5605","src":"1e7dade1dbfeb87f","status":"draft","text":"Nama fellowship mengandung kata terlarang."}
 {"key":"5607","src":"a2faac9dc5341e96","status":"draft","text":"Perintah tidak bisa dijalankan saat sedang terikat duty."}
 {"key":"5608","src":"7c23686a8ef1e8b9","status":"draft","text":"Fellowship tidak ditemukan."}
-{"key":"5624","src":"cfc2baa396013a63","status":"draft","text":"Tidak bisa menambah ke daftar hitam fellowship. Daftar penuh."}
+{"key":"5624","src":"cfc2baa396013a63","status":"draft","text":"Tidak bisa menambah ke daftar blacklist fellowship. Daftar penuh."}
 {"key":"5626","src":"fceb34113f31ce9e","status":"draft","text":"Tidak bisa keluar dari fellowship sebagai master. Alihkan hak master, lalu coba lagi."}
 {"key":"5630","src":"41060bc492629927","status":"draft","text":"Kamu tidak bisa bergabung dengan fellowship lagi."}
 {"key":"5631","src":"b752be71b8945c43","status":"draft","text":"Perekrutan sudah berakhir."}
 {"key":"5633","src":"304a16156f9d92c4","status":"draft","text":"Tidak bisa mengirim undangan fellowship. Status online pemain itu Busy."}
-{"key":"5634","src":"eb0a504b00c6bf65","status":"draft","text":"Tidak bisa mengundang ke fellowship. Pemain itu ada di daftar hitammu."}
-{"key":"5635","src":"1335b05658165ef2","status":"draft","text":"Tidak bisa bergabung dengan fellowship. Kamu masuk daftar hitam."}
+{"key":"5634","src":"eb0a504b00c6bf65","status":"draft","text":"Tidak bisa mengundang ke fellowship. Pemain itu ada di daftar blacklist-mu."}
+{"key":"5635","src":"1335b05658165ef2","status":"draft","text":"Tidak bisa bergabung dengan fellowship. Kamu masuk daftar blacklist."}
 {"key":"5636","src":"972f99ea2ba2fe05","status":"draft","text":"Tidak bisa mengundang pemain. Pemain itu tidak bisa bergabung dengan fellowship lagi."}
 {"key":"5639","src":"26aea81284c22e8b","status":"draft","text":"Pemain sudah menjadi anggota fellowship."}
 {"key":"5648","src":"999c5dc95da63854","status":"draft","text":"Tidak bisa memulai perekrutan fellowship. Tunggu sebentar, lalu coba lagi."}
-{"key":"5652","src":"fd04a1fb997d8cf4","status":"draft","text":"Pemain sudah ada di daftar hitam."}
+{"key":"5652","src":"fd04a1fb997d8cf4","status":"draft","text":"Pemain sudah ada di daftar blacklist."}
 {"key":"5654","src":"dd71925727cb7c6a","status":"draft","text":"Karakter free trial tidak bisa menulis di papan pesan selama 14 hari pertama sebagai anggota fellowship."}
-{"key":"5655","src":"0ff2effddda74d53","status":"draft","text":"Aksi tidak bisa dilakukan. Pemain itu sedang offline."}
+{"key":"5655","src":"0ff2effddda74d53","status":"draft","text":"Tindakan ini tidak bisa dilakukan. Pemain itu sedang offline."}
 {"key":"5656","src":"2aa45c75e11afc43","status":"draft","text":"Tidak bisa memasukkan ke grup. Pemain itu sudah keluar dari fellowship."}
 {"key":"5657","src":"48d4ab0f1fd4d366","status":"draft","text":"Kamu sudah menjadi anggota fellowship ini."}
 {"key":"5658","src":"f7f3e8b05aed9300","status":"draft","text":"Kamu tidak bisa bergabung dengan fellowship di Data Center-mu saat ini."}
@@ -1768,12 +1768,12 @@
 {"key":"5850","src":"a17c3f1d4f60f1bb","status":"draft","text":"Tidak bisa menyimpan potret. Karakter tidak masuk bingkai."}
 {"key":"5851","src":"6efc6fe1c2e1a32e","status":"draft","text":"Tidak bisa menyimpan potret. Kamu belum memenuhi syarat pengaturan yang dipilih."}
 {"key":"5853","src":"dffdfb900f855dd2","status":"draft","text":"Kamu sudah punya elemen potret itu."}
-{"key":"5855","src":"e670493683f7689f","status":"draft","text":"Informasi kartu petualang tidak bisa diambil."}
-{"key":"5856","src":"c55ff804ff57d0d3","status":"draft","text":"Tidak bisa menampilkan kartu petualang karena belum dibuat."}
-{"key":"5857","src":"c55ff804ff57d0d3","status":"draft","text":"Tidak bisa menampilkan kartu petualang karena belum dibuat."}
-{"key":"5858","src":"c3180dc1f8672e48","status":"draft","text":"Tidak bisa menampilkan kartu petualang karena batasan privasi."}
-{"key":"5859","src":"c3180dc1f8672e48","status":"draft","text":"Tidak bisa menampilkan kartu petualang karena batasan privasi."}
-{"key":"5860","src":"5e8a2e04765cafc4","status":"draft","text":"Tidak bisa menampilkan kartu petualang.<br>Petualang berada di data center lain atau datanya tidak bisa diambil."}
+{"key":"5855","src":"e670493683f7689f","status":"draft","text":"Informasi Adventurer Plate tidak bisa diambil."}
+{"key":"5856","src":"c55ff804ff57d0d3","status":"draft","text":"Tidak bisa menampilkan Adventurer Plate karena belum dibuat."}
+{"key":"5857","src":"c55ff804ff57d0d3","status":"draft","text":"Tidak bisa menampilkan Adventurer Plate karena belum dibuat."}
+{"key":"5858","src":"c3180dc1f8672e48","status":"draft","text":"Tidak bisa menampilkan Adventurer Plate karena batasan privasi."}
+{"key":"5859","src":"c3180dc1f8672e48","status":"draft","text":"Tidak bisa menampilkan Adventurer Plate karena batasan privasi."}
+{"key":"5860","src":"5e8a2e04765cafc4","status":"draft","text":"Tidak bisa menampilkan Adventurer Plate.<br>Petualang berada di data center lain atau datanya tidak bisa diambil."}
 {"key":"5861","src":"fe35c1ba90ccdfdc","status":"draft","text":"Tidak bisa menyimpan potret. Ekspresi karakter tidak masuk bingkai."}
 {"key":"5869","src":"1d62293246425989","status":"draft","text":"Kamu belum memenuhi syarat pengaturan yang dipilih."}
 {"key":"5870","src":"1d62293246425989","status":"draft","text":"Kamu belum memenuhi syarat pengaturan yang dipilih."}
@@ -1782,11 +1782,11 @@
 {"key":"5873","src":"057457b1767ca943","status":"draft","text":"Tidak bisa menyimpan karena pengaturan desain saling bertentangan."}
 {"key":"5874","src":"e1465020c0d1141e","status":"draft","text":"Potret sudah kedaluwarsa. Atur ulang potret, lalu coba lagi."}
 {"key":"5877","src":"55dfb30aba7cdd9e","status":"draft","text":"Potret tidak bisa diperbarui karena syarat belum terpenuhi. (<num(lnum1)>)"}
-{"key":"5878","src":"7cfd146e8f8972de","status":"draft","text":"<if([lnum1==5],Kartu petualang tidak bisa diperbarui karena data tidak valid. \\(<num(lnum1)>\\)<br>Periksa lingkungan bermainmu\\, lalu mulai ulang aplikasi.,Kartu petualang tidak bisa diperbarui karena syarat belum terpenuhi. \\(<num(lnum1)>\\))><if([lnum1==29],<br>Data perlengkapan saat ini tidak cocok dengan data yang diterapkan ke kartu petualang.<br>Coba perbarui atau pakai ulang gear set-mu.,)>"}
+{"key":"5878","src":"7cfd146e8f8972de","status":"draft","text":"<if([lnum1==5],Adventurer Plate tidak bisa diperbarui karena data tidak valid. \\(<num(lnum1)>\\)<br>Periksa lingkungan bermainmu\\, lalu mulai ulang aplikasi.,Adventurer Plate tidak bisa diperbarui karena syarat belum terpenuhi. \\(<num(lnum1)>\\))><if([lnum1==29],<br>Data perlengkapan saat ini tidak cocok dengan data yang diterapkan ke Adventurer Plate.<br>Coba perbarui atau pakai ulang gear set-mu.,)>"}
 {"key":"5880","src":"5736f3c36026d317","status":"draft","text":"Potret untuk gear set yang terhubung dengan glamour plate hanya bisa diperbarui di kota dan sanctuary."}
 {"key":"5881","src":"70f0f7e267b12312","status":"draft","text":"Tidak bisa membuka. Potret lain sedang diedit."}
 {"key":"5882","src":"372520019fe5a344","status":"draft","text":"Tidak bisa menyimpan potret. Senjata atau aksesori menghalangi kamera."}
-{"key":"5883","src":"510a420e058a3bff","status":"draft","text":"Hanya potret gear set yang sedang kamu pakai yang bisa diterapkan ke kartu petualang."}
+{"key":"5883","src":"510a420e058a3bff","status":"draft","text":"Hanya potret gear set yang sedang kamu pakai yang bisa diterapkan ke Adventurer Plate."}
 {"key":"5884","src":"dce1f38e236c514e","status":"draft","text":"Potret yang dipilih tidak bisa diterapkan karena masih ada kesalahan.<br>Lihat bantuan pop-up untuk informasi lebih lanjut."}
 {"key":"5885","src":"4e7ba7bf85d9176f","status":"draft","text":"Potret yang terhubung dengan glamour plate hanya bisa diterapkan di kota atau sanctuary."}
 {"key":"5886","src":"b903b166dd759d93","status":"draft","text":"Potret tidak bisa diperbarui karena pengaturan tidak kompatibel. <br>Pulihkan pengaturan bawaan dari menu Potret."}
@@ -1863,7 +1863,7 @@
 {"key":"6100","src":"65a930f3a614d50a","status":"draft","text":"Kamu tidak bisa mendaftar untuk tanah lain sebelum semua properti/pengembalian dana yang tertunda diambil."}
 {"key":"6101","src":"de775c7d80d60cb4","status":"draft","text":"Tindakan perumahan gagal. Coba lagi nanti."}
 {"key":"6102","src":"d7514845e898cc7c","status":"draft","text":"Kamu tidak bisa membeli tanah atas nama free company yang sudah kamu tinggalkan."}
-{"key":"6103","src":"169ccd5659812d3c","status":"draft","text":"Tidak bisa berbagi estate dengan <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>. Karakter ini ada di daftar hitam."}
+{"key":"6103","src":"169ccd5659812d3c","status":"draft","text":"Tidak bisa berbagi estate dengan <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>. Karakter ini ada di daftar blacklist."}
 {"key":"6104","src":"242c99dd4b0476f1","status":"draft","text":"Tidak bisa masuk. Kamu dilarang memasuki properti ini."}
 {"key":"6105","src":"cc5e0dfca6d85cde","status":"draft","text":"Fitur tidak tersedia. Kamu tidak punya wewenang yang diperlukan."}
 {"key":"6106","src":"bb4d4d2071cd1346","status":"draft","text":"Tidak bisa menambahkan <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> ke daftar karakter terlarangmu."}
@@ -1892,7 +1892,7 @@
 {"key":"7010","src":"e94f3a38d5d7580a","status":"draft","text":"Tidak bisa mengundang ke Novice Network. Channel sedang membatasi peserta untuk sementara."}
 {"key":"7012","src":"db4a63f357fd28bb","status":"draft","text":"Tidak bisa melepas status mentor saat sedang terikat duty."}
 {"key":"7014","src":"5cac0e738babf932","status":"draft","text":"Tidak bisa mengeluarkan. Alasan yang dikirim mengandung bahasa terlarang."}
-{"key":"7015","src":"1178bc32b0b43919","status":"draft","text":"Tidak bisa mengundang ke Novice Network. Pemain itu ada di daftar hitammu."}
+{"key":"7015","src":"1178bc32b0b43919","status":"draft","text":"Tidak bisa mengundang ke Novice Network. Pemain itu ada di daftar blacklist-mu."}
 {"key":"7016","src":"b2bfceed92cc9666","status":"draft","text":"Tidak bisa mengundang ke Novice Network"}
 {"key":"7017","src":"0aaf9248d68ee894","status":"draft","text":"Tidak bisa mengundang ke Novice Network. Pemain itu sudah diundang."}
 {"key":"7018","src":"338c4f04757e9cb7","status":"draft","text":"Tidak bisa mengundang ke Novice Network saat ini."}
@@ -1959,7 +1959,7 @@
 {"key":"7289","src":"d1d1642007ad3142","status":"draft","text":"Perintah tidak bisa dijalankan. Data simpanan ini memuat catatan percobaan yang gagal."}
 {"key":"7291","src":"b6623344c603bd8f","status":"draft","text":"Persembahan sakramentalmu belum cukup untuk memanggil Eminent Grief."}
 {"key":"7292","src":"cf11d569e8b2e121","status":"draft","text":"Kamu tidak punya persembahan ini lagi."}
-{"key":"7312","src":"73d72e395d8f5351","status":"draft","text":"Aksi itu tidak bisa digunakan."}
+{"key":"7312","src":"73d72e395d8f5351","status":"draft","text":"Skill itu tidak bisa digunakan."}
 {"key":"7313","src":"8bde7e937a405a1b","status":"draft","text":"Tidak bisa melakukan cek kesiapan. Kamu bukan leader party."}
 {"key":"7314","src":"5023b9acb9c1a093","status":"draft","text":"<sound(0,47)>Status party berubah.<br>Cek kesiapan mode ansambel akan dibatalkan."}
 {"key":"7326","src":"5545bff118f26705","status":"draft","text":"Tidak bisa mengundang. Pemain itu bukan party leader."}
@@ -1975,7 +1975,7 @@
 {"key":"7336","src":"0d5e123fff73fab4","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party-mu."}
 {"key":"7337","src":"16314050705ffa9d","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party mereka."}
 {"key":"7338","src":"0a96aa7ee63cf708","status":"draft","text":"Tidak bisa mengundang ke custom match."}
-{"key":"7339","src":"570980c184d141db","status":"draft","text":"Tidak bisa mengundang. Pemain itu ada di daftar hitammu."}
+{"key":"7339","src":"570980c184d141db","status":"draft","text":"Tidak bisa mengundang. Pemain itu ada di daftar blacklist-mu."}
 {"key":"7340","src":"496747f919393d05","status":"draft","text":"Tidak bisa mengundang. Tidak ada karakter dengan nama itu yang online atau berada di area yang ditentukan."}
 {"key":"7341","src":"692e4198fccae784","status":"draft","text":"Tidak bisa mengatur custom match. Kamu bukan leader pertandingan."}
 {"key":"7342","src":"bb4977993df8f3ec","status":"draft","text":"Tidak bisa mengundang. Status online-mu diatur ke Busy."}
@@ -2007,7 +2007,7 @@
 {"key":"7422","src":"fe183496b1f53373","status":"draft","text":"Kamu terlalu jauh dari lawanmu."}
 {"key":"7423","src":"73f0d43be050a7bc","status":"draft","text":"Tidak bisa menantang duel saat companion dipanggil."}
 {"key":"7424","src":"ba7d5865ec101900","status":"draft","text":"Tidak bisa menantang duel saat companion milik <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> dipanggil."}
-{"key":"7425","src":"9d5b25f066bd82f5","status":"draft","text":"Tidak bisa menantang duel. Pemain itu ada di daftar hitammu."}
+{"key":"7425","src":"9d5b25f066bd82f5","status":"draft","text":"Tidak bisa menantang duel. Pemain itu ada di daftar blacklist-mu."}
 {"key":"7426","src":"1f133a7a756627c0","status":"draft","text":"Tidak bisa menantang duel."}
 {"key":"7427","src":"cdc78cd1cd63dcc7","status":"draft","text":"Tantangan duel ditolak. Kamu meninggalkan area."}
 {"key":"7428","src":"a708a073d335105e","status":"draft","text":"Duel dibatalkan."}
@@ -2093,7 +2093,7 @@
 {"key":"7586","src":"d8961f4e92da4ff9","status":"draft","text":"Penuhi syarat untuk dua duty atau lebih."}
 {"key":"7587","src":"6ced2daeda07d204","status":"draft","text":"Tidak bisa mendaftar saat berada dalam party lintas world."}
 {"key":"7588","src":"a24261fe9227e6c8","status":"draft","text":"Tidak sedang mengikuti GATE terkait."}
-{"key":"7589","src":"7230aed76334c1c5","status":"draft","text":"Peringkat Dan ke-1 atau Lebih Tinggi"}
+{"key":"7589","src":"7230aed76334c1c5","status":"draft","text":"Rank 1st Dan atau Lebih Tinggi"}
 {"key":"7601","src":"31f02c30c39d54d9","status":"draft","text":"Perubahan dibuang."}
 {"key":"7611","src":"5e15bd1afed96566","status":"draft","text":"Perintah tidak bisa dijalankan. Hanya leader party yang bisa membuat tim PvP."}
 {"key":"7612","src":"e73f061d02d0ce4a","status":"draft","text":"Tidak bisa membuat tim PvP. Ada anggota party yang sudah tergabung dalam tim PvP."}
@@ -2112,7 +2112,7 @@
 {"key":"7633","src":"30398f041df63efe","status":"draft","text":"Tidak bisa mengonfirmasi pembuatan tim PvP. PvP belum terbuka."}
 {"key":"7638","src":"0adf01e20b2fd95b","status":"draft","text":"Tidak bisa mengundang pemain."}
 {"key":"7639","src":"8959b25d431eb072","status":"draft","text":"Tidak bisa mengundang pemain. Tim sudah penuh."}
-{"key":"7640","src":"75ceefb3e12e7c63","status":"draft","text":"Tidak bisa mengundang ke tim PvP. Pemain itu ada di daftar hitammu."}
+{"key":"7640","src":"75ceefb3e12e7c63","status":"draft","text":"Tidak bisa mengundang ke tim PvP. Pemain itu ada di daftar blacklist-mu."}
 {"key":"7641","src":"ea316f0ed04a5e35","status":"draft","text":"Tidak bisa mengundang. Pemain itu sudah tergabung dalam tim PvP lain."}
 {"key":"7642","src":"21ff45500e25bb81","status":"draft","text":"Tidak bisa mengundang pemain yang sudah diundang ke tim PvP-mu."}
 {"key":"7643","src":"680ddcbfcade3897","status":"draft","text":"Tidak bisa mengundang pemain. Jumlah undangan yang dikirim sudah maksimum."}
@@ -2241,7 +2241,7 @@
 {"key":"7927","src":"d23fc5f3f766c936","status":"draft","text":"Semua anggota party harus blue mage."}
 {"key":"7931","src":"dcbf5cb7a6a53cc9","status":"draft","text":"Alarm keberangkatan tidak bisa dipasang lebih dari 24 jam sebelumnya."}
 {"key":"7932","src":"6299622761f23af7","status":"draft","text":"Kamu tidak memenuhi syarat untuk mendapatkan gatherers' scrip. Pastikan kamu sudah menyelesaikan sidequest “Inscrutable Tastes”."}
-{"key":"7933","src":"b25f5af479746ef9","status":"draft","text":"Aksi itu tidak bisa digunakan tepat sebelum atau sesudah kapal berpindah area."}
+{"key":"7933","src":"b25f5af479746ef9","status":"draft","text":"Skill itu tidak bisa digunakan tepat sebelum atau sesudah kapal berpindah area."}
 {"key":"7934","src":"e991149b9bc43d32","status":"draft","text":"Tidak bisa mendaftar. Kamu baru saja meninggalkan pelayaran dan harus menunggu sebelum bisa naik lagi."}
 {"key":"7935","src":"c9d401d70f7e22b2","status":"draft","text":"Ruby Route kini bisa diakses."}
 {"key":"7952","src":"5fc43b636640a397","status":"draft","text":"Tidak bisa mengonversi. Kamu bukan leader party."}
@@ -2291,7 +2291,7 @@
 {"key":"9124","src":"7dfc59f24c9d2065","status":"draft","text":"Berbagi konfigurasi hanya bisa digunakan di sanctuary."}
 {"key":"9125","src":"9d3f0bbe22f95f49","status":"draft","text":"Data tidak bisa diunggah karena berisi konten yang tidak pantas. Ubah komentarmu, lalu coba lagi."}
 {"key":"9150","src":"9c60cc59f2c68f1d","status":"draft","text":"Untuk menggunakan <italic(1)>Tales of Adventure<italic(0)> ini, kamu harus punya setidaknya satu class atau job di level 90 ke atas."}
-{"key":"9151","src":"ded3a82716ad266e","status":"draft","text":"Untuk menggunakan item ini, kamu harus menyelesaikan quest main scenario “<sheet(Quest,70000,0)>” dulu."}
+{"key":"9151","src":"ded3a82716ad266e","status":"draft","text":"Untuk menggunakan item ini, kamu harus menyelesaikan quest skenario utama “<sheet(Quest,70000,0)>” dulu."}
 {"key":"9199","src":"757b7c14b31b7a28","status":"draft","text":"Tidak ada anggota yang memenuhi syarat menjadi master baru.<br>Bubarkan linkshell lintas world ini, atau undang anggota baru sebelum keluar."}
 {"key":"9200","src":"60dad2cc49238c1c","status":"draft","text":"Hak master linkshell lintas world tidak bisa diberikan kepada anggota di data center lain."}
 {"key":"9240","src":"8d155151d948d40b","status":"draft","text":"Nama linkshell harus berisi huruf atau angka."}
@@ -2309,7 +2309,7 @@
 {"key":"9253","src":"8bd37756f77db27e","status":"draft","text":"Tidak bisa mengubah nama linkshell lintas world."}
 {"key":"9257","src":"ed4a278a80d9821f","status":"draft","text":"Tidak bisa membubarkan linkshell lintas world."}
 {"key":"9259","src":"06cd12ab52fa3f41","status":"draft","text":"Tidak bisa menambah anggota baru. Daftar anggota linkshell lintas world sudah penuh."}
-{"key":"9260","src":"8d9726d39e3664c8","status":"draft","text":"Tidak bisa mengundang ke linkshell lintas world. Pemain itu ada di daftar hitammu."}
+{"key":"9260","src":"8d9726d39e3664c8","status":"draft","text":"Tidak bisa mengundang ke linkshell lintas world. Pemain itu ada di daftar blacklist-mu."}
 {"key":"9261","src":"d9d5c4a5a3021edc","status":"draft","text":"Tidak bisa mengundang ke linkshell lintas world."}
 {"key":"9262","src":"340e5546c350f215","status":"draft","text":"Pemain itu sudah menjadi anggota linkshell lintas world."}
 {"key":"9263","src":"650a3dc4a76caf90","status":"draft","text":"Orang yang kamu undang tidak bisa bergabung dengan linkshell lintas world lagi."}
@@ -2329,10 +2329,10 @@
 {"key":"9296","src":"19ff247f9b54065a","status":"draft","text":"Tidak bisa membuat linkshell baru. Tunggu sebentar, lalu coba lagi."}
 {"key":"9297","src":"d9d5c4a5a3021edc","status":"draft","text":"Tidak bisa mengundang ke linkshell lintas world."}
 {"key":"9298","src":"d18896c2a2e406f3","status":"draft","text":"Menyambung ulang ke chat linkshell lintas world. Pindah ke area lain."}
-{"key":"9301","src":"9f7f5085be97f9a6","status":"draft","text":"Aksi tidak bisa digunakan. Aksi belum diaktifkan."}
+{"key":"9301","src":"9f7f5085be97f9a6","status":"draft","text":"Skill tidak bisa digunakan. Skill belum diaktifkan."}
 {"key":"9306","src":"224a38182f681b56","status":"draft","text":"Spell tidak bisa dihapus selama masih cooldown."}
 {"key":"9307","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
-{"key":"9308","src":"e31148b8d5e52ea8","status":"draft","text":"Aksi tidak bisa dihapus dari set selama efeknya aktif."}
+{"key":"9308","src":"e31148b8d5e52ea8","status":"draft","text":"Skill tidak bisa dihapus dari set selama efeknya aktif."}
 {"key":"9372","src":"5cd9242965f15a4f","status":"draft","text":"Tidak bisa teleport. Pasanganmu berada di lokasi berbahaya."}
 {"key":"9373","src":"649b90722b6a5a06","status":"draft","text":"Tidak bisa teleport. Pasanganmu tidak berada di server yang sama."}
 {"key":"9374","src":"a619e59405104ccb","status":"draft","text":"Tidak bisa teleport. Pasanganmu sudah log out."}
@@ -2347,29 +2347,29 @@
 {"key":"9383","src":"dc8b0c7ca7ddf95e","status":"draft","text":"Lokasi pasanganmu sedang tidak bisa diakses. Teleport ke lokasi terdekat."}
 {"key":"9384","src":"b4c6afa0a15e2ecc","status":"draft","text":"Pasanganmu sedang di bawah air. Teleport ke lokasi terdekat."}
 {"key":"9387","src":"b6e817ff6cfb9dd0","status":"draft","text":"Lokasi pasanganmu sedang tidak bisa diakses. Kamu belum menyelesaikan quest yang dibutuhkan untuk memasuki area itu."}
-{"key":"9388","src":"5c67d10fb802215f","status":"draft","text":"Tidak bisa menambah blue magic lagi ke aksi aktif."}
-{"key":"9389","src":"245226414b895d9f","status":"draft","text":"Tidak bisa menambah aksi PvP tambahan lagi."}
+{"key":"9388","src":"5c67d10fb802215f","status":"draft","text":"Tidak bisa menambah blue magic lagi ke skill aktif."}
+{"key":"9389","src":"245226414b895d9f","status":"draft","text":"Tidak bisa menambah skill PvP tambahan lagi."}
 {"key":"9394","src":"568e4e32885b3988","status":"draft","text":"Bombard sudah mencapai tingkat mudah terbakar maksimum!"}
 {"key":"9396","src":"6d97ed67cd00baa0","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)>. Ruang inventaris tidak cukup."}
 {"key":"9401","src":"9bc983c214feee3b","status":"draft","text":"Fitur ini hanya tersedia untuk karakter yang berada di Home World-nya."}
 {"key":"9402","src":"c0d5ac2c8a3c5bcb","status":"draft","text":"Fitur itu hanya bisa digunakan dengan karakter yang sedang berada di Home World-nya."}
 {"key":"9403","src":"c0d5ac2c8a3c5bcb","status":"draft","text":"Fitur itu hanya bisa digunakan dengan karakter yang sedang berada di Home World-nya."}
 {"key":"9404","src":"28aef39b78036c12","status":"draft","text":"Fitur itu tidak tersedia saat menunggu kunjungan ke World lain."}
-{"key":"9405","src":"8227e64fd866abd6","status":"draft","text":"World tujuan tidak lagi tersedia. World Visit dibatalkan."}
+{"key":"9405","src":"8227e64fd866abd6","status":"draft","text":"World tujuan tidak lagi tersedia. Kunjungan World dibatalkan."}
 {"key":"9406","src":"4346b770e18e4fc8","status":"draft","text":"Tidak bisa mengikuti GATE yang sudah didaftarkan di World lain."}
 {"key":"9407","src":"b48a00a99aafec53","status":"draft","text":"World saat ini tidak bisa dipilih sebagai tujuan."}
 {"key":"9408","src":"223266f6c952f09f","status":"draft","text":"<string(lstr1)> sedang tidak bisa dikunjungi."}
 {"key":"9409","src":"88ad87192e0c83b5","status":"draft","text":"Fitur itu tidak tersedia saat berada dalam party."}
-{"key":"9410","src":"d0ba04be5b9dc506","status":"draft","text":"Terjadi kesalahan saat mencoba World Visit.<br>Coba lagi nanti."}
-{"key":"9411","src":"4984323890a6173d","status":"draft","text":"Terjadi kesalahan. World Visit dibatalkan.<br>Coba lagi nanti."}
-{"key":"9412","src":"09471341682ba8c9","status":"draft","text":"World Visit dibatalkan."}
-{"key":"9413","src":"b088e675e465b40a","status":"draft","text":"World Visit sedang diblokir.<br>Jika kamu tidak tahu kenapa menerima pesan ini, kunjungi pusat bantuan."}
+{"key":"9410","src":"d0ba04be5b9dc506","status":"draft","text":"Terjadi kesalahan saat mencoba Kunjungan World.<br>Coba lagi nanti."}
+{"key":"9411","src":"4984323890a6173d","status":"draft","text":"Terjadi kesalahan. Kunjungan World dibatalkan.<br>Coba lagi nanti."}
+{"key":"9412","src":"09471341682ba8c9","status":"draft","text":"Kunjungan World dibatalkan."}
+{"key":"9413","src":"b088e675e465b40a","status":"draft","text":"Kunjungan World sedang diblokir.<br>Jika kamu tidak tahu kenapa menerima pesan ini, kunjungi pusat bantuan."}
 {"key":"9416","src":"6bd8ec37885d4bf8","status":"draft","text":"Kamu harus bermain sendiri atau dalam party lintas world untuk menggunakan fitur ini."}
 {"key":"9417","src":"9510223d5498e652","status":"draft","text":"Fitur itu hanya bisa digunakan dengan karakter yang sedang berada di Home Data Center-nya."}
 {"key":"9418","src":"b4ab16f0279c34f3","status":"draft","text":"Hasil tidak bisa diambil. Karakter berada di data center lain."}
 {"key":"9419","src":"27e96a97e1bb6924","status":"draft","text":"World ini sedang padat. Karakter dari World lain tidak bisa berkunjung saat ini."}
 {"key":"9420","src":"0387780330fc8245","status":"draft","text":"Tujuan tidak tersedia karena World sedang padat."}
-{"key":"9421","src":"cd327edd9eae4208","status":"draft","text":"World berada di data center yang sama. Gunakan sistem World Visit."}
+{"key":"9421","src":"cd327edd9eae4208","status":"draft","text":"World berada di data center yang sama. Gunakan sistem Kunjungan World."}
 {"key":"9422","src":"53d24160b432248b","status":"draft","text":"Home World-mu tidak bisa dipilih sebagai tujuan."}
 {"key":"9423","src":"073ab539266931b4","status":"draft","text":"Home World-mu sedang mengalami gangguan server."}
 {"key":"9424","src":"9466b168fce92b95","status":"draft","text":"Tidak bisa mengunjungi World. Perpindahan karakter sedang dibatasi saat ini."}
@@ -2385,8 +2385,8 @@
 {"key":"9461","src":"809613ea036b14ea","status":"draft","text":"Avatar tidak bisa menemanimu dalam duty ini."}
 {"key":"9464","src":"ce3c0ddf83119773","status":"draft","text":"Tidak ada anggota pengganti. Duty akan dimulai dengan party saat ini."}
 {"key":"9465","src":"e8c6bde53c4f0200","status":"draft","text":"Opsi Dukungan Duty akan tersedia di pembaruan mendatang."}
-{"key":"9480","src":"77fc81e163b5031d","status":"draft","text":"Tidak bisa memasang variant action yang sama untuk Aksi I dan II."}
-{"key":"9481","src":"da80a74dea1f236c","status":"draft","text":"Aksi ini tidak bisa digunakan dengan class saat ini."}
+{"key":"9480","src":"77fc81e163b5031d","status":"draft","text":"Tidak bisa memasang variant action yang sama untuk Skill I dan II."}
+{"key":"9481","src":"da80a74dea1f236c","status":"draft","text":"Skill ini tidak bisa digunakan dengan class saat ini."}
 {"key":"9485","src":"3afd6e645d45f71e","status":"draft","text":"Duty atau kategori ini belum terbuka."}
 {"key":"9601","src":"8b40da6ae0b6ed58","status":"draft","text":"Tidak bisa berganti ke Disciple of War atau Magic di bawah level 71 saat menjalani duty ini."}
 {"key":"9611","src":"5d26712796517784","status":"draft","text":"Hanya leader party yang bisa mendaftar duty."}
@@ -2411,7 +2411,7 @@
 {"key":"9657","src":"60e0748738cebcdf","status":"draft","text":"Lost finds holster tidak bisa diperbarui."}
 {"key":"9659","src":"0d9b670aa4fc390f","status":"draft","text":"Tidak bisa memperbarui. Tunggu sebentar, lalu coba lagi."}
 {"key":"9660","src":"42c02b7ef7acfdd4","status":"draft","text":"Charge untuk lost action itu sudah habis."}
-{"key":"9664","src":"1da73d6ee118957e","status":"draft","text":"Lost finds holster tidak bisa menampung aksi lagi."}
+{"key":"9664","src":"1da73d6ee118957e","status":"draft","text":"Lost finds holster tidak bisa menampung skill lagi."}
 {"key":"9668","src":"c35c91120b95df70","status":"draft","text":"Kamu sudah mengubah lost action ini menjadi duty action."}
 {"key":"9669","src":"ef7c5fe94dcd1d37","status":"draft","text":"Ada anggota party yang menerima tantangan duel. Pendaftaran untuk duty berikut dibatalkan:<br><sheet(DynamicEvent,lnum1,11)>"}
 {"key":"9680","src":"a5acba51a230fc2b","status":"draft","text":"Tidak bisa mendapatkan item. Class atau job-mu saat ini tidak memenuhi syarat partisipasi."}
@@ -2420,15 +2420,15 @@
 {"key":"9703","src":"49ffef810c248bc0","status":"draft","text":"Kamu sudah membuat catatan tentang subjek ini."}
 {"key":"9705","src":"4344b2b95a226a4b","status":"draft","text":"Tidak ada Aethernet shard lain yang bisa kamu gunakan di wilayah ini. "}
 {"key":"9706","src":"c83f90236e6dbec0","status":"draft","text":"Tidak ada entri yang bisa ditampilkan."}
-{"key":"9710","src":"d8844e36386112e1","status":"draft","text":"Tidak bisa menambahkan ke daftar hitam. Kontak berasal dari login sebelumnya."}
-{"key":"9711","src":"5e317dd1ee82be97","status":"draft","text":"Komentar daftar hitam gagal disimpan."}
-{"key":"9716","src":"c990b01e9863b883","status":"draft","text":"Komentar daftar bisu gagal diperbarui."}
-{"key":"9720","src":"c53678ceeec0e004","status":"draft","text":"Teman tidak bisa dibisukan. Hapus dari daftar teman, lalu coba lagi."}
-{"key":"9721","src":"add21e07d6705850","status":"draft","text":"Karakter dari daftar hitam tidak bisa dibisukan."}
-{"key":"9722","src":"9c72bb0dccb4a14d","status":"draft","text":"Karakter ini sudah dibisukan."}
-{"key":"9723","src":"2c7b69e142de1970","status":"draft","text":"Daftar bisumu penuh."}
-{"key":"9724","src":"507786f9bd80ddee","status":"draft","text":"Tidak bisa menambahkan ke daftar bisu."}
-{"key":"9726","src":"bf29007766ef7c21","status":"draft","text":"Tidak bisa menghapus dari daftar bisu."}
+{"key":"9710","src":"d8844e36386112e1","status":"draft","text":"Tidak bisa menambahkan ke daftar blacklist. Kontak berasal dari login sebelumnya."}
+{"key":"9711","src":"5e317dd1ee82be97","status":"draft","text":"Komentar daftar blacklist gagal disimpan."}
+{"key":"9716","src":"c990b01e9863b883","status":"draft","text":"Komentar daftar mute gagal diperbarui."}
+{"key":"9720","src":"c53678ceeec0e004","status":"draft","text":"Teman tidak bisa di-mute. Hapus dari daftar teman, lalu coba lagi."}
+{"key":"9721","src":"add21e07d6705850","status":"draft","text":"Karakter dari daftar blacklist tidak bisa di-mute."}
+{"key":"9722","src":"9c72bb0dccb4a14d","status":"draft","text":"Karakter ini sudah di-mute."}
+{"key":"9723","src":"2c7b69e142de1970","status":"draft","text":"Daftar mute-mu penuh."}
+{"key":"9724","src":"507786f9bd80ddee","status":"draft","text":"Tidak bisa menambahkan ke daftar mute."}
+{"key":"9726","src":"bf29007766ef7c21","status":"draft","text":"Tidak bisa menghapus dari daftar mute."}
 {"key":"9731","src":"98d5ba2d07132ad8","status":"draft","text":"Kata yang dimasukkan terlalu pendek."}
 {"key":"9732","src":"eb0db7880d0721cd","status":"draft","text":"Kata yang dimasukkan terlalu panjang."}
 {"key":"9733","src":"4129e67f52b4ba04","status":"draft","text":"Kata tidak boleh berisi spasi."}
@@ -2438,7 +2438,7 @@
 {"key":"9739","src":"7594c47fe578bafe","status":"draft","text":"Perintah tidak bisa dijalankan saat daftar filter kata terbuka."}
 {"key":"9740","src":"2dfaef914c141425","status":"draft","text":"Perintah tidak bisa dijalankan saat mengedit filter."}
 {"key":"9742","src":"9cfd81b1ef2dac1d","status":"draft","text":"Daftar filter kata penuh."}
-{"key":"9743","src":"e17316410723439d","status":"draft","text":"Tidak bisa mengirim /tell. Karakter ini dibisukan. "}
+{"key":"9743","src":"e17316410723439d","status":"draft","text":"Tidak bisa mengirim /tell. Karakter ini di-mute. "}
 {"key":"9744","src":"c93a42a93e584f86","status":"draft","text":"Tidak bisa menambahkan ke daftar teman. Calon teman berada di area lain."}
 {"key":"9745","src":"690b94b8c6a19b14","status":"draft","text":"Komentar tidak bisa disimpan karena perbedaan versi."}
 {"key":"9753","src":"029ff078a88e0afa","status":"draft","text":"Kamu harus menyelesaikan quest tertentu untuk melanjutkan."}
@@ -2446,7 +2446,7 @@
 {"key":"9922","src":"50e1c2229341f302","status":"draft","text":"Bahan tidak cukup."}
 {"key":"9923","src":"8890728e184fc698","status":"draft","text":"Pilih bahan."}
 {"key":"9924","src":"4082a73e355cb162","status":"draft","text":"Hasil panen tidak cukup."}
-{"key":"9929","src":"5dc304bc85899ce4","status":"draft","text":"Aksi tidak bisa digunakan. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
+{"key":"9929","src":"5dc304bc85899ce4","status":"draft","text":"Skill tidak bisa digunakan. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"9930","src":"9430e9ca545be855","status":"draft","text":"Kamu tidak bisa menerima semua <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"9931","src":"7f5b6ae0e8673d99","status":"draft","text":"Tidak bisa mengambil semua bahan. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"9934","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
@@ -2459,10 +2459,10 @@
 {"key":"9942","src":"6c39067682041bc1","status":"draft","text":"Parameter ekspedisi tidak bisa diubah. Kamu belum mengambil bahan yang terkumpul."}
 {"key":"9944","src":"640d3bba1f600b79","status":"draft","text":"Bahan tidak cukup untuk menyelesaikan produksi semua kerajinan yang dijadwalkan."}
 {"key":"9945","src":"847d0396cae96237","status":"draft","text":"Tidak bisa mengatur agenda. Waktu tidak cukup untuk memproduksi kerajinan yang dipilih."}
-{"key":"9950","src":"effc0324acb5c183","status":"draft","text":"Kamu tidak punya item yang cocok untuk aksi ini."}
+{"key":"9950","src":"effc0324acb5c183","status":"draft","text":"Kamu tidak punya item yang cocok untuk skill ini."}
 {"key":"9951","src":"3d79d24b8603fe53","status":"draft","text":"Lahan tidak bisa diakses karena sedang dirawat produce producer."}
-{"key":"9952","src":"fc620c7a9c011b77","status":"draft","text":"Aksi tidak bisa dilakukan. Kamu harus mengambil hasil panen dari produce producer dulu."}
-{"key":"9953","src":"5dc304bc85899ce4","status":"draft","text":"Aksi tidak bisa digunakan. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
+{"key":"9952","src":"fc620c7a9c011b77","status":"draft","text":"Tindakan ini tidak bisa dilakukan. Kamu harus mengambil hasil panen dari produce producer dulu."}
+{"key":"9953","src":"5dc304bc85899ce4","status":"draft","text":"Skill tidak bisa digunakan. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"9956","src":"4bae7a6dd086eb04","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu harus mengambil hasil panen dulu."}
 {"key":"9957","src":"9f228eb6369f3968","status":"draft","text":"Hasil panen tidak bisa diambil. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"9969","src":"91715b925d59052a","status":"draft","text":"Bangunan tidak bisa dipindahkan. Lokasi yang dipilih sedang dalam pembangunan."}
@@ -2471,8 +2471,8 @@
 {"key":"9975","src":"8d45ab41ca942d85","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> tidak mempan terhadap <ennoun(BNpcName,3,lnum2,1,1)>... "}
 {"key":"9979","src":"8682711aa56ecbd4","status":"draft","text":"Target di luar jangkauan."}
 {"key":"9983","src":"b3e2ff549c1b210c","status":"draft","text":"Karena beban server sangat tinggi, kamu tidak bisa pergi ke island sanctuary. Coba lagi nanti."}
-{"key":"9990","src":"8adecd342574af86","status":"draft","text":"Aksi tidak bisa digunakan. Kamu harus memilih item dulu."}
-{"key":"9991","src":"2a5b7b19cb694538","status":"draft","text":"Aksi tidak bisa digunakan. Item tidak cukup."}
+{"key":"9990","src":"8adecd342574af86","status":"draft","text":"Skill tidak bisa digunakan. Kamu harus memilih item dulu."}
+{"key":"9991","src":"2a5b7b19cb694538","status":"draft","text":"Skill tidak bisa digunakan. Item tidak cukup."}
 {"key":"9992","src":"155c6c0bb253ca3f","status":"draft","text":"Perintah tidak bisa dijalankan. Durasi dan lokasi ekspedisi tidak diubah."}
 {"key":"10099","src":"b0af4930ed513e00","status":"draft","text":"<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> tidak punya dark matter yang dibutuhkan untuk perbaikan."}
 {"key":"10100","src":"d073238e6a598fab","status":"draft","text":"<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> tidak punya class atau level yang dibutuhkan untuk memperbaiki perlengkapan yang dipakai <if(gnum7,<sheet(ObjStr,gnum7,0)>,gstr2)>."}
@@ -2662,7 +2662,7 @@
 {"key":"11230","src":"cd6b6ef2858c5073","status":"draft","text":"Job/class saat ini tidak berlaku."}
 {"key":"11252","src":"4c58b35df1224c5e","status":"draft","text":"Dahan indahmu sudah ada di sisimu dan memberimu pertolongan.<br>Jangan serakah."}
 {"key":"11257","src":"0067aed9a8c18962","status":"draft","text":"Peti ini terkunci rapat. Kamu tidak punya item atau wewenang yang dibutuhkan untuk membukanya."}
-{"key":"11258","src":"69d1eac953eedd5d","status":"draft","text":"Peti harta karun tidak bisa dibuka. Inventarismu penuh."}
+{"key":"11258","src":"69d1eac953eedd5d","status":"draft","text":"Peti harta tidak bisa dibuka. Inventarismu penuh."}
 {"key":"11284","src":"cf303a5b65e5e117","status":"draft","text":"Tidak bisa mengonversi. Data simpanan saat ini memuat catatan percobaan yang gagal."}
 {"key":"11289","src":"dabf30fb8346db48","status":"draft","text":"Tidak bisa dijadikan ikon."}
 {"key":"11290","src":"628ae8fdb674e466","status":"draft","text":"Tidak ada perlengkapan yang bisa diperbaiki."}

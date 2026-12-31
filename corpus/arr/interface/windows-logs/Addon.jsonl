@@ -179,21 +179,21 @@
 {"key":"11626","src":"f11fe173a3b3ac5b","status":"draft","text":"Elemental EXP yang bisa didapat ditampilkan di area yang sesuai."}
 {"key":"13409","src":"64b5791a58e5eb9f","status":"draft","text":"BAHAN"}
 {"key":"13410","src":"271def5e9bd016dd","status":"draft","text":"CRYSTAL"}
-{"key":"13411","src":"6604c048deb81c3c","status":"draft","text":"Centered<br>Menaikkan peluang berhasil aksi sebesar 25%."}
+{"key":"13411","src":"6604c048deb81c3c","status":"draft","text":"Centered<br>Menaikkan peluang berhasil skill sebesar 25%."}
 {"key":"13412","src":"d662361bbae899c3","status":"draft","text":"Sturdy<br>Mengurangi penurunan <colortype(506)><edgecolortype(507)>durability<edgecolortype(0)><colortype(0)> sebesar 50%."}
 {"key":"13413","src":"fb0926ff0e9c8510","status":"draft","text":"Pliant<br>Mengurangi biaya CP sebesar 50%."}
 {"key":"13414","src":"2fdef3f2c42c51ff","status":"draft","text":"Perhitungan"}
 {"key":"13415","src":"f081472a40b6fd9d","status":"draft","text":"Perhitungan Efisiensi"}
 {"key":"13417","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
-{"key":"13420","src":"09d5eb30b226e703","status":"draft","text":"Kamu belum mempelajari aksi ini."}
-{"key":"13421","src":"d1b3e88bd91b827b","status":"draft","text":"Aksi ini tidak bisa digunakan sekarang."}
+{"key":"13420","src":"09d5eb30b226e703","status":"draft","text":"Kamu belum mempelajari skill ini."}
+{"key":"13421","src":"d1b3e88bd91b827b","status":"draft","text":"Skill ini tidak bisa digunakan sekarang."}
 {"key":"13422","src":"b20464c276f7d434","status":"draft","text":"CP tidak cukup."}
 {"key":"13423","src":"66e8aac91a3a8c2a","status":"draft","text":"Pada efisiensi <num(lnum1)>%, progress bertambah <num(lnum2)>."}
 {"key":"13424","src":"46efe688f6527f5d","status":"draft","text":"Pada efisiensi <num(lnum1)>%, quality bertambah <num(lnum2)>."}
 {"key":"13425","src":"2461cfb0ed432bab","status":"draft","text":"Tambah ke Favorit"}
 {"key":"13426","src":"33fb0dd35e917ac5","status":"draft","text":"Hapus dari Favorit"}
-{"key":"13427","src":"97ec98f63758e3ef","status":"draft","text":"Naikkan Aksi"}
-{"key":"13428","src":"4a6036dbdc6ef077","status":"draft","text":"Turunkan Aksi"}
+{"key":"13427","src":"97ec98f63758e3ef","status":"draft","text":"Naikkan Skill"}
+{"key":"13428","src":"4a6036dbdc6ef077","status":"draft","text":"Turunkan Skill"}
 {"key":"13429","src":"71246fa602c0b2eb","status":"draft","text":"Tampilkan hanya bahan yang stoknya kurang."}
 {"key":"13430","src":"97d6062295265284","status":"draft","text":"Tidak ada bahan yang bisa ditampilkan."}
 {"key":"13431","src":"659f0daba8c4507f","status":"draft","text":"Kebutuhan Bahan"}
@@ -208,7 +208,7 @@
 {"key":"13445","src":"a29d836c91dcc48c","status":"draft","text":"Tidak ada resep yang memerlukan item itu."}
 {"key":"13448","src":"e8d02285717b5a7c","status":"draft","text":"Syarat Belum Terpenuhi"}
 {"key":"13449","src":"4c014c4901189902","status":"draft","text":"Mulai Trial Synthesis<br>Bahan tidak akan terpakai selama percobaan. Namun, kamu tidak akan menerima item meski synthesis berhasil diselesaikan."}
-{"key":"13452","src":"433b61a014bb0d13","status":"draft","text":"Primed<br>Status berikutnya dari aksi bertahan dua langkah lebih lama."}
+{"key":"13452","src":"433b61a014bb0d13","status":"draft","text":"Primed<br>Status berikutnya dari skill bertahan dua langkah lebih lama."}
 {"key":"13453","src":"32d8b341d91bf8f9","status":"draft","text":"Malleable<br>Kenaikan <colortype(506)><edgecolortype(507)>progress<edgecolortype(0)><colortype(0)> 1,5 kali lebih besar dari biasanya."}
 {"key":"13456","src":"1646c6ed814c3bcc","status":"draft","text":"Daftar Kemungkinan Kondisi"}
 {"key":"13457","src":"1646c6ed814c3bcc","status":"draft","text":"Daftar Kemungkinan Kondisi"}
@@ -222,10 +222,10 @@
 {"key":"14201","src":"c6606cbb13a95774","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> menjadi <float(lnum1,100,.,0)> kali lipat dari normal."}
 {"key":"14202","src":"395353e894dfa23b","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> menjadi 4 kali lipat dari normal."}
 {"key":"14203","src":"d95cbc0c48eae991","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> menjadi setengahnya."}
-{"key":"14204","src":"b0744577be242c27","status":"draft","text":"Menaikkan peluang berhasil aksi sebesar 25%."}
+{"key":"14204","src":"b0744577be242c27","status":"draft","text":"Menaikkan peluang berhasil skill sebesar 25%."}
 {"key":"14205","src":"4ced2359c14ddac7","status":"draft","text":"Mengurangi penurunan <colortype(506)><edgecolortype(507)>durability<edgecolortype(0)><colortype(0)> sebesar 50%."}
 {"key":"14206","src":"10118f8c1b96f6b4","status":"draft","text":"Mengurangi biaya CP sebesar 50%."}
-{"key":"14207","src":"9aa1b7bbca64d246","status":"draft","text":"Status berikutnya yang diberikan aksi bertahan dua langkah lebih lama."}
+{"key":"14207","src":"9aa1b7bbca64d246","status":"draft","text":"Status berikutnya yang diberikan skill bertahan dua langkah lebih lama."}
 {"key":"14208","src":"b760860c9aec9e37","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>progress<edgecolortype(0)><colortype(0)> menjadi 1.5 kali lipat dari normal."}
 {"key":"14209","src":"3a61f7b8c436d114","status":"draft","text":"Syarat Collectability"}
 {"key":"14211","src":"aafcf4b3946c8da2","status":"draft","text":"Quality Minimum untuk Synthesis"}

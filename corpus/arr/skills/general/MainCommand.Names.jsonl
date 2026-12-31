@@ -1,6 +1,6 @@
 {"key":"1","src":"f30eedd9ae521a48","status":"draft","text":"Hunus Senjata"}
 {"key":"2","src":"1405a63e8a78b85c","status":"draft","text":"Karakter"}
-{"key":"3","src":"eda38f24b06e4e59","status":"draft","text":"Aksi & Pasif"}
+{"key":"3","src":"eda38f24b06e4e59","status":"draft","text":"Skill & Pasif"}
 {"key":"4","src":"43b7c75d56f02a88","status":"draft","text":"Jurnal"}
 {"key":"5","src":"cca94c56deb8a862","status":"draft","text":"Sisa Waktu"}
 {"key":"6","src":"74cf2bc63fe12220","status":"draft","text":"Pencapaian"}
@@ -11,7 +11,7 @@
 {"key":"11","src":"8df14bfcec32ee3a","status":"draft","text":"Item Penting"}
 {"key":"12","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
 {"key":"13","src":"ce64ffc939bf162d","status":"draft","text":"Daftar Teman"}
-{"key":"14","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"14","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
 {"key":"15","src":"4438d1ae0c587770","status":"draft","text":"Cari Pemain"}
 {"key":"16","src":"be176b0015c424b7","status":"draft","text":"Peta"}
 {"key":"17","src":"25521701981e1ad3","status":"draft","text":"Emote"}
@@ -71,10 +71,9 @@
 {"key":"90","src":"e5662582ec7fa4f0","status":"draft","text":"Situs Resmi"}
 {"key":"91","src":"ff652496e088805f","status":"draft","text":"Dukungan Duty"}
 {"key":"92","src":"16bd26d05ee0aa48","status":"draft","text":"Potret"}
-{"key":"93","src":"6df3ad961d23e4b7","status":"draft","text":"Kartu Petualang"}
 {"key":"94","src":"5f357d5ef3f5988f","status":"draft","text":"Pencari Dungeon V&C"}
 {"key":"95","src":"af854ac129ca6190","status":"draft","text":"Aksesori Wajah"}
-{"key":"96","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Bisu"}
+{"key":"96","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Mute"}
 {"key":"97","src":"97f77366a00f0963","status":"draft","text":"Filter Kata"}
 {"key":"98","src":"aebbabb741a0c82d","status":"draft","text":"Papan Strategi"}
 {"key":"99","src":"5a03996e7e23d95a","status":"draft","text":"Berbagi Konfigurasi"}
