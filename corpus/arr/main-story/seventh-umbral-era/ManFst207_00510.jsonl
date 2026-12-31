@@ -1,0 +1,79 @@
+{"key":"TITLE","src":"9d06b3ec5ad5831a","status":"draft","text":"Apalah Arti Nama Mawar Liar"}
+{"key":"TEXT_MANFST207_00510_SEQ_00","src":"5a7a52cbc5e5eda8","status":"draft","text":"Minfilia menunggu jawabanmu, apakah kamu akan mendukung Scions of the Seventh Dawn atau tidak."}
+{"key":"TEXT_MANFST207_00510_SEQ_01","src":"d77ac5983ba6e378","status":"draft","text":"Entah mengapa tiba-tiba ingin berpuisi, kamu menyatakan kesediaanmu dengan menyelipkan kata sandi perkumpulan, “mawar liar”, ke dalam sebaris sajak dadakan. Tanpa canggung sedikit pun, Minfilia menerima kelakarmu dan menyambutmu ke dalam barisan para Scion. Dia lalu memperkenalkanmu kepada para anggota utama: cendekiawan Sharlayan, beberapa di antaranya sudah kamu kenal. Tugas pertamamu langsung menanti─menyelidiki serangkaian kejahatan di Ul'dah yang diduga berkaitan dengan primal. Bicaralah dengan Thancred, sang penyair flamboyan, untuk mengetahui rincian misimu."}
+{"key":"TEXT_MANFST207_00510_SEQ_02","src":"8f6cd8107ca3ba74","status":"draft","text":"Thancred yakin perampokan karavan dan serangkaian kasus orang hilang belakangan ini saling berkaitan. Dia menyarankanmu memulai penyelidikan dari tempat yang diduga menjadi lokasi penculikan. Pergilah ke Camp Drybone di Eastern Thanalan, dan mintalah kerja sama seorang pria bernama Isembard."}
+{"key":"TEXT_MANFST207_00510_SEQ_03","src":"59f978822e443605","status":"draft","text":"Setibanya di Camp Drybone, kamu berbicara dengan Isembard, yang menyatakan siap bekerja sama sepenuhnya dalam penyelidikan ini."}
+{"key":"TEXT_MANFST207_00510_TODO_00","src":"1e46e3106a9f513d","status":"draft","text":"Bicara dengan Thancred."}
+{"key":"TEXT_MANFST207_00510_TODO_01","src":"c6e3ec07fc030c33","status":"draft","text":"Bicara dengan Isembard di Camp Drybone."}
+{"key":"TEXT_MANFST207_00510_MINFILIA_000_1","src":"a9360984e7ed5667","status":"draft","text":"Tujuan para Scion hanya satu: menjaga masa depan Eorzea. Di antara hal yang paling kami cemaskan adalah makhluk serupa dewa yang dikenal sebagai primal. Sudah lama kami berusaha mencari jalan keluar yang langgeng dari ancaman mereka."}
+{"key":"TEXT_MANFST207_00510_MINFILIA_000_2","src":"cd46407591f18a36","status":"draft","text":"Aku tidak tahu apa yang kamu dambakan untuk dirimu sendiri, atau apa yang mula-mula membawamu ke Eorzea, tetapi aku percaya sepenuh hati, kekuatan yang kita miliki ini diberikan dengan suatu tujuan. Pertimbangkanlah itu saat memberiku jawaban, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANFST207_00510_Q1_000_1","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_MANFST207_00510_A1_000_1","src":"5c0e5ed191c24999","status":"draft","text":"Aku akan pergi ke mana pun <italic(1)>mawar liar<italic(0)> bermekaran."}
+{"key":"TEXT_MANFST207_00510_A1_000_2","src":"a0a8cf70242c346e","status":"draft","text":"Perjuangan kalian bukan hal kecil..."}
+{"key":"TEXT_MANFST207_00510_A1_000_3","src":"85240e669b95c1c1","status":"draft","text":"Bahayanya besar..."}
+{"key":"TEXT_MANFST207_00510_A1_000_4","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_MANFST207_00510_MINFILIA_000_3","src":"f2de279ade8df898","status":"draft","text":"Kecil? Memang bukan. Mulia? Tak terbantahkan. Kami berjuang demi kebaikan seluruh negeri."}
+{"key":"TEXT_MANFST207_00510_MINFILIA_000_4","src":"70acee96a02883cd","status":"draft","text":"Memang besar. Tapi risiko yang kami ambil sepadan dengan apa yang dipertaruhkan."}
+{"key":"TEXT_MANFST207_00510_000010_MINFILIA","src":"49d9830668b7235f","status":"draft","text":"Kuanggap kamu bersedia membantu kami."}
+{"key":"TEXT_MANFST207_00510_000020_MINFILIA","src":"8e1d064e74c28e4e","status":"draft","text":"Luar biasa! Aku tahu kamu takkan mengecewakan kami!"}
+{"key":"TEXT_MANFST207_00510_000030_MINFILIA","src":"51923442404231d0","status":"draft","text":"Maafkan aku karena memperlakukanmu seperti orang asing. Kamu pantas mendapat lebih dari ini, mengingat semua jasamu bagi negeri ini."}
+{"key":"TEXT_MANFST207_00510_000040_MINFILIA","src":"7e0214d20189ce6f","status":"draft","text":"Belum jelas mengapa tak seorang pun mengingatmu. Kami hanya bisa menduga itu akibat kekuatan yang dikerahkan Louisoix untuk menyelamatkan nyawamu."}
+{"key":"TEXT_MANFST207_00510_000050_MINFILIA","src":"e151ad7d7b5e33bd","status":"draft","text":"Tapi apa pun sebabnya, percayalah, selubung yang menutupi ingatan orang itu pasti bisa disingkap."}
+{"key":"TEXT_MANFST207_00510_000060_MINFILIA","src":"50721d839b762b36","status":"draft","text":"Terima kasih atas pengertianmu."}
+{"key":"TEXT_MANFST207_00510_000070_MINFILIA","src":"19bfb7242e4b86b0","status":"draft","text":"Nah, mari kuperkenalkan kamu kepada kawan-kawan di perkumpulan ini."}
+{"key":"TEXT_MANFST207_00510_000080_MINFILIA","src":"9ae2e65515866ab4","status":"draft","text":"Katakan, pernahkah kamu mendengar nama Sharlayan?"}
+{"key":"TEXT_MANFST207_00510_000090_MINFILIA","src":"30688bee9fe73fca","status":"draft","text":"Dahulu Sharlayan salah satu dari enam negara-kota Eorzea, terletak di barat laut Aldenard."}
+{"key":"TEXT_MANFST207_00510_000100_MINFILIA","src":"e71bfc9207384333","status":"draft","text":"Orang-orang Sharlayan adalah penjaga ilmu pengetahuan, yang kuno maupun yang baru. Penguasaan mereka atas sihir dan aether tak tertandingi, dan bangsa Garlean pun tahu mereka patut ditakuti."}
+{"key":"TEXT_MANFST207_00510_000110_MINFILIA","src":"3ce5eae456161428","status":"draft","text":"Di antara mereka, ada segelintir orang mulia yang mengabdikan hidupnya untuk menjaga masa depan Eorzea."}
+{"key":"TEXT_MANFST207_00510_000120_MINFILIA","src":"68e2b257f17b6b76","status":"draft","text":"Ketika negeri ini mulai terperosok ke dalam kekacauan, dan orang-orang sebangsanya mengungsi ke tanah leluhur, hanya mereka yang memilih tetap tinggal. Orang-orang mulia ini disebut para Archon."}
+{"key":"TEXT_MANFST207_00510_000130_MINFILIA","src":"ce792498a9ebbe70","status":"draft","text":"Jiwa-jiwa pemberani itulah yang kini berdiri di hadapanmu."}
+{"key":"TEXT_MANFST207_00510_000140_MINFILIA","src":"2ccf80660be39826","status":"draft","text":"Wanita bertopeng itu Yda, dan di sampingnya Papalymo. Mereka berdua bertugas mengawasi Twelveswood."}
+{"key":"TEXT_MANFST207_00510_000150_YDA","src":"89b8b8e486421463","status":"draft","text":"Halo, halo!"}
+{"key":"TEXT_MANFST207_00510_000160_PAPALYMO","src":"ff94ae974718771d","status":"draft","text":"Selamat datang!"}
+{"key":"TEXT_MANFST207_00510_000170_PAPALYMO","src":"d81febb304b83ed7","status":"draft","text":"Aku yakin sekali kau akan setuju membantu kami."}
+{"key":"TEXT_MANFST207_00510_000180_YDA","src":"c4955bb7d8453786","status":"draft","text":"Aku juga!"}
+{"key":"TEXT_MANFST207_00510_000190_YDA","src":"343dcc28d72ccd65","status":"draft","text":"Oke, giliranku mengenalkan orang! Yang di sana itu Thancred!"}
+{"key":"TEXT_MANFST207_00510_000200_PAPALYMO","src":"e2011426a97f6cd2","status":"draft","text":"Dialah orang kami di Ul'dah, sang permata gurun."}
+{"key":"TEXT_MANFST207_00510_000210_THANCRED","src":"e4cc5e6209c5a2fc","status":"draft","text":"Selamat bergabung!"}
+{"key":"TEXT_MANFST207_00510_000220_THANCRED","src":"f4d3317fc6151167","status":"draft","text":"Aku tak pernah ragu kau akan datang!"}
+{"key":"TEXT_MANFST207_00510_000230_THANCRED","src":"d243670a69dbaca5","status":"draft","text":"Izinkan aku. Gadis jelita di sampingku ini bernama Y'shtola. Limsa Lominsa beruntung berada dalam pengawasannya."}
+{"key":"TEXT_MANFST207_00510_000240_YSHTOLA","src":"5eb3ac8f810effbb","status":"draft","text":"Salam."}
+{"key":"TEXT_MANFST207_00510_000250_YSHTOLA","src":"03a2a360c79aeae0","status":"draft","text":"Aku sudah menunggumu."}
+{"key":"TEXT_MANFST207_00510_000260_YSHTOLA","src":"40c1f3b82fb4ee23","status":"draft","text":"Terakhir, tapi tak kalah penting, Urianger, yang mengurus segala perkara di tempat ini. Temuilah dia kapan pun kau punya pertanyaan."}
+{"key":"TEXT_MANFST207_00510_000270_URIANGER","src":"31658105999fcace","status":"draft","text":"<italic(1)>Niscaya fajar mengusir malam, sekelam apa pun ia...<italic(0)>"}
+{"key":"TEXT_MANFST207_00510_000280_URIANGER","src":"f8525846cac77c0e","status":"draft","text":"...Demikianlah kata seorang sahabat karib. Gembira hatiku atas perjumpaan ini."}
+{"key":"TEXT_MANFST207_00510_000290_YSHTOLA","src":"b12194505188648b","status":"draft","text":"Dalam Pertempuran Carteneau, pemimpin kami direnggut dari kami. Tapi kami tidak menyimpang dari tujuan kami."}
+{"key":"TEXT_MANFST207_00510_000300_YSHTOLA","src":"01883d410eb81733","status":"draft","text":"Kami mencari Minfilia dan orang lain yang berbakat sama, lalu bersama-sama mendirikan Scions of the Seventh Dawn."}
+{"key":"TEXT_MANFST207_00510_000310_MINFILIA","src":"bd1d5d603b7dcb2b","status":"draft","text":"Bersama para Archon, mereka yang diberkahi Echo memegang peran penting dalam upaya kami menempa hari esok yang lebih cerah bagi negeri ini."}
+{"key":"TEXT_MANFST207_00510_000320_MINFILIA","src":"cb06bff2fb06d77b","status":"draft","text":"Oh, aku juga harus memperkenalkan Tataru, juru tulis kami. Berkat dia, semuanya berjalan lancar."}
+{"key":"TEXT_MANFST207_00510_000330_TATARU","src":"46c070d6f9d1b708","status":"draft","text":"Senang berkenalan denganmu!"}
+{"key":"TEXT_MANFST207_00510_000340_MINFILIA","src":"5b6e9df568d68fd7","status":"draft","text":"Kuharap, lambat laun kamu akan menganggap kami keluarga."}
+{"key":"TEXT_MANFST207_00510_000350_MINFILIA","src":"c4dcc98f2d2026de","status":"draft","text":"Nah, tanpa menunda lagi..."}
+{"key":"TEXT_MANFST207_00510_000360_MINFILIA","src":"09b5c318a6c734fc","status":"draft","text":"Aku ingin memberimu tugas pertama."}
+{"key":"TEXT_MANFST207_00510_000370_MINFILIA","src":"7eb6b5410895919a","status":"draft","text":"Urianger. Apa dokumen dari Students of Baldesion sudah tiba?"}
+{"key":"TEXT_MANFST207_00510_000380_URIANGER","src":"d26ed0f2122bb25b","status":"draft","text":"Sudah, Nona, belum lama berselang."}
+{"key":"TEXT_MANFST207_00510_000390_MINFILIA","src":"b12f3ccee4ad32e9","status":"draft","text":"Kita menerima permintaan bantuan dari Immortal Flames."}
+{"key":"TEXT_MANFST207_00510_000400_MINFILIA","src":"4dafb3841dac3ad8","status":"draft","text":"Thancred, maukah kamu menjelaskannya?"}
+{"key":"TEXT_MANFST207_00510_000410_THANCRED","src":"b0a4d8af10fe2bdf","status":"draft","text":"Dengan senang hati."}
+{"key":"TEXT_MANFST207_00510_000420_THANCRED","src":"dbe668ae17def6ac","status":"draft","text":"Beberapa hari lalu, karavan kristal milik Amajina & Sons Mineral Concern diadang dan muatannya dirampas."}
+{"key":"TEXT_MANFST207_00510_000430_THANCRED","src":"81df5cad5c30c992","status":"draft","text":"Tapi bukan itu saja. Tak sampai satu jam setelah perampokan itu, beberapa orang dilaporkan hilang dari permukiman kumuh di luar kota."}
+{"key":"TEXT_MANFST207_00510_000440_MINFILIA","src":"d24a28b8b3af4af4","status":"draft","text":"Sekilas, orang akan mengira ini ulah bandit, penculik, dan kebetulan belaka."}
+{"key":"TEXT_MANFST207_00510_000450_MINFILIA","src":"17a9837bca4d0155","status":"draft","text":"Kejahatan seperti itu memang bukan hal aneh. Immortal Flames menghadapinya hampir setiap hari."}
+{"key":"TEXT_MANFST207_00510_000460_MINFILIA","src":"3cd4988017c9cf15","status":"draft","text":"Namun, kali ini kami punya alasan untuk percaya bahwa primal terlibat."}
+{"key":"TEXT_MANFST207_00510_000470_THANCRED","src":"e53367f2aa0bcf94","status":"draft","text":"Ya, bukti yang tertinggal mengarah kepada kaum Amalj'aa, yang diketahui memuja Ifrit."}
+{"key":"TEXT_MANFST207_00510_000480_THANCRED","src":"907c1b455c50b818","status":"draft","text":"Kalau kita pertimbangkan pula apa saja yang diambil, tak ada lagi keraguan─kejahatan ini dilakukan atas nama primal."}
+{"key":"TEXT_MANFST207_00510_000490_MINFILIA","src":"c1c7168969347af4","status":"draft","text":"Agar kamu lebih memahami seperti apa perjuangan kita melawan primal, aku ingin kamu memegang peran utama dalam penyelidikan ini."}
+{"key":"TEXT_MANFST207_00510_000500_MINFILIA","src":"e1b753ac47afdcc9","status":"draft","text":"Terima kasih banyak."}
+{"key":"TEXT_MANFST207_00510_000510_MINFILIA","src":"d3924418664cfcfb","status":"draft","text":"Kalau ada yang ingin kamu ketahui, sebaiknya bicaralah dengan Thancred. Dia paham betul seluk-beluk Ul'dah."}
+{"key":"TEXT_MANFST207_00510_000520_THANCRED","src":"009ab593575c7b27","status":"draft","text":"Selalu siap melayanimu, <if(gnum4,Nona jelita,Kawan)>!"}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_10","src":"ca3a3cb8b6d29514","status":"draft","text":"Sudah siap mulai? Itu baru semangat!"}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_11","src":"b83092fce169bb8e","status":"draft","text":"Jadi, misimu menyelidiki perampokan kristal dan serangkaian penculikan."}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_12","src":"7070133e3f146125","status":"draft","text":"...Dua kejahatan yang kami yakini saling berkaitan. Kalau dugaan kami benar, temuan apa pun tentang yang satu akan membantu kita memahami yang lain."}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_13","src":"5b8d84fcb255cfbe","status":"draft","text":"Nah, sejak karavan mereka diserang, kawan-kawan kita di Amajina & Sons Mineral Concern menggandakan penjagaan untuk semua kiriman mereka."}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_14","src":"bc520f138822aa5a","status":"draft","text":"Karena itu, menurutku kita sebaiknya mendahulukan kasus penculikan."}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_15","src":"2c4233e98d71cbb2","status":"draft","text":"Menurut temuan awal kami, sebagian besar orang yang hilang terakhir terlihat di sekitar Camp Drybone, jadi rasanya itu tempat yang tepat untuk memulai."}
+{"key":"TEXT_MANFST207_00510_THANCRED_000_16","src":"89c1d6c8ffbae4b3","status":"draft","text":"Seorang pria bernama Isembard bisa dibilang pemimpin di kamp itu, meski tidak resmi. Temui dia, dan pastikan dia mau bekerja sama sepenuhnya."}
+{"key":"TEXT_MANFST207_00510_ISEMBARD_000_20","src":"a22ec639cbed3dd1","status":"draft","text":"Ya, aku Isembard. Kau datang untuk mencari orang-orang yang hilang itu, kan?"}
+{"key":"TEXT_MANFST207_00510_ISEMBARD_000_21","src":"32a6ab0553205124","status":"draft","text":"Minfilia mengabarkan bahwa petualang dengan ciri-ciri sepertimu akan datang."}
+{"key":"TEXT_MANFST207_00510_ISEMBARD_000_22","src":"c08beba4dd7d0ef3","status":"draft","text":"Dia juga memperingatkan kami agar mewaspadai Amalj'aa. Setidaknya kita sudah tahu siapa pelakunya."}
+{"key":"TEXT_MANFST207_00510_ISEMBARD_000_23","src":"b9b30d8dbc729010","status":"draft","text":"Aku tak punya jabatan resmi di kamp ini, tapi lama-lama orang-orang di sini menganggapku pemimpin. Pegang janjiku: akan kulakukan semua yang kubisa agar para korban kembali dengan selamat."}

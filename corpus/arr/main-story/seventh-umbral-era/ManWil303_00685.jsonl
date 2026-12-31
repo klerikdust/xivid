@@ -1,0 +1,36 @@
+{"key":"TITLE","src":"2c3ccfcb1380ab1c","status":"draft","text":"Demi Koin dan Negeri"}
+{"key":"TEXT_MANWIL303_00685_SEQ_00","src":"52bca1caf6856d4f","status":"draft","text":"Perwira personalia siap menuntaskan pelantikanmu."}
+{"key":"TEXT_MANWIL303_00685_SEQ_01","src":"e88077e83d88343a","status":"draft","text":"Kamu telah disumpah menjadi anggota Grand Company Ul'dah, Immortal Flames. Tak lama setelah kamu menerima pangkat barumu, Minfilia menghubungimu lewat linkpearl dan memintamu datang. Kembalilah ke Waking Sands."}
+{"key":"TEXT_MANWIL303_00685_SEQ_02","src":"7e8a52f1123bf601","status":"draft","text":"Di Waking Sands, Minfilia mengumumkan bahwa Biggs dan Wedge, kedua insinyur Garlond Ironworks, kini berada di bawah perlindungan Scions of the Seventh Dawn. Dengan sekutu baru di sisimu, melangkahlah sekali lagi dan berjuanglah demi kebaikan seluruh Eorzea."}
+{"key":"TEXT_MANWIL303_00685_TODO_00","src":"e04a87bba01679f6","status":"draft","text":"Bicara dengan Scion of the Seventh Dawn di Waking Sands."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_1","src":"89b98823ed75baae","status":"draft","text":"Anda siap, <split(<string(gstr1)>, ,1)>? Kalau begitu, mari kita mulai."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_2","src":"d7859ca08c0134b9","status":"draft","text":"<string(gstr1)>─sebentar lagi Anda memasuki ikatan yang suci."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_3","src":"ac9f45546975de4e","status":"draft","text":"Flames dari Ul'dah menyala terang, menyinari yang gelap dan memusnahkan kejahatan di mana pun ia bersembunyi."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_4","src":"26aa1eb63507cf3b","status":"draft","text":"Kami selalu siap menghadapi musuh negara di medan tempur, entah manusia hewan, orang Garlean, atau yang lebih buruk."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_5","src":"ad8b3f1ca4cc2ff3","status":"draft","text":"Dan atas satu kata dari Flame General Raubahn Aldynn, dengan senang hati kami menyerahkan nyawa demi menjaga kedamaian dan kemakmuran Ul'dah."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_6","src":"37eb22fb6bf8fba3","status":"draft","text":"Untuk bergabung dengan kami, Anda harus melepaskan semua negara lain. Barulah Anda bisa menyerahkan diri kepada api dan terlahir kembali sebagai seorang Immortal Flame."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_7","src":"c203d64334649901","status":"draft","text":"Menyalalah bersama kami, <string(gstr1)>, dan bersama kita usir kegelapan dari Ul'dah!"}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_8","src":"f19071a2b2858554","status":"draft","text":"Maukah Anda mengucapkan sumpah untuk menandai saat ini?"}
+{"key":"TEXT_MANWIL303_00685_Q1_000_1","src":"4433bf30345cce98","status":"draft","text":"Sumpah apa yang kamu ucapkan?"}
+{"key":"TEXT_MANWIL303_00685_A1_000_1","src":"35a92d5465305066","status":"draft","text":"Pedangku milik Ul'dah!"}
+{"key":"TEXT_MANWIL303_00685_A1_000_2","src":"f60f1b8ca7e85c72","status":"draft","text":"Keahlianku kini milik Ul'dah!"}
+{"key":"TEXT_MANWIL303_00685_A1_000_3","src":"258cf3758e49db9b","status":"draft","text":"Kuikuti Flame General sampai mati!"}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_9","src":"61f55d34137788d2","status":"draft","text":"Itu baru kata-kata prajurit! Anda akan cocok di sini."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_10","src":"d543919776226948","status":"draft","text":"Dan Ul'dah akan membutuhkannya di hari-hari mendatang. Pengetahuan dan pengalaman petualang yang sudah banyak berkelana adalah aset berharga."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_11","src":"0833d016fcabfcc0","status":"draft","text":"Hah! Kalau bisa, Flame General ingin memimpin barisan depan di setiap pertempuran. Saya takkan heran kalau suatu hari Anda bertarung di sisi beliau!"}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_12","src":"968c5626f098134e","status":"draft","text":"Rupanya Anda lebih suka dinilai dari perbuatan. Saya hormati itu. Kami butuh orang yang bertindak, bukan yang banyak bicara."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_13","src":"db354da44fec393f","status":"draft","text":"Baiklah. Tekad Anda sudah jelas.<br><string(gstr1)>─dengan ini saya menganugerahi Anda pangkat flame private third class.<br>Selamat datang di Immortal Flames, Prajurit."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_14","src":"927d4823f8b425a9","status":"draft","text":"Semoga Anda berjuang sampai akhir demi koin dan negeri."}
+{"key":"TEXT_MANWIL303_00685_MINFILIA_000_20","src":"ab4470868d683ce7","status":"draft","text":"Bisakah kamu mendengarku, <split(<string(gstr1)>, ,1)>? Ini Minfilia."}
+{"key":"TEXT_MANWIL303_00685_MINFILIA_000_21","src":"3d80567a822e1ea9","status":"draft","text":"Seorang perwira Immortal Flames mengabariku soal pelantikanmu. Selamat, Prajurit <split(<string(gstr1)>, ,2)>."}
+{"key":"TEXT_MANWIL303_00685_MINFILIA_000_22","src":"6ff278edc54ee3b3","status":"draft","text":"Kamu pasti ingin segera berkenalan dengan rekan-rekan barumu, tapi kuminta temuilah dulu rekan-rekan lamamu. Ingat: meski sekarang kamu Flame dari Ul'dah, kamu tetap seorang Scion! Kembalilah ke Waking Sands secepat kamu bisa. Ada beberapa teman yang ingin sekali kuperkenalkan kepadamu. Kami tunggu!"}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_023","src":"594c9c94bb42a5e9","status":"draft","text":"Sepertinya Anda dibutuhkan di tempat lain."}
+{"key":"TEXT_MANWIL303_00685_FLAMEPERSONNEL_000_024","src":"74b8005bf024307e","status":"draft","text":"Tapi sebelum pergi, mungkin Anda sempat bicara sebentar dengan Komandan Swift. Beliau tidak suka melihat rekrutan baru turun ke lapangan tanpa bekal."}
+{"key":"TEXT_MANWIL303_00685_SYSTEM_000_025","src":"01e0d4f5f2a87b72","status":"draft","text":"Quest “Chocobo Kecilku (Immortal Flames)” kini bisa diterima dengan berbicara kepada Swift."}
+{"key":"TEXT_MANWIL303_00685_SYSTEM_000_026","src":"dee11df043b4ea18","status":"draft","text":"Quest ini harus diselesaikan agar kamu bisa mencapai akhir skenario utama A Realm Reborn."}
+{"key":"TEXT_MANWIL303_00685_GUIDE_000_200","src":"dd675cfdb3a6e6e3","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>! Lady Minfilia menunggu Anda di dalam."}
+{"key":"TEXT_MANWIL303_00685_MINFILIA_000_30","src":"86ac53e964b4541a","status":"draft","text":"Selamat datang kembali! Rupanya kamu tidak buang waktu untuk menunjukkan kemampuanmu!"}
+{"key":"TEXT_MANWIL303_00685_SYS_000_100","src":"586c42b1cc54bf34","status":"draft","text":"Demikianlah Minfilia menyambutmu ke babak berikutnya dalam kisahmu..."}
+{"key":"TEXT_MANWIL303_00685_SYS_000_101","src":"4f2b4d8ced75ac46","status":"draft","text":"Skenario utama untuk Versi Beta berakhir di sini."}
+{"key":"TEXT_MANWIL303_00685_SYS_000_102","src":"2ea3752c5839cb2b","status":"draft","text":"Meski perjalananmu berakhir untuk saat ini, pengalaman baru yang seru masih menanti, termasuk beragam quest dan dungeon."}
+{"key":"TEXT_MANWIL303_00685_SYS_000_103","src":"cb50354f9c38fa5f","status":"draft","text":"Semoga kamu terus menikmati FINAL FANTASY XIV: A Realm Reborn Versi Beta! Terima kasih telah bermain!"}

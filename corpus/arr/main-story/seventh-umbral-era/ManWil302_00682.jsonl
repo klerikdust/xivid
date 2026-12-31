@@ -1,0 +1,79 @@
+{"key":"TITLE","src":"898f0abeb4907b79","status":"draft","text":"Kawan Seperjuangan (Immortal Flames)"}
+{"key":"TEXT_MANWIL302_00682_SEQ_00","src":"6f4b6e6c2f14402d","status":"draft","text":"Perwira perekrutan Immortal Flames tampak tak sabar menyambutmu di Grand Company Ul'dah."}
+{"key":"TEXT_MANWIL302_00682_SEQ_01","src":"6e6a6eab0a8f8297","status":"draft","text":"Kamu telah menyatakan niatmu bergabung dengan Immortal Flames. Datanglah ke Hall of Flames di Ul'dah dan bicaralah dengan perwira personalia untuk dilantik secara resmi menjadi anggota Grand Company."}
+{"key":"TEXT_MANWIL302_00682_SEQ_02","src":"987de8b17c918d4a","status":"draft","text":"Pelantikanmu ke dalam Immortal Flames terhenti oleh laporan mendesak tentang serangan kekaisaran terhadap kapal udara Highwind Skyways. Pergilah ke Horizon's Edge dan cari tahu nasib kapal yang rusak itu beserta awaknya."}
+{"key":"TEXT_MANWIL302_00682_SEQ_03","src":"dc42a91b41d5815e","status":"draft","text":"Kamu telah mengalahkan tentara kekaisaran yang hendak merampas kapal udara yang jatuh. Ternyata awak kapal itu, Biggs dan Wedge, adalah insinyur Garlond Ironworks, dan Master Garlond sendiri hilang sejak Calamity. Kembalilah ke Hall of Flames dan lapor kepada perwira personalia."}
+{"key":"TEXT_MANWIL302_00682_SEQ_04","src":"be16ceda3c12e353","status":"draft","text":"Di Hall of Flames, perwira personalia memuji jasamu dan meyakinkanmu bahwa kedua insinyur itu sudah bisa melanjutkan perjalanan. Dia lalu menyatakan tak sabar menuntaskan pelantikanmu ke dalam Immortal Flames. Bicaralah lagi dengannya kalau kamu sudah siap."}
+{"key":"TEXT_MANWIL302_00682_TODO_00","src":"7c995b485e03738b","status":"draft","text":"Bicara dengan perwira personalia di Hall of Flames."}
+{"key":"TEXT_MANWIL302_00682_TODO_01","src":"e9bcdca9adc75c79","status":"draft","text":"Pergi ke Horizon's Edge dan cari tahu nasib kapal udara serta awaknya."}
+{"key":"TEXT_MANWIL302_00682_TODO_02","src":"7c995b485e03738b","status":"draft","text":"Bicara dengan perwira personalia di Hall of Flames."}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_1","src":"ca171852625d83c5","status":"draft","text":"Selamat datang kembali, petualang! Rupanya kata-kata Jenderal Raubahn telah menyulut api di dalam diri Anda?"}
+{"key":"TEXT_MANWIL302_00682_Q1_000_1","src":"3623181ed4a15e97","status":"draft","text":"Bergabung dengan Immortal Flames?"}
+{"key":"TEXT_MANWIL302_00682_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL302_00682_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_2","src":"cf6f48f47b77a720","status":"draft","text":"Bagus sekali! Saya sempat khawatir kejadian dengan si pengkhianat itu merusak pandangan Anda tentang kami. Syukurlah ternyata tidak."}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_3","src":"73e6143e9a478f8b","status":"draft","text":"Tapi sebelum Anda kami anggap sebagai orang kami, Anda harus dilantik secara resmi."}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_4","src":"4073449028e1c4e4","status":"draft","text":"Silakan menuju <switch(gnum70,Hall of Flames di Merchant Strip Ul'dah,Hall of Flames di Merchant Strip Ul'dah,Hall of Flames)> dan perkenalkan diri Anda kepada perwira personalia. Saya akan mengabarkan kedatangan Anda."}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_5","src":"bb3ccdd712eb6d1d","status":"draft","text":"Dengan kekuatan Anda di pihak kami, kita pasti menang atas musuh-musuh kita, entah itu manusia hewan atau tentara kekaisaran."}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_6","src":"84de577eaf598047","status":"draft","text":"Apa? Anda tidak sungguh-sungguh mau bergabung dengan Grand Company lain, kan! Astaga, mereka tidak se-<italic(1)>grand<italic(0)> kami!"}
+{"key":"TEXT_MANWIL302_00682_SERPENTOFFICER_000_10","src":"f29c472863ed0e4a","status":"draft","text":"Saya tak menyangkal bahwa saya kecewa, tapi saya terhibur karena orang boleh berpindah dari satu Grand Company ke yang lain. Ketahuilah, Order of the Twin Adder akan bangga menerima Anda kalau suatu saat hati Anda berubah."}
+{"key":"TEXT_MANWIL302_00682_FLAMEOFFICER_000_11","src":"5ea53a2d79ed24ff","status":"draft","text":"Sebelum menempati posisi di barisan kami, Anda harus bicara dengan perwira personalia di Hall of Flames<switch(gnum70, di Ul'dah, di Ul'dah,)>. Datanglah sesegera mungkin. Sementara itu, saya akan menyampaikan keputusan Anda yang <italic(1)>luar biasa<italic(0)> ini kepada Jenderal Raubahn."}
+{"key":"TEXT_MANWIL302_00682_STORMOFFICER_000_12","src":"dace4dd4133f1bbb","status":"draft","text":"Jadi, Anda memilih mengadu nasib bersama Flames. Yah, apa boleh buat. Ingat saja, tak pernah ada kata terlambat untuk pindah ke awak kapal lain."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_20","src":"22446b9fe68be401","status":"draft","text":"Apa yang membawa Anda ke Hall of Flames <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> ini, petualang?"}
+{"key":"TEXT_MANWIL302_00682_Q2_000_1","src":"c2af73373189f81d","status":"draft","text":"Bagaimana kamu akan menjawab?"}
+{"key":"TEXT_MANWIL302_00682_A2_000_1","src":"92e1898e6c9a4d67","status":"draft","text":"Namaku <string(gstr1)>. Kurasa kedatanganku sudah dinanti."}
+{"key":"TEXT_MANWIL302_00682_A2_000_2","src":"4e6a2966e8d1e0df","status":"draft","text":"Aku datang untuk mendaftar, kalau aku diterima."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_21","src":"5b01b8a4260fb118","status":"draft","text":"Ah, sudah saya duga! Anda persis seperti gambaran orang kami di Waking Sands! Suatu kehormatan bertemu Anda, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_100_21","src":"bc5e5aa135741d96","status":"draft","text":"Begitukah? Kalau begitu, saya harus menanyakan nama Anda. Ah, biar saya tebak. <string(gstr1)>, benar? Ya, Anda persis seperti gambaran orang kami di Waking Sands. Terima kasih telah memilih bergabung dengan kami."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_22","src":"2840ac8312a3afba","status":"draft","text":"Nah, untuk meresmikan─"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPRIVATE_000_23","src":"770bd1867cb63294","status":"draft","text":"Lapor, Pak!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_24","src":"133cf070fe483927","status":"draft","text":"Bicaralah, Prajurit."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPRIVATE_000_25","src":"3efc991944924d1a","status":"draft","text":"Tentara kekaisaran, Pak! Mereka menembaki kapal udara Highwind Skyways!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPRIVATE_000_26","src":"ada3ede4d2a44b08","status":"draft","text":"Kata pengintai, kapalnya jatuh di barat, dekat Horizon's Edge!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_27","src":"6f9d1f525e39cd36","status":"draft","text":"Neraka jahanam! Kenapa harus sekarang!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_28","src":"f47fb8987cf30f26","status":"draft","text":"<split(<string(gstr1)>, ,1)>, tak ada waktu untuk formalitas! Immortal Flames butuh bantuan Anda <italic(1)>sekarang<italic(0)>!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_29","src":"377b0209b49ad777","status":"draft","text":"Kami sedang menjalankan operasi besar melawan kaum Amalj'aa, dan tak ada orang yang bisa dilepas ke Western Thanalan. Anda harus mencapai kapal itu sebelum pasukan Garlean!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_30","src":"ded7c769fba18a3d","status":"draft","text":"Kalau ada yang selamat, pastikan mereka tidak celaka lagi. Cepat pergi!"}
+{"key":"TEXT_MANWIL302_00682_Q3_000_1","src":"dc01a68af025491e","status":"draft","text":"Tugas memanggil. Lanjutkan ke<br>“Kawan Seperjuangan (Immortal Flames)”?"}
+{"key":"TEXT_MANWIL302_00682_A3_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL302_00682_A3_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_40","src":"4039f012d6cd4458","status":"draft","text":"(-Airship Crewman-)Petualang!? Ngapain kau di sini? Eh, tunggu─kita cari tempat berlindung dulu..."}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_41","src":"caae087176061f2f","status":"draft","text":"(-Airship Crewman-)Immortal Flames yang mengirimmu? Dari mana aku tahu kau bukan mata-mata kekaisaran? Seragam saja kau nggak punya!"}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_42","src":"0188b5698dae4b38","status":"draft","text":"Kau tidak apa-apa, Bung? Pengintai kami melaporkan serangan ke kapalmu. Kami datang menyelamatkanmu."}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_43","src":"bd1ccdccca79e3fb","status":"draft","text":"<string(gstr1)>, ya? Senang kau bersama kami."}
+{"key":"TEXT_MANWIL302_00682_IMPERIALSOLDIER_000_44","src":"813bd14f1e945e83","status":"draft","text":"Aku belum pernah melihat kapal dengan rancangan begini... Si pengkhianat Garlond itu rupanya sibuk."}
+{"key":"TEXT_MANWIL302_00682_IMPERIALSOLDIER_000_45","src":"21ffeac31a9dc036","status":"draft","text":"Rahasia magitek adalah hak kita. Tak pantas dihamburkan untuk orang-orang biadab di tanah ini."}
+{"key":"TEXT_MANWIL302_00682_IMPERIALSOLDIER_000_46","src":"824834e2093dc412","status":"draft","text":"Kapal ini kita bawa ke benteng! Bongkar kalau perlu! Dan bawa insinyurnya! Harus ada yang membayar kejahatan Garlond."}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_47","src":"1223c3d95afdea0c","status":"draft","text":"Mereka berniat membawa kapal itu ke Castrum Meridianum, beserta temanmu."}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_48","src":"b3ab102b755c3337","status":"draft","text":"(-Airship Crewman-)Wedge! Kalian harus menolongnya! Si Lalafell tolol itu sembunyi <italic(1)>di dalam<italic(0)> <italic(1)>Tiny Bronco<italic(0)>!"}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_49","src":"5c260ed0169a5250","status":"draft","text":"Kapal yang bagus─walau memang bukan tempat berlindung terbaik."}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_50","src":"4371dc90ae82a0bc","status":"draft","text":"(-Airship Crewman-)Itu kapal udara pertama yang kami buat sejak Calamity─yang pertama sejak Master Garlond...yah, sejak dia hilang."}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_51","src":"e2fadaeb9bf2e598","status":"draft","text":"(-Airship Crewman-)Setelah bertahun-tahun digarap, akhirnya dia siap uji terbang. Dan dia benar-benar <italic(1)>melayang<italic(0)>, sungguh─sampai bajingan-bajingan itu menembaknya jatuh!"}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_52","src":"db3e5a4d4282aa59","status":"draft","text":"Serang atas perintahku. Habisi mereka dengan cepat, dan selamatkan si Lalafell kalau bisa."}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_53","src":"01c9e830158b5466","status":"draft","text":"Jelas, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_54","src":"31caaeef1e8199ec","status":"draft","text":"Tunjukkan akibatnya kalau berani bermain api! Serbu!"}
+{"key":"TEXT_MANWIL302_00682_IMPERIALSOLDIER_000_55","src":"4a037c6dd966cdd3","status":"draft","text":"Kita diserang! Angkat senjata!"}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_61","src":"4122e0aed78e9e89","status":"draft","text":"Wedge! Harusnya kau jangan tinggal di kapal!"}
+{"key":"TEXT_MANWIL302_00682_WEDGE_000_62","src":"1f747d429286a901","status":"draft","text":"T-Tadi itu nyaris sekali!"}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_63","src":"2305792c6ca5fec4","status":"draft","text":"Kelewat nyaris, sialan. Jadi...bagaimana keadaannya?"}
+{"key":"TEXT_MANWIL302_00682_WEDGE_000_64","src":"4e5d85772b180925","status":"draft","text":"Baling-baling cadangannya tamat, tapi kurasa baling-baling utamanya masih bisa diperas tenaganya sampai kita mengudara."}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_65","src":"74ab3d1db363b261","status":"draft","text":"Diutak-atik sedikit, <italic(1)>Tiny Bronco<italic(0)> pasti bisa kita terbangkan pulang."}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_66","src":"319a4f7e1b600ba4","status":"draft","text":"Tentara kekaisaran pasti akan mencari pengintainya, tapi kami sanggup bertahan di sini sampai para insinyur pergi."}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_67","src":"d28ea47c64d60b2b","status":"draft","text":"Pergilah, <split(<string(gstr1)>, ,1)>. Masih ada urusanmu yang belum selesai di Hall of Flames."}
+{"key":"TEXT_MANWIL302_00682_FLAMELIEUTENANT_000_68","src":"31979805ef8dfae1","status":"draft","text":"Kau memang belum resmi jadi bagian dari kami, tapi siapa pun yang melihat aksimu hari ini wajar kalau mengira sebaliknya."}
+{"key":"TEXT_MANWIL302_00682_BIGGS_000_69","src":"df577d3374269b72","status":"draft","text":"Aku, eh...cuma mau minta maaf...itu lho, soal aku menuduhmu mata-mata kekaisaran... <italic(1)>Itu<italic(0)> sih aku salah besar, ya!? Ha ha! Tapi serius─kalau nggak ada kau dan anak-anak Immortal Flames itu, kami pasti sudah dirantai di penjara bawah tanah. Aku berutang padamu, Kawan─kami berdua."}
+{"key":"TEXT_MANWIL302_00682_WEDGE_000_71","src":"3e57c9b387818e9d","status":"draft","text":"Terima kasih! Kami sangat berterima kasih!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_80","src":"bb9ae8f26cfc5e2a","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Kabar tentang aksi Anda di lapangan belum lama ini sampai kepada saya. Pengabdian yang patut dicontoh!"}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_81","src":"6567b74801ba6c8c","status":"draft","text":"Tenang saja, para insinyur Garlond Ironworks selamat. Kapal mereka berhasil mengudara lagi sebelum bala bantuan kekaisaran tiba."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_82","src":"007e5a97f3ab1810","status":"draft","text":"Kesediaan Anda membantu secara mendadak begini patut dipuji. Jelas nama besar Anda bukan isapan jempol."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_83","src":"f7e090a40b2a1400","status":"draft","text":"Nah, kalau tidak salah, kita masih punya urusan yang belum selesai."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPERSONNEL_000_84","src":"349f9ce1e439813c","status":"draft","text":"Bagaimana kalau kita lanjutkan dari yang tadi, dan melantik Anda ke dalam Immortal Flames?"}
+{"key":"TEXT_MANWIL302_00682_QIB_TODO_001","src":"d82130a99ab23e05","status":"draft","text":"Kalahkan tentara kekaisaran!"}
+{"key":"TEXT_MANWIL302_00682_FLAMELT_BATTLETALK_001","src":"b0b0ea94d6071c17","status":"draft","text":"Jangan beri ampun, Flames!"}
+{"key":"TEXT_MANWIL302_00682_IMPERIALCENTURION_BATTLETALK_001","src":"b51cb0b2e2da891a","status":"draft","text":"Pertahankan kapal udara! Bunuh orang-orang biadab itu!"}
+{"key":"TEXT_MANWIL302_00682_IMPERIALCENTURION_BATTLETALK_002","src":"56ab99937dbd5b22","status":"draft","text":"Apa yang kalian lakukan!? Kubilang bunuh mereka!"}
+{"key":"TEXT_MANWIL302_00682_IMPERIALCENTURION_BATTLETALK_003","src":"787c3af15a439bdf","status":"draft","text":"Mana barisan depan sialan itu!? Kita butuh SEKARANG!"}
+{"key":"TEXT_MANWIL302_00682_IMPERIALCENTURION_BATTLETALK_004","src":"148b2ebba064a0fc","status":"draft","text":"Hahaha! Jangan beri belas kasihan!"}
+{"key":"TEXT_MANWIL302_00682_FLAMELT_BATTLETALK_DEAD","src":"419d7dd5bfb06c38","status":"draft","text":"Terus bertarung, sialan... Jangan...biarkan mereka..."}
+{"key":"TEXT_MANWIL302_00682_FLAMEPRIFIRST_BATTLETALK_DEAD","src":"27f2f501e49deecf","status":"draft","text":"P-Pak...sepertinya aku tidak sanggup..."}
+{"key":"TEXT_MANWIL302_00682_QIB_GC_C_BATTLETALK_DEAD","src":"d6bacdf6dff23c86","status":"draft","text":"Jangan sekarang! Jangan seperti ini..."}

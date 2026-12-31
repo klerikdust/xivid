@@ -41,6 +41,24 @@ public enum TextKind
 
     /// <summary>What the Duty Finder tells about a dungeon, trial or raid.</summary>
     DutyDescription,
+
+    /// <summary>The subtitles of cutscenes that have a file of their own. Older cutscenes are part of a quest's dialogue.</summary>
+    Cutscene,
+
+    /// <summary>What characters say outside quests, with the menus and answers of such a conversation.</summary>
+    Conversation,
+
+    /// <summary>What characters and enemies shout, and the balloons above the heads of people in the street.</summary>
+    Shout,
+
+    /// <summary>Objectives, messages and lines inside a duty, and what its guide outside says.</summary>
+    DutyText,
+    Fate,
+    Levequest,
+    ItemDescription,
+
+    /// <summary>Achievements, the sightseeing log and other collections.</summary>
+    Achievement,
 }
 
 public enum LineStatus

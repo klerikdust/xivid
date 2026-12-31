@@ -1,0 +1,83 @@
+{"key":"TITLE","src":"6ae2b959269df22c","status":"draft","text":"Victory dalam Bahaya"}
+{"key":"TEXT_SUBSEA117_00414_SEQ_00","src":"4f532fd2cd4ba9e1","status":"draft","text":"Ghimthota, kapten penjaga di Moraby Drydocks, meminta bantuanmu menghadapi kemungkinan penyusup."}
+{"key":"TEXT_SUBSEA117_00414_SEQ_01","src":"a3f6d2a4daf48d07","status":"draft","text":"Ghimthota yakin segerombolan bajak laut licik hendak menyabotase pembangunan <italic(1)>Victory<italic(0)>. Bicara dengan Urswyrst di gerbang depan atau C'nangho di gerbang belakang untuk menanyakan kegiatan yang mencurigakan."}
+{"key":"TEXT_SUBSEA117_00414_SEQ_02","src":"a017f12befda3015","status":"draft","text":"Kamu telah berbicara dengan salah satu penjaga dan mendengar laporan tentang kemungkinan adanya penyabotase. Pergilah ke tebing di Empty Heart dan cari tahu masalah apa yang sedang terjadi."}
+{"key":"TEXT_SUBSEA117_00414_SEQ_03","src":"556e14d9077aa69b","status":"draft","text":"Kamu telah menghadapi pelaut mencurigakan itu, dan kata-katanya membuat bulu kudukmu berdiri. Segera kembali ke Drydocks dan lapor kepada Ghimthota."}
+{"key":"TEXT_SUBSEA117_00414_SEQ_04","src":"f304c224c8109b6d","status":"draft","text":"Kamu berhasil mencegah hancurnya <italic(1)>Victory<italic(0)>. Namun, terungkap bahwa pemimpin bajak laut itu, Ahtzapfyn, ternyata ayah Ahtbyrm. Bicaralah dengan sang mandor yang sedang kalut dan lihat keadaannya."}
+{"key":"TEXT_SUBSEA117_00414_SEQ_05","src":"34df212657948bd1","status":"draft","text":"Meski berusaha tampak tegar, jelas Ahtbyrm sangat terguncang oleh kemunculan ayahnya yang tak terduga. Kembalilah kepada Ghimthota dan sampaikan terima kasih serta permintaan maaf Ahtbyrm."}
+{"key":"TEXT_SUBSEA117_00414_SEQ_06","src":"bc7cbeab8ef7f6fa","status":"draft","text":"Ghimthota tampak yakin bahwa kembali mengerjakan <italic(1)>Victory<italic(0)> akan segera meringankan hati Ahtbyrm yang gundah. Dia berterima kasih atas bantuanmu dan memberi tahu bahwa para penyabotase sudah diserahkan kepada Yellowjackets. Namun, ada penemuan penting yang ingin dia bicarakan denganmu."}
+{"key":"TEXT_SUBSEA117_00414_TODO_00","src":"f60749911a7ae761","status":"draft","text":"Bicara dengan salah satu penjaga."}
+{"key":"TEXT_SUBSEA117_00414_TODO_01","src":"5d744064f384f4f6","status":"draft","text":"Temukan pelaut bermata jelalatan."}
+{"key":"TEXT_SUBSEA117_00414_TODO_02","src":"6e91403a3af68383","status":"draft","text":"Lapor kepada Ghimthota di Moraby Drydocks."}
+{"key":"TEXT_SUBSEA117_00414_TODO_03","src":"d5f3c34a3dfbc8c8","status":"draft","text":"Bicara dengan Ahtbyrm."}
+{"key":"TEXT_SUBSEA117_00414_TODO_04","src":"f44115ee8c6b6513","status":"draft","text":"Bicara dengan Ghimthota."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_0","src":"dd759e63afd322c4","status":"draft","text":"Saya khawatir, <split(<string(gstr1)>, ,1)>. Tampaknya bajak laut yang Anda selidiki waktu itu mulai bergerak."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_1","src":"eb1de4a7e6da8f18","status":"draft","text":"Mereka mengendap makin dekat ke Drydocks, jadi saya harus menganggap sasaran mereka memang <italic(1)>Victory<italic(0)> sendiri."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_2","src":"62e9e81220103b3c","status":"draft","text":"Kapal itu lambang segala hal yang dicita-citakan Limsa Lominsa, dan saya tidak akan membiarkan bajingan-bajingan hina itu menyentuh lambungnya dengan satu jari pun."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_3","src":"c103fb555753bbe9","status":"draft","text":"Kita harus menangkap mereka sebelum rencana mereka dijalankan! Dan Anda, <split(<string(gstr1)>, ,1)>, orang yang paling tepat untuk melakukannya."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_4","src":"7aee60879c5344c5","status":"draft","text":"Tanpa bantuan Anda yang cakap, saya khawatir keamanan Drydocks tidak bisa dijamin."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_5","src":"783c6388ca0242f8","status":"draft","text":"Baru saja anak buah saya melaporkan kegiatan mencurigakan di sekitar sini. Mulailah dengan mendengarkan langsung keterangan salah satu dari mereka."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_6","src":"29f35e9264494cb0","status":"draft","text":"Terserah Anda mau bicara dengan siapa, tetapi pastikan Anda menanyai Urswyrst di gerbang depan atau C'nangho di gerbang belakang."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_7","src":"68b5febc398e8800","status":"draft","text":"Setiap orang yang dicurigai sebagai penyabotase harus diinterogasi. Laporkan semua temuan langsung kepada saya."}
+{"key":"TEXT_SUBSEA117_00414_URSWYRST_000_10","src":"d506d7117df98f97","status":"draft","text":"Anda diutus Ghimthota untuk menindaklanjuti laporan saya?"}
+{"key":"TEXT_SUBSEA117_00414_URSWYRST_000_11","src":"2b93f1a72b8a02c6","status":"draft","text":"Belum lama ini, saya melihat orang bertampang bejat mengendap-endap di atas tebing dekat Empty Heart, di sebelah sana."}
+{"key":"TEXT_SUBSEA117_00414_URSWYRST_000_12","src":"31db89ccc19ae300","status":"draft","text":"Mungkin dia masih di sekitar situ. Kalau Anda punya waktu, petualang, saya akan sangat berterima kasih kalau Anda mau naik dan memeriksanya."}
+{"key":"TEXT_SUBSEA117_00414_CNANGHO_000_20","src":"05f72bc58d27c0a2","status":"draft","text":"Halo, petualang. Senang ada tambahan tenaga untuk memperkuat penjagaan."}
+{"key":"TEXT_SUBSEA117_00414_CNANGHO_000_21","src":"84702fea0323a9f4","status":"draft","text":"Para dewa tahu, laporan kami cuma akan berdebu di meja Ghimthota kalau tak ada bantuan orang sepertimu."}
+{"key":"TEXT_SUBSEA117_00414_CNANGHO_000_22","src":"3414a2ab4ba641ee","status":"draft","text":"Omong-omong soal laporan, aku melihat salah satu bajak laut kudisan itu berkeliaran di dekat tebing Empty Heart. Sebaiknya kauperiksa sebelum dia sempat menghapus jejaknya."}
+{"key":"TEXT_SUBSEA117_00414_CORSAIRFOLLOWA_000_30","src":"3a586b2622cd24ec","status":"draft","text":"Bah, ketahuan juga, ya? Tapi kau terlambat─yang bakal terjadi sudah mulai terjadi."}
+{"key":"TEXT_SUBSEA117_00414_Q1_000_1","src":"08bb72ec47a34b18","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Victory dalam Bahaya”?"}
+{"key":"TEXT_SUBSEA117_00414_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_SUBSEA117_00414_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_40","src":"6a41959511dc6bb3","status":"draft","text":"Jadi, Anda berhasil menemukan salah satu bajak laut itu?"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_41","src":"5a627dab5c940f8c","status":"draft","text":"Sudah saya duga, Andalah petualang yang tepat untuk dimintai bantuan."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_42","src":"8863af7237285927","status":"draft","text":"Tetapi apa yang direncanakan bajingan-bajingan ini? “Yang bakal terjadi sudah mulai terjadi”...?"}
+{"key":"TEXT_SUBSEA117_00414_MAELSTROM_000_43","src":"f60aaaf087ff4fac","status":"draft","text":"Kapten! Ungh... Masalah...di galangan... \\<terengah>"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_44","src":"ac268522d832faf3","status":"draft","text":"Tenang dulu, prajurit. Siapa yang melakukan ini padamu?"}
+{"key":"TEXT_SUBSEA117_00414_MAELSTROM_000_45","src":"832ccb2ad884e79d","status":"draft","text":"\\<terengah> Bajak laut... Muncul entah dari mana... \\<batuk> Aku ditusuk..."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_46","src":"6b72c3e740a34a91","status":"draft","text":"Demi para dewa, kita belum siap menghadapi ini!"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_47","src":"cd7cf3f488205b0d","status":"draft","text":"Bajak lautnya, prajurit, ada berapa orang?"}
+{"key":"TEXT_SUBSEA117_00414_MAELSTROM_000_48","src":"afc0e6751fa54237","status":"draft","text":"Entahlah... Terlalu banyak untuk dihitung cepat... Sepertinya mereka membawa...bahan peledak..."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_49","src":"4512129d5446478c","status":"draft","text":"Bahan peledak!? Kalau begitu tidak ada waktu lagi!"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_50","src":"a9fd9516088afb56","status":"draft","text":"<split(<string(gstr1)>, ,1)>, Anda sudah dengar keadaannya. Pergilah ke galangan dan hadapi para penyusup itu!"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_51","src":"91666f864bb43a9b","status":"draft","text":"Saya akan mengurus luka orang ini dulu, lalu menyusul."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_52","src":"7e4c0f826a2de785","status":"draft","text":"Cepatlah!"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_60","src":"7534f4a686f438cb","status":"draft","text":"Gahahaha! Nggak kusangka bakal segampang ini! Aku tetap nggak percaya sama bajingan-bajingan licin itu, tapi rencana mereka manjur betul!"}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_61","src":"67e1ded967a454d1","status":"draft","text":"Ayah! Apa-apaan ini, dasar tua bangka tolol!?"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_62","src":"d73289f1ea14a2ea","status":"draft","text":"Tutup mulutmu, bocah."}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_63","src":"6742f129bdac2f3c","status":"draft","text":"Sebentar lagi semuanya selesai. Tinggal meledakkan tumpukan kayu hanyut jelek ini jadi serpihan."}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_64","src":"365e8ca42f334e59","status":"draft","text":"Untuk apa Ayah melakukan ini!? Apa Ayah tahu betapa pentingnya kapal ini? Apa artinya bagi kami?"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_65","src":"25cc0146866a921b","status":"draft","text":"Tahu, dan justru itu yang bikin makin nikmat! Apa pun kulakukan asal otak anakku yang pengkhianat dan suka menusuk dari belakang ini jadi waras!"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_66","src":"71cf7854367c1a1f","status":"draft","text":"Bayangkan, anak<italic(1)>ku<italic(0)> meninggalkan hidup bajak laut demi jadi tukang kapal! Bikin kapal Maelstrom pula, sialan! Demi samudra hijau Llymlaen yang luas, apa yang bikin kau bergaul dengan tahi-tahi sok suci ini!?"}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_67","src":"efe46d153924be61","status":"draft","text":"Ayah yang tak punya otak! Apa Ayah tak lihat? Bajak laut memang pernah jaya, tapi zaman itu sudah berakhir!"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_69","src":"921bf7955d253679","status":"draft","text":"Ah! Pantas Ahtbyrm tidak pernah bercerita soal ayahnya. Sama sekali tidak saya sangka..."}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_70","src":"c2f48d803e5a1eda","status":"draft","text":"Kapal ini memang lambang─lambang segala yang bobrok di dunia ini. Dan aku mau menghancurkannya jadi ratusan ribu keping!"}
+{"key":"TEXT_SUBSEA117_00414AHTBYRM_000_71","src":"768febb5ea0861b7","status":"draft","text":"Ghimthota! <split(<string(gstr1)>, ,1)>! Tolong hajar siput laut gembung ini sampai babak belur, dan pastikan <italic(1)>Victory<italic(0)> tak kenapa-kenapa!"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_80","src":"6a4c75749940f314","status":"draft","text":"A...aku pasti sudah tua, sampai bisa dikalahkan petualang ingusan."}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_81","src":"e66a305cc4638374","status":"draft","text":"Ayah..."}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_000_82","src":"ea7aea74bfa93a9e","status":"draft","text":"\\<batuk> Kapalnya besar juga, sialan. Besar...dan tampangnya garang. Itu bikinanmu, ya...?"}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_90","src":"1f912eb079f3b94b","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>. Aku ngeri membayangkan nasib <italic(1)>Victory<italic(0)> kalau kau tak turun tangan."}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_91","src":"57ff4cfe004a79ea","status":"draft","text":"\\<menghela napas> Para bajak laut itu mengacak-acak semuanya─sebaiknya aku mulai membereskan galangan."}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_92","src":"5417ae48c7e00766","status":"draft","text":"...Pikiranku juga perlu dibereskan. Dari dulu ayahku memang pandai menjungkirbalikkan hidupku."}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_000_93","src":"284dd0bd395867c6","status":"draft","text":"Tolong sampaikan terima kasihku─dan permintaan maafku─kepada Ghimthota."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_100","src":"866016d2ab6a76ee","status":"draft","text":"Bagaimana keadaan Anda, <split(<string(gstr1)>, ,1)>? Entah bagaimana saya harus berterima kasih atas peran Anda dalam mencegah kegilaan ini."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_101","src":"541e093756596c7d","status":"draft","text":"Anda bukan hanya membela sebuah kapal─Anda menyelamatkan harapan Limsa Lominsa yang baru bersemi dari kehancuran. Kemenangan hari ini milik Anda."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_102","src":"ceecaec0906d0eb4","status":"draft","text":"Tampaknya banyak yang harus kami perbaiki dalam penjagaan kalau Drydocks ini mau benar-benar aman."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_103","src":"62e38ccc74ec9884","status":"draft","text":"...Ahtbyrm minta maaf? Yah, saya bisa mengerti mengapa dia merasa bertanggung jawab atas perbuatan ayahnya. Dari semua yang terlibat, dialah yang paling terpukul."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_104","src":"a5e9db4fc9d53c6c","status":"draft","text":"Tetapi seiring waktu, saya yakin dia akan sampai pada satu kesimpulan: cara terbaik melewati kepedihannya adalah melihat <italic(1)>Victory<italic(0)> rampung dan mengarungi laut."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_105","src":"db9a6bcfceb7ec4d","status":"draft","text":"Ah, omong-omong, bajak laut yang kita kalahkan sudah diserahkan kepada Yellowjackets. Anak buah Reyner yang akan melanjutkan penyelidikannya."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_000_106","src":"978734b0152569b4","status":"draft","text":"Namun, sebelum Yellowjackets datang, kami menemukan benda yang sangat tidak biasa. Kalau Anda punya waktu, saya ingin meminta tolong sekali lagi..."}
+{"key":"TEXT_SUBSEA117_00414_QIB_TODO001","src":"61baae939071f44d","status":"draft","text":"Kalahkan para bajak laut dan lindungi <italic(1)>Victory<italic(0)>!"}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_BATTLETALK_01","src":"d85401212077e354","status":"draft","text":"Ayah, ini gila!"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_BATTLETALK_02","src":"ffe1b39d20659977","status":"draft","text":"Bajak laut nggak bakal meninggalkan hartanya!"}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_BATTLETALK_03","src":"77780f031a0c61f8","status":"draft","text":"Ayahku... Kalian harus menghentikannya!"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_BATTLETALK_04","src":"b4381bbcbe2c0c85","status":"draft","text":"Serahkan dia pada kami.<br><split(<string(gstr1)>, ,1)>, C'nangho, ikut saya!"}
+{"key":"TEXT_SUBSEA117_00414_MAMOOJA_BATTLETALK_11","src":"dc66fdc8af534cac","status":"draft","text":"Sesuai kesepakatan kita, Ahtzapfyn!"}
+{"key":"TEXT_SUBSEA117_00414_CNANGHO_BATTLETALK_12","src":"12bd7fe21d574ebf","status":"draft","text":"Tentara bayaran Mamool Ja!?"}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_BATTLETALK_13","src":"41c3cdfd4a0deaaf","status":"draft","text":"Mamool Ja itu bagian saya. Anda hadapi Ahtzapfyn."}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_BATTLETALK_21","src":"424d0bbd8b0adfd4","status":"draft","text":"Kalian nggak tahu siapa yang kalian lawan!"}
+{"key":"TEXT_SUBSEA117_00414_AHTZAPFYN_BATTLETALK_22","src":"d6d34e9ea8ee72a3","status":"draft","text":"Sekarang, minggir dari jalanku!"}
+{"key":"TEXT_SUBSEA117_00414_AHTBYRM_BATTLETALK_23","src":"892a9070df8cbbfc","status":"draft","text":"Kumohon! Jangan sampai dia menang!"}
+{"key":"TEXT_SUBSEA117_00414_CNANGHO_BATTLETALK_31","src":"cff92a5835aa2537","status":"draft","text":"Awas, petualang!<br>Mata Ahtzapfyn berkilat-kilat gila..."}
+{"key":"TEXT_SUBSEA117_00414_GHIMTHOTA_BATTLETALK_41","src":"a71a1d02fecdb894","status":"draft","text":"Lindungi kapalnya..."}
+{"key":"TEXT_SUBSEA117_00414_CNANGHO_BATTLETALK_42","src":"5e6eeba36a1165eb","status":"draft","text":"Kapten, aku...ugh..."}

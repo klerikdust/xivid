@@ -1,0 +1,35 @@
+{"key":"TITLE","src":"9ac88e81c4b79fcd","status":"draft","text":"Tumbuh Berjauhan"}
+{"key":"TEXT_CLSWDK007_00536_SEQ_00","src":"42bc8597a894d1e9","status":"draft","text":"Timbermaster Beatin sepertinya sedang tersenyum-senyum ke arahmu."}
+{"key":"TEXT_CLSWDK007_00536_SEQ_01","src":"ca3fad2739c6b6b7","status":"draft","text":"Gairhard, kapten Twin Adder yang memesan walnut cane darimu, sekali lagi meminta jasamu. Buat oak longbow bermutu paling tinggi dan serahkan kepada Beatin untuk diperiksa."}
+{"key":"TEXT_CLSWDK007_00536_SEQ_02","src":"79d7bf715310e019","status":"draft","text":"Hampir tak ada keluhan dari Beatin tentang karyamu. Antarkan longbow itu kepada Gairhard di Adders' Nest."}
+{"key":"TEXT_CLSWDK007_00536_SEQ_03","src":"c629c217b0b4bdf2","status":"draft","text":"Gairhard berterima kasih atas busur itu, dan menjelaskan bahwa pasukannya tidak bisa berkompromi soal mutu perlengkapan karena beratnya misi pengintaian mereka. Sayangnya, karena misi semacam itu pula Gairhard lagi-lagi tidak bisa mengunjungi Carpenters' Guild. Sampaikan kabar ini kepada Beatin."}
+{"key":"TEXT_CLSWDK007_00536_SEQ_04","src":"b0c112fd65099cc7","status":"draft","text":"Beatin memahami tanggung jawab Gairhard sebagai kapten Twin Adder, tetapi tidak seperti biasanya, dia tampak cemas mendengar misi terbaru sahabatnya. Sambil menepis kekhawatirannya, dia berkata kalian akan bicara lagi saat ada pesanan berikutnya untukmu.<br><br>※Quest carpenter berikutnya tersedia dari Beatin setelah kamu mencapai level 40."}
+{"key":"TEXT_CLSWDK007_00536_TODO_00","src":"bd9020e76102ddc4","status":"draft","text":"Serahkan oak longbow <sheet(Addon,9,0)> kepada Beatin."}
+{"key":"TEXT_CLSWDK007_00536_TODO_01","src":"55203ae7f70ea145","status":"draft","text":"Antarkan oak longbow <sheet(Addon,9,0)> kepada Gairhard."}
+{"key":"TEXT_CLSWDK007_00536_TODO_02","src":"242e123bef147d7b","status":"draft","text":"Lapor kepada Beatin."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_1","src":"0d0b2116177b6c56","status":"draft","text":"Wah, wah, ini dia <split(<string(gstr1)>, ,1)>! Makin lama kau makin laris saja."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_2","src":"ee6e5237539e3efb","status":"draft","text":"Walnut cane itu, misalnya. Kau ingat, kan? Yang belum lama ini kaubuat."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_3","src":"c48d0d2bb8393dae","status":"draft","text":"Pasti kesannya dalam sekali bagi Gairhard, karena dia sekali lagi meminta jasamu."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_4","src":"251ab9f55ce0bfe9","status":"draft","text":"Kali ini, dia ingin kau membuat oak longbow─longbow yang <italic(1)>bermutu<italic(0)>, tapi itu pasti sudah kauduga."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_5","src":"a50161c6a815d0b5","status":"draft","text":"Pasukan Gairhard dianggap salah satu yang terbaik di Yellow Serpents. Mereka sering diberi misi berbahaya jauh di dalam wilayah musuh."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_6","src":"a1a1b116092e118a","status":"draft","text":"Prajurit kita tidak boleh kekurangan perlengkapan terbaik. Aku percaya kau takkan mengecewakan, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_10","src":"217d8300a8b8b490","status":"draft","text":"Longbow-nya sudah ada, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_11","src":"072bd0efea6f4d32","status":"draft","text":"Luar biasa, sungguh luar biasa!"}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_12","src":"546c690208a98203","status":"draft","text":"Sebagian carpenter bilang kayu oak tidak cocok untuk longbow, dan kayu lain jauh lebih baik."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_13","src":"67ac3f35cdf586b3","status":"draft","text":"Tapi menurutku kau memilih bahan dengan tepat. Kayu yang satu ini keras sekaligus lentur, dan kurasa ia takkan melengkung permanen."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_14","src":"6224ef570585794b","status":"draft","text":"Tentu saja, semua itu berkat <italic(1)>kau<italic(0)>. Bahan terbaik pun tak ada artinya tanpa perajin mahir yang membentuknya."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_15","src":"42334c94f5a2a3f9","status":"draft","text":"Sungguh, longbow ini bukti keahlianmu yang terus berkembang."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_16","src":"f40b65e472096e0e","status":"draft","text":"Gairhard pasti puas. Antarkanlah kepadanya di Adders' Nest."}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_20","src":"4db35283c82661b0","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>! Kau membawa longbow pesananku?"}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_21","src":"fc259d0a1c6e6577","status":"draft","text":"Wah! Rupanya aku tidak salah memercayaimu."}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_22","src":"6a227171128be90a","status":"draft","text":"Di pasukanku ada archer muda yang bakal girang bukan main menerima ini."}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_23","src":"611ac8c59aab58f6","status":"draft","text":"Senjata dan zirah pasukanku wajib terjaga dengan baik. Dalam misi pengintaian, kami sering harus berminggu-minggu terpencil tanpa bantuan apa pun."}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_24","src":"b5ec39fd2073258e","status":"draft","text":"Malah, besok kami berangkat untuk misi berikutnya. Sayangnya, itu berarti kunjunganku ke guild harus kutunda lagi."}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_25","src":"26be110a015ea702","status":"draft","text":"Kalau Beatin mengeluh, beri saja dia sepotong kayu bermutu atas namaku. Itu pasti cukup untuk mengalihkan perhatiannya. Dari dulu, tak ada yang lebih dicintainya daripada pekerjaannya..."}
+{"key":"TEXT_CLSWDK007_00536_GAIRHARD_000_26","src":"cbf8329d77f5f303","status":"draft","text":"Tapi itu pasti sudah lama kauketahui. Sampai jumpa lagi, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_30","src":"b1aa0c9384381e95","status":"draft","text":"Jadi, Gairhard puas? Bagus, bagus..."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_31","src":"517ed8823c3b04e9","status":"draft","text":"Hm? Misi lagi?"}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_32","src":"e11bceb34e24020f","status":"draft","text":"Aku...aku mengerti. Kami sama-sama punya pekerjaan, dengan tanggung jawab yang tak bisa diabaikan. Meski begitu, aku selalu saja cemas."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_33","src":"ae38fe597c967d49","status":"draft","text":"Aku tidak meragukan kemampuannya sebagai komandan maupun sebagai archer. Tapi, walau tidak masuk akal, aku..."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_34","src":"36d9034cfc6e0803","status":"draft","text":"Ah, maafkan aku. Khayalanku memang terlalu liar. Bukan apa-apa, lupakan saja."}
+{"key":"TEXT_CLSWDK007_00536_BEATINE_000_35","src":"3a0b9e78b99084d1","status":"draft","text":"Kita bicara lagi nanti, kalau ada pesanan untukmu."}

@@ -1,0 +1,30 @@
+{"key":"TITLE","src":"3c295fd7b52f1ad8","status":"draft","text":"Chocobo Kecilku (Immortal Flames)"}
+{"key":"TEXT_SUBWIL160_00702_SEQ_00","src":"1589172b0478021b","status":"draft","text":"Menurut Swift, sebaiknya kamu punya chocobo sendiri."}
+{"key":"TEXT_SUBWIL160_00702_SEQ_01","src":"88023b6270309519","status":"draft","text":"Untuk mendapatkan chocobo pribadi, kamu harus menyerahkan Flame Chocobo Issuance kepada Mimigun. Dokumen ini bisa didapat dengan menukarkan company seal kepada flame quartermaster. Semoga selama ini kamu rajin menabung seal..."}
+{"key":"TEXT_SUBWIL160_00702_SEQ_02","src":"d9f7d661508c7318","status":"draft","text":"Mimigun membawakan burungmu, dan kamu langsung jatuh cinta pada pandangan pertama. Beri nama teman barumu supaya resmi."}
+{"key":"TEXT_SUBWIL160_00702_SEQ_03","src":"3cadaaf46c0e58fb","status":"draft","text":"Setelah lama menimbang-nimbang, kamu memilih nama yang pantas untuk tunggangan paling gagah. Beri tahu Mimigun untuk menyelesaikan urusan terakhir."}
+{"key":"TEXT_SUBWIL160_00702_SEQ_04","src":"21dbf0c3be5774d6","status":"draft","text":"Maka dimulailah petualangan <string(gstr1)> dan <string(gstr55)>. Semoga persahabatan mereka abadi selamanya!"}
+{"key":"TEXT_SUBWIL160_00702_TODO_00","src":"aa30c249ba37df36","status":"draft","text":"Serahkan Flame Chocobo Issuance kepada Mimigun."}
+{"key":"TEXT_SUBWIL160_00702_TODO_01","src":"a14809c4119cdeb7","status":"draft","text":"Beri nama chocobo-mu."}
+{"key":"TEXT_SUBWIL160_00702_TODO_02","src":"b813f180d48851e0","status":"draft","text":"Bicara dengan Mimigun."}
+{"key":"TEXT_SUBWIL160_00702_Swift_000","src":"d64258e961ebea09","status":"draft","text":"<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>, bukan? Boleh minta waktu Anda sebentar?"}
+{"key":"TEXT_SUBWIL160_00702_Swift_001","src":"5cb1f9696e268cb3","status":"draft","text":"Anda ingin menjalankan tugas dengan cepat, bukan? Kalau begitu, mungkin sebaiknya Anda punya chocobo."}
+{"key":"TEXT_SUBWIL160_00702_Swift_002","src":"a64803a5c55b9cdf","status":"draft","text":"Kalau berminat, Immortal Flames akan menyediakannya untuk Anda. Prosesnya tidak rumit, tapi ada sedikit surat-menyurat."}
+{"key":"TEXT_SUBWIL160_00702_Swift_003","src":"e3cd41156acbd5d9","status":"draft","text":"Pertama, bicaralah dengan quartermaster untuk mendapatkan Flame Chocobo Issuance. Anda harus menukarkan company seal untuk itu. Setelah surat itu Anda terima, tunjukkan kepada Mimigun di dekat Gate of Nald. Dialah yang akan memberi Anda burung."}
+{"key":"TEXT_SUBWIL160_00702_Swift_010","src":"bb157e3dfd32e8b4","status":"draft","text":"Kalau Anda ingin punya chocobo pribadi, Anda perlu Flame Chocobo Issuance dari quartermaster. Tunjukkan surat itu kepada Mimigun di istal, dan dia akan memberi Anda burung sendiri."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_000","src":"de9c576e8c1d7f04","status":"draft","text":"Anda mau mengambil burung? Kalau begitu, saya harus melihat Flame Chocobo Issuance Anda."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_010","src":"ade74f06fe65a21b","status":"draft","text":"Ya, kelihatannya semuanya lengkap."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_011","src":"15dfbbc938224c68","status":"draft","text":"Mohon tunggu sebentar. Saya segera kembali membawa chocobo Anda."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_012","src":"972e924345006163","status":"draft","text":"Nah, ini dia! Beberapa jam terakhir dia riang sekali. Pasti dia sudah merasakan tuannya akan datang!"}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_013","src":"2331615b06bfec01","status":"draft","text":"Nah, supaya resmi, berilah nama untuk tunggangan gagah Anda ini."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_020","src":"644e016716b68111","status":"draft","text":"Anda mau mengambil burung? Kalau begitu, saya harus melihat Flame Chocobo Issuance Anda. Surat itu bisa didapat dari Flame quartermaster di Hall of Flames."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_021","src":"2e0e4eef6274d097","status":"draft","text":"Tentu saja, Anda harus menukarkan Flame Seal untuk itu. Seal didapat dengan mengerjakan tugas untuk Immortal Flames, Grand Company milik Ul'dah."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_030","src":"2331615b06bfec01","status":"draft","text":"Nah, supaya resmi, berilah nama untuk tunggangan gagah Anda ini."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_040","src":"16fe54420f722f53","status":"draft","text":"Heh heh! Sepertinya dia suka namanya!"}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_041","src":"30e335e58ba89888","status":"draft","text":"Ini peluit chocobo milik Anda sendiri. Tiup saja, dan teman berbulu Anda akan berlari ke sisi Anda."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_042","src":"607ec4c8fdffbdb2","status":"draft","text":"Tapi maklumi kalau dia tidak datang saat dipanggil di kota yang ramai atau di sarang monster. Chocobo memang pemberani, tapi ada batasnya juga."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_043","src":"543cd742d6ded934","status":"draft","text":"Dan terakhir, saya serahkan surat izin penunggang chocobo Anda, sebagaimana diwajibkan hukum."}
+{"key":"TEXT_SUBWIL160_00702_MIMIGUN_044","src":"3bb9797ad53e4211","status":"draft","text":"Dengan ini selesailah semua urusan resminya! Semoga Anda dan chocobo Anda bersahabat dengan bahagia selama bertahun-tahun!"}
+{"key":"TEXT_SUBWIL160_00702_CHOCOBO_PROMPT_TITLE","src":"a778c41cc6e22db0","status":"draft","text":"Namai Chocobo-mu"}
+{"key":"TEXT_SUBWIL160_00702_CHOCOBO_PROMPT_CAPTION","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"TEXT_SUBWIL160_00702_CHOCOBO_PROMPT_MES0","src":"04230b2f52acdf18","status":"draft","text":"Nama harus terdiri dari 2 sampai 20 huruf alfabet."}

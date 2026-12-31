@@ -1,0 +1,32 @@
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_SELECT_TITLE_0","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih salah satu."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_SELECT_TITLE","src":"bba1c96200063880","status":"draft","text":"Kapal diberangkatkan: <num(lnum2)>/<num(lnum3)><br>Ceruleum tank: <num(lnum1)><br>Pilih submersible."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_ADD_NEW_SUBMARINE","src":"6adedff4a16a8854","status":"draft","text":"Rakit dan daftarkan submersible. (Dive credit diperlukan: <num(lnum1)>)"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_NAME","src":"13995f14ccb72c85","status":"draft","text":"<italic(1)><string(lstr1)><italic(0)>. (Rank: <num(lnum5)>) <switch(lnum2,,, \\(Pelayaran selesai dalam <if([lnum6>0],<num(lnum6)>d ,)><if([lnum3>0],<num(lnum3)>h ,)><num(lnum4)>m\\))>"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_NAME_FINISH","src":"6c50982593ca7032","status":"draft","text":"<italic(1)><string(lstr1)><italic(0)>. (Rank: <num(lnum5)>) [Pelayaran selesai]"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_SELECT_EXIT","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CMD_TITLE","src":"2c360f3ef1467ed4","status":"draft","text":"Kapal diberangkatkan: <num(lnum4)>/<num(lnum5)><br>Ceruleum tank: <num(lnum2)><br><italic(1)><string(lstr1)><italic(0)> (Rank: <num(lnum3)>) - Tersedia"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CMD_EXPEDITION","src":"a43348459bfeb4db","status":"draft","text":"Berangkatkan submersible untuk pelayaran bawah laut"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CMD_RESULT","src":"6f100942f7d65c1e","status":"draft","text":"Lihat log pelayaran sebelumnya"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CMD_PARTS","src":"27be07eb72fe988b","status":"draft","text":"Ganti komponen submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CMD_REPAIR_PARTS","src":"f1cf8d0a1ab578ad","status":"draft","text":"Perbaiki komponen submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CMD_SETTING","src":"91237db62e513585","status":"draft","text":"Ubah pengaturan submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CONF_COLOR","src":"5a1993c09576dc92","status":"draft","text":"Cat submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CONF_NAME","src":"97b252e74c9483b0","status":"draft","text":"Ganti nama submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_CONF_REMOVE","src":"748ed44c49aec536","status":"draft","text":"Bongkar submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_VOY_TITLE","src":"a7671e55e6cba1fa","status":"draft","text":"Kapal diberangkatkan: <num(lnum3)>/<num(lnum4)><br><italic(1)><string(lstr1)><italic(0)> (Rank: <num(lnum2)>) - Berlayar<br>Pelayaran selesai dalam <if([lnum5>0],<num(lnum5)>d ,)><if([lnum6>0],<num(lnum6)>h ,)><num(lnum7)>m"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_VOY_CUR_COND","src":"7dc67b48e64665a1","status":"draft","text":"Tarik kembali submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_VOY_CUR_MAP","src":"94be0245c084a719","status":"draft","text":"Lihat peta pelayaran"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_VOY_CUR_STATUS","src":"67db5f4c7e4ecd82","status":"draft","text":"Lihat status submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_NAME_TITLE","src":"5b9511158a0958dc","status":"draft","text":"Ganti nama submersible-mu."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_NAME_CAPTION","src":"ef12834ff2a8bb78","status":"draft","text":"Nama Submersible"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_SUBMARINE_NAME_MES_0","src":"8e0e78a4ca1a6344","status":"draft","text":"Nama harus terdiri dari huruf dan angka. Tanda baca berikut juga boleh dipakai:<br><colortype(508)><edgecolortype(509)>'<nbsp>. , : ; ! ? & - _<edgecolortype(0)><colortype(0)><br>• Spasi/garis bawah ganda tidak boleh dipakai.<br>• Spasi tidak boleh dipakai di awal atau akhir nama.<br>• Nama yang seluruhnya tanda baca tidak boleh dipakai."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_REMOVE_SUBMARINE_TITLE","src":"6310edccbd503837","status":"draft","text":"Kamu yakin ingin membongkar <italic(1)><string(lstr1)><italic(0)>?<br><colortype(508)><edgecolortype(509)>Komponen submersible akan dikembalikan, tetapi pendaftaran, rank, dan pengalaman yang terkumpul akan hilang.<edgecolortype(0)><colortype(0)>"}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_REMOVE_SUBMARINE_CHECK","src":"9c41b2413bdbd7a7","status":"draft","text":"Bongkar Submersible."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_REGISTRATION_1","src":"747b30926ed2fff9","status":"draft","text":"Untuk merakit dan mendaftarkan submersible, kamu harus memiliki komponen dan dive credit yang diperlukan."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_REGISTRATION_2","src":"e5e4e12124783b53","status":"draft","text":"<colortype(500)><edgecolortype(501)>Dive credit<edgecolortype(0)><colortype(0)> bisa dibeli dari resident caretaker dengan company credit."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_REGISTRATION_3","src":"2d37a0754dd567fb","status":"draft","text":"<colortype(500)><edgecolortype(501)>Komponen submersible<edgecolortype(0)><colortype(0)> bisa dibuat di company workshop-mu. Untuk merakit submersible, diperlukan komponen lambung, buritan, haluan, dan anjungan."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_ENERGY","src":"a80253bf914bcaab","status":"draft","text":"Submersible tidak bisa diberangkatkan untuk pelayaran bawah laut tanpa ceruleum tank, yang bisa dibeli dari resident caretaker dengan company credit."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_EXPLOG_1","src":"0525e92f6ed930a3","status":"draft","text":"Setelah pelayaran bawah laut selesai, mammet-mu akan memberikan <colortype(500)><edgecolortype(501)>log pelayaran<edgecolortype(0)><colortype(0)> berisi rincian hasilnya."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_EXPLOG_2","src":"836c5a0e07b292ca","status":"draft","text":"Informasi di dalam log ini bisa berguna saat menyiapkan pelayaran bawah laut berikutnya."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_EXPLOG_3","src":"fb78dd3e0037b257","status":"draft","text":"Hanya log pelayaran terakhir yang disimpan."}
+{"key":"TEXT_HOUFIXCOMPANYSUBMARINE_00447_NO_REPAIR_ITEM","src":"318dbae127da15c7","status":"draft","text":"Komponen submersible tidak bisa diperbaiki tanpa bahan yang diperlukan."}

@@ -1,0 +1,14 @@
+{"key":"TITLE","src":"f4ba0af668705485","status":"draft","text":"Bau Bahaya"}
+{"key":"TEXT_GAIUSB312_00853_SEQ_00","src":"bb5a9d9b5b1436f2","status":"draft","text":"Pelayan bernama P'ebaloh datang meminta bantuanmu, sebab masa-masa bertarungnya sudah lama berlalu."}
+{"key":"TEXT_GAIUSB312_00853_SEQ_01","src":"078aefdedc0aef4e","status":"draft","text":"Makhluk aneh terlihat di pantai. Pergilah ke tempat itu dan bunuh tiga pugil yang tampaknya berkerumun di sana."}
+{"key":"TEXT_GAIUSB312_00853_SEQ_02","src":"07437adb3b1b75ee","status":"draft","text":"Bangkai yang mulai membusuk rupanya memancing para pugil ke daerah itu. Singkirkan hidangan monster itu, dan semuanya akan beres."}
+{"key":"TEXT_GAIUSB312_00853_SEQ_03","src":"7c30067ae06dd604","status":"draft","text":"Kamu telah menyeret bangkai itu pergi. Lapor kepada P'ebaloh, dan usahakan baumu tidak terbawa angin ke arahnya."}
+{"key":"TEXT_GAIUSB312_00853_SEQ_04","src":"3e54182536cc81e2","status":"draft","text":"Dari P'ebaloh kamu mengetahui bahwa para pengurus pantai belum lama ini membersihkan tempat itu. Jelas, tamu berbahaya makin sering berdatangan."}
+{"key":"TEXT_GAIUSB312_00853_TODO_00","src":"5933cd5a65ff4789","status":"draft","text":"Bunuh pugil."}
+{"key":"TEXT_GAIUSB312_00853_TODO_01","src":"7146f3661d33646f","status":"draft","text":"Singkirkan bangkai."}
+{"key":"TEXT_GAIUSB312_00853_TODO_02","src":"72f417f2cca06abc","status":"draft","text":"Lapor kepada P'ebaloh."}
+{"key":"TEXT_GAIUSB312_00853_PEBALOH_000_000","src":"b9ea040d2fe7c376","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, <if(gnum4,Nona,Tuan)>, boleh minta waktu sebentar? Seorang penari tamu melihat ikan aneh di pantai dan lari pulang sambil menjerit. Dia gadis yang berkepala dingin, jadi saya khawatir itu bukan khayalan belaka."}
+{"key":"TEXT_GAIUSB312_00853_PEBALOH_000_001","src":"7d626c7baf51ef44","status":"draft","text":"Pantai bukan tempat untuk bersenang-senang sebelum duduk perkaranya jelas. Sekali lagi saya berpaling kepada Anda. Bolehkah kami merepotkan Anda untuk memeriksa pantai?"}
+{"key":"TEXT_GAIUSB312_00853_PEBALOH_000_030","src":"f6a1fb4353d812a9","status":"draft","text":"Pugil, di pantai Costa del Sol! Zaman memang sudah aneh. Bangkai itu pasti hanyut ke darat, sebab kelihatannya matinya sudah lebih dari satu dua hari, padahal pantai baru saja dibersihkan para pengurus satu dua hari lalu."}
+{"key":"TEXT_GAIUSB312_00853_PEBALOH_000_031","src":"50b655dec4f8aa39","status":"draft","text":"Terima kasih, <if(gnum4,Nona,Tuan)>. Anda tak perlu menjauh dari arah angin─saya pernah mencium bau itu. Rupanya pantai harus lebih sering dibersihkan. Kalau tidak, jangan-jangan Master Gegeruju mendapat ide lagi."}
+{"key":"TEXT_GAIUSB312_00853_POP_MESSAGE_000","src":"a093e3be7356b131","status":"draft","text":"Kamu merasakan ancaman makhluk amfibi di dekatmu! "}

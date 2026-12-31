@@ -1,0 +1,16 @@
+{"key":"TITLE","src":"fe398d11a18c62d8","status":"draft","text":"Apel Sehari Sekali"}
+{"key":"TEXT_GAIUSA606_00768_SEQ_00","src":"7b49cedc061d436e","status":"draft","text":"Deidra dari Quarrymill ingin mengajakmu mencicipi hidup sebagai petani selama sehari."}
+{"key":"TEXT_GAIUSA606_00768_SEQ_01","src":"8ef69179e7355b6f","status":"draft","text":"Atas ajakan Deidra, kamu setuju memetik apel di kebun utara Quarrymill. Bicaralah dengan Fawkes di kebun untuk mengetahui apa yang perlu dikerjakan."}
+{"key":"TEXT_GAIUSA606_00768_SEQ_02","src":"74aa6c9813eea382","status":"draft","text":"Fawkes memintamu memanen enam sprite apple dari kebunnya."}
+{"key":"TEXT_GAIUSA606_00768_SEQ_03","src":"831e8ec2abee7224","status":"draft","text":"Kamu telah memetik enam sprite apple termanis dan paling berair di kebun itu. Antarkan hasil panenmu kepada Fawkes."}
+{"key":"TEXT_GAIUSA606_00768_SEQ_04","src":"cce0c62d8fd31171","status":"draft","text":"Fawkes terkesan dengan bakatmu memetik apel, dan mengundangmu mewarisi kebunnya kalau masa bertualangmu sudah usai."}
+{"key":"TEXT_GAIUSA606_00768_TODO_00","src":"a0e58c924fe4f816","status":"draft","text":"Bicara dengan Fawkes di kebun apel."}
+{"key":"TEXT_GAIUSA606_00768_TODO_01","src":"e946514db9c34e52","status":"draft","text":"Bunuh hama dan panen sprite apple."}
+{"key":"TEXT_GAIUSA606_00768_TODO_02","src":"52731f18139f4340","status":"draft","text":"Antarkan hasil panen kepada Fawkes."}
+{"key":"TEXT_GAIUSA606_00768_DEIDRA_000_000","src":"52d20c424b2396d3","status":"draft","text":"Selamat datang, Kawan. Banyak petualang datang ke Quarrymill untuk rehat dari kerasnya hidup di jalan. Mau melupakan masalahmu sehari saja dan mencicipi hidup petani?"}
+{"key":"TEXT_GAIUSA606_00768_DEIDRA_000_001","src":"9744b86e8b59310c","status":"draft","text":"Panen Fawkes tua di kebun sebelah utara melimpah tahun ini. Kenal betul aku dengannya, dia pasti senang kalau ada yang membantu."}
+{"key":"TEXT_GAIUSA606_00768_FAWKES_000_010","src":"d5f35a2e32b3c76b","status":"draft","text":"Ada apa petualang datang ke kebunku yang sederhana ini? Hari ini mengincar sprite apple, bukan manusia hewan? Wah, aku sih bersyukur sekali!"}
+{"key":"TEXT_GAIUSA606_00768_FAWKES_000_01","src":"6c1af5b3d5d0bb13","status":"draft","text":"Tulang tuaku ini sudah nggak kuat memanjat macam dulu. Tolong petikkan beberapa apel buatku, ya. Oh, dan pastikan nggak ada ulat dan kawan-kawannya di dalam situ. Har har!"}
+{"key":"TEXT_GAIUSA606_00768_FAWKES_000_020","src":"6d1b603ff1d8db6c","status":"draft","text":"Cepat amat sudah balik? Coba kulihat isi keranjangmu."}
+{"key":"TEXT_GAIUSA606_00768_FAWKES_000_030","src":"e685778dac545006","status":"draft","text":"Astaga─lihat panenmu saja aku sudah ngiler. Kau jeli memilih apel, Kawan. Aku punya anak <if(gnum4,laki-laki,perempuan)> yang kira-kira seumuran denganmu. Bagaimana kalau kau menetap di sini, kalau sudah puas mengejar kejayaan?"}
+{"key":"TEXT_GAIUSA606_00768_POP_MESSAGE_000","src":"1f08de5ee7ea7d56","status":"draft","text":"Gumpalan yang menggeliat menyembur keluar!"}

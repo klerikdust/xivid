@@ -1,0 +1,13 @@
+{"key":"TITLE","src":"e2ffbfb62572054e","status":"draft","text":"Tikus-Tikus Dermaga"}
+{"key":"TEXT_SUBSEA013_00661_SEQ_00","src":"3349ef509b655987","status":"draft","text":"H'naanza punya tugas sederhana tapi menguntungkan bagi petualang yang berminat."}
+{"key":"TEXT_SUBSEA013_00661_SEQ_01","src":"6b5c24b801973357","status":"draft","text":"Baderon menawarkan hadiah bagi petualang yang mau membasmi wharf rat. Keluarlah lewat Tempest Gate dan bunuh lima ekor."}
+{"key":"TEXT_SUBSEA013_00661_SEQ_02","src":"105a1931ce9ae246","status":"draft","text":"Tanpa ampun kamu membantai lima tikus pembawa penyakit itu. Laporlah kepada Baderon di Drowning Wench dan ambil hadiahmu."}
+{"key":"TEXT_SUBSEA013_00661_SEQ_03","src":"91d813a81e507ccb","status":"draft","text":"Hadiah itu berasal dari dermawan tak bernama yang mengaku nyaris gila karena suara tikus yang terus berlarian. Namun, menurut dugaan Baderon, orang aneh itu akan selamanya dihantui makhluk berbulu tersebut, sekeras apa pun usahamu."}
+{"key":"TEXT_SUBSEA013_00661_TODO_00","src":"eb7e3468333acb83","status":"draft","text":"Bunuh wharf rat."}
+{"key":"TEXT_SUBSEA013_00661_TODO_01","src":"0eb08bc5a508b247","status":"draft","text":"Lapor kepada Baderon."}
+{"key":"TEXT_SUBSEA013_00661_HNAANZA_000_0","src":"10d084393affc3f2","status":"draft","text":"Hmmm? Kau butuh tugas ringan untuk mengisi waktu? Aku punya yang pas untukmu."}
+{"key":"TEXT_SUBSEA013_00661_HNAANZA_000_1","src":"b8e428f91cfe3ba8","status":"draft","text":"Baderon menawarkan hadiah kepada petualang mana pun yang membunuh setidaknya lima wharf rat."}
+{"key":"TEXT_SUBSEA013_00661_HNAANZA_000_2","src":"8b12e35d46f26e2d","status":"draft","text":"Hama itu banyak berkeliaran di luar Tempest Gate, jadi cepatlah dan manfaatkan kesempatan ini."}
+{"key":"TEXT_SUBSEA013_00661_BADERON_000_10","src":"19ea36ad48d12981","status":"draft","text":"Ah, jadi kau sudah membantai beberapa tikus! Bagus, <if(gnum4,Nona,Bung)>!"}
+{"key":"TEXT_SUBSEA013_00661_BADERON_000_11","src":"396faa53c724413f","status":"draft","text":"Kemarin dulu ada orang mampir, terus menjatuhkan karung segede goobbue ke meja, katanya siapa saja yang membunuh tikus boleh ambil isinya."}
+{"key":"TEXT_SUBSEA013_00661_BADERON_000_12","src":"6a3623e92d9ba90d","status":"draft","text":"Pas kutanya kenapa, dia cuma bilang <italic(1)>suara<italic(0)> tikus yang lari-larian itu bikin dia gila. Tapi kalau menurutku, dari awal otaknya memang sudah agak miring. Firasatku, orang malang itu nggak bakal pernah tenang."}

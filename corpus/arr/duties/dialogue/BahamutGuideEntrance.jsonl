@@ -1,0 +1,28 @@
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_JBROHKA_000_000","src":"a37c778b82ea4b4b","status":"draft","text":"Saya tidak meragukan kemampuan Anda, tapi tak ada yang tahu bahaya apa yang mengintai di bawah Castrum Occidens. Demi nona saya dan juga diri Anda sendiri, bersiaplah sebaik mungkin dan tetap waspada. Pilihlah rekan Anda dengan cermat."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_Q1_000_010","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_A1_000_011","src":"5948ec4c1bf58d42","status":"draft","text":"Tanya tentang Binding Coil of Bahamut."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_A1_000_012","src":"eae38e835ba815e3","status":"draft","text":"Masuk ke <sheet(InstanceContent,lnum1,3)>."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_A1_000_013","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_00105_Q3_000_015","src":"1bff09a02bf1d1a5","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_00105_A3_000_016","src":"8af2c1c5512f97f1","status":"draft","text":"Syarat masuk."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_00105_A3_000_017","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_JBROHKA_000_020","src":"d6e548098d9d3360","status":"draft","text":"Menurut Lady Alisaie, ada gua serumit labirin yang membentang bermalm-malm di bawah Castrum Occidens. “The Binding Coil,” begitu beliau kadang menyebutnya, tapi saya tidak tahu pasti alasannya."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_050","src":"4e1c10263897bf2a","status":"draft","text":"Binding Coil of Bahamut terdiri dari beberapa dungeon, yang disebut <colortype(500)><edgecolortype(501)>turn<edgecolortype(0)><colortype(0)>. Perhatikan bahwa spell Return tidak bisa dipakai di turn tertentu."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_051","src":"d3c6317ea4bef231","status":"draft","text":"Progres tiap pemain di Binding Coil of Bahamut disimpan di lokasi tertentu, dan kamu bisa melanjutkan penjelajahan dari tempat terakhir."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_052","src":"0b2e86534cc18175","status":"draft","text":"Progres direset setiap <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_053","src":"817539e761799281","status":"draft","text":"Untuk masuk ke Binding Coil of Bahamut, kamu harus berada dalam party berisi delapan Disciple of War atau Magic level 50 ke atas."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_054","src":"4e7f790b75ae34eb","status":"draft","text":"Semua anggota juga harus sudah menyelesaikan quest “Kebangkitan Primal.”"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_055","src":"2fa505ae2860461e","status":"draft","text":"Titik awal ditentukan oleh progres ketua party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_056","src":"e1f8d640fe1027d1","status":"draft","text":"Anggota party yang progresnya belum sejauh ketua party tetap bisa ikut, asalkan memenuhi syarat masuk."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_0561","src":"cb8658c770496010","status":"draft","text":"Dalam hal ini, progres mereka akan disamakan dengan progres ketua party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_057","src":"fbe655c017e64905","status":"draft","text":"Namun, party dengan anggota yang progresnya lebih jauh daripada ketua party tidak bisa melanjutkan penjelajahan."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_058","src":"91de9ee6981dd316","status":"draft","text":"Setiap penjelajahan Binding Coil of Bahamut dibatasi 90 menit (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_059","src":"88e4194958d80133","status":"draft","text":"Semua item di daftar loot pemain otomatis dipindahkan ke inventarisnya setelah semua anggota party lain meninggalkan area."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_060","src":"1e397cc50aef99c0","status":"draft","text":"Item yang tidak bisa diterima akan hilang."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_Q2_000_100","src":"89e4e269d35c6999","status":"draft","text":"Masuk ke <sheet(InstanceContent,lnum1,3)>?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_A2_000_101","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_A2_000_102","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_110","src":"9aadb3ed99475796","status":"draft","text":"Kamu tidak bisa masuk ke <sheet(InstanceContent,lnum2,3)>. Pastikan kamu dan party-mu memenuhi semua syarat."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_JBROHKA_000_200","src":"98d8a83faee232a4","status":"draft","text":"Saya baru saja bergabung dengan Maelstrom, tapi <italic(1)>sudah<italic(0)> ditempatkan sepelemparan batu dari castrum kekaisaran. Mungkin inilah yang disebut “nasib apes”..."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_210","src":"63883413a97ebceb","status":"draft","text":"Kamu baru saja menyelesaikan Binding Coil of Bahamut, dan tidak bisa masuk lagi sampai progres direset."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCE_SYSTEM_000_211","src":"0b2e86534cc18175","status":"draft","text":"Progres direset setiap <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}

@@ -1,0 +1,74 @@
+{"key":"TITLE","src":"24eba46aaed0c5d5","status":"draft","text":"Warisan Leia"}
+{"key":"TEXT_SUBFST055_00161_SEQ_00","src":"005256e0b310c37b","status":"draft","text":"Luquelot di Bentbranch Meadows meminta bantuanmu mencari telur chocobo yang hilang."}
+{"key":"TEXT_SUBFST055_00161_SEQ_01","src":"6688a2c469d87136","status":"draft","text":"Luquelot memberitahumu bahwa sebutir telur dicuri dari kandang. Telur itu tampaknya sangat berarti baginya. Tanyai orang-orang di Bentbranch Meadows dan cari petunjuk tentang keberadaannya."}
+{"key":"TEXT_SUBFST055_00161_SEQ_02","src":"78b94dc84cc7ef84","status":"draft","text":"Kamu selesai menanyai para pekerja peternakan. Laporkan temuanmu kepada Luquelot."}
+{"key":"TEXT_SUBFST055_00161_SEQ_03","src":"5a90fdba6b272145","status":"draft","text":"Pencuri telur itu tampaknya seorang pria dari Ishgard, tanah air Luquelot. Ikuti jejaknya ke Tam<-->Tara Deepcroft, dan rebut kembali telur Leia."}
+{"key":"TEXT_SUBFST055_00161_SEQ_04","src":"d61d54e295f07e8e","status":"draft","text":"Kamu menang dalam pertarungan melawan pencuri telur. Ambil telur Leia."}
+{"key":"TEXT_SUBFST055_00161_SEQ_05","src":"95b9a1a733b58af0","status":"draft","text":"Kembalikan telur Leia kepada Luquelot di Bentbranch Meadows."}
+{"key":"TEXT_SUBFST055_00161_SEQ_06","src":"e8773ee186767c13","status":"draft","text":"Kamu telah merebut telur Leia dan membawanya kembali ke Bentbranch Meadows, membuat semua orang di peternakan lega. Bicara dengan Luquelot, yang pasti ingin memberimu imbalan."}
+{"key":"TEXT_SUBFST055_00161_SEQ_07","src":"aacd2185e8cb4855","status":"draft","text":"Setelah berterima kasih berkali-kali, Luquelot mengaku melihat sesuatu yang sangat meresahkan selama kamu pergi. Melihat betapa cemasnya Elezen itu, ada baiknya kamu memintanya bercerita lebih rinci."}
+{"key":"TEXT_SUBFST055_00161_TODO_00","src":"cd4f173d5675726a","status":"draft","text":"Tanyai orang-orang di Bentbranch Meadows."}
+{"key":"TEXT_SUBFST055_00161_TODO_01","src":"8a8c9d9111131d1b","status":"draft","text":"Bicara dengan Luquelot."}
+{"key":"TEXT_SUBFST055_00161_TODO_02","src":"b0a05aed31166c3f","status":"draft","text":"Taklukkan si pencuri, dan rebut kembali telur Leia."}
+{"key":"TEXT_SUBFST055_00161_TODO_03","src":"5597b1d08dc36fb6","status":"draft","text":"Ambil telur Leia."}
+{"key":"TEXT_SUBFST055_00161_TODO_04","src":"c0e2238adb9ec7eb","status":"draft","text":"Kembalikan telur Leia kepada Luquelot."}
+{"key":"TEXT_SUBFST055_00161_TODO_05","src":"8a8c9d9111131d1b","status":"draft","text":"Bicara dengan Luquelot."}
+{"key":"TEXT_SUBFST055_00161_SYSTEM_100_000","src":"d53e9bb0c38c3a42","status":"draft","text":"Untuk menerima quest ini, kamu harus membatalkan quest skenario utama yang sedang berjalan. Buka entri quest itu di jurnal atau daftar duty, lalu pilih “Batalkan.”"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_001","src":"b3e07aab3fca38d6","status":"draft","text":"Tidak! Oh, demi para dewa, tidak! Telur Leia!"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_002","src":"efdb1465140bac1d","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kau harus menolongku! Aku cuma keluar kandang sebentar, dan waktu aku kembali, sudah <italic(1)>lenyap<italic(0)>!"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_003","src":"b3b184d840c449e9","status":"draft","text":"Aku─ Apa yang lenyap? Telur! Apa? Kau yakin chocobonya akan bertelur lagi!? Gah! Kau tidak mengerti─telur itu luar biasa berharga! Aku <italic(1)>harus<italic(0)> menemukannya!"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_004","src":"1c6bbe8f519dd5d9","status":"draft","text":"Kau mau menolongku, kan, <split(<string(gstr1)>, ,1)>? Oh, terima kasih, terima kasih!"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_005","src":"89233c1d82e0d435","status":"draft","text":"Pasti ada yang membawanya kabur. Tak mungkin ada penjelasan lain. Akan kugeledah lagi setiap ilm kandang ini, sekadar memastikan. Sementara itu, tolong tanyai yang lain apakah mereka melihat sesuatu yang janggal."}
+{"key":"TEXT_SUBFST055_00161_LAODAIRE_000_011","src":"98756ef548a85fa9","status":"draft","text":"Ada telur chocobo hilang? Hm, coba kuingat-ingat."}
+{"key":"TEXT_SUBFST055_00161_LAODAIRE_000_012","src":"3f0b25f20c722b5b","status":"draft","text":"Kalau dipikir-pikir, tadi para chocobo <italic(1)>memang<italic(0)> ribut sekali. Saking ributnya, aku berlari memeriksa mereka dan nyaris menabrak pedagang keliling yang lewat. Tapi aku tidak menemukan apa-apa yang aneh."}
+{"key":"TEXT_SUBFST055_00161_LAODAIRE_000_013","src":"20e529780ecb1591","status":"draft","text":"Hm? Seperti apa pedagangnya? Oh...seorang Elezen─wajahnya tidak kukenal. Gelagatnya gugup sekali. Oh, <italic(1)>demi para dewa<italic(0)>, jangan-jangan dia...? Kenapa tadi tidak kucegat!?"}
+{"key":"TEXT_SUBFST055_00161_BERNARD_000_021","src":"1e628fafdeefbdac","status":"draft","text":"Apakah saya melihat orang aneh di sekitar sini? Maksudnya, selain Anda? Seingat saya, tidak."}
+{"key":"TEXT_SUBFST055_00161_BERNARD_000_022","src":"27ad2cfcfdc75a8b","status":"draft","text":"Saya memang melihat orang menenangkan para chocobo, tapi hanya dari jauh. Saya kira itu Luquelot..."}
+{"key":"TEXT_SUBFST055_00161_BERNARD_000_023","src":"f479f1f658074e65","status":"draft","text":"Tapi kalau kata Anda dia sedang tidak di kandang waktu itu...lalu siapa yang bersama para chocobo?"}
+{"key":"TEXT_SUBFST055_00161_EWMOND_000_031","src":"2623f6acf0f3e4c7","status":"draft","text":"Lihat orang mencurigakan? Jelas lihat, <if(gnum4,Nona,Bung)>. Laki-laki, lari ke arah Tam<-->Tara Deepcroft."}
+{"key":"TEXT_SUBFST055_00161_EWMOND_000_032","src":"d97af0d6abecccfa","status":"draft","text":"Hm? Ada telur yang dicuri, katamu? Ya sudah, itu dia malingnya."}
+{"key":"TEXT_SUBFST055_00161_EWMOND_000_033","src":"f56c128a8f2a804b","status":"draft","text":"Tapi buat apa orang nyolong telur chocobo? Kalau nggak punya ilmunya, hampir mustahil bikin telur itu menetas."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_041","src":"3d7531209698f1ae","status":"draft","text":"Kalau begitu, tak salah lagi. Telur itu memang dicuri."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_042","src":"7a789a0c66d829a3","status":"draft","text":"Dan dari ceritamu, ini bukan pencurian biasa."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_043","src":"9e465efdce74edcb","status":"draft","text":"Dia hanya mengambil telur Leia dan mengabaikan yang lain. Artinya, kita berhadapan dengan orang yang paham betul soal pembiakan chocobo. Berat kukatakan, tapi kemungkinan besar orang itu warga Ishgard, tanah airku."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_044","src":"77c8101c7c655c6b","status":"draft","text":"Begini, Leia adalah keturunan Ouranos─salah satu chocobo terhebat yang pernah menghuni kandang Ishgard."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_045","src":"0a52469822644bb2","status":"draft","text":"Banyak orang di tanah airku yang rela memberikan tangan kanannya demi sebutir telur Leia... Demi para dewa, seharusnya sudah kuduga! Kita harus mengejarnya sekarang juga!"}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_046","src":"18380b3c6c468df6","status":"draft","text":"Tahan dulu chocobomu, Luquelot! Kalau maling telur ini dari Ishgard, seperti katamu, kenapa larinya ke arah Tam<-->Tara Deepcroft? Kecuali peta di kepalaku terbalik, itu 'kan arah sebaliknya."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_047","src":"3acc05201061b755","status":"draft","text":"Y-Yah, benar, tapi...mungkin dia mau membuat jejak palsu, atau...eh... Bah! Alasannya tidak penting! Yang penting cuma telur Leia! Petualang, kumohon, buru bajingan itu dan rebut kembali apa yang dia curi!"}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_048","src":"650454462543bf65","status":"draft","text":"Yah, setidaknya kau nggak berniat mengejarnya sendiri...dari mana pun asalnya."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_049","src":"ea143fd53aaa3fc8","status":"draft","text":"Kami memang jago urusan chocobo, <split(<string(gstr1)>, ,1)>, tapi aksi nekat begini bukan bidang kami. Kalau nggak keberatan, bagian itu kami serahkan padamu."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_050","src":"e65f45794364e6c6","status":"draft","text":"Kalau beruntung, kau bisa menangkap maling itu di jalan menuju Tam<-->Tara Deepcroft, tapi hati-hati─belum tentu dia bekerja sendirian."}
+{"key":"TEXT_SUBFST055_00161_JANREMI_000_061","src":"aa6c007b4f49d6f6","status":"draft","text":"\\<terengah> \\<tersengal> Akhirnya tertangkap juga kau, setan kecil pendengki! Sekarang serahkan telurnya!"}
+{"key":"TEXT_SUBFST055_00161_KUPULUKOPO_000_062","src":"170842489519599a","status":"draft","text":"Nggak boleh, kupo! Telur ini punya Luquelot!"}
+{"key":"TEXT_SUBFST055_00161_JANREMI_000_063","src":"db994a020f30af6c","status":"draft","text":"Demi amarah Halone, siapa kau? Ah, orang-orang lembek di Bentbranch itu menyewa petualang, ya?"}
+{"key":"TEXT_SUBFST055_00161_JANREMI_000_064","src":"87e57c0bce03faf6","status":"draft","text":"<italic(1)>Lagi-lagi<italic(0)> ada pengganggu. Sandiwara ini sudah terlalu lama. Bunuh moogle itu dan orang sewaan para petani, lalu bawakan telur sialan itu padaku!"}
+{"key":"TEXT_SUBFST055_00161_KUPULUKOPO_000_071","src":"2877b85ef7fc6046","status":"draft","text":"Terima kasih, kupo."}
+{"key":"TEXT_SUBFST055_00161_KUPULUKOPO_000_072","src":"36f6a4c5b82efab9","status":"draft","text":"Apa, kupo? Kenapa aku bisa ada di sini?"}
+{"key":"TEXT_SUBFST055_00161_KUPULUKOPO_000_073","src":"b8e42745e803e4c3","status":"draft","text":"Ah, begini, telur ini punya Leia. Leia itu chocobo yang sangat istimewa, kalau kamu belum tahu. Nah, aku lagi tidur siang di kandang waktu orang jahat itu mengendap masuk dan mau mencurinya, kupo!"}
+{"key":"TEXT_SUBFST055_00161_KUPULUKOPO_000_074","src":"31a06d76ab2754c4","status":"draft","text":"Jadi langsung kusambar telurnya dan aku kabur secepat-cepatnya. <italic(1)>Tadinya<italic(0)> mau kubawa pulang sendiri ke Bentbranch Meadows, tapi mungkin lebih aman kalau kamu saja. Luquelot pasti senang sekali melihatmu, kupo!"}
+{"key":"TEXT_SUBFST055_00161_SYSTEM_000_75","src":"32c7835359382662","status":"draft","text":"Kamu menerima telur Leia dengan hati-hati."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_081","src":"4b384eafd12f5318","status":"draft","text":"Kau dapat telurnya!? Telurnya selamat!?"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_082","src":"f2b9ae2edb7940d5","status":"draft","text":"Ya, warnanya benar, beratnya juga benar... Tak salah lagi, ini telur Leia."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_083","src":"e53e38148616fb3a","status":"draft","text":"Entah bagaimana aku harus berterima kasih."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_084","src":"cdcf2cf96e4f2979","status":"draft","text":"Aku sempat khawatir juga, <split(<string(gstr1)>, ,1)>. Syukurlah kau dan telurnya pulang dengan selamat."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_085","src":"ab1cf09b95927986","status":"draft","text":"...Jadi dugaanku benar bahwa ada orang Ishgard yang terlibat─walau ternyata bukan dia yang membawa kabur telurnya. Yah, mana mungkin aku menduga ada moogle yang turun tangan!"}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_086","src":"ab87b9081800df60","status":"draft","text":"Sialan... Nggak mungkin moogle yang sama...'kan?"}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_087","src":"4c2cdd8ed8928872","status":"draft","text":"Apa kau pernah bertemu penyelamat tak terduga kita ini, Keitha?"}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_088","src":"00fe5e503f6ade69","status":"draft","text":"Bisa jadi, ya. Salah satu dari mereka pernah menyelamatkan nyawaku waktu Calamity terjadi."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_089","src":"ef2a7e0fda58b43e","status":"draft","text":"Hari itu aku ada di bagian hutan yang sekarang kami sebut Standing Corses. Rasanya seluruh hutan sialan ini terbakar, dan satu yalm di depanku saja nggak kelihatan saking tebalnya asap. Aku sudah hampir putus asa."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_090","src":"f825e8106a44f049","status":"draft","text":"Terus, tiba-tiba saja, ada moogle muncul entah dari mana, menarik lengan bajuku yang hangus, dan menuntunku langsung ke bagian hutan yang belum dilalap api."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_091","src":"b490e96ca238840d","status":"draft","text":"Nah, sekarang kau tahu kenapa usaha ini bernama “Moogle's Gift Mounts”. Cuma itu yang bisa kulakukan. Kalau bukan karena si kecil pemberani itu, aku sudah mati."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_092","src":"1af21f4ea18f7746","status":"draft","text":"Luar biasa. Bisa jadi moogle itu menjaga kita terus sejak hari itu..."}
+{"key":"TEXT_SUBFST055_00161_KEITHA_000_093","src":"e7be2c4aacb7445a","status":"draft","text":"Ha! Kalau begitu, ayo kerja lagi. Jangan sampai kita bikin malaikat pelindung kita kecewa, 'kan? <split(<string(gstr1)>, ,1)>, terima kasih, ya. Oh, dan sepertinya Luquelot mau memberimu sedikit imbalan untuk jerih payahmu."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_111","src":"0e548685f1ad2b1d","status":"draft","text":"Telur Leia tak tergantikan. Tak ada kata yang cukup untuk mengungkapkan rasa terima kasihku."}
+{"key":"TEXT_SUBFST055_00161_LUQUELOT_000_112","src":"e578e6b7979a4f5f","status":"draft","text":"Tapi hatiku masih juga gelisah... Selama kejadian menyedihkan ini berlangsung, aku melihat sesuatu yang sangat mencemaskan..."}
+{"key":"TEXT_SUBFST055_00161_INSTANCE_BATTLE_YESNO_TITLE","src":"3d73b29604ca9a10","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Warisan Leia”?"}
+{"key":"TEXT_SUBFST055_00161_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_SUBFST055_00161_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_SUBFST055_00161_QIB_TODO_001","src":"64af6ca0091a80c3","status":"draft","text":"Kalahkan Janremi Blackheart dan gerombolannya!"}
+{"key":"TEXT_SUBFST055_00161_JANREMI_BATTLETALK_01","src":"e0e839b729bf1695","status":"draft","text":"Dasar tukang ikut campur... Bersiaplah mati!"}
+{"key":"TEXT_SUBFST055_00161_JANREMI_BATTLETALK_02","src":"e805b5871b7e9bfb","status":"draft","text":"Ugh... Dia lebih tangguh daripada kelihatannya..."}
+{"key":"TEXT_SUBFST055_00161_JANREMI_BATTLETALK_03","src":"1c4e9e5db33780ce","status":"draft","text":"Yang ini pasti terasa, anjing keras kepala!"}
+{"key":"TEXT_SUBFST055_00161_MOOGLE_BATTLETALK_01","src":"af000fe367eea657","status":"draft","text":"Telur Leia nggak akan kamu dapat, kupo!"}
+{"key":"TEXT_SUBFST055_00161_MOOGLE_BATTLETALK_02","src":"4d257c02060f50c6","status":"draft","text":"Kamu menang, kupo!"}
+{"key":"TEXT_SUBFST055_00161_MOOGLE_BATTLETALK_03","src":"485678a75676b13f","status":"draft","text":"Awas! Dia merencanakan sesuatu yang jahat banget, kupo!"}

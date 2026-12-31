@@ -1,0 +1,14 @@
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_TALK_NONE","src":"6c9e3df2a0ee3d00","status":"draft","text":"Tidak ada apa-apa di petak ini."}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_END_EVENT","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_SET_SEED","src":"6d0f569d757b7fde","status":"draft","text":"Tanam Benih"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_SET_FERTILIZER","src":"fd29851c1ea29d25","status":"draft","text":"Pupuk Tanaman"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_CARE","src":"2ae911512827e065","status":"draft","text":"Rawat Tanaman"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_DISPOSE","src":"3b293e2f020b2535","status":"draft","text":"Singkirkan Tanaman"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_HARVEST","src":"fc0ee87732d54706","status":"draft","text":"Panen Tanaman"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_TALK_DEAD","src":"1d04e8ee7768cfc0","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini sudah tak tertolong."}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_TALK_VIGOROUS","src":"fdb7e80825dffbad","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini tumbuh dengan baik."}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_TALK_DEPRESSED","src":"dd65b3ef6304b4c5","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini agak layu..."}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_TALK_RIPE","src":"aa7400935cccf79d","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini siap dipanen."}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_ASK_DISPOSE","src":"cd6e73833e241cc8","status":"draft","text":"Apakah kamu yakin mau menyingkirkan tanaman ini?"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_ASK_DISPOSE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGGARDENINGPLANT_00151_ASK_DISPOSE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

@@ -1,0 +1,12 @@
+{"key":"1","src":"329ec565c39766aa","status":"draft","text":"Tim PvP “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>” terbentuk."}
+{"key":"2","src":"693901702baa1276","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> bergabung dengan tim."}
+{"key":"3","src":"a94059673f52d7df","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> keluar dari tim."}
+{"key":"4","src":"a94059673f52d7df","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> keluar dari tim."}
+{"key":"7","src":"1de4edcf13bcb63f","status":"draft","text":"Nama tim diubah menjadi “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>.”"}
+{"key":"8","src":"15d43f0fc349534e","status":"draft","text":"Lambang tim diperbarui."}
+{"key":"9","src":"a1245f2465f14353","status":"draft","text":"Tim naik ke rank “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>.”"}
+{"key":"10","src":"d3945ee5caac4fe6","status":"draft","text":"Tim turun ke rank “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>.”"}
+{"key":"11","src":"174bca9de469c05d","status":"draft","text":"Season baru dimulai."}
+{"key":"12","src":"063238981201136c","status":"draft","text":"Leader tidak ditemukan. <head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> dijadikan leader tim."}
+{"key":"13","src":"01cb447ae7ea37a3","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> dijadikan subleader."}
+{"key":"14","src":"b6680c749b82a946","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> dijadikan leader tim."}

@@ -1,0 +1,26 @@
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_ENTRANCEMAN_000_001","src":"d2fd9f5299d55b3e","status":"draft","text":"Terima kasih atas bantuan Anda. Kalau sudah siap, izinkan saya mengantar Anda ke pâtisserie. Kalau berkenan, dengan senang hati saya beri saran sebagai seorang pâtissier sebelum Anda masuk."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_Q1_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A1_000_001","src":"43e0515fe3dd96de","status":"draft","text":"Pergi ke pâtisserie."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A1_000_002","src":"bd4f17c1ed01090e","status":"draft","text":"Tanyakan soal pâtisserie."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A1_000_003","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_Q2_000_000","src":"dce1489f835d8170","status":"draft","text":"Bagaimana kamu akan masuk?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A2_000_001","src":"f1717e8091011bc1","status":"draft","text":"Dengan party hasil pencocokan."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A2_000_002","src":"cfabe4a229068847","status":"draft","text":"Dengan party-ku saat ini."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A2_000_003","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_SYSTEM_000_010","src":"207f0f598beed923","status":"draft","text":"Pergi ke pâtisserie dengan party hasil pencocokan?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_SYSTEM_000_015","src":"203ff498f566f860","status":"draft","text":"Pergi ke pâtisserie dengan party-mu saat ini?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_Q3_000_000","src":"8e6274f364d6624e","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A3_000_001","src":"aa1b24c2add02955","status":"draft","text":"Berapa orang yang bisa masuk ke pâtisserie?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A3_000_002","src":"ea3950a8c060a5a6","status":"draft","text":"Apa yang akan kutemui di dalam?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A3_000_003","src":"1f538b3a5622265a","status":"draft","text":"Bagaimana cara menghadapi mammet?"}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_A3_000_004","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_ENTRANCEMAN_000_020","src":"50019fa1d29bebee","status":"draft","text":"Para mammet di pâtisserie menganggap siapa pun yang masuk sebagai penyusup. Agar tidak ada yang cedera, saya sarankan masuk dalam kelompok berisi paling banyak empat orang yang cakap."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_SYSTEM_000_021","src":"b28af6a78b15cc8f","status":"draft","text":"Pâtisserie adalah instance light party untuk party berisi satu sampai empat pemain. Tidak ada syarat class, job, atau level untuk ikut serta."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_SYSTEM_000_022","src":"7730eb707195b1b8","status":"draft","text":"Party yang mendaftar dengan kurang dari empat anggota bisa memilih masuk dengan party saat ini, atau mengisi party secara otomatis lewat sistem matching."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_ENTRANCEMAN_000_0030","src":"efca135a5d905bfe","status":"draft","text":"Hiaslah kue sebanyak mungkin sambil menghindari gangguan mammet yang mengamuk. Kupka Kupp yang akan memilih resep dan mengarahkan Anda."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_ENTRANCEMAN_000_0031","src":"9fe325bf2837f4ae","status":"draft","text":"Tampaknya, melihat kue yang sudah jadi saja membuat para mammet makin kalap. Mereka memang jinak kembali setelah semua penyusup meninggalkan pâtisserie, tetapi berhati-hatilah selama Anda di dalam."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_SYSTEM_000_032","src":"d167d103abf48258","status":"draft","text":"Bawa bahan yang diminta Kupka Kupp ke dudukan kue, lalu hias kue raksasa sebanyak mungkin dengan indah sebelum waktu habis. Setelah satu kue selesai, kamu bisa mulai mengerjakan kue berikutnya."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_SYSTEM_000_033","src":"271f7502c0bd417f","status":"draft","text":"Semakin banyak kue yang selesai, semakin kalap para mammet, sehingga gerakan mereka makin cepat."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_ENTRANCEMAN_000_0040","src":"40af02324992242b","status":"draft","text":"Ada cara untuk menghentikan para mammet sementara waktu. Peluit perawatan dari Goldsmiths' Guild ini membuat mereka menghentikan segala kegiatan, memanggang ataupun bukan."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_TALK_ENTRANCEMAN_000_0041","src":"7ba3a04a271fd3c4","status":"draft","text":"Meniupnya dengan benar butuh konsentrasi penuh sesaat, jadi gunakanlah pada saat yang paling tepat untuk membuka jalan ke kue."}
+{"key":"TEXT_FESVLT2026ENTRANCE_00938_SYSTEM_000_042","src":"d112c31069887426","status":"draft","text":"Skill duty <colortype(500)><edgecolortype(501)>Bake: Off<edgecolortype(0)><colortype(0)> hanya bisa dipakai saat tanganmu kosong dan tidak membawa bahan. Skill ini membuat semua mammet dalam jangkauan tidak bisa bergerak untuk sementara."}

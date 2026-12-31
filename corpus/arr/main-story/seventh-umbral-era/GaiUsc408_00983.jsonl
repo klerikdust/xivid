@@ -1,0 +1,68 @@
+{"key":"TITLE","src":"e868e2d06c2ed4bb","status":"draft","text":"Biggs Sang Buronan"}
+{"key":"TEXT_GAIUSC408_00983_SEQ_00","src":"981f538af8a20fa3","status":"draft","text":"Wedge bertekad menemukan Biggs."}
+{"key":"TEXT_GAIUSC408_00983_SEQ_01","src":"6769dfac66a3296c","status":"draft","text":"Wedge kembali memohon kepadamu untuk mencari Biggs. Saran Abelie memang tidak membuahkan hasil, tetapi mungkin ada orang Ishgard lain di Monument Tower yang bisa memberimu petunjuk yang lebih berguna."}
+{"key":"TEXT_GAIUSC408_00983_SEQ_02","src":"5d93606bfbead4f9","status":"draft","text":"Menurut Ignace, Biggs mungkin mencoba mencapai Whitebrim Front. Kalau benar, dia pasti harus melewati Daniffen Pass, yang pintu selatannya berada di timur laut Monument Tower."}
+{"key":"TEXT_GAIUSC408_00983_SEQ_03","src":"14e9dcbd65192d09","status":"draft","text":"Dengan bantuan Yda dan Y'shtola, kamu berhasil menyelamatkan Biggs dari satu detasemen pasukan kekaisaran. Kembalilah ke Monument Tower dan bicaralah dengan Wedge."}
+{"key":"TEXT_GAIUSC408_00983_SEQ_04","src":"8dfa6651cd3e9394","status":"draft","text":"Dengan kembalinya Biggs, ketiga orang inti Garlond Ironworks berkumpul lagi, dan masa depan pun tampak lebih cerah. Kini saatnya memikirkan tantangan berikutnya: menyelamatkan Minfilia dan para Scion lainnya."}
+{"key":"TEXT_GAIUSC408_00983_TODO_00","src":"d36373c35d09c6c1","status":"draft","text":"Bicara dengan Ignace."}
+{"key":"TEXT_GAIUSC408_00983_TODO_01","src":"a0edc69312cff338","status":"draft","text":"Pergi ke Daniffen Pass."}
+{"key":"TEXT_GAIUSC408_00983_TODO_02","src":"a81b66be7d48cdc0","status":"draft","text":"Lapor kepada Wedge."}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_000","src":"16cab5f98b42349b","status":"draft","text":"Kita tak boleh menyerah, <split(<string(gstr1)>, ,1)>! Kita harus menemukan Biggs sebelum dia mati kedinginan atau tertangkap lagi!"}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_001","src":"ed0dd3c3916918fa","status":"draft","text":"Pasti ada <italic(1)>seseorang<italic(0)> di menara ini yang bisa membantu, meski hanya memberi tahu kita harus mencari ke mana lagi!"}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_002","src":"c2216e131bd7b081","status":"draft","text":"Tolong tanyai mereka! Tanyai siapa saja yang mau mendengar! Dan <italic(1)>cepatlah<italic(0)>! Peluang Biggs untuk selamat makin tipis setiap saat!"}
+{"key":"TEXT_GAIUSC408_00983_IGNACE_000_010","src":"81f6150af457b62e","status":"draft","text":"Temanmu tersesat di alam liar, katamu?"}
+{"key":"TEXT_GAIUSC408_00983_IGNACE_000_011","src":"71af22200c0058fa","status":"draft","text":"Kalau dia tidak ada di sekitar sini atau di dekat Darkhold, mungkin saja dia menuju Whitebrim."}
+{"key":"TEXT_GAIUSC408_00983_IGNACE_000_012","src":"ccf43f075d42cf4c","status":"draft","text":"Untuk ke sana, orang harus melewati Daniffen Pass, yang ujung selatannya ada di timur laut sini."}
+{"key":"TEXT_GAIUSC408_00983_IGNACE_000_013","src":"64770f0a7a08e055","status":"draft","text":"Aku tak bisa menjamin pencarianmu akan berhasil, tapi itu jelas lebih baik daripada cemas sambil berpangku tangan. Semoga berhasil."}
+{"key":"TEXT_GAIUSC408_00983_IGNACE_000_014","src":"3e55fe85d66fd3c0","status":"draft","text":"...Oh, satu hal lagi. Hati-hati kalau menaiki tangga di sini. Belum sebulan lalu, leherku nyaris patah gara-gara aku terpeleset dan jatuh terguling."}
+{"key":"TEXT_GAIUSC408_00983_YDA_000_020","src":"0a6d0b94f950ae81","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Biggs sudah ketemu, tapi dia dalam bahaya!"}
+{"key":"TEXT_GAIUSC408_00983_IMPERIALSOLDIER_000_030","src":"28d4679a559e80be","status":"draft","text":"Perintah kami membawamu kembali, <italic(1)>hidup atau mati<italic(0)>! Pilih yang mana, Insinyur?"}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_031","src":"a250a79e3c2c01e0","status":"draft","text":"Kenapa tak kaucoba sendiri kemari, kepala kaleng!?"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_032","src":"4deba776718f5b58","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>, syukurlah kau di sini. Keadaannya gawat."}
+{"key":"TEXT_GAIUSC408_00983_YDA_000_033","src":"8c2d452c37d7dd28","status":"draft","text":"Biggs parah! Kita harus berbuat sesuatu, <italic(1)>sekarang<italic(0)> juga!"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_034","src":"35b45015b14fbd4f","status":"draft","text":"Yda benar. Dia akan mati kalau kita menunda."}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_035","src":"82549f8a5fa7f46f","status":"draft","text":"Ikut aku!"}
+{"key":"TEXT_GAIUSC408_00983_IMPERIALSOLDIER_000_036","src":"caf0154879359422","status":"draft","text":"Dia tidak sendirian! Bunuh mereka semua!"}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_050","src":"1192be13892ca8b8","status":"draft","text":"\\<terengah> M-Makasih... \\<terengah> Sebentar lagi s-saja, dan...a-aku pasti sudah... \\<mengerang>"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_051","src":"ca1b8714e57d6c34","status":"draft","text":"Dia sudah terlalu lama kedinginan. Kita harus mencarikannya tempat berlindung."}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_052","src":"a31d1f748417d18d","status":"draft","text":"...Monument Tower, katamu? Baiklah, Yda dan aku akan segera membawanya ke sana."}
+{"key":"TEXT_GAIUSC408_00983_YDA_000_053","src":"0211f98f00111ac6","status":"draft","text":"Cid pasti <italic(1)>senang banget<italic(0)> ketemu Biggs dan Wedge lagi! Aduuuh, aku suka deh momen kumpul lagi begini!"}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_060","src":"a3913d9c8699db02","status":"draft","text":"Aku tak tahu harus bilang terima kasih bagaimana lagi, <split(<string(gstr1)>, ,1)>─begitu juga kepada kalian semua! Terima kasih banyak!"}
+{"key":"TEXT_GAIUSC408_00983_YDA_000_061","src":"356b14f3ef980e74","status":"draft","text":"Ah, nggak usah dipikirkan!"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_062","src":"e1ac8bdca3e56344","status":"draft","text":"Bukankah kita ini keluarga?"}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_063","src":"f0a56f7ddf03ba49","status":"draft","text":"Yah...yah, benar. Cuma─ \\<tersedu> Cuma, aku tak menyangka─ \\<tersedu> Aku tak menyangka bisa bertemu dia lagi. \\<terisak>"}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_064","src":"88d2ffaab460bf4e","status":"draft","text":"Aku berutang nyawa kepada kalian semua."}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_065","src":"e36be72f4179925c","status":"draft","text":"Dan kau juga menyelamatkan Wedge, <split(<string(gstr1)>, ,1)>. Aku sampai lupa sudah berapa kali aku berutang padamu."}
+{"key":"TEXT_GAIUSC408_00983_CID_000_070","src":"c7ee33367cf8bafc","status":"draft","text":"Biggs! Wedge! Demi dewa, senang sekali melihat kalian berdua lagi!"}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_071","src":"030feb3420b3653e","status":"draft","text":"Bos! Ini Bos! Ini benar-benar Bos!"}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_072","src":"88548aa832cc6457","status":"draft","text":"Dalam hati, kami tahu Bos masih hidup... Tapi akhirnya bisa melihat Bos langsung... \\<tersedu>"}
+{"key":"TEXT_GAIUSC408_00983_CID_000_073","src":"282c335d6e7f673a","status":"draft","text":"Waktu Alphinaud bercerita soal penyerbuan di Waking Sands, aku sudah membayangkan yang terburuk. Apa yang terjadi?"}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_080","src":"f913573e34f751fb","status":"draft","text":"Musuh menyerang tanpa peringatan sama sekali. Kami tak punya peluang."}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_000_081","src":"8913d9e51531a5b9","status":"draft","text":"Aku dan Wedge sedang di bengkel waktu mereka datang. Belum sempat sadar apa yang terjadi, kami sudah ditodong senjata tentara kekaisaran."}
+{"key":"TEXT_GAIUSC408_00983_YDA_000_082","src":"23dc8feee1416092","status":"draft","text":"Pasti ngeri banget... Tapi ada satu yang aku nggak paham: kok orang Garlean bisa sampai di sana secepat itu? Maksudku, Immortal Flames mestinya melihat mereka datang, 'kan?"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_000_083","src":"e745f202eaa455aa","status":"draft","text":"Aku pun menanyakan hal yang sama. Hari itu, saat aku kembali dan menemukan pembantaian di Waking Sands, tak kulihat keganjilan apa pun di Horizon─tak ada satu pun tanda pasukan kekaisaran pernah lewat. Dari situ kusimpulkan bahwa Garlean tidak datang lewat darat maupun udara. Mereka dibawa ke sana dengan sihir teleportasi yang dahsyat─sihir macam yang dipakai para Ascian."}
+{"key":"TEXT_GAIUSC408_00983_CID_000_084","src":"6e3e423c17b5ad4a","status":"draft","text":"Teruskan."}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_090","src":"69103dc00cd051db","status":"draft","text":"Kami diikat dan ditutup matanya, lalu dijejalkan ke ruang kargo kapal udara yang sudah menunggu."}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_091","src":"a01adea90a322366","status":"draft","text":"Aku tak tahu persis berapa lama kami di atas kapal, tapi begitu disuruh turun, ternyata kami sudah berada di tengah benteng kekaisaran─Castrum Centri."}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_092","src":"fb906f79bf3b98ff","status":"draft","text":"Setibanya di sana, kami digiring ke bangunan utama. Aku dan Biggs dijebloskan ke satu sel tahanan, sementara Minfilia dan yang lain dibawa ke tempat lain. Sejak itu kami tak pernah mendengar kabar mereka."}
+{"key":"TEXT_GAIUSC408_00983_CID_000_100","src":"0dfdd6456fe45e2d","status":"draft","text":"Lalu apa yang terjadi?"}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_101","src":"b0795ba68a69bdc8","status":"draft","text":"Yah, kami dikurung terpisah selama rasanya bertahun-tahun, padahal mungkin cuma beberapa bulan...atau jangan-jangan cuma beberapa pekan. Lalu, tanpa peringatan, tentara kekaisaran menjemput kami berdua dan menaikkan kami ke kapal lain. Celakanya, kapal itu ternyata menuju Garlemald. Kami tahu, kalau sampai dibawa ke sana, kecil kemungkinannya kami bisa pergi lagi."}
+{"key":"TEXT_GAIUSC408_00983_WEDGE_000_102","src":"3895d1ffb014a722","status":"draft","text":"Jadi, meski berbahaya, kami menyabotase kendali ketinggian kapal itu supaya terpaksa mendarat darurat. Di tengah kekacauan sesudahnya, kami berhasil lolos dari penjagaan. Selebihnya, kau sudah tahu ceritanya."}
+{"key":"TEXT_GAIUSC408_00983_CID_000_103","src":"98eb5e539e5dbcf9","status":"draft","text":"Hah! Kalau aku tak kenal kalian, sudah kubilang itu karangan! Menyabotase kendali ketinggian kapal yang sedang terbang!? Itu pasti ulah Biggs. Kau memang selalu banyak akal kalau sedang terjepit, kawan!"}
+{"key":"TEXT_GAIUSC408_00983_CID_000_110","src":"17e57b603d7397f5","status":"draft","text":"<split(<string(gstr1)>, ,1)>─terima kasih sudah mengembalikan kedua asistenku tersayang. Rupanya utang budiku kepadamu bertambah satu lagi."}
+{"key":"TEXT_GAIUSC408_00983_CID_000_111","src":"2bebc5e4ea6f104b","status":"draft","text":"Masih banyak pertanyaan di kepalaku, tapi jawabannya bisa menunggu─Minfilia dan yang lain masih harus diselamatkan."}
+{"key":"TEXT_GAIUSC408_00983_CID_000_120","src":"65010e4b2257c514","status":"draft","text":"Baiklah, kalian semua─Garlond Ironworks kembali beroperasi! Ayo kita hajar tentara kekaisaran itu!"}
+{"key":"TEXT_GAIUSC408_00983_BIGGSWEDGE_000_130","src":"b032e4a6124165c4","status":"draft","text":"(-Biggs and Wedge-)Hore!"}
+{"key":"TEXT_GAIUSC408_00983_QIB_TODO001","src":"44ac7150c9f9773b","status":"draft","text":"Lindungi Biggs dan kalahkan pasukan kekaisaran!"}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_BATTLETALK_01","src":"55564ba5a09d2172","status":"draft","text":"B-Bagaimana kalian tahu aku ada di sini?"}
+{"key":"TEXT_GAIUSC408_00983_IMPERIALLEADER_GAIUSC408_BATTLETALK_02","src":"b96adc9861027389","status":"draft","text":"Pertahankan posisi! Bala bantuan segera datang!"}
+{"key":"TEXT_GAIUSC408_00983_YDA_BATTLETALK_03","src":"aa6f9ae56375e99b","status":"draft","text":"Makin ramai makin asyik! Bakal kuhajar kalian semua sampai ke Umbral Era berikutnya!"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_BATTLETALK_04","src":"c06368cf2352696c","status":"draft","text":"Yda! Kurangi memancing, perbanyak memukul, kalau kau tak keberatan!"}
+{"key":"TEXT_GAIUSC408_00983_IMPERIALLEADER_GAIUSC408_BATTLETALK_05","src":"3aee66f0076b57e3","status":"draft","text":"Vanguard, hancurkan mereka!"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_BATTLETALK_06","src":"8afa6931063b4603","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Tetaplah di dekat Biggs!"}
+{"key":"TEXT_GAIUSC408_00983_YDA_BATTLETALK_07","src":"c9ab5d6778defad4","status":"draft","text":"Aduh! Ada berapa banyak sih mereka!?"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_BATTLETALK_08","src":"ba32c756d2c9b102","status":"draft","text":"...Lebih banyak daripada yang bisa disebut asyik.<br>Lain kali, Yda, hati-hatilah dengan permintaanmu."}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_BATTLETALK_09","src":"8df00b5db1da0e47","status":"draft","text":"Ini yang terakhir!"}
+{"key":"TEXT_GAIUSC408_00983_YSHTOLA_BATTLETALK_DEAD","src":"2b7d6a4b96ce8210","status":"draft","text":"Aku tak sanggup...lagi..."}
+{"key":"TEXT_GAIUSC408_00983_YDA_BATTLETALK_DEAD","src":"e5cdce2a4310850c","status":"draft","text":"Aku mau istirahat...sebentar...saja..."}
+{"key":"TEXT_GAIUSC408_00983_BIGGS_BATTLETALK_DEAD","src":"48365ceb3ee34c05","status":"draft","text":"Ungh... Jangan di sini...jangan sekarang..."}

@@ -1,0 +1,1484 @@
+{"key":"1","src":"8137f2f4e6abf1e9","status":"draft","text":"Keluar dari <string(gstr56)>?"}
+{"key":"2","src":"9caf8197a7b76903","status":"draft","text":"Keluar sendiri."}
+{"key":"3","src":"5437210aeddf1c0d","status":"draft","text":"Keluar bersama party."}
+{"key":"4","src":"522f5fe89844ffe3","status":"draft","text":"Tetap di sini."}
+{"key":"5","src":"1fa6c94f289d9d9c","status":"draft","text":"Kalahkan <ennoun(BNpcName,3,lnum1,1,1)>"}
+{"key":"7","src":"e491f501d6b17499","status":"draft","text":"Progres Duty"}
+{"key":"8","src":"f3e95bb81ce3c949","status":"draft","text":"Tinggalkan duty?"}
+{"key":"9","src":"ef0cf3cb000eadef","status":"draft","text":"Pilih tujuan.<br>Lokasi Saat Ini: <string(lstr1)>"}
+{"key":"10","src":"5c43afee2edb60c6","status":"draft","text":"Titik Awal"}
+{"key":"11","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"27","src":"f310adddca54454f","status":"draft","text":"Jalan keluar muncul."}
+{"key":"1001","src":"aa4f61f82e3907e9","status":"draft","text":"Cultist orb dihancurkan"}
+{"key":"1002","src":"8ef14a4cfde97a7f","status":"draft","text":"Penghalang tersegel dipatahkan"}
+{"key":"1003","src":"2392fd08fb4f15f5","status":"draft","text":"Kau tampak terkejut. Bukankah kau melintasi gerbang kami untuk mencari darah?"}
+{"key":"1004","src":"07858e37025572a9","status":"draft","text":"Kemarilah, anak-anak fajar. Malam ini sang penguasa abadi akan minum sepuasnya!"}
+{"key":"1100","src":"a7e461073082b209","status":"draft","text":"Tiny Key"}
+{"key":"1101","src":"83eacf20e9889c2c","status":"draft","text":"Temukan bloody parchment"}
+{"key":"1102","src":"a793dc9b807a1ae6","status":"draft","text":"Temukan green key"}
+{"key":"1103","src":"99c0fba2a76a4450","status":"draft","text":"Temukan yellow key"}
+{"key":"1200","src":"1838f5644447c9b7","status":"draft","text":"Photocell"}
+{"key":"1201","src":"360f24fbb104b751","status":"draft","text":"Aktifkan terminal ruang pengakuan"}
+{"key":"1202","src":"d6b6c83197e2f9a1","status":"draft","text":"Buka pintu ruang pembutaan"}
+{"key":"1203","src":"a2c45dd250a74c9d","status":"draft","text":"Aktifkan terminal Fool's Rest"}
+{"key":"1300","src":"ea14420e3284670e","status":"draft","text":"Guildhest selesai! Ambil hadiahmu di sini."}
+{"key":"1301","src":"856f7a5b934836bc","status":"draft","text":"Habisi semua target."}
+{"key":"1302","src":"f6778857fc187283","status":"draft","text":"Bunuh <ennoun(BNpcName,3,lnum1,1,1)>."}
+{"key":"1303","src":"bda874a5c7ae1dae","status":"draft","text":"Tangkap <ennoun(BNpcName,3,lnum1,1,1)>."}
+{"key":"1304","src":"2748912ae1177a07","status":"draft","text":"Kawal <ennoun(BNpcName,3,lnum1,1,1)> ke tempat yang ditentukan."}
+{"key":"1305","src":"60848c982254b941","status":"draft","text":"Aksi yang hebat! Nah, mari, ambil hadiahmu."}
+{"key":"1306","src":"797103c6a2972afc","status":"draft","text":"Sudah selesai?<br>Kalau begitu, cepat seret pantat kalian ke sini biar kita bisa minggat dari tempat busuk ini!"}
+{"key":"1307","src":"27499720bde30112","status":"draft","text":"Lumayan...cukuplah. Kembali kepadaku, petualang."}
+{"key":"1308","src":"f409aceddb5a4a48","status":"draft","text":"Kau memang berbakat, ya? Rasanya seperti melihat diriku sendiri sepuluh tahun lalu!"}
+{"key":"1400","src":"a3a77b951d032a5b","status":"draft","text":"Kalahkan kelompok musuh satu per satu."}
+{"key":"1401","src":"884acd54b0978fdf","status":"draft","text":"Kalau melihatmu, <ennoun(BNpcName,3,lnum1,1,1)> akan memerintahkan semua target yang tersisa untuk menyerang. Hindari pandangannya dan hadapi anak buahnya satu per satu."}
+{"key":"1402","src":"884acd54b0978fdf","status":"draft","text":"Kalau melihatmu, <ennoun(BNpcName,3,lnum1,1,1)> akan memerintahkan semua target yang tersisa untuk menyerang. Hindari pandangannya dan hadapi anak buahnya satu per satu."}
+{"key":"1403","src":"610eaa01a50c59cc","status":"draft","text":"Tahan dulu! Cuma orang tolol yang ingin mati yang melawan dua kelompok sekaligus!"}
+{"key":"1405","src":"826b5aa5323fc9b4","status":"draft","text":"Jangan nafsu betul menyongsong bahaya! Pancing hewan-hewan itu menjauh dari goobbue, dan jangan sampai si gembrot berlumut itu sadar."}
+{"key":"1406","src":"f01b878593b04ce3","status":"draft","text":"Sempurna! Sekarang habisi goobbue itu!"}
+{"key":"1407","src":"7948d5b568f8324c","status":"draft","text":"Goobbue itu melihat kalian dan membangunkan cecunguknya! Habisi sebanyak mungkin sebelum meladeni si raksasa, atau kalian takkan bertahan sejam lagi!"}
+{"key":"1408","src":"47893b58f13f038d","status":"draft","text":"Bangun! Tak ada gunanya bagi temanmu kalau kau cuma tergeletak di rumput macam paus terdampar!"}
+{"key":"1409","src":"a0bd3eedbf929c0e","status":"draft","text":"Demi tujuh neraka, kalian ini sedang apa, dasar tolol!? Mundur dan berkumpul lagi!"}
+{"key":"1410","src":"96b7642476c00b6f","status":"draft","text":"Mungkin aku salah menilai kalian. Peluang menang kalian kuakui setingkat di atas payah."}
+{"key":"1411","src":"4333e5ad5bd13f61","status":"draft","text":"Kalian sudah sejauh ini, sekarang habisi dia!"}
+{"key":"1500","src":"9d88d98dd490dfa4","status":"draft","text":"Saat terancam, <ennoun(BNpcName,3,lnum1,1,1)> akan memanggil bala bantuan. Tetap waspada!"}
+{"key":"1501","src":"5d5147a1fa268f0b","status":"draft","text":"Awas weaponskill baru milik <ennoun(BNpcName,3,lnum1,1,1)>."}
+{"key":"1502","src":"5d5147a1fa268f0b","status":"draft","text":"Awas weaponskill baru milik <ennoun(BNpcName,3,lnum1,1,1)>."}
+{"key":"1503","src":"4248315cf1c25501","status":"draft","text":"Sebaiknya kawan yang lebih kuat memancing perhatian musuh dari yang lebih lemah."}
+{"key":"1504","src":"4af46e546693a3d2","status":"draft","text":"Kawan yang ahli memberi damage akan lebih ampuh kalau menyerang dari sisi atau belakang musuh."}
+{"key":"1505","src":"b2ed1ce197877172","status":"draft","text":"Bala bantuan! Cepat hadang!"}
+{"key":"1506","src":"f52950a48d06b143","status":"draft","text":"Gelombang lagi! Tapi beda dari yang tadi!"}
+{"key":"1600","src":"37342399ffce7bc9","status":"draft","text":"Kalahkan <ennoun(BNpcName,3,lnum1,1,1)> untuk membuka gerbang pertama."}
+{"key":"1601","src":"20e385519ae3e7a4","status":"draft","text":"Kalahkan musuh dan gunakan tuas untuk membuka gerbang."}
+{"key":"1602","src":"a8efb6ca283db2ab","status":"draft","text":"Kalahkan <ennoun(BNpcName,3,lnum1,1,1)> sebelum yarzon menerobos keluar."}
+{"key":"1603","src":"bd173fe77d2b2bec","status":"draft","text":"Di belakangmu! Bunuh dulu musuh-musuh kecil sebelum memusatkan tenaga ke ancaman yang sebenarnya."}
+{"key":"1604","src":"04b839b1c5a88487","status":"draft","text":"Tarik tuasnya dan buka gerbang!"}
+{"key":"1605","src":"8af819c1cd914324","status":"draft","text":"Cepat! Batu-batu itu takkan lama menahan yarzon!"}
+{"key":"1606","src":"b8f95beda554777b","status":"draft","text":"Di sana, di kiri gerbang! Kawanan yarzon kedua muncul! Cepat tumbangkan gigantoad, atau kalian harus meladeni serangga itu juga."}
+{"key":"1607","src":"24f09cd1c7be58eb","status":"draft","text":"Sekawanan yarzon menerobos masuk! Sebaiknya bereskan dulu serangga berkaki enam itu sebelum kembali ke gigantoad."}
+{"key":"1608","src":"dee4dde683d873da","status":"draft","text":"Kawanan kedua datang dengan cepat! Bersiaplah!"}
+{"key":"1609","src":"ed4672e21f043dbe","status":"draft","text":"Kekuatan dan kecepatan yang luar biasa! Kerja bagus!"}
+{"key":"1610","src":"a18176748203131f","status":"draft","text":"Batu-batu itu mulai retak!"}
+{"key":"1611","src":"a3139a2e50948d4b","status":"draft","text":"Sebentar lagi batu-batu itu hancur dan yarzon akan masuk!"}
+{"key":"1612","src":"0fdc7c5e44367c1c","status":"draft","text":"Sekarang tarik tuasnya untuk membuka gerbang...tapi hanya kalau kalian siap menghadapi yang menunggu di baliknya."}
+{"key":"1613","src":"f1420452f91bfa70","status":"draft","text":"Perintahku adalah membantu kalian menang. Mengabaikannya cuma menyusahkan diri kalian sendiri."}
+{"key":"1614","src":"e93c50e6b069636d","status":"draft","text":"Sekarang dua pengganggu itu sudah beres, pusatkan tenaga kalian ke babi hutan itu."}
+{"key":"1615","src":"f4224e1b59e0e1e7","status":"draft","text":"Firasatku, bakal ada lagi yang datang kalau kalian tak segera membereskan kodok itu."}
+{"key":"1616","src":"03d8f95f8ca161b1","status":"draft","text":"Gerbang pertama terbuka! Rawat luka kalian sebelum maju ke gerbang kedua."}
+{"key":"1617","src":"f4a8ae5f4676e824","status":"draft","text":"Gerbang kedua terbuka! Satu lagi, dan kalian menembus sarang gigantoad."}
+{"key":"1618","src":"0f84f187a63bca8a","status":"draft","text":"Gerbang ketiga sudah jatuh! Penguasa sarang menunggu di baliknya!"}
+{"key":"1619","src":"45c07d79723cca39","status":"draft","text":"Pengaman gerbang akan nonaktif setelah semua ancaman di area ini disingkirkan."}
+{"key":"1700","src":"708ce1e293ca00fc","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)> akan mencoba menyembuhkan <ennoun(BNpcName,3,lnum2,1,1)>."}
+{"key":"1701","src":"87d81f4c795fcfd3","status":"draft","text":"Bakar petak herba dengan fire sprite core agar asap pembuat kantuk menyebar ke udara."}
+{"key":"1702","src":"3e733ec55ffa7c62","status":"draft","text":"Tugas kalian adalah menangkap gil turtle. Cara terbaik ialah melemahkan makhluk malang itu dulu."}
+{"key":"1703","src":"5cb9fafb9e512865","status":"draft","text":"Bandit pengecut yang menculik kura-kura itu takkan rela hasil curiannya direbut kembali. Mereka akan menyembuhkan luka hewan itu supaya kalian putus asa dan pergi. Pancing dia menjauh dari para conjurer."}
+{"key":"1704","src":"016edeaa73d035c4","status":"draft","text":"Selagi lemah begini, gil turtle takkan mampu menahan pengaruh herba itu. Cepat! Kita butuh fire sprite core!"}
+{"key":"1705","src":"5c6c4348b0d7a508","status":"draft","text":"Gunakan core itu untuk membakar petak herba di hadapanku."}
+{"key":"1706","src":"65d42c9e38994f79","status":"draft","text":"Herbanya terbakar! Sekarang lakukan apa saja untuk memancing gil turtle ke dalam asap!"}
+{"key":"1707","src":"da8ac7eb3f995a16","status":"draft","text":"Dan raksasa lembut itu pun terlelap dalam pelukan tidur yang damai. Tugas kita di sini selesai."}
+{"key":"1708","src":"369d1ef443ecf33f","status":"draft","text":"Eft itu bisa merepotkan kalau dibiarkan. Bunuh makhluk air itu sebelum jadi masalah."}
+{"key":"1709","src":"cefd77835002b096","status":"draft","text":"Core-nya habis? Ya ambil lagi! Masa begitu saja harus dijelaskan!"}
+{"key":"1710","src":"3135eb3f73be941a","status":"draft","text":"Tahan senjata kalian!<br>Klien jelas-jelas meminta peliharaannya pulang hidup-hidup!"}
+{"key":"1711","src":"c3bee639dc846308","status":"draft","text":"Dasar dungu tak becus! Sekarang apa yang harus kita katakan kepada Lord Adeledji!"}
+{"key":"1712","src":"9564446ed06801d6","status":"draft","text":"Dalam kondisinya sekarang, asap itu hampir takkan berpengaruh pada si kura-kura."}
+{"key":"1713","src":"e437f396824fbfeb","status":"draft","text":"Percuma melepaskan asapnya sekarang. Biar kuurus herbanya, kalian urus gil turtle."}
+{"key":"1714","src":"4c58bb988d02b123","status":"draft","text":"Fire sprite core"}
+{"key":"1715","src":"405cee2e28ff8155","status":"draft","text":"Bungkam bandit-bandit itu!"}
+{"key":"1800","src":"65fb1efc07f3d7b4","status":"draft","text":"Pancing musuh menjauh dari gumpalan serbuk sari yang pecah sebelum bertarung."}
+{"key":"1801","src":"eb6b926d3e824bf8","status":"draft","text":"Jauhi gumpalan serbuk sari yang pecah saat melawan musuh."}
+{"key":"1802","src":"6a77907a4253410e","status":"draft","text":"Kalau terhirup, serbuk sari itu akan membakar paru-parumu dan menguras tenagamu. Tarik makhluk-makhluk itu cukup jauh dari kabut busuknya, baru lawan."}
+{"key":"1803","src":"d33a155bd64b4b9f","status":"draft","text":"Jangan lengah. Pertempuran ini baru saja dimulai."}
+{"key":"1804","src":"287b7b9254841c47","status":"draft","text":"Mungkin perlu sedikit paksaan untuk memancing yang satu itu keluar dari kabut."}
+{"key":"1805","src":"f07d3bac55026d75","status":"draft","text":"Keluar dari kabut itu sekarang juga! Kalian butuh seluruh tenaga untuk mengalahkan kengerian hutan ini!"}
+{"key":"1806","src":"a4815a5953cd92fd","status":"draft","text":"Hindari hujan gumpalan serbuk sari, atau kalian terjebak dalam kabutnya!"}
+{"key":"1807","src":"178a746c9044d4ba","status":"draft","text":"Angin! Kabutnya tersapu pergi! Sang Matron tersenyum kepada kita!"}
+{"key":"1808","src":"d1cb2e00e1045740","status":"draft","text":"Kabutnya kembali!"}
+{"key":"1809","src":"81b6c0f408892d19","status":"draft","text":"Makhluk itu keluar dari kabut serbuk sari!<br>Ini kesempatanmu! Hantam dia!"}
+{"key":"1810","src":"0444697d6d30abf2","status":"draft","text":"Lawanmu makin lemah di setiap pukulan! Jangan kendur!"}
+{"key":"1811","src":"bc97f0ccb3ea9ba9","status":"draft","text":"Ya! Sepertinya dia sudah di tangan kalian! Tak lama lagi!"}
+{"key":"1900","src":"2d71d8897d900865","status":"draft","text":"Kalahkan bandit yang berkeliling sebelum melawan target yang diam di tempat."}
+{"key":"1901","src":"c136e55f3df24c1d","status":"draft","text":"Waspadai bala bantuan."}
+{"key":"1902","src":"ed3fcb484972aa76","status":"draft","text":"Cegah para conjurer menyembuhkan rekannya yang terluka."}
+{"key":"1903","src":"90f02b5c3a10a3c5","status":"draft","text":"Redbelly! Kepadaku!"}
+{"key":"1904","src":"2ff6927efcc63281","status":"draft","text":"Lukaku! Siapa saja, obati lukaku!"}
+{"key":"1905","src":"b14e0b3dbf2cba62","status":"draft","text":"Ke mana semua anak buahku!?"}
+{"key":"1906","src":"5a63f7a70cf80f8d","status":"draft","text":"Awas para pengintai, mereka akan memberi tahu kawanannya soal kehadiran kalian."}
+{"key":"1907","src":"baf739aa7d0292bd","status":"draft","text":"Swarmpoint memanggil bala bantuan! Temukan mereka segera!"}
+{"key":"1908","src":"d85b2b3fdc3c8c68","status":"draft","text":"Conjurer mereka bisa jadi kehancuran kalian. Bungkam para perapal itu, supaya tak ada yang bisa menyembuhkan swarmpoint."}
+{"key":"1909","src":"4c27f01ddda53f20","status":"draft","text":"Buka mata terhadap bandit keliling yang bisa ikut terjun! Ingat itu saat memilih tempat bertarung."}
+{"key":"1910","src":"b013d21b112d3012","status":"draft","text":"Tanpa conjurer yang menyembuhkan, sisanya pasti cepat kalian bereskan."}
+{"key":"1911","src":"0054ce36fa0e5819","status":"draft","text":"Swarmpoint terkenal karena kekuatannya yang tak tertandingi. Kirim kawan kalian yang paling tangguh untuk menahan gempurannya, sementara yang lain menguras tenaganya sedikit demi sedikit."}
+{"key":"1912","src":"f1560a7bdc33707d","status":"draft","text":"Bala bantuan!<br>Bereskan para conjurer sebelum usaha kalian sia-sia."}
+{"key":"1913","src":"4313f9c7fe0605d5","status":"draft","text":"Satu regu lagi! Kalian tahu harus apa!"}
+{"key":"1914","src":"3ae446b4907dfd96","status":"draft","text":"Tidak semua perapal mereka ahli penyembuhan. Belajarlah membedakan healer dari yang lain!"}
+{"key":"1915","src":"22176d865a650694","status":"draft","text":"Lihat! Ada conjurer di tengah kalian! Temukan bedebah itu dan bunuh dia!"}
+{"key":"2000","src":"951c7de4d0fc8165","status":"draft","text":"Manfaatkan item yang disediakan guild."}
+{"key":"2001","src":"41aadbe88e8733a4","status":"draft","text":"Jangan sampai tumbang oleh efek pelemah dari serangan makhluk yang tersihir."}
+{"key":"2002","src":"73c623985534ffb3","status":"draft","text":"Awas efek pelemah dari serangan Briaxio."}
+{"key":"2003","src":"e380c417f39b574c","status":"draft","text":"Bala bantuan dipanggil"}
+{"key":"2004","src":"e369c5b68217aab3","status":"draft","text":"Awas! Racun busuk makhluk ini akan mengacaukan cairan tubuhmu dan membuatmu kejang-kejang."}
+{"key":"2005","src":"6ca477e20219c5bf","status":"draft","text":"Jangan sampai racunnya menguasai kalian! Bersihkan tubuh dari racun di sela-sela pertempuran."}
+{"key":"2006","src":"ccf7c395d901cea6","status":"draft","text":"Pastikan setiap kawan tahu perannya. Satu langkah salah, dan ada yang keracunan, lumpuh...atau lebih buruk lagi!"}
+{"key":"2007","src":"a135f92725f34ec4","status":"draft","text":"Manfaatkan spell Esuna! Kalau itu gagal, penawar racun biasa pun sering kali manjur."}
+{"key":"2008","src":"854404174bfb0370","status":"draft","text":"Kalau tak ada kawan yang memancing sihirnya menjauh, Briaxio akan menimpakan kutuknya kepada kalian semua!"}
+{"key":"2009","src":"da430d89029a736a","status":"draft","text":"Pengikut Briaxio bergegas menolongnya! Kirim beberapa kawan untuk mengusir bala bantuan itu, sementara sisanya menahan Briaxio."}
+{"key":"2100","src":"08409d44a9599da6","status":"draft","text":"Hancurkan barikade darurat para goblin dan teruskan perjalanan menyusuri Matron's Lethe."}
+{"key":"2101","src":"bebe41f826ad3455","status":"draft","text":"Hindari bom Stikflix Grumblytoss."}
+{"key":"2102","src":"15850c75ced8800c","status":"draft","text":"Para goblin bersembunyi di balik barikade. Kalian harus menghancurkannya untuk mencapai mereka. Tapi selalu waspadai bomnya."}
+{"key":"2103","src":"d52274be44033efc","status":"draft","text":"Bom Stikflix Grumblytoss jauh lebih mematikan dan ledakannya lebih luas daripada bom pasukan kumalnya."}
+{"key":"2104","src":"e6dc3f742ddfc61a","status":"draft","text":"Ingat peran kalian dalam party dan berkomunikasilah dengan kawan. Itulah kunci kemenangan!"}
+{"key":"2105","src":"17617ad6b3bbcd1e","status":"draft","text":"Kalau ada bom dilempar ke arahmu, jangan panik. Mundur saja sampai meledak, lalu kembali ke garis depan."}
+{"key":"2106","src":"ef31c9ed615bbf6e","status":"draft","text":"Harus kuakui, goblin-goblin itu gigih juga. Pasti butuh setengah hari untuk menyeret semua peti ini ke tempatnya... Sekarang hancurkan!"}
+{"key":"2107","src":"0359b55529376300","status":"draft","text":"Pos pertama sudah roboh, tapi ada satu lagi di dekat puncak heavenspillar. Maju, petualang!"}
+{"key":"2108","src":"9bd6de0052c6e3c2","status":"draft","text":"Pemimpin goblin, Stikflix Grumblytoss, menunggu di depan! Jangan beri ampun!"}
+{"key":"2109","src":"cf38ce808dfa3872","status":"draft","text":"Stikflix Grumblytoss mungkin tak kelihatan menakutkan, tapi peledaknya yang mengguncang negeri membuatnya tak bisa diremehkan. Kalau ada yang jatuh di dekat kalian, dengar saranku: lari."}
+{"key":"2200","src":"5d2e76634585763a","status":"draft","text":"Rotten jam akan keluar dari stale bubble kalau dibiarkan. Pecahkan sebelum gelembung itu pecah sendiri."}
+{"key":"2201","src":"9753c09feb7f3e84","status":"draft","text":"Kalau pecah, acid bubble menyemburkan cairan korosif yang berbahaya. Jangan sekali-kali menyerangnya."}
+{"key":"2202","src":"695e9b59da340af1","status":"draft","text":"Rotten jam! Makanya kusuruh kau pecahkan stale bubble. Sekarang kau harus meladeni <italic(1)>benda<italic(0)> itu!"}
+{"key":"2203","src":"c15fef0c9426e6bc","status":"draft","text":"Nggak susah-susah amat, 'kan?"}
+{"key":"2204","src":"161119989897c8c8","status":"draft","text":"Morbol sialan itu ngapain, kentut!?<br>Bereskan gelembungnya sebelum kalian yang dibereskan!"}
+{"key":"2205","src":"8fefcdc3ba1ae9f1","status":"draft","text":"Kayaknya kalian sudah pernah begini, ya.<br>Itu baru namanya bertarung, kalau boleh kubilang."}
+{"key":"2206","src":"d18795ab999d05fe","status":"draft","text":"Kalian ini maunya apa? Bikin kita semua mati?"}
+{"key":"2207","src":"0c0fdb2e0209942b","status":"draft","text":"Jangan lagi! Baunya saja sudah bikin orang muntah! Singkirkan benda itu, dong!"}
+{"key":"2208","src":"8b02af1026e7aaf1","status":"draft","text":"Stale bubble, bukan acid bubble, dasar otak lumpur!"}
+{"key":"2209","src":"ec438a432e5da107","status":"draft","text":"Kirim keparat itu balik ke neraka asalnya!"}
+{"key":"2210","src":"c802283b6aa7f333","status":"draft","text":"Mata yang jeli, petualang! Mata yang jeli!"}
+{"key":"2211","src":"1520af3adc2f26fe","status":"draft","text":"Nggak enak ya melawan bedebah itu? Lain kali dengar omonganku dan pecahkan gelembungnya dulu."}
+{"key":"2212","src":"54fe4a00a56021d4","status":"draft","text":"Lihat sulur bajingan itu mulai kedutan? Makhluk itu melemah!"}
+{"key":"2213","src":"254aa1a93fa8cba6","status":"draft","text":"Kalau stale bubble dibiarkan, nanti jatuh segumpal lendir basi yang busuknya hampir menandingi bubur ibuku. Kalau nggak mau itu terjadi, cepat pecahkan gelembungnya."}
+{"key":"2300","src":"56086de66b150190","status":"draft","text":"Buso mendapat kekuatan dari api biru. Padamkan apinya agar dia lebih rentan terhadap seranganmu."}
+{"key":"2301","src":"4b9008398b37e762","status":"draft","text":"Api biru baru akan muncul di tempat <ennoun(BNpcName,3,lnum1,1,1)> dibunuh. Pilih pertarunganmu."}
+{"key":"2302","src":"7cd71b09d0b74287","status":"draft","text":"Kalau kamu dicap Mark of Pain milik Buso, jauhi kawan-kawanmu agar mereka tidak terjebak dalam Dark Dome."}
+{"key":"2303","src":"b165619bf6b66ece","status":"draft","text":"Api biru yang mengerikan itu jejak aether dari voidsent yang terbunuh. Lifestream kita menolaknya, jadi sarinya terperangkap di alam jasmani. Buso menyadap sari itu..."}
+{"key":"2304","src":"c805a1272a61eb86","status":"draft","text":"Membunuh void hound pasti meninggalkan api. Kalau mau membasmi binatang itu, bersiaplah segera menanggung akibatnya."}
+{"key":"2305","src":"a3261b564cbf5232","status":"draft","text":"Buso menyiapkan Mark of Pain! Sekali dicap, kau tak bisa lari dari nasibmu...tapi kawanmu bisa kauselamatkan!"}
+{"key":"2306","src":"2e5dd521583df7ac","status":"draft","text":"Cepat! Padamkan api birunya!<br>Itu satu-satunya cara melemahkan Buso!"}
+{"key":"2307","src":"2f49bd650f0d65f7","status":"draft","text":"Sial! Satu api biru lagi menyala!<br>Buso makin kuat selama dia bermandi cahaya terkutuk itu!"}
+{"key":"2308","src":"51b9a1fb6cab736d","status":"draft","text":"Bangkit, petualang!<br>Pertempuran ini belum kalah! Ingat api biru itu!"}
+{"key":"2309","src":"a86ff9714e44b110","status":"draft","text":"Tinggal satu api! Cepat! Padamkan!"}
+{"key":"2310","src":"ce5d0264e87c2d8b","status":"draft","text":"Ini kesempatanmu!<br>Cabik iblis itu sampai putus anggota badannya...satu...demi satu...demi satu!"}
+{"key":"2311","src":"126d7bd473a85e6a","status":"draft","text":"Buso mengincar kawan yang memadamkan apinya untuk dicap!"}
+{"key":"2312","src":"b85f4330e5c91df5","status":"draft","text":"Salah satu dari kalian sudah dicap!<br>Demi the Twelve dan demi yang lain, lari!"}
+{"key":"2313","src":"18d5b4df5c6557a6","status":"draft","text":"Lempar dia kembali ke void!"}
+{"key":"2314","src":"64edf44bd7e88c0e","status":"draft","text":"Pancing Buso menjauh dari api biru sebelum memadamkannya!"}
+{"key":"2400","src":"f203df443a76ccf3","status":"draft","text":"Temui kawan di Longstop"}
+{"key":"2401","src":"8d139ec1219a5ab6","status":"draft","text":"Masuki Brayflox's Runstop"}
+{"key":"2402","src":"2d3d874570c8587f","status":"draft","text":"Masuki Mudstop Watergush"}
+{"key":"2403","src":"c1b4a33390d7702d","status":"draft","text":"Capai jantung Longstop"}
+{"key":"2405","src":"4a3dd7512c09b1ed","status":"draft","text":"Tuntaskan Hall of the Cesti"}
+{"key":"2406","src":"9e9332c4716ed866","status":"draft","text":"Aktifkan kerekan rantai"}
+{"key":"2407","src":"a55ef36bab4487aa","status":"draft","text":"Tuntaskan Hall of the Secutores"}
+{"key":"2408","src":"c5408d47d9bf510d","status":"draft","text":"Kalahkan Tangata"}
+{"key":"2500","src":"2059ee6284e6a42d","status":"draft","text":"Aktifkan pemicu koral"}
+{"key":"2501","src":"2c8864044de841e8","status":"draft","text":"Buka pintu tersembunyi"}
+{"key":"2502","src":"1f830d9b84a362dd","status":"draft","text":"Temukan kapten bajak laut"}
+{"key":"2503","src":"dccd058e3704a10c","status":"draft","text":"Dapatkan kunci Waverider Gate"}
+{"key":"2504","src":"343bc89051af0a9d","status":"draft","text":"Pshhh! Dasssar tolol tak bersssirip!"}
+{"key":"2505","src":"2593f59093221c11","status":"draft","text":"Lord of the Whorl akan menyantap jiwa kalian, sssemuanya!"}
+{"key":"2600","src":"5ea8082414181452","status":"draft","text":"Apiku akan melahap raga dan jiwamu!"}
+{"key":"2601","src":"ac02b87594429925","status":"draft","text":"Tunduklah pada sang Inferno!"}
+{"key":"2602","src":"1f6ef1834157909a","status":"draft","text":"Serahkan dirimu pada api penghakiman!"}
+{"key":"2603","src":"19e95c395cc3b95f","status":"draft","text":"Jiwamu akan terbakar selamanya!"}
+{"key":"2604","src":"508a99325f918339","status":"draft","text":"Kau kuat, makhluk fana!"}
+{"key":"2605","src":"1ea660a3454a7d9a","status":"draft","text":"Berkah Cahaya...menentangku!?"}
+{"key":"2700","src":"75b52eae5e173310","status":"draft","text":"Sejumput firesand seberat enam onze"}
+{"key":"2701","src":"68ec2497f448d32f","status":"draft","text":"Singkirkan puing di shaft B4"}
+{"key":"2702","src":"1cc2b3dd73a0085c","status":"draft","text":"Singkirkan puing di shaft E1"}
+{"key":"2703","src":"de4e0145701bfb2d","status":"draft","text":"Capai shaft E2"}
+{"key":"2704","src":"d60f9624946c1b01","status":"draft","text":"MAJIKAN HARUS BAYAR! MAJIKAN HARUS MATI!"}
+{"key":"2705","src":"ea057703d12fd386","status":"draft","text":"TAKKAN LAGI! TAKKAN PERNAH!"}
+{"key":"2800","src":"04ee5b074c5416c9","status":"draft","text":"Tuntaskan Still Waters"}
+{"key":"2801","src":"0778618dd3c26d45","status":"draft","text":"Buka kunci gerbang tersegel"}
+{"key":"2802","src":"afb6afb23333cf02","status":"draft","text":"Daki Endless Rise"}
+{"key":"2803","src":"545b02a8548ae61f","status":"draft","text":"Tuntaskan Final Ease"}
+{"key":"2804","src":"852271ddddcdd542","status":"draft","text":"Dapatkan lantern oil"}
+{"key":"2900","src":"5bd6ae02649fdb28","status":"draft","text":"Terobos the Lock"}
+{"key":"2901","src":"7f5ac989dccd114c","status":"draft","text":"Kalahkan penjaga kebun morbol"}
+{"key":"2902","src":"4d2cd3793808a9fd","status":"draft","text":"Tuntaskan Coincounter's Chest"}
+{"key":"2903","src":"ef82d774c96a02be","status":"draft","text":"Kalahkan para penjaga kebun morbol"}
+{"key":"2904","src":"bfadc4592b97f11a","status":"draft","text":"Buka gerbang aula besar"}
+{"key":"2905","src":"03c8876c75351801","status":"draft","text":"Tuntaskan ruang perjamuan"}
+{"key":"2906","src":"ad1a10a59e09429d","status":"draft","text":"Nonaktifkan medan magitek level IV"}
+{"key":"3000","src":"4b13dbe009db8add","status":"draft","text":"Lawan shadowclaw."}
+{"key":"3001","src":"92f8d10939992a8d","status":"draft","text":"Hindari <ennoun(BNpcName,3,lnum1,1,1)> yang kebal dan pusatkan seranganmu pada shadowclaw."}
+{"key":"3002","src":"92f8d10939992a8d","status":"draft","text":"Hindari <ennoun(BNpcName,3,lnum1,1,1)> yang kebal dan pusatkan seranganmu pada shadowclaw."}
+{"key":"3003","src":"92f8d10939992a8d","status":"draft","text":"Hindari <ennoun(BNpcName,3,lnum1,1,1)> yang kebal dan pusatkan seranganmu pada shadowclaw."}
+{"key":"3004","src":"51ce042b32e5ff37","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)> saja yang perlu kaupikirkan. Abaikan yang lain."}
+{"key":"3005","src":"f371472694a65000","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)>... Awasi serangannya, tapi jangan biarkan iblis itu memancingmu dari tujuan."}
+{"key":"3006","src":"78bdd7ec865a3669","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)> mengembara di antara dunia ini dan dunia mereka, dan hanya muncul sekejap. Abaikan mereka, maka mereka pun mengabaikanmu. Tapi kalau kau terlalu dekat..."}
+{"key":"3007","src":"e52321d3450616c0","status":"draft","text":"Jangan terpikat tarian <ennoun(BNpcName,3,lnum1,1,1)>. Jaga jarak dan jaga akal sehatmu."}
+{"key":"3008","src":"53ca45426cf0b77d","status":"draft","text":"Tak lihatkah kau bahwa pukulanmu tak mempan pada <ennoun(BNpcName,3,lnum1,1,1)>? Hindari serangannya dan pusatkan tenagamu pada shadowclaw."}
+{"key":"3009","src":"8991facdba64d98a","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)> bisa menyelimuti medan tempur dengan sihirnya. Tetaplah ringan melangkah."}
+{"key":"3010","src":"52262bab4ee0e81e","status":"draft","text":"Amati baik-baik. Ada keteraturan dalam gerak bayangan, asal kau mau mencarinya."}
+{"key":"3011","src":"97d2e8eb5ea07614","status":"draft","text":"Kerjamu bagus. Makhluk itu melemah."}
+{"key":"3012","src":"e385559a8dc6f357","status":"draft","text":"Nyawanya tinggal sedikit, tapi jangan lengah. Pertempuran ini masih jauh dari selesai."}
+{"key":"3013","src":"cab08e58f7ac6d0b","status":"draft","text":"Belum pernah kulihat penguasaan medan tempur sehebat ini. Kalian jauh melampaui harapanku, petualang."}
+{"key":"3100","src":"7c8e2f47eef36ea6","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)> akan muncul setelah rakyatnya dibunuh."}
+{"key":"3101","src":"476ce8cb8ee8f4b6","status":"draft","text":"Waspadai perintah meledakkan diri dari <ennoun(BNpcName,3,lnum1,1,1)>."}
+{"key":"3102","src":"924cb329fd0565d6","status":"draft","text":"Para servitor akan meledakkan diri kalau didekati. Serang dari jauh, atau hindari sama sekali."}
+{"key":"3103","src":"d637d47e7bc6a403","status":"draft","text":"Semuanya berdiri, Yang Mulia Ratu telah tiba! Saat murka, sang ratu akan menyuruh rakyatnya yang tersisa meledakkan diri. Jangan sampai terkena ledakannya."}
+{"key":"3104","src":"5e807ec95252e07f","status":"draft","text":"Para servitor takkan ragu meledakkan diri. Perkuat pertahanan kalian!"}
+{"key":"3105","src":"e78333e254f6bd8c","status":"draft","text":"Bomb char sama cepat meledaknya dengan para servitor. Mundur!"}
+{"key":"3106","src":"8a61e4f1542c2949","status":"draft","text":"Itu! Di belakang! Bomb char maju!"}
+{"key":"3107","src":"278651522b1cf2a2","status":"draft","text":"Bomb char takkan ada habisnya. Alihkan perhatian kalian."}
+{"key":"3108","src":"c6f0044c05217848","status":"draft","text":"Yang terlelap pasti menanggung ledakan sepenuhnya. Bungkam para slime, atau kalian habis dilalap api."}
+{"key":"3109","src":"2e3f8848e1f666ff","status":"draft","text":"Rakyat sang ratu ribuan jumlahnya. Kalian takkan bisa mengusir semuanya!"}
+{"key":"3110","src":"144407b8856c39d4","status":"draft","text":"Perintah sudah turun! Berpencar!"}
+{"key":"3111","src":"dea5d364d38ad0f0","status":"draft","text":"Itu cuma satu baronet dari sekian banyak. Dia memang gugur, tapi sebentar lagi yang lain bangkit menggantikannya."}
+{"key":"3112","src":"a02e01056039ea0a","status":"draft","text":"Bagus! Nyawa <ennoun(BNpcName,3,lnum1,1,1)> tumpah di setiap pukulan!"}
+{"key":"3113","src":"1338534da87d9472","status":"draft","text":"Saat sang ratu tumbang, rakyatnya akan dirundung duka dan mengakhiri hidup mereka. Jangan sampai kalian ikut serta!"}
+{"key":"3114","src":"171dfcb6c70d0207","status":"draft","text":"Jangan besar kepala. Satu lilin padam, masih ada seratus api unggun yang berkobar."}
+{"key":"3115","src":"16b88a85684846df","status":"draft","text":"Betapa murah para baronet ratu menilai nyawanya sendiri. Bisa dibilang, merekalah rakyat yang sempurna."}
+{"key":"3116","src":"fe8b928ab77d8983","status":"draft","text":"Sang ratu takkan turun takhta semudah itu."}
+{"key":"3117","src":"5a52b46c1843024f","status":"draft","text":"Bunyikan lonceng! Sang ratu mangkat!"}
+{"key":"3200","src":"b238329051c8f2e8","status":"draft","text":"Kelima <ennoun(BNpcName,3,lnum1,1,1)> harus dikalahkan bersamaan."}
+{"key":"3201","src":"f5747eee7dfb9bdc","status":"draft","text":"Dengar baik-baik kalau mau hidup. <head(<ennoun(BNpcName,3,lnum1,1,1)>)> takkan lama mati. Beri saudara gelapnya sekejap saja, dan mereka akan menyeret yang tumbang kembali dari gerbang neraka ketujuh."}
+{"key":"3202","src":"7e5a79cf0e71d575","status":"draft","text":"Formasinya berubah lagi!"}
+{"key":"3203","src":"90fd55ff971d47f7","status":"draft","text":"Bersiap! Para camio mau berkumpul lagi!"}
+{"key":"3204","src":"c4b7b8d15a28a6b0","status":"draft","text":"Mereka membentuk garis pertahanan!"}
+{"key":"3205","src":"c66a4078562bb6b5","status":"draft","text":"Lingkaran! Itu Screaming Circle!"}
+{"key":"3206","src":"1c8f42762cf2e82a","status":"draft","text":"Wall of Naught! Para camio mencari korban baru!"}
+{"key":"3207","src":"349be9ca74a7caa3","status":"draft","text":"Black Cross membuat satu camio kebal. Abaikan dia dan pusatkan serangan ke yang lain!"}
+{"key":"3208","src":"6a0d9d36c45c0f66","status":"draft","text":"Demon's Sword! Beban garis depan kalian akan berat. Healer, jangan kecewakan kawan kalian!"}
+{"key":"3209","src":"3331d3c98d87bd7a","status":"draft","text":"Ada yang bangkit dari the Pit! Jangan gentar!"}
+{"key":"3210","src":"d7853de250995b39","status":"draft","text":"Sihir busuk mereka melindunginya! Serangan kalian sia-sia!"}
+{"key":"3211","src":"39df6c3e60dcb57c","status":"draft","text":"Selama ada satu yang kebal, kalian takkan bisa menghancurkan semuanya!"}
+{"key":"3212","src":"af04d0265509930f","status":"draft","text":"Satu tumbang. Cepat! Habisi yang lain!"}
+{"key":"3213","src":"af3cc60880e86cb9","status":"draft","text":"Lihat? Membunuh satu saja tak ada gunanya! Kelimanya harus tumbang sekaligus kalau kalian mau menang!"}
+{"key":"3214","src":"0c09319150b36a16","status":"draft","text":"Camio itu mendapat kekuatan dari Demon's Sword. Garis depan kalian bisa dicabik-cabik!"}
+{"key":"3215","src":"e5303eeb3b8c1939","status":"draft","text":"Ikuti mata camio itu! Pancing mereka menjauh dari para perapal!"}
+{"key":"3216","src":"09601560ebb8ea5f","status":"draft","text":"Jangan buang tenaga untuk yang kebal!"}
+{"key":"3217","src":"ebfe32b2c147f2e4","status":"draft","text":"Angkat perisai, garis depan!"}
+{"key":"3218","src":"8a454725b759f792","status":"draft","text":"Singkirkan tamu baru kita dari medan tempur!"}
+{"key":"3219","src":"79ec0a8e07d28302","status":"draft","text":"Kembali ke urusan semula, Kawan-kawan!"}
+{"key":"3220","src":"3fe0d0c8add6b145","status":"draft","text":"Beri mereka ampun sebanyak yang akan mereka beri kepada kalian! Nol!"}
+{"key":"3221","src":"26cb30307b70af94","status":"draft","text":"Kalian berhasil! Mereka tak bisa lagi keluar dari wilayah gelapnya!"}
+{"key":"3300","src":"7dbf66720f0c94d1","status":"draft","text":"Lindungi artefak Allagan dari gigant yang bertikai."}
+{"key":"3301","src":"40537e9ffbd33c53","status":"draft","text":"Kalahkan para pemimpin untuk mencegah pemanggilan bala bantuan."}
+{"key":"3302","src":"e6aff344027d7a3f","status":"draft","text":"Cepat ke kaki bukit! Artefak itu takkan melindungi dirinya sendiri!"}
+{"key":"3303","src":"eed03bba49370008","status":"draft","text":"Mereka saling hantam! Biar mereka babak belur dulu, baru kita masuk membereskan sisanya!"}
+{"key":"3304","src":"21c3dff8be3e039c","status":"draft","text":"Regu-regu kecil mendekat! Jauhkan mereka dari artefak!"}
+{"key":"3305","src":"5548f3ef12689cce","status":"draft","text":"Gigant dari berbagai arah! Kalian harus membagi kekuatan kalau mau artefaknya selamat!"}
+{"key":"3306","src":"919230a708f84dbb","status":"draft","text":"Pemimpin gigas, Crius! Kalau tak segera ditebas, dia akan memanggil anak buahnya!"}
+{"key":"3307","src":"431cbf22d85b4a17","status":"draft","text":"Giant di timur! Hentikan sebelum mereka sempat mendekat!"}
+{"key":"3308","src":"19641e06d6b93be5","status":"draft","text":"Hecatoncheir di selatan! Membunuh mereka bisa membuat pemimpinnya murka dan turun ke medan tempur!"}
+{"key":"3309","src":"999cb5c372d87447","status":"draft","text":"Demi biji Thal! Pemimpin giant <italic(1)>dan<italic(0)> hecatoncheir sama-sama menuju artefak!"}
+{"key":"3310","src":"5c2bf109636df972","status":"draft","text":"Sialan! Jauhkan para pemimpin itu satu sama lain! Kalau bertemu, keadaan cuma makin runyam!"}
+{"key":"3311","src":"dfe277b103f6042c","status":"draft","text":"Gigant itu mengayunkan senjata membabi buta! Pancing mereka dari artefak supaya tak ikut kena hantam!"}
+{"key":"3312","src":"c167041c7bc73586","status":"draft","text":"Pemimpin gigas kabur! Ini kesempatan kalian! Tikam bajingan itu!"}
+{"key":"3313","src":"762697c4bcf66bc9","status":"draft","text":"Pemimpin giant mundur... Ada yang tak beres!"}
+{"key":"3314","src":"f5fddeba23ba4163","status":"draft","text":"Itu bukan punggung orang yang kabur! Hecatoncheir itu menggiring kalian ke dalam perangkap!"}
+{"key":"3315","src":"057bd085c322396f","status":"draft","text":"Gigant lain turun ke medan, dan akan terus berdatangan sampai kalian membunuh para pemimpinnya!"}
+{"key":"3316","src":"aab47e331b9802eb","status":"draft","text":"Tak ada segores pun di artefak-artefak itu. Aku takkan percaya kalau tak melihatnya dengan mata kepala sendiri!"}
+{"key":"3317","src":"5cf7aaf6d9aa629b","status":"draft","text":"Semua artefak selamat! Sons of Saint Coinach pasti senang!"}
+{"key":"3318","src":"74c418d1475af87b","status":"draft","text":"Tinggal dua artefak yang berdiri. Jangan sampai hancur!"}
+{"key":"3319","src":"81a53ce085d8c6d0","status":"draft","text":"Tinggal satu artefak! Jangan sampai hilang!"}
+{"key":"3320","src":"36fbdb26c9fa1117","status":"draft","text":"Para pemimpin belum turun ke medan, tapi bisa datang kapan saja. Tetap waspada!"}
+{"key":"3321","src":"98fc8f45fd2aff29","status":"draft","text":"Karena tak ada musuh untuk dihantam, para gigant melampiaskan amarahnya ke artefak!"}
+{"key":"3400","src":"86b1933bd639cd7d","status":"draft","text":"Bunuh semua musuh"}
+{"key":"3401","src":"48f1baf8f53d242c","status":"draft","text":"Tuntaskan Feeding Pit"}
+{"key":"3402","src":"71bf57f2aa831090","status":"draft","text":"Tuntaskan Sunken Antechamber"}
+{"key":"3500","src":"51d8df4c044d2827","status":"draft","text":"Tuntaskan Oratory of Tatamefu II"}
+{"key":"3501","src":"7da13a866191637c","status":"draft","text":"Tuntaskan Rosarium of Lalafuto I"}
+{"key":"3502","src":"10a1a20ea8e4b82c","status":"draft","text":"Tuntaskan Adytum of Lalafuto IV"}
+{"key":"3503","src":"eacf855e2ebd8dfc","status":"draft","text":"Miringkan Scales of Judgment"}
+{"key":"3505","src":"fe3c834cc2d14fd7","status":"draft","text":"Letakkan benda yang mana?"}
+{"key":"3507","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"3508","src":"b4bb4b326e6e18f7","status":"draft","text":"Diam tak bergerak."}
+{"key":"3509","src":"b2d9d143f941cee1","status":"draft","text":"Sudah ada patung kecil di sini."}
+{"key":"3600","src":"5b86d43b3038c44c","status":"draft","text":"Takkan kubiarkan siapa pun menentang Lord van Baelsar!"}
+{"key":"3601","src":"66b1f209b7f780c7","status":"draft","text":"Perisaiku tak tertembus! Bergabunglah dengan para penantang tak terhitung yang hancur menghantamnya!"}
+{"key":"3602","src":"41358e69c444a157","status":"draft","text":"Kekalahanmu akan membawa penaklukan mulia Lord van Baelsar selangkah lebih dekat ke kemenangan!"}
+{"key":"3603","src":"0a405c52d6f26554","status":"draft","text":"Ungh... Meski nyawaku melayang...kau <italic(1)>pasti<italic(0)> kujatuhkan!"}
+{"key":"3700","src":"8773ee8f5ec87625","status":"draft","text":"Hihihi HAHA hahaha HIHIHI haha HIIIIII!!!"}
+{"key":"3701","src":"8eb5f8d7a2100346","status":"draft","text":"Sebentar lagi kalian sadar betapa bodohnya kalian, makhluk fana!"}
+{"key":"3702","src":"6cdf3371a3157377","status":"draft","text":"HARI PEMBALASAN TIBA!!!"}
+{"key":"3703","src":"68da0d6cfff5b24d","status":"draft","text":"Tak ada jalan lari! Tak ada harapan! TAK ADA!!!"}
+{"key":"3704","src":"723ae238c5edf7c4","status":"draft","text":"Mati! MATI!!! MATIIIIIII!!!"}
+{"key":"3705","src":"5891199ffcb2835f","status":"draft","text":"Kekuatanku... Tidak..."}
+{"key":"3800","src":"a794746d4c7ec8de","status":"draft","text":"Anak-anak manusia! Pembunuh anak-anakku!"}
+{"key":"3801","src":"85318b542a197f7a","status":"draft","text":"Kebencianku kepadamu tak berujung, tak tergoyahkan!"}
+{"key":"3802","src":"75ed5d5dbbfe223b","status":"draft","text":"Gemetarlah di hadapan keperkasaan bumi!"}
+{"key":"3803","src":"1fcf3e6e39c0ded1","status":"draft","text":"Sampai akhir, aku akan bergulat denganmu!"}
+{"key":"3804","src":"a4565f12d97e31dc","status":"draft","text":"Akan kulumat kau di bawah tumitku, makhluk fana!"}
+{"key":"3805","src":"34a32dbdcccbc1b1","status":"draft","text":"Pergilah, anak-anakku, ke dalam gelap! Dia takkan bisa dihentikan..."}
+{"key":"3806","src":"e93bb6ffdf79b78a","status":"draft","text":"Aku di sini... Aku di sini... Aku di sini..."}
+{"key":"3807","src":"e071191a488b5fde","status":"draft","text":"Ibu... Ayah... Aku tak bisa... Aku tak bisa menemukan kalian..."}
+{"key":"3808","src":"03eead148b0fa707","status":"draft","text":"BANGUUUUUN!!!"}
+{"key":"3809","src":"042716d3603faf61","status":"draft","text":"Kenapa... Kenapa... Kenapa... KENAPAAAAA!!!"}
+{"key":"3810","src":"8e7fbaeec384e3a4","status":"draft","text":"Kubilang aku akan datang! Kubilang aku akan datang!<br>Aku di sini... Aku di sini... Aku di sini..."}
+{"key":"3811","src":"d9227b792d5c11f9","status":"draft","text":"Kau di mana... Kau di mana..."}
+{"key":"3900","src":"ef23ce2d93d59616","status":"draft","text":"Padamkan lampu sorot"}
+{"key":"3901","src":"ef23ce2d93d59616","status":"draft","text":"Padamkan lampu sorot"}
+{"key":"3902","src":"02a8303dc2dbd8de","status":"draft","text":"Dapatkan incendiary #37"}
+{"key":"3903","src":"c0330806da832602","status":"draft","text":"Hancurkan pompa ceruleum"}
+{"key":"3904","src":"192e6c311160b82e","status":"draft","text":"Hancurkan generator medan"}
+{"key":"3906","src":"ef23ce2d93d59616","status":"draft","text":"Padamkan lampu sorot"}
+{"key":"3907","src":"ef23ce2d93d59616","status":"draft","text":"Padamkan lampu sorot"}
+{"key":"3908","src":"e61463d8e10c40f4","status":"draft","text":"Mundur! Akan kuledakkan dinding sekat ini!"}
+{"key":"3909","src":"7031c1813bc2b750","status":"draft","text":"Ini mungkin agak lama! Jaga punggungku!"}
+{"key":"3910","src":"33351d035e52caae","status":"draft","text":"Sedikit lagi! Alihkan terus perhatian benda itu!"}
+{"key":"3911","src":"63d5ec3d1d0c9f7a","status":"draft","text":"Ayo, <italic(1)>pahlawan<italic(0)>, tunjukkan kemampuanmu. Tunjukkan...<italic(1)>semuanya<italic(0)>!"}
+{"key":"3912","src":"1168336fb2a0dd18","status":"draft","text":"Begitu rupanya..."}
+{"key":"3913","src":"837f4beae69a61f9","status":"draft","text":"Kau <italic(1)>takkan<italic(0)> merampas apa pun lagi dariku!"}
+{"key":"3914","src":"c711fb28b97d3585","status":"draft","text":"Derita yang kutanggung akan kubalaskan kepadamu seratus kali lipat!"}
+{"key":"3915","src":"43f9517fd3afd9ce","status":"draft","text":"Kalian! Lakukan sesuatu yang berguna!"}
+{"key":"3916","src":"daa0f271b21ba066","status":"draft","text":"Kau telah membuatku <italic(1)>murka<italic(0)>!"}
+{"key":"3917","src":"c61366230f126fab","status":"draft","text":"Tidaaaak! Aku takkan kalah...dari orang macam <italic(1)>kau<italic(0)>!"}
+{"key":"3918","src":"4bdd771e57e0ce36","status":"draft","text":"Sialan, colossus itu diperkuat! Bertahanlah─biar kucari akal!"}
+{"key":"4001","src":"d9a7e95cad466767","status":"draft","text":"Amankan ruang komando"}
+{"key":"4002","src":"2a76a991934065dc","status":"draft","text":"Menuju Laboratorium Primum"}
+{"key":"4003","src":"fe65a4d2a73246fd","status":"draft","text":"Naiki zirah magitek"}
+{"key":"4004","src":"f1ab9005bfb0fcb3","status":"draft","text":"Kalahkan Nero tol Scaeva"}
+{"key":"4005","src":"3e4cee7365ce44c0","status":"draft","text":"Kalahkan Gaius van Baelsar"}
+{"key":"4006","src":"581301ca0229ac66","status":"draft","text":"Kalahkan Ultima Weapon"}
+{"key":"4007","src":"e1dc41e24e46c38e","status":"draft","text":"Kalahkan Lahabrea"}
+{"key":"4008","src":"1d7ef94c659763a4","status":"draft","text":"Butuh daya tembak yang serius untuk menembusnya. Coba cari jalan lain ke hanggar zirah."}
+{"key":"4009","src":"d2d54bd8734a22dc","status":"draft","text":"Mestinya ada pembaca kunci identifikasi di dekat situ. Kau harus mendaftar sebagai pilot dulu sebelum bisa mengaktifkan zirahnya."}
+{"key":"4010","src":"7162689c5b686520","status":"draft","text":"Wah, wah, lihat ini! Kutemukan unit yang pas untukmu, <split(<string(gstr1)>, ,1)>!"}
+{"key":"4011","src":"ba553c01ed6324d9","status":"draft","text":"Data identifikasinya kukirim ke terminal. Pakai itu untuk mengaktifkannya."}
+{"key":"4012","src":"52c2ebfab1ad13f3","status":"draft","text":"Aku sudah berbaik hati menyiapkan panggung yang <italic(1)>menyetrum<italic(0)> untukmu."}
+{"key":"4013","src":"1e119c6f313ca6d5","status":"draft","text":"Kenalkan, salah satu ciptaanku. Mungkin dia agak <italic(1)>merepotkan<italic(0)>."}
+{"key":"4014","src":"98396ce77bedbdf2","status":"draft","text":"Garlond akan kujatuhkan, tapi kau dulu yang harus kuhancurkan!"}
+{"key":"4015","src":"fc813575c76dc5e6","status":"draft","text":"\\<terengah> Aku tak sudi...hidup di bawah bayang-bayang orang lain!"}
+{"key":"4016","src":"b2545921ec96e3fd","status":"draft","text":"Mari berdansa, jagoan Eorzea."}
+{"key":"4017","src":"3499b8b0fbff9bcd","status":"draft","text":"Mengesankan! Sekarang giliran<italic(1)>ku<italic(0)>!"}
+{"key":"4019","src":"4f0eaa246fccb092","status":"draft","text":"Ultima Weapon telah melahap kekuatan para eikon! Tak ada yang sanggup melawannya!"}
+{"key":"4020","src":"111e9d0266affb77","status":"draft","text":"Dengarkanlah aku, pembawa kristal. Musuhmu adalah Kegelapan berselubung baja."}
+{"key":"4021","src":"f246dfdc6deb3edd","status":"draft","text":"Bila engkau hendak menang, berpalinglah kepada Cahaya."}
+{"key":"4022","src":"d897d5485069b07a","status":"draft","text":"Tunduklah pada badai!"}
+{"key":"4023","src":"24428f67f5f4d07d","status":"draft","text":"Sari Garuda...tercabut dari Ultima Weapon!?"}
+{"key":"4024","src":"f84e8188c6335c9a","status":"draft","text":"Berlututlah pada keperkasaan bumi!"}
+{"key":"4025","src":"a35dbf41602468d6","status":"draft","text":"Titan juga!? Mustahil!"}
+{"key":"4026","src":"f6e33d63c266f239","status":"draft","text":"Menyerahlah pada api!"}
+{"key":"4027","src":"80789c0bc7dc874f","status":"draft","text":"Tidaaak! Bagaimana...bagaimana kau melakukannya!?"}
+{"key":"4028","src":"f9cd595f1c031dad","status":"draft","text":"Kita tuntaskan ini untuk selamanya!"}
+{"key":"4029","src":"b1aaa443e2f3b706","status":"draft","text":"Aku tak perlu kekuatan eikon untuk mengalahkanmu!"}
+{"key":"4030","src":"348888e6d802f11a","status":"draft","text":"Ini sungguh...tak terduga. Kekuatanmu besar, itu kuakui."}
+{"key":"4031","src":"d134b43b661682da","status":"draft","text":"Namun, kekuatanmu bukan kekuatan seorang penguasa! Itulah beda kita─dan beda itulah yang menjamin kemenanganku!"}
+{"key":"4032","src":"7d7f86849c5b4c63","status":"draft","text":"U-Ultima!? Terkutuk kau, Ascian!"}
+{"key":"4033","src":"09c5d203317f6f73","status":"draft","text":"Berapa banyak lagi kehancuran sampai kau puas!?"}
+{"key":"4034","src":"ad93ff270bb4a3ad","status":"draft","text":"Kekuatanku tak cukup...untuk melindungimu lagi..."}
+{"key":"4035","src":"cf6cc9895c8d1ca4","status":"draft","text":"Jangan biarkan sihir keji itu terwujud...agar Kegelapan tak berjaya!"}
+{"key":"4036","src":"2a8a3766baa9fa62","status":"draft","text":"Waktumu sudah habis, Hydaelyn!"}
+{"key":"4037","src":"63061f7fd6453fe5","status":"draft","text":"Dari dasar terdalam tujuh neraka hingga puncak langit tertinggi, dunia akan berguncang! Lepaskan Ultima!"}
+{"key":"4038","src":"b4339c962bc5a6f1","status":"draft","text":"Ahahahaha! Kau kuat, Warrior of Light!"}
+{"key":"4039","src":"f1440161b90c1fdf","status":"draft","text":"Tapi ketahuilah, kalau aku binasa, binasa pula makhluk fana yang raganya kutempati."}
+{"key":"4040","src":"79393a2c1c0bf0f9","status":"draft","text":"Sekarang tentukan pilihanmu dan tanggunglah! Muahahahahaha!"}
+{"key":"4041","src":"6ab36a6448268eeb","status":"draft","text":"Jangan hiraukan kata-kata licik Dark Minion itu."}
+{"key":"4042","src":"5e0430ce6a3c228c","status":"draft","text":"Hanya Cahaya yang dapat mengusir Kegelapan."}
+{"key":"4043","src":"5e25d2bda1bfb8fd","status":"draft","text":"Terimalah kekuatan ini dariku, anakku, dan angkatlah Crystal-mu tinggi-tinggi!"}
+{"key":"4044","src":"0dbe2a93801c209b","status":"draft","text":"Ultima meledak dalam 20 detik."}
+{"key":"4045","src":"48f700bf5f841ca6","status":"draft","text":"Ultima meledak dalam 10 detik."}
+{"key":"4046","src":"db5547d1beae4896","status":"draft","text":"Ultima meledak dalam 5..."}
+{"key":"4100","src":"4d5ad4900e6f8473","status":"draft","text":"Buka akses ke situs penjelajahan"}
+{"key":"4101","src":"6eab4a647e235f87","status":"draft","text":"Terobos medan aether"}
+{"key":"4200","src":"6eab4a647e235f87","status":"draft","text":"Terobos medan aether"}
+{"key":"4201","src":"b818d748b52b08f6","status":"draft","text":"Nyalakan terminal Allagan"}
+{"key":"4300","src":"86b1933bd639cd7d","status":"draft","text":"Bunuh semua musuh"}
+{"key":"4400","src":"ac56a7d746da7ed6","status":"draft","text":"Amankan barbikan"}
+{"key":"4401","src":"84de81dd8a36d5d7","status":"draft","text":"Rebut kembali brattice kanan"}
+{"key":"4402","src":"92651984eda18deb","status":"draft","text":"Kalahkan Isgebind"}
+{"key":"4500","src":"ec008b99cb723648","status":"draft","text":"Tuntaskan Gier Hall"}
+{"key":"4501","src":"6c2a5a77e5b210d4","status":"draft","text":"Tuntaskan Bloody Transept"}
+{"key":"4502","src":"9872ee8a63a0facc","status":"draft","text":"Kalahkan Anantaboga"}
+{"key":"4600","src":"8311e0585fc3c91e","status":"draft","text":"Tuntaskan pompa aether"}
+{"key":"4601","src":"fed8f895ae9a3f6c","status":"draft","text":"Tuntaskan menara kedua"}
+{"key":"4602","src":"5249f6ac144ea4a4","status":"draft","text":"Tuntaskan ruang bahan bakar"}
+{"key":"4603","src":"a5270d19d558173b","status":"draft","text":"Tuntaskan kompresor aether"}
+{"key":"4604","src":"065d69e4d071b787","status":"draft","text":"Kalahkan siren"}
+{"key":"4605","src":"81d944139d2604f2","status":"draft","text":"Jiwa-jiwa yang hanyut...pelukanku...kemarilah...♪"}
+{"key":"4606","src":"bc47ebeff8366c07","status":"draft","text":"Lagu...laut...selamanya...bersamaku...♪"}
+{"key":"4607","src":"ff49b6f44365d03f","status":"draft","text":"Hancur...sebuah jerit...mimpi kejayaan...datang untuk mati...♪"}
+{"key":"4608","src":"b0d470091aed09c0","status":"draft","text":"Samudra...aib...mereka yang ditakdirkan...dalam api...♪"}
+{"key":"4609","src":"e7611c3923173ab5","status":"draft","text":"Laguku...bungkam...dalam gelap...sunyi..."}
+{"key":"4610","src":"0c3dac6c23c84b23","status":"draft","text":"Urggghhh! Kubelek perut siapa saja yang berani menyentuh pujaanku!"}
+{"key":"4611","src":"6f23bf36ec1725d1","status":"draft","text":"Anjing-anjing kudisan... Kalian nggak kenal cinta! Aggghhh..."}
+{"key":"4612","src":"d8b011893f3ed1c3","status":"draft","text":"D-Daratan!? Daratan! Diamanda, aku datang...urgh...pulang..."}
+{"key":"4700","src":"06d3deee24d0ff76","status":"draft","text":"Aktifkan para Allagan teleporter"}
+{"key":"4701","src":"f12a781d470fecf4","status":"draft","text":"Tuntaskan Pools of Oblivion"}
+{"key":"4702","src":"446dcf09f7088912","status":"draft","text":"Kalahkan bone dragon"}
+{"key":"4703","src":"109fd769814f8422","status":"draft","text":"Tuntaskan Walk of Lament"}
+{"key":"4704","src":"77bc40a2c719baf2","status":"draft","text":"Kalahkan Thanatos"}
+{"key":"4705","src":"35b0989cb52e6a77","status":"draft","text":"Tuntaskan Walk of Fire"}
+{"key":"4706","src":"bfd34a72bee209d8","status":"draft","text":"Kalahkan king behemoth"}
+{"key":"4707","src":"b029d962061d0149","status":"draft","text":"Kalahkan Phlegethon"}
+{"key":"4800","src":"0a2b552c96f4cf69","status":"draft","text":"Tuntaskan Screaming Dark"}
+{"key":"4801","src":"cf95205ad30bbb47","status":"draft","text":"Tuntaskan Crying Dark"}
+{"key":"4802","src":"ad60ce684174c6a1","status":"draft","text":"Kalahkan Ouranos"}
+{"key":"4803","src":"5e080f32103e4159","status":"draft","text":"BAKAR, BAKAR!<br>SEMUA BAKAR!"}
+{"key":"4804","src":"9b7e5314ccb72235","status":"draft","text":"BAKAR, BAKAR!<br>HM? MANA BAKAR?"}
+{"key":"4805","src":"eab73e87e870796a","status":"draft","text":"Biggy besar! Biggy kuat!<br>Tak ada yang bisa lawan Biggy!"}
+{"key":"4806","src":"a05f57eaf5225001","status":"draft","text":"Otot Biggy menonjol!<br>Aduh-duh-duh..."}
+{"key":"4807","src":"794f9328d961cbb6","status":"draft","text":"Biggy baru mulai bertarung!"}
+{"key":"4808","src":"7c2a27ddb7652d40","status":"draft","text":"Biggy kecil, tapi hati Biggy besar!"}
+{"key":"4809","src":"38ec9d66fd39f31d","status":"draft","text":"Aiiiiiih!<br>Biggy masih muda, belum mau mati!"}
+{"key":"4810","src":"54c9858f326ef7ad","status":"draft","text":"KAU BUNUH ANAKKU?<br>AKU BUNUH KAU!"}
+{"key":"4811","src":"4cb70c14cc2f1bbf","status":"draft","text":"ANAK-ANAKKU...<br>AKU...GAGAL...JAGA KALIAN..."}
+{"key":"4812","src":"17cb9188f276b9ce","status":"draft","text":"SI GELIAT-GELIUT LUCU!<br>GENCET SI KECIL!"}
+{"key":"4900","src":"8a0ab6b3c66633bb","status":"draft","text":"Dengarkan aku, Mogglesguard yang gagah berani! Para penjahat ini takkan mengancam kalian lagi!"}
+{"key":"4901","src":"2266e869f5fe88ab","status":"draft","text":"Pinjamkan kekuatan kalian, dan akan kubersihkan Thornmarch dari musuh kita!"}
+{"key":"4902","src":"59a5a7bdecc95e62","status":"draft","text":"Kalian akan membayar dosa kalian terhadap rakyatku!"}
+{"key":"4903","src":"d9adb4bba8ae73bd","status":"draft","text":"Bertahanlah, Mogglesguard! Bersama-sama kita usir mereka!"}
+{"key":"4904","src":"403d042d4e9c049c","status":"draft","text":"Mogglesguard, angkat senjata! Raja kalian membutuhkan kalian!"}
+{"key":"4905","src":"527d3fe378c9468f","status":"draft","text":"Terimalah tubuhku, Mogglesguard! Jadikan kekuatanku kekuatan kalian!"}
+{"key":"4906","src":"fa3884754df42213","status":"draft","text":"Enyahlah, makhluk tak berpom! Jangan siksa rakyatku lagi!"}
+{"key":"5000","src":"110389045f016330","status":"draft","text":"Tuntaskan White Hall"}
+{"key":"5001","src":"7ba4fdba258e4081","status":"draft","text":"Tuntaskan Red Hall"}
+{"key":"5002","src":"a43aaaf16df29389","status":"draft","text":"Kalahkan Halicarnassus"}
+{"key":"5003","src":"744268a6a5a5d899","status":"draft","text":"Puaskan laparku dan kenalilah kejayaan sejati!"}
+{"key":"5004","src":"296023236fb32695","status":"draft","text":"Akan kulahap jiwamu!"}
+{"key":"5005","src":"cd36fa17b885ac08","status":"draft","text":"Aku masih lapar...<br>Bawakan lagi...lagi!"}
+{"key":"5006","src":"a6491720e27e5d82","status":"draft","text":"Akhirnya jiwa kalian milikku!"}
+{"key":"5007","src":"a7e461073082b209","status":"draft","text":"Tiny Key"}
+{"key":"5100","src":"2e6f15041cc6431e","status":"draft","text":"Lewat sini ke babak pertama! Sebagai pemanasan, lawan kalian adalah hewan buas dan mammet!"}
+{"key":"5102","src":"15fd1880a5909351","status":"draft","text":"Babak kedua dimulai! Bersiaplah untuk pertarungan yang benar-benar <italic(1)>buas<italic(0)>!"}
+{"key":"5104","src":"b0b6ac47c8e186d1","status":"draft","text":"Hebat kalian bisa sampai sejauh ini, tapi ujian terberat masih menanti. Di babak ketiga, kalian harus beradu pedang dengan gladiator kawakan!"}
+{"key":"5106","src":"f2ad60ab6ed086dd","status":"draft","text":"Kalahkan mammet"}
+{"key":"5107","src":"96fdd1834ca757ac","status":"draft","text":"Kalahkan Pyracmon"}
+{"key":"5108","src":"c82bcb8bd35a612f","status":"draft","text":"Kalahkan caged beast"}
+{"key":"5109","src":"d3a21ba9135612b3","status":"draft","text":"Kalahkan catoblepas"}
+{"key":"5110","src":"415b52bd0548baa5","status":"draft","text":"Kalahkan gladiator"}
+{"key":"5111","src":"0191c5bac355125d","status":"draft","text":"Selesaikan ujian terakhir"}
+{"key":"5112","src":"015bd6d7d4cf94ea","status":"draft","text":"Dan tibalah kita di puncak acara! Kemenangan milik yang rupawan!"}
+{"key":"5113","src":"313d9a14cef2f6c5","status":"draft","text":"Kalian mungkin sanggup menandingi jagoan arena berdarah, tapi bagaimana melawan thaumaturge terhebat zaman ini?"}
+{"key":"5114","src":"95664ae75eeabb08","status":"draft","text":"Tak ada yang bisa lolos dari Absolute Bind!"}
+{"key":"5115","src":"60c756e02c9b2e4a","status":"draft","text":"A-Apa? Tapi...bagaimana bisa!?"}
+{"key":"5116","src":"5b60d6a9c9052486","status":"draft","text":"Larilah, manis-manisku, sebelum kalian merasakan ciuman membara sihirku!"}
+{"key":"5200","src":"7e76a049c345548e","status":"draft","text":"Kau melanggar wilayahku, wahai yang ternoda Cahaya!"}
+{"key":"5201","src":"b7d47ff796d02934","status":"draft","text":"Teguklah air pahit samudra sepuasmu!"}
+{"key":"5202","src":"36e2f87e3bd16d19","status":"draft","text":"Akulah kuasa pembasuh segalanya! Tak ada yang sanggup menahan gempuran ombakku!"}
+{"key":"5203","src":"95a05f00768f49b8","status":"draft","text":"Kalian menantangku dengan tipu daya? Dungu! Alat buatan makhluk fana takkan meredam laut yang murka!"}
+{"key":"5204","src":"71f3d44520691810","status":"draft","text":"Airku...menjadi tenang... Inikah...inikah berkah Cahaya?"}
+{"key":"5206","src":"0ee69112f9ea8fae","status":"draft","text":"Dagingmu akan memberi makan abdi-abdiku di laut dalam!"}
+{"key":"5207","src":"f35fa54d721f75e6","status":"draft","text":"Kalian menantangku dengan tipu daya?"}
+{"key":"5300","src":"74c7813c13a87386","status":"draft","text":"Tuntaskan Runstop Frontblock"}
+{"key":"5301","src":"a7e461073082b209","status":"draft","text":"Tiny Key"}
+{"key":"5302","src":"72fd0a16cfd02d62","status":"draft","text":"Bebaskan goblin yang ditawan"}
+{"key":"5303","src":"6977beef93d856ce","status":"draft","text":"Tuntaskan Brayflox's Drossdump"}
+{"key":"5304","src":"9e3284b508dc3199","status":"draft","text":"Buka Swiftmake Checkgates"}
+{"key":"5305","src":"7593cea085d1bf7a","status":"draft","text":"Tahu-tahuan buat-keju itu rahasia gobbie!"}
+{"key":"5306","src":"40744046e346466f","status":"draft","text":"Semua resep keju adalah kepunyaan Illuminati!"}
+{"key":"5307","src":"d6ca4afbf5cb49e3","status":"draft","text":"Shkoh! Sasaran sudah tangkap-mata! Semua tangan, paksa-ambil Brayflox!"}
+{"key":"5308","src":"d70431b05b0ca349","status":"draft","text":"Buah-otak Illuminati paling depan! Orang atas tak punya peluang selamat!"}
+{"key":"5400","src":"32372d74e2df50bb","status":"draft","text":"Tuntaskan Halcyon Court"}
+{"key":"5401","src":"545e3364d062922a","status":"draft","text":"Tuntaskan Tower of White"}
+{"key":"5402","src":"0078838172a5d5d8","status":"draft","text":"Kalahkan Diabolos"}
+{"key":"5403","src":"c711f44eb1d683d8","status":"draft","text":"Siapa berani menginjak wilayahku? White mage Amdapor yang hina itukah?"}
+{"key":"5404","src":"847ffedda1c5b7c6","status":"draft","text":"Menghadapiku berarti menghadapi mimpi burukmu yang paling kelam!"}
+{"key":"5405","src":"2b10b22f8607aa91","status":"draft","text":"Bahkan dalam tidur abadi pun kau takkan bebas dari teror tenunanku!"}
+{"key":"5406","src":"32bf7fb993439770","status":"draft","text":"Tidurku yang panjang...telah melemahkanku..."}
+{"key":"5502","src":"0559d7e9b85be3fe","status":"draft","text":"Baiklah! Kuakui!"}
+{"key":"5503","src":"21f395b09df5808f","status":"draft","text":"Melawan kalian berdelapan..."}
+{"key":"5504","src":"ab72edcdcab57ed2","status":"draft","text":"Memang terlalu berat bagiku..."}
+{"key":"5505","src":"fe07ac5116e2c9e9","status":"draft","text":"BOHONG! Ha, kalian tertipu!"}
+{"key":"5506","src":"8f7bf49a43c5b46e","status":"draft","text":"Terimalah ini!"}
+{"key":"5507","src":"adb2d57e640c59e1","status":"draft","text":"Hehhh!? Astaga, aku ditipu! Ini jauh dari tombak terkuat! Aku merasa sangat dikhianati!"}
+{"key":"5508","src":"aff377b83f95f637","status":"draft","text":"Ya ampun! Aku, eh, baru ingat ada urusan!"}
+{"key":"5509","src":"724d7960ee63994d","status":"draft","text":"Ayo, Enkidu! Ada kodok─kesukaanmu!"}
+{"key":"5510","src":"fb790e614c44de9c","status":"draft","text":"Harus kuakui, aku menikmati baku hantam kita. Rasanya kita mulai saling memahami─"}
+{"key":"5511","src":"b7446abfc319f084","status":"draft","text":"Memahami bahwa kalian akan kuhajar sampai bonyok! Ha ha!"}
+{"key":"5512","src":"ceb75e4bf2e853ae","status":"draft","text":"Urgh! Aku takkan tumbang semudah itu!"}
+{"key":"5600","src":"d42664d86a3bb3d0","status":"draft","text":"Hancurkan dark matter cluster"}
+{"key":"5700","src":"b372f058ccaf65c0","status":"draft","text":"Hancurkan maintenance module"}
+{"key":"5800","src":"ac661714ba4dcc4d","status":"draft","text":"Buka dinding sekat depan"}
+{"key":"5900","src":"b5a98085458f5911","status":"draft","text":"Megaflare dalam 10 detik"}
+{"key":"5901","src":"cf9f0bdc6346372e","status":"draft","text":"Megaflare dalam 5 detik"}
+{"key":"5902","src":"f9e92404c40a9e20","status":"draft","text":"4 detik"}
+{"key":"5903","src":"9fe5af61c33f181a","status":"draft","text":"3 detik"}
+{"key":"5904","src":"f5a3319576b25975","status":"draft","text":"2 detik"}
+{"key":"5905","src":"db3b946b8d705e42","status":"draft","text":"1 detik"}
+{"key":"6000","src":"d7be794361492198","status":"draft","text":"Kalahkan sifaka"}
+{"key":"6001","src":"3fb023d32a3e7e07","status":"draft","text":"Bunuh sasquatch"}
+{"key":"6002","src":"8006d0d3c546e171","status":"draft","text":"Temukan lempeng batu"}
+{"key":"6003","src":"dff6980560b406ca","status":"draft","text":"Bunuh Sjoorm"}
+{"key":"6004","src":"b1be7f71bad1ae46","status":"draft","text":"Lewati geyser"}
+{"key":"6005","src":"7ffd3aa767502672","status":"draft","text":"Putuskan lengan dan tentakelnya"}
+{"key":"6100","src":"16d9bd0cb886dd4a","status":"draft","text":"Bunuh Gorynich"}
+{"key":"6101","src":"6341af83f8c1abf6","status":"draft","text":"Bunuh Cuca Fera"}
+{"key":"6102","src":"1428683d2c482d03","status":"draft","text":"Dapatkan kunci gudang utama"}
+{"key":"6103","src":"2ae497c858ba76e0","status":"draft","text":"Bunuh giruveganaus"}
+{"key":"6104","src":"ce626c803fc34fff","status":"draft","text":"Kalian pegang meriam,<br>biar kami lukai monsternya!"}
+{"key":"6105","src":"c7b02998f5689e2a","status":"draft","text":"Pertahanannya tebal!<br>Tembak dengan cermat!"}
+{"key":"6106","src":"ec562f84b11afa02","status":"draft","text":"...S-Semuanya gugur?<br>Kami gagal..."}
+{"key":"6200","src":"65f85b2991e28f5c","status":"draft","text":"Engkau berani, Bringer of Light.<br>Namun, keberanian saja takkan meyakinkanku akan kelayakanmu!"}
+{"key":"6201","src":"45325674bcc3eb63","status":"draft","text":"Buktikan bahwa kata-katamu bukan omong kosong belaka!"}
+{"key":"6202","src":"098414429085a168","status":"draft","text":"Pertempuran ini akan menentukan nasibmu.<br>Sanggupkah engkau menahan murkaku yang telah bangkit!?"}
+{"key":"6203","src":"b5ad67d907e8831a","status":"draft","text":"Penghakimanmu sudah dekat...<br>Kemarilah, para juru adilku!"}
+{"key":"6204","src":"519672c7ae2f220f","status":"draft","text":"Benarkah engkau manusia?<br>Kekuatanmu melampaui dugaanku..."}
+{"key":"6205","src":"affd9a56754670f3","status":"draft","text":"Kujatuhkan hukumanmu!<br>Oleh cahaya purbakala, terhakimilah engkau!"}
+{"key":"6300","src":"afa4a371f9c39400","status":"draft","text":"Tuntaskan Ladder of Ascension"}
+{"key":"6301","src":"a8e687b0c0468bf3","status":"draft","text":"Kalahkan Scylla"}
+{"key":"6302","src":"bd9398b33f09ff3f","status":"draft","text":"Tuntaskan the Braid"}
+{"key":"6303","src":"e2f203c10d83a8ef","status":"draft","text":"Kalahkan Glasya Labolas"}
+{"key":"6304","src":"da869ccb3538d55a","status":"draft","text":"Tuntaskan Golden Sacristy"}
+{"key":"6305","src":"9eedfeb54b72b100","status":"draft","text":"Kalahkan Amon"}
+{"key":"6306","src":"28a798fcaea72aba","status":"draft","text":"Kalahkan Xande"}
+{"key":"6307","src":"c811fe24a612fdad","status":"draft","text":"Daya Glasya Labolas"}
+{"key":"6308","src":"8076c6d244bcf805","status":"draft","text":"Anjing-anjingku lapar daging manusia!"}
+{"key":"6309","src":"e8d89d0ee3ebf8e0","status":"draft","text":"Kalian anggap aku makhluk ganjil, ya!? Percuma menyangkal─pikiran busuk kalian bisa ku<italic(1)>cium<italic(0)>!"}
+{"key":"6310","src":"92443e49866635f2","status":"draft","text":"Kalian akan membayar mahal karena mengejek rupaku!"}
+{"key":"6311","src":"f3d6179045aa9a5b","status":"draft","text":"Hanguskan kulit mereka yang lancang, anjing-anjingku!"}
+{"key":"6312","src":"84ea46139b469707","status":"draft","text":"Anjing-anjingku...sudah diam... Akhirnya...aku bisa beristirahat..."}
+{"key":"6313","src":"44b6a00f3326e43a","status":"draft","text":"Kalian yang berani menghunus senjata kepada sang kaisar. Selama aku bernapas, kalian takkan lewat!"}
+{"key":"6314","src":"745dbf25e065fd18","status":"draft","text":"Mengaktifkan protokol pendukung...<br>Mengisi cadangan energi!"}
+{"key":"6315","src":"fb280346276b1475","status":"draft","text":"Orang biadab bodoh! Kalian akan menyesali hari kalian menginjak menara ini!"}
+{"key":"6316","src":"7557959c3dbd3b61","status":"draft","text":"Cadangan energi terisi...<br>Atas nama Kaisar Xande, kalian akan kumusnahkan!"}
+{"key":"6317","src":"511564dbbf35ab1f","status":"draft","text":"Mengaktifkan protokol pertahanan...<br>Baja ataupun sihir, senjata kalian takkan berguna!"}
+{"key":"6318","src":"4dbdbaa77f02382e","status":"draft","text":"Pertahananku...bisa ditembus..."}
+{"key":"6319","src":"bbc69b5e90ecc24a","status":"draft","text":"Wah, wah, tamu yang tak tahu sopan santun. Rupanya perlu sedikit hiburan."}
+{"key":"6320","src":"b48e3ebbb63728e2","status":"draft","text":"Cukup sudah pembukaannya. Buka tirai untuk pertunjukan utama!"}
+{"key":"6321","src":"3e9b77bacd001c17","status":"draft","text":"Tak masuk akal...<br>Awas, Yang Mulia... Bahaya mendekat..."}
+{"key":"6322","src":"e5c557a8f88f10ef","status":"draft","text":"Tidak dipakai"}
+{"key":"6323","src":"3450978426cb169f","status":"draft","text":"Akulah penguasa kegelapan! Bintang-bintang pun harus tunduk pada kehendakku!"}
+{"key":"6324","src":"b25d9a72809b94e0","status":"draft","text":"Akan kuremukkan semua yang berani menentangku!"}
+{"key":"6325","src":"4eb01085f975357c","status":"draft","text":"Kekalahanku...tak berarti apa-apa... Kegelapan...akan melahap segalanya..."}
+{"key":"6400","src":"0a68373bb7333fbc","status":"draft","text":"Tuntaskan ruang pemakaman"}
+{"key":"6401","src":"f893773102daad53","status":"draft","text":"Tuntaskan Tomb of King Galvanth the Dominator"}
+{"key":"6402","src":"e7eeae57810c829a","status":"draft","text":"Tuntaskan Eternal Calm"}
+{"key":"6403","src":"25021dea2f0cdb09","status":"draft","text":"Urgh... Aku sudah <italic(1)>bilang<italic(0)> dia itu aneh...tapi mereka nggak mau dengar..."}
+{"key":"6404","src":"c940cc70768dc449","status":"draft","text":"T-Tubuhku nggak bisa digerakkan! Tolong aku!"}
+{"key":"6405","src":"d9afa7ef851800a0","status":"draft","text":"\\<engah> \\<engah> Kukira tamat riwayatku... Aku berutang budi padamu..."}
+{"key":"6406","src":"c260403bc2ed9e36","status":"draft","text":"A-Aku nggak tahan lagi di sini. Kutunggu kalian di luar!"}
+{"key":"6407","src":"3673444239548c3b","status":"draft","text":"Terima kasih banyak sudah datang ke pernikahan kami! Tubuhmu sangat berarti bagi Avere!"}
+{"key":"6408","src":"7971b9038b21297f","status":"draft","text":"Hm? Mana saksi-saksi kami? Upacaranya tak bisa dimulai tanpa mereka!"}
+{"key":"6409","src":"7b9b8c7d23bcada3","status":"draft","text":"Penantianmu usai, cintaku! Semua yang selama ini kauimpikan ada di sini!"}
+{"key":"6410","src":"0f54093a38425b99","status":"draft","text":"Untuk memiliki dan dimiliki, dalam suka dan duka, dalam kaya dan miskin..."}
+{"key":"6411","src":"6e1ba7a0cd39e81e","status":"draft","text":"Dalam sakit dan sehat, untuk mencintai dan menyayangi...sampai maut memisahkan kita!"}
+{"key":"6412","src":"8e3a8fc67a7d17fe","status":"draft","text":"Oh, Avere! Bisa kurasakan kekuatan cintamu di dalam diriku!"}
+{"key":"6413","src":"14d44c1d3f655360","status":"draft","text":"Tidaaak... Kumohon jangan pergi... Jangan tinggalkan aku sendirian..."}
+{"key":"6500","src":"95773bb1a217e834","status":"draft","text":"Temukan sun sphere"}
+{"key":"6501","src":"66ebfcfca939a8e7","status":"draft","text":"Kalahkan damaged adjudicator"}
+{"key":"6502","src":"8a12635e8c94bc08","status":"draft","text":"Temukan moon sphere"}
+{"key":"6503","src":"709ab691ca89ca2f","status":"draft","text":"Bunuh sabotender emperatriz"}
+{"key":"6504","src":"7626dcbc5a5364b9","status":"draft","text":"Temukan star sphere"}
+{"key":"6505","src":"37ae65ded5a77aab","status":"draft","text":"Pecahkan perangkap sihir"}
+{"key":"6506","src":"782b8bf3b89f7c8e","status":"draft","text":"Bunuh vicegerent to the Warden"}
+{"key":"6507","src":"2db4151834b7f4cc","status":"draft","text":"Grrrduk...grrrduk..."}
+{"key":"6600","src":"714906341fe36422","status":"draft","text":"Kalahkan Karlabos"}
+{"key":"6601","src":"b6cfcb45123fe9d9","status":"draft","text":"Tuntaskan the Pull"}
+{"key":"6602","src":"cd0c3a2bcb10b5e3","status":"draft","text":"Kalahkan Captain Madison"}
+{"key":"6603","src":"b71bbdb7e540b577","status":"draft","text":"Kalahkan First Mate Haerstymm"}
+{"key":"6604","src":"40e09375e60c6fb4","status":"draft","text":"Kalahkan kraken"}
+{"key":"6605","src":"e234a6bccd99ec00","status":"draft","text":"Kita kedatangan tamu, Kawan-kawan! Demi Lord Leviathan...bunuh mereka sampai mampus!"}
+{"key":"6606","src":"b4f507b63547fd4c","status":"draft","text":"Buka mata kalian, bajingan-bajingan nggak berguna!"}
+{"key":"6607","src":"b5f8ebe4673b2fa0","status":"draft","text":"Kubilang bunuh mereka! Bagian mana yang nggak kalian ngerti!?"}
+{"key":"6608","src":"6b0c5742b92a90aa","status":"draft","text":"Kita ini bajak laut atau ubur-ubur keparat nggak bertulang!? Lawan yang keras!"}
+{"key":"6609","src":"3dc07fe184bc305e","status":"draft","text":"Ugh... Maaf, Kapten..."}
+{"key":"6610","src":"49bc8ea0f4f1a001","status":"draft","text":"<italic(1)>Kau<italic(0)>! Kau petualang keparat yang waktu itu! Gara-gara kau kami jadi makhluk begini!"}
+{"key":"6611","src":"b1db9fb21f61c206","status":"draft","text":"Kalian mau Lord Leviathan menghukum kita lagi!? Bawa pantat kudisan kalian ke sini, semuanya!"}
+{"key":"6612","src":"f9f68c815d6c5ecf","status":"draft","text":"K-Kita nggak boleh gagal! Jangan lagi!"}
+{"key":"6613","src":"496885b5ce4098b2","status":"draft","text":"Argh, sakit, keparat!"}
+{"key":"6614","src":"6e6ef661cb09b29e","status":"draft","text":"Ack, persetan...<br>Kalian, bereskan sisanya!"}
+{"key":"6615","src":"e086239e0c62eb4e","status":"draft","text":"Kutunggu kalian dengan kejutan...itu pun kalau kalian masih hidup!"}
+{"key":"6616","src":"87b7878381e06c5e","status":"draft","text":"Mati kalian, bajingan keparat! Yaaargh!"}
+{"key":"6617","src":"455a33e00ea94124","status":"draft","text":"K-Kok bisa meleset!? <italic(1)>Brengsek<italic(0)>, sumpah!"}
+{"key":"6700","src":"3afdf895f24b9001","status":"draft","text":"Selamatkan tonberry yang melarikan diri"}
+{"key":"6701","src":"3354f9fb1e8f51cf","status":"draft","text":"Kalahkan Frumious Koheel Ja"}
+{"key":"6702","src":"9856e1c0b3ef185c","status":"draft","text":"Terobos garis pertahanan"}
+{"key":"6703","src":"64b9ed7bff80da09","status":"draft","text":"Kalahkan Slithy Zolool Ja"}
+{"key":"6704","src":"72c78d062c60a179","status":"draft","text":"Bebaskan tonberry yang dikurung"}
+{"key":"6705","src":"b62704a626d6593e","status":"draft","text":"Tuntaskan the Bellows"}
+{"key":"6706","src":"5a2b37f5711a5c95","status":"draft","text":"Kalahkan Manxome Molaa Ja Ja"}
+{"key":"6708","src":"5959c28a9572cfc3","status":"draft","text":"Petualang? Di sini?<br>Kenapa pengintai tak tangkap kau!?"}
+{"key":"6709","src":"a6e51f268917aa4e","status":"draft","text":"Kau berani tantang Silverscales─berani atau bodoh!"}
+{"key":"6710","src":"815462afa92bb99a","status":"draft","text":"Terbakarlah!"}
+{"key":"6711","src":"e6e61d946159f988","status":"draft","text":"Kehormatan bagi kau yang bunuh Koheel Ja!"}
+{"key":"6712","src":"f8b6cf2748127102","status":"draft","text":"Besar kehormatan mati oleh sihir kuno Mamool Ja!"}
+{"key":"6713","src":"ad25e4d6686bbd55","status":"draft","text":"K-Kehormatan bagi kau yang bunuh...aku..."}
+{"key":"6714","src":"ed872fbf3c226a82","status":"draft","text":"Kita hancurkan mereka, Saudara?<br><italic(1)>Jadi bubur, yaaa, jadi bubur<italic(0)>!"}
+{"key":"6715","src":"288a2d6fdd26e7c9","status":"draft","text":"Aku tak segan-segan, Saudara!<br><italic(1)>Yaaa, bunuh mereka─bunuh sekarang<italic(0)>!"}
+{"key":"6716","src":"67817d750991133c","status":"draft","text":"Saudara, a-a-aku mati?<br><italic(1)>Aku juga, Saudar...<italic(0)>"}
+{"key":"6717","src":"8c253b2108539e23","status":"draft","text":"Lari, lari, lari!<br>Tak ada yang bisa padamkan tombak menyala!"}
+{"key":"6718","src":"895d25fdf4087d50","status":"draft","text":"Saudara, mereka celaka tanpa penyem─<br><italic(1)>Sssh! Simpan rahasia licik itu sendiri<italic(0)>!"}
+{"key":"6719","src":"ac62c65524cc39b1","status":"draft","text":"Yang sakit bikin penyakit, Saudara!<br><italic(1)>Ehehehe, betapa sakitnya mereka nanti<italic(0)>!"}
+{"key":"6801","src":"08b39fa06d3ec608","status":"draft","text":"Tuntaskan Silence"}
+{"key":"6802","src":"acd9206f307b0a6e","status":"draft","text":"Tuntaskan Conviction"}
+{"key":"6804","src":"ca9ff3e0779c6f4b","status":"draft","text":"Kalahkan Fenrir"}
+{"key":"6900","src":"2efacf99765761f6","status":"draft","text":"Terobos Neurokinetic Linkup"}
+{"key":"7000","src":"d9a0fa53959d432c","status":"draft","text":"Nonaktifkan medan Allagan"}
+{"key":"7100","src":"357757e0c68e2fde","status":"draft","text":"Mereka yang mengangkat pedang akan binasa oleh pedang!"}
+{"key":"7101","src":"777579cc3cb79cd0","status":"draft","text":"Bangkitlah dan bergabung dalam nyanyian, saudara-saudaraku!"}
+{"key":"7102","src":"833db91511b4d783","status":"draft","text":"Dekaplah ketenangan... Tinggalkan kebencian yang melahapmu..."}
+{"key":"7103","src":"7385097cf1431530","status":"draft","text":"Dan taburkan ia bagai debu ditiup angin..."}
+{"key":"7104","src":"2315932df69a029c","status":"draft","text":"Ampunilah mereka, kekasihku..."}
+{"key":"7200","src":"06f76892d1553f17","status":"draft","text":"Teraflare dalam 10 detik"}
+{"key":"7201","src":"8b29b6e93bc888d6","status":"draft","text":"Teraflare dalam 5 detik"}
+{"key":"7202","src":"7adb2dd8ec4b7baf","status":"draft","text":"Teraflare dalam 4 detik"}
+{"key":"7203","src":"9fe5af61c33f181a","status":"draft","text":"3 detik"}
+{"key":"7204","src":"f5a3319576b25975","status":"draft","text":"2 detik"}
+{"key":"7205","src":"db3b946b8d705e42","status":"draft","text":"1 detik"}
+{"key":"7300","src":"6161b3e7f4436b3b","status":"draft","text":"Kalahkan Anchag"}
+{"key":"7301","src":"fc8efe7012037105","status":"draft","text":"Kalahkan boogyman"}
+{"key":"7302","src":"32e8eb315d96e171","status":"draft","text":"Kalahkan Ferdiad"}
+{"key":"7303","src":"033e83d578142d02","status":"draft","text":"Tamu? Tapi <italic(1)>kalian<italic(0)> 'kan tidak diundang! Ah, biarlah─kalian tetap akan kusuguhi pertunjukan yang memukau!"}
+{"key":"7304","src":"9f5d64a128e05540","status":"draft","text":"K-Kukira kalian yang bisa kubodohi─tapi ternyata akulah badut yang paling bodoh..."}
+{"key":"7305","src":"4c9132474bad71e8","status":"draft","text":"Crash Down dalam 150 detik..."}
+{"key":"7306","src":"267b34da071e3b5a","status":"draft","text":"Crash Down dalam 90 detik..."}
+{"key":"7307","src":"e16b4f3ee5ff76dd","status":"draft","text":"Crash Down dalam 30 detik..."}
+{"key":"7308","src":"fc69b1fa35a7b77d","status":"draft","text":"Crash Down dalam 10 detik..."}
+{"key":"7309","src":"e103deb5479f5eb8","status":"draft","text":"Crash Down dalam 5 detik..."}
+{"key":"7400","src":"b39c9c0093b5fc91","status":"draft","text":"Tuntaskan the Eye"}
+{"key":"7401","src":"d504c1645d68a310","status":"draft","text":"Kalahkan Angra Mainyu"}
+{"key":"7402","src":"bc6e0efb059dac7c","status":"draft","text":"Tuntaskan the Nape"}
+{"key":"7403","src":"04d272868f0b7695","status":"draft","text":"Kalahkan five-headed dragon"}
+{"key":"7404","src":"10bff2003658c336","status":"draft","text":"Tuntaskan the Jaws"}
+{"key":"7405","src":"f57fb3e0cc473725","status":"draft","text":"Kalahkan Cerberus"}
+{"key":"7406","src":"8f2b3394c8c60872","status":"draft","text":"Kalahkan Cloud of Darkness"}
+{"key":"7408","src":"826dcbfe5378cbc6","status":"draft","text":"Kemampuan Regenerasi"}
+{"key":"7409","src":"ac0b4e60a0596c27","status":"draft","text":"Mata raksasaku mengintai...mangsa untuk diburu!"}
+{"key":"7410","src":"d101cf55444a66b3","status":"draft","text":"Berputar-putar sang jarum jam.<br>Siapa dibantai? Nasibnya kelam!"}
+{"key":"7411","src":"011eaa6a18f2fbb9","status":"draft","text":"T-Tidak, takdirku menggelap di depan mataku..."}
+{"key":"7413","src":"861a0800e6bbbee7","status":"draft","text":"Dalam kegelapan, semua adalah satu. Harapan atau putus asa, segalanya milikku untuk dilahap."}
+{"key":"7414","src":"3085dbd1dd971c65","status":"draft","text":"Cahaya dunia kalian akan pudar ditelan kegelapan!"}
+{"key":"7415","src":"31a75705a999c4cb","status":"draft","text":"Void akan melahap segala yang ada!"}
+{"key":"7416","src":"bb1a5ae015133107","status":"draft","text":"Lenyaplah kalian dalam kegelapan!"}
+{"key":"7417","src":"1cc9fdb8468b3d75","status":"draft","text":"Kalian tak bisa mengalahkan yang tak ada!<br>Dari kegelapan aku lahir...dan ke kegelapan aku kembali!"}
+{"key":"7500","src":"7dc794af6bc96b03","status":"draft","text":"Tuntaskan lambung <italic(1)>Agrius<italic(0)>"}
+{"key":"7501","src":"6e38a157aede66f0","status":"draft","text":"Nonaktifkan penghalang Garlean"}
+{"key":"7502","src":"966c98262826aaf7","status":"draft","text":"Bersihkan tumpahan ceruleum"}
+{"key":"7503","src":"6243f237ff396c1e","status":"draft","text":"Kalahkan ???"}
+{"key":"7504","src":"22834605411ed1c7","status":"draft","text":"Datanglah. Engkau akan ditimbang di atas neraca."}
+{"key":"7505","src":"f0b71cdc74e8d439","status":"draft","text":"Terimalah napasku, dan kalian akan hidup sekali lagi."}
+{"key":"7506","src":"cad502310640b0c4","status":"draft","text":"Kutiupkan rohku ke dalam dirimu. Bangkitlah, anakku, dan bergabunglah dalam nyanyian."}
+{"key":"7507","src":"9f2382ee5fe85faf","status":"draft","text":"Datanglah, anak-anak dari anak-anakku, bagai awan yang menaungi negeri."}
+{"key":"7508","src":"76847583081cf6a9","status":"draft","text":"Dengarkan aku, makhluk fana, dan engkau akan tahu akulah tuanmu."}
+{"key":"7509","src":"c32a3dc0c543df89","status":"draft","text":"Heh heh heh. Jadi, engkau pun dikaruniai..."}
+{"key":"7510","src":"22834605411ed1c7","status":"draft","text":"Datanglah. Engkau akan ditimbang di atas neraca."}
+{"key":"7511","src":"cad502310640b0c4","status":"draft","text":"Kutiupkan rohku ke dalam dirimu. Bangkitlah, anakku, dan bergabunglah dalam nyanyian."}
+{"key":"7512","src":"b64056cafabd70d6","status":"draft","text":"Kuperintahkan engkau bangkit, anakku, dan bergabunglah dalam nyanyian sekali lagi."}
+{"key":"7513","src":"4726831caf04bcf4","status":"draft","text":"Betapa berani perlawananmu."}
+{"key":"7514","src":"8411e89301cd730a","status":"draft","text":"Namun, betapa penuh takut hatimu."}
+{"key":"7515","src":"c32a3dc0c543df89","status":"draft","text":"Heh heh heh. Jadi, engkau pun dikaruniai..."}
+{"key":"7516","src":"76847583081cf6a9","status":"draft","text":"Dengarkan aku, makhluk fana, dan engkau akan tahu akulah tuanmu."}
+{"key":"7800","src":"7fff945c158b102c","status":"draft","text":"Aku takkan mempermainkanmu seperti Lahabrea!<br>Saksikan kedahsyatan abdi sejati Zodiark!"}
+{"key":"7801","src":"11f3e87324a1c8b6","status":"draft","text":"Wahai kekuatan kehancuran yang menggeliat!<br>Dari dasar terdalam jurang kelam, kupanggil kau!"}
+{"key":"7802","src":"8f527de7537c7056","status":"draft","text":"Lapar void yang tak terpuaskan!<br>Lahap semua cahaya dan kembalikan dunia ini pada kegelapan sempurna!"}
+{"key":"7803","src":"f09e5630f829f0d2","status":"draft","text":"Atas nama Zodiark, kuperintahkan kau!<br>Sungai waktu, jeratlah musuhku dalam arus lambanmu!"}
+{"key":"7804","src":"3c2154e2b0ad2c7a","status":"draft","text":"Kau akan layu dalam dekapan keabadian yang tak kenal ampun!"}
+{"key":"7805","src":"b00373fede7aba50","status":"draft","text":"Tapi...kau sudah kehilangan berkah-Nya!<br>Bagaimana kau masih bisa melawanku!?"}
+{"key":"7806","src":"209c9c32b8b53a51","status":"draft","text":"Mustahil!<br>Dia berkuasa atas...waktu itu sendiri!?"}
+{"key":"7900","src":"b8f34a5ca86f2b88","status":"draft","text":"Ke sisiku, Enkidu! Pertempuran dimulai!"}
+{"key":"7901","src":"70966d74ebcd67b6","status":"draft","text":"Aduuuh! Sakit! Sakit!<br>Enkidu! Tuanmu butuh pertolongan!"}
+{"key":"7902","src":"6a3deaf6b12b81b0","status":"draft","text":"Teruslah bertarung, Enkidu, sahabat setiaku─hm!?"}
+{"key":"7903","src":"7918347424262cf8","status":"draft","text":"Kali ini takkan kuberi ampun.<br>Terimalah ini!"}
+{"key":"7904","src":"18543d683e4fb779","status":"draft","text":"Kau lumayan juga, kuakui...<br>Tapi Gilgamesh baru saja mulai bertarung!"}
+{"key":"7905","src":"52c272cbfa906bda","status":"draft","text":"Sangat mengesankan!<br>Baiklah─aku pun akan bertarung sekuat tenaga!"}
+{"key":"7906","src":"572e9d0c8796bc82","status":"draft","text":"Tidak! Gilgamesh yang perkasa takkan terkalahkan!"}
+{"key":"7907","src":"9cdd7ad499f39c46","status":"draft","text":"Enkidu! Serapuh itukah tali persahabatan kita!?"}
+{"key":"8000","src":"ef3134fc5eb4c9bc","status":"draft","text":"Hari ini kita menang, atau Ishgard runtuh! Terimalah sang Fury di hati kalian, dan pertahankan jembatan ini dengan darah kalian!"}
+{"key":"8001","src":"40d1eb6f720118ba","status":"draft","text":"Panah dan ketapel tak banyak gunanya melawan musuh ini.<br>Siapkan meriam!"}
+{"key":"8002","src":"277d88351a3b7d41","status":"draft","text":"Mereka mau mengerubungi para healer!<br>Pusatkan serangan pada dragonfly!"}
+{"key":"8003","src":"bc50aa08f5a79568","status":"draft","text":"Sial! Mereka menembus lapisan kedua, tapi masih ada dua pelindung lagi di belakangnya! Terus bertarung!"}
+{"key":"8004","src":"ac141d0cf7082860","status":"draft","text":"Naik ke menara, dan awaki dragonkiller!<br>Tenang! Tunggu saat yang tepat!"}
+{"key":"8005","src":"40ae12e2ae5dc131","status":"draft","text":"Kena!<br>Demi sang Fury, monster itu merasakannya!"}
+{"key":"8006","src":"35c696b0bbb83a5f","status":"draft","text":"Bah, tembakan sia-sia.<br>Dragonkiller yang lain tidak boleh meleset!"}
+{"key":"8007","src":"64c734e7cf90dd56","status":"draft","text":"Biast!<br>Jangan biarkan mereka menyerbu meriam!"}
+{"key":"8008","src":"115f510972b72c80","status":"draft","text":"Satu pelindung lagi runtuh! Buat mereka berdarah! Berdarah di setiap langkah! Pertahanan kita menipis..."}
+{"key":"8009","src":"927692682545fc50","status":"draft","text":"Mereka mau melibas kita...<br>Siapkan jerat! Perlambat laju mereka!"}
+{"key":"8011","src":"99163c3e12c468d9","status":"draft","text":"Terkutuklah iblis-iblis Dravanian ini!<br>Jangan hilang iman! Pertempuran ini belum kalah!"}
+{"key":"8012","src":"43779ce62c19d86b","status":"draft","text":"Dia menghindari tembakannya, sialan!<br>Makhluk sebesar itu..."}
+{"key":"8013","src":"b3204b81cd8f09b8","status":"draft","text":"Bala bantuan Horde tiba!<br>Habisi para aevis itu!"}
+{"key":"8014","src":"e38786606c314235","status":"draft","text":"Semua pelindung hancur! Mundur!<br>Kita bertahan terakhir kali di depan Arc of the Worthy!"}
+{"key":"8015","src":"4f87a47046d3b761","status":"draft","text":"Kalau dia menyembur, tamatlah kita!<br>Pakai kedua jerat! Cekik lehernya!"}
+{"key":"8016","src":"512b0bf774302cf1","status":"draft","text":"Sekarang! Ke dragonkiller!<br>Tembus makhluk busuk itu selagi meronta!"}
+{"key":"8017","src":"41bbfde275733ab5","status":"draft","text":"Demi segala yang suci..."}
+{"key":"8018","src":"a8226803340d76f4","status":"draft","text":"Tembakan jitu!<br>Sekarang kita habisi iblis bersisik ini untuk selamanya!"}
+{"key":"8019","src":"04169365b993bcf1","status":"draft","text":"Dravanian lain mendarat!<br>Bunuh drake itu sebelum mencapai tong mesiu!"}
+{"key":"8020","src":"2c736a089c7b35ec","status":"draft","text":"Menjauh dari tong!<br>Nanti kalian kena ledakannya!"}
+{"key":"8021","src":"7b8890b891766c62","status":"draft","text":"Sekarang! Sulut tong mesiunya!"}
+{"key":"8022","src":"cd891f2841b9cccf","status":"draft","text":"Hah! Dia kesakitan!<br>Kembali bertempur!"}
+{"key":"8023","src":"e57f1b87acefbe48","status":"draft","text":"Bah! Waktunya meleset..."}
+{"key":"8024","src":"629cf233f51fa1a4","status":"draft","text":"Arc of the Worthy tepat di belakang kita!<br>Semoga Halone memberi kita kekuatan untuk gugur terhormat dalam bayangannya!"}
+{"key":"8025","src":"2c9351945d17a57d","status":"draft","text":"Daniffen's Collar tinggal debu di atas Sea of Clouds. Masih adakah harapan bagi Ishgard...?"}
+{"key":"8026","src":"f13aa36ab446feff","status":"draft","text":"Serukan kemenangan kalian ke langit, Kawan-kawan!<br>Hari ini milik Ishgard─dan para pembelanya yang diberkati!"}
+{"key":"8028","src":"57fc07b87fa02bd8","status":"draft","text":"Kalahkan Vishap"}
+{"key":"8029","src":"cca59d99786e85e7","status":"draft","text":"Menuju Arc of the Worthy"}
+{"key":"8900","src":"7a8405bebc23bae4","status":"draft","text":"<string(lstr1)><br><switch(lnum2,Rank B,Rank A,Rank S)><br><switch(lnum3,Belum Dikuasai,Dikuasai <icon(51)>,Dikuasai <icon(52)>,Dikuasai <icon(53)>)><br>Sisa Data: <num(lnum4)>%"}
+{"key":"8901","src":"0fd6f51f2f8a41f3","status":"draft","text":"<switch(lnum3,Kosong,Diduduki <icon(51)>,Diduduki <icon(52)>,Diduduki <icon(53)>)>"}
+{"key":"8902","src":"8480276fabf5b055","status":"draft","text":"<string(lstr1)><br><switch(lnum3,Nonaktif,Aktif dalam: <num(lnum4)>:<sec(lnum5)>,Kekuatan Es: <num(lnum2)>%)>"}
+{"key":"8911","src":"3d6f13b028f7a111","status":"draft","text":"Panel Pemindah Personel<br><if([lnum1==0],Tidak Aktif,Aktif)>"}
+{"key":"8912","src":"3d6f13b028f7a111","status":"draft","text":"Panel Pemindah Personel<br><if([lnum1==0],Tidak Aktif,Aktif)>"}
+{"key":"10500","src":"ec428a227083a1b9","status":"draft","text":"Lawan aku dulu. Aku nggak bakal menahan diri, jadi gesitlah!"}
+{"key":"10501","src":"62e05c182cac7b94","status":"draft","text":"Di latihan ini, kau belajar menghindar!"}
+{"key":"10502","src":"473d19a0cc52715f","status":"draft","text":"Musuh sering memberi tanda sebelum menghantam keras, jadi biar nggak sakit, menyingkirlah dari titik hantamnya!"}
+{"key":"10503","src":"1214f281aaa3d7b0","status":"draft","text":"Tunjukkan kau sudah bisa menghindar, dan kau lulus."}
+{"key":"10504","src":"20510e9687610727","status":"draft","text":"Waktunya ganti jurus! Ganti juga langkah dansamu!"}
+{"key":"10505","src":"35081992317f8438","status":"draft","text":"Sekarang giliranku!<br>Biar kau tahu akibatnya mengabaikan lawan jarak jauh!"}
+{"key":"10506","src":"94c502e6cb196a16","status":"draft","text":"Tarik napas! Buka mata! Gerakkan kakimu!"}
+{"key":"10507","src":"7d4d245aa78b82dd","status":"draft","text":"Kaupikir bisa menghindari kami berdua!?"}
+{"key":"10508","src":"7bffb50ae3e44b81","status":"draft","text":"Ujian terakhirmu: hindari kedua lawan sekaligus!"}
+{"key":"10509","src":"f97f945cac1a95d6","status":"draft","text":"Tetap tenang, dan perhatikan tandanya!"}
+{"key":"10511","src":"0bdc5d77c5655472","status":"draft","text":"Teruskan, <if(gnum4,Nona,Bung)>!<br>Sebentar lagi selesai!"}
+{"key":"10512","src":"25082babfecdfdab","status":"draft","text":"Sekarang tunjukkan kau bisa menghindari keduanya sekaligus!"}
+{"key":"10513","src":"06fd550cef17fa43","status":"draft","text":"Tetaplah tenang, dan perhatikan tandanya!"}
+{"key":"10514","src":"163838241d45f787","status":"draft","text":"Di latihan ini, kau akan belajar menghindar!"}
+{"key":"10515","src":"e6264ef75ce892bd","status":"draft","text":"Musuh sering memberi tanda sebelum serangan besar, dan pertahanan terbaikmu adalah melompat menyingkir!"}
+{"key":"10516","src":"e279ab5c4a29de2c","status":"draft","text":"Kau lulus latihan ini kalau menurutku kau sudah menguasai pelajarannya."}
+{"key":"10517","src":"c781fcbcf365cbec","status":"draft","text":"Sekarang kau harus menghindari kedua penyerang sekaligus!"}
+{"key":"10518","src":"f11140dea39d9fd7","status":"draft","text":"Jaga ketenanganmu, dan perhatikan tandanya!"}
+{"key":"10519","src":"51e5c9ea2ce31cb6","status":"draft","text":"Latihan ini berpusat pada cara menghindar!"}
+{"key":"10520","src":"6930bd826a9a8c1c","status":"draft","text":"Musuh sering memberi tanda sebelum serangan besar, jadi kau harus belajar kapan mesti berpindah posisi!"}
+{"key":"10521","src":"6834877858b444e0","status":"draft","text":"Keberhasilanmu bergantung pada kemampuanmu menghindari serangan!"}
+{"key":"10525","src":"07ab2a7fb7d88827","status":"draft","text":"Jangan menyerah pada panik!<br>Bergeraklah cepat dan mantap!"}
+{"key":"10526","src":"c215943dfad1133f","status":"draft","text":"Perkirakan di mana serangan akan jatuh, dan jangan ada di sana saat itu terjadi!"}
+{"key":"10535","src":"03c246591e785f45","status":"draft","text":"Tetap waspada!<br>Waktunya tinggal sedikit!"}
+{"key":"10536","src":"17a74ce32b6a2898","status":"draft","text":"Tetap fokus!<br>Latihan ini hampir selesai!"}
+{"key":"10539","src":"5a101adb2f4cbfa1","status":"draft","text":"Hindari serangan musuh!"}
+{"key":"10540","src":"bc4776276ab4cb68","status":"draft","text":"Awasi lawanmu baik-baik. Begitu serangannya datang, keluar dari area hantaman!"}
+{"key":"10541","src":"6f956c87468d01bc","status":"draft","text":"Amati lawanmu dengan cermat. Begitu serangannya datang, keluarlah dari area hantaman!"}
+{"key":"10542","src":"6f956c87468d01bc","status":"draft","text":"Amati lawanmu dengan cermat. Begitu serangannya datang, keluarlah dari area hantaman!"}
+{"key":"10700","src":"ae06704f55cffcf3","status":"draft","text":"Nah, di latihan ini, kau belajar soal “enmity” dan cara menaikkannya."}
+{"key":"10701","src":"3bb23174f94c5358","status":"draft","text":"Enmity itu ukuran seberapa besar nafsu musuh mau membunuhmu, dan tugasmu ada di puncak daftar semua musuh."}
+{"key":"10702","src":"7ce9f7f3a6c38c13","status":"draft","text":"Cara terbaik biar dianggap ancaman?<br>Rangkai combo yang ganas!"}
+{"key":"10703","src":"22a0f9a0d5f632ab","status":"draft","text":"Kalau kau, mulai dengan <sheet(Action,9,0)>, lalu sambung dengan <sheet(Action,15,0)>!"}
+{"key":"10704","src":"36083a7641d0352c","status":"draft","text":"Kalau kau, mulai dengan <sheet(Action,31,0)>, lalu sambung dengan <sheet(Action,37,0)>!"}
+{"key":"10705","src":"818b63c9dc6d0dc3","status":"draft","text":"Kalau kau, mulai dengan <sheet(Action,3617,0)>, lalu sambung dengan <sheet(Action,3623,0)>!"}
+{"key":"10706","src":"f75517c95939c647","status":"draft","text":"Tunjukkan rangkaian pukulan yang mantap, dan pelajaranmu kuanggap lulus."}
+{"key":"10707","src":"6caeb7a5bf7c6955","status":"draft","text":"Ingat urutan yang kubilang, <if(gnum4,Nona,Bung)>!<br><sheet(Action,9,0)> dulu! <sheet(Action,15,0)> kedua!"}
+{"key":"10708","src":"914b709d9393762b","status":"draft","text":"Ingat urutan yang kubilang, <if(gnum4,Nona,Bung)>!<br><sheet(Action,31,0)> dulu! <sheet(Action,37,0)> kedua!"}
+{"key":"10709","src":"dae06954efcf0509","status":"draft","text":"Ingat urutan yang kubilang, <if(gnum4,Nona,Bung)>!<br><sheet(Action,3617,0)> dulu! <sheet(Action,3623,0)> kedua!"}
+{"key":"10710","src":"1a81db4d10335a94","status":"draft","text":"Serang striking dummy dengan combo yang disarankan sang master!"}
+{"key":"10711","src":"945127822c353e4d","status":"draft","text":"Hajar prajurit kayu itu dengan combo-mu!<br><sheet(Action,9,0)> dulu! <sheet(Action,15,0)> kedua!"}
+{"key":"10712","src":"7ca4c8b6a2fcd335","status":"draft","text":"Hajar prajurit kayu itu dengan combo-mu!<br><sheet(Action,31,0)> dulu! <sheet(Action,37,0)> kedua!"}
+{"key":"10713","src":"ba956f4c1a8558db","status":"draft","text":"Hajar prajurit kayu itu dengan combo-mu!<br><sheet(Action,3617,0)> dulu! <sheet(Action,3623,0)> kedua!"}
+{"key":"10714","src":"8952f4a79e6e26a4","status":"draft","text":"Nggak usah macam-macam! Salah urutan lebih dari empat kali, kita ulang dari awal!"}
+{"key":"10715","src":"729e44eb4377a2d7","status":"draft","text":"Soal tempatmu di party, kau itu tembok baja yang menahan pukulan musuh."}
+{"key":"10716","src":"9425f83cd4004eab","status":"draft","text":"Menelan rasa sakit dan menjaga kawanmu─itu yang harus paling kaupikirkan selama bertempur."}
+{"key":"10717","src":"7ce9f7f3a6c38c13","status":"draft","text":"Cara terbaik biar dianggap ancaman?<br>Rangkai combo yang ganas!"}
+{"key":"10718","src":"7ce9f7f3a6c38c13","status":"draft","text":"Cara terbaik biar dianggap ancaman?<br>Rangkai combo yang ganas!"}
+{"key":"10719","src":"39eab6a91b68656a","status":"draft","text":"Ingat, perkuat dirimu dengan <sheet(Action,28,0)> sebelum setiap pertempuran! Biar musuh cepat memperhatikanmu."}
+{"key":"10720","src":"bb1e142b647e7fa3","status":"draft","text":"Ingat, perkuat dirimu dengan <sheet(Action,48,0)> sebelum setiap pertempuran! Biar musuh cepat memperhatikanmu."}
+{"key":"10721","src":"71e4c8aed4c01def","status":"draft","text":"Ingat, perkuat dirimu dengan <sheet(Action,3629,0)> sebelum setiap pertempuran! Biar musuh cepat memperhatikanmu."}
+{"key":"10800","src":"b7dcfdac6f878ed5","status":"draft","text":"Masih ingat caramu menaikkan enmity di latihan tadi? Kali ini kau uji combo itu pada lawan sungguhan."}
+{"key":"10801","src":"33fb3c680fb67a1b","status":"draft","text":"Sudah pernah kubilang, <if(gnum4,Nona,Bung)>, tapi kuulangi lagi: tugasmu menelan rasa sakit dan menjaga kawanmu."}
+{"key":"10802","src":"7f5b0207097f2841","status":"draft","text":"Caranya, arahkan enmity musuh ke dirimu sendiri."}
+{"key":"10803","src":"c3e39007d4dad7a6","status":"draft","text":"Kalau kawanmu masih berdiri di akhir pertarungan, kuanggap itu menang!"}
+{"key":"10804","src":"eaedbc9bf0dc9a03","status":"draft","text":"Kalahkan rekan latihan yang memegang kapak!"}
+{"key":"10805","src":"c89a930edccc99b3","status":"draft","text":"Hantam lawanmu dengan combo-mu!<br>Jangan sampai kawanmu kena pukul!"}
+{"key":"10806","src":"7028ff3803c5cc74","status":"draft","text":"Kawanmu dibantai!<br>Tarik perhatian musuh ke dirimu!"}
+{"key":"10900","src":"78ad029cbc5f511d","status":"draft","text":"Di latihan ini, kau belajar merebut enmity dengan serangan jarak jauh."}
+{"key":"10901","src":"ad36fd15413cf8ee","status":"draft","text":"...Dan <sheet(Action,24,0)>-mu itulah alatnya."}
+{"key":"10902","src":"b02d5f875ff8be35","status":"draft","text":"...Dan <sheet(Action,46,0)>-mu itulah alatnya."}
+{"key":"10903","src":"11cc044f4c70bc05","status":"draft","text":"...Dan <sheet(Action,3624,0)>-mu itulah alatnya."}
+{"key":"10904","src":"d15b5362ca950f7f","status":"draft","text":"Daripada nyelonong ke tengah gerombolan, lebih baik pancing beberapa dulu dari jarak aman!"}
+{"key":"10905","src":"97754f1e87a31502","status":"draft","text":"Pakai <sheet(Action,24,0)> untuk memecah gerombolan, lalu rebut perhatian mereka dengan <sheet(Action,7381,0)> begitu mereka sampai!"}
+{"key":"10906","src":"e7fd7d44a3858485","status":"draft","text":"Jangan terlalu dekat! Kau nggak mau melawan semuanya sekaligus!"}
+{"key":"10907","src":"b1e85fa9ca69329f","status":"draft","text":"Rebut enmity dengan serangan jarak jauh, dan kalahkan semua musuh!"}
+{"key":"10908","src":"740a3195c2da5011","status":"draft","text":"Pakai <sheet(Action,46,0)> untuk memecah gerombolan, lalu rebut perhatian mereka dengan Overpower begitu mereka sampai!"}
+{"key":"10909","src":"056027355012dce4","status":"draft","text":"Pakai <sheet(Action,3624,0)> untuk memecah gerombolan, lalu rebut perhatian mereka dengan Unleash begitu mereka sampai!"}
+{"key":"10910","src":"54de67859af47981","status":"draft","text":"Nah, begitu! Pecah belah dan taklukkan, <if(gnum4,Nona,Bung)>!"}
+{"key":"10911","src":"61042394eeec40d8","status":"draft","text":"Sisa gerombolan sudah melihatmu!<br>Sekarang kerjamu berat!"}
+{"key":"10912","src":"e4b0e9810b82e6a2","status":"draft","text":"Di pertempuran, musuh nggak peduli soal “adil.” Melenggang ke tengah gerombolan, ya siap-siap dikeroyok!"}
+{"key":"10913","src":"6f14f680f835d0f1","status":"draft","text":"Kalahkan semua musuh di lapangan, dan pelajaranmu kuanggap lulus."}
+{"key":"11000","src":"bafb99e53990ce8a","status":"draft","text":"Di latihan ini, kau belajar menaikkan enmity banyak musuh."}
+{"key":"11001","src":"051be6314d1c7134","status":"draft","text":"Pernah coba <sheet(Action,7381,0)>? Skill itu bisa bikin satu gerombolan naik darah!"}
+{"key":"11002","src":"4d00bb49aac61e91","status":"draft","text":"<sheet(Action,7381,0)> kena semua bedebah dalam lingkaran di sekelilingmu─atur posisi biar nggak ada yang lolos!"}
+{"key":"11003","src":"639327ca3bf589be","status":"draft","text":"Pernah coba <sheet(Action,41,0)>? Skill itu bisa bikin satu gerombolan naik darah!"}
+{"key":"11004","src":"ba923ae3967b89b5","status":"draft","text":"<sheet(Action,41,0)> kena semua bedebah dalam lingkaran di sekelilingmu─atur posisi biar nggak ada yang lolos!"}
+{"key":"11005","src":"3fbf3afe763b8965","status":"draft","text":"Pernah coba <sheet(Action,3621,0)>? Skill itu bisa bikin satu gerombolan naik darah!"}
+{"key":"11006","src":"be4bf6ea7c294c72","status":"draft","text":"<sheet(Action,3621,0)> kena semua bedebah dalam lingkaran di sekelilingmu─atur posisi biar nggak ada yang lolos!"}
+{"key":"11007","src":"c0d3fbfa0010d7c2","status":"draft","text":"Kau nggak dengar, <if(gnum4,Nona,Bung)>!?<br>Pakai <sheet(Action,7381,0)> biar ketiga dummy kena SEKALIGUS!"}
+{"key":"11008","src":"ec98d62267289e81","status":"draft","text":"Kau nggak dengar, <if(gnum4,Nona,Bung)>!?<br>Pakai <sheet(Action,41,0)> biar ketiga dummy kena SEKALIGUS!"}
+{"key":"11009","src":"166542a1928e43e4","status":"draft","text":"Kau nggak dengar, <if(gnum4,Nona,Bung)>!?<br>Pakai <sheet(Action,3621,0)> biar ketiga dummy kena SEKALIGUS!"}
+{"key":"11010","src":"925f607a14e8e6c7","status":"draft","text":"Naikkan enmity ketiga striking dummy secara bersamaan!"}
+{"key":"11011","src":"b183135119bd7355","status":"draft","text":"Pakai <sheet(Action,7381,0)>-mu biar ketiga dummy kena sekaligus!"}
+{"key":"11012","src":"1ce95f1fa6ee3f4c","status":"draft","text":"Pakai <sheet(Action,41,0)>-mu biar ketiga dummy kena sekaligus!"}
+{"key":"11013","src":"510456f76a4fdce2","status":"draft","text":"Pakai <sheet(Action,3621,0)>-mu biar ketiga dummy kena sekaligus!"}
+{"key":"11014","src":"95a3a10825c1f21e","status":"draft","text":"Kalau lima kali gagal menuruti perintahku, latihannya kauulang dari awal!"}
+{"key":"11100","src":"db94c833c2b2ed90","status":"draft","text":"Di latihan ini, kau berlatih melawan banyak musuh."}
+{"key":"11101","src":"375194531e2a3f5b","status":"draft","text":"Rebut enmity gerombolan dengan <sheet(Action,7381,0)>, persis seperti latihan tadi. Pastikan musuh cuma bernafsu memukul <italic(1)>kau<italic(0)>!"}
+{"key":"11102","src":"372eca6990cb8067","status":"draft","text":"Rebut enmity gerombolan dengan <sheet(Action,41,0)>, persis seperti latihan tadi. Pastikan musuh cuma bernafsu memukul <italic(1)>kau<italic(0)>!"}
+{"key":"11103","src":"9420052ff2b0c79a","status":"draft","text":"Rebut enmity gerombolan dengan <sheet(Action,3621,0)>, persis seperti latihan tadi. Pastikan musuh cuma bernafsu memukul <italic(1)>kau<italic(0)>!"}
+{"key":"11104","src":"504b2b928bce8cb8","status":"draft","text":"Kawanmu bisa mati!<br>Tarik perhatian musuh ke dirimu!"}
+{"key":"11105","src":"d09490ede131bf9c","status":"draft","text":"Bertarunglah sambil menaikkan enmity banyak musuh!"}
+{"key":"11106","src":"32cab89400a043ef","status":"draft","text":"Atur posisimu biar semua musuh kena <sheet(Action,7381,0)>!"}
+{"key":"11107","src":"77a42c83d1585eaf","status":"draft","text":"Atur posisimu biar semua musuh kena <sheet(Action,41,0)>!"}
+{"key":"11108","src":"95bd120bb35cd348","status":"draft","text":"Atur posisimu biar semua musuh kena <sheet(Action,3621,0)>!"}
+{"key":"11109","src":"0fa696df7ea6d15f","status":"draft","text":"Kalau keadaan sudah terkendali, kau boleh mulai pakai combo!"}
+{"key":"11110","src":"6f14f680f835d0f1","status":"draft","text":"Kalahkan semua musuh di lapangan, dan pelajaranmu kuanggap lulus."}
+{"key":"11200","src":"6bbaaf97c3417194","status":"draft","text":"Di latihan ini, kau belajar menghadapi bala bantuan."}
+{"key":"11201","src":"3f3332298a919311","status":"draft","text":"Kadang ada yang datang telat ke pertempuran, jadi kau harus waspada."}
+{"key":"11202","src":"1b88e8becc254e4e","status":"draft","text":"Kalau ada musuh baru datang, jangan panik! Tetap tenang, dan rebut perhatiannya dengan cara biasa!"}
+{"key":"11203","src":"a9b3d7bdc0db5861","status":"draft","text":"Kawanmu babak belur!<br>Lakukan apa saja biar musuh melirikmu!"}
+{"key":"11204","src":"84ca1aae142df9fb","status":"draft","text":"Kalahkan musuh sambil mewaspadai bala bantuan!"}
+{"key":"11205","src":"ed72f2eccfa16c27","status":"draft","text":"Si pemegang kapak bakal minta bantuan di saat tertentu! Dahulukan bala bantuannya!"}
+{"key":"11206","src":"cbff150479364c39","status":"draft","text":"Geser dirimu─dan pertarungannya─agak menjauh! Jangan sampai kawanmu kena ayunan besar itu!"}
+{"key":"11207","src":"c6e241a9f28d3190","status":"draft","text":"Ada musuh baru di lapangan!<br>Pakai <sheet(Action,24,0)> kalau perlu!"}
+{"key":"11208","src":"b4b1bcd73f84076b","status":"draft","text":"Kerja bagus! Sekarang habisi pendatang baru itu!"}
+{"key":"11209","src":"2ee16a8888141e62","status":"draft","text":"Mereka terlalu jauh buat combo?<br>Tarik saja dengan Shield Lob!"}
+{"key":"11210","src":"1b07b23f305f00d3","status":"draft","text":"Mereka terlalu jauh buat combo?<br>Tarik saja dengan Tomahawk!"}
+{"key":"11211","src":"46a7fd56113828b4","status":"draft","text":"Mereka terlalu jauh buat combo?<br>Tarik saja dengan Unmend!"}
+{"key":"11212","src":"ce0bf626b37baa06","status":"draft","text":"Kalau semuanya sudah dekat, ganti ke <sheet(Action,7381,0)> biar enmity-nya terus mengalir!"}
+{"key":"11213","src":"e750b5102e08929c","status":"draft","text":"Kalau semuanya sudah dekat, ganti ke <sheet(Action,41,0)> biar enmity-nya terus mengalir!"}
+{"key":"11214","src":"d2c42816c30c8a38","status":"draft","text":"Kalau semuanya sudah dekat, ganti ke <sheet(Action,3621,0)> biar enmity-nya terus mengalir!"}
+{"key":"11215","src":"036bf0b916b7359b","status":"draft","text":"Ada musuh baru di lapangan!<br>Pakai <sheet(Action,46,0)> kalau perlu!"}
+{"key":"11216","src":"ff14e80ea7d22b32","status":"draft","text":"Ada musuh baru di lapangan!<br>Pakai <sheet(Action,3624,0)> kalau perlu!"}
+{"key":"11217","src":"6f14f680f835d0f1","status":"draft","text":"Kalahkan semua musuh di lapangan, dan pelajaranmu kuanggap lulus."}
+{"key":"11300","src":"bc835400e6716f9e","status":"draft","text":"Seperti yang mungkin sudah kauduga, latihan ini mengajarkan kerja sama."}
+{"key":"11301","src":"a14bad82b99f88d0","status":"draft","text":"Kawanmu akan menahan perhatian musuh─tugasmu menumbangkannya!"}
+{"key":"11303","src":"eaedbc9bf0dc9a03","status":"draft","text":"Kalahkan rekan latihan yang memegang kapak!"}
+{"key":"11304","src":"f4ae624baec9c35a","status":"draft","text":"Serang musuh yang sama dengan kawanmu untuk menang!"}
+{"key":"11305","src":"ccd2dbc97b3aae72","status":"draft","text":"Begitu caranya, pemula! Aku yang menyibukkan dia─kau pusatkan tenaga untuk menjatuhkannya!"}
+{"key":"11306","src":"afe5538242bf54d2","status":"draft","text":"Bagus sekali!<br>Nah, ini petunjuk soal arah hadap musuh!"}
+{"key":"11307","src":"3ad5b3b7f9b20b3f","status":"draft","text":"Lawanmu lebih sulit menghindari pukulan dari sisi atau dari belakang."}
+{"key":"11308","src":"ceb9d54024f00a41","status":"draft","text":"Ada juga jurus tertentu yang lebih ampuh kalau dilancarkan dari posisi itu."}
+{"key":"11309","src":"8b563a0a0db0f327","status":"draft","text":"Soal tempatmu di party, kaulah ujung tombaknya."}
+{"key":"11310","src":"878e3281e354e394","status":"draft","text":"Singkatnya, peranmu adalah memberi damage sebanyak mungkin, sambil menjaga kulitmu sendiri tetap utuh."}
+{"key":"11311","src":"c963cc4bfe1432bd","status":"draft","text":"Karena itu, kau tidak boleh asal menyerang musuh sesukamu!"}
+{"key":"11312","src":"995d2e9b9669e194","status":"draft","text":"Kalau kau memukul musuh yang tidak ditahan kawanmu, kau bisa jadi sasaran amukan yang mematikan."}
+{"key":"11313","src":"726308ee2f4be691","status":"draft","text":"Bekerjasamalah dengan kawanmu untuk mengalahkan musuh, lalu kita lanjut ke latihan berikutnya."}
+{"key":"11400","src":"5b3a7ed6e8c523e4","status":"draft","text":"Di latihan ini, kau akan melawan banyak musuh!"}
+{"key":"11401","src":"43f37531b521463e","status":"draft","text":"Kunci kemenangan adalah kekompakan dengan kawan─tiap musuh akan lebih cepat tumbang kalau diserang bersama!"}
+{"key":"11402","src":"684e133e7121f413","status":"draft","text":"Perhatikan, pemula!<br>Incar musuh yang dilawan kawanmu!"}
+{"key":"11403","src":"f56029b9ed8c3be7","status":"draft","text":"Bekerjasamalah dengan kawanmu dan kalahkan musuh!"}
+{"key":"11404","src":"498d59ea78430047","status":"draft","text":"Perhatikan baik-baik lawan yang dihadapi kawanmu, dan serang musuh yang sama!"}
+{"key":"11405","src":"f4bd7295d72a4e94","status":"draft","text":"Mulai dari si pengayun tongkat─musuh seperti itu sering kali paling berbahaya, tapi paling rapuh."}
+{"key":"11406","src":"5cb8d924aac4cfff","status":"draft","text":"Pastikan kau menyerang musuh yang sama dengan kawanmu! Lima kali salah sasaran, kau gagal!"}
+{"key":"11407","src":"b574724e579e080f","status":"draft","text":"Begitu caranya, pemula! Kalau yang ini tumbang, kita lanjut ke si petinju!"}
+{"key":"11408","src":"b26242fe8b8a3d26","status":"draft","text":"Masih ada satu lagi yang berdiri!<br>Jangan hilang fokus!"}
+{"key":"11409","src":"2ca068dcaa26c628","status":"draft","text":"Dia hampir habis!<br>Lumat dia jadi debu!"}
+{"key":"11410","src":"726308ee2f4be691","status":"draft","text":"Bekerjasamalah dengan kawanmu untuk mengalahkan musuh, lalu kita lanjut ke latihan berikutnya."}
+{"key":"11500","src":"b4dc2880d4dc9566","status":"draft","text":"Masih ingat pelajaran menghindari serangan musuh?"}
+{"key":"11501","src":"0656bee9ba3f39dd","status":"draft","text":"Latihan ini akan menguji hasilnya. Kau harus menyelipkan seranganmu di sela langkah kaki yang lincah!"}
+{"key":"11502","src":"d966ec5515219b15","status":"draft","text":"Perhatikan baik-baik! Awasi tandanya sambil terus menyerang!"}
+{"key":"11503","src":"9610d835e10bca06","status":"draft","text":"Lawan si pemegang kapak, tapi waspadai serangan balasannya!"}
+{"key":"11504","src":"7bff2cef012c1e2e","status":"draft","text":"Kalahkan musuh sambil menghindari serangan!"}
+{"key":"11505","src":"5b456f9783949153","status":"draft","text":"Kalau kau kena pukul lima kali, latihan ini kita ulang dari awal!"}
+{"key":"11506","src":"1a6e39fda25f5da6","status":"draft","text":"Bagus! Licin seperti belut, pemula!"}
+{"key":"11507","src":"cb3a5480573e5e83","status":"draft","text":"Lumayan juga...<br>Bisa kauhindari yang ini!?"}
+{"key":"11508","src":"586e9eec38206639","status":"draft","text":"Kemenangan sudah dekat!<br>Tetap waspada sampai detik terakhir!"}
+{"key":"11509","src":"726308ee2f4be691","status":"draft","text":"Bekerjasamalah dengan kawanmu untuk mengalahkan musuh, lalu kita lanjut ke latihan berikutnya."}
+{"key":"11600","src":"cea5e341ab1c2ed0","status":"draft","text":"Latihan ini mengajarkan cara menghadapi bala bantuan musuh."}
+{"key":"11601","src":"da0f108eb7d7ec7b","status":"draft","text":"Seiring jalannya pertempuran, musuh baru akan muncul di lapangan."}
+{"key":"11602","src":"2306ce4eef0f867c","status":"draft","text":"Pendatang mendadak ini mengincar kawanmu yang paling lemah, jadi kau harus cepat menghabisinya!"}
+{"key":"11603","src":"ec130989366edad1","status":"draft","text":"Healer-mu diserang!<br>Cepat! Habisi penyerangnya!"}
+{"key":"11604","src":"c63371c347956158","status":"draft","text":"Satu musuh lagi tiba di lapangan!<br>Lawan musuh baru itu!"}
+{"key":"11605","src":"f4d13aa9e8ab7eb0","status":"draft","text":"Awas, bala bantuan musuh bisa datang kapan saja, pemula!"}
+{"key":"11606","src":"84ca1aae142df9fb","status":"draft","text":"Kalahkan musuh sambil mewaspadai bala bantuan!"}
+{"key":"11607","src":"c5e67e7e2492835b","status":"draft","text":"Hebat!<br>Situasi tadi kautangani dengan sempurna!"}
+{"key":"11608","src":"a967ba99971fe38e","status":"draft","text":"Datang satu lagi!<br>Bereskan skirmisher ini secepatnya!"}
+{"key":"11609","src":"b731904e98918acc","status":"draft","text":"Bagus sekali! Sekarang tuntaskan pertarungan ini!"}
+{"key":"11610","src":"726308ee2f4be691","status":"draft","text":"Bekerjasamalah dengan kawanmu untuk mengalahkan musuh, lalu kita lanjut ke latihan berikutnya."}
+{"key":"11700","src":"898eb6e954b058e8","status":"draft","text":"Dalam latihan ini, kau akan belajar memanfaatkan medan tempur."}
+{"key":"11701","src":"fb8dcb7abd5de16c","status":"draft","text":"Selama pertarungan, musuh akan berdatangan dari gerbang belakang. Selama gerbang itu terbuka, mereka takkan ada habisnya."}
+{"key":"11702","src":"f192290549ae06cc","status":"draft","text":"Gerakkan tuas untuk menutup gerbangnya, atau party-mu akan kewalahan!"}
+{"key":"11703","src":"16830a80b27908b8","status":"draft","text":"Bala bantuan mereka tak ada habisnya!<br>Cepat─tutup gerbangnya dengan tuas!"}
+{"key":"11704","src":"d55acb0e9b881573","status":"draft","text":"Manfaatkan medan tempur dan kalahkan musuh!"}
+{"key":"11705","src":"5dada768bfedba2b","status":"draft","text":"Hadapi musuh, tapi waspadai gerbangnya!"}
+{"key":"11706","src":"a3eb4139d4f50d0f","status":"draft","text":"Gerbangnya terbuka! Abaikan dulu bala bantuannya, dan gerakkan tuas!"}
+{"key":"11707","src":"db79ce77f393713d","status":"draft","text":"Bagus! Arus musuh sudah berhenti! Sekarang habisi sisanya!"}
+{"key":"11708","src":"726308ee2f4be691","status":"draft","text":"Bekerjasamalah dengan kawanmu untuk mengalahkan musuh, lalu kita lanjut ke latihan berikutnya."}
+{"key":"11800","src":"3fb9a7827c5df809","status":"draft","text":"Karena kamu sudah paham apa yang diharapkan darimu, mari kita lanjutkan pelajarannya."}
+{"key":"11801","src":"9338217d02cde88d","status":"draft","text":"Dalam latihan berikut, kamu harus terus menyembuhkan rekanmu."}
+{"key":"11802","src":"d8007b04cef4724e","status":"draft","text":"Di dalam party, kamulah angin sejuk yang memulihkan."}
+{"key":"11803","src":"db0f38f9386573fd","status":"draft","text":"Kalau semua luka sudah kamu sembuhkan, mungkin ada waktu untuk menyelipkan sedikit sihir serangan."}
+{"key":"11804","src":"0cba3209c000e548","status":"draft","text":"Sembuhkan rekanmu dan kalahkan mitra latihan berkapak itu!"}
+{"key":"11805","src":"8e07730bc38068a3","status":"draft","text":"Yang utama bagimu adalah menyembuhkan rekanmu!"}
+{"key":"11806","src":"7a24c670a2c57ed3","status":"draft","text":"Tapi jangan lepaskan mata dari rekanmu!<br>Jangan asyik menyerang kalau ada yang berdarah!"}
+{"key":"11807","src":"f3635210a01ce982","status":"draft","text":"Karena itu, daripada menghadapi musuh secara langsung, tugas utamamu adalah merawat luka."}
+{"key":"11808","src":"b465689ee764337d","status":"draft","text":"Dengan penyembuhanmu yang tekun, party-mu akan menang bahkan melawan musuh terganas sekalipun!"}
+{"key":"11809","src":"889374c5a20242b8","status":"draft","text":"Dukung rekanmu, kalahkan musuh, dan kemenangan jadi milikmu!"}
+{"key":"11900","src":"212ffd3d755dcd88","status":"draft","text":"Dalam latihan berikut, kamu akan menyembuhkan beberapa rekan sekaligus."}
+{"key":"11901","src":"9e0a21984c41d10b","status":"draft","text":"Kamu harus tetap waspada, dan mengalihkan perhatian dari satu rekan ke rekan lain sesuai keadaan."}
+{"key":"11903","src":"039b0d6717ed9e16","status":"draft","text":"Ada musuh baru di arena! Awasi HP kedua rekanmu!"}
+{"key":"11904","src":"01984b78ba1558bc","status":"draft","text":"Jaga HP rekan-rekanmu dan kalahkan musuh!"}
+{"key":"11905","src":"57d094628f775e7a","status":"draft","text":"Pusatkan perhatianmu pada keselamatan rekan-rekanmu!"}
+{"key":"11906","src":"d187c5a89271e263","status":"draft","text":"Musuh lain mengancam party-mu! Coba serang dia kalau rekan-rekanmu tidak terluka."}
+{"key":"11907","src":"c327596a2ab3c73c","status":"draft","text":"Pertempuran itu kacau, jadi kamu harus belajar luwes."}
+{"key":"11908","src":"6cd2aa4c8ab263a3","status":"draft","text":"Karena itu, kamu akan menghadapi situasi ketika bala bantuan musuh mendadak mengancam party-mu."}
+{"key":"11909","src":"889374c5a20242b8","status":"draft","text":"Dukung rekanmu, kalahkan musuh, dan kemenangan jadi milikmu!"}
+{"key":"12000","src":"86e58bc36ec80c5a","status":"draft","text":"Dalam latihan ini, kamu akan belajar menyembuhkan sambil menghindari bahaya."}
+{"key":"12001","src":"3046168337b28f6f","status":"draft","text":"Seperti sebelumnya, perhatikan tanda-tanda bahwa kamu diserang. Bergeraklah gesit, dan atur waktu cast-mu supaya tidak terputus."}
+{"key":"12002","src":"be1e594839e4e0c9","status":"draft","text":"Kalau kamu terkena lima kali, kita ulang lagi dari awal!"}
+{"key":"12003","src":"75ca28a07b824189","status":"draft","text":"Perhatikan baik-baik!<br>Healer yang mati tak bisa menyembuhkan!"}
+{"key":"12004","src":"1a6e39fda25f5da6","status":"draft","text":"Bagus! Licin seperti belut, pemula!"}
+{"key":"12005","src":"cb3a5480573e5e83","status":"draft","text":"Lumayan juga...<br>Bisa kauhindari yang ini!?"}
+{"key":"12006","src":"f6b0cc571e996eab","status":"draft","text":"Menjauhlah dari rekan-rekanmu! Serangan yang mengincarmu tak perlu mengancam mereka juga!"}
+{"key":"12007","src":"586e9eec38206639","status":"draft","text":"Kemenangan sudah dekat!<br>Tetap waspada sampai detik terakhir!"}
+{"key":"12008","src":"d11dfc23952f99ce","status":"draft","text":"Kalahkan musuh sambil menyembuhkan rekan dan menghindari serangan!"}
+{"key":"12009","src":"1060d82ec8c0e8dc","status":"draft","text":"Hindari serangan musuh, dan sembuhkan rekan-rekanmu!"}
+{"key":"12010","src":"b86a63c55f5c584c","status":"draft","text":"Kuncinya adalah menggabungkan semua pelajaran sebelumnya!"}
+{"key":"12011","src":"889374c5a20242b8","status":"draft","text":"Dukung rekanmu, kalahkan musuh, dan kemenangan jadi milikmu!"}
+{"key":"12100","src":"65a1e8935a56a072","status":"draft","text":"Ini dia! Latihan terakhir!"}
+{"key":"12101","src":"eaef9802e941a536","status":"draft","text":"Sebagai puncak latihanmu, semua keahlian yang sudah kaupelajari bakal diuji!"}
+{"key":"12102","src":"1ca39b34706e4ba6","status":"draft","text":"Kau sudah tiba di puncak gunung─latihan terakhir!"}
+{"key":"12103","src":"22906f9a16d9257e","status":"draft","text":"Sebagai puncak latihanmu, semua keahlian yang telah kaukuasai akan diuji!"}
+{"key":"12104","src":"bd0631fcb2c620b9","status":"draft","text":"Dan tibalah kita di latihan terakhir..."}
+{"key":"12105","src":"1d8491ef4e86d13f","status":"draft","text":"Sebagai puncak latihanmu, semua keahlian yang telah kamu kuasai akan diuji."}
+{"key":"12106","src":"440aac744e358033","status":"draft","text":"Nah, mulai dari dasar dulu! Jauhkan musuh dari rekanmu, dan jaga posisimu!"}
+{"key":"12107","src":"23503486aec4a8f6","status":"draft","text":"Kita mulai dari dasar, ya? Perhatikan arah hadap musuh, dan menjauhlah dari bahaya!"}
+{"key":"12108","src":"225f0d3108a16390","status":"draft","text":"Seperti biasa, utamakan penyembuhan!<br>Serang hanya kalau keadaan aman!"}
+{"key":"12109","src":"18d60577158d3986","status":"draft","text":"Kau kedatangan tamu lagi!<br>Jadilah ancaman terbesar di mata mereka!"}
+{"key":"12110","src":"c87da807946ffb13","status":"draft","text":"Awas, ada jackal!<br>Bereskan secepatnya!"}
+{"key":"12111","src":"64f3d2acdcb65e99","status":"draft","text":"Awas, ada jackal!<br>Jangan sampai rekanmu jadi mangsanya!"}
+{"key":"12112","src":"6215576504403612","status":"draft","text":"Bala bantuan lagi!<br>Kuasai medannya! Tunjukkan siapa bosnya di sini!"}
+{"key":"12113","src":"ea0f36558d3dc801","status":"draft","text":"Jackal lagi!<br>Selamatkan healer-mu dari taringnya!"}
+{"key":"12114","src":"6bc564cd03c7f673","status":"draft","text":"Jackal lagi!<br>Awasi rekanmu yang berzirah ringan!"}
+{"key":"12115","src":"dfd62622a93bf751","status":"draft","text":"Kau sudah pernah melawan gerombolan di latihan sebelumnya! Yang ini nggak ada bedanya!"}
+{"key":"12116","src":"963d84f4b411413d","status":"draft","text":"Sekarang musuhmu banyak! Ingat, padukan seranganmu dengan rekan-rekanmu!"}
+{"key":"12117","src":"8d650c95011c4d61","status":"draft","text":"Sekarang pertarungannya mulai menarik...<br>Perhatikan posisimu di sini."}
+{"key":"12118","src":"5fa525a178f0a652","status":"draft","text":"Kalahkan tamed dodo"}
+{"key":"12119","src":"933765ce86ef7ce6","status":"draft","text":"Kalahkan para tamed jackal"}
+{"key":"12120","src":"5053365e613f5c19","status":"draft","text":"Kalahkan para tamed puk"}
+{"key":"12121","src":"95f7a33a6ffc159f","status":"draft","text":"Kalahkan tamed goobbue"}
+{"key":"12122","src":"e3d5e69da0400980","status":"draft","text":"Sudah hampir selesai, <if(gnum4,Nona,Bung)>, tapi tetap fokus! Yang satu ini agak merepotkan..."}
+{"key":"12123","src":"79f3cf49d7c40c9a","status":"draft","text":"Dan inilah tantangan terakhir!<br>Pukulannya keras, jadi lincahlah bergerak!"}
+{"key":"12124","src":"b738f8f16f7f59f3","status":"draft","text":"Lawan terakhirmu sudah menanti!<br>Hantamannya dahsyat, jadi tetaplah siaga!"}
+{"key":"12125","src":"6b66e8bdf8ca7918","status":"draft","text":"Satu dorongan lagi! Kemenangan sudah di depan mata!"}
+{"key":"12126","src":"cbb1acf41fae0960","status":"draft","text":"Sedikit lagi, pemula!<br>Tetap fokus, dan tumbangkan musuh ini!"}
+{"key":"12127","src":"c872868470d5061c","status":"draft","text":"Sebentar lagi selesai!<br>Pastikan rekan-rekanmu selamat!"}
+{"key":"12128","src":"c81f13af78e1352f","status":"draft","text":"Tarik napas, ingat pelajaranmu, dan semua bakal beres! Bilang saja kalau sudah siap mulai."}
+{"key":"12129","src":"dcd32cc52cfa9fc9","status":"draft","text":"Terapkan semua pelajaranmu, dan kau pasti bisa! Katakan saja kalau sudah siap mulai."}
+{"key":"12130","src":"075699f94c76ea8a","status":"draft","text":"Terapkan semua pelajaranmu, dan kamu pasti bisa! Kita mulai begitu kamu siap."}
+{"key":"12200","src":"6a859775d9acdaf8","status":"draft","text":"Dengar baik-baik, pemula!"}
+{"key":"12201","src":"399b1b30aed21865","status":"draft","text":"Sudah jelas?<br>Bilang saja kalau sudah siap mulai."}
+{"key":"12202","src":"d8a64c6607005336","status":"draft","text":"Latihan dimulai!"}
+{"key":"12203","src":"0db16e6c290cfbe3","status":"draft","text":"...Kali ini kau gagal, <if(gnum4,Nona,Bung)>. Anggap saja pengalaman, lalu coba lagi, ya?"}
+{"key":"12204","src":"e2544657c210b379","status":"draft","text":"...Latihan ini kuhentikan. Anggap saja pengalaman, lalu coba lagi, ya?"}
+{"key":"12205","src":"3dd8f9675fbcc459","status":"draft","text":"Latihannya selesai!<br>Temui aku buat ambil hadiahmu."}
+{"key":"12206","src":"698aaee5f8a40c29","status":"draft","text":"Nah, begitu!"}
+{"key":"12207","src":"6f14f680f835d0f1","status":"draft","text":"Kalahkan semua musuh di lapangan, dan pelajaranmu kuanggap lulus."}
+{"key":"12208","src":"5614f84427ec9a7d","status":"draft","text":"Mari langsung ke penjelasannya."}
+{"key":"12209","src":"b055ffd451e92b7d","status":"draft","text":"Semuanya jelas, kan? Katakan saja kalau sudah siap mulai."}
+{"key":"12210","src":"402a4a5f96bcafa0","status":"draft","text":"Latihan telah dimulai!"}
+{"key":"12211","src":"641dcd46dc73b2c7","status":"draft","text":"Sayangnya kau gagal, pemula...<br>Tapi tegakkan kepalamu! Bisa karena biasa!"}
+{"key":"12212","src":"275f509441ec4e1f","status":"draft","text":"Sayangnya latihan ini harus kuhentikan...<br>Tapi tegakkan kepalamu! Bisa karena biasa!"}
+{"key":"12213","src":"0b73912874830857","status":"draft","text":"Bravo! Selesailah latihan ini.<br>Kemarilah dan terima hadiahmu."}
+{"key":"12214","src":"46acaa0e603e04c7","status":"draft","text":"Kau hebat sekali! Pertahankan!"}
+{"key":"12215","src":"726308ee2f4be691","status":"draft","text":"Bekerjasamalah dengan kawanmu untuk mengalahkan musuh, lalu kita lanjut ke latihan berikutnya."}
+{"key":"12216","src":"3718038f38f3e21c","status":"draft","text":"Kamu sudah menyimak sepenuhnya?<br>Kalau begitu, kita lanjutkan."}
+{"key":"12217","src":"d812334c48ce51bd","status":"draft","text":"Ada pertanyaan?<br>Kita bisa mulai begitu kamu siap."}
+{"key":"12218","src":"402a4a5f96bcafa0","status":"draft","text":"Latihan telah dimulai!"}
+{"key":"12219","src":"614b92500ed8a118","status":"draft","text":"Kali ini kamu gagal...<br>Tapi sekarang kamu tahu apa yang akan dihadapi!"}
+{"key":"12220","src":"0f88714ad3b45b8f","status":"draft","text":"Latihan ini terpaksa kuhentikan...<br>Tapi sekarang kamu tahu apa yang akan dihadapi!"}
+{"key":"12221","src":"d7a38ce545e26ab2","status":"draft","text":"Selamat─latihannya selesai!<br>Temui aku untuk mengambil hadiahmu!"}
+{"key":"12222","src":"a53c9f5cce06cab6","status":"draft","text":"Bagus sekali! Kamu hebat!"}
+{"key":"12223","src":"889374c5a20242b8","status":"draft","text":"Dukung rekanmu, kalahkan musuh, dan kemenangan jadi milikmu!"}
+{"key":"12224","src":"740631a90a318115","status":"draft","text":"Nah, begitu, <if(gnum4,Nona,Bung)>!"}
+{"key":"12225","src":"75dc674d03e2f0e7","status":"draft","text":"Ya, kau sudah paham!"}
+{"key":"12226","src":"873cb098814c88bb","status":"draft","text":"Ikuti urutan yang kubilang! Combo-nya nggak bakal sesakit itu kalau kaucampur teknik lain!"}
+{"key":"12227","src":"462164a0645e1ed2","status":"draft","text":"Bagus sekali!"}
+{"key":"12228","src":"0bdc5d77c5655472","status":"draft","text":"Teruskan, <if(gnum4,Nona,Bung)>!<br>Sebentar lagi selesai!"}
+{"key":"12229","src":"dfeb33eadaf6a868","status":"draft","text":"Rekanmu hampir tumbang!<br>Cepat gunakan Cure!"}
+{"key":"12230","src":"a95d2f1dabb512a4","status":"draft","text":"Rekanmu hampir tumbang!<br>Cepat gunakan Physick!"}
+{"key":"12231","src":"5600afcb387daf8c","status":"draft","text":"Rekanmu hampir tumbang!<br>Cepat gunakan Benefic!"}
+{"key":"12900","src":"64e642fb587d6b5f","status":"draft","text":"Meter Kewarasan"}
+{"key":"12901","src":"2d237e84cab01b17","status":"draft","text":"Berburu Labu<br>Temukan keenam labu!"}
+{"key":"12902","src":"361e51b768cf9adf","status":"draft","text":"Pembobol Peti<br>Temukan kombinasinya, lalu target petinya dan ucapkan angkanya dengan /say!"}
+{"key":"12903","src":"652aa667981884b0","status":"draft","text":"Lingkaran Arcane<br>Temukan dan tempati keempat lingkaran secara bersamaan!"}
+{"key":"12904","src":"123132c3c3758a9a","status":"draft","text":"Nyalakan Lentera<br>Gunakan bara api untuk menyalakan empat jack-o'-lantern!"}
+{"key":"12905","src":"5fbef0abdc1b691e","status":"draft","text":"Berburu Kue<br>Kumpulkan total lima belas kue dari keranjang!"}
+{"key":"12906","src":"5b6aa2ddf4f4f53c","status":"draft","text":"Kotak Kejutan<br>Gunakan petunjuk untuk menemukan dan membuka dua kotak tanpa jebakan!"}
+{"key":"12907","src":"c70fe954d2ec5781","status":"draft","text":"Si Ganti Kulit<br>Gunakan bom asap pada labu untuk membongkar imp yang menyamar!"}
+{"key":"12908","src":"a2a92ae4f1182ed0","status":"draft","text":"Angka <if([lnum1==1],pertama,<if([lnum1==2],kedua,<if([lnum1==3],ketiga,<if([lnum1==4],keempat,<if([lnum1==5],kelima,)>)>)>)>)> adalah... <num(lnum2)>."}
+{"key":"12909","src":"8b329961703e0f32","status":"draft","text":"Kotak tanpa jebakan <if([lnum1==1],pertama,kedua)> ada <sheet(InstanceContentTextData,lnum2,0)>."}
+{"key":"12910","src":"833caa637508aab7","status":"draft","text":"Kotak tanpa jebakan <if([lnum1==1],pertama,kedua)> tersembunyi di ruangan yang nomornya berakhir dengan <num(lnum2)>."}
+{"key":"12911","src":"82c8f6f71cc3391a","status":"draft","text":"di ruang bawah tanah"}
+{"key":"12912","src":"7a79de8f0649fc8d","status":"draft","text":"di lantai dasar"}
+{"key":"12913","src":"ffa3af51ef80d484","status":"draft","text":"di lantai dua"}
+{"key":"12914","src":"471799f90eb846cc","status":"draft","text":"Bagus, bagus! Tapi mari kita lihat nasib kalian di tugas berikutnya!"}
+{"key":"12915","src":"1d2bb12669cfe62a","status":"draft","text":"Rupanya akal kalian masih utuh. Kalau begitu, satu permainan terakhir untuk menguji batas nyali kalian!"}
+{"key":"12916","src":"61a6e0c67d3ce5f0","status":"draft","text":"Penampilan yang mengesankan. Hadiah kalian akan kuberikan, sesuai janji!"}
+{"key":"12917","src":"be49181d9256fbfa","status":"draft","text":"Ketangguhan kalian sungguh luar biasa. Nih, ambil kue kalian!"}
+{"key":"12918","src":"c5d7f437e867eb74","status":"draft","text":"Tapi ingat, wahai para pemberani: kami takkan selembut ini di kunjungan berikutnya!"}
+{"key":"12919","src":"48826cc6312bcaaa","status":"draft","text":"Ada enam peti labu tersembunyi di manor ini. Temukan semuanya untuk menang!"}
+{"key":"12920","src":"982be8ce188b51e5","status":"draft","text":"Bisakah kalian menemukan dan membuka peti labu? Sebutkan lima angka untuk menghapus kuncinya..."}
+{"key":"12921","src":"036d54ad4bab7816","status":"draft","text":"Lima angka mungil...bersembunyi di sana-sini..."}
+{"key":"12922","src":"ce957edbea15445d","status":"draft","text":"Pola-pola gaib telah kugoreskan di lantai empat ruangan."}
+{"key":"12923","src":"3d5bfc2bf3993e7d","status":"draft","text":"Hanya bila ada makhluk fana berdiri di setiap lingkaran, kalian kubebaskan dari tugas ini!"}
+{"key":"12924","src":"bf7b17e3f94056d5","status":"draft","text":"Ciduk bara api itu dan nyalakan jack-o'-lantern!"}
+{"key":"12925","src":"a49326294534d1dd","status":"draft","text":"Nyalakan empat sebelum waktu habis!"}
+{"key":"12926","src":"479b57dacedb57f9","status":"draft","text":"Jelajahi manor ini, cari keranjang, dan ambil kudapan di dalamnya!"}
+{"key":"12927","src":"5e576a2b3f265d7e","status":"draft","text":"Ada keranjang yang isinya banyak, ada yang sedikit. Bisakah kalian menemukan lima belas kue tepat waktu?"}
+{"key":"12928","src":"e8a75513b9a0bc26","status":"draft","text":"Menyelinaplah di manor ini dan temukan kotak tanpa jebakan!"}
+{"key":"12929","src":"11fcbde08fd6ebb9","status":"draft","text":"Hanya dua yang aman, dan ada petunjuk untuk memandu kalian. <italic(1)>Boleh<italic(0)> juga pakai firasat, tentu saja..."}
+{"key":"12930","src":"3eb875b7383ce549","status":"draft","text":"Labu bertebaran, tapi hanya satu yang palsu, hasil penyamaran!"}
+{"key":"12931","src":"5aefef8e67945a13","status":"draft","text":"Manfaatkan bom asap, dan cari warna biru yang mencurigakan..."}
+{"key":"12932","src":"53a94e1d37280efe","status":"draft","text":"Selamat datang di manor berhantu kami! Selesaikan tiga tugasku yang mengerikan, dan kalian akan mendapat hadiah!"}
+{"key":"12933","src":"544a7b90be01f2a1","status":"draft","text":"Berburu Labu"}
+{"key":"12934","src":"11eb1bf41e6131e3","status":"draft","text":"Pembobol Peti"}
+{"key":"12935","src":"c244ed6acd871071","status":"draft","text":"Lingkaran Arcane"}
+{"key":"12936","src":"00f9c1ade50199a7","status":"draft","text":"Nyalakan Lentera"}
+{"key":"12937","src":"27ee9fd265eeeb4b","status":"draft","text":"Berburu Kue"}
+{"key":"12938","src":"1bcb932e9a58d20d","status":"draft","text":"Kotak Kejutan"}
+{"key":"12939","src":"2543317229a784d0","status":"draft","text":"Si Ganti Kulit"}
+{"key":"12940","src":"72b9498afa418629","status":"draft","text":"Hantu Circus akan melumpuhkan sesaat siapa pun yang mereka lihat─pengalaman yang menguras meter kewarasanmu."}
+{"key":"12941","src":"98d0d63398f2561b","status":"draft","text":"Meter ini dipakai bersama oleh seluruh party. Begitu mencapai nol, kalian akan dikeluarkan dari instance."}
+{"key":"18700","src":"e4ea10123be1c058","status":"draft","text":"Selesaikan ujian pertama"}
+{"key":"18701","src":"2c0c76fbac1ed78d","status":"draft","text":"Selesaikan ujian kedua"}
+{"key":"18702","src":"d046970a107b7d62","status":"draft","text":"Hingga Mog Memisahkan Kita"}
+{"key":"18703","src":"a2d7d20eda3e11ad","status":"draft","text":"Dua Kartu Satu Hati"}
+{"key":"18704","src":"537a73991a0efcc7","status":"draft","text":"Selamat datang di Valentione's Ceremony, kupo."}
+{"key":"18705","src":"a2b96625c5597f1f","status":"draft","text":"Di sini, kalian berdua akan menjalani dua ujian.<br>Dari hasilnya, kami akan tahu seberapa cocok kalian berdua."}
+{"key":"18706","src":"41525be46b4744dc","status":"draft","text":"Yang pertama, “Hingga Mog Memisahkan Kita.”<br>Aturannya sederhana: lewati labirinnya, kupo."}
+{"key":"18707","src":"ef2f5fa290dc5f76","status":"draft","text":"Tapi jangan sampai kalian terpisah terlalu jauh,<br>atau <colortype(500)><edgecolortype(501)>Afinitas<edgecolortype(0)><colortype(0)> kalian akan melemah!"}
+{"key":"18708","src":"ac360a760586e842","status":"draft","text":"Berikutnya, “Dua Kartu Satu Hati.”<br>Bekerja samalah mencari pasangan kartu yang sama, kupo."}
+{"key":"18709","src":"d93427ba35337531","status":"draft","text":"Awas: salah memilih kartu ada hukumannya."}
+{"key":"18710","src":"f2595abac5ffe0f1","status":"draft","text":"Silakan mulai, kupo!"}
+{"key":"18711","src":"f2595abac5ffe0f1","status":"draft","text":"Silakan mulai, kupo!"}
+{"key":"18712","src":"7926422b22c5f974","status":"draft","text":"Kalian berhasil, kupo!"}
+{"key":"18713","src":"5611d6e46784b98d","status":"draft","text":"Selesai sudah ujian kedua, kupo!<br>Kami sudah melihat semua yang perlu dilihat!"}
+{"key":"18714","src":"44bcf3d1f1b7c28e","status":"draft","text":"Dan sekarang, saat yang kalian tunggu-tunggu..."}
+{"key":"18715","src":"aa155cb313ec5eca","status":"draft","text":"Seberapa kuat ikatan kalian selama ujian?<br>Semuanya akan terungkap, kupo!"}
+{"key":"18716","src":"0b405741fb9cbc4e","status":"draft","text":"Afinitas kalian ibarat kupo nut busuk.<br>Musuh bebuyutanku pun takkan kudoakan begitu, kupo."}
+{"key":"18717","src":"f21b99074e1cbfbc","status":"draft","text":"Afinitas kalian ibarat kupo nut biasa.<br>Bisa lebih baik, tapi tetap akan kumakan, kupo."}
+{"key":"18718","src":"27d459003b047915","status":"draft","text":"Afinitas kalian ibarat kupo nut yang montok.<br>Para moogle sampai bermalm-malm jauhnya pasti iri!"}
+{"key":"18719","src":"765e4764e7547cc0","status":"draft","text":"Y-Ya ampun, ini sungguh keajaiban!<br>Kalau afinitas kalian kupo nut, inilah kupo nut emas dalam legenda!"}
+{"key":"18720","src":"d45eca08cc055f60","status":"draft","text":"Berangkatlah, kupo! Ujian pertama menanti!"}
+{"key":"18723","src":"b777c12894776a31","status":"draft","text":"Eh, yah... Setidaknya kalian lolos ujian pertama, kupo. Itu pasti ada nilainya."}
+{"key":"18724","src":"2d4a87aa9418ee83","status":"draft","text":"Selamat, kalian lolos ujian pertama, kupo. Lumayan, tapi masih bisa lebih baik lagi."}
+{"key":"18725","src":"1c2614960a1f8492","status":"draft","text":"Selamat, kalian lolos ujian pertama, kupo! Harus kuakui, kerja sama kalian mengesankan!"}
+{"key":"18726","src":"5d79c43493842f19","status":"draft","text":"Nah, karena aku moogle yang baik hati,<br>ini sedikit bantuan untuk permulaan."}
+{"key":"18727","src":"94ffae3c884c09cb","status":"draft","text":"Maju terus, kupo! Ujian kedua menanti!"}
+{"key":"18728","src":"bb2c117320972ebf","status":"draft","text":"Kuperlihatkan sekilas, ya. Jangan bilang siapa-siapa, oke, kupo?"}
+{"key":"18731","src":"6a54c63a90e80f02","status":"draft","text":"Pandangi baik-baik sebelum kusimpan lagi."}
+{"key":"18733","src":"e80a96a44d6628ac","status":"draft","text":"Bagus, kupo! Teruskan tebakan jitu kalian!"}
+{"key":"18735","src":"c49e5bcad1715685","status":"draft","text":"Wah, kalian tidak salah sekali pun! Luar biasa, kupo!"}
+{"key":"18736","src":"98651739df508c37","status":"draft","text":"Sayang sekali, kupo. Kalian harus fokus dan bekerja sama."}
+{"key":"18738","src":"abf14795afea4462","status":"draft","text":"Semua kartu sudah berpasangan. Bagus sekali, kupo!"}
+{"key":"18739","src":"e35b3c1730da6144","status":"draft","text":"Selesailah Valentione's Ceremony ini.<br>Kami tunggu kedatangan kalian lagi, kupo!"}
+{"key":"21100","src":"d0e56f924adcdf68","status":"draft","text":"Oke, <split(<string(gstr1)>, ,1)>, saatnya pakai kekuatan barumu."}
+{"key":"21101","src":"0e411334bfbfe143","status":"draft","text":"Sebentar juga kau terbiasa. Garuda bakal pusing melihat kita warp ke sana kemari!"}
+{"key":"21102","src":"e107f1a7032188e7","status":"draft","text":"Siap-siap, <split(<string(gstr1)>, ,1)>! Kita warp dan serang bareng!"}
+{"key":"21103","src":"03ef2a085b1a758a","status":"draft","text":"Nah, itu baru kerja sama! Teruskan!"}
+{"key":"21104","src":"91a78e2849af5bb9","status":"draft","text":"Nggak mempan─kita harus menyerang serentak. Ikuti aku!"}
+{"key":"21105","src":"86188e4e0a97a0eb","status":"draft","text":"Ada yang gawat mau datang! Cepat, menjauh!"}
+{"key":"21106","src":"c3925c474383be78","status":"draft","text":"Lari nggak bakal sempat! Warp ke pilar!"}
+{"key":"21107","src":"57cd7574b8eb76b3","status":"draft","text":"Dasar kepa─! Bertahanlah, <split(<string(gstr1)>, ,1)>!"}
+{"key":"21108","src":"83ba65171d5196b9","status":"draft","text":"Sisanya serahkan padaku!"}
+{"key":"21109","src":"a77a42cef06df161","status":"draft","text":"Heh, kadang aku kagum sama diriku sendiri."}
+{"key":"21110","src":"ccc7484ce7b08876","status":"draft","text":"Kalahkan Garuda"}
+{"key":"21111","src":"ae61bf1949b59852","status":"draft","text":"Sekarang!"}
+{"key":"21112","src":"fdbedb3e3460ce39","status":"draft","text":"Kenapa harus di sini, sih..."}
+{"key":"23700","src":"d4cf50f5d4668968","status":"draft","text":"<sheet(PlaceName,lnum1,0)><br><switch(lnum2,Rank B,Rank A,Rank S)><br><switch(lnum3,Aktif dalam: <num(lnum4)>:<sec(lnum5)>,Aktif,Dikuasai <icon(51)>,Dikuasai <icon(52)>,Dikuasai <icon(53)>)>"}
+{"key":"26200","src":"00bb7142d45212af","status":"draft","text":"Akan kutiru setiap gerakanmu. Kau menyerang, aku menyerang. Kau merapal spell, aku pun merapal spell."}
+{"key":"26201","src":"73a4fe0ed257a56b","status":"draft","text":"...Jadi kau mau tidak berbuat apa-apa, dengan sempurna? Siasat cerdik, tapi masih ada seisi Masked Carnivale yang bisa kutiru."}
+{"key":"26203","src":"46b352cebff60637","status":"draft","text":"Kenapa lama sekali!? Hentikan pentas senimu dan incar lehernya, persis seperti caraku menyelesaikan urusan!"}
+{"key":"26204","src":"412aac1a1889d880","status":"draft","text":"Baiklah. Akan kutiru caramu “menyelesaikan urusan.”"}
+{"key":"26205","src":"e1f6f95acf6264db","status":"draft","text":"Saksikanlah hakikat peniruan...<br>Serangan sihirmu kubalas dengan sihir pula!"}
+{"key":"26206","src":"9a1d0e0949ebe7f1","status":"draft","text":"Apa pun yang kaubisa, aku lebih bisa...<br>Pukulan dibalas pukulan!"}
+{"key":"26600","src":"cd9558acfc386bd3","status":"draft","text":"Ronde"}
+{"key":"30700","src":"eef721c8e6ebd782","status":"draft","text":"Capai ruang bermain"}
+{"key":"30701","src":"bcb509caa8ad1963","status":"draft","text":"Tuntaskan ruang bermain"}
+{"key":"30702","src":"7ecb02f2e32b6a1c","status":"draft","text":"Capai ruang jamuan"}
+{"key":"30703","src":"b5c0f95fc9dc9561","status":"draft","text":"Tuntaskan ruang jamuan"}
+{"key":"30704","src":"64c134d1341d16a5","status":"draft","text":"Capai ruang dansa"}
+{"key":"30705","src":"96dd2b60765996a8","status":"draft","text":"Gagalkan ritual Papa Gruff"}
+{"key":"30706","src":"ef61a41a5c6a15f3","status":"draft","text":"Anda sudah di dalam? Bagus sekali! Saya akan membantu sekuat tenaga menggagalkan rencana keji keluarga Gruff!"}
+{"key":"30707","src":"d8d5d057d96b3e5c","status":"draft","text":"Jangan lupa gunakan lentera iblis dari saya kalau Anda bertemu voidsent!"}
+{"key":"30708","src":"6b27f65bbf6bbcc3","status":"draft","text":"Dan kalau Anda menemukan jiwa yang tersesat, percikkan air suci banyak-banyak untuk menuntunnya kembali ke alam fana."}
+{"key":"30709","src":"76fc71a022cd12d4","status":"draft","text":"Makhluk-makhluk itu haus akan jiwa. Tetaplah tenang dan waspada!"}
+{"key":"30710","src":"31ddf23d34f13fe5","status":"draft","text":"Hore! Ada teman baru buat main!"}
+{"key":"30711","src":"1a0df334328af598","status":"draft","text":"Selamat datang di jamuanku, teman-teman. Mari bergabung di ruang makan supaya aku─eh, supaya kita <italic(1)>semua<italic(0)> bisa berpesta."}
+{"key":"30712","src":"90bfef19e37600e5","status":"draft","text":"Beraninya kalian merusak jamuan kami!? Kalian akan membayarnya dengan nyawa─bukan, dengan jiwa kalian!"}
+{"key":"30713","src":"da69da254412cdea","status":"draft","text":"Jiwa Terselamatkan"}
+{"key":"30714","src":"58b3f54746aa105a","status":"draft","text":"Kalian pikir bisa lolos setelah mencuri semua jiwa berhargaku!? Tidak akan!"}
+{"key":"30715","src":"ae9bb0d14cbfad58","status":"draft","text":"Oh, betapa susah payahnya aku mengumpulkan jiwa-jiwa itu! Kalian akan menyesal telah menentang Rumah Gruff!"}
+{"key":"30716","src":"587b83992e35b75b","status":"draft","text":"Bah! Membebaskan segelintir jiwa takkan mengganggu rencanaku. Sebentar lagi, Malam Kesetanan akan tiba!"}
+{"key":"30717","src":"dd6a73431bc9bbf2","status":"draft","text":"Rupanya ada tamu tak diundang. Tapi tak apa─tak ada pengacau yang bisa menghentikan rencanaku!"}
+{"key":"30718","src":"c5f30aa68a10ca4c","status":"draft","text":"Oh, teman baru! Ayo main bareng di sini─selama-lamanya dan selama-lamanya dan selama-lamanya dan..."}
+{"key":"30719","src":"ab1d60f6599e6a28","status":"draft","text":"Buka peti labu sebanyak-banyaknya supaya menang! Tapi awas yang bisa meledak! Hahaha, pasti seru!"}
+{"key":"30720","src":"e059d6574f822f60","status":"draft","text":"Wah, kamu jago main ini! Janji main lagi sama aku, ya?"}
+{"key":"30721","src":"1cc79b2f6198c083","status":"draft","text":"Peti Dibuka"}
+{"key":"30722","src":"6d92bb9b5e5d07c3","status":"draft","text":"Salam, sahabatku tersayang. Makanlah sampai kenyang. Kami ingin jiwamu montok saat kami lahap nanti..."}
+{"key":"30723","src":"9372f9116d92ec89","status":"draft","text":"Makan malam sudah siap! Ayo santap, semuanya!"}
+{"key":"30724","src":"13a9a20bfbc02de0","status":"draft","text":"Kalian suka, ya? Bagus! Jiwa kalian bakal lezat sekali sekarang..."}
+{"key":"30725","src":"fed1f2e4a9230f5d","status":"draft","text":"Suasana Hati Mama Gruff"}
+{"key":"30726","src":"0bdc4c684a34c43f","status":"draft","text":"Dasar pengacau! Kalian takkan keluar dari sini hidup-hidup!"}
+{"key":"30727","src":"df33ba03250d24d5","status":"draft","text":"Tak salah lagi, ini ritual untuk mendatangkan Malam Kesetanan. Selamatkan jiwa sebanyak mungkin dan hentikan ritualnya!"}
+{"key":"30728","src":"50435412e8a97204","status":"draft","text":"Kalian lebih merepotkan daripada dugaanku. Baiklah! Akan kupanen sendiri jiwa yang kubutuhkan!"}
+{"key":"30729","src":"3d824d44ec28a4a2","status":"draft","text":"Cuma segitu? Ayolah─setidaknya berusahalah sedikit!"}
+{"key":"30730","src":"2fe4d653be850570","status":"draft","text":"Nah, itu baru seru. Tapi sekarang giliranku!"}
+{"key":"30731","src":"58c584c1598d130a","status":"draft","text":"Wah, kamu sahabat terbaik yang pernah kupunya! Serunya sampai bikin merinding!"}
+{"key":"30732","src":"01180d1c6cc1cfe8","status":"draft","text":"Wah, lenteranya tampaknya manjur. Bagus sekali! Mungkin Anda akan selamat juga."}
+{"key":"30733","src":"89f99d1b8e37daa8","status":"draft","text":"Tolong... Selamatkan aku!"}
+{"key":"30734","src":"f5aef7d1ab693b76","status":"draft","text":"Aku cuma mau pulang..."}
+{"key":"30735","src":"9823a2a95c42b9a9","status":"draft","text":"Hancur! Ritualnya hancur! Kalian akan membayar kelancangan ini..."}
+{"key":"30736","src":"c9c16d567c0c8842","status":"draft","text":"Jiwa Terselamatkan"}
+{"key":"30737","src":"665923786f3775bc","status":"draft","text":"Sepertinya untuk sekarang Anda terpaksa ikut dalam permainan mengerikan ini..."}
+{"key":"30738","src":"8308a64f4c03abe1","status":"draft","text":"Anehnya, makanan itu tampaknya aman sepenuhnya. Saya sarankan Anda makan bagian Anda dan menjaga suasana hati Mama Gruff."}
+{"key":"30739","src":"b5911656ef28d54d","status":"draft","text":"Kerja bagus! Sudah banyak jiwa yang Anda selamatkan. Teruskan, dan dia tak punya pilihan selain menghentikan ritualnya!"}
+{"key":"32900","src":"52c2ebfab1ad13f3","status":"draft","text":"Aku sudah berbaik hati menyiapkan panggung yang <italic(1)>menyetrum<italic(0)> untukmu."}
+{"key":"32901","src":"1e119c6f313ca6d5","status":"draft","text":"Kenalkan, salah satu ciptaanku. Mungkin dia agak <italic(1)>merepotkan<italic(0)>."}
+{"key":"32902","src":"98396ce77bedbdf2","status":"draft","text":"Garlond akan kujatuhkan, tapi kau dulu yang harus kuhancurkan!"}
+{"key":"32903","src":"fc813575c76dc5e6","status":"draft","text":"\\<terengah> Aku tak sudi...hidup di bawah bayang-bayang orang lain!"}
+{"key":"32904","src":"b2545921ec96e3fd","status":"draft","text":"Mari berdansa, jagoan Eorzea."}
+{"key":"32905","src":"3499b8b0fbff9bcd","status":"draft","text":"Mengesankan! Sekarang giliran<italic(1)>ku<italic(0)>!"}
+{"key":"32906","src":"eaaff6b7865cf6f3","status":"draft","text":"Tahu dirilah!"}
+{"key":"32907","src":"0d2e5324326bd2df","status":"draft","text":"Mari, kita lihat apakah kau sanggup menyelesaikan apa yang kaumulai."}
+{"key":"32908","src":"fd51dcfeb76c464f","status":"draft","text":"Eorzea adalah hakku!"}
+{"key":"32909","src":"58783ad019408e37","status":"draft","text":"Kau masih sanggup berdiri... Baiklah kalau begitu!"}
+{"key":"32910","src":"30a211d2c07b40aa","status":"draft","text":"Capai command chamber"}
+{"key":"32911","src":"b5f709c75d3c26b9","status":"draft","text":"Tuntaskan command chamber"}
+{"key":"32912","src":"2ff49a4724dc13f8","status":"draft","text":"Capai Laboratorium Primum"}
+{"key":"32913","src":"cb4df54818e7884d","status":"draft","text":"Tuntaskan Laboratorium Primum"}
+{"key":"32914","src":"18c1a3905e77f0e5","status":"draft","text":"Capai Echelon"}
+{"key":"32915","src":"3e4cee7365ce44c0","status":"draft","text":"Kalahkan Gaius van Baelsar"}
+{"key":"32916","src":"0a811903488d9802","status":"draft","text":"Baik, akan kuperiksa peralatan ini, siapa tahu ada informasi. Maju terus─nanti kukabari kalau ada temuan."}
+{"key":"32917","src":"18d8567850f73744","status":"draft","text":"Wah, wah, lihat ini! Ini zirah yang kita pinjam waktu misi di Castrum Centri!"}
+{"key":"32918","src":"809a24d487c2edf2","status":"draft","text":"Kalau ini bukan takdir, entah apa namanya! Ayo, naiklah dan mengamuklah sepuasmu!"}
+{"key":"32919","src":"e75522da09d99965","status":"draft","text":"Kalau kau tak mau tunduk, maka kau akan dihancurkan!"}
+{"key":"32920","src":"d4268f1d3b9a8682","status":"draft","text":"Kita harus turun. Mestinya ada terminal lift di depan sana."}
+{"key":"32921","src":"6d9fd89aee8ce488","status":"draft","text":"Ini dia. Kau jalan duluan saja, aku menyusul setelah melihat-lihat sebentar."}
+{"key":"33200","src":"4f0eaa246fccb092","status":"draft","text":"Ultima Weapon telah melahap kekuatan para eikon! Tak ada yang sanggup melawannya!"}
+{"key":"33201","src":"d897d5485069b07a","status":"draft","text":"Tunduklah pada badai!"}
+{"key":"33202","src":"fdb703bc49a1b955","status":"draft","text":"Angin tunduk pada perintahku!"}
+{"key":"33203","src":"b461f2fafaad8915","status":"draft","text":"Tak ada yang bisa menembus badai yang mengamuk ini!"}
+{"key":"33204","src":"aefe1faa37511e79","status":"draft","text":"Musuhmu adalah Kegelapan berbalut baja. Jika engkau hendak menang, berpalinglah kepada Cahaya."}
+{"key":"33205","src":"a99502dee8cf205f","status":"draft","text":"Esensi Titan...tercabut dari Ultima Weapon!?"}
+{"key":"33206","src":"54e33a7dd9d6bdbc","status":"draft","text":"Tak masalah─ia masih menyimpan kekuatan eikon lain!"}
+{"key":"33207","src":"f84e8188c6335c9a","status":"draft","text":"Berlututlah pada keperkasaan bumi!"}
+{"key":"33208","src":"84a1e7bd2399a7d6","status":"draft","text":"Bumi pun tunduk di tanganku!"}
+{"key":"33209","src":"499cbcab74dcc0d3","status":"draft","text":"Terkuburlah di dalam tanah!"}
+{"key":"33210","src":"68c4b91045853cde","status":"draft","text":"Sekali lagi, pembawa kristal. Berpalinglah kepada Cahaya untuk menaklukkan Kegelapan."}
+{"key":"33211","src":"caa41b6f7bf05bad","status":"draft","text":"Garuda juga!? Mustahil!"}
+{"key":"33212","src":"82072ccc956f9150","status":"draft","text":"Tapi kekuatan eikon dalam Ultima Weapon belum habis!"}
+{"key":"33213","src":"f6e33d63c266f239","status":"draft","text":"Menyerahlah pada api!"}
+{"key":"33214","src":"c2332267343ed026","status":"draft","text":"Jadi inilah kekuatan sang pembantai eikon..."}
+{"key":"33215","src":"9b5ca065eb8ce155","status":"draft","text":"Baiklah, mari kita lihat nasibmu saat penghambat daya Ultima Weapon dilepaskan!"}
+{"key":"33216","src":"bbae19e7934c5cfc","status":"draft","text":"Yang tersisa darimu hanyalah abu!"}
+{"key":"33217","src":"0512ecdcd621fa07","status":"draft","text":"Jangan menyerah kepada Kegelapan, anakku. Berdoalah kepada Kristal dengan segenap jiwamu."}
+{"key":"33218","src":"bc48cb5778955cfe","status":"draft","text":"Tidak! Bagaimana...bagaimana kau melakukannya!?"}
+{"key":"33219","src":"f9cd595f1c031dad","status":"draft","text":"Kita tuntaskan ini untuk selamanya!"}
+{"key":"33220","src":"e73a3c3d16ad9fc1","status":"draft","text":"Aku tak butuh kekuatan eikon untuk mengalahkanmu! Saksikanlah kekuatan <italic(1)>sejati<italic(0)>!"}
+{"key":"33221","src":"348888e6d802f11a","status":"draft","text":"Ini sungguh...tak terduga. Kekuatanmu besar, itu kuakui."}
+{"key":"33222","src":"d134b43b661682da","status":"draft","text":"Namun, kekuatanmu bukan kekuatan seorang penguasa! Itulah beda kita─dan beda itulah yang menjamin kemenanganku!"}
+{"key":"33223","src":"7d7f86849c5b4c63","status":"draft","text":"U-Ultima!? Terkutuk kau, Ascian!"}
+{"key":"33224","src":"09c5d203317f6f73","status":"draft","text":"Berapa banyak lagi kehancuran sampai kau puas!?"}
+{"key":"33225","src":"ad93ff270bb4a3ad","status":"draft","text":"Kekuatanku tak cukup...untuk melindungimu lagi..."}
+{"key":"33226","src":"cf6cc9895c8d1ca4","status":"draft","text":"Jangan biarkan sihir keji itu terwujud...agar Kegelapan tak berjaya!"}
+{"key":"33227","src":"0dbe2a93801c209b","status":"draft","text":"Ultima meledak dalam 20 detik."}
+{"key":"33228","src":"48f700bf5f841ca6","status":"draft","text":"Ultima meledak dalam 10 detik."}
+{"key":"33229","src":"49dba82a36900cff","status":"draft","text":"Ultima meledak dalam 5 detik."}
+{"key":"33234","src":"2a8a3766baa9fa62","status":"draft","text":"Waktumu sudah habis, Hydaelyn!"}
+{"key":"33235","src":"244a862f69aed4b9","status":"draft","text":"Dengar... Rasakan... Pikirkan..."}
+{"key":"33300","src":"36aa264269e92412","status":"draft","text":"Capai confession chamber"}
+{"key":"33301","src":"24bb667eaf5ef028","status":"draft","text":"Tuntaskan confession chamber"}
+{"key":"33302","src":"c7608a16d3920442","status":"draft","text":"Capai Fool's Rest"}
+{"key":"33303","src":"ca66d58974be944f","status":"draft","text":"Tuntaskan Fool's Rest"}
+{"key":"33304","src":"6e9f3b82e4b59e96","status":"draft","text":"Capai abacination chamber"}
+{"key":"33305","src":"0a327501eac975e2","status":"draft","text":"Kalahkan Graffias"}
+{"key":"33400","src":"5b86d43b3038c44c","status":"draft","text":"Takkan kubiarkan siapa pun menentang Lord van Baelsar!"}
+{"key":"33401","src":"5434e2b874e20f9d","status":"draft","text":"Seperti penantang lain yang tak terhitung banyaknya, kau akan tumbang di hadapanku!"}
+{"key":"33402","src":"b7c074dadc1164c2","status":"draft","text":"Perisaiku tak tertembus!"}
+{"key":"33403","src":"41358e69c444a157","status":"draft","text":"Kekalahanmu akan membawa penaklukan mulia Lord van Baelsar selangkah lebih dekat ke kemenangan!"}
+{"key":"33404","src":"60c462e010a9aebb","status":"draft","text":"Ugh... Jadi inilah kekuatan orang yang menaklukkan Titan..."}
+{"key":"33405","src":"736094a033adc9bd","status":"draft","text":"Izinkan kami membantu, Tuanku!"}
+{"key":"33406","src":"b2a03345bf98c59d","status":"draft","text":"Apa? Bukankah kalian sudah kuperintahkan pergi!"}
+{"key":"33407","src":"229d4bc60503932a","status":"draft","text":"Maafkan kami, Tuanku, tapi kami tak tega membiarkan Anda menghadapi musuh sendirian!"}
+{"key":"33409","src":"17e1e0d6f38e7fa2","status":"draft","text":"Keteguhan dan keberanian kalian takkan sia-sia! Aku bersumpah!"}
+{"key":"33410","src":"78da11c4b0eccd1c","status":"draft","text":"Demi kemenangan dan pembalasan, akan kutumbangkan kau!"}
+{"key":"33414","src":"ef1dc1a50bb42dee","status":"draft","text":"Hah, kena kau!"}
+{"key":"33415","src":"177f9dc9aca4127f","status":"draft","text":"Kita akan mati bersama, di tengah kobaran api!"}
+{"key":"33416","src":"bf43f3cd11946cca","status":"draft","text":"Rasa sakit apa pun takkan melepaskan cengkeramanku!"}
+{"key":"33417","src":"50f7d4b7652d0e29","status":"draft","text":"Ungh... Kau takkan lolos..."}
+{"key":"33418","src":"52c3c6e0f63a1e42","status":"draft","text":"Beristirahatlah, prajuritku... Aku segera menyusul..."}
+{"key":"33419","src":"c83b1d4021bfbe9e","status":"draft","text":"\\<terengah> \\<terengah> Tamat sudah... Sekuat apa pun kau, kau takkan selamat dari ini!"}
+{"key":"33420","src":"4cc2e5508cd0a8d5","status":"draft","text":"Kalahkan Rhitahtyn sas Arvina"}
+{"key":"33421","src":"f8bf1f1920b48213","status":"draft","text":"Kalahkan anak buah Rhitahtyn"}
+{"key":"33422","src":"4812c746901ddd78","status":"draft","text":"Kalahkan lagi Rhitahtyn sas Arvina"}
+{"key":"33423","src":"7df75fcc0bc04ada","status":"draft","text":"Lari, sialan! Lari selagi kalian bisa!"}
+{"key":"33424","src":"323ac4b208d1f066","status":"draft","text":"Akan kutunjukkan teknik warisan tanah kelahiranku!"}
+{"key":"33425","src":"7ed95f34b15533d5","status":"draft","text":"Kau tak menahan diri! Baiklah, aku pun takkan menahan diri!"}
+{"key":"33426","src":"0a8279afb245cacf","status":"draft","text":"Abaikan rasa sakit... Nyalakan amarah... Dan bertarunglah seganas api yang mengamuk!"}
+{"key":"33427","src":"7ce0a84a2adcd366","status":"draft","text":"Jangan harap ada belas kasihan dariku!"}
+{"key":"33429","src":"bc95c41229d97a34","status":"draft","text":"Alarm sudah kami bunyikan sesuai perintah Anda...dan kini kami ingin bertempur bersama Anda!"}
+{"key":"33500","src":"b72941e0f0b789d1","status":"draft","text":"Capai central crossing"}
+{"key":"33501","src":"be077f166032a30e","status":"draft","text":"Tuntaskan central crossing"}
+{"key":"33502","src":"128a46fc7297a63a","status":"draft","text":"Capai Area V"}
+{"key":"33503","src":"ff4b7d6f09cc6a1e","status":"draft","text":"Tuntaskan Area V"}
+{"key":"33504","src":"a4088ccd09cc30a7","status":"draft","text":"Capai parade ground"}
+{"key":"33505","src":"5b26801164eee97f","status":"draft","text":"Kalahkan Livia sas Junius"}
+{"key":"33506","src":"78993e542bf1658c","status":"draft","text":"Ini Cid. Kuulangi, tujuan kita mematikan medan magitek."}
+{"key":"33507","src":"fbc45e30321b87bf","status":"draft","text":"Kalau kau bisa mengalihkan perhatian mereka─maksudku, mengacau habis-habisan─aku akan mencari generatornya."}
+{"key":"33508","src":"c95535f3fe321ec4","status":"draft","text":"<split(<string(gstr1)>, ,1)>, bagaimana keadaanmu? ...Jalan buntu, katamu? Sepertinya aku tahu kau di mana."}
+{"key":"33509","src":"9dd1526c542b9bac","status":"draft","text":"Ada saluran pembuangan di dekat situ. Cari dan lompatlah ke dalam, nanti kau keluar di sektor lain."}
+{"key":"33510","src":"81d17b874ac43df8","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ada pesawat serbu di dekatmu! Awas tembakannya!"}
+{"key":"33511","src":"e3bbf5e562cec2b0","status":"draft","text":"Kendali sistem keamanannya sudah kutemukan. Tunggu sebentar, kumatikan penghalangnya."}
+{"key":"33512","src":"1d2e876cc40c6198","status":"draft","text":"Pintu baja lagi, ya? Untung aku bawa alat yang pas. Mundurlah!"}
+{"key":"33513","src":"d69bf24a7988ed7e","status":"draft","text":"Ayo, generator medannya mestinya tak jauh di depan!"}
+{"key":"33514","src":"26c03489fab8f1a1","status":"draft","text":"Itu dia! Sibukkan musuh sementara aku melumpuhkannya!"}
+{"key":"33515","src":"837f4beae69a61f9","status":"draft","text":"Kau <italic(1)>takkan<italic(0)> merampas apa pun lagi dariku!"}
+{"key":"33516","src":"c711fb28b97d3585","status":"draft","text":"Derita yang kutanggung akan kubalaskan kepadamu seratus kali lipat!"}
+{"key":"33517","src":"daa0f271b21ba066","status":"draft","text":"Kau telah membuatku <italic(1)>murka<italic(0)>!"}
+{"key":"33518","src":"1ed3cb49228f1c9b","status":"draft","text":"Hmph, kau tangguh, itu kuakui."}
+{"key":"33519","src":"090aa890a31d95c3","status":"draft","text":"Tapi sebentar lagi kau akan kuremukkan!"}
+{"key":"33520","src":"d7eecaa05124a91d","status":"draft","text":"Kau takkan mengalahkanku! <italic(1)>Takkan pernah<italic(0)>!"}
+{"key":"33521","src":"7afc8633ccbe77bb","status":"draft","text":"Kabar baiknya, aku juga menemukan zirah magitek. Maju terus─kita bertemu di depan."}
+{"key":"33522","src":"3f0aed7a6b7d06ac","status":"draft","text":"Sial, bala bantuan! Tolong bereskan mereka, ya?"}
+{"key":"33523","src":"cf5bf9bc8f278e72","status":"draft","text":"Kita harus menahan musuh di sini! Semua unit─serang!"}
+{"key":"33524","src":"846b706817c0bf58","status":"draft","text":"Central crossing dikuasai musuh! Minta bala bantuan segera!"}
+{"key":"33525","src":"e308614bd8bfdcef","status":"draft","text":"Gah, terkutuklah orang-orang liar ini! Kerahkan colossus cadangan!"}
+{"key":"33526","src":"27d789c1e1ff8026","status":"draft","text":"Bagaimana mungkin...? B-Bala bantuan! Kami butuh bala bantuan lagi!"}
+{"key":"33700","src":"2f5555454f8c8ecb","status":"draft","text":"Demi bintang ini, aku sendiri yang akan menghadapimu!"}
+{"key":"33701","src":"6a496da2c4a5d5c4","status":"draft","text":"Cukup sudah campur tanganmu! Selamat tinggal, abdi Cahaya!"}
+{"key":"33702","src":"5baa1ab2b775c918","status":"draft","text":"Jangan menyerah, anakku. Berpalinglah kepada Cahaya..."}
+{"key":"33703","src":"1d8c1503d1304313","status":"draft","text":"Dan terimalah kekuatan untuk mengusir Kegelapan!"}
+{"key":"33704","src":"2ba76c5f0f3ed0ed","status":"draft","text":"Kau masih punya kekuatan untuk ikut campur... Terkutuklah Kau, Hydaelyn!"}
+{"key":"33705","src":"0d2a6d5db6c0514c","status":"draft","text":"Tak masalah. Diberkati atau tidak, makhluk tak sempurna seperti kalian takkan bisa mengalahkanku!"}
+{"key":"33706","src":"c6f6fce6a7899857","status":"draft","text":"Kau kuat, kuakui..."}
+{"key":"33707","src":"b2cef43a9886a35d","status":"draft","text":"Jangan hiraukan bujuk rayu Dark Minion. Hanya Cahaya yang sanggup mengusir Kegelapan!"}
+{"key":"33708","src":"e1dc41e24e46c38e","status":"draft","text":"Kalahkan Lahabrea"}
+{"key":"33709","src":"96ca09b454e5b55e","status":"draft","text":"Akan kutunjukkan sihir <italic(1)>sejati<italic(0)>! Api penciptaan─bangkitlah!"}
+{"key":"33710","src":"e2e3bb9e95a68508","status":"draft","text":"Api yang membara, sucikanlah segalanya demi satu-satunya dewa sejati!"}
+{"key":"33711","src":"87d2787b616b800a","status":"draft","text":"Mereka yang tercemar Cahaya tak boleh dibiarkan hidup! Majulah, bayang-bayangku!"}
+{"key":"33712","src":"f1440161b90c1fdf","status":"draft","text":"Tapi ketahuilah, kalau aku binasa, binasa pula makhluk fana yang raganya kutempati."}
+{"key":"33713","src":"2a690930379f12c3","status":"draft","text":"Hmph. Sejak awal perjuanganmu memang sia-sia."}
+{"key":"33800","src":"403d042d4e9c049c","status":"draft","text":"Mogglesguard, angkat senjata! Raja kalian membutuhkan kalian!"}
+{"key":"33801","src":"f2c384352f786ea6","status":"draft","text":"Dengarkan aku, Mogglesguard yang gagah berani! Para penjahat ini harus ditumpas!"}
+{"key":"33802","src":"d9adb4bba8ae73bd","status":"draft","text":"Bertahanlah, Mogglesguard! Bersama-sama kita usir mereka!"}
+{"key":"33803","src":"59a5a7bdecc95e62","status":"draft","text":"Kalian akan membayar dosa kalian terhadap rakyatku!"}
+{"key":"33804","src":"cb9b3f1e4425dcac","status":"draft","text":"Mogglesguard, berkumpul! Kita harus mengusir mereka bersama-sama, kupo!"}
+{"key":"33805","src":"1796f7c29b448c93","status":"draft","text":"Musuh kita tangguh, kupo. Tapi pasti mereka bukan tandingan raja kita!"}
+{"key":"33806","src":"0fe787326737a078","status":"draft","text":"Hidup sang raja, kupo!"}
+{"key":"33807","src":"4f41218a17d017b8","status":"draft","text":"Dan sekarang pertarungan sesungguhnya dimulai!"}
+{"key":"33808","src":"17bc3001ae69d56c","status":"draft","text":"Kemarilah, Mogglesguard-ku! Kita serang serentak!"}
+{"key":"33809","src":"6f5b6cb923a3b751","status":"draft","text":"Kalian akan hancur berkeping-keping, kupo!"}
+{"key":"34800","src":"07f497f8957b712d","status":"draft","text":"Lindungi Holy See of Ishgard"}
+{"key":"34801","src":"d8d353464b0eb2ec","status":"draft","text":"Pukul mundur Dravanian Horde"}
+{"key":"34802","src":"0432495b66e62fb8","status":"draft","text":"Bendung laju Vishap"}
+{"key":"34803","src":"d8d353464b0eb2ec","status":"draft","text":"Pukul mundur Dravanian Horde"}
+{"key":"34804","src":"0432495b66e62fb8","status":"draft","text":"Bendung laju Vishap"}
+{"key":"34805","src":"d8d353464b0eb2ec","status":"draft","text":"Pukul mundur Dravanian Horde"}
+{"key":"34806","src":"0432495b66e62fb8","status":"draft","text":"Bendung laju Vishap"}
+{"key":"34808","src":"d3599fde383b17e6","status":"draft","text":"Mundur dan hindari serangan Vishap"}
+{"key":"34809","src":"cba2c7a239e60fac","status":"draft","text":"Bergabung kembali dengan barisan belakang"}
+{"key":"34810","src":"9f2d813526fe0711","status":"draft","text":"Kalahkan Vishap sebelum semangat para kesatria padam"}
+{"key":"34811","src":"40f8ee1445cd2511","status":"draft","text":"Kita menang hari ini, atau Ishgard runtuh!"}
+{"key":"34812","src":"4f813860e4bc1096","status":"draft","text":"Terimalah Fury ke dalam hati kalian, dan pertahankan jembatan ini sampai titik darah penghabisan!"}
+{"key":"34813","src":"2604f90d39097b5d","status":"draft","text":"Mereka hendak menghancurkan segel Daniffen's Collar. Jangan biarkan seekor naga pun lewat!"}
+{"key":"34814","src":"627a5f4272f1cd17","status":"draft","text":"Suruh barisan belakang menyiapkan meriam!"}
+{"key":"34815","src":"aa3f66e7a3be2623","status":"draft","text":"Semuanya, mundur! Mundur <italic(1)>sekarang<italic(0)>!"}
+{"key":"34816","src":"fa918756c70fcbec","status":"draft","text":"Jangan sampai dia mencapai pelindungnya! Bertahanlah!"}
+{"key":"34817","src":"687c48a09d76bfd4","status":"draft","text":"Ingatlah untuk apa kita bertempur!"}
+{"key":"34818","src":"f8e6b24fd563a2b0","status":"draft","text":"Mundur, dan susun barisan! Pertempuran ini belum kalah!"}
+{"key":"34819","src":"79aa0e061b7f2faa","status":"draft","text":"Kita... Kita kalah... Ishgard akan terbakar..."}
+{"key":"34820","src":"b74552a048c327a8","status":"draft","text":"Segel terakhir melemah. Cepat, kita harus mengakhirinya sekarang!"}
+{"key":"34821","src":"41be32bd453f633a","status":"draft","text":"Kitalah perisai pelindung Holy See! Sekalipun harus mengorbankan segalanya, mereka tak boleh lewat!"}
+{"key":"34822","src":"890979ec470d3043","status":"draft","text":"Jadi mereka mau mengalahkan kita dengan jumlah?"}
+{"key":"34823","src":"148edacd0dbd6e9b","status":"draft","text":"Untung aku nggak bisa berhitung!"}
+{"key":"34825","src":"ab5023674c996a85","status":"draft","text":"Pemimpin mereka harus dikalahkan, apa pun taruhannya!"}
+{"key":"34826","src":"fd96bb9ff8d98789","status":"draft","text":"Mundur! Tak ada lagi yang bisa dilakukan di sini."}
+{"key":"34827","src":"51e36e1f0ca58fd6","status":"draft","text":"Segel kedua telah runtuh!"}
+{"key":"34828","src":"370c6dd2cafeaeff","status":"draft","text":"Segel pertama telah jebol!"}
+{"key":"34829","src":"b85991169245a0ef","status":"draft","text":"Bertahanlah! Kalau pelindung ini runtuh, Ishgard akan menjadi lautan api!"}
+{"key":"34830","src":"f2d74c714a983a2e","status":"draft","text":"Para dragoon, angkat senjata! Jangan beri musuh ampun!"}
+{"key":"34831","src":"3fc43e2316c118dc","status":"draft","text":"Mereka akan merasakan murka sang Azure Dragoon!"}
+{"key":"34833","src":"ccb61833446aa5da","status":"draft","text":"Kerahkan segalanya!"}
+{"key":"34834","src":"b2dbe0f565aaebfb","status":"draft","text":"Musuh kita punya kelemahan! Terus serang!"}
+{"key":"34835","src":"0180a38c84fab530","status":"draft","text":"Pusatkan serangan pada naga berzirah itu!"}
+{"key":"34836","src":"d170989339d3a2c4","status":"draft","text":"Kulit tebal saja takkan cukup untuk mengalahkan kita."}
+{"key":"34837","src":"95f2f290514f5045","status":"draft","text":"Panas neraka ini, sialan!"}
+{"key":"34838","src":"874107d094f91768","status":"draft","text":"Ishgard takkan runtuh. Tidak hari ini!"}
+{"key":"34840","src":"659373d3b12f9b5c","status":"draft","text":"Aku... Aku tak sanggup bertahan lebih lama..."}
+{"key":"34841","src":"708779c92a712f12","status":"draft","text":"Biar kami yang mengurus di sini, <split(<string(gstr1)>, ,1)>. Mundurlah dan bantu yang lain menjaga segel."}
+{"key":"34842","src":"6cce784455496c2a","status":"draft","text":"Di sini sudah ditangani aku dan Yda. <split(<string(gstr1)>, ,1)>, kau harus pergi ke segel terakhir."}
+{"key":"36100","src":"d21170a5b38f1e28","status":"draft","text":"Selamat datang, selamat datang semuanya, di Clockwork Castletown milik Kageyama! Gahahaha!"}
+{"key":"36101","src":"f57e41b11495ff7a","status":"draft","text":"Api dan perkelahian adalah kembangnya Kugane! Ayo, hibur aku, rakyat jelata!"}
+{"key":"36102","src":"247cbefb4bb6695e","status":"draft","text":"Hm, kurang gaduh, kurang seru... Mulai paradenya!"}
+{"key":"36103","src":"2ee34c042dd62cee","status":"draft","text":"Menarilah, bonekaku, menari! Tapi awas langkah kalian..."}
+{"key":"36104","src":"9d6be7f3512507d4","status":"draft","text":"Hei, jangan harap mesin jam mengerjakan semuanya untuk kalian."}
+{"key":"36105","src":"38856d62ffc15525","status":"draft","text":"Oh, koinku jatuh. Eh, jatuh lagi. Dan lagi!"}
+{"key":"37300","src":"40af7968b9ac283b","status":"draft","text":"Berani-beraninya kau berdiri di hadapan Goldor yang agung dan mahakuasa!?"}
+{"key":"37301","src":"fc571c9c30678207","status":"draft","text":"Mengesankan... Tapi kau tetap bukan tandingan kekuatan kristalku!"}
+{"key":"37302","src":"40368196f3e0c37f","status":"draft","text":"Wahai kristal, kumohon─beri aku kekuatan untuk menghancurkan musuh-musuhku!"}
+{"key":"37303","src":"9da5e41a96c3810b","status":"draft","text":"Ya! Kekuatannya mengalir di tubuhku!"}
+{"key":"37304","src":"6ae99fea2b18c645","status":"draft","text":"Hmph! Aku takkan dikalahkan semudah itu!"}
+{"key":"37305","src":"3f08984eae9c8b0b","status":"draft","text":"Selama cahaya kristal ini bertahan, aku pun akan bertahan!"}
+{"key":"37900","src":"d0c04f3bf565947f","status":"draft","text":"Kalahkan Infernal Shadow"}
+{"key":"37901","src":"13cf0cb7feaffcc7","status":"draft","text":"Ikuti aku, <split(<string(gstr1)>, ,1)>!"}
+{"key":"37902","src":"f8dbd26d4d599ceb","status":"draft","text":"Apinya makin panas...<br>Hati-hati!"}
+{"key":"37903","src":"f7d1eacb7888c40d","status":"draft","text":"Sial! Aku tak bisa bergerak!"}
+{"key":"37904","src":"03d4764e6fddddfb","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ulur waktu untukku!"}
+{"key":"37905","src":"3afcff3b1b60e56d","status":"draft","text":"Ini...takkan...bisa menahanku!"}
+{"key":"37906","src":"98a03719e77a88ec","status":"draft","text":"Terima kasih."}
+{"key":"37907","src":"5a73950b8a241e24","status":"draft","text":"...Waspadalah.<br>Dia akan melepaskan amukan neraka!"}
+{"key":"37910","src":"8f8cca82fa7f3b09","status":"draft","text":"Masih sanggup bertarung?"}
+{"key":"37911","src":"29aaf2ccc2427365","status":"draft","text":"Pedang-pedang ini memberinya kekuatan...<br>Tapi tidak kalau kita hancurkan!"}
+{"key":"37912","src":"1fc6ea32e8194105","status":"draft","text":"Masih bersamaku, <split(<string(gstr1)>, ,1)>?<br>Ayo kita akhiri ini!"}
+{"key":"37913","src":"8ff44adc1334a676","status":"draft","text":"Tetap waspada─serangan terberatnya bisa kauhindari!"}
+{"key":"37914","src":"04e6e3517555cb95","status":"draft","text":"Bagus.<br>Sekarang giliranmu!"}
+{"key":"37915","src":"e753ab6dc49c74dd","status":"draft","text":"<split(<string(gstr1)>, ,1)>, jangan!"}
+{"key":"37916","src":"34ac5fe4d0e5a143","status":"draft","text":"Aku gagal..."}
+{"key":"37917","src":"94b6e4c9e9e27ab7","status":"draft","text":"Sialan, mereka terlalu banyak!<br>Kita tak bisa mengandalkan pedang saja..."}
+{"key":"37918","src":"a1d15b066098ee1d","status":"draft","text":"Tinggal beberapa lagi, <split(<string(gstr1)>, ,1)>!<br>Jangan sisakan satu pun!"}
+{"key":"41100","src":"f6694e5796180e47","status":"draft","text":"Selesaikan Tujuan Latihan Pertama"}
+{"key":"41101","src":"73bdf6a6c215d466","status":"draft","text":"Selesaikan Tujuan Latihan Kedua"}
+{"key":"41102","src":"f098ff0039385303","status":"draft","text":"Selesaikan Tujuan Latihan Ketiga"}
+{"key":"41103","src":"3be5fddd8f65c8a6","status":"draft","text":"Selesaikan Tujuan Latihan Keempat"}
+{"key":"41104","src":"41d0d92323e099bd","status":"draft","text":"Bicara dengan Master of Trials"}
+{"key":"41105","src":"ceb572af79549aff","status":"draft","text":"Selesaikan Semua Tujuan Tantangan"}
+{"key":"41106","src":"8196db1a0e1dc1d8","status":"draft","text":"Selesaikan Tujuan Tantangan Pertama"}
+{"key":"41107","src":"798e1145fbf262fb","status":"draft","text":"Selesaikan Tujuan Tantangan Kedua"}
+{"key":"41108","src":"b4a6006a05898087","status":"draft","text":"Selesaikan Tujuan Tantangan Ketiga"}
+{"key":"41109","src":"3465ddd696d6910c","status":"draft","text":"Selesaikan Tujuan Tantangan Keempat"}
+{"key":"41110","src":"57b3c1a9a027ce27","status":"draft","text":"Bravo, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>!"}
+{"key":"41111","src":"1234e5df77afe24d","status":"draft","text":"Kembalilah ke posisi awal, dan mari kita coba sekali lagi!"}
+{"key":"41112","src":"0a40b98ebf44b37e","status":"draft","text":"Luar biasa! Dengan ini, latihan dasar Anda selesai. Sekarang, bicaralah dengan saya kalau Anda ingin mencoba tantangan terakhir!"}
+{"key":"41113","src":"7d6ca5e879b35d05","status":"draft","text":"Tantangan terakhir akan segera dimulai. Kalau sudah siap, silakan ambil posisi awal."}
+{"key":"41114","src":"d206e029b4042bc5","status":"draft","text":"Anda ingin mengulang dari awal? Tentu saja boleh! Silakan kembali ke posisi awal."}
+{"key":"41115","src":"e4746424cc01dd0e","status":"draft","text":"Pemahaman Anda tentang taktik tempur sungguh patut dipuji, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>."}
+{"key":"41116","src":"306e433e333322e8","status":"draft","text":"Hati-hati! Barusan Anda berdiri di area berbahaya. Anda harus mengulang tujuan ini."}
+{"key":"41117","src":"5ec9b3f2dddbb78b","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>. Dalam latihan ini, Anda akan mempraktikkan berbagai manuver menghindar yang umum dipakai."}
+{"key":"41118","src":"1753a73ecc63884d","status":"draft","text":"Agen saya ini akan menjadi lawan Anda. Cobalah kenali serangan yang akan dilancarkannya, lalu tangani dengan tepat."}
+{"key":"41119","src":"a14d231aff538a41","status":"draft","text":"Ambillah posisi awal kalau Anda sudah siap mulai."}
+{"key":"41120","src":"f0bcd48613e366c2","status":"draft","text":"Seperti yang pasti Anda tahu, tidak sedikit sihir yang menghantam area luas di sekitar targetnya. Penanda serangan semacam itu biasanya seperti ini..."}
+{"key":"41121","src":"e1d2a7495f137961","status":"draft","text":"Kalau Anda merasa ditandai, sebaiknya menjauhlah dari rekan-rekan Anda supaya mereka tidak ikut terkena ledakannya."}
+{"key":"41122","src":"c871a430d2482a45","status":"draft","text":"Bahayanya lebih besar lagi kalau ada rekan yang ikut diincar. Berdiri terlalu berdekatan, dan hantamannya jadi dua kali lipat!"}
+{"key":"41123","src":"c819708432d3093d","status":"draft","text":"Hati-hati─barusan Anda terlalu dekat dengan rekan Anda. Saat bergerak, perhatikan selalu posisi satu sama lain."}
+{"key":"41124","src":"3723fa3f13b19408","status":"draft","text":"Latihan berikutnya menampilkan serangan yang begitu dahsyat, sampai tak bisa ditahan sendirian. Izinkan saya memperagakan penandanya..."}
+{"key":"41125","src":"0321c79914e8f30f","status":"draft","text":"Kalau musuh melancarkan serangan seperti itu, Anda dan rekan-rekan harus berdiri bersama untuk menahannya."}
+{"key":"41126","src":"12fc114df5b1f574","status":"draft","text":"Begitu melihat penanda ini, cari targetnya dan hampiri secepat mungkin!"}
+{"key":"41127","src":"e82dab8ed9c4d78e","status":"draft","text":"Aduh, Anda tidak sempat mencapai rekan Anda. Ketiadaan Anda sungguh terasa menyakitkan..."}
+{"key":"41128","src":"0acc30fff090ef22","status":"draft","text":"Selanjutnya, serangan mematikan yang hanya sanggup ditangani tank. Perhatikan penandanya..."}
+{"key":"41129","src":"76d6b835cd612039","status":"draft","text":"Ingat, hanya tank yang mampu selamat dari pukulan sebesar ini. Siapa pun selain tank yang terkena takkan bisa berdiri lagi."}
+{"key":"41130","src":"955e93a3e365e435","status":"draft","text":"Sekarang peragaan yang sebenarnya. Semuanya, atur posisi supaya hanya tank yang menahan serangan ini!"}
+{"key":"41131","src":"8c849b499c8447a2","status":"draft","text":"Aduh, itu pasti sakit. Hanya tank yang sanggup menahan pukulan sekejam itu, ya? Mari kita coba lagi."}
+{"key":"41132","src":"ccf499184c6c3fbc","status":"draft","text":"Selanjutnya, mari berlatih menghadapi ancaman yang lebih gigih. Perhatikan penanda ini..."}
+{"key":"41133","src":"2206448079483ccb","status":"draft","text":"Yang menyusul adalah rentetan serangan yang mengejar Anda tanpa henti. Anda harus terus bergerak sambil menjauhi rekan-rekan Anda."}
+{"key":"41135","src":"7614ce2f2233100f","status":"draft","text":"Ingat, hindari rentetannya sambil menggiringnya menjauh dari rekan-rekan Anda!"}
+{"key":"41136","src":"037a388ffbd66aa1","status":"draft","text":"Izinkan saya menguji semua yang sudah Anda pelajari sejauh ini."}
+{"key":"41137","src":"d551b4f30e9f5513","status":"draft","text":"Dalam latihan ini, Anda akan menghadapi bermacam-macam serangan. Tangani masing-masing dengan tepat supaya luka Anda sekecil mungkin."}
+{"key":"41138","src":"a459f8fd424f17d3","status":"draft","text":"Aduh, ada anggota party yang terkena serangan. Ingatlah untuk memperhatikan posisi rekan-rekan Anda."}
+{"key":"41139","src":"7de8e47124ebcedd","status":"draft","text":"Demi para dewa! Bukan saja rekan Anda yang malang terluka, Anda juga berdiri di area berbahaya!"}
+{"key":"41140","src":"992cd91c0ba5c8fc","status":"draft","text":"Sayang sekali, Anda tidak sempat mencapai rekan Anda. Pelajaran yang menyakitkan..."}
+{"key":"41141","src":"8d80e85723cd31de","status":"draft","text":"Ck, ck. Bukan saja tidak berdiri bersama rekan Anda, Anda malah berdiri di area berbahaya!"}
+{"key":"41142","src":"3aee4d32f76c0f37","status":"draft","text":"Ya ampun...itu pasti tidak enak. Jangan lupa, hanya tank yang sanggup menahan serangan mematikan seperti itu."}
+{"key":"41143","src":"515f31e69c8fa129","status":"draft","text":"Anda tidak apa-apa!? Serangan itu hanya untuk tank─dan Anda di area berbahaya pula!"}
+{"key":"41144","src":"c91fda294ed95b1f","status":"draft","text":"Sayangnya Anda gagal menghindari semua serangan, sehingga tujuan ini pun gagal."}
+{"key":"41145","src":"3059073a2310372e","status":"draft","text":"Rupanya serangan yang mengincar Anda ikut mengenai anggota party. Anda harus mengulang tujuan ini."}
+{"key":"41146","src":"6b022173c511a08d","status":"draft","text":"Saya lihat Anda dan rekan Anda sama-sama terkena. Sayangnya, tujuan ini gagal."}
+{"key":"41147","src":"49dac8117eef4733","status":"draft","text":"Sayang sekali, Anda belum lulus tantangan ini. Kembalilah ke posisi awal, dan mari kita coba sekali lagi!"}
+{"key":"41148","src":"badc285617c69060","status":"draft","text":"Setiap ancaman Anda tangani dengan lihai. Dengan senang hati saya nyatakan Anda lulus tantangan ini!"}
+{"key":"41149","src":"b573c99cb60a0fbb","status":"draft","text":"Dimulai dalam 3..."}
+{"key":"41152","src":"6fd387339ac49fd2","status":"draft","text":"Latihan dimulai!"}
+{"key":"41153","src":"bc22aacb375e7435","status":"draft","text":"Untuk memulai latihan berikutnya, ambillah posisi awal."}
+{"key":"41154","src":"2f969df585ce8d80","status":"draft","text":"Perhitungan yang jitu! Anda menanganinya tanpa cela."}
+{"key":"41155","src":"0f81045398d71b9d","status":"draft","text":"Persis seperti yang saya harapkan!"}
+{"key":"41156","src":"d9bd498028dd6442","status":"draft","text":"Saya senang Anda menyimak pelajarannya baik-baik."}
+{"key":"41157","src":"9033a03466b34019","status":"draft","text":"Di kalangan petualang, konon ini disebut “stack marker.” Aneh di telinga saya, tapi biarlah."}
+{"key":"41158","src":"0fe9e6a08bf7c7eb","status":"draft","text":"Serangan ini hantamannya keras sekali. Kalau giliran Anda menanganinya, sebaiknya gunakan ability yang ada untuk meringankan damage."}
+{"key":"41200","src":"f6694e5796180e47","status":"draft","text":"Selesaikan Tujuan Latihan Pertama"}
+{"key":"41201","src":"73bdf6a6c215d466","status":"draft","text":"Selesaikan Tujuan Latihan Kedua"}
+{"key":"41202","src":"f098ff0039385303","status":"draft","text":"Selesaikan Tujuan Latihan Ketiga"}
+{"key":"41203","src":"3be5fddd8f65c8a6","status":"draft","text":"Selesaikan Tujuan Latihan Keempat"}
+{"key":"41204","src":"8ede5935536f29d2","status":"draft","text":"Selesaikan Tujuan Latihan Kelima"}
+{"key":"41205","src":"41d0d92323e099bd","status":"draft","text":"Bicara dengan Master of Trials"}
+{"key":"41206","src":"ceb572af79549aff","status":"draft","text":"Selesaikan Semua Tujuan Tantangan"}
+{"key":"41207","src":"8196db1a0e1dc1d8","status":"draft","text":"Selesaikan Tujuan Tantangan Pertama"}
+{"key":"41208","src":"798e1145fbf262fb","status":"draft","text":"Selesaikan Tujuan Tantangan Kedua"}
+{"key":"41209","src":"b4a6006a05898087","status":"draft","text":"Selesaikan Tujuan Tantangan Ketiga"}
+{"key":"41210","src":"3465ddd696d6910c","status":"draft","text":"Selesaikan Tujuan Tantangan Keempat"}
+{"key":"41211","src":"57b3c1a9a027ce27","status":"draft","text":"Bravo, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>!"}
+{"key":"41212","src":"1234e5df77afe24d","status":"draft","text":"Kembalilah ke posisi awal, dan mari kita coba sekali lagi!"}
+{"key":"41213","src":"0a40b98ebf44b37e","status":"draft","text":"Luar biasa! Dengan ini, latihan dasar Anda selesai. Sekarang, bicaralah dengan saya kalau Anda ingin mencoba tantangan terakhir!"}
+{"key":"41214","src":"7d6ca5e879b35d05","status":"draft","text":"Tantangan terakhir akan segera dimulai. Kalau sudah siap, silakan ambil posisi awal."}
+{"key":"41215","src":"d206e029b4042bc5","status":"draft","text":"Anda ingin mengulang dari awal? Tentu saja boleh! Silakan kembali ke posisi awal."}
+{"key":"41216","src":"e4746424cc01dd0e","status":"draft","text":"Pemahaman Anda tentang taktik tempur sungguh patut dipuji, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>."}
+{"key":"41217","src":"306e433e333322e8","status":"draft","text":"Hati-hati! Barusan Anda berdiri di area berbahaya. Anda harus mengulang tujuan ini."}
+{"key":"41218","src":"db8562b16119c28f","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>. Dalam latihan ini, Anda akan mempraktikkan beragam manuver taktis mutakhir."}
+{"key":"41219","src":"1753a73ecc63884d","status":"draft","text":"Agen saya ini akan menjadi lawan Anda. Cobalah kenali serangan yang akan dilancarkannya, lalu tangani dengan tepat."}
+{"key":"41220","src":"a14d231aff538a41","status":"draft","text":"Ambillah posisi awal kalau Anda sudah siap mulai."}
+{"key":"41221","src":"7f1f9f68a447fd35","status":"draft","text":"Pertama, mari bahas serangan knockback. Penandanya seperti ini..."}
+{"key":"41222","src":"d2ca7c41e1e502e2","status":"draft","text":"Begitu melihatnya, Anda hanya punya beberapa saat untuk mengatur posisi sebelum terdorong sejauh jarak tertentu dari titik hantamannya."}
+{"key":"41223","src":"31affead7421b2ef","status":"draft","text":"Untuk latihan ini, saya memasang lingkaran aether petir di sekeliling arena. Tugas Anda mengatur posisi supaya tidak terlempar ke sana!"}
+{"key":"41224","src":"84805d6307187024","status":"draft","text":"Aduh... Petir itu pasti menyengat sekali. Cobalah berdiri sedekat mungkin dengan titik hantamannya!"}
+{"key":"41225","src":"b9223b2184cc7d07","status":"draft","text":"Sekalian saja, mari kita bahas variasi yang sering muncul. Perhatikan penanda <italic(1)>ini<italic(0)>..."}
+{"key":"41226","src":"c85c9978c8f05eca","status":"draft","text":"Berbeda dari tadi, saya tidak menyarankan Anda berdiri tepat di tengahnya, kecuali Anda mau kepala Anda dihantam keras."}
+{"key":"41227","src":"e969a92da6ad6233","status":"draft","text":"Jadi, sekali lagi, saya tantang Anda agar tidak terlempar ke petir. Kali ini Anda akan berdiri di mana?"}
+{"key":"41228","src":"fc26bf1788041a07","status":"draft","text":"Ingat, lantai yang bersinar itu sendiri serangan dahsyat, jadi berbahaya untuk dipijak. Mari ulangi tujuan ini."}
+{"key":"41229","src":"99c21449b834c515","status":"draft","text":"Petir itu tidak enak disentuh, ya? Saya sarankan Anda berdiri tepat di <italic(1)>tepi<italic(0)> area efek serangannya."}
+{"key":"41230","src":"75a28f97fff04912","status":"draft","text":"Selanjutnya, kami akan memperagakan serangan berbasis jarak. Penandanya berdenyut ke luar, seperti ini..."}
+{"key":"41231","src":"2d8818e9158f09b3","status":"draft","text":"Untuk serangan ini, makin dekat Anda dengan titik hantamannya, makin besar damage yang Anda terima."}
+{"key":"41232","src":"aad62a00fbb2935b","status":"draft","text":"Jadi, setiap kali melihat cahaya menakutkan itu berdenyut di lantai, saya sarankan Anda menjauh sejauh mungkin."}
+{"key":"41233","src":"3175bd73ba7756e4","status":"draft","text":"Terlalu dekat dengan titik hantamannya! Jaga jarak supaya damage-nya sekecil mungkin."}
+{"key":"41234","src":"d388c7e3ea809f63","status":"draft","text":"Selanjutnya, taktik menara! Serangan jenis ini harus ditahan, bukan dihindari."}
+{"key":"41235","src":"2f652be700e1ec09","status":"draft","text":"Anda lihat penanda menara itu? Kalau tak ada yang berdiri di dalamnya untuk meredam hantamannya, seluruh party akan terkena pukulan telak."}
+{"key":"41236","src":"3b2a47be7758e2aa","status":"draft","text":"Karena itu, satu orang harus rela menempati menara dan melindungi anggota party lain dari celaka yang jauh lebih besar."}
+{"key":"41237","src":"4a2a954c00fe9869","status":"draft","text":"Dan <italic(1)>itulah<italic(0)> akibatnya kalau menara dibiarkan kosong. Ingat, ini kerja tim!"}
+{"key":"41238","src":"fce9e92ab463ca80","status":"draft","text":"Sekarang mari bahas variasi penanda menara. Lagi-lagi salah satu dari Anda harus berdiri di dalamnya untuk melindungi yang lain."}
+{"key":"41239","src":"1dc7c545129c1b54","status":"draft","text":"Jangan lupa, kalau menara kosong, seluruh party yang menanggung akibatnya."}
+{"key":"41240","src":"021ce1cab5245e05","status":"draft","text":"Dalam kasus ini, pastikan Anda sudah berada di dalam lingkaran sebelum bola arcane menghantam lantai."}
+{"key":"41241","src":"4a2a954c00fe9869","status":"draft","text":"Dan <italic(1)>itulah<italic(0)> akibatnya kalau menara dibiarkan kosong. Ingat, ini kerja tim!"}
+{"key":"41242","src":"037a388ffbd66aa1","status":"draft","text":"Izinkan saya menguji semua yang sudah Anda pelajari sejauh ini."}
+{"key":"41243","src":"d551b4f30e9f5513","status":"draft","text":"Dalam latihan ini, Anda akan menghadapi bermacam-macam serangan. Tangani masing-masing dengan tepat supaya luka Anda sekecil mungkin."}
+{"key":"41244","src":"67be9808f1eba9a8","status":"draft","text":"Aduh, langsung ke petir... Lain kali cobalah berdiri sedikit lebih dekat dengan titik hantamannya."}
+{"key":"41245","src":"a5054c5c70f7d4cc","status":"draft","text":"Kasihan sekali. Bukan saja terlempar ke petir, Anda juga berdiri di area berbahaya."}
+{"key":"41246","src":"eea30ade2061726b","status":"draft","text":"Sayang sekali, Anda terlalu dekat dengan pusat serangan berbasis jarak itu. Mari ulangi tujuan ini."}
+{"key":"41247","src":"ad25e62b9d7309e5","status":"draft","text":"Demi para dewa... Bukan saja Anda terkena pukulan keras, menara Anda yang kosong juga membuat seluruh party terluka parah..."}
+{"key":"41248","src":"7ccdcdede38c54f0","status":"draft","text":"Pelajarannya: menara kosong itu <italic(1)>menyakitkan<italic(0)>. Kalau melihatnya, jangan takut berdiri menahan serangannya─rekan-rekan Anda akan berterima kasih!"}
+{"key":"41249","src":"072f30d597e6682a","status":"draft","text":"Sayangnya Anda berdiri terlalu dekat dengan pusat serangan berbasis jarak itu. Anda harus mengulang tujuan ini."}
+{"key":"41250","src":"7ccdcdede38c54f0","status":"draft","text":"Pelajarannya: menara kosong itu <italic(1)>menyakitkan<italic(0)>. Kalau melihatnya, jangan takut berdiri menahan serangannya─rekan-rekan Anda akan berterima kasih!"}
+{"key":"41251","src":"50598359c242287d","status":"draft","text":"Fokus, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>! Bukan saja menara Anda kosong, Anda juga berdiri di area berbahaya!"}
+{"key":"41252","src":"eb1076e2d42131aa","status":"draft","text":"Sayang sekali, Anda belum lulus tantangan ini. Kembalilah ke posisi awal, dan mari kita coba sekali lagi!"}
+{"key":"41253","src":"badc285617c69060","status":"draft","text":"Setiap ancaman Anda tangani dengan lihai. Dengan senang hati saya nyatakan Anda lulus tantangan ini!"}
+{"key":"41254","src":"b573c99cb60a0fbb","status":"draft","text":"Dimulai dalam 3..."}
+{"key":"41257","src":"6fd387339ac49fd2","status":"draft","text":"Latihan dimulai!"}
+{"key":"41258","src":"bc22aacb375e7435","status":"draft","text":"Untuk memulai latihan berikutnya, ambillah posisi awal."}
+{"key":"41259","src":"2f969df585ce8d80","status":"draft","text":"Perhitungan yang jitu! Anda menanganinya tanpa cela."}
+{"key":"41260","src":"0f81045398d71b9d","status":"draft","text":"Persis seperti yang saya harapkan!"}
+{"key":"41261","src":"d9bd498028dd6442","status":"draft","text":"Saya senang Anda menyimak pelajarannya baik-baik."}
+{"key":"41262","src":"e59727e6b283d17c","status":"draft","text":"Nyaris tak tergores, ya? Kadang solusi paling sederhana adalah cepat-cepat angkat kaki, begitulah istilahnya."}
+{"key":"41300","src":"f6694e5796180e47","status":"draft","text":"Selesaikan Tujuan Latihan Pertama"}
+{"key":"41301","src":"73bdf6a6c215d466","status":"draft","text":"Selesaikan Tujuan Latihan Kedua"}
+{"key":"41302","src":"f098ff0039385303","status":"draft","text":"Selesaikan Tujuan Latihan Ketiga"}
+{"key":"41303","src":"3be5fddd8f65c8a6","status":"draft","text":"Selesaikan Tujuan Latihan Keempat"}
+{"key":"41304","src":"41d0d92323e099bd","status":"draft","text":"Bicara dengan Master of Trials"}
+{"key":"41305","src":"ceb572af79549aff","status":"draft","text":"Selesaikan Semua Tujuan Tantangan"}
+{"key":"41306","src":"8196db1a0e1dc1d8","status":"draft","text":"Selesaikan Tujuan Tantangan Pertama"}
+{"key":"41307","src":"798e1145fbf262fb","status":"draft","text":"Selesaikan Tujuan Tantangan Kedua"}
+{"key":"41308","src":"b4a6006a05898087","status":"draft","text":"Selesaikan Tujuan Tantangan Ketiga"}
+{"key":"41309","src":"3465ddd696d6910c","status":"draft","text":"Selesaikan Tujuan Tantangan Keempat"}
+{"key":"41310","src":"57b3c1a9a027ce27","status":"draft","text":"Bravo, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>!"}
+{"key":"41311","src":"1234e5df77afe24d","status":"draft","text":"Kembalilah ke posisi awal, dan mari kita coba sekali lagi!"}
+{"key":"41312","src":"0a40b98ebf44b37e","status":"draft","text":"Luar biasa! Dengan ini, latihan dasar Anda selesai. Sekarang, bicaralah dengan saya kalau Anda ingin mencoba tantangan terakhir!"}
+{"key":"41313","src":"7d6ca5e879b35d05","status":"draft","text":"Tantangan terakhir akan segera dimulai. Kalau sudah siap, silakan ambil posisi awal."}
+{"key":"41314","src":"d206e029b4042bc5","status":"draft","text":"Anda ingin mengulang dari awal? Tentu saja boleh! Silakan kembali ke posisi awal."}
+{"key":"41315","src":"e4746424cc01dd0e","status":"draft","text":"Pemahaman Anda tentang taktik tempur sungguh patut dipuji, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>."}
+{"key":"41316","src":"306e433e333322e8","status":"draft","text":"Hati-hati! Barusan Anda berdiri di area berbahaya. Anda harus mengulang tujuan ini."}
+{"key":"41317","src":"d2f6b10a41d0585f","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>. Dalam latihan ini, Anda akan mempraktikkan manuver taktis yang lebih maju lagi."}
+{"key":"41318","src":"1753a73ecc63884d","status":"draft","text":"Agen saya ini akan menjadi lawan Anda. Cobalah kenali serangan yang akan dilancarkannya, lalu tangani dengan tepat."}
+{"key":"41319","src":"a14d231aff538a41","status":"draft","text":"Ambillah posisi awal kalau Anda sudah siap mulai."}
+{"key":"41320","src":"60903fffa844f8f1","status":"draft","text":"Untuk latihan pertama, izinkan saya memperagakan tether jarak. Penandanya seperti ini..."}
+{"key":"41321","src":"692b42fd9d86316c","status":"draft","text":"Kalau Anda terikat tether ini, tetap berada di dekat musuh berarti mengundang serangan yang menyakitkan."}
+{"key":"41322","src":"adc406d12735fc22","status":"draft","text":"Jadi, manfaatkan beberapa saat yang berharga untuk mundur sampai sihir tether-nya melemah!"}
+{"key":"41323","src":"8cc373a872ef6d15","status":"draft","text":"Anda harus menjauh sampai tether-nya tampak berubah. Coba lagi!"}
+{"key":"41324","src":"67b4434f002b4e6f","status":"draft","text":"Sebelum lanjut, ada satu lagi jenis serangan tether yang ingin saya bahas. Perhatikan penanda <italic(1)>ini<italic(0)>..."}
+{"key":"41325","src":"7f245cc7ccfc5538","status":"draft","text":"Berbeda dari tether jarak, tether ini bisa dicegat kapan saja, sehingga Anda bisa menahan pukulan demi orang lain."}
+{"key":"41326","src":"a71238deaf5db662","status":"draft","text":"Untuk latihan ini, anggaplah musuh Anda berniat meledakkan bom. Untuk mencegah ledakan maut, satu-satunya cara adalah melindungi bom itu dengan tubuh Anda!"}
+{"key":"41327","src":"bdf20d3ecfc55cb0","status":"draft","text":"Peragaan yang bagus sekali...tentang ledakan yang dibiarkan. Mari kita coba lagi."}
+{"key":"41328","src":"24ad6ea0f81187a2","status":"draft","text":"Selanjutnya, saya akan mengajarkan cara menghadapi serangan tatapan. Perhatikan penandanya..."}
+{"key":"41329","src":"5715f20cbf29a435","status":"draft","text":"Saat spell itu dilancarkan, semua yang menghadap ke arahnya akan terkena efek yang tidak menyenangkan─dalam hal ini, Petrification."}
+{"key":"41330","src":"ee81481b77eaa937","status":"draft","text":"Untungnya, solusinya sederhana: cukup berpaling dari musuh, dan efeknya hilang sama sekali!"}
+{"key":"41331","src":"cef5c72f3713de46","status":"draft","text":"Ha, ketahuan melirik, ya! Coba sekali lagi."}
+{"key":"41332","src":"cd80db82ea6eb961","status":"draft","text":"Untuk latihan berikutnya, mari bahas efek status seperti Poison atau Paralysis─dan, yang lebih penting, cara menyembuhkannya."}
+{"key":"41333","src":"c852449bff07790c","status":"draft","text":"Efek buruk dalam pertempuran memang banyak ragamnya, tetapi tidak sedikit yang bisa cepat dihilangkan dengan Esuna."}
+{"key":"41334","src":"9544c5ca892e3125","status":"draft","text":"Jadi, supaya terbiasa, bagaimana kalau healer kita yang mendapat kehormatan?"}
+{"key":"41335","src":"71146e0f0d5042ea","status":"draft","text":"Untuk latihan ini, hindarilah serangannya begitu Esuna selesai bekerja!"}
+{"key":"41337","src":"194c5f6f32cdb558","status":"draft","text":"Sayangnya, Esuna Anda sedikit terlambat. Jangan khawatir─tujuan ini bisa diulang."}
+{"key":"41338","src":"c85f67a8f6e3ca8d","status":"draft","text":"Sayang sekali, serangan itu tidak sempat Anda hindari. Bersiaplah bergerak begitu Anda disembuhkan!"}
+{"key":"41339","src":"037a388ffbd66aa1","status":"draft","text":"Izinkan saya menguji semua yang sudah Anda pelajari sejauh ini."}
+{"key":"41340","src":"d551b4f30e9f5513","status":"draft","text":"Dalam latihan ini, Anda akan menghadapi bermacam-macam serangan. Tangani masing-masing dengan tepat supaya luka Anda sekecil mungkin."}
+{"key":"41341","src":"b443b99e54f74efb","status":"draft","text":"Tether jaraknya belum cukup melemah. Anda harus mengulang tujuan ini."}
+{"key":"41342","src":"d12c475b17a57164","status":"draft","text":"Hati-hati, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>! Bukan saja terlalu dekat dengan musuh, Anda juga berdiri di area berbahaya!"}
+{"key":"41343","src":"fd67579309a79eb9","status":"draft","text":"Jangan lupa mengambil tether dari bom itu! Anda harus mengulang tujuan ini."}
+{"key":"41344","src":"61a06c83642d04c4","status":"draft","text":"Itu bukan tether untuk Anda ambil, kawan! Sayangnya, Anda harus mengulang tujuan ini."}
+{"key":"41345","src":"2d44e80fcd17a439","status":"draft","text":"Ck, ck! Anda ketahuan melihat serangan tatapan musuh. Anda harus mengulang tujuan ini."}
+{"key":"41346","src":"b4cb881ce6dc6969","status":"draft","text":"Aduh. Bukan saja ketahuan melihat serangan tatapan, Anda juga berdiri di area berbahaya."}
+{"key":"41348","src":"bc4690e30ac341fa","status":"draft","text":"Saya lihat tidak semua orang berhasil menghindari serangan itu. Sayangnya, Anda harus mengulang tujuan ini."}
+{"key":"41349","src":"eb1076e2d42131aa","status":"draft","text":"Sayang sekali, Anda belum lulus tantangan ini. Kembalilah ke posisi awal, dan mari kita coba sekali lagi!"}
+{"key":"41350","src":"8f4b928b77918516","status":"draft","text":"Setiap ancaman Anda lumpuhkan dengan ketepatan terlatih. Sudah pasti Anda lulus tantangan terakhir saya dengan gemilang!"}
+{"key":"41351","src":"b573c99cb60a0fbb","status":"draft","text":"Dimulai dalam 3..."}
+{"key":"41354","src":"6fd387339ac49fd2","status":"draft","text":"Latihan dimulai!"}
+{"key":"41355","src":"bc22aacb375e7435","status":"draft","text":"Untuk memulai latihan berikutnya, ambillah posisi awal."}
+{"key":"41356","src":"2f969df585ce8d80","status":"draft","text":"Perhitungan yang jitu! Anda menanganinya tanpa cela."}
+{"key":"41357","src":"0f81045398d71b9d","status":"draft","text":"Persis seperti yang saya harapkan!"}
+{"key":"41358","src":"d9bd498028dd6442","status":"draft","text":"Saya senang Anda menyimak pelajarannya baik-baik."}
+{"key":"44300","src":"48ae861ce5159f4f","status":"draft","text":"<if([lnum2>0],★,　)><switch(lnum1,<icon(51)>,<icon(52)>,<icon(53)>)><sheet(GrandCompany,lnum1,0)><br>Nilai Taktis"}
+{"key":"44301","src":"c6451f66eb282a4c","status":"draft","text":"Habisi lawan dan raih triumph!"}
+{"key":"44302","src":"dc39bd9622ce0706","status":"draft","text":"<sheet(PlaceName,lnum1,0)><br><switch(lnum2,Rank B,Rank A,Rank S)><br><switch(lnum3,Aktif dalam: <num(lnum4)>:<sec(lnum5)>,Belum dikuasai,Dikuasai <icon(51)>,Dikuasai <icon(52)>,Dikuasai <icon(53)>)>"}
+{"key":"44303","src":"bfdb90f6a7b626e1","status":"draft","text":"Kemarilah, para snowkin! Ayo ikut bersenang-senang!"}
+{"key":"44304","src":"1950a2cc6eca5444","status":"draft","text":"Kita akan membuat manusia salju─yang banyak!"}
+{"key":"44305","src":"4296f0c47f311dd5","status":"draft","text":"Ahhh, seru sekali tadi! Ayo main lagi lain waktu!"}
+{"key":"44306","src":"07434ee326424f87","status":"draft","text":"Kegembiraan ini kami bagi denganmu! Hadiah bersalju dan berkilau!"}

@@ -1,0 +1,21 @@
+{"key":"TITLE","src":"3aa5ba335c66a11c","status":"draft","text":"Penyusup Kekaisaran"}
+{"key":"TEXT_BANSYL107_01263_SEQ_00","src":"f7d29b75f3fbf447","status":"draft","text":"Tamu tak diundang di hutan membuat Tonaxia gelisah."}
+{"key":"TEXT_BANSYL107_01263_SEQ_01","src":"3c326e4ee4906771","status":"draft","text":"“Para baja” yang menakutkan─tentara kekaisaran─berkeliaran di hutan, dan Tonaxia mencemaskan keselamatan kaumnya. Dia membekalimu senjata lempar buatan sendiri yang mengeluarkan bau teramat busuk, dan memintamu mengusir para penyusup itu."}
+{"key":"TEXT_BANSYL107_01263_SEQ_02","src":"0e136015b667c99a","status":"draft","text":"Ancaman Garlean sudah kamu bereskan. Yakinkan Tonaxia bahwa para baja tidak akan mengganggu kaumnya lagi."}
+{"key":"TEXT_BANSYL107_01263_SEQ_03","src":"1febea4d4b7d738f","status":"draft","text":"Tonaxia sangat terkesan oleh kekuatan dan ketulusanmu. Meski menitikkan air mata bagi teman-teman yang telah direnggut para Garlean dan senjata mengerikan mereka, hatinya terhibur karena bahaya sudah mereda untuk saat ini."}
+{"key":"TEXT_BANSYL107_01263_TODO_00","src":"e74bc991b11fb14b","status":"draft","text":"<if([lnum1<lnum3],Gunakan bom empedu morbol pada tentara kekaisaran\\, dan kalahkan bala bantuan mereka.,Gunakan bom empedu morbol pada tentara kekaisaran terakhir\\, dan kalahkan bala bantuannya.)>"}
+{"key":"TEXT_BANSYL107_01263_TODO_01","src":"d4f9fc8d2b319ca9","status":"draft","text":"Lapor kepada Tonaxia."}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_000","src":"b92b883bb3e983b4","status":"draft","text":"Para baja yang seram datang ke hutan, menginjak-injak bunga dan mematahkan pohon!"}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_001","src":"6b19adbdd4b095a4","status":"draft","text":"Hutan bukan tempat untuk para baja, tapi kami yang ini tidak cukup kuat melawan para baja yang kuat dan seram! Maukah si pejalan mengusir para baja?"}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_002","src":"0aaa7c117353a914","status":"draft","text":"Yang ini bisa bantu. Yang ini bikin bom bau dari cairan-busuk si mulut besar. Siapa pun yang punya hidung pasti lari dari baunya, yang ini yakin."}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_003","src":"4c48bd4b7dbd2ecc","status":"draft","text":"Si pejalan harus melempar bom bau ke setiap si baja yang terlihat─tapi hati-hati! Si baja yang kuat mungkin melawan!"}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_010","src":"6fc9dbf2278c5f78","status":"draft","text":"Si pejalan harus mencari para baja, lalu pakai bom bau cairan-busuk untuk mengusir mereka dari rumah kami yang ini!"}
+{"key":"TEXT_BANSYL107_01263_IMPERIALA_000_015","src":"33f8d3be1ad02424","status":"draft","text":"Tujuh neraka! Bau busuk apa ini!?"}
+{"key":"TEXT_BANSYL107_01263_IMPERIALB_000_016","src":"d2c10c34963119f1","status":"draft","text":"Siapa di sa─<italic(1)>huek<italic(0)>... Uwaaaghhh!"}
+{"key":"TEXT_BANSYL107_01263_IMPERIALC_000_017","src":"281af9ad09d63f7c","status":"draft","text":"Apa ada morbol yang baru memuntahkan isi perutnya? Aku mual..."}
+{"key":"TEXT_BANSYL107_01263_IMPERIALD_000_018","src":"5f2a16f16f740b83","status":"draft","text":"Hah, semalam aku minum yang lebih busuk dari ini! Kau takkan lolos hidup-hidup!"}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_020","src":"2995c4f7824bc625","status":"draft","text":"Para baja sudah pergi dari hutan? Yang ini tidak terkira terima kasihnya!"}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_021","src":"74ac0bfa6f929721","status":"draft","text":"Si baja membawa si duri raksasa? Yang ini sudah kehilangan banyak teman karena yang seperti itu. Yang ini takut."}
+{"key":"TEXT_BANSYL107_01263_TONAXIA_000_022","src":"484aa7b49c4809ad","status":"draft","text":"Yang ini beruntung punya teman kuat seperti si pejalan. Janji pada yang ini, si kuat akan tinggal dan menjaga kami yang ini."}
+{"key":"TEXT_BANSYL107_01263_POP_MESSAGE","src":"29cd7a8cd1bcfc5a","status":"draft","text":"Tentara kekaisaran memanggil magitek vanguard!"}
+{"key":"TEXT_BANSYL107_01263_POP_MESSAGE_000_000","src":"56c0864d0bc512f7","status":"draft","text":"Musuh masih berkeliaran!"}

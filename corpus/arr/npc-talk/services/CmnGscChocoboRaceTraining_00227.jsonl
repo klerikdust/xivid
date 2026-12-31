@@ -1,0 +1,11 @@
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_TALK_ACTOR_02","src":"d7d686c9344ec1a8","status":"draft","text":"Latihan seperti apa yang Anda inginkan untuk <string(lstr1)>, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_001_DONE","src":"156e7f94093b863c","status":"draft","text":"Seperti yang saya duga, chocobo balap Anda menanggapi latihan dengan luar biasa! Saya yakin hasilnya akan memuaskan Anda."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_TALK_ACTOR","src":"a18d7eef18ac9eff","status":"draft","text":"Latihan seperti apa yang Anda inginkan, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_001_01","src":"1207d92b3b332c55","status":"draft","text":"Tunggu─bukankah percakapan ini terlalu dini? Chocobo balap saja Anda belum punya!"}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_001_02","src":"93c96dced3253e92","status":"draft","text":"Chocobo balap tidak bisa dilatih sebelum terdaftar secara resmi."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_002_01","src":"69445bac09655dd9","status":"draft","text":"Hmmm, mungkin saya terlalu cepat bicara. Sayangnya, saat ini latihan tambahan tidak akan berguna bagi chocobo balap Anda."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_002_02","src":"ed947f3d36164553","status":"draft","text":"Sesi latihan tambahan akan tersedia seiring naiknya rank chocobo balapmu."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_003_01","src":"d47e64caa155b2f2","status":"draft","text":"...Bukankah ada yang terlupa? Latihan yang benar butuh asupan yang benar."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_003_02","src":"7a6f8eb9bb74d620","status":"draft","text":"Sesi latihan tidak bisa dilakukan tanpa pakan yang diperlukan. Pakan bisa dibeli dari pedagang pakan & perlengkapan di loket balap."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_004_01","src":"f959d13a225edfb8","status":"draft","text":"Maaf, <if(gnum4,Nona,Tuan)>, tapi saya terpaksa keberatan. Menurut pengalaman saya, latihan seperti itu tidak akan berguna bagi chocobo balap Anda."}
+{"key":"TEXT_CMNGSCCHOCOBORACETRAINING_00227_ERROR_004_02","src":"08700a2268b219a8","status":"draft","text":"Atribut <lower(<sheet(RacingChocoboParam,lnum1,0)>)> chocobo balapmu tidak bisa dinaikkan lagi."}

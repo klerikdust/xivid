@@ -1,0 +1,23 @@
+{"key":"TITLE","src":"81e7b9d78c09b527","status":"draft","text":"Peneliti yang Ogah-ogahan"}
+{"key":"TEXT_GAIUSC203_00962_SEQ_00","src":"f3d53351c813e2be","status":"draft","text":"Ceana sama sekali tidak ingin pergi ke Isles of Umbra."}
+{"key":"TEXT_GAIUSC203_00962_SEQ_01","src":"0ac367cc688e3c79","status":"draft","text":"Karena kamu mendesak, Ceana setuju menemanimu ke Isles of Umbra dan membantumu mendapatkan kristal tercemar. Bicaralah dengan nakhoda feri untuk memulai perjalanan."}
+{"key":"TEXT_GAIUSC203_00962_SEQ_02","src":"5c94a63e136f552f","status":"draft","text":"Setelah dilihat sepintas, di pantai tidak ada tanda-tanda mayat hidup. Meski begitu, tangan Ceana yang mencengkeram guci pelindungmu jelas-jelas gemetar. Cari tahu apa yang mengusiknya."}
+{"key":"TEXT_GAIUSC203_00962_SEQ_03","src":"1e9f3726c5cdd7a6","status":"draft","text":"Pada akhirnya, Ceana menyerah pada rasa takutnya dan kabur kembali ke daratan. Sebelum pergi, dia mengembalikan guci pelindung kepadamu dan menyuruhmu berbicara dengan orang yang berjaga di gerbang Pharos Sirius."}
+{"key":"TEXT_GAIUSC203_00962_SEQ_04","src":"cde0aac0f5c2341d","status":"draft","text":"Davyd memahami maksudmu, tetapi dia tetap tidak bisa mengabulkannya. Mudah saja membunuh orang itu, lalu masuk dan mengambil kristalmu. Namun, karena itu tidak terlalu mencerminkan sikap pahlawan, sebaiknya kamu berusaha sungguh-sungguh mengubah pikirannya."}
+{"key":"TEXT_GAIUSC203_00962_TODO_00","src":"57bc072b8acd91a2","status":"draft","text":"Bicara dengan nakhoda feri."}
+{"key":"TEXT_GAIUSC203_00962_TODO_01","src":"16a7357f93f02056","status":"draft","text":"Bicara dengan Ceana."}
+{"key":"TEXT_GAIUSC203_00962_TODO_02","src":"d646b448dd1ed626","status":"draft","text":"Tunjukkan guci pelindung kepada Davyd."}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_000","src":"7ecfa9ffaa7e787f","status":"draft","text":"\\<menghela napas> Baik, baik! Aku tak paham kenapa aku harus diseret dalam perjalananmu, tapi kalau kau memaksa, aku ikut."}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_001","src":"9ccfec4c3e5ccdf0","status":"draft","text":"Tapi demi the Twelve, kalau kau meninggalkanku sampai dilahap makhluk mengerikan, aku...aku akan kembali menghantuimu!"}
+{"key":"TEXT_GAIUSC203_00962_SENDO_000_010","src":"5475cda51ba31530","status":"draft","text":"Hah! “Antar aku ke Isles of Umbra,” katanya! Seolah-olah segampang─ Oh, rupanya kau punya surat izin. Baiklah kalau begitu, naiklah."}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_020","src":"dd112f8d038c3f8b","status":"draft","text":"T-T-Ternyata tidak seburuk itu..."}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_021","src":"389689065f8c992c","status":"draft","text":"Bukan berarti aku mau membangun rumah peristirahatan di sini, tapi─ Ah, persetan dengan semua ini. Ini, ambil gucimu dan pergilah tanpa aku."}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_022","src":"24929a5ce5b40b7d","status":"draft","text":"Kau pernah mengambil kristal tercemar sebelumnya, 'kan? Jadi kau tidak perlu bantuanku. Bicaralah dengan penjaga gerbang─aku yakin dia akan membiarkanmu masuk. Nah, kalau kau tidak keberatan, aku permisi..."}
+{"key":"TEXT_GAIUSC203_00962_SENDO_000_025","src":"906084073f32584f","status":"draft","text":"Hah! “Antar aku <italic(1)>kembali<italic(0)> ke Isles of Umbra,” candanya! Seolah-olah ada yang mau─ Oh, kau serius rupanya. Baiklah kalau begitu, naiklah."}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_028","src":"16cf87ec13c87f23","status":"draft","text":"Kau jahat, jahat sekali! Sudah jelas kubilang <italic(1)>jangan<italic(0)> tinggalkan aku!"}
+{"key":"TEXT_GAIUSC203_00962_CEANA_000_029","src":"f04d204d25968bee","status":"draft","text":"Dan kau masih punya muka memintaku menemanimu <italic(1)>lagi<italic(0)>!? \\<menghela napas> Baiklah─tapi jangan kira aku akan melupakan ini, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_GAIUSC203_00962_DAVYD_000_030","src":"35a54e58110e4648","status":"draft","text":"Maaf, <if(gnum4,Nona,Tuan)>, bagaimana Anda bisa sampai kemari? Saat ini pulau ini tertutup untuk umum..."}
+{"key":"TEXT_GAIUSC203_00962_DAVYD_000_040","src":"62e69f118a9a4571","status":"draft","text":"Guci tua? Saya kurang mengerti. ...Oh, begitu. Anda ingin mengambil kristal tercemar. Maaf, kawan, tapi sepertinya Anda harus pulang dengan tangan hampa."}
+{"key":"TEXT_GAIUSC203_00962_Q1_000_100","src":"99f3688129e619b7","status":"draft","text":"Pergi ke Isles of Umbra?"}
+{"key":"TEXT_GAIUSC203_00962_A1_000_101","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GAIUSC203_00962_A1_000_102","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

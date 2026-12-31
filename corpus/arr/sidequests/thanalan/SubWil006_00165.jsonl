@@ -1,0 +1,20 @@
+{"key":"TITLE","src":"34fc1ebe52d4451b","status":"draft","text":"Gladiator Agung"}
+{"key":"TEXT_SUBWIL006_00165_SEQ_00","src":"85f84c4db663e821","status":"draft","text":"Zazarikku butuh petualang untuk mengambilkan pesanannya di Goldsmiths' Guild."}
+{"key":"TEXT_SUBWIL006_00165_SEQ_01","src":"5fa4e6bef9f47675","status":"draft","text":"Demi debut yang memukau di Coliseum, Zazarikku harus tampil sebaik mungkin. Tunjukkan bukti pembeliannya kepada Jemime di Goldsmiths' Guild dan ambil circlet pesanannya."}
+{"key":"TEXT_SUBWIL006_00165_SEQ_02","src":"6d92f6cc545b480a","status":"draft","text":"Jemime menjelaskan bahwa circlet itu belum jadi karena guild kehabisan garnet. Dia memintamu menjelaskan keadaan ini kepada Crooked Haft di Miners' Guild agar kiriman garnet berikutnya dipercepat."}
+{"key":"TEXT_SUBWIL006_00165_SEQ_03","src":"36256c1453b20bf1","status":"draft","text":"Crooked Haft mencibir gladiator yang tergila-gila pada penampilan itu, tetapi setuju berusaha sebaik mungkin agar Goldsmiths' Guild menerima garnet yang dibutuhkan."}
+{"key":"TEXT_SUBWIL006_00165_TODO_00","src":"a23c6f07d71975d5","status":"draft","text":"Tunjukkan bukti pembelian kepada Jemime."}
+{"key":"TEXT_SUBWIL006_00165_TODO_01","src":"20b8c348e7b92f03","status":"draft","text":"Bicara dengan Crooked Haft."}
+{"key":"TEXT_SUBWIL006_00165_ZAZARIKKU_000","src":"ba223ffc7b8b8d62","status":"draft","text":"Kau datang untuk mendoakan keberuntunganku? Kuhargai niatmu, tapi tak perlu khawatir."}
+{"key":"TEXT_SUBWIL006_00165_ZAZARIKKU_001","src":"dab33e75a46aaa0b","status":"draft","text":"Apa!? Kau tak tahu siapa aku!? Calon bintang terbesar Coliseum ini!?"}
+{"key":"TEXT_SUBWIL006_00165_ZAZARIKKU_002","src":"f370e242a522d120","status":"draft","text":"Namaku Zazarikku, dan tak lama lagi kau akan mendengar segala kehebatanku. Aku bahkan sudah memikirkan julukannya: Garnet Gladiator!"}
+{"key":"TEXT_SUBWIL006_00165_ZAZARIKKU_003","src":"bc846b29f4781094","status":"draft","text":"Ah, jadi ingat─aku belum mengambil circlet yang kupesan di Goldsmiths' Guild. Kau tak keberatan mengambilkannya untukku, kan?"}
+{"key":"TEXT_SUBWIL006_00165_CROOKEDHAFT_000","src":"03f3e5579f25de8d","status":"draft","text":"Aku lagi kepingin menenggak bir, jadi cepat bilang apa urusanmu."}
+{"key":"TEXT_SUBWIL006_00165_CROOKEDHAFT_001","src":"900d0ff9a7817bc8","status":"draft","text":"...Dia minta <italic(1)>berapa<italic(0)> garnet, keparat!? Tujuh neraka, <if(gnum4,Nona,Bung)>, barang begitu nggak tumbuh di pohon!"}
+{"key":"TEXT_SUBWIL006_00165_CROOKEDHAFT_002","src":"1c105af0bc35edb0","status":"draft","text":"Lebih dari itu, bocah yang mengira dirinya Franz the Fair berikutnya ini mestinya jangan sibuk mikir gaya, tapi mikir ilmu pedang!"}
+{"key":"TEXT_SUBWIL006_00165_CROOKEDHAFT_003","src":"b99b2b736ff4eceb","status":"draft","text":"Ya sudah, akan kubantu supaya si berengsek kecil itu bisa berhias garnet sialan sebanyak yang dia sanggup beli. Kalaupun dia mati di laga pertama, yah, setidaknya mayatnya cantik."}
+{"key":"TEXT_SUBWIL006_00165_TALK_JEMIME_000","src":"456f190e8009f2ec","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, petualang. Ada yang bisa saya bantu?"}
+{"key":"TEXT_SUBWIL006_00165_TALK_JEMIME_001","src":"fdafda6226384abf","status":"draft","text":"Circlet milik Zazarikku? Sebentar, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_SUBWIL006_00165_TALK_JEMIME_002","src":"dd094f610181b7d0","status":"draft","text":"Aduh, saya <italic(1)>malu<italic(0)> sekali. Ternyata agak sulit membuat circlet yang persis sesuai dengan permintaan Zazarikku."}
+{"key":"TEXT_SUBWIL006_00165_TALK_JEMIME_003","src":"2e9a22892f5c18d7","status":"draft","text":"Kami kehabisan garnet di tengah pengerjaan, dan kiriman berikutnya masih kami tunggu."}
+{"key":"TEXT_SUBWIL006_00165_TALK_JEMIME_004","src":"11ef6592d1a7e8ce","status":"draft","text":"Maaf merepotkan, tapi maukah Anda menjelaskan keadaannya kepada Crooked Haft di Miners' Guild? Menurut catatan saya, permata itu seharusnya dia kirim kemarin. Mungkin dia lupa?"}

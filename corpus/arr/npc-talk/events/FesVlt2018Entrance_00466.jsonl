@@ -1,0 +1,29 @@
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_CHAMBERLAIN00466_000_000","src":"6c8a779743326a21","status":"draft","text":"Kalau Anda datang untuk acara Valentione, sayang sekali, saat ini tempatnya sudah penuh sesak. Mohon kesabaran dan pengertian Anda."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_CHAMBERLAIN00466_000_010","src":"6193e25fa130d1c7","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)>. Kalau Anda ingin menjalani Valentione's Ceremony, dengan senang hati saya bantu."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_Q1_000_000","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_MENU_CONTENT","src":"0866b51f4004f207","status":"draft","text":"Jalani Valentione's Ceremony."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A1_000_002","src":"ab7ec9b295f33988","status":"draft","text":"Pelajari Valentione's Ceremony."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A1_000_003","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_YESNO_CONTENT","src":"a0ad3835124cea5c","status":"draft","text":"Menuju tempat Valentione's Ceremony?"}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_Q2_000_000","src":"a0dbb0ffa63779ba","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A2_000_001","src":"bb0c7f1d16d817ae","status":"draft","text":"Apa itu Valentione's Ceremony?"}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A2_000_002","src":"8e70d76b9184fc6f","status":"draft","text":"Apa yang dilakukan dalam upacara itu?"}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A2_000_003","src":"527b5208e24a1700","status":"draft","text":"Ceritakan ujian pertamanya."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A2_000_004","src":"4d05add988b91de2","status":"draft","text":"Ceritakan ujian keduanya."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_A2_000_005","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_CHAMBERLAIN00466_000_020","src":"64c02dfaf38d4e93","status":"draft","text":"Valentione's Ceremony adalah serangkaian ujian ringan yang mengukur kecocokan dua jiwa. Kami akan senang kalau upacara ini menjadi langkah pertama Anda berdua dalam perjalanan cinta."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_021","src":"b4e2798f164e38b6","status":"draft","text":"Valentione's Ceremony adalah instance untuk party berisi dua orang. Tidak ada syarat class, job, atau level untuk ikut serta."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_022","src":"62047aac02a33e03","status":"draft","text":"Kalau kamu mendaftar upacara ini sendirian, pasanganmu akan dicarikan lewat sistem pencocokan."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_CHAMBERLAIN00466_000_030","src":"25b4aa66128c7993","status":"draft","text":"Upacara ini terdiri dari dua ujian, yang bersama-sama disebut Ujian Bulan. Untuk melewatinya, Anda berdua perlu kerja sama, komunikasi, dan kesabaran─hal-hal yang menjadi dasar hubungan yang kokoh."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_031","src":"ea7770de75f4c506","status":"draft","text":"Valentione's Ceremony terdiri dari dua mini-game: “Till Mog Do Us Part” dan “Cards Beat as One”."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_032","src":"c42e6e74199f0e1c","status":"draft","text":"Setelah keduanya selesai, party-mu akan mendapat nilai kecocokan."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_CHAMBERLAIN00466_000_040","src":"d66b301f5a7d42d2","status":"draft","text":"Dalam ujian pertama, Anda dan pasangan harus menembus labirin penuh rintangan. Jalur Anda memang terpisah, tapi jangan sampai terlalu berjauhan, atau ikatan Anda berdua akan putus."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_041","src":"7cd2739481bd37e7","status":"draft","text":"Dalam ujian “Till Mog Do Us Part”, kamu dan pasanganmu terhubung oleh rantai sihir."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_042","src":"614f9b53ee9cc985","status":"draft","text":"Kalau kalian terlalu berjauhan, rantainya akan putus. Selama itu, bar <colortype(500)><edgecolortype(501)>Afinitas<edgecolortype(0)><colortype(0)> akan berkurang perlahan."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_043","src":"f55017d1ea33ecdb","status":"draft","text":"Serangan moogle juga mengurangi bar itu."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_044","src":"19db95f40602752e","status":"draft","text":"Jika bar habis sama sekali, duty dianggap gagal dan kamu akan dikeluarkan dari instance."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_045","src":"3ffc3c1440330834","status":"draft","text":"Waktu penyelesaian dan sisa Affinity memengaruhi nilai akhirmu, sekaligus menentukan bonusmu untuk ujian kedua, “Cards Beat as One”."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_CHAMBERLAIN00466_000_050","src":"c52dec180450c038","status":"draft","text":"Ujian kedua menguji daya ingat dan nalar Anda, ditambah sedikit keberuntungan dan kerja sama sebagai pelengkapnya."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_051","src":"3cade15fd258cb97","status":"draft","text":"Ujian “Cards Beat as One” adalah permainan mencocokkan kartu. Dua belas kartu akan digelar, dan pasangan harus bekerja sama membuka kartu yang kembar."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_052","src":"c39999a37a93deda","status":"draft","text":"Kalau tebakanmu salah, kamu harus memilih lagi sampai semua kartu berpasangan."}
+{"key":"TEXT_FESVLT2018ENTRANCE_00466_SYSTEM_000_053","src":"06cea6bd10dad928","status":"draft","text":"Jumlah tebakan yang salah memengaruhi nilai kecocokan akhirmu."}

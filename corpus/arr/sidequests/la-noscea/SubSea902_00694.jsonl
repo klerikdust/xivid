@@ -1,0 +1,18 @@
+{"key":"TITLE","src":"f3148630fd37e24f","status":"draft","text":"Leve di Aleport"}
+{"key":"TEXT_SUBSEA902_00694_SEQ_00","src":"0de5b1ce13612a06","status":"draft","text":"Orwen, wakil Adventurers' Guild yang mengurus levequest di Aleport, mencari petualang untuk mengerjakan guildleve."}
+{"key":"TEXT_SUBSEA902_00694_SEQ_01","src":"00a0bd19a5120c41","status":"draft","text":"Untuk mengukur kemampuanmu menangani berbagai guildleve yang ditawarkannya, Orwen memintamu menyelesaikan satu tugas percobaan."}
+{"key":"TEXT_SUBSEA902_00694_SEQ_02","src":"732dd44e743b0005","status":"draft","text":"Kamu telah berhasil menyelesaikan guildleve percobaan. Lapor kepada Orwen di Aleport."}
+{"key":"TEXT_SUBSEA902_00694_SEQ_03","src":"ee64f28a89e9a3e8","status":"draft","text":"Kini Orwen yakin kamu sanggup menghadapi segala aral yang mungkin menghadang di sekitar Aleport. Buktikan kehebatanmu sebagai petualang, dan teruslah mengerjakan guildleve yang ditawarkannya."}
+{"key":"TEXT_SUBSEA902_00694_TODO_00","src":"825933dc034ae049","status":"draft","text":"Selesaikan guildleve percobaan dari Orwen."}
+{"key":"TEXT_SUBSEA902_00694_TODO_01","src":"94085f235c730e0a","status":"draft","text":"Lapor kepada Orwen."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_1","src":"e6084f3fa59201bd","status":"draft","text":"Kau butuh kerjaan, <if(gnum4,Nona,Bung)>? Namaku Orwen, wakil Adventurers' Guild. Lihat topi ini, 'kan?"}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_2","src":"60149332e639e5cb","status":"draft","text":"Aku mencatat apa saja yang perlu dikerjakan buat warga sini, terus kubagikan ke petualang yang kelihatannya mampu."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_3","src":"fb5ab738402a5c0b","status":"draft","text":"Nah, kau <italic(1)>kelihatannya<italic(0)> mampu, tapi orang terakhir yang kukira cukup tangguh mukanya habis digigit wharf rat sialan. Kau harus buktikan dulu bisa menangani pekerjaan dariku."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_4","src":"bcc77fe988159e4d","status":"draft","text":"Coba lihat tugas yang ini. Kira-kira kau sanggup?"}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_5","src":"05bb492f3113a4c5","status":"draft","text":"Bagus. Kau harus <colortype(500)><edgecolortype(501)>melambai memanggil<edgecolortype(0)><colortype(0)> klienmu, Memeroon, supaya dia mengikutimu sampai ke tujuan."}
+{"key":"TEXT_SUBSEA902_00694_SYS_000_6","src":"4461b3dd6cee88f0","status":"draft","text":"Gunakan emote /beckon untuk menuntun klienmu dengan selamat sampai ke tujuan. Agar lebih mudah, tambahkan emote itu ke hotbar sebelum memulai guildleve."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_10","src":"d8161b26b5144f13","status":"draft","text":"Guildleve-nya bisa kaumulai kapan saja kau siap."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_15","src":"7d6cb49db1a36dea","status":"draft","text":"Tugasnya sudah selesai? Kalau begitu tinggal ambil hadiahnya."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_20","src":"31d100ff88b1e689","status":"draft","text":"Guildleve percobaanku sudah kaumulai? Semoga beruntung, <if(gnum4,Nona,Bung)>."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_25","src":"1bc56370ef2f69ae","status":"draft","text":"Ya, kurasa kau cukup tangguh buat menggarap leve-leve lain dariku."}
+{"key":"TEXT_SUBSEA902_00694_ORWEN_000_26","src":"b969dc9a763eede1","status":"draft","text":"Aleport ini pusat dagang penting di daerah sini, jadi pekerjaan nggak pernah habis. Kutunggu gebrakanmu di sini, petualang."}

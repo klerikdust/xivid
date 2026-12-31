@@ -1,0 +1,12 @@
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_TALK_ACTOR_02","src":"d401c8350ae4fa33","status":"draft","text":"Anda ingin <string(lstr1)> melupakan suatu ability? Baiklah, mohon sebutkan ability yang tidak diinginkan..."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_001_Q1","src":"c8cbe8b8d025772c","status":"draft","text":"Apakah kamu yakin mau membuat chocobo balapmu melupakan <sheet(ChocoboRaceAbility,lnum2,0)>?"}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_001_A1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_001_A2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_001_DONE","src":"07c978ff5142eaff","status":"draft","text":"Nah, prosesnya selesai. Semoga Anda puas."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_TALK_ACTOR","src":"9d770cbdad41d933","status":"draft","text":"Anda ingin chocobo balap Anda melupakan suatu ability? Baiklah, mohon sebutkan ability yang tidak diinginkan..."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_ERROR_001_01","src":"7ec3336ccd188e9c","status":"draft","text":"Tidak, ini pasti keliru. Menurut catatan saya, Anda bahkan tidak punya chocobo balap yang terdaftar."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_ERROR_001_02","src":"8de4db5c655375bd","status":"draft","text":"Chocobo balap tidak bisa melupakan ability sebelum terdaftar secara resmi."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_ERROR_002_01","src":"3007862dea0ba223","status":"draft","text":"Anda tidak lupa membawa sebotol lethe water, bukan? Kalau lupa, sayangnya kita tidak bisa melanjutkan."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_ERROR_002_02","src":"fa30eb34b78d2f4c","status":"draft","text":"Ability tidak bisa dilupakan tanpa lethe water. Lethe water bisa dibeli dari pedagang pakan & perlengkapan di loket balap."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_ERROR_003_01","src":"cec528f42ecdcd51","status":"draft","text":"Hm. Sejauh yang saya lihat, chocobo balap Anda tidak punya ability yang bisa dilupakan."}
+{"key":"TEXT_CMNGSCCHOCOBORACEFORGETABILITY_00229_ERROR_003_02","src":"089b110ce2129c65","status":"draft","text":"Ability turunan bersifat permanen. Hanya ability yang dipelajari yang bisa dilupakan."}

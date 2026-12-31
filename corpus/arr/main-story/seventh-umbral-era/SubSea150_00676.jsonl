@@ -1,0 +1,14 @@
+{"key":"TITLE","src":"3a6a92d58562255a","status":"draft","text":"Panggilan Hutan"}
+{"key":"TEXT_SUBSEA150_00676_SEQ_00","src":"013ff891bda29e3c","status":"draft","text":"Baderon punya kabar tentang tugas baru."}
+{"key":"TEXT_SUBSEA150_00676_SEQ_01","src":"67f4fa5b47d2aecd","status":"draft","text":"Menurut Baderon, Adventurers' Guild di Gridania sedang mencari orang untuk tugas yang belum diungkapkan. Kamu bisa mengetahui lebih banyak dengan berbicara kepada Miounne, pemilik Carline Canopy."}
+{"key":"TEXT_SUBSEA150_00676_SEQ_02","src":"2e5d29b1a09bdde9","status":"draft","text":"Kamu telah menyatakan minatmu kepada Miounne. Beri tahu dia kalau kamu siap mendengar rinciannya."}
+{"key":"TEXT_SUBSEA150_00676_TODO_00","src":"59cc142d45a4a74c","status":"draft","text":"Bicara dengan Miounne di Carline Canopy, Gridania."}
+{"key":"TEXT_SUBSEA150_00676_BADERON_000_1","src":"5c46259bbb7b9e8d","status":"draft","text":"Siap dengar soal kerjaan itu? Seperti kubilang tadi, permintaannya dari guild saudara kita di Gridania."}
+{"key":"TEXT_SUBSEA150_00676_BADERON_000_2","src":"fecec9022cd70b6b","status":"draft","text":"...Dan cuma itu yang kutahu. Tapi apa pun tugasnya nanti, buat petualang yang selamat dari kekacauan di Sastasha, kayaknya nggak bakal jadi masalah."}
+{"key":"TEXT_SUBSEA150_00676_BADERON_000_3","src":"0c659473003e81d3","status":"draft","text":"Kalau kau berminat, temui saja Ibu Miounne, rekan sejawatku di Gridania. Semoga berhasil, <if(gnum4,Nona,Bung)>!"}
+{"key":"TEXT_SUBSEA150_00676_MIOUNNE_000_10","src":"febf762f6e3773bc","status":"draft","text":"Silakan duduk di mana saja, Kawan. Pelayan kami akan segera mencatat pesa─"}
+{"key":"TEXT_SUBSEA150_00676_MIOUNNE_000_11","src":"d65b2b45ee65c9d5","status":"draft","text":"Oh, ternyata kamu, <split(<string(gstr1)>, ,1)>! Senangnya bisa bertemu lagi!<br>...Apa? Kamu datang atas saran Baderon?"}
+{"key":"TEXT_SUBSEA150_00676_MIOUNNE_000_12","src":"bf5c43ba2f1b7df6","status":"draft","text":"Si mulut kotor itu mengabariku bahwa mungkin ada petualang yang datang untuk tugas ini, dan ternyata orangnya kamu! Wah, semuanya jadi jauh lebih mudah, bukan?"}
+{"key":"TEXT_SUBSEA150_00676_MIOUNNE_000_13","src":"22e80f7b2b74cb87","status":"draft","text":"Oh? Bukan mau makan? Bolehkah aku berharap kamu petualang yang dikabarkan Baderon?<br>...Benar!? Terpujilah sang Matron!"}
+{"key":"TEXT_SUBSEA150_00676_MIOUNNE_000_14","src":"82a0230eccd5e86d","status":"draft","text":"Izinkan aku memperkenalkan diri. Namaku Miounne, dan Carline Canopy ini milikku."}
+{"key":"TEXT_SUBSEA150_00676_MIOUNNE_000_15","src":"23d88be025be487c","status":"draft","text":"Soal tugasnya, ada cukup banyak yang harus kuceritakan. Beri tahu aku kalau kamu siap mendengarnya, dan akan kujelaskan semuanya."}

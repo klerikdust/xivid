@@ -1,0 +1,37 @@
+{"key":"TITLE","src":"c7c7c0d0c890b365","status":"draft","text":"Hanyut Entah ke Mana"}
+{"key":"TEXT_SUBSEA053_00465_SEQ_00","src":"3736faaf969db4c0","status":"draft","text":"Staelwyrn naik pitam karena para pekerjanya menghilang entah ke mana."}
+{"key":"TEXT_SUBSEA053_00465_SEQ_01","src":"f978d091f419ce9d","status":"draft","text":"Staelwyrn punya pekerjaan untuk awaknya di Summerford Farms, tetapi beberapa di antaranya tidak kelihatan batang hidungnya. Mantan kapten bajak laut itu memintamu mencari para pekerja bandel dan menyuruh mereka kembali kepadanya."}
+{"key":"TEXT_SUBSEA053_00465_SEQ_02","src":"9b9e58d50e516a19","status":"draft","text":"Kamu telah menemukan dan berbicara dengan kelima pekerja. Lapor kembali kepada Staelwyrn."}
+{"key":"TEXT_SUBSEA053_00465_SEQ_03","src":"21e38aea480fde41","status":"draft","text":"Staelwyrn memberitahumu bahwa semua pekerja sudah kembali bekerja, kecuali Sevrin. Dia kesal, tetapi tidak menyalahkanmu atas ulah anak buahnya sendiri."}
+{"key":"TEXT_SUBSEA053_00465_TODO_00","src":"8b7d39ef07a3fbc8","status":"draft","text":"Bicara dengan para pekerja yang bolos."}
+{"key":"TEXT_SUBSEA053_00465_TODO_01","src":"55b0df8a7ef590a5","status":"draft","text":"Lapor kepada Staelwyrn."}
+{"key":"TEXT_SUBSEA053_00465_SYSTEM_100_000","src":"d53e9bb0c38c3a42","status":"draft","text":"Untuk menerima quest ini, kamu harus membatalkan quest skenario utama yang sedang berjalan. Buka entri quest itu di jurnal atau daftar duty, lalu pilih “Batalkan.”"}
+{"key":"TEXT_SUBSEA053_00465_STAELWYRN_000_1","src":"584025a341d4a5b8","status":"draft","text":"Dasar Sevrin si siput laut dan gerombolannya─giliran ada kerjaan, tak pernah kelihatan!"}
+{"key":"TEXT_SUBSEA053_00465_STAELWYRN_000_2","src":"e203d8d16061d6c6","status":"draft","text":"Lebih baik <italic(1)>kau<italic(0)> yang kupekerjakan biar semuanya beres, tapi nanti para bandel itu tak akan pernah belajar."}
+{"key":"TEXT_SUBSEA053_00465_STAELWYRN_000_3","src":"9fe321b8b100205b","status":"draft","text":"Kumpulkan mereka dan bilang Staelwyrn mau bicara... Dan jangan mau ditolak!"}
+{"key":"TEXT_SUBSEA053_00465_SEVRIN_000_11","src":"643c72cde45f5a4f","status":"draft","text":"Iya, aku Sevrin. Jadi sekarang kau pesuruh si tua itu?"}
+{"key":"TEXT_SUBSEA053_00465_SEVRIN_000_12","src":"60a3efeda2f11811","status":"draft","text":"Bilang pada kapten lamaku <italic(1)>tersayang<italic(0)>, nggak usah sampai ngompol. Nanti aku datang."}
+{"key":"TEXT_SUBSEA053_00465_SEVRIN_000_13","src":"41d00f3d9f3b2518","status":"draft","text":"Oh, dan biar jelas─aku nggak suka orang darat. Cari chocobo yang kautunggangi ke sini, terus enyahlah."}
+{"key":"TEXT_SUBSEA053_00465_AYLMER_000_21","src":"c5782ba2c4357bd8","status":"draft","text":"Jadi kau disuruh Staelwyrn. Terus menurutmu, apa jawabku?"}
+{"key":"TEXT_SUBSEA053_00465_Q1_000_1","src":"924fc122490710ef","status":"draft","text":"Menurutmu, apa jawabnya?"}
+{"key":"TEXT_SUBSEA053_00465_A1_000_1","src":"64faa2c9f7632a6c","status":"draft","text":"Kerja itu buat orang lemah dan dungu."}
+{"key":"TEXT_SUBSEA053_00465_A1_000_2","src":"dd79422c7554fa0e","status":"draft","text":"Ada benih lain yang lebih asyik kutabur."}
+{"key":"TEXT_SUBSEA053_00465_AYLMER_000_23","src":"0ebc142f4acdcfe2","status":"draft","text":"Betul sekali! Aku bisa jadi begini bukan karena mau diatur-atur tukang kebun sok penting! ...Tapi ya sudahlah, kudengar dulu apa maunya, biar dia nggak merecoki aku terus."}
+{"key":"TEXT_SUBSEA053_00465_EYRIMHUS_000_31","src":"868cb2f5ad5a3c44","status":"draft","text":"Kapak itu dibuat untuk membelah tengkorak, bukan tunggul! Kau tahu apa kerjaku waktu masih melaut?"}
+{"key":"TEXT_SUBSEA053_00465_Q2_000_1","src":"fde01e49054f36eb","status":"draft","text":"Apa kerjanya waktu masih melaut?"}
+{"key":"TEXT_SUBSEA053_00465_A2_000_1","src":"b9d80604f2c03f13","status":"draft","text":"Baku hantam."}
+{"key":"TEXT_SUBSEA053_00465_A2_000_2","src":"ef826c519559aee2","status":"draft","text":"Membantai sesuka hati."}
+{"key":"TEXT_SUBSEA053_00465_EYRIMHUS_000_33","src":"599eb26767b06ac5","status":"draft","text":"Betul sekali, <if(gnum4,Nona,Bung)>, demi <if(gnum4,rambutmu,jenggotmu)>! Ya, <italic(1)>itulah<italic(0)> masa jayaku... \\<menghela napas> Sekarang kapakku terpaksa puas dengan pohon saja."}
+{"key":"TEXT_SUBSEA053_00465_SOZAIRARZAI_000_41","src":"95cbef36c600249a","status":"draft","text":"\\<mengerang> Mana bisa aku kerja dengan perut kosong? Coba tebak, tadi aku sarapan apa."}
+{"key":"TEXT_SUBSEA053_00465_Q3_000_1","src":"97c618b710f873b6","status":"draft","text":"Apa yang dia makan waktu sarapan?"}
+{"key":"TEXT_SUBSEA053_00465_A3_000_1","src":"d49002f57ac3f9a6","status":"draft","text":"Ranting goreng tepung."}
+{"key":"TEXT_SUBSEA053_00465_A3_000_2","src":"fa09e3a64656f5f6","status":"draft","text":"Tuna abu."}
+{"key":"TEXT_SUBSEA053_00465_SOZAIRARZAI_000_43","src":"2c8879508378bce9","status":"draft","text":"Ap─ Ya ampun, kok kau tahu!? Napasku, ya? Pasti baunya sekayu rasanya... Tapi aku tahu kenapa kau ke sini. \\<menghela napas> Aku lebih ingin makan makanan sungguhan, tapi aku bukan orang yang menolak panggilan kapten."}
+{"key":"TEXT_SUBSEA053_00465_WAUTER_000_51","src":"2ce0b94d3748dda4","status":"draft","text":"Kerja? Ha! Mana bisa kerja kalau tanganku sibuk mengangkat gelas ini. Kau tahu, kupertaruhkan gil terakhirku, kau nggak bakal bisa menebak apa yang kuminum."}
+{"key":"TEXT_SUBSEA053_00465_Q4_000_1","src":"14c418dae41dbd22","status":"draft","text":"Menurutmu, apa isi gelasnya?"}
+{"key":"TEXT_SUBSEA053_00465_A4_000_1","src":"c214c10f306738c8","status":"draft","text":"Air comberan."}
+{"key":"TEXT_SUBSEA053_00465_A4_000_2","src":"0071e1cf9be122ad","status":"draft","text":"Anggur comberan."}
+{"key":"TEXT_SUBSEA053_00465_WAUTER_000_53","src":"53ea0ecc45fec4c8","status":"draft","text":"Yah, soal “comberan”-nya kau benar. Kupikir-pikir, <italic(1)>mungkin<italic(0)> nggak rugi mengerjakan suruhan Staelwyrn sehari, asal bisa mencicipi grog yang benar."}
+{"key":"TEXT_SUBSEA053_00465_STAELWYRN_000_61","src":"b92610f98068228c","status":"draft","text":"Kau selalu membuatku kagum, <if(gnum4,Nona,Bung)>. Semua sudah ada, kecuali Sevrin."}
+{"key":"TEXT_SUBSEA053_00465_STAELWYRN_000_62","src":"cb5eee202f73a818","status":"draft","text":"Bukan salahmu dia lolos. Cacing itu sudah tak terhitung berapa kali menggeliat lepas dari genggamanku."}
+{"key":"TEXT_SUBSEA053_00465_STAELWYRN_000_63","src":"5ffe66b953a56da7","status":"draft","text":"Tapi tenang saja, kalau nanti aku melihatnya, akan kubenamkan dia ke tanah, tempat yang pantas untuk cacing."}

@@ -1,0 +1,15 @@
+{"key":"TITLE","src":"c050c233c305037b","status":"draft","text":"Gosok-Gosok Jadi Kaya"}
+{"key":"TEXT_SUBGSC103_00488_DAYLY_000_000","src":"294db8fec33b491a","status":"draft","text":"Selamat datang, selamat datang, pengelana budiman! Mau menguji peruntungan dengan tiket Mini Cactpot?"}
+{"key":"TEXT_SUBGSC103_00488_Q1_000_000","src":"95c9d77a8d2534c3","status":"draft","text":"Mencoba Mini Cactpot?"}
+{"key":"TEXT_SUBGSC103_00488_A1_000_001","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_SUBGSC103_00488_A1_000_002","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_SUBGSC103_00488_DAYLY_000_010","src":"2dc47309aa99dfb7","status":"draft","text":"Baiklah, <if(gnum4,Nona,Tuan)>. Tapi ingat: dengan Mini Cactpot, kemakmuran hanya sejauh satu gosokan!"}
+{"key":"TEXT_SUBGSC103_00488_DAYLY_000_020","src":"60f178c48c0fe8f2","status":"draft","text":"Bagus sekali, <if(gnum4,Nona,Tuan)>! Nah, izinkan saya menjelaskan: Mini Cactpot adalah permainan untung-untungan yang bisa Anda mainkan tiga kali sehari."}
+{"key":"TEXT_SUBGSC103_00488_DAYLY_000_021","src":"256e538405542095","status":"draft","text":"Cara mainnya gampang sekali: cukup tebak nilai angka yang tertutup, dan hadiah besar menanti. Kalau Nymeia berkenan kepada Anda, poin Manderville Gold Saucer akan mengalir berlimpah-limpah!"}
+{"key":"TEXT_SUBGSC103_00488_DAYLY_000_022","src":"f84b7e6446a97688","status":"draft","text":"Jadi, <if(gnum4,Nona,Tuan)>...apakah Anda merasa beruntung?"}
+{"key":"TEXT_SUBGSC103_00488_DAYLY_100_030","src":"e0d46fe407464d3f","status":"draft","text":"Sekarang kamu bisa membeli tiket Mini Cactpot."}
+{"key":"TEXT_SUBGSC103_00488_SYSTEM_000_030","src":"39a30848cfe7baa9","status":"draft","text":"Sekarang kamu bisa membeli hingga tiga tiket Mini Cactpot per hari."}
+{"key":"TEXT_SUBGSC103_00488_SYSTEM_000_031","src":"5f385e8d5ccf5e26","status":"draft","text":"Jatah tiket Mini Cactpot diatur ulang setiap hari pukul <setresettime(0)><if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"TEXT_SUBGSC103_00488_SYSTEM_000_032","src":"623e783cd4c8acd4","status":"draft","text":"Setiap tiket Mini Cactpot memiliki sembilan petak yang tersusun tiga kali tiga. Setiap petak berisi angka acak dari satu sampai sembilan. Saat kamu membeli tiket, satu angka akan dibuka."}
+{"key":"TEXT_SUBGSC103_00488_SYSTEM_000_033","src":"5ee951d0f5744b63","status":"draft","text":"Untuk bermain, buka tiga angka lain sesukamu. Berdasarkan petunjuk itu, tebaklah jumlah setiap garis."}
+{"key":"TEXT_SUBGSC103_00488_SYSTEM_000_034","src":"5be5a0e301c0884f","status":"draft","text":"Terakhir, pilih satu garis. Besarnya hadiah MGP bergantung pada jumlah angka di garis yang kamu pilih."}

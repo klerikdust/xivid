@@ -1,0 +1,29 @@
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_000","src":"373ebace14991edd","status":"draft","text":"<if([gnum11<12],<if([gnum11<4],Selamat malam,Selamat pagi)>,<if([gnum11<17],Selamat siang,Selamat malam)>)>, petualang. Anda mencari penginapan di Hourglass?"}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_001","src":"a79f34acf1dfa9e1","status":"draft","text":"Maaf, siapa nama Anda tadi? <string(gstr1)>? Hmmm...saya belum mendengar apa-apa dari Nyonya Momodi soal ini. Sayang sekali, tanpa izin langsung dari beliau, saya tidak bisa mempersilakan Anda menginap."}
+{"key":"TEXT_REGWILINN_00061_Q1_000_1","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_REGWILINN_00061_A1_000_1","src":"8db3dfd315c28b12","status":"draft","text":"Tanyakan tentang Hourglass."}
+{"key":"TEXT_REGWILINN_00061_A1_000_2","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_010","src":"1ad617b63cd3ea93","status":"draft","text":"Hourglass tak lain adalah penginapan paling tersohor di Merchant Strip."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_011","src":"9b42ec324418d81c","status":"draft","text":"Kami punya kamar untuk segala selera, dari suite mewah sampai kamar sederhana."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_012","src":"3b1b8d66431d498d","status":"draft","text":"Seandainya keadaannya lain, dengan senang hati saya persilakan Anda memakai fasilitas kami. Namun, setelah Calamity dan segala kekacauan yang menyusul, kami terpaksa memberlakukan aturan tertentu. Hanya mereka yang terbukti bisa dipercaya yang boleh menginap."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_013","src":"d6ef26e036b64b85","status":"draft","text":"Begitu Nyonya Momodi menilai Anda termasuk orang seperti itu, Anda boleh menikmati keramahan kami kapan saja."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_020","src":"8e9aa2e34c258edc","status":"draft","text":"<if([gnum11<12],<if([gnum11<4],Selamat malam,Selamat pagi)>,<if([gnum11<17],Selamat siang,Selamat malam)>)>, petualang. Ada yang bisa saya bantu?"}
+{"key":"TEXT_REGWILINN_00061_Q2_000_1","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_REGWILINN_00061_A2_000_1","src":"5f15fd48e5f8dd47","status":"draft","text":"Beristirahat di kamar penginapan."}
+{"key":"TEXT_REGWILINN_00061_A2_000_2","src":"caa38412bc7a8a37","status":"draft","text":"Tanya soal <colortype(500)><edgecolortype(501)>beristirahat<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_REGWILINN_00061_A2_000_3","src":"0392c9ed924f7215","status":"draft","text":"Tanya soal aturan penginapan."}
+{"key":"TEXT_REGWILINN_00061_A2_000_4","src":"8db3dfd315c28b12","status":"draft","text":"Tanyakan tentang Hourglass."}
+{"key":"TEXT_REGWILINN_00061_A2_000_5","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_030","src":"719041c086fc3924","status":"draft","text":"Baik, <if(gnum4,Nona,Tuan)>. Silakan lewat sini."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_040","src":"62acef83dfe52b51","status":"draft","text":"Kunci hidup yang produktif adalah menjaga kesehatan, dan untuk itu Anda harus meluangkan waktu guna beristirahat dan memulihkan diri."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_041","src":"619a3dd8c07bb50e","status":"draft","text":"Tak banyak hal yang lebih menyegarkan daripada tidur nyenyak setelah seharian bekerja keras."}
+{"key":"TEXT_REGWILINN_00061_SYSTEM_000_13","src":"96463825c02fffc5","status":"draft","text":"Memasuki kamar penginapan memberimu status <colortype(500)><edgecolortype(501)>beristirahat<edgecolortype(0)><colortype(0)>. Artinya, kamu sedang mengumpulkan <colortype(500)><edgecolortype(501)>bonus istirahat<edgecolortype(0)><colortype(0)> sedikit demi sedikit. Kalau kamu log out di dalam kamar penginapan, prosesnya terus berjalan selama kamu offline."}
+{"key":"TEXT_REGWILINN_00061_SYSTEM_000_14","src":"f5608d16fcb9c56e","status":"draft","text":"Selama bonus istirahat aktif, EXP dari pertempuran, synthesis, dan gathering bertambah 50%."}
+{"key":"TEXT_REGWILINN_00061_SYSTEM_000_15","src":"a87e8c5c8d9c521e","status":"draft","text":"Saat kamu mendapat EXP, bonus istirahatmu berkurang secara sebanding."}
+{"key":"TEXT_REGWILINN_00061_SYSTEM_000_16","src":"c6f1dc5e789b1ce1","status":"draft","text":"Setelah bonus istirahatmu habis, jumlah EXP yang kamu dapat kembali normal."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_050","src":"f524acf7a9f410b4","status":"draft","text":"Mohon maaf, fasilitas kami hanya diperuntukkan bagi istirahat dan bersantai, jadi sejumlah kegiatan dilarang keras."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_051","src":"41e03a6e84153744","status":"draft","text":"Sekalipun Anda perajin ternama, kami mohon Anda tidak bekerja di sini. Suaranya bisa mengganggu tamu yang ingin beristirahat."}
+{"key":"TEXT_REGWILINN_00061_SYSTEM_000_18","src":"6f3b449cf0f10066","status":"draft","text":"Synthesis, perbaikan, dan pemasangan materia tidak bisa dilakukan di dalam kamar penginapan."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_060","src":"1ad617b63cd3ea93","status":"draft","text":"Hourglass tak lain adalah penginapan paling tersohor di Merchant Strip."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_061","src":"9b42ec324418d81c","status":"draft","text":"Kami punya kamar untuk segala selera, dari suite mewah sampai kamar sederhana."}
+{"key":"TEXT_REGWILINN_00061_OTOPAPOTTOPA_062","src":"9a249ee0e85ad49c","status":"draft","text":"Sesuai permintaan Nyonya Momodi, Anda bebas menikmati keramahan kami kapan saja. Kalau ingin beristirahat, dengan senang hati saya antar Anda ke kamar."}

@@ -32,6 +32,14 @@ internal sealed class MainWindow : Window
         (TextKind.Interface, "Other windows and menus"),
         (TextKind.Notification, "Notifications and errors"),
         (TextKind.DutyDescription, "Duty descriptions"),
+        (TextKind.DutyText, "Texts inside duties"),
+        (TextKind.Cutscene, "Cutscenes"),
+        (TextKind.Conversation, "NPC talk outside quests"),
+        (TextKind.Shout, "Shouts and speech balloons"),
+        (TextKind.Fate, "FATEs"),
+        (TextKind.Levequest, "Levequests"),
+        (TextKind.ItemDescription, "Item descriptions"),
+        (TextKind.Achievement, "Achievements and collections"),
     ];
 
     private const int KindColumns = 3;
@@ -47,6 +55,7 @@ internal sealed class MainWindow : Window
     private List<IGrouping<string, Line>> _sources = [];
     private string _source = "";
     private string _search = "";
+    private (object? Source, string Search, List<Line> Lines) _found = (null, "", []);
 
     public MainWindow(Translation translation, Configuration configuration)
         : base("xivid")
@@ -233,7 +242,14 @@ internal sealed class MainWindow : Window
 
         ImGui.SetNextItemWidth(-1);
         ImGui.InputTextWithHint("##search", "Search these lines by name, English or Indonesian", ref _search, 100);
-        var lines = chosen.Where(Matches).ToList();
+
+        // Searching again in every frame would leave a megabyte of garbage each time.
+        if (_found.Source != chosen || _found.Search != _search)
+        {
+            _found = (chosen, _search, chosen.Where(Matches).ToList());
+        }
+
+        var lines = _found.Lines;
         if (lines.Count > MostRows)
         {
             ImGui.TextDisabled($"The first {MostRows} of {lines.Count:N0} lines. Search to see the others.");

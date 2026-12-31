@@ -1,0 +1,49 @@
+{"key":"TITLE","src":"02ce754dd66a92c8","status":"draft","text":"Kasih Seorang Saudara"}
+{"key":"TEXT_GAIUSA201_00724_SEQ_00","src":"076992f3575a9b60","status":"draft","text":"Komuxio merindukan temannya yang pergi entah ke mana."}
+{"key":"TEXT_GAIUSA201_00724_SEQ_01","src":"6dc98e45be3785d6","status":"draft","text":"Komuxio mencemaskan keselamatan temannya, Claxio, yang pergi seorang diri. Dia memintamu mencari Claxio dan membawanya pulang ke Little Solace."}
+{"key":"TEXT_GAIUSA201_00724_SEQ_02","src":"814bd7bb11c86280","status":"draft","text":"Kamu berhasil menemukan Claxio, tapi sylph itu sama sekali tidak berniat pulang bersamamu. Sampaikan kabar ini kepada Komuxio yang menunggu di Little Solace."}
+{"key":"TEXT_GAIUSA201_00724_SEQ_03","src":"8673373974f242b5","status":"draft","text":"Menurut Komuxio, sylph yang tempered berkeliaran di daerah itu, dan Claxio dalam bahaya besar. Kamu harus menemukannya sebelum dia jatuh ke dalam pengaruh primal."}
+{"key":"TEXT_GAIUSA201_00724_SEQ_04","src":"002c3cf2401acc1f","status":"draft","text":"Kamu menemukan Claxio tepat waktu dan mencegah para sylph yang tempered membawanya pergi. Setelah pertemuan yang mengharukan dengan Komuxio, Claxio setuju pulang ke Little Solace. Kembalilah juga ke desa dan dengarkan apa kata Komuxio."}
+{"key":"TEXT_GAIUSA201_00724_SEQ_05","src":"51f23416aaf18d79","status":"draft","text":"Berkat jasamu menolong temannya, Komuxio kini percaya penuh kepadamu. Akankah tetua sylph menerimamu juga?"}
+{"key":"TEXT_GAIUSA201_00724_TODO_00","src":"c096165314485892","status":"draft","text":"Bicara dengan Claxio."}
+{"key":"TEXT_GAIUSA201_00724_TODO_01","src":"d945e838cb8738d4","status":"draft","text":"Bicara dengan Komuxio."}
+{"key":"TEXT_GAIUSA201_00724_TODO_02","src":"f877b1bd82a3bda3","status":"draft","text":"Temukan Claxio."}
+{"key":"TEXT_GAIUSA201_00724_TODO_03","src":"cdaf4d03f5bf7545","status":"draft","text":"Lapor kepada Komuxio."}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_000","src":"7a43d756a2766619","status":"draft","text":"Si penolong datang di waktu yang tepat! Yang ini butuh pertolongan si penolong!"}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_001","src":"5f0b2292a6a8acd6","status":"draft","text":"Salah satu dari kami yang ini, namanya Claxio, pergi keluar Little Solace sendirian. Sendirian itu bahaya! Si penolong harus mencari Claxio!"}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_002","src":"cdd5ff5f5d2bbebf","status":"draft","text":"Claxio pergi ke barat setelah meninggalkan permukiman. Cepat, sebelum Claxio masuk perut si buas!"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_010","src":"1b64d2417b296be5","status":"draft","text":"Apa? Si pejalan mau yang ini pulang ke Little Solace? Jangan bikin yang ini tertawa!"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_011","src":"aa85ba1913f292e7","status":"draft","text":"Yang ini lelah hidup bersama mereka yang bukan kaum yang ini. Yang ini mau sendirian."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_012","src":"9d2431eb9fe044b6","status":"draft","text":"Kami yang ini serba bergantung pada para pejalan. Tidak lebih baik dari mereka yang memanggil sang primal! Pantas saja yang ini memilih pergi!"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_013","src":"2481feefcebfa109","status":"draft","text":"Yang ini kira di sini tempat bagus untuk membangun rumah. Lalu si tukang ikut campur datang─memaksa yang ini masuk lebih dalam ke hutan. Si tukang ikut campur dilarang mengikuti yang ini! Pergi sana, tukang ikut campur!"}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_020","src":"4a86c2382e798379","status":"draft","text":"Apa? Claxio tidak mau pulang kepada kami yang ini, malah masuk lebih dalam ke hutan!?"}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_021","src":"67c1ad3e9399f156","status":"draft","text":"T-Tapi yang ini lihat yang tersentuh mengintai di hutan! Si penolong harus cepat─cepat temukan Claxio!"}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_022","src":"7465c621ca7ba486","status":"draft","text":"Si penolong cari gulungan benang di lantai hutan. Benda itu akan menuntun si penolong kepada Claxio. Tapi cepat! Cepat, sebelum yang tersentuh membawa Claxio pergi!"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_025","src":"a1528e3e7ab80297","status":"draft","text":"Si tukang ikut campur datang lagi!? Yang ini sudah menyuruh si tukang ikut campur pergi! Bilang kepada Komuxio, yang ini tidak akan pernah pulang! <italic(1)>Tidak akan<italic(0)>!"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_026","src":"56d9ca6e6324e939","status":"draft","text":"Y-Yang tersentuh? Yang tersentuh pergi juga sana! Yang ini anak baik! Semuanya jangan ganggu yang ini!!!"}
+{"key":"TEXT_GAIUSA201_00724_PAPALYMO_000_027","src":"805cd8c60de4781c","status":"draft","text":"Waspadalah, <split(<string(gstr1)>, ,1)>. Para sylph ini sudah tempered─diperbudak oleh primal Ramuh."}
+{"key":"TEXT_GAIUSA201_00724_PAPALYMO_000_028","src":"589d87f47e231f47","status":"draft","text":"Sama seperti kaum Amalj'aa yang tempered oleh Ifrit, para sylph ini hidup hanya untuk melayani dewa mereka."}
+{"key":"TEXT_GAIUSA201_00724_YDA_000_029","src":"7893008a821e22be","status":"draft","text":"Kata-kata nggak akan mempan buat mereka─cuma baja. Aku nggak suka melakukannya, tapi mau bagaimana lagi."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_032","src":"dfaf21b6b6d64176","status":"draft","text":"Y-Yang ini...selamat? Yang ini takut sekali tadi..."}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_033","src":"3abd7e01b88d0175","status":"draft","text":"Claxio! Yang ini cemas! Cemas sekali! Claxio tidak terluka? Akal sehat Claxio masih ada?"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_034","src":"df9bab87739c147f","status":"draft","text":"K-Komuxio? Dan si tukang ikut campur juga... Kenapa kalian berdua di sini?"}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_035","src":"1ca3787bc34933ce","status":"draft","text":"Kami berdua datang menyelamatkan Claxio! Claxio selamat, yang ini senang sekali!"}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_036","src":"b1d2850f06ea0a16","status":"draft","text":"Komuxio...maafkan yang ini. Yang ini tidak bermaksud lari dari Little Solace. Yang ini cuma...takut."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_037","src":"dd018958930ee830","status":"draft","text":"Kami yang tinggal di Little Solace mulai berubah─jadi akrab dengan yang lain."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_038","src":"aa14543443a4d007","status":"draft","text":"Yang ini takut kami yang ini lupa siapa kami sebenarnya...seperti yang tersentuh. Tapi yang ini salah. Sekarang yang ini mengerti."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_000_039","src":"4e46a8cda95bd5f8","status":"draft","text":"Tukang ikut─eh, si <italic(1)>penolong<italic(0)>. Yang ini berterima kasih. Yang ini akan pulang ke Little Solace, bersama Komuxio dan teman-teman."}
+{"key":"TEXT_GAIUSA201_00724_PAPALYMO_000_039","src":"d71535b54a268f71","status":"draft","text":"Nah, beres sudah. Bagaimana kalau kita juga kembali ke Little Solace? Aku sendiri ingin sekali mandi air hangat."}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_040","src":"dca8260c1e33b830","status":"draft","text":"Yang ini kira Claxio hilang selamanya. Si penolong menyelamatkan Claxio─sekarang kami yang ini bisa jadi keluarga lagi."}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_041","src":"41e324c2bedbd39c","status":"draft","text":"Yang ini kenal banyak pejalan─banyak juga pejalan yang baik─tapi si penolong yang paling baik dan paling kuat. Si penolong pahlawan bagi kami yang ini."}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_042","src":"2b16648dbb6da891","status":"draft","text":"Si penolong akan mendekatkan kami yang ini dengan para pejalan─yang ini tahu. Yang ini mau antar si penolong bertemu sang tetua."}
+{"key":"TEXT_GAIUSA201_00724_KOMUXIO_000_043","src":"b3857a1bad5c3fba","status":"draft","text":"Tapi sang tetua... Sang tetua..."}
+{"key":"TEXT_GAIUSA201_00724_QIB_TODO001","src":"ddd613a32ad4ec19","status":"draft","text":"Kalahkan para sylph yang tempered!"}
+{"key":"TEXT_GAIUSA201_00724_SYLPHBOSS_GAIUSA201_BATTLETALK_01","src":"2022086c9c0da1f1","status":"draft","text":"Claxio... Kami yang ini temanmu...<br>Ikutlah kami... Layani sang primal bersama-sama..."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_BATTLETALK_02","src":"6f353080337f99e5","status":"draft","text":"Tidak! Yang ini anak baik! Tidak akan ikut yang jahat!"}
+{"key":"TEXT_GAIUSA201_00724_SYLPHBOSS_GAIUSA201_BATTLETALK_03","src":"2deda0c74e5caae2","status":"draft","text":"Si tukang ikut campur tidak pintar, bikin yang ini marah...<br>Yang ini punya banyak teman di hutan..."}
+{"key":"TEXT_GAIUSA201_00724_PAPALYMO_BATTLETALK_04","src":"d589e17d030a05e9","status":"draft","text":"Morbol!? Padahal tadi semuanya berjalan lancar..."}
+{"key":"TEXT_GAIUSA201_00724_CLAXIO_BATTLETALK_05","src":"20091fcbaf248ec6","status":"draft","text":"J-Jangan...jangan si bau! Si bau seram!<br>Bau si bau bikin kepala yang ini berputar-putar!"}
+{"key":"TEXT_GAIUSA201_00724_YDA_BATTLETALK_06","src":"f7bd4cbf21bd2fa5","status":"draft","text":"Ih! <split(<string(gstr1)>, ,1)>─biar aku dan Papalymo yang menangani makhluk ini. Kamu urus para sylph!"}
+{"key":"TEXT_GAIUSA201_00724_PAPALYMO_BATTLETALK_07","src":"f3895895efaa13eb","status":"draft","text":"Ada yang tidak beres dengan morbol ini.<br>Abaikan saja dan pusatkan seranganmu pada para sylph!"}
+{"key":"TEXT_GAIUSA201_00724_YDA_BATTLETALK_10","src":"3abfad9d8198bb79","status":"draft","text":"Cepat, Papalymo─aku nggak tahan baunya lagi!"}
+{"key":"TEXT_GAIUSA201_00724_PAPALYMO_BATTLETALK_11","src":"2c20e5c47cbf9f0e","status":"draft","text":"Aku sudah berusaha sekuat tenaga! Kalau para sylph kita bereskan, tentu..."}

@@ -1,0 +1,34 @@
+{"key":"1","src":"b6dacdfa39fb7e78","status":"draft","text":"Tiba di Abalathia's Spine. Menetapkan haluan ke <sheet(AirshipExplorationPoint,lnum1,0)>."}
+{"key":"2","src":"e93d3c0c26af1a46","status":"draft","text":"Tiba di <sheet(AirshipExplorationPoint,lnum1,0)>. Memulai survei awal."}
+{"key":"3","src":"0e5329c6331c9e43","status":"draft","text":"Tiba di <sheet(AirshipExplorationPoint,lnum1,0)>. Memulai survei."}
+{"key":"4","src":"842c7d32755f2e66","status":"draft","text":"Tidak ada angin maupun turbulensi. <sheet(AirshipExplorationParamType,lnum2,0)> <italic(1)><string(lstr1)><italic(0)> memadai untuk eksplorasi."}
+{"key":"5","src":"e8b7d5aaa50aa8e3","status":"draft","text":"Diterpa angin kencang. <sheet(AirshipExplorationParamType,lnum2,0)> airship tidak terpengaruh, tetapi kemampuan eksplorasi mungkin sedikit terhambat."}
+{"key":"6","src":"e6302e5fe160bb27","status":"draft","text":"Diterpa turbulensi hebat. <sheet(AirshipExplorationParamType,lnum2,0)> airship tidak terpengaruh, tetapi kemampuan eksplorasi mungkin sangat terhambat."}
+{"key":"7","src":"7d1e80f7a91addaa","status":"draft","text":"Tidak ada turbulensi. <sheet(AirshipExplorationParamType,lnum2,0)> airship normal."}
+{"key":"8","src":"6c9468e80784470f","status":"draft","text":"Diterpa angin kencang. <sheet(AirshipExplorationParamType,lnum2,0)> airship normal, tetapi kemampuan eksplorasi mungkin sangat terhambat."}
+{"key":"9","src":"5a6a9fe0b24fcdc1","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> airship menurun. Eksplorasi dilanjutkan sampai tidak memungkinkan lagi."}
+{"key":"10","src":"d806bb8bd817645d","status":"draft","text":"Beberapa <ennoun(Item,3,lnum1,1,1)> HQ ditemukan. Ekstraksi dimulai setelah sampel terbaik dipilih."}
+{"key":"11","src":"3fabd7b1dc514f0f","status":"draft","text":"<ennoun(Item,3,lnum1,1,1)> HQ ditemukan. Memulai ekstraksi."}
+{"key":"12","src":"ab983daf5c79e403","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditemukan. Memulai ekstraksi."}
+{"key":"13","src":"ab983daf5c79e403","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditemukan. Memulai ekstraksi."}
+{"key":"14","src":"bc2a23f5e6fb6bec","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> optimal, hasil ekstraksi sangat memuaskan."}
+{"key":"15","src":"d77aeb9c40f86b97","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> tinggi, hasil ekstraksi di atas rata-rata."}
+{"key":"16","src":"56242ea173268542","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> normal, hasil ekstraksi rata-rata."}
+{"key":"17","src":"c499847df74026dd","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> di bawah normal, hasil ekstraksi di bawah rata-rata."}
+{"key":"18","src":"4a94df1d6d07740a","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> rendah, hasil ekstraksi mengecewakan."}
+{"key":"19","src":"f4f7d89db420ee4f","status":"draft","text":"<sheet(AirshipExplorationParamType,lnum2,0)> buruk, hasil ekstraksi sangat mengecewakan."}
+{"key":"20","src":"4f162baa19d7d97d","status":"draft","text":"<colortype(500)><edgecolortype(501)><if([lnum2==1],<head(<ennoun(Item,3,lnum1,1,1)>)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> diperoleh!<edgecolortype(0)><colortype(0)>"}
+{"key":"21","src":"56c6fc2826750635","status":"draft","text":"Anomali lain terdeteksi. Melanjutkan eksplorasi."}
+{"key":"22","src":"e6172503a0452efa","status":"draft","text":"Anomali lain terdeteksi. Namun, kondisi airship tidak memadai untuk eksplorasi lebih lanjut. Beralih haluan ke tujuan berikutnya."}
+{"key":"23","src":"11c63c2b49a56edb","status":"draft","text":"Anomali lain terdeteksi...tetapi hilang."}
+{"key":"24","src":"c235d0c45da5e6ae","status":"draft","text":"Tidak ada anomali lain di sektor ini."}
+{"key":"25","src":"3d304ca93134b557","status":"draft","text":"Survei <sheet(AirshipExplorationPoint,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai luar biasa."}
+{"key":"26","src":"e02b73feeac5d9f3","status":"draft","text":"Survei <sheet(AirshipExplorationPoint,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai baik."}
+{"key":"27","src":"f7e9d0c4359801e7","status":"draft","text":"Survei <sheet(AirshipExplorationPoint,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai cukup."}
+{"key":"28","src":"3e105cf2a65c238e","status":"draft","text":"Survei <sheet(AirshipExplorationPoint,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai kurang."}
+{"key":"29","src":"eef00f0307837153","status":"draft","text":"Survei <sheet(AirshipExplorationPoint,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai sangat buruk."}
+{"key":"30","src":"608affb1fb197176","status":"draft","text":"<colortype(502)><edgecolortype(503)><italic(1)><head(<string(lstr1)>)><italic(0)> mendapat <num(lnum2)><if([lnum3==0],,\\(+<num(lnum3)>%\\))> EXP.<edgecolortype(0)><colortype(0)>"}
+{"key":"31","src":"9991b879c20ebf1c","status":"draft","text":"Beralih haluan ke <sheet(AirshipExplorationPoint,lnum1,0)>."}
+{"key":"32","src":"9286af65768008ac","status":"draft","text":"Semua lokasi telah disurvei. Kembali ke workshop."}
+{"key":"33","src":"d432394094cb0cfe","status":"draft","text":"<colortype(502)><edgecolortype(503)><sheet(AirshipExplorationPoint,lnum1,0)> ditemukan!<edgecolortype(0)><colortype(0)>"}
+{"key":"34","src":"6048b401d5f85951","status":"draft","text":"<colortype(502)><edgecolortype(503)>Izin mendaftarkan satu airship tambahan diberikan!<edgecolortype(0)><colortype(0)>"}

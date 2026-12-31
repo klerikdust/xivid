@@ -1,0 +1,6 @@
+{"key":"TEXT_CMNDEFTOMESTONEEXCHANGE_00153_HELP","src":"57bbca43b4be5adf","status":"draft","text":"Rasanya hampir tiap hari ada saja jenis tomestone yang tak lagi kami terima. Pasti tiba saatnya Rowena bilang tomestone itu sudah tak sepadan dengan repotnya."}
+{"key":"TEXT_CMNDEFTOMESTONEEXCHANGE_00153_TALK_NOT_HAVE","src":"68d58c0b05c78b99","status":"draft","text":"Tapi mungkin aku masih bisa memanfaatkannya. Kalau kau punya yang tak terpakai, bawa kemari, nanti kutukar dengan sesuatu yang lebih menarik."}
+{"key":"TEXT_CMNDEFTOMESTONEEXCHANGE_00153_TALK_Q","src":"f4a03e0ee7a7d5a6","status":"draft","text":"Tapi mungkin aku masih bisa memanfaatkannya. Kalau kau punya yang tak terpakai, kutukar dengan sesuatu yang lebih menarik."}
+{"key":"TEXT_CMNDEFTOMESTONEEXCHANGE_00153_EXCHANGE_Q","src":"ea067bfe493d955a","status":"draft","text":"Tukarkan <kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,1,1)> dengan <kilo(lnum4,\\,)> <ennoun(Item,3,lnum3,1,1)>?"}
+{"key":"TEXT_CMNDEFTOMESTONEEXCHANGE_00153_EXCHANGE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFTOMESTONEEXCHANGE_00153_EXCHANGE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

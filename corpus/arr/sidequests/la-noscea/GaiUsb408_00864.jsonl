@@ -1,0 +1,12 @@
+{"key":"TITLE","src":"fdd88a58b423c533","status":"draft","text":"Mencari Gara-Gara"}
+{"key":"TEXT_GAIUSB408_00864_SEQ_00","src":"7974ad7ab2b0db62","status":"draft","text":"Jelas, Komandan Bloeidin kini memercayai kemampuan dan kebijaksanaanmu."}
+{"key":"TEXT_GAIUSB408_00864_SEQ_01","src":"aea1476485bdfd9f","status":"draft","text":"Storm Commander Bloeidin bercerita bahwa belakangan ini kobold terlihat di dekat Camp Overlook, dan ingin kamu menyelidikinya. Periksa tempat yang ditentukan di sekitar kamp, dan bunuh kobold mana pun yang sial bertemu denganmu."}
+{"key":"TEXT_GAIUSB408_00864_SEQ_02","src":"c04c7af26e81eec6","status":"draft","text":"Kamu telah menghiasi lereng bukit dengan sisa-sisa musuh yang tumbang. Namun sudahi dulu ajang pamer ini dan lapor kepada Komandan Bloeidin."}
+{"key":"TEXT_GAIUSB408_00864_SEQ_03","src":"f3fac9bf0c7db867","status":"draft","text":"Rasa hormat sang komandan kepadamu bertambah dengan setiap misi. Namun dia gelisah, sebab para pengintai kobold itu mengusik ingatan yang masih samar..."}
+{"key":"TEXT_GAIUSB408_00864_TODO_00","src":"ea045a33249adab7","status":"draft","text":"Periksa tempat yang ditentukan dan bunuh kobold. "}
+{"key":"TEXT_GAIUSB408_00864_TODO_01","src":"2f59ed2e951146ef","status":"draft","text":"Lapor kepada Bloeidin."}
+{"key":"TEXT_GAIUSB408_00864_BLOEIDINL_000_000","src":"0e055df63bc04709","status":"draft","text":"Salam, <split(<string(gstr1)>, ,1)>. Makasih buat yang sudah-sudah─kau nggak lembek, kuakui itu. Aku punya kerjaan buat <if(gnum4,gadis,pemuda)> yang susah mati─mencari pengintai kobold."}
+{"key":"TEXT_GAIUSB408_00864_BLOEIDINL_000_001","src":"832d29321af7c8cd","status":"draft","text":"Kata anak-anakku, paling sedikit ada tiga di suatu tempat di bukit. Kau bisa jaga diri, 'kan?"}
+{"key":"TEXT_GAIUSB408_00864_BLOEIDINL_000_020","src":"e6cdf5edbceeba78","status":"draft","text":"Begitu dengar ada pertarungan, aku langsung mengintipmu pakai teropong. Sudah kuduga kau ini <if(gnum4,singa betina,tukang gebuk)>! Yakin nggak mau berhenti mengembara dan gabung dengan kami? Kobold-nya cukup buat semua!"}
+{"key":"TEXT_GAIUSB408_00864_BLOEIDINL_000_021","src":"55390129e634d092","status":"draft","text":"Ada yang nggak asing dari kobold yang kauhabisi itu. Aku pernah lihat yang gerak-geriknya begitu, berani sumpah. Nanti juga aku ingat─kalau waktunya masih ada."}
+{"key":"TEXT_GAIUSB408_00864_POP_MESSAGE_000","src":"3d865dad1d19fa93","status":"draft","text":"Kamu mencium bau tanah dan logam!"}

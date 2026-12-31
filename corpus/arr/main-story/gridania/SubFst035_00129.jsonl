@@ -1,0 +1,120 @@
+{"key":"TITLE","src":"36378319988f7eac","status":"draft","text":"Petaka di Spirithold"}
+{"key":"TEXT_SUBFST035_00129_SEQ_00","src":"b17ef8317b2f4f0c","status":"draft","text":"Galfrid, instruktur kepala di Bannock, ingin mempercayakan penyelidikan Spirithold kepadamu."}
+{"key":"TEXT_SUBFST035_00129_SEQ_01","src":"46efb9af7b874db9","status":"draft","text":"Kamu mendapat kabar bahwa rombongan conjurer dan pengawal Wood Wailers mereka diserang bayangan raksasa saat menjalankan ritual suci di Spirithold. Lapor kepada Alestan, yang berjaga di pintu masuk dungeon, dan mintalah perintah selanjutnya."}
+{"key":"TEXT_SUBFST035_00129_SEQ_02","src":"dae2166458a6d5b9","status":"draft","text":"Sebagian besar orang yang memasuki Spirithold sudah diungsikan, tetapi dua conjurer, tiga Wood Wailer, dan sang Hearer belum ditemukan. Cari mereka, dan selamatkan siapa pun yang masih hidup."}
+{"key":"TEXT_SUBFST035_00129_SEQ_03","src":"6102941aa76b1548","status":"draft","text":"Tinggal sang Hearer yang tersisa, entah di mana di kedalaman dungeon. Temukan dia dan pastikan dia keluar dari Spirithold hidup-hidup."}
+{"key":"TEXT_SUBFST035_00129_SEQ_04","src":"7b372339157d5e12","status":"draft","text":"Kamu berhadapan dengan mage bertopeng misterius yang mengerahkan clay golem untuk menyerangmu. Setelah pertarungan sengit, kamu berhasil mengalahkannya tepat ketika Yda dan Papalymo tiba."}
+{"key":"TEXT_SUBFST035_00129_SEQ_05","src":"7bfe5193bf5d6a2f","status":"draft","text":"Kehadiran kedua cendekiawan itu memicu lagi penglihatan aneh di benakmu. Jiwamu menuntut jawaban, tetapi ini bukan waktu dan tempat untuk bertanya. Lapor kepada Alestan di luar Spirithold."}
+{"key":"TEXT_SUBFST035_00129_SEQ_06","src":"fd100520038dc62e","status":"draft","text":"Alestan menyimak dengan saksama ketika kamu menceritakan semua yang terjadi di Spirithold. Wood Wailer yang cemas itu berjanji akan menyelidiki si mage bertopeng, lalu memintamu kembali ke Gridania dan berbicara dengan Miounne."}
+{"key":"TEXT_SUBFST035_00129_SEQ_07","src":"8e87d9056672fb9f","status":"draft","text":"Setelah kembali dengan selamat di Gridania, kamu bercerita kepada Miounne, tetapi dia melarangmu mengulangi kisah itu kepada orang lain. Kekuatan aneh apa yang sedang bekerja di Twelveswood? Tampaknya urusan itu lebih baik diserahkan kepada para Hearer. Untuk sekarang, manfaatkan guildleve yang diperkenalkan Miounne dan penginapan guild yang dia tawarkan, lalu bersiaplah untuk petualangan berikutnya."}
+{"key":"TEXT_SUBFST035_00129_TODO_00","src":"b5cc575b50c2fa49","status":"draft","text":"Bicara dengan Alestan."}
+{"key":"TEXT_SUBFST035_00129_TODO_01","src":"c3124bce75a1928d","status":"draft","text":"Selamatkan para conjurer dan Wood Wailer yang hilang."}
+{"key":"TEXT_SUBFST035_00129_TODO_02","src":"db8ce9cb045775a6","status":"draft","text":"Selamatkan sang Hearer."}
+{"key":"TEXT_SUBFST035_00129_TODO_03","src":"f96c77bcea4a7848","status":"draft","text":"Lapor kepada Alestan."}
+{"key":"TEXT_SUBFST035_00129_TODO_04","src":"f96c77bcea4a7848","status":"draft","text":"Lapor kepada Alestan."}
+{"key":"TEXT_SUBFST035_00129_TODO_05","src":"e9e6738b199850d2","status":"draft","text":"Kembali ke Gridania dan bicara dengan Miounne."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_1","src":"4abfa3aea800c3a2","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Syukurlah Anda datang!"}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_2","src":"f04eb4a3b6edba8d","status":"draft","text":"Kami menghadapi keadaan yang bisa menjadi krisis, dan saya butuh bantuan Anda. Maukah Anda mendengarkan?"}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_10","src":"3de6daeee158c6ed","status":"draft","text":"Simak baik-baik, karena waktu kita tidak banyak."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_11","src":"4e1d2864854998af","status":"draft","text":"Di tenggara sini ada dungeon bernama Spirithold. Tempat itu nyaris hancur total saat Calamity."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_12","src":"bd8d3dc31b18a715","status":"draft","text":"Karena ingin mengembalikan reruntuhan itu kepada hutan, seorang Hearer masuk ke dalam untuk menjalankan Rite of Returning."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_13","src":"0b9e78c8651381e8","status":"draft","text":"Sayangnya, ada yang tidak beres. Barusan datang kabar bahwa sang Hearer dan para pengawalnya diserang bayangan raksasa. Ya, Anda tidak salah dengar─<italic(1)>bayangan<italic(0)>."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_14","src":"5b41abb818866cf4","status":"draft","text":"Biasanya saya akan mengirim anggota Gods' Quiver terbaik saya untuk membantu, tetapi belum sampai satu jam yang lalu mereka saya kerahkan untuk memukul mundur serbuan Ixal di West Shroud."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_15","src":"7d10c619a99bf24c","status":"draft","text":"Semua ini tidak mungkin kebetulan belaka. Saya khawatir kaum Ixal entah bagaimana mencium rencana kami, dan berusaha mengacaukan ritual itu untuk melemahkan ikatan manusia dengan elemental."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_16","src":"c71df69dc4dfce60","status":"draft","text":"Jangan sampai mereka berhasil. Karena itu, pergilah ke Spirithold dan lakukan apa pun yang perlu untuk mengatasi keadaan ini. Tolong, katakan bahwa Anda bersedia."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_17","src":"40201c4400043683","status":"draft","text":"Saya tahu Anda tidak akan mengecewakan. Semua bantuan yang bisa saya kerahkan akan Anda dapatkan."}
+{"key":"TEXT_SUBFST035_00129_GALFRID_000_18","src":"c2a20d3fd7f76999","status":"draft","text":"Kita berpacu dengan waktu, jadi sebaiknya Anda bergegas."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_20","src":"5057d32731ea39f3","status":"draft","text":"Siapa di sana? Petualang, rupanya?"}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_21","src":"390a583a9dd34003","status":"draft","text":"Anda datang atas permintaan Instruktur Galfrid? Puji Matron!"}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_22","src":"1eda0d203334a7ec","status":"draft","text":"Anda tentu sudah tahu, bayangan raksasa muncul tiba-tiba dan menyerang sang Hearer di tengah ritual."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_23","src":"92aa622eedcd10e2","status":"draft","text":"Sebagian besar rombongannya berhasil diungsikan, tetapi lima orang masih belum ditemukan."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_24","src":"17e7a12533b4f5a7","status":"draft","text":"Tolong cari mereka, dan bawa mereka ke tempat aman."}
+{"key":"TEXT_SUBFST035_00129_KIKOKUA_000_30","src":"9e73da333261a634","status":"draft","text":"\\<mengerang> Bayangan besar...menjulang di atasku... Demi rahmat the Twelve, apa itu tadi?"}
+{"key":"TEXT_SUBFST035_00129_KIKOKUA_000_31","src":"28e41c041812b3bb","status":"draft","text":"P-Petualang!? Tolong, Anda harus menyelamatkan sang Hearer!"}
+{"key":"TEXT_SUBFST035_00129_KIKOKUB_000_32","src":"4f43ec83a10a6e81","status":"draft","text":"Galfrid...yang mengutus Anda?"}
+{"key":"TEXT_SUBFST035_00129_KIKOKUB_000_33","src":"425d6bc2e24fc0a3","status":"draft","text":"Saya sudah...tak berguna di sini. Tolonglah sang Hearer...menggantikan saya."}
+{"key":"TEXT_SUBFST035_00129_KIKOKUC_000_34","src":"673a4a7896c2d076","status":"draft","text":"Pergi, iblis keji! Pergi, kataku! Aku menantangmu! <italic(1)>Aku menantangmuuu<italic(0)>!!!<br>...Eh? ...Oh! Seorang petualang!"}
+{"key":"TEXT_SUBFST035_00129_KIKOKUC_000_35","src":"55cd3f203f6a7045","status":"draft","text":"K-Kami disergap─disergap di tengah ritual! Lalu... Lalu...entah apa yang terjadi."}
+{"key":"TEXT_SUBFST035_00129_CONJURERA_000_36","src":"5cb5ba47eedef2bf","status":"draft","text":"...Anda diutus untuk membantu? Sayangnya Anda terlambat─ritualnya sudah gagal."}
+{"key":"TEXT_SUBFST035_00129_CONJURERA_000_37","src":"b0e9754e1be53c00","status":"draft","text":"Saya harus kembali ke Gridania. Para Seedseer harus tahu soal ini."}
+{"key":"TEXT_SUBFST035_00129_CONJURERB_000_38","src":"36e0a801b6cabfa0","status":"draft","text":"Makhluk itu bukan elemental, melainkan sosok yang lahir dari kegelapan."}
+{"key":"TEXT_SUBFST035_00129_CONJURERB_000_39","src":"2dbb02f4dd258e4d","status":"draft","text":"Sang Hearer terkurung seorang diri di kedalaman sana. Anda harus menolongnya!"}
+{"key":"TEXT_SUBFST035_00129_CONJURERC_100_39","src":"9cc2a13ef4bf316b","status":"draft","text":"Jangan hiraukan saya... Selamatkan yang lain..."}
+{"key":"TEXT_SUBFST035_00129_MASKEDMAGUS_000_40","src":"e38b0c2fceb8b6a4","status":"draft","text":"(-???-)<colortype(547)>Wahai suara ciptaan yang pilu! Anugerahilah batu hina ini sebuah jiwa, agar ia terjaga dan hidup!<colortype(0)>"}
+{"key":"TEXT_SUBFST035_00129_SYSTEM_000_45","src":"78b383bb954e5690","status":"draft","text":"Kalahkan clay golem!"}
+{"key":"TEXT_SUBFST035_00129_MASKEDMAGUS_000_50","src":"c02ce6a3a2e3901e","status":"draft","text":"(-???-)<colortype(547)>Golem itu bisa ditumbangkan...<colortype(0)>"}
+{"key":"TEXT_SUBFST035_00129_MASKEDMAGUS_000_51","src":"55d616691460ca44","status":"draft","text":"(-???-)<colortype(547)>Orang itu bukan petualang biasa.<colortype(0)>"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_60","src":"80af640443c70aae","status":"draft","text":"Terkutuk! Dia lolos lagi dari kita!"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_61","src":"792dfadf8b005301","status":"draft","text":"Eh, kok ketemu di sini! Apa kabar?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_70","src":"c7abd6b286270489","status":"draft","text":"Hm? Kau ini bicara a─"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_71","src":"089c1a8dc9ac7cca","status":"draft","text":"Ssst! Ada burung lagi! Hari ini sudah berapa kali, ya? Tujuh?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_72","src":"f39242b35eb43310","status":"draft","text":"Pergerakan mereka sungguh di luar nalar kita."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_100_72","src":"7e1dd9e708b4f5b4","status":"draft","text":"Mereka merencanakan sesuatu, itu sudah jelas─pertanyaannya, <italic(1)>apa<italic(0)>?"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_73","src":"17de1de569b74e8f","status":"draft","text":"Hmmm. Jangan-jangan...mereka mau memanggil primal mereka?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_74","src":"706f8d21507eb956","status":"draft","text":"Semoga saja tidak, demi kita semua. Tapi kita harus siap menghadapi yang terburuk."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_78","src":"b04498e475073335","status":"draft","text":"Layu. Emerald Moss juga bernasib sama."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_79","src":"870979e80fa408f4","status":"draft","text":"Persis seperti yang kita khawatirkan: anomali Dalamud memengaruhi kehidupan di Twelveswood."}
+{"key":"TEXT_SUBFST035_00129_YDA_000_80","src":"4e8f427011947182","status":"draft","text":"Maksudmu gangguan di aliran aether itu?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_81","src":"a68318734d2e57a1","status":"draft","text":"Tepat sekali. Dosa bangsa Garlean sungguh banyak."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_82","src":"71f6a4ba6fe0d2be","status":"draft","text":"Ketimpangan yang mereka ciptakan menjerumuskan negeri ini ke dalam kekacauan, persis seperti peringatan Louisoix."}
+{"key":"TEXT_SUBFST035_00129_YDA_000_83","src":"aea839fc9bfa3e13","status":"draft","text":"Pantas saja para primal mulai bermunculan..."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_84","src":"4468eaff3378e48c","status":"draft","text":"Waktu tidak berpihak pada kita, tapi masih ada harapan bagi negeri ini."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_85","src":"a389367c6467bc82","status":"draft","text":"Kita harus berpegang teguh pada harapan itu dan berjuang sampai titik penghabisan."}
+{"key":"TEXT_SUBFST035_00129_YDA_000_86","src":"2d59b78d1e732451","status":"draft","text":"Setuju!"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_88","src":"3bff7e43dc3ce3be","status":"draft","text":"Aduh! Benda konyol ini..."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_89","src":"d902b5b5e5b2f34d","status":"draft","text":"<italic(1)>Benda konyol<italic(0)> ini penemuan paling mutakhir dari Sharlayan! Hormati sedikit!"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_90","src":"c11444238afd687e","status":"draft","text":"Tapi benda ini nggak nyaman dan...dan...<italic(1)>jelek<italic(0)>!"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_91","src":"97fc43ff2fd5d504","status":"draft","text":"Menurutku, itu malah lebih baik daripada topengmu."}
+{"key":"TEXT_SUBFST035_00129_YDA_000_92","src":"e76b53d6d502bb43","status":"draft","text":"\\<menghela napas> Nggak terasa sudah lima tahun penuh, ya?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_93","src":"d8ffd38803d85fc5","status":"draft","text":"<italic(1)>Sudah<italic(0)>? Lima tahun itu cuma sekejap mata dalam usia planet ini!"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_94","src":"ac16fa6ae9ca3c4d","status":"draft","text":"Iya juga, sih... Kalau dipikir-pikir, Twelveswood nyaris belum pulih, dan orang Gridania masih menghadapi masalah yang itu-itu juga."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_95","src":"992df938bc1221a6","status":"draft","text":"Ya, ditambah masalah baru. Seolah kaum Ixal dan Garuda belum cukup merepotkan, para sylph <italic(1)>malah<italic(0)> ikut-ikutan mengundang Ramuh, bukan?"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_96","src":"6813ad0082f26036","status":"draft","text":"...Kamu pernah kepikiran para petualang yang bertarung bersama kita dulu? Aku sering. Kalau sudah begitu, lima tahun rasanya lama banget... Bagaimana nasib mereka, ya."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_98","src":"b54c7eff9d86af03","status":"draft","text":"Yda, lihat."}
+{"key":"TEXT_SUBFST035_00129_YDA_000_100","src":"cea5c73bf5e05287","status":"draft","text":"Wah!<br>...Terus, ini sebenarnya apa?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_101","src":"a5cc95f947d45406","status":"draft","text":"Satu lagi gangguan aether, dan baru saja muncul pula."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_102","src":"2affdaec6ae876a8","status":"draft","text":"Sepertinya asalnya dari Lifemend Stump. Kita harus bergegas!"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_110","src":"b8a115ef4f1da39d","status":"draft","text":"Kamu nggak apa-apa? Tadi tatapanmu sempat kosong, lho."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_111","src":"38597def48379f83","status":"draft","text":"Kabar baiknya, sang Hearer tidak terluka. Agak linglung, memang, tapi jiwa raganya utuh. Kabar buruknya...ya, semua yang lain."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_112","src":"62285e2c00f50854","status":"draft","text":"Asal kau tahu, Twelveswood adalah wilayah kekuasaan para elemental. Atas izin merekalah manusia tinggal di hutan ini dan menikmati hasilnya. Tanah tempat dungeon ini berdiri pun tidak terkecuali."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_113","src":"4a6efc27c4161484","status":"draft","text":"Karena sudah tidak membutuhkan dungeon ini, orang Gridania mengutus seorang Hearer untuk mengembalikannya kepada para elemental lewat Rite of Returning, yang pada dasarnya merupakan ungkapan terima kasih."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_114","src":"776ba700d4315cee","status":"draft","text":"Sayangnya, dia gagal menuntaskan ritual itu. Alasannya sudah jelas."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_100_114","src":"69edacf11fc0ec57","status":"draft","text":"Orang malang itu memang tidak bisa disalahkan, tapi kenyataannya, kalau hak para elemental tidak dipenuhi, mereka bisa saja menganggapnya penghinaan. Dan di masa genting begini, orang Gridania <italic(1)>sama sekali<italic(0)> tak boleh menyinggung para penjaga abadi Twelveswood."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_115","src":"3a28062f7fa2c640","status":"draft","text":"Tapi kau sudah melakukan lebih dari cukup. Kami akan mengantar sang Hearer ke tempat aman, dan memanggil rekan-rekannya untuk menuntaskan ritual."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_116","src":"ffa1a73874b8c572","status":"draft","text":"Sementara itu, pergilah ke luar dan lapor kepada Alestan."}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_117","src":"46c825ad62b381d6","status":"draft","text":"Ah, mana sopan santunku?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_100_117","src":"89f7c930a8bc8e43","status":"draft","text":"Aku Papalymo, dan perempuan asal bicara di sebelahku ini─"}
+{"key":"TEXT_SUBFST035_00129_YDA_100_118","src":"7e517ddf19aa49c7","status":"draft","text":"Aku dan Papalymo sedang mengamati Twelveswood bareng-bareng!"}
+{"key":"TEXT_SUBFST035_00129_YDA_000_119","src":"93b74f093b52f100","status":"draft","text":"Senang ketemu kamu!"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_120","src":"f7883f6b297e71ea","status":"draft","text":"Yda, bantu aku sebentar, ya?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_121","src":"db6e4036e41bb10a","status":"draft","text":"Tunggu. Ada sesuatu yang...tak asing pada dirimu. Jangan-jangan kau ini...?"}
+{"key":"TEXT_SUBFST035_00129_PAPALYMO_000_122","src":"be1013b60bb85605","status":"draft","text":"L-Lupakan. Mataku pasti sedang menipuku. Sampai jumpa lagi!"}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_130","src":"51bfcbb7cf83d691","status":"draft","text":"Semua itu terjadi di dalam Spirithold? Semoga the Twelve melindungi kita..."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_131","src":"65130945d3c4c543","status":"draft","text":"Siapa mage bertopeng itu, dan ambisi gelap apa yang menggerakkannya? Begitu banyak yang masih diselimuti misteri..."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_132","src":"076c406e390e5a72","status":"draft","text":"Yah, saya tidak akan menemukan jawabannya sendirian. Saya harus membicarakannya dengan Galfrid. Menurut saya, perkara ini pantas diselidiki sampai tuntas, dan itulah yang akan saya usulkan."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_133","src":"8d645c49512ea9e5","status":"draft","text":"Keberanian Anda menyelamatkan banyak nyawa hari ini, petualang. Terima kasih sedalam-dalamnya."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_134","src":"e0e3d41d814fcf75","status":"draft","text":"Silakan kembali ke Gridania dan temui Miounne."}
+{"key":"TEXT_SUBFST035_00129_ALESTAN_000_135","src":"32a9ff221392360a","status":"draft","text":"Saya dengar beliau ingin berterima kasih atas usaha Anda membantu kami."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_140","src":"8bae4b60602869ea","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Ada burung kecil yang berbisik padaku bahwa sang Hearer dan rombongannya berutang nyawa padamu."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_141","src":"6799f639bdf2d0e8","status":"draft","text":"Kisah yang pas sekali untuk diceritakan di kedai minum!<br>...Sayangnya, aku harus memintamu tidak menceritakannya─setidaknya untuk sementara. Kamu paham maksudku, kan?"}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_142","src":"bb7c141176c00d5c","status":"draft","text":"Sebelum para Hearer menyatakan kehendak mereka soal ini, lebih baik kita tidak meresahkan orang dengan cerita patung yang bisa berjalan."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_143","src":"453fcd318cb7257f","status":"draft","text":"Nah, pengabdianmu yang gagah berani tentu harus mendapat imbalan yang pantas."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_144","src":"fa6fd1bbb837ebe7","status":"draft","text":"Untuk bagian pertama hadiahmu, kamu kuizinkan memakai penginapan di guild ini."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_145","src":"557d9daa1ee3f6a0","status":"draft","text":"Semuanya sudah kuatur, jadi kamu cukup bicara dengan Antoinaut setiap kali merindukan ranjang yang kokoh dan bantal yang empuk."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_146","src":"1db32004ebda9f12","status":"draft","text":"Untuk bagian kedua hadiahmu, kutawarkan satu jalan lain menuju ketenaran dan kekayaan: guildleve."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_147","src":"fc6a0b5aaea8f1a4","status":"draft","text":"Guildleve adalah catatan berbagai permintaan yang kami terima dari warga. Isinya bermacam-macam tugas yang bisa dipilih petualang muda penuh ambisi sepertimu."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_148","src":"a1b23b248c212e0a","status":"draft","text":"Gontrant adalah petugas guildleve kami, atau “levemete”, di Carline Canopy ini. Aku sudah bercerita kepadanya tentang bakatmu memecahkan masalah pelik, dan dia tak sabar ingin berkenalan denganmu."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_149","src":"6b85213fc6b7f319","status":"draft","text":"Omong-omong, apa kamu sudah mendengar tentang festival yang akan datang? Acaranya sungguh meriah, dinanti-nanti tua maupun muda, dan kusarankan kamu menyempatkan diri untuk menikmatinya."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_150","src":"e394c6c6e1a315a4","status":"draft","text":"Tapi jangan <italic(1)>terlalu<italic(0)> kecewa kalau kekacauan belakangan ini membayangi suasananya. Kurasa itu tak terhindarkan, kecuali penyusup misterius itu tertangkap..."}
+{"key":"TEXT_SUBFST035_00129_MIOUNNE_000_151","src":"1a31b1353f80b039","status":"draft","text":"Tapi kita sedang membicarakanmu, <split(<string(gstr1)>, ,1)>. Kamu membuat Ibu bangga. Aku menaruh harapan besar padamu, anak muda!"}
+{"key":"TEXT_SUBFST035_00129_SYSTEM_000_152","src":"f03671b043fa3396","status":"draft","text":"Sebagai penghargaan atas pencapaianmu, kamu sekarang bisa mengakses guildleve dan kamar penginapan."}
+{"key":"TEXT_SUBFST035_00129_SYSTEM_000_153","src":"7aac771c8437b9f3","status":"draft","text":"Seiring kamu menyelesaikan quest dan memulai petualangan baru, dunia ini akan menarikmu makin dalam ke pusaran misterinya."}
+{"key":"TEXT_SUBFST035_00129_SYSTEM_000_154","src":"2c752f7c0bbc90b5","status":"draft","text":"Eorzea yang luas masih menyimpan banyak jalan yang belum ditempuh dan pemandangan yang belum tersaksikan. Teruslah melangkah sebagai petualang dan temukan keajaiban yang menantimu!"}
+{"key":"TEXT_SUBFST035_00129_Q1_000_1","src":"e5de19bf98ef36ae","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Petaka di Spirithold”?"}
+{"key":"TEXT_SUBFST035_00129_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_SUBFST035_00129_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_SUBFST035_00129_MASKEDMAGUS_BATTLETALK_01","src":"2aab3479cf895aa2","status":"draft","text":"Kau kuat. Tapi cukup kuatkah kau menghadapi <italic(1)>ini<italic(0)>?"}
+{"key":"TEXT_SUBFST035_00129_MASKEDMAGUS_BATTLETALK_02","src":"b0c53caf317e8265","status":"draft","text":"Yaaa...menggeliatlah! Menggeliatlah dalam kegelapan abadi!"}
+{"key":"TEXT_SUBFST035_00129_MASKEDMAGUS_BATTLETALK_03","src":"41b42cda74acc3eb","status":"draft","text":"Mustahil! Belum pernah golem itu terdesak seperti ini!"}
+{"key":"TEXT_SUBFST035_00129_SYSTEM_000_160","src":"8a97c34203f2c088","status":"draft","text":"Kamu sekarang bisa membuka Rekomendasi. Fitur ini menampilkan daftar quest atau duty yang sedang tersedia di wilayahmu."}
+{"key":"TEXT_SUBFST035_00129_SYSTEM_000_161","src":"cda286f7d146488e","status":"draft","text":"Daftar Rekomendasi bisa dibuka lewat bagian Duty di menu utama, dan juga muncul otomatis saat kamu login. Kalau bingung harus melakukan apa selanjutnya, daftar ini memudahkanmu mencari kegiatan yang cocok untuk class dan level-mu saat ini."}

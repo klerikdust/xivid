@@ -1,0 +1,93 @@
+{"key":"TITLE","src":"76eed539bd96b2ff","status":"draft","text":"Mengejar Bayangan"}
+{"key":"TEXT_MANFST005_00445_SEQ_00","src":"6c4d2d3572bc7cf4","status":"draft","text":"Galfrid membutuhkan petualang untuk menyelidiki kegiatan mencurigakan di Twelveswood."}
+{"key":"TEXT_MANFST005_00445_SEQ_01","src":"f83d5fedc0f2a8ca","status":"draft","text":"Di Bannock, kamu mendapat kabar bahwa kegiatan kaum Ixal terus meningkat sejak munculnya sosok tak dikenal di Twelveswood. Galfrid menduga keduanya berkaitan, dan memintamu menyelidiki Lifemend Stump di timur laut."}
+{"key":"TEXT_MANFST005_00445_SEQ_02","src":"85e2a3b43127c4fb","status":"draft","text":"Setibanya di Lifemend Stump, kamu disambut pemandangan yang membingungkan: sebilah pedang tertancap di tunggul pohon, dan seorang Ixal terbujur mati di dekatnya."}
+{"key":"TEXT_MANFST005_00445_SEQ_03","src":"199e467e80abed97","status":"draft","text":"Misterinya tidak berhenti di situ. Siapa dua orang aneh tadi, dan kejadian apa yang terbayang di benakmu? Pedang itu mungkin bisa menjadi petunjuk..."}
+{"key":"TEXT_MANFST005_00445_SEQ_04","src":"4e38577d7900d6fe","status":"draft","text":"Kamu telah mencabut pedang dari Lifemend Stump. Bawa pedang itu ke Bannock dan tunjukkan kepada Galfrid."}
+{"key":"TEXT_MANFST005_00445_SEQ_05","src":"cd3542e067715366","status":"draft","text":"Ternyata gadis Hyur dan pemuda Lalafell yang kamu temui adalah sahabat Gridania. Yda dan Papalymo, begitu nama mereka, adalah cendekiawan yang membantu Gods' Quiver dan Wood Wailers. Selain itu, usahamu turut menyingkap kegiatan kaum Ixal belakangan ini. Galfrid berterima kasih, dan memintamu terus mengabdi bagi Gridania dan warganya."}
+{"key":"TEXT_MANFST005_00445_TODO_00","src":"761bb6f005f06ed1","status":"draft","text":"Selidiki Lifemend Stump."}
+{"key":"TEXT_MANFST005_00445_TODO_01","src":"46da84a43f67dca6","status":"draft","text":"Cabut pedang dari Lifemend Stump."}
+{"key":"TEXT_MANFST005_00445_TODO_02","src":"46da84a43f67dca6","status":"draft","text":"Cabut pedang dari Lifemend Stump."}
+{"key":"TEXT_MANFST005_00445_TODO_03","src":"a5ef7ac5bd6f688b","status":"draft","text":"Antarkan pedang kepada Galfrid."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_1","src":"11575580ca3113a1","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Dengan kerja keras yang tak kenal lelah, Anda telah membuktikan diri sebagai sahabat Gridania. Saya yakin Anda bisa dipercaya memegang informasi rahasia."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_2","src":"bc4a13bea008513d","status":"draft","text":"Ada misi yang sangat penting untuk Anda, tetapi demi kerahasiaan, saya tidak boleh membeberkannya sebelum Anda menyatakan sanggup. Saya hanya diizinkan mengatakan bahwa ini menyangkut kegiatan mencurigakan di Twelveswood. Nyatakan kesediaan Anda, dan saya akan melanjutkan penjelasannya."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_10","src":"47bc6a5ab37730e0","status":"draft","text":"Bagus. Waktu kita sempit, jadi simak baik-baik."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_11","src":"f96e1145fe09d4ed","status":"draft","text":"Anda tentu sudah mendengar bahwa ada sosok mencurigakan yang terlihat berkeliaran di Twelveswood."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_12","src":"2f7267c797ade49c","status":"draft","text":"Anda mungkin juga tahu bahwa kegiatan kaum Ixal di wilayah ini meningkat tajam belakangan ini. Yang mungkin <italic(1)>belum<italic(0)> Anda tahu, peningkatan itu nyaris bersamaan dengan pertama kalinya sosok tadi terlihat."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_13","src":"cb2b5a2c889533b8","status":"draft","text":"Karena menduga ada kaitannya, kami memperketat pengawasan dengan harapan bisa melacak tamu tak dikenal itu. Sayangnya, buruan kami <italic(1)>luar biasa<italic(0)> licin─seolah dia sudah tahu gerakan kami sebelumnya."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_14","src":"9860f525193ba3f5","status":"draft","text":"Namun, tempat satu regu gagal, seorang petualang bisa saja berhasil. Dengan bergerak sendiri dan diam-diam, Anda mungkin bisa mendekati buruan kami tanpa ketahuan."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_15","src":"302c7c4c9ff9f9a3","status":"draft","text":"Rasa takut dan cemas mulai menggerogoti warga, <split(<string(gstr1)>, ,1)>. Demi mereka, saya mohon bantuan Anda dalam penyelidikan ini."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_16","src":"bf906b0ea08bff99","status":"draft","text":"Terima kasih. Dengan bantuan Anda, saya berharap misteri ini bisa terungkap."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_17","src":"44c89c551d3deb4a","status":"draft","text":"Mulailah pencarian dari Lifemend Stump. Di sanalah sosok itu paling sering terlihat."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_18","src":"85722ef5a7f278ae","status":"draft","text":"Saya peringatkan: orang-orang saya tidak bisa mendampingi Anda, supaya buruan kita tidak mencium kehadiran kami dan lolos lagi. Berhati-hatilah."}
+{"key":"TEXT_MANFST005_00445_Q1_000_1","src":"db0a11009f0baef3","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Mengejar Bayangan”?"}
+{"key":"TEXT_MANFST005_00445_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST005_00445_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST005_00445_SYSTEM_000_30","src":"ca5aad58d8bcbf56","status":"draft","text":"Kamu akan memasuki pertempuran instance. Pertempuran instance hanya terjadi dalam quest dan misi tertentu."}
+{"key":"TEXT_MANFST005_00445_SYSTEM_000_31","src":"cb5ea54298587f6a","status":"draft","text":"Luangkan waktu untuk membaca informasi di jendela Bantuan Aktif sebelum menjawab panggilan tugas."}
+{"key":"TEXT_MANFST005_00445_SYSTEM_000_40","src":"2ff75fbd6b02454f","status":"draft","text":"Kalahkan makhluk-makhluk yang mengamuk!"}
+{"key":"TEXT_MANFST005_00445_000010_YDA","src":"01ccd71718b95d68","status":"draft","text":"(-???-)Lihat! Sudah ada orang di sini!"}
+{"key":"TEXT_MANFST005_00445_000020_YDA","src":"f3e4366f0125d749","status":"draft","text":"(-Animated Pugilist-)Waduh. Itu pedang, ya, yang nancap di tunggul? Gawat. Gawat banget..."}
+{"key":"TEXT_MANFST005_00445_000030_YDA","src":"90ce9dda74ba87f0","status":"draft","text":"Greenwrath itu gampang banget terpancing, tahu. Waktu pertama kali kami datang ke Twelveswood, kami nyaris jadi santapan treant cuma gara-gara kapal udara kami jatuh di tempat yang salah. Semuanya salah Papalymo, pastinya. Tapi dia lebih rela menelan tongkatnya daripada mengaku salah."}
+{"key":"TEXT_MANFST005_00445_000040_PAPALYMO","src":"e6f30f9e35409c13","status":"draft","text":"(-Short-tempered Thaumaturge-)Diakah sosok misterius kita?"}
+{"key":"TEXT_MANFST005_00445_000050_KUPLOKOPP","src":"8735b99d9167c273","status":"draft","text":"(-Moogle-)Bukan, bukan, bukan yang ini. Mirip saja tidak, kupo!"}
+{"key":"TEXT_MANFST005_00445_000060_YDA","src":"71fc2eead4dce4b2","status":"draft","text":"(-Animated Pugilist-)Hm? Kamu kenal dia, Kuplo Kopp?"}
+{"key":"TEXT_MANFST005_00445_000070_KUPLOKOPP","src":"8c9e659a763b407f","status":"draft","text":"(-Kuplo Kopp-)Yah, kenal sih tidak, tapi kami pernah naik kereta yang sama. Iya, kan?"}
+{"key":"TEXT_MANFST005_00445_000080_PAPALYMO","src":"e6f30f9e35409c13","status":"draft","text":"(-Short-tempered Thaumaturge-)Diakah sosok misterius kita?"}
+{"key":"TEXT_MANFST005_00445_000090_KUPLOKOPP","src":"57caa53e3ef443f1","status":"draft","text":"(-Moogle-)Tentu saja bukan! Dia sama sekali bukan orang asing!<br>Setidaknya, kurasa bukan..."}
+{"key":"TEXT_MANFST005_00445_000100_PAPALYMO","src":"3eaf6b33db1ab2a1","status":"draft","text":"(-Short-tempered Thaumaturge-)Ah, kalau dipikir-pikir, <italic(1)>memang<italic(0)> ada yang tak asing pada dirinya..."}
+{"key":"TEXT_MANFST005_00445_000110_YDA","src":"a0f8a6178ded0146","status":"draft","text":"(-Animated Pugilist-)Eh, kamu benar! Rasanya lebih seperti reuni daripada baru kenalan."}
+{"key":"TEXT_MANFST005_00445_000120_YDA","src":"aafa5fbf4f0d93be","status":"draft","text":"(-Animated Pugilist-)Jadi, um...kapan ya kita pertama kali bertemu?"}
+{"key":"TEXT_MANFST005_00445_000130_KUPLOKOPP","src":"d1b5c7bf43d0d47d","status":"draft","text":"(-Moogle-)Aku...tidak ingat persis. Tapi aku ingat dia orang baik."}
+{"key":"TEXT_MANFST005_00445_000140_YDA","src":"7dc49a700ebe27a1","status":"draft","text":"(-Animated Pugilist-)Hasil pengukurannya bagaimana?"}
+{"key":"TEXT_MANFST005_00445_000150_PAPALYMO","src":"39947ba52dac1b2b","status":"draft","text":"(-Short-tempered Thaumaturge-)Sama seperti yang terakhir. Di sini juga ada gangguan, dan baru saja muncul pula."}
+{"key":"TEXT_MANFST005_00445_000160_PAPALYMO","src":"7c1b646ace144636","status":"draft","text":"(-Short-tempered Thaumaturge-)Kuplo Kopp tampaknya yakin kau tidak bersalah. Tapi kalau ini bukan ulahmu, lalu ulah siapa?"}
+{"key":"TEXT_MANFST005_00445_000170_YDA","src":"5ad0704e886a2c26","status":"draft","text":"(-Animated Pugilist-)Sejak Calamity, hutan ini jadi sensitif banget."}
+{"key":"TEXT_MANFST005_00445_000180_YDA","src":"123e1b575346cf2e","status":"draft","text":"(-Animated Pugilist-)Aliran aether terganggu sedikit saja..."}
+{"key":"TEXT_MANFST005_00445_000190_YDA","src":"865a9548091ceb2e","status":"draft","text":"(-Animated Pugilist-)Beginilah jadinya!"}
+{"key":"TEXT_MANFST005_00445_000200_PAPALYMO","src":"22e8b069a9565ba6","status":"draft","text":"(-Short-tempered Thaumaturge-)Sepertinya kita tak punya pilihan lain..."}
+{"key":"TEXT_MANFST005_00445_100230_MOTHERCRYSTAL","src":"244a862f69aed4b9","status":"draft","text":"Dengar... Rasakan... Pikirkan..."}
+{"key":"TEXT_MANFST005_00445_200240_HYDAELYN","src":"2f12ff19ee8517f8","status":"draft","text":"Wahai pembawa kristal..."}
+{"key":"TEXT_MANFST005_00445_200250_HYDAELYN","src":"b83b6dc33e7ff417","status":"draft","text":"Akulah Hydaelyn. Semua menjadi satu."}
+{"key":"TEXT_MANFST005_00445_200260_HYDAELYN","src":"cb5000a026ef9688","status":"draft","text":"Dahulu ada Cahaya yang bersinar di seluruh negeri ini...namun kini sinarnya telah meredup."}
+{"key":"TEXT_MANFST005_00445_200270_HYDAELYN","src":"4a700d3b1e81e5a9","status":"draft","text":"Dan tatkala ia memudar, bangkitlah Kegelapan menggantikannya, pertanda berakhirnya Kehidupan."}
+{"key":"TEXT_MANFST005_00445_200280_HYDAELYN","src":"26515f82adca57a1","status":"draft","text":"Demi semua yang ada, kumohon kepadamu: selamatkanlah kami dari takdir ini!"}
+{"key":"TEXT_MANFST005_00445_200290_HYDAELYN","src":"6170d11c91f349b0","status":"draft","text":"Kekuatan untuk mengusir Kegelapan bersemayam dalam Crystals of Light. Mengembaralah dan raihlah semuanya."}
+{"key":"TEXT_MANFST005_00445_200300_HYDAELYN","src":"a045589fcee3b0d7","status":"draft","text":"Lewat perbuatanmulah Kristal-Kristal itu akan menampakkan diri kepadamu."}
+{"key":"TEXT_MANFST005_00445_200310_HYDAELYN","src":"7d28d3f25b3d9bed","status":"draft","text":"Percayalah, sebab Cahaya hidup di dalam hatimu."}
+{"key":"TEXT_MANFST005_00445_200320_HYDAELYN","src":"4e2aa2f5733ac059","status":"draft","text":"Pergilah, anakku, dan sinarilah segenap ciptaan dengan Cahayamu."}
+{"key":"TEXT_MANFST005_00445_300330_PAPALYMO","src":"6a1a67270dd00281","status":"draft","text":"(-Short-tempered Thaumaturge-)Kau pingsan. Kelebihan aether, tak salah lagi."}
+{"key":"TEXT_MANFST005_00445_300340_YDA","src":"7e9821737dd7c112","status":"draft","text":"(-Animated Pugilist-)Hm? Wah, apa nih?"}
+{"key":"TEXT_MANFST005_00445_300350_PAPALYMO","src":"cfb011619147f402","status":"draft","text":"(-Short-tempered Thaumaturge-)Biang keladinya, tampaknya. Seorang Ixal. Dan bukan Ixal sembarangan─kepala suku."}
+{"key":"TEXT_MANFST005_00445_300360_PAPALYMO","src":"6cc9c2aee90dfbbb","status":"draft","text":"(-Short-tempered Thaumaturge-)Sampai berani masuk sejauh ini ke wilayah musuh... Jangan-jangan para manusia hewan itu memang bertindak atas perintah seseorang."}
+{"key":"TEXT_MANFST005_00445_300370_PAPALYMO","src":"29c80e38fa03e9de","status":"draft","text":"Di sini Papalymo. Pelakunya sudah ketemu─seorang kepala suku Ixal. Ya, kami akan meminta bantuan Bruder E-Sumi-Yan soal ini. Yda? Oh, berisik, asal bicara─sama saja seperti biasanya."}
+{"key":"TEXT_MANFST005_00445_300380_YDA","src":"905cf21086e29c26","status":"draft","text":"(-Animated Pugilist-)Jadi, bagaimana rasanya? Baikan? Bagus!"}
+{"key":"TEXT_MANFST005_00445_300390_YDA","src":"ad7ba5707f94f6e6","status":"draft","text":"(-Animated Pugilist-)Kristal raksasa? Aku nggak lihat, tuh... Kamu <italic(1)>yakin<italic(0)> sudah baikan?"}
+{"key":"TEXT_MANFST005_00445_300400_PAPALYMO","src":"b8db76832d29add3","status":"draft","text":"(-Short-tempered Thaumaturge-)...Dimengerti. Selesai."}
+{"key":"TEXT_MANFST005_00445_300410_PAPALYMO","src":"f09fb9e5318fe58f","status":"draft","text":"(-Short-tempered Thaumaturge-)Kuplo Kopp. Tolong sampaikan perkembangan ini kepada Bruder E<-->Sumi<-->Yan. Kami akan segera kembali untuk memberi laporan lengkap."}
+{"key":"TEXT_MANFST005_00445_300420_KUPLOKOPP","src":"c56a66cca8c06155","status":"draft","text":"(-Kuplo Kopp-)Dimengerti! Selesai, kupo!"}
+{"key":"TEXT_MANFST005_00445_300430_PAPALYMO","src":"ef5285f6a087cb66","status":"draft","text":"(-Short-tempered Thaumaturge-)Kita berpisah di sini. Sampai jumpa lagi, jaga dirimu!"}
+{"key":"TEXT_MANFST005_00445_300440_YDA","src":"a4bd6987e6ea8cbd","status":"draft","text":"(-Animated Pugilist-)Pedang itu mungkin petunjuk, lho! Kamu harus cabut dan bawa ke Bannock!"}
+{"key":"TEXT_MANFST005_00445_300450_YDA","src":"c490fe5b26543994","status":"draft","text":"(-Animated Pugilist-)Eh, jangan-jangan petualang tadi bisa melihat Kuplo Kopp!?"}
+{"key":"TEXT_MANFST005_00445_300460_PAPALYMO","src":"c3bb020f641a0eeb","status":"draft","text":"(-Short-tempered Thaumaturge-)Dan kau baru sadar SEKARANG!?"}
+{"key":"TEXT_MANFST005_00445_300470_PAPALYMO","src":"996388727cb1a695","status":"draft","text":"(-Short-tempered Thaumaturge-)Ya. <italic(1)>Kelihatannya<italic(0)> begitu. Biar waktu yang menjawab..."}
+{"key":"TEXT_MANFST005_00445_300480_YDA","src":"0770203559ad2fbe","status":"draft","text":"(-Animated Pugilist-)Yah, memang harus waktu yang jawab, soalnya kamu nggak pernah mau! Kamu nggak pernah cerita apa yang sebenarnya terjadi! Kecuali...kamu sendiri juga nggak tahu!"}
+{"key":"TEXT_MANFST005_00445_300490_PAPALYMO","src":"565427877568004b","status":"draft","text":"(-Short-tempered Thaumaturge-)Bah! Maumu begitu, bukan!?"}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_90","src":"390b2065cdd14f06","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Syukurlah Anda sudah kembali!"}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_91","src":"634f8403c4d6dfb8","status":"draft","text":"Salah satu patroli kami mengabarkan bahwa Anda terlihat bertarung melawan treant yang mengamuk. Saya lega melihat Anda tidak kurang suatu apa."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_92","src":"367388154d9dbeef","status":"draft","text":"Tetapi ceritakanlah, apa yang Anda temukan di Lifemend Stump?"}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_93","src":"e82790a14f2940ad","status":"draft","text":"Pedang di tunggul pohon, dan seorang Ixal yang mati? Hmmm..."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_94","src":"b54a6ee0bf26437c","status":"draft","text":"Saya bisa pastikan pedang ini buatan kaum Ixal. Jenis ini hanya dipakai dalam ritual para manusia hewan itu."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_95","src":"e0206ea86860254f","status":"draft","text":"Kaum Ixal jarang menginjakkan kaki di Central Shroud, karena penjagaan kami begitu ketat. Apa yang mendorong mereka mengambil risiko sebesar itu? Saya khawatir ada sesuatu yang sedang direncanakan..."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_96","src":"6d04010a226b1fbb","status":"draft","text":"Apa? Sepasang orang mencurigakan dengan kacamata aneh? Hah hah hah!"}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_97","src":"9c8db880a5b88c72","status":"draft","text":"Jadi, Anda akhirnya berkenalan dengan Yda dan Papalymo! Buang saja kecurigaan Anda─bagi Gridania, mereka termasuk sekutu yang paling setia. Keduanya cendekiawan dari negeri yang jauh, dan sudah bersama kami sejak sebelum Calamity."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_98","src":"fa4a45de2ebcf871","status":"draft","text":"Pakaian mereka mungkin nyentrik, dan obrolan mereka membingungkan, tetapi tak sekali pun mereka memberi kami alasan untuk ragu."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_99","src":"b1d0313536b17131","status":"draft","text":"Malah, mereka sering membantu pekerjaan Gods' Quiver dan Wood Wailers─sebagaimana saya harap Anda pun begitu di hari-hari mendatang, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_100","src":"16fcc47763a30810","status":"draft","text":"Meski tamu tak dikenal itu masih lolos, berkat usaha Anda, kami mendapat informasi penting tentang ancaman kaum Ixal. Saya berterima kasih."}
+{"key":"TEXT_MANFST005_00445_GALFRID_000_101","src":"e7cc5e1a5492a9c1","status":"draft","text":"Sungguh beruntung kami dibantu petualang secakap Anda. Semoga Anda terus mengabdi bagi warga Gridania dengan cara apa pun yang Anda bisa."}
+{"key":"TEXT_MANFST005_00445_PAPALYMO_BATTLETALK_01","src":"0cc499808fee0460","status":"draft","text":"Kau mau dimakan!? Pukul lebih keras!"}
+{"key":"TEXT_MANFST005_00445_PAPALYMO_BATTLETALK_02","src":"df2cba6872f928c9","status":"draft","text":"Kalau sayang nyawa, tetaplah di <italic(1)>dekatku<italic(0)>!"}
+{"key":"TEXT_MANFST005_00445_PAPALYMO_BATTLETALK_03","src":"b0a1a2f4cd76fae8","status":"draft","text":"Bagus! Sedikit lagi!"}
+{"key":"TEXT_MANFST005_00445_PAPALYMO_BATTLETALK_04","src":"0400a11dcb5ae491","status":"draft","text":"Kau baik-baik saja!?"}
+{"key":"TEXT_MANFST005_00445_YDA_BATTLETALK_01","src":"0bc2f28e0cd879b3","status":"draft","text":"Iya, iya, ini lagi berusaha!"}
+{"key":"TEXT_MANFST005_00445_YDA_BATTLETALK_02","src":"76a3a1ca7dfa1dac","status":"draft","text":"Masih ada lagi! Hati-hati!"}

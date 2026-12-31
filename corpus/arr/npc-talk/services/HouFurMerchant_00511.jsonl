@@ -1,0 +1,222 @@
+{"key":"TEXT_HOUFURMERCHANT_00511_CALL_RETAINER_FAILED","src":"7e572f8e0b3be1c4","status":"draft","text":"Retainer-mu tidak menjawab."}
+{"key":"TEXT_HOUFURMERCHANT_00511_CALL_FAILED_NO_CHARGE","src":"3adb54f7b64f52a1","status":"draft","text":"Retainer yang mengurus manekin ini sudah diberhentikan. Untuk memakai manekin ini, tempatkan lagi dan tentukan retainer baru."}
+{"key":"TEXT_HOUFURMERCHANT_00511_CHANGE_STATUS_DISABLE","src":"ce7603157a262baa","status":"draft","text":"Lepas semua perlengkapan dari manekin sebelum mengubah pengaturannya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_SELL_DISABLE","src":"215e6a7f751e8b44","status":"draft","text":"Lepas semua perlengkapan dari manekin sebelum memasang item untuk dijual."}
+{"key":"TEXT_HOUFURMERCHANT_00511_DISPLAY_DISABLE","src":"61cd64de31501655","status":"draft","text":"Lepas semua perlengkapan dari manekin sebelum memasang item untuk dipajang."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q1_000_001","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih salah satu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_001","src":"0f7229768e60eaf1","status":"draft","text":"Pilih perlengkapan untuk dijual."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_008","src":"ef66d80c238e0664","status":"draft","text":"Pilih perlengkapan untuk dipajang."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_002","src":"4d78915635e2673d","status":"draft","text":"Lihat riwayat penjualan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_004","src":"9d237edd24d82ddc","status":"draft","text":"Tentukan class manekin. (Pengaturan saat ini: <headall(<sheet(ClassJob,lnum1,0)>)>)"}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_005","src":"2a0cc1854e0c973f","status":"draft","text":"Pilih ras dan jenis kelamin. (Pengaturan saat ini: <sheet(Race,lnum1,0)> <if([lnum2==0],Laki-laki,Perempuan)>)"}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_006","src":"4d6466ef80dac979","status":"draft","text":"Pilih pose. (Pengaturan saat ini: <sheet(HousingMerchantPose,lnum1,1)>)"}
+{"key":"TEXT_HOUFURMERCHANT_00511_A1_000_007","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q2_000_001","src":"c22cc9f3e7cd1075","status":"draft","text":"Pilih class."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A2_000_006","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A3_000_002","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q4_000_001","src":"9ef49f2e15b68748","status":"draft","text":"Class manekinmu akan diganti menjadi <sheet(ClassJob,lnum1,0)>. Lanjutkan?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q32_000_001","src":"9ec4c9f400d3a8e2","status":"draft","text":"Pilih ras."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A32_000_002","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q33_001_001","src":"bf48dfa6af763deb","status":"draft","text":"Pilih gender."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A33_001_001","src":"5175e705236a53cd","status":"draft","text":"Laki-laki."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A33_001_002","src":"5d726c8a161cca6c","status":"draft","text":"Perempuan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A33_001_003","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q34_002_001","src":"cacbb198ab67f541","status":"draft","text":"Manekinmu akan diganti menjadi <sheet(Race,lnum1,0)> <if([lnum2==0],Laki-laki,Perempuan)>. Lanjutkan?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q5_000_001","src":"c2563919020c03c5","status":"draft","text":"Pilih ras dan jenis kelamin."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A5_000_001","src":"47afe182bebd48d1","status":"draft","text":"Miqo'te Laki-laki."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A5_000_002","src":"52bc469b388cbb60","status":"draft","text":"Miqo'te Perempuan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A5_000_003","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q6_000_001","src":"0d86d0572a9802fd","status":"draft","text":"Manekinmu akan diganti menjadi Miqo'te <if([lnum1>1],perempuan,laki-laki)>. Lanjutkan?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q7_000_001","src":"548d4c0e9df9c443","status":"draft","text":"Pilih pose."}
+{"key":"TEXT_HOUFURMERCHANT_00511_A7_000_001","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_HOUFURMERCHANT_00511_Q8_000_001","src":"558e8b169b9eaf2c","status":"draft","text":"Pose manekinmu akan diganti menjadi <sheet(HousingMerchantPose,lnum1,1)>. Lanjutkan?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_MALE_TYPE1","src":"11513380b19bb731","status":"draft","text":"Saya datang, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_MALE_TYPE2","src":"2dc8761289db6aba","status":"draft","text":"Tenang saja, nggak ada yang perlu kaupusingkan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_MALE_TYPE3","src":"93552428f161501d","status":"draft","text":"Memanggilku?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_MALE_TYPE4","src":"ce7b5db940be256a","status":"draft","text":"Ya? \\<menghela napas> Kuharap ini tidak lama..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_MALE_TYPE5","src":"b5b29b42dc2a770a","status":"draft","text":"Anda ingin melihat bagaimana seorang ahli mengelola lapak?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_MALE_TYPE6","src":"b5b6c1327fade35a","status":"draft","text":"Halo, halo! Kamu memanggil?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_FEMALE_TYPE1","src":"e4598266e529964e","status":"draft","text":"Siap melayani, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_FEMALE_TYPE2","src":"35bf25e82b1f740b","status":"draft","text":"Kali ini apa lagi, Sayang?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_FEMALE_TYPE3","src":"e127eab1653d18e7","status":"draft","text":"Apa permintaanmu?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_FEMALE_TYPE4","src":"5fbbae31a07e5d4d","status":"draft","text":"Maaf sekali membuat Anda menunggu, <if(gnum4,Nona,Tuan)>. Maaf, maaf sekali."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_FEMALE_TYPE5","src":"5c18ce82b18b87e0","status":"draft","text":"Lekaslah, saya masih ada urusan lain."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HYURAN_FEMALE_TYPE6","src":"8f9ecfe749c4f382","status":"draft","text":"Wah, klien favoritku datang! Selalu senang bertemu denganmu, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_MALE_TYPE1","src":"e4a5cbc36e2747e2","status":"draft","text":"Ya, <if(gnum4,Nona,Tuan)>? Apa perintah Anda?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_MALE_TYPE2","src":"9a4fa323908f4b8d","status":"draft","text":"Agendanya apa, Bos? Menguras gil orang-orang lugu?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_MALE_TYPE3","src":"8929fd311d660429","status":"draft","text":"Aku sudah datang. Silakan mulai."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_MALE_TYPE4","src":"3c82fc6c1f219926","status":"draft","text":"Oh, halo. Ada angin apa, nih?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_MALE_TYPE5","src":"8d5c6dfbd3683930","status":"draft","text":"Saya datang untuk urusan bisnis, dan hanya bisnis."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_MALE_TYPE6","src":"fd1da3ac49eabd6c","status":"draft","text":"Anda tampak sehat, <if(gnum4,Nona,Tuan)>. Apa yang bisa saya bantu pada <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> yang indah ini?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_FEMALE_TYPE1","src":"d2e2b52deac83090","status":"draft","text":"Apa yang Anda kehendaki dari saya, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_FEMALE_TYPE2","src":"ece982aff6b9e70f","status":"draft","text":"Biasanya aku yang memanggil, dan orang lain yang nunggu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_FEMALE_TYPE3","src":"634e0f925c6ded5c","status":"draft","text":"Ada yang bisa kubantu?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_FEMALE_TYPE4","src":"6253d90c187962bb","status":"draft","text":"Aduh, kenapa harus memanggilku di saat begini...?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_FEMALE_TYPE5","src":"c6c3d8dde513885c","status":"draft","text":"Saya yakin ada alasan yang sangat bagus di balik panggilan ini."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ELEZEN_FEMALE_TYPE6","src":"a1d1e5f5ac98dead","status":"draft","text":"Tahu tidak, sudah kukira kamu bakal memanggilku. Tenang saja, aku siap dan tak sabar melayani."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_MALE_TYPE1","src":"6483c4c2b969b0c6","status":"draft","text":"Salam hormat, <if(gnum4,Nona,Tuan)>. Hamba yang rendah ini telah mendengar panggilan Anda."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_MALE_TYPE2","src":"5d831e02f499c81c","status":"draft","text":"Salam sejahtera, <if(gnum4,Tuan Putri,Tuanku)>. Sebut saja maunya apa, nanti kukerjakan mati-matian."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_MALE_TYPE3","src":"9cd1faade3b926f7","status":"draft","text":"Aku sudah bertanya-tanya kapan kau akan memanggilku."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_MALE_TYPE4","src":"ae7b41a1e68db5e5","status":"draft","text":"Bisa singkat saja, nggak? Ada si manis yang lagi menunggu aku."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_MALE_TYPE5","src":"a4949e2c96de2668","status":"draft","text":"Apa?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_MALE_TYPE6","src":"2aea890df46ef57f","status":"draft","text":"Aku datang, aku datang!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_FEMALE_TYPE1","src":"8b10041f21f30741","status":"draft","text":"Saya datang, <if(gnum4,Nyonya,Tuan)>, sesuai permintaan Anda."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_FEMALE_TYPE2","src":"dd9d55317b1c17db","status":"draft","text":"Halo, Sayang. Hari ini acaranya apa?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_FEMALE_TYPE3","src":"71ab5ab7d9e04ea3","status":"draft","text":"Aku tak pernah melewatkan kesempatan mengisi kantong."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_FEMALE_TYPE4","src":"f91f08112b1dfbdd","status":"draft","text":"Wah, kejutan! Mau apa, nih?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_FEMALE_TYPE5","src":"49766a0d0b8c6b59","status":"draft","text":"Sekarang apa lagi?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_LALAFELL_FEMALE_TYPE6","src":"d8ce277733600d8d","status":"draft","text":"Aku dataaaaaang!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_MALE_TYPE1","src":"dbf4c02b48c52404","status":"draft","text":"Anda perrrlu bantuan apa, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_MALE_TYPE2","src":"7eaeb2df40aabbec","status":"draft","text":"Di luar sana itu perang, <if(gnum4,Nona,Bung)>. Kau nggak bakal bisa membayangkan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_MALE_TYPE4","src":"ac8ac449f245addb","status":"draft","text":"Bisnis atau bersenang-senang?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_MALE_TYPE5","src":"31a2081097cafb1d","status":"draft","text":"Saya kira Anda memanggil bukan semata-mata karena rindu ditemani saya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_MALE_TYPE6","src":"e8a6a529a7ccd8ce","status":"draft","text":"<if(gnum4,Nona cantik,Tuan tampan)> yang memang kuharapkan! Katakan apa keinginan hatimu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_FEMALE_TYPE1","src":"19f6d9a89392e152","status":"draft","text":"Semoga panggilan untuk kucing ini bukan tanda Anda kecewa."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_FEMALE_TYPE2","src":"9f0e2c173a01e08a","status":"draft","text":"Ada yang manggil, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_FEMALE_TYPE3","src":"75b76c63d0014f3d","status":"draft","text":"Telinga kucing jarang kecolongan―apalagi oleh sebuah panggilan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_FEMALE_TYPE4","src":"a23b287ba31ea18f","status":"draft","text":"Rasa penasaran memanggil si kucing. Hari ini kamu punya apa untukku?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_FEMALE_TYPE5","src":"182bf2ce919b1a73","status":"draft","text":"Aku siap kalau kau siap."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_MIQOTE_FEMALE_TYPE6","src":"61dedf22b9f72b7d","status":"draft","text":"Aku baru saja memikirkanmu!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_MALE_TYPE1","src":"678ca1b03c64974b","status":"draft","text":"Apa yang Anda perlukan dari saya hari ini, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_MALE_TYPE2","src":"16419cdde11dc698","status":"draft","text":"Bwahahaha! Ada kerjaan yang harus dibereskan? Tunjuk saja arahnya, sialan!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_MALE_TYPE3","src":"32b9f4dc33340e07","status":"draft","text":"Aku datang. Ada apa?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_MALE_TYPE4","src":"5920eefa719e5e02","status":"draft","text":"Hei─hik─<if(gnum4,Nona,Bung)>! Mau menemaniku minum segelas?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_MALE_TYPE5","src":"10b8fb39901b6806","status":"draft","text":"Nggak bisa lebih cepat lagi. Mana kerjaannya?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_MALE_TYPE6","src":"b4b7ddb7ff6b0f1e","status":"draft","text":"Begitu dengar bel, aku langsung lari! Butuh sesuatu, Bos?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_FEMALE_TYPE1","src":"147516dc5c261cd7","status":"draft","text":"Saya siap diperintah, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_FEMALE_TYPE2","src":"aa3d4a5808ec3060","status":"draft","text":"Ada tugas buatku, Kapten?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_FEMALE_TYPE3","src":"57ef1dfb735c481d","status":"draft","text":"Silakan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_FEMALE_TYPE4","src":"c6e5d5d7545bd2db","status":"draft","text":"Yang singkat dan padat saja, ya?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_FEMALE_TYPE5","src":"f2bc1d264f2e3826","status":"draft","text":"Ini tak perlu terjadi andai urusan keuangan Anda dipercayakan kepada saya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_ROEGADYN_FEMALE_TYPE6","src":"5bf77a1e20704b64","status":"draft","text":"Jadi─jualan, belanja, mabuk, main ke rumah bordil? Hari ini yang mana?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_MALE_TYPE1","src":"3be838195d8e1ce8","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Ada yang bisa saya bantu?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_MALE_TYPE2","src":"c951dcfa44e3ffca","status":"draft","text":"Mau apa, <if(gnum4,Nona,Bung)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_MALE_TYPE3","src":"3e1024b141da9306","status":"draft","text":"Sebutkan urusanmu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_MALE_TYPE4","src":"53dfd00941aad9d1","status":"draft","text":"Bagaimana kabar Anda pada <if([gnum11<12],<if([gnum11<4],malam,hari)>,<if([gnum11<17],hari,malam)>)> yang indah ini?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_MALE_TYPE5","src":"1cce564576a947a9","status":"draft","text":"Yah... Ini saya...<if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_MALE_TYPE6","src":"d9809bba2966bbc3","status":"draft","text":"Kami menjaga lapak pasar,♪<br>Berseragam rapi nan menawan;♪<br>Kami jujur dan tak kasar,♪<br>Sigap menjalankan pesanan!♪"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_FEMALE_TYPE1","src":"09cc8c2c563c65b0","status":"draft","text":"<if(gnum4,Tuan Putri,Tuanku)>. Apa yang Anda minta dari saya?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_FEMALE_TYPE2","src":"8d3619e45e15b331","status":"draft","text":"Jadi. Kita mulai, nih?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_FEMALE_TYPE3","src":"b8b7cfdf4758ef90","status":"draft","text":"Ya?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_FEMALE_TYPE4","src":"98ac68cc11ea351c","status":"draft","text":"Hei, ini...ini kamu! Halo lagi, kamu!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_FEMALE_TYPE5","src":"f68c45fe4580edda","status":"draft","text":"B-bukan berarti aku mau menjualkan barang-barangmu atau apa, ya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_AURA_FEMALE_TYPE6","src":"936e6b47e399fb91","status":"draft","text":"Kamu punya apa untukku? Ayo, ayo! Jangan malu-malu!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_MALE_TYPE1","src":"6842e6807ea39372","status":"draft","text":"Anda memanggil, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_MALE_TYPE2","src":"cb662b6fa17a9c81","status":"draft","text":"Kuharap ini sepadan dengan waktuku."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_MALE_TYPE3","src":"699766fd580d0a59","status":"draft","text":"<italic(1)>Apa<italic(0)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_MALE_TYPE4","src":"32b123a95fc4394f","status":"draft","text":"Apa pun kebutuhanmu, serahkan padaku! Aku punya cara sendiri."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_MALE_TYPE5","src":"b8cf53d0a089851f","status":"draft","text":"Gahaha! Ini dia majikan favoritku!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_MALE_TYPE6","src":"3d0395720e40a548","status":"draft","text":"Inilah aku, retainer-mu yang paling setia dan paling cakap!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_FEMALE_TYPE1","src":"74a7a0f9af7f38d1","status":"draft","text":"Mau apa, Sayang?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_FEMALE_TYPE2","src":"a74d9abbb33452f1","status":"draft","text":"Perintahmu! Aku ingin mendengarnya sekarang juga!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_FEMALE_TYPE3","src":"ec46fb72b9015278","status":"draft","text":"Kalau ada yang ingin kauminta dariku, mintalah."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_FEMALE_TYPE4","src":"ed99f203a3cd2125","status":"draft","text":"Ya...? Ada yang kamu─\\<menguap>─butuhkan?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_FEMALE_TYPE5","src":"faa53465859a4763","status":"draft","text":"Tugas untukku? Semoga yang menyenangkan!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_FEMALE_TYPE6","src":"41f3ec794c839323","status":"draft","text":"Aku datang untuk memenuhi segala titahmu, <if(gnum4,Nyonya,Tuan)>! Mintalah apa saja!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_MALE_TYPE1","src":"e1f4267c9088273b","status":"draft","text":"Saya sudah menantikan panggilan Anda, <if(gnum4,Nona,Tuan)>. Apa kehendak Anda pada <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> yang indah ini?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_MALE_TYPE2","src":"8640f131b61f9e18","status":"draft","text":"Apa yang bisa kulakukan buat Yang Mulia <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_MALE_TYPE3","src":"f21390eb623e0353","status":"draft","text":"Anda memanggil, <if(gnum4,Nona,Tuan)>...?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_MALE_TYPE4","src":"a3027bc55b22ae13","status":"draft","text":"Kau─hik─manggil?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_MALE_TYPE5","src":"3a83a238ffd64607","status":"draft","text":"Butuh bantuan saya, ya? Kalau begitu, cepat saja."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_VIERA_MALE_TYPE6","src":"1fde36c3ffbda80c","status":"draft","text":"Aku siap menyimak, <if(gnum4,Tuan Putri,Tuanku)>. Dengan kedua telinga, malah!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_FEMALE_TYPE1","src":"f3051c3c9eba31f0","status":"draft","text":"Anda memanggil saya, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_FEMALE_TYPE2","src":"d752af91618a3ec8","status":"draft","text":"Siap disuruh-suruh, nih!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_FEMALE_TYPE3","src":"517f1c420569b465","status":"draft","text":"Kau memanggil, maka aku datang."}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_FEMALE_TYPE4","src":"c22342af17f19d53","status":"draft","text":"Akhirnya─kukira kau <italic(1)>tak akan pernah<italic(0)> memanggil. Ada perlu apa, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_FEMALE_TYPE5","src":"5a78b642a246f97c","status":"draft","text":"Masa sih...? <split(<string(gstr1)>, ,1)> yang tersohor memanggil <italic(1)>aku<italic(0)>? \\<terkekeh>"}
+{"key":"TEXT_HOUFURMERCHANT_00511_ENTER_HROTHGAR_FEMALE_TYPE6","src":"12ad3f717161961d","status":"draft","text":"Ya, ya, aku di sini! Selalu siap kapan saja!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_MALE_TYPE1","src":"17a59112c4962491","status":"draft","text":"Kalau hanya itu, saya pamit dulu, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_MALE_TYPE2","src":"193d15179f03d542","status":"draft","text":"Jaga dirimu baik-baik, ya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_MALE_TYPE3","src":"90153071f85a7853","status":"draft","text":"Sampai jumpa lagi."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_MALE_TYPE4","src":"2a5236624ea8364f","status":"draft","text":"Nah, akhirnya selesai juga. Selamat tinggal."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_MALE_TYPE5","src":"90cca93798299fe1","status":"draft","text":"Saya rasa Anda patut berterima kasih."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_MALE_TYPE6","src":"689cc0369f3f63ac","status":"draft","text":"Aku berangkat, ya!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_FEMALE_TYPE1","src":"22628c51912e96c6","status":"draft","text":"Saya mohon diri, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_FEMALE_TYPE2","src":"5ccbeeb917d961b2","status":"draft","text":"Kamu nggak usah khawatir. Biar aku yang urus."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_FEMALE_TYPE3","src":"f294f1ce8c1f6954","status":"draft","text":"Kalau begitu, selamat tinggal."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_FEMALE_TYPE4","src":"4fb8819985f72011","status":"draft","text":"Kalau tidak ada lagi, <if(gnum4,Nona,Tuan)>, saya pergi dulu, ya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_FEMALE_TYPE5","src":"56d3dcb085560cd4","status":"draft","text":"Hanya itu? Baiklah, sampai lain waktu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HYURAN_FEMALE_TYPE6","src":"604a67ebff9f6e70","status":"draft","text":"Oh, hari ini cukup segitu? Baiklah, tapi janji ya, cepat kembali!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_MALE_TYPE1","src":"e1fa371584b174b6","status":"draft","text":"Seperti biasa, <if(gnum4,Nona,Tuan)>, ini kehormatan dan kebanggaan bagi saya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_MALE_TYPE2","src":"c00ac96fe6a960de","status":"draft","text":"Serahkan padaku, Bos─aku tahu cara membereskan urusan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_MALE_TYPE3","src":"fa8e20534709767c","status":"draft","text":"Sering-seringlah mampir."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_MALE_TYPE4","src":"307537509fa18b3e","status":"draft","text":"Sumpah, pasti kukerjakan. Suatu saat nanti."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_MALE_TYPE5","src":"bb4c5f3714954e89","status":"draft","text":"Sesuai keinginan Anda."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_MALE_TYPE6","src":"5326070f2a8a0656","status":"draft","text":"Bagus sekali! Perintah Anda akan segera saya laksanakan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_FEMALE_TYPE1","src":"645fa0546331e30f","status":"draft","text":"Saya nantikan panggilan Anda berikutnya, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_FEMALE_TYPE2","src":"e39926d20507b95e","status":"draft","text":"Jangan tinggalkan aku kelamaan, ya?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_FEMALE_TYPE3","src":"20cbadfb76fa3e57","status":"draft","text":"Selalu menyenangkan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_FEMALE_TYPE4","src":"d9f1590d3c4a9d56","status":"draft","text":"Sudah semuanya, kan? Kalau begitu, permisi..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_FEMALE_TYPE5","src":"9e8118d67948004f","status":"draft","text":"Saya rasa urusan kita selesai untuk saat ini."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ELEZEN_FEMALE_TYPE6","src":"9b26d621361f6a63","status":"draft","text":"Kamu yakin tidak mau apa-apa lagi? Apa saja, deh? Baiklah, aku pamit."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_MALE_TYPE1","src":"7abe2076ec040e90","status":"draft","text":"Setiap keinginan Anda akan segera dilaksanakan dengan saksama dan penuh perhatian."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_MALE_TYPE2","src":"9b3676df164e3e0e","status":"draft","text":"Paling cuma sebentar, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_MALE_TYPE3","src":"0517b634aca1c9b4","status":"draft","text":"Kalau begitu, aku pergi."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_MALE_TYPE4","src":"98ac275380e114f6","status":"draft","text":"Syukurlah sudah selesai. Tanganku ada janji menjelajahi tempat-tempat yang belum pernah kulihat...paham kan maksudku."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_MALE_TYPE5","src":"aa225fe0ad6ca7b3","status":"draft","text":"Jaga diri."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_MALE_TYPE6","src":"568f6816a6a190a7","status":"draft","text":"Aku pergi, aku pergi!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_FEMALE_TYPE1","src":"1924c2a7e91da7c7","status":"draft","text":"Sampai kita bertemu lagi!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_FEMALE_TYPE2","src":"9b8a143177c46e37","status":"draft","text":"Semoga berkah the Twelve menyertaimu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_FEMALE_TYPE3","src":"8060519c342287ba","status":"draft","text":"Semoga Nald'thal berkenan menebalkan kantong kita!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_FEMALE_TYPE4","src":"912d6618d35ea6c5","status":"draft","text":"Baik sekali, <if(gnum4,Nona,Tuan)>! Titahmu adalah perintah bagiku, dan seterusnya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_FEMALE_TYPE5","src":"ddf21c958b47c02e","status":"draft","text":"Kau tahu cara menghubungiku."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_LALAFELL_FEMALE_TYPE6","src":"50703a18320cad57","status":"draft","text":"Sudah waktunya berpisah? Aku bakal kangen kamu..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_MALE_TYPE1","src":"c2cf7d9bb6f16df5","status":"draft","text":"Terjadilah kehendak Anda."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_MALE_TYPE2","src":"ea80c4a1ab7c10f8","status":"draft","text":"Pasar itu boleh jadi medan perang sialan, tapi aku prajurit tulen. Andalkan aku, <if(gnum4,Nona,Bung)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_MALE_TYPE4","src":"8720a3803c632374","status":"draft","text":"Kenapa serrrius begitu? \\<menghela napas> Ya sudah."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_MALE_TYPE5","src":"ec54e75c83c54002","status":"draft","text":"Rasanya hal itu tak perlu sampai saya datang sendiri, tetapi apa boleh buat."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_MALE_TYPE6","src":"f2842ff2d43fb166","status":"draft","text":"Jadi semua kebutuhanmu sudah kupuaskan? Bagus! Aku memang senang sekali melayani klien."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_FEMALE_TYPE1","src":"0842c469382e40d4","status":"draft","text":"Sampai berrrtemu lagi, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_FEMALE_TYPE2","src":"4bbd8ed589a9ff9f","status":"draft","text":"Oke, ayo kita kerjakan!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_FEMALE_TYPE3","src":"cfd4e5d18ab2c758","status":"draft","text":"Tak ada yang perrrlu dikhawatirkan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_FEMALE_TYPE4","src":"f3aad2660f449501","status":"draft","text":"Kalau majikan pergi, si kucing berpesta."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_FEMALE_TYPE5","src":"269e1995307df3f4","status":"draft","text":"Ya ampun, capeknya..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_MIQOTE_FEMALE_TYPE6","src":"57999814d807f4f4","status":"draft","text":"Kamu nggak mau bersamaku lagi? \\<tersedu>"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_MALE_TYPE1","src":"4c5d785aff621a38","status":"draft","text":"Keinginan Anda akan saya laksanakan sesuai perintah, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_MALE_TYPE2","src":"c95f41af242ccf7c","status":"draft","text":"Bwahahaha! Aku ada di lapakmu, menjual barang-barangmu!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_MALE_TYPE3","src":"14611a950da79555","status":"draft","text":"Aku pergi sekarang."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_MALE_TYPE4","src":"7da61018a1f3526e","status":"draft","text":"Yaaah, sialan. Kayaknya harus kerja, nih..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_MALE_TYPE5","src":"33af2c479e45fdc0","status":"draft","text":"Aku nggak suka basa-basi perpisahan."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_MALE_TYPE6","src":"b4c7ebcd85189287","status":"draft","text":"Pergilah tidur dulu, Bos. Tampangmu parah!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_FEMALE_TYPE1","src":"b84ed94775747066","status":"draft","text":"Hanya itu untuk hari ini, <if(gnum4,Tuan Putri,Tuanku)>? Saya mengerti."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_FEMALE_TYPE2","src":"0aa9c18a689903d3","status":"draft","text":"Siap, siap, Kapten!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_FEMALE_TYPE3","src":"c1390f9141c64b0f","status":"draft","text":"Kucatat."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_FEMALE_TYPE4","src":"7a7d33e2dfe6c71e","status":"draft","text":"Bukan begini hari yang kuharapkan, tapi mau bagaimana lagi."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_FEMALE_TYPE5","src":"b90e06fa9d33434e","status":"draft","text":"Bukan bagian kita bertanya mengapa. Bagian kita: laksanakan, atau binasa."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_ROEGADYN_FEMALE_TYPE6","src":"390706d6639c5195","status":"draft","text":"Profesional sejati, ya, seperti biasa. Lain kali, kalau begitu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_MALE_TYPE1","src":"8996f7e124c98b94","status":"draft","text":"Kalau tidak ada lagi, saya mohon diri."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_MALE_TYPE2","src":"46525007a3f8b670","status":"draft","text":"Cuma itu? Ya sudah, aku jalan dulu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_MALE_TYPE3","src":"f6008ff623f86025","status":"draft","text":"Ada permintaan terakhir? Baiklah. Heh heh heh... Ehem."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_MALE_TYPE4","src":"b04373595a4531a3","status":"draft","text":"Ah, ya, tentu saja. Tugas memanggil!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_MALE_TYPE5","src":"6cd377f9dabf1a30","status":"draft","text":"Jadi, Anda sudah selesai dengan saya?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_MALE_TYPE6","src":"0312ad140fb15c54","status":"draft","text":"Hari ini ada, besok tiada;♪<br>Ya, aku tahu─♪<br>Memang begitu!♪"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_FEMALE_TYPE1","src":"c2ee2ca466ff728a","status":"draft","text":"Kapan pun Anda membutuhkan saya, bunyikan saja belnya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_FEMALE_TYPE2","src":"da6be9cd3d53ebdb","status":"draft","text":"Selalu menyenangkan, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_FEMALE_TYPE3","src":"81cb77b3004d60c6","status":"draft","text":"Baiklah."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_FEMALE_TYPE4","src":"b3a8c0560ad4c4cd","status":"draft","text":"Sudah selesai? Ya sudah, kalau begitu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_FEMALE_TYPE5","src":"6f47270570417668","status":"draft","text":"Sudah mau pergi? Ya sudah! B-bukan berarti aku mau kamu tetap di sini atau apa, ya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_AURA_FEMALE_TYPE6","src":"0ee4753425ff3e70","status":"draft","text":"Bagus sekali, <if(gnum4,Nona,Tuan)>! Sungguh bagus sekali!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_MALE_TYPE1","src":"a47978148d370619","status":"draft","text":"Selalu senang bisa melayani, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_MALE_TYPE2","src":"db3215facfcc4524","status":"draft","text":"Hmph. Kuharap lain kali kau punya tugas yang lebih berarti untukku."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_MALE_TYPE3","src":"5dd7fbbf536b30ee","status":"draft","text":"<italic(1)>Selamat tinggal<italic(0)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_MALE_TYPE4","src":"a486a73613d5f1db","status":"draft","text":"Kalau begitu, aku pergi dulu. Banyak tujuan, banyak janji."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_MALE_TYPE5","src":"609b1346fd21f884","status":"draft","text":"Bahahaha! Sampai lain kali, sobat!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_MALE_TYPE6","src":"8fd1315f378190e8","status":"draft","text":"Panggil aku kapan saja! Kau tahu aku tak akan pernah mengecewakanmu!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_FEMALE_TYPE1","src":"c3e7ff1723888ce6","status":"draft","text":"Haruskah kita berpisah secepat ini?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_FEMALE_TYPE2","src":"54efdcedd05e49bf","status":"draft","text":"Dan aku berangkat!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_FEMALE_TYPE3","src":"af2e1a11af70e713","status":"draft","text":"Panggil aku sesukamu. Kalau aku sedang berkenan, aku akan menjawab."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_FEMALE_TYPE4","src":"3bd9c2eec5841e89","status":"draft","text":"Sudah semuanya, kan...? \\<menguap> Baiklah..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_FEMALE_TYPE5","src":"78bf94d7ce444c81","status":"draft","text":"Cuma itu? Oh, kukira bakal ada lagi..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_FEMALE_TYPE6","src":"7af0a6f3df8f0a1c","status":"draft","text":"Hanya itu yang kaubutuhkan dariku? Padahal masih banyak cara lain aku bisa melayanimu!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_MALE_TYPE1","src":"e96147227375f39b","status":"draft","text":"Jangan ragu memanggil saya lagi. Semoga usaha Anda lancar, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_MALE_TYPE2","src":"bf4a7953d25f9aea","status":"draft","text":"Tinggal bilang saja, Yang Mulia <if(gnum4,Nona,Tuan)>, nanti aku datang dengan sigap."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_MALE_TYPE3","src":"4ce75dd66c9d88ca","status":"draft","text":"Kalau jasa saya tidak diperlukan lagi..."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_MALE_TYPE4","src":"1efe034ef1f16a33","status":"draft","text":"Kalau gitu, aku mau minum segelas lagi. Kau tahu harus cari aku di mana!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_MALE_TYPE5","src":"ab2efd2f124d8e43","status":"draft","text":"Apa─cuma itu? Anda <italic(1)>yakin<italic(0)> butuh retainer?"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_VIERA_MALE_TYPE6","src":"d91109a1cd7a487d","status":"draft","text":"Tak ada lagi? Kalau begitu, aku melompat pergi dulu."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_FEMALE_TYPE1","src":"89c489dc8245e031","status":"draft","text":"Senang bisa membantu. Jangan terlalu memaksakan diri, ya, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_FEMALE_TYPE2","src":"e22e679bf6ca66cc","status":"draft","text":"Sudah puas denganku, ya? Oke deh! Kabari aku kalau butuh yang lain!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_FEMALE_TYPE3","src":"0697c97547e991fc","status":"draft","text":"Kita selesai? Kalau begitu, aku pamit."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_FEMALE_TYPE4","src":"afc11f595a61bf9f","status":"draft","text":"<if(gnum4,Tuan Putri,Tuanku)> tak butuh apa-apa lagi? Kalau begitu, aku mengasah cakar dulu sambil menunggu panggilanmu berikutnya."}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_FEMALE_TYPE5","src":"44ef6df0502b7646","status":"draft","text":"Tak ada lagi? Ya sudah... Aku pergi, ya!"}
+{"key":"TEXT_HOUFURMERCHANT_00511_LEAVE_HROTHGAR_FEMALE_TYPE6","src":"035dc97df7b5e8a9","status":"draft","text":"Sudah dapat semua yang kamu perlu? Kalau begitu, aku tidur sebentar, ya."}

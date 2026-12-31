@@ -1,0 +1,74 @@
+{"key":"TITLE","src":"aeddeb8388d10e43","status":"draft","text":"Semua Ada Akhirnya"}
+{"key":"TEXT_MANFST313_00517_SEQ_00","src":"4b2670593544331f","status":"draft","text":"Y'shtola ingin segera membicarakan tugasmu berikutnya."}
+{"key":"TEXT_MANFST313_00517_SEQ_01","src":"84f99766f92e8e6d","status":"draft","text":"Kabar kemenanganmu atas Lord of Crags hampir pasti sudah sampai di Limsa Lominsa. Meski begitu, Y'shtola ingin kamu kembali ke Maelstrom Command dan melapor secara resmi kepada Komandan Tinggi Rhiki bahwa Titan bukan lagi ancaman."}
+{"key":"TEXT_MANFST313_00517_SEQ_02","src":"ec7fd887b4739815","status":"draft","text":"Komandan Tinggi Rhiki berterima kasih atas perjuanganmu demi Limsa Lominsa, dan menitipkan salam untuk para Scion. Tak lama kemudian, Minfilia menghubungimu lewat linkpearl untuk memberi selamat atas kemenanganmu dan memintamu kembali ke Waking Sands."}
+{"key":"TEXT_MANFST313_00517_SEQ_03","src":"5f03d4dbfdbfd4d8","status":"draft","text":"Setibanya di Waking Sands, kamu disambut pemandangan yang membekukan darah. Jasad kawan-kawanmu bergelimpangan─korban dari perlawanan yang pasti begitu putus asa. Andai saja kamu ada di sana untuk melindungi mereka. Cari yang selamat dan berikan pertolongan sebisamu."}
+{"key":"TEXT_MANFST313_00517_SEQ_04","src":"512a3bd51c2dc750","status":"draft","text":"Saat mencari tanda-tanda kehidupan, kamu menemukan Noraxia. Sylph itu terluka parah dan sekarat. Lewat kekuatan Echo, kamu mengetahui bahwa Waking Sands diserbu pasukan kekaisaran, yang membantai banyak Scion lalu pergi─membawa tawanan. Minfilia ada di antara mereka. Dengan napas terakhirnya, Noraxia memohon agar kamu berlindung di Church of Saint Adama Landama di Eastern Thanalan. Meninggalkan dia dan yang lain terasa begitu menyiksa...tetapi untuk menyelamatkan para tawanan dan membalas kematian mereka, kamu harus bertahan hidup dulu."}
+{"key":"TEXT_MANFST313_00517_SEQ_05","src":"b83b1ea1e01155b7","status":"draft","text":"Kamu menduga Bapa Iliud adalah kawan, lalu menyelipkan kata sandi para Scion ke dalam permohonanmu, seperti pada hari kamu bergabung dulu. Pendeta itu mengenalimu sebagai rekan Minfilia dan menawarkan perlindungan, sementara kamu memikirkan langkah selanjutnya setelah tragedi mengerikan ini."}
+{"key":"TEXT_MANFST313_00517_TODO_00","src":"8e188e35232e1e21","status":"draft","text":"Bicara dengan R'ashaht Rhiki."}
+{"key":"TEXT_MANFST313_00517_TODO_01","src":"5e3bb9cc0a5f3035","status":"draft","text":"Kembali ke Waking Sands."}
+{"key":"TEXT_MANFST313_00517_TODO_02","src":"4cb9e23f0cd18988","status":"draft","text":"Cari yang selamat."}
+{"key":"TEXT_MANFST313_00517_TODO_03","src":"0f1b28be79f3d0ca","status":"draft","text":"Berlindung di Church of Saint Adama Landama."}
+{"key":"TEXT_MANFST313_00517_YSHTOLA_000_000","src":"d000720434727014","status":"draft","text":"Kabarnya pasti sudah sampai di Maelstrom Command, tapi tata cara menuntut wakil ordo kita melaporkan keberhasilan misi ini kepada komandan tinggi. Kehormatan itu sudah sepantasnya jatuh kepadamu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANFST313_00517_YSHTOLA_000_001","src":"024188ad500dd2a9","status":"draft","text":"Sekali lagi, kupuji kerja bagusmu. Kita akan segera berbincang lagi."}
+{"key":"TEXT_MANFST313_00517_RASHAHT_000_010","src":"9183f9def501dc4d","status":"draft","text":"<if([gnum52>0],Senang bertemu Anda\\, <head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>,<if([gnum53>0],Terima kasih sudah datang\\, <split(<string(gstr1)>, ,1)>,Terima kasih sudah datang\\, <split(<string(gstr1)>, ,1)>)>)>. Kabar kemenangan Anda sudah sampai kepada saya beberapa waktu lalu, tetapi saya senang mendengarnya langsung dari Anda."}
+{"key":"TEXT_MANFST313_00517_RASHAHT_000_011","src":"c3fd5dc1f1e1a7c4","status":"draft","text":"Pertama Ifrit, dan sekarang Titan... Sungguh, setiap kali mengingat pencapaian Anda, kehilangan Warriors of Light terasa tidak seberat dulu─dan tidak ada pujian yang lebih tinggi dari itu. Anda dan ordo Anda adalah pahlawan. <if([gnum52>0],Cukuplah saya katakan\\, kami bangga ada seorang Scion di barisan kami,<if([gnum53>0],Rakyat Limsa Lominsa berutang budi kepada Anda selamanya,Rakyat Limsa Lominsa berutang budi kepada Anda selamanya)>)>."}
+{"key":"TEXT_MANFST313_00517_RASHAHT_000_012","src":"e540b6f6962c0f44","status":"draft","text":"Rincian laporan Anda akan segera saya sampaikan kepada Laksamana. Tolong sampaikan salam saya kepada Scions of the Seventh Dawn. <if([gnum52>0], Sampai jumpa lagi\\, <head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)>.,<if([gnum53>0],,)>)>"}
+{"key":"TEXT_MANFST313_00517_MINFILIA_000_015","src":"a18fccab97a52c17","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ini Minfilia. Y'shtola sudah mengabariku tentang keberhasilanmu."}
+{"key":"TEXT_MANFST313_00517_MINFILIA_000_016","src":"4c5be881fc8904e3","status":"draft","text":"Kamu telah meraih kemenangan besar bagi rakyat Eorzea, kemenangan yang tak akan terlupakan."}
+{"key":"TEXT_MANFST313_00517_MINFILIA_000_017","src":"2e63de65d1c6d23e","status":"draft","text":"Lebih dari itu, kamu dan Y'shtola keluar dari O'Ghomoro tanpa terluka. Tataru dan yang lain tampak sama gembiranya mendengar itu seperti mendengar tumbangnya Titan!"}
+{"key":"TEXT_MANFST313_00517_MINFILIA_000_018","src":"a9e747d35449b5c6","status":"draft","text":"Bersiaplah disambut sebagai pahlawan!<br>Kami menunggu kepulanganmu di Waking Sands. Banyak yang harus kita bicarakan. Hati-hati di jalan."}
+{"key":"TEXT_MANFST313_00517_NPCA_000_020","src":"d6975d59bd5bd06f","status":"draft","text":"Kau dengar ribut-ribut barusan? Demi tujuh neraka, ngapain sih mereka di dalam sana? Bergulat sama peiste!? Tampangmu tampang petualang. Bisa tolong tengok sebentar?"}
+{"key":"TEXT_MANFST313_00517_NPCB_000_021","src":"764fa23a29301c8e","status":"draft","text":"...Tadi itu suara <italic(1)>jeritan<italic(0)>, ya? Kurasa aku tak mau tahu..."}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_100","src":"b0a91242e62fbdb4","status":"draft","text":"Yang ini senang...si pejalan selamat..."}
+{"key":"TEXT_MANFST313_00517_100010_MINFILIA","src":"ba0e086babe4386b","status":"draft","text":"Kami menunggu kepulanganmu di Waking Sands. Banyak yang harus kita bicarakan. Hati-hati di jalan."}
+{"key":"TEXT_MANFST313_00517_100020_MINFILIA","src":"6a9b3b7e6b0f35fb","status":"draft","text":"Syukurlah dia selamat."}
+{"key":"TEXT_MANFST313_00517_100030_MINFILIA","src":"cade09247a30cd3e","status":"draft","text":"Louisoix, apa kamu melihatnya? Cahayamu bersinar terang dalam dirinya. Dan kelak, cahaya itu akan menerangi negeri ini kembali."}
+{"key":"TEXT_MANFST313_00517_100080_DAWNMEMBER","src":"b16944e26c15cd6a","status":"draft","text":"(-Scion of the Seventh Dawn-)Jangan maju lagi!"}
+{"key":"TEXT_MANFST313_00517_100090_LIVIA","src":"5f2e1e1a584670ca","status":"draft","text":"Kami datang mencari orang yang membunuh Ifrit dan Titan!"}
+{"key":"TEXT_MANFST313_00517_100120_MINFILIA","src":"0a578834b6f046bf","status":"draft","text":"Celaka."}
+{"key":"TEXT_MANFST313_00517_100130_MINFILIA","src":"8306118a24f99857","status":"draft","text":"Jangan sampai terlihat. Ada pesan yang ingin kutitipkan kepadamu."}
+{"key":"TEXT_MANFST313_00517_100140_MINFILIA","src":"ba66b845302c4b38","status":"draft","text":"Aku menyerahkan diri, dengan syarat kamu tidak menyentuh mereka yang tak bersalah."}
+{"key":"TEXT_MANFST313_00517_100150_LIVIA","src":"4e5797f19325cbe3","status":"draft","text":"Syarat? Begitulah kalau pemimpin tertinggi Scion bicara."}
+{"key":"TEXT_MANFST313_00517_100160_LIVIA","src":"54f3172f87ebcc49","status":"draft","text":"Kuakui kau punya nyali, tapi zirah akan lebih berguna bagimu."}
+{"key":"TEXT_MANFST313_00517_100170_MINFILIA","src":"f807700574f92aab","status":"draft","text":"Carilah sesukamu, orang yang kamu cari tidak ada di sini."}
+{"key":"TEXT_MANFST313_00517_100180_LIVIA","src":"cb63eb0236367370","status":"draft","text":"Kelihatannya begitu."}
+{"key":"TEXT_MANFST313_00517_100190_MINFILIA","src":"416420012dc45e38","status":"draft","text":"Tapi kamu tahu harus mencari ke sini...bagaimana bisa? \\<terkesiap>"}
+{"key":"TEXT_MANFST313_00517_100200_LIVIA","src":"db16f29edf0a6c1e","status":"draft","text":"Tahan dulu pikiran itu."}
+{"key":"TEXT_MANFST313_00517_100210_MINFILIA","src":"4dcb71f5bfeb57f6","status":"draft","text":"Tidak!"}
+{"key":"TEXT_MANFST313_00517_100220_LIVIA","src":"041fe22ad127a2fd","status":"draft","text":"Syarat penyerahan diri...ditolak."}
+{"key":"TEXT_MANFST313_00517_100230_DAWNMEMBER","src":"3174a85f61b183ae","status":"draft","text":"Hentikan sekarang juga!"}
+{"key":"TEXT_MANFST313_00517_100260_MINFILIA","src":"5ee7988b0b9c75fb","status":"draft","text":"Belum cukupkah perbuatan kalian!"}
+{"key":"TEXT_MANFST313_00517_100270_LIVIA","src":"88ee7404e13af557","status":"draft","text":"Mungkin sudah. Cukup! Kita harus pergi."}
+{"key":"TEXT_MANFST313_00517_100280_LIVIA","src":"700d47b2fbbc14ed","status":"draft","text":"Buruan kita memang tak ditemukan, tapi “Pendeta Agung para Scion” ini cukuplah untuk sementara."}
+{"key":"TEXT_MANFST313_00517_100290_LIVIA","src":"a6720fd02b331eff","status":"draft","text":"Katanya dia juga memiliki Echo. Aku tak sabar mendengarnya menjerit."}
+{"key":"TEXT_MANFST313_00517_100300_LIVIA","src":"b560600db9c49ff0","status":"draft","text":"Kubilang “cukup!”"}
+{"key":"TEXT_MANFST313_00517_100310_LIVIA","src":"a2ba3836d38c4265","status":"draft","text":"Kita pergi! Bawa para tawanan."}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_110","src":"930cf329a9cb10a4","status":"draft","text":"Si pejalan...si pejalan Minfilia...minta yang ini untuk... \\<mengerang>"}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_111","src":"e93f69681c75c659","status":"draft","text":"Kalau si pejalan ke-kembali...yang ini harus bilang...harus bilang..."}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_112","src":"0db86f2871a595af","status":"draft","text":"Di gereja di Eastern Thanalan...si pejalan harus minta perlindungan..."}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_113","src":"18459b43f0050212","status":"draft","text":"Yang ini sudah <italic(1)>coba<italic(0)>...coba lindungi si pejalan Minfilia da-dari orang-orang kekaisaran..."}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_114","src":"60f492ba51420567","status":"draft","text":"Ma...af...kan...yang ini."}
+{"key":"TEXT_MANFST313_00517_NORAXIA_000_115","src":"3103d8e19aca92fb","status":"draft","text":"Selamatkan..."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_040","src":"7d7cb0bc97a0a570","status":"draft","text":"Adakah yang mengganggu pikiran Anda, Anakku? Wajah Anda seperti wajah orang yang baru menanggung derita besar. Kalau ada yang bisa saya bantu─apa saja─Anda tinggal mengatakannya."}
+{"key":"TEXT_MANFST313_00517_Q1_000_050","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_MANFST313_00517_A1_000_051","src":"853d68fefddc9b26","status":"draft","text":"Ampuni aku, Bapa, sebab aku telah berdosa."}
+{"key":"TEXT_MANFST313_00517_A2_000_052","src":"3c6018b797ea4a33","status":"draft","text":"Kutuk musuhku, Bapa! Timpakan murka para dewa kepada para pembantai kawanku!"}
+{"key":"TEXT_MANFST313_00517_A3_000_053","src":"2792086ef46a9fee","status":"draft","text":"<italic(1)>Mawar liar<italic(0)> telah mati, Bapa, dan aku tak tahu harus bagaimana."}
+{"key":"TEXT_MANFST313_00517_A4_000_054","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_060","src":"409082ac122ee6d5","status":"draft","text":"Pejamkan mata dan tengoklah ke dalam diri. Akui kesalahan dan penyesalan Anda. Tebuslah dengan hati yang tulus, dan Anda pasti akan menemukan keselamatan, Anakku."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_061","src":"e5cd279992590075","status":"draft","text":"Kejahatan yang Anda ceritakan sungguh berat...tetapi permintaan Anda tidak bisa saya penuhi. Namun, yakinlah bahwa para dewa melihat segalanya. Kalau Anda hendak memohon kepada mereka, mohonlah keadilan, bukan pembalasan."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_062","src":"82035d0942c97ded","status":"draft","text":"...<italic(1)>Mawar liar<italic(0)>? Begitu rupanya. Anda boleh bicara bebas di sini. Kami semua kawan para Scion."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_140","src":"0603afb50888021e","status":"draft","text":"Bagaimana...bagaimana mungkin ini terjadi...?"}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_141","src":"48b7efb0f020833a","status":"draft","text":"Dan Anda yakin Minfilia termasuk yang dibawa orang-orang Garlean?"}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_142","src":"f5436acb811f7ff1","status":"draft","text":"Mari kita berdoa semoga mereka tidak disakiti lagi..."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_143","src":"8ba283095615f364","status":"draft","text":"Tinggallah di sini selama yang Anda mau. Setidaknya itu yang bisa saya lakukan untuk kawan Minfilia."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_144","src":"438c6bc002dcac95","status":"draft","text":"Saya mengenalnya sejak dia masih kecil... Masih saya ingat betul hari pertama kami bertemu."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_145","src":"92c5bdcf7b8e7066","status":"draft","text":"Saat itu saya bersumpah akan mendukungnya dengan segenap kemampuan saya, dan dengan senang hati saya lakukan hal yang sama untuk saudara-saudarinya sesama Scion."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_146","src":"c3d7154f1f2ef674","status":"draft","text":"Jadi, apa pun yang Anda perlukan, jangan ragu untuk memintanya."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_147","src":"7192b9944f6ae8d0","status":"draft","text":"Marques, bisa kemari sebentar?"}
+{"key":"TEXT_MANFST313_00517_MARQUEZ_000_148","src":"6e14fe6c0bf16f23","status":"draft","text":"Ya, Bapa?"}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_149","src":"f57468d82ee8f367","status":"draft","text":"Kalau Anda butuh bantuan, bicaralah dengan Marques. Dia agak pemalu, tetapi saya jamin hatinya baik."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_150","src":"04d43633df83925d","status":"draft","text":"Perlu saya jelaskan─Marques selamat dari pertempuran Carteneau. Sayangnya, pengalaman itu sangat memukul jiwanya... Kalau kami tidak merawatnya, dia pasti sudah mati di gurun."}
+{"key":"TEXT_MANFST313_00517_ILIUD_000_151","src":"1b08919336d6f6b9","status":"draft","text":"Marques, tolong jaga <split(<string(gstr1)>, ,1)>. Kau mengerti?"}
+{"key":"TEXT_MANFST313_00517_MARQUEZ_000_152","src":"46754bae3ff7d190","status":"draft","text":"Ya, Bapa..."}

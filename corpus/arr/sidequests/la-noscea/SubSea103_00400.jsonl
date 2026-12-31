@@ -1,0 +1,14 @@
+{"key":"TITLE","src":"6380ec489d8f06f2","status":"draft","text":"Tetap Segar"}
+{"key":"TEXT_SUBSEA103_00400_SEQ_00","src":"24d478a66c562de1","status":"draft","text":"Kazai Buoyzai, pengangkut muatan di Skylift, butuh uluran tangan agar ikannya tetap segar."}
+{"key":"TEXT_SUBSEA103_00400_SEQ_01","src":"927c8ad2cb1860c0","status":"draft","text":"Inti water sprite yang sedingin es sangat cocok untuk menjaga ikan tetap dingin selama diangkut. Bunuh water sprite sampai kamu mengumpulkan tiga intinya."}
+{"key":"TEXT_SUBSEA103_00400_SEQ_02","src":"f1169e1a0e70b829","status":"draft","text":"Kamu telah mengumpulkan tiga inti water sprite. Antarkan kepada Kazai Buoyzai di Skylift."}
+{"key":"TEXT_SUBSEA103_00400_SEQ_03","src":"541a2c1eca22ba58","status":"draft","text":"Kazai tampak sangat puas dengan intinya, dan lega karena para pelanggan akan menerima barangnya tanpa cacat. Persaingan antarperusahaan angkutan di Skylift sangat sengit, dan satu kesalahan saja bisa membuat pelanggan pindah ke pesaing."}
+{"key":"TEXT_SUBSEA103_00400_TODO_00","src":"6820fe06a2356e0f","status":"draft","text":"Kalahkan water sprite dan kumpulkan intinya."}
+{"key":"TEXT_SUBSEA103_00400_TODO_01","src":"f22acb8e1e0891ec","status":"draft","text":"Antarkan inti water sprite kepada Kazai Buoyzai di Skylift."}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_1","src":"39170922cb438c1b","status":"draft","text":"Siap-siap, <if(gnum4,Nona,Bung)>, ada kerjaan buatmu! Waktunya mepet, jadi dengar baik-baik."}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_2","src":"5dbd97921d0344bb","status":"draft","text":"Hari ini ikanku kebanyakan, tapi inti water sprite buat mendinginkannya kurang. Paham masalahku?"}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_3","src":"fcfeb746840e7f44","status":"draft","text":"Aku nggak bisa mengantar berpeti-peti ikan busuk, jadi pergilah ke sebelah sana dan ajak sprite basah kuyup itu berdansa sampai kau dapat tiga inti dinginnya. ...Kau <italic(1)>paham<italic(0)> 'kan, maksudku bukan benar-benar berdansa?"}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_11","src":"9c2ff1bcbaba1730","status":"draft","text":"Sudah balik? Jangan bikin aku menunggu. Mana intinya!"}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_12","src":"62edd4da46a6b8fa","status":"draft","text":"Nah, <if(gnum4,Nona,Bung)>, kerjamu bagus. Nggak sabar rasanya menaruh barang-barang cantik ini di peti ikanku..."}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_13","src":"762461110067bde6","status":"draft","text":"Ini mestinya bikin ikannya tetap segar, dan pelangganku senang."}
+{"key":"TEXT_SUBSEA103_00400_KAZAIBUOYZAI_000_14","src":"ce0c912e497d831e","status":"draft","text":"Yang pakai Skylift ini segudang perusahaan angkutan─sekali saja kau terpeleset, pasti ada bajingan yang mencuri pelangganmu!"}

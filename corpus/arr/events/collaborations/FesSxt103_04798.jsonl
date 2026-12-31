@@ -1,0 +1,133 @@
+{"key":"TITLE","src":"e8c023323fa702de","status":"draft","text":"Jalan Berapi"}
+{"key":"TEXT_FESSXT103_04798_SEQ_00","src":"b7bc153381acf733","status":"draft","text":"Clive tampak agak bingung.<br>※Quest ini hanya tersedia untuk waktu terbatas."}
+{"key":"TEXT_FESSXT103_04798_SEQ_01","src":"44baa3b8ef33e4b5","status":"draft","text":"Clive mengaku bingung dengan rencana sang penyair, tetapi tetap bersedia mengikuti petunjuknya. Setelah menjelaskan jalan ke Apkallu Falls, kamu berangkat bersamanya ke tempat yang tak jauh itu.<br><br>※Quest ini tidak bisa diselesaikan setelah event berakhir. Untuk rinciannya, kunjungi Lodestone."}
+{"key":"TEXT_FESSXT103_04798_SEQ_02","src":"e3bb82954f568bc0","status":"draft","text":"Melihat reaksi Clive saat nama Ifrit disebut, sang wandering minstrel yakin telah menemukan akar amnesia si bintang merah. Sihir syairnya menganyam tiruan Bowl of Embers, dan di dalamnya kamu dan Clive menghadapi Lord of the Inferno─sosok yang segera mengabur dan berubah, makin mirip makhluk dalam ingatan Clive yang berkabut."}
+{"key":"TEXT_FESSXT103_04798_SEQ_03","src":"6eeaa5e700a837ea","status":"draft","text":"Di puncak duelnya yang berapi-api, Clive menembus dinding dalam pikirannya dan akhirnya menerima kebenaran bahwa makhluk mengerikan di hadapannya...adalah dirinya sendiri. Kalian kembali ke dunia nyata sebagai pemenang, tetapi rupanya kalian tidak kembali sendirian: tekad Clive telah mewujudkan kawan lama dari pusaran aether. Torgal yang setia akan memandu Clive pulang ke dunianya─setidaknya, begitulah kata sang seniman yang gembira. Setelah mendengar kelanjutan kisah Clive yang memilukan, sang penyair bersikeras bahwa perjalanan ini harus dimulai dari awal: Burning Wall."}
+{"key":"TEXT_FESSXT103_04798_SEQ_04","src":"370fbbc7e658f845","status":"draft","text":"Kini kalian telah tiba di dekat tujuan, dan sang penyair berharap Torgal menuntun Clive menempuh sisa perjalanan. Tapi benarkah anjing itu akan memandu tuannya dengan tepat, seperti keyakinan sang penyair?"}
+{"key":"TEXT_FESSXT103_04798_SEQ_05","src":"bf7af145786875e5","status":"draft","text":"Dengan Torgal di depan, kamu berangkat bersama Clive dan sang penyair. Tujuan kalian tampaknya berada di suatu tempat di antara liku-liku Burning Wall...<br><br>※Kalau kamu berpisah dengan Clive dan wandering minstrel, atau tertinggal dari Torgal, kembalilah ke titik awal dan bicara dengan Clive, wandering minstrel, atau Torgal untuk mencoba lagi."}
+{"key":"TEXT_FESSXT103_04798_SEQ_06","src":"f4478bd64e4db12f","status":"draft","text":"Kamu menemani Clive kembali ke tempat kamu pertama kali menemukannya. Tampaknya hubungan Burning Wall dengan Phoenix di duniamu ikut berperan dalam kedatangan Clive yang tak terduga, lewat tautan yang ditempa ikatannya dengan sang adik─Phoenix di dunianya. Ingatannya telah pulih, tetapi masih ada jawaban yang harus dicari. Clive pun berpamitan, dan waktunya di Eorzea berakhir."}
+{"key":"TEXT_FESSXT103_04798_SEQ_07","src":"54ae22d60a41851f","status":"draft","text":"Setelah kamu mengantar Clive pulang dengan selamat ke Valisthea, sang penyair yang sendu menyatakan petualangan ini usai. Sebagai hadiah karena telah menuruti permintaannya yang aneh, dia memberimu peluit untuk memanggil sosok serupa Torgal, anjing setia Clive. Meski kebersamaan kalian singkat, kamu bertanya-tanya cobaan apa lagi yang menanti Clive di bintangnya sendiri, yang jauhnya tak terbayangkan..."}
+{"key":"TEXT_FESSXT103_04798_TODO_00","src":"136090d2499ccc78","status":"draft","text":"Bicara dengan Clive."}
+{"key":"TEXT_FESSXT103_04798_TODO_01","src":"136090d2499ccc78","status":"draft","text":"Bicara dengan Clive."}
+{"key":"TEXT_FESSXT103_04798_TODO_02","src":"5e4276ffda131f67","status":"draft","text":"Bicara dengan wandering minstrel di Burning Wall."}
+{"key":"TEXT_FESSXT103_04798_TODO_03","src":"fedce215557c6316","status":"draft","text":"Bicara dengan Clive dan ajak dia ikut bersamamu."}
+{"key":"TEXT_FESSXT103_04798_TODO_04","src":"6f1c7f68364275f0","status":"draft","text":"Ikuti Torgal, lalu bicara dengan Clive di tempat yang ditentukan."}
+{"key":"TEXT_FESSXT103_04798_TODO_05","src":"9d95f0a1cd4ca471","status":"draft","text":"Bicara dengan wandering minstrel."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_001","src":"5d923a35aca2b985","status":"draft","text":"Si penyair punya rencana, katanya, tapi yang dia bagikan cuma kiasan membingungkan..."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_002","src":"f66320123b4cbb41","status":"draft","text":"Tapi aku bersedia menurutinya kalau itu membawa kemajuan."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_003","src":"dafbe992f999cece","status":"draft","text":"Kita menemuinya di “Apkallu Falls,” kan? Di mana tempatnya?"}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_004","src":"08f9dcca9c5e78b6","status":"draft","text":"Bagus─tidak jauh, berarti. Ayo kita jalani."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_010","src":"663bd27229525d43","status":"draft","text":"Tempat ini...? Kenapa di sini?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_011","src":"2977e8ddf0baf826","status":"draft","text":"Sebab di air terjun inilah Archon Louisoix yang melegenda mengumpulkan sekelompok petualang pada masa Seventh Umbral Calamity."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_012","src":"d1838cd39209fe84","status":"draft","text":"Tujuan mereka: memadamkan Ifrit sang api neraka."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_014","src":"2a2eb0afe1dcc3af","status":"draft","text":"Hngh. Aku tahu ada sesuatu di sana, tapi... Kenapa aku tak bisa <italic(1)>mengingatnya<italic(0)>!?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_015","src":"2ad0c58d36373af2","status":"draft","text":"Clive mengingat beberapa kata di hadapan Elder Seedseer─kata-kata yang menyakitinya. Arti “Bearer” luput dari pemahamanku, tapi kau dan aku lebih dari sekadar kenal dengan “Ifrit.”"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_100_015","src":"b8267a4762a20453","status":"draft","text":"Melihat reaksimu saat nama itu disebut saja, besar kemungkinan primal itu─atau padanannya di duniamu─terkait erat dengan keadaanmu."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_016","src":"87ef326a73f1dce2","status":"draft","text":"Maka kuputuskan untuk menganyam sihir syairku dan mempertemukanmu dengan Ifrit dunia kami."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_017","src":"d50cd6e3eca4448c","status":"draft","text":"Di sini, tempat Archon Louisoix membentangkan jalan aether menuju sarang sang primal, kata-kataku akan beroleh wujud. Dan di dalam penglihatan yang terbentuk itulah, kalian akan bertarung melawan hantu ciptaan pikiran kita."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_018","src":"993b4035cb03b703","status":"draft","text":"Pertarungan ini memang khayalan, tapi kukhawatir deritamu akan sungguh nyata. Namun, bertahanlah, sebab kebenaran yang tersembunyi takkan tergali tanpa susah payah."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_019","src":"3feaadf156e6b02d","status":"draft","text":"Tabahlah, wahai bintang merah, dan mintalah kekuatan kembaranmu yang bersinar! Masa lalumu menanti!"}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_100_019","src":"57d50e4dd260dffc","status":"draft","text":"Kamu harus menjadi Disciple of War atau Magic level 50 ke atas untuk melanjutkan."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_020","src":"3b444a0118f0eda6","status":"draft","text":"Ke mana dia mengirim kita!?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_021","src":"06cd76a0d5108bd4","status":"draft","text":"(-Wandering Minstrel-)Kalian berdiri di Bowl of Embers, tempat kaum Amalj'aa memanggil dewa pelindung mereka...dan panggung tempat sang Warrior of Light menjadi pembunuh dewa."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_022","src":"2a1926e963356a5b","status":"draft","text":"(-Wandering Minstrel-)Ini hanyalah ilusi yang meyakinkan─tubuh kisah lama yang diberi napas oleh syair khayali."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_023","src":"c3ef5df7d1651b74","status":"draft","text":"(-Wandering Minstrel-)Datanglah, Lord of the Inferno!"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_024","src":"fa1c9c9d6d66354c","status":"draft","text":"(-Wandering Minstrel-)Tiruan yang tepat, tapi belum sepenuhnya Ifrit yang kaukenal."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_025","src":"9c5b057d1f6355ad","status":"draft","text":"Bukan. Tak sepenuhnya sama..."}
+{"key":"TEXT_FESSXT103_04798_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_FESSXT103_04798_A1_000_001","src":"e451b897e432d993","status":"draft","text":"Saatnya mengungkap kebenaran!"}
+{"key":"TEXT_FESSXT103_04798_A1_000_002","src":"d41e6ca7df481f0c","status":"draft","text":"Aku siap kapan pun kau siap!"}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_028","src":"358364ae07c01eab","status":"draft","text":"Baiklah. Saatnya mencari tahu siapa aku."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_029","src":"4be1d6d317b9a823","status":"draft","text":"Bersama-sama, kalau begitu."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_031","src":"a38802722947e1d0","status":"draft","text":"Itu <italic(1)>makhluk<italic(0)> yang membunuh Joshua! Ya...aku memburunya, untuk membalaskan dendam adikku!"}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_032","src":"2ca4657967218e4d","status":"draft","text":"Iblis ini harus membayar. Bertarunglah bersamaku, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_100_032","src":"9d31d12e18e9c52a","status":"draft","text":"Selama pertempuran ini, kamu bisa memakai skill duty khusus berikut:"}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_200_032","src":"9bce38f3835ece7c","status":"draft","text":"Gunakan <colortype(500)><edgecolortype(501)>Rising Flames<edgecolortype(0)><colortype(0)> untuk menerjang musuh dan memberi damage besar."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_300_032","src":"f23dcae7ce2c62a8","status":"draft","text":"Dengan waktu yang tepat, kamu bisa memakai <colortype(500)><edgecolortype(501)>Dodge<edgecolortype(0)><colortype(0)> untuk menghindari damage, meski berada di dalam area serangan musuh."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_400_032","src":"f0e711b7fc3dfced","status":"draft","text":"Serangan musuh tertentu didahului ikon hitung mundur. Saat hitung mundur mencapai ikon <colortype(500)><edgecolortype(501)>Dodge<edgecolortype(0)><colortype(0)>, segera gunakan skill <colortype(500)><edgecolortype(501)>Dodge<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_500_032","src":"07ef6b21a70c5eb9","status":"draft","text":"Setelah berhasil menghindar, skill <colortype(500)><edgecolortype(501)>Dodge<edgecolortype(0)><colortype(0)> berubah menjadi <colortype(500)><edgecolortype(501)>Precision Strike<edgecolortype(0)><colortype(0)>, yang memberi kesempatan untuk menambah damage."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_033","src":"bb5a11554c766f18","status":"draft","text":"Aku menyalahkan orang lain...agar terbebas dari rasa bersalah."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_034","src":"086f43e30447935d","status":"draft","text":"Aku takut, kalau kuterima, sedikit yang tersisa dariku pun akan hilang."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_035","src":"83d4067b2a2c3d8d","status":"draft","text":"Tapi sekarang kuterima kebenarannya."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_036","src":"a5020e6457356967","status":"draft","text":"Kau bukan Ifrit. Akulah Ifrit."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_038","src":"c11e2921a579f1b3","status":"draft","text":"(-Wandering Minstrel-)Dalam pertempuran melawan pikiranmu sendiri, tampaknya kau keluar sebagai pemenang."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_039","src":"c6ab6106f1b50e93","status":"draft","text":"(-Wandering Minstrel-)Menarik sekali..."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_040","src":"765315c760199a6b","status":"draft","text":"Ilusinya telah terurai, tapi kalian membawa pulang seorang kawan..."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_041","src":"bbfb6503ea1178e1","status":"draft","text":"Ini Torgal, anak serigala yang dibesarkan di kadipaten. Tak ada sekutu yang lebih setia dalam pertempuran, dan tak ada pemandu yang lebih tajam saat jalan di depan tak menentu."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_042","src":"5891c9eba45099dd","status":"draft","text":"Ah... Pantas ada yang ganjil pada sisa aether ini. Torgal datang untuk menuntunmu pulang ke duniamu."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_043","src":"3b8888fcf4fc96ae","status":"draft","text":"Clive telah merangkul masa lalunya yang memilukan, dan dengan begitu merebut kembali ingatannya. Meski tanpa disadari, kesiapannya untuk pulang mewujud sebagai kawan tepercaya."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_044","src":"34489571eca2edcd","status":"draft","text":"Meski begitu, rasanya...berat...menerima apa yang telah kuperbuat."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_045","src":"d24d15d4ff344d2d","status":"draft","text":"Adikku─Joshua─berhati lembut dan berbakat."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_046","src":"f1e84fc486bd86a8","status":"draft","text":"Sebagai pewaris api Phoenix, dia ditakdirkan menjadi adipati agung, seperti ayah kami sebelumnya. Tapi Joshua dibunuh. Masa depannya yang cerah direnggut."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_047","src":"519d8dc36bb4a5ff","status":"draft","text":"Sejak hari itu, aku hidup untuk satu tujuan saja. Seorang Dominant of Fire telah membunuh adikku, dan aku akan membalasnya."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_048","src":"b9dfc073e3d9cc9b","status":"draft","text":"Bertahun-tahun kulacak pembunuhnya, sampai suatu hari...aku sadar bahwa selama ini pembunuhnya aku sendiri."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_049","src":"e662df1bb18bdee4","status":"draft","text":"Aku masih muda dan kalut saat pertama kali memanggil Ifrit. Aku tak tahu kekuatan seperti itu bersembunyi dalam diriku─atau bahkan bahwa itu bisa ada."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_050","src":"cb8c5ed4c39d92df","status":"draft","text":"Perubahannya terjadi begitu saja, di luar kendali... Dan di tangankulah Joshua mati."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_051","src":"a4f611afe50ee5e7","status":"draft","text":"Aku hanya bisa membayangkan betapa perihnya itu bagimu."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_052","src":"1e46c07a11a91d49","status":"draft","text":"Perih, ya, dan rasa bersalah yang takkan pernah lepas dariku. Tapi itu tak boleh menghentikanku."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_100_052","src":"fcd15348a357c5dc","status":"draft","text":"Aku terlahir sebagai wadah kekuatan Ifrit, dan aku harus tahu alasannya."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_053","src":"a67fd33161f359c3","status":"draft","text":"Demi mencari jawabannya, aku pergi ke Phoenix Gate dan menyusuri reruntuhan di bawahnya. Di sanalah kutemukan keberanian untuk menghadapi masa laluku dan menerima kebenaran─lalu semuanya menjadi gelap."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_054","src":"0cdd7230430e6fe2","status":"draft","text":"Hmmm, kisahmu mengisyaratkan bahwa sesuatu di reruntuhan itu─suatu kekuatan misterius─menyebabkan perjalananmu yang tak disengaja."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_055","src":"9a99b73fd46244b8","status":"draft","text":"Dan kalau kau tiba di Eorzea dari tempat yang keramat bagi Phoenix dan apinya, maka masuk akal bila..."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_056","src":"3e3fab0528cbd9fd","status":"draft","text":"Ya? Apa yang kaupikirkan?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_057","src":"86f88779cdc38d6a","status":"draft","text":"Kupikir, untuk memulangkanmu, kita harus kembali ke awal. Jalan kita membawa kita kembali ke Burning Wall!"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_058","src":"76760adb69a58070","status":"draft","text":"Setibanya di sana, kawanmu yang berbulu akan menuntun kita tepat ke tempat yang harus dituju."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_000_061","src":"98dfc2cf13dd849b","status":"draft","text":"Telinga Torgal tegak, indranya terpusat pada keadaan sekitar."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_065","src":"3d821cc42d004842","status":"draft","text":"Pemandangan yang luar biasa. Waktu pertama kali, aku tak dalam keadaan bisa menikmati kristal-kristal ini..."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_070","src":"aed958c38477625d","status":"draft","text":"Kita sudah sampai sejauh ini. Kini Torgal yang akan memandu."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_071","src":"c8994fe7a46a46ad","status":"draft","text":"Bagaimanapun, untuk itulah dia tercipta."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_080","src":"70d5397fb067326e","status":"draft","text":"Siap, Torgal? Bawa aku pulang."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_000_082","src":"1acd07c4bb767020","status":"draft","text":"Setelah kamu memilih berangkat, Clive dan wandering minstrel akan menemanimu. Torgal lalu mulai menuntun kalian."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_000_083","src":"06d8745a4c557164","status":"draft","text":"Ikuti Torgal sampai ke tujuannya dan usahakan tidak tertinggal."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_000_084","src":"f2d38df5d0206b9e","status":"draft","text":"Kalau kamu meninggalkan Clive atau sang penyair karena alasan apa pun, atau kehilangan jejak Torgal, kamu bisa mencoba lagi dengan kembali ke titik awal."}
+{"key":"TEXT_FESSXT103_04798_Q1_000_085","src":"4eb561aacb8dfd68","status":"draft","text":"Ikuti Torgal?"}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_000_087","src":"1acd07c4bb767020","status":"draft","text":"Setelah kamu memilih berangkat, Clive dan wandering minstrel akan menemanimu. Torgal lalu mulai menuntun kalian."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_090","src":"6b2c8b52e388b456","status":"draft","text":"Aku segera kembali, Jill..."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_094","src":"25b39c3507d8cf0a","status":"draft","text":"Kurasa akhir kisah luar biasa ini sudah dekat."}
+{"key":"TEXT_FESSXT103_04798_Q2_000_095","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_FESSXT103_04798_A2_000_096","src":"b541efe842efdfa7","status":"draft","text":"Bicara."}
+{"key":"TEXT_FESSXT103_04798_A2_000_097","src":"e99db771f619340e","status":"draft","text":"Berpisah."}
+{"key":"TEXT_FESSXT103_04798_A2_000_098","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_099","src":"262966dcf7748788","status":"draft","text":"Jangan pedulikan aku. Awasi Torgal."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_100_099","src":"befa66e3000ba971","status":"draft","text":"Persahabatan singkat yang terjalin di bawah sayap Phoenix... Itu saja sudah layak menjadi syair."}
+{"key":"TEXT_FESSXT103_04798_Q3_101_099","src":"cb347be0732e9c8d","status":"draft","text":"Yakin ingin berpisah dengan teman seperjalananmu?"}
+{"key":"TEXT_FESSXT103_04798_CLIVE_102_099","src":"caf4a234a539a679","status":"draft","text":"Tersesat? Mungkin sebaiknya kita kembali dan mulai dari awal."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_103_099","src":"53114da1aacfc32c","status":"draft","text":"...Pergi? Ada urusan pahlawan yang genting, tentunya? Baiklah, kami akan menunggumu di tempat perjalanan ini dimulai."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_104_099","src":"5118a4b8593223ce","status":"draft","text":"Ayo, Torgal sudah tak sabar mau lari."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_105_099","src":"014d6c646d2c4eb8","status":"draft","text":"Aku selalu siap mengembara!"}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_106_099","src":"1acd07c4bb767020","status":"draft","text":"Setelah kamu memilih berangkat, Clive dan wandering minstrel akan menemanimu. Torgal lalu mulai menuntun kalian."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_107_099","src":"4ce2f3099558c816","status":"draft","text":"Teman seperjalananmu belum tiba. Pastikan mereka ada di sisimu sebelum mencoba melanjutkan."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_108_099","src":"ef5b390eb745f4c7","status":"draft","text":"Baiklah, kita coba lagi."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_109_099","src":"8ddfd940882ab9cc","status":"draft","text":"Wajar bila langkah kita keliru saat menghadapi duka perpisahan. Tak mengapa, kita tinggal mulai lagi dari awal."}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_110_099","src":"2ad60b1b961f6ed7","status":"draft","text":"Bicara dengan Torgal di Burning Wall untuk mencoba lagi."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_100","src":"867c68cb507d897e","status":"draft","text":"Di sini tempatnya, Nak?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_101","src":"95ed3ae495eb789e","status":"draft","text":"Kisah ini berakhir di tempatnya bermula."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_102","src":"664d42d98bccb8a7","status":"draft","text":"Tempat kalian pertama kali menemukanku?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_103","src":"f3c093c166d451bb","status":"draft","text":"Benar."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_104","src":"d5276fb5048b935f","status":"draft","text":"Aku sempat heran mengapa justru tempat ini yang menjadi persimpangan antara dunia kita. Tapi kini kurasa aku mengerti."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_105","src":"293cc02d4fb66820","status":"draft","text":"Benarkah?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_106","src":"feaa5823251af611","status":"draft","text":"Beberapa tahun silam, Eorzea dilanda bencana dahsyat yang dikenal sebagai “Seventh Umbral Calamity.”"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_107","src":"b57986f824b87c44","status":"draft","text":"Namun, saat api dan kehancuran mengancam segala yang kami cintai, dunia mengalami pembaruan yang gaib. Seolah-olah bintang ini terlahir kembali."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_108","src":"a78fc07f172e8a80","status":"draft","text":"Ada teori yang mengaitkan mukjizat itu dengan sosok baik hati. Katanya, Phoenix yang tak bisa mati berkobar mewujud untuk menyelamatkan kami di saat paling genting."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_109","src":"6b795e3c779b8200","status":"draft","text":"Phoenix!?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_110","src":"8606186edee7464e","status":"draft","text":"Burning Wall sendiri adalah parut dari peristiwa itu, punggung kristalnya menyeruak dari bumi dalam semalam. Sebagian orang percaya monolit-monolit api yang membeku ini adalah bukti pertolongan Phoenix."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_111","src":"4da2d9a47ca11bf5","status":"draft","text":"Ikatanmu dengan adikmu, Phoenix di duniamu, mungkin menjadi tautan yang membawamu ke tempat keramat ini di dunia kami."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_112","src":"0a3a96b1ffe7175c","status":"draft","text":"Tertarik oleh nyala apinya..."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_113","src":"cef659b2f0399a36","status":"draft","text":"Sepertinya waktu kita bersama sudah habis."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_114","src":"0abf56b01027173e","status":"draft","text":"Terima kasih atas segala yang telah kalian lakukan."}
+{"key":"TEXT_FESSXT103_04798_Q4_000_115","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_FESSXT103_04798_A4_100_115","src":"fa4f9a67cd272233","status":"draft","text":"Teruslah maju, kawan. Seberat apa pun cobaannya, sepahit apa pun kebenarannya."}
+{"key":"TEXT_FESSXT103_04798_A4_200_115","src":"978421044e6dc36c","status":"draft","text":"Semoga perjalananmu mulus."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_116","src":"ac6d35c7da5e4670","status":"draft","text":"Selalu. Apa pun takdir yang menanti di ujung perjalanan..."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_117","src":"d82ffa06bcab43e3","status":"draft","text":"Perjalananmu juga. Kau tampaknya bukan orang yang betah diam."}
+{"key":"TEXT_FESSXT103_04798_CLIVE_000_118","src":"d161104a69399349","status":"draft","text":"Ayo, Torgal. Ada jawaban yang harus kita cari, dan Valisthea menanti."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_119","src":"7080166261ec629c","status":"draft","text":"Dan lenyaplah dia."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_120","src":"43f19fde2481cc26","status":"draft","text":"Kurasakan sebuah balada mulai bersemi..."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_121","src":"81b5c919abea4e00","status":"draft","text":"...Ah, tidak. Sungguh pongah bila kukira aku bisa menangkap kisah Clive dari petikan yang sesingkat itu."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_122","src":"59e980dbac668842","status":"draft","text":"Kehormatan itu milik orang lain─seseorang yang beruntung menyaksikan kisahnya hingga tamat. Sayangnya, mukjizat hari ini tidak memberiku kuasa untuk mengintip dunia lain."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_123","src":"1bf2698ec28c9f07","status":"draft","text":"Tapi aku bertanya-tanya, mungkinkah <italic(1)>kau<italic(0)> sanggup melakukannya, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_130","src":"4fc274be5c4652e6","status":"draft","text":"Petualangan kecil kita usai. Karena semua ini berawal dari mimpi yang penuh teka-teki, aku harus berterima kasih kau sudi menuruti permintaanku yang mendadak dan aneh."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_131","src":"b9489b74211e70b1","status":"draft","text":"Adapun hadiah yang kujanjikan, kuharap ini cukup?"}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_132","src":"61f4f7c6b6e74f14","status":"draft","text":"Torgal terbukti pemandu yang begitu bisa dipercaya, sampai terpikir olehku untuk mengikat sosoknya pada peluit pemanggil."}
+{"key":"TEXT_FESSXT103_04798_WANDERINGMINSTREL_000_133","src":"7c84aeb3ec3ab884","status":"draft","text":"Semoga jiwanya yang setia menyertai perjalananmu. Sampai kita berjumpa lagi!"}
+{"key":"TEXT_FESSXT103_04798_SYSTEM_000_140","src":"9245265d88d4b159","status":"draft","text":"Sekarang kamu bisa menukar MGP dengan item khusus lewat Gold Saucer attendant di Gold Saucer."}

@@ -1,0 +1,24 @@
+{"key":"TITLE","src":"7de263e9f117b7d4","status":"draft","text":"Mengukir Nama"}
+{"key":"TEXT_SUBSEA001_00111_SEQ_00","src":"6309e9ada03cb461","status":"draft","text":"Niniya, petualang kawakan, punya kabar yang mungkin menarik bagimu."}
+{"key":"TEXT_SUBSEA001_00111_SEQ_01","src":"ffe45c691254c3ab","status":"draft","text":"Menurut Niniya, sejumlah tanaman yang biasanya hanya ada di pasar gelap berserakan di lantai pertama Mizzenmast. Bicaralah dengan Skaenrael untuk turun ke sana."}
+{"key":"TEXT_SUBSEA001_00111_SEQ_02","src":"67f6698cce9be856","status":"draft","text":"Kamu telah tiba di Bulwark Hall, di lantai pertama Mizzenmast. Kumpulkan tanaman aneh yang berserakan di lantai."}
+{"key":"TEXT_SUBSEA001_00111_SEQ_03","src":"7670ec363f7bd41b","status":"draft","text":"Kamu telah mengumpulkan semua tanaman aneh itu. Bawalah kepada Ahldskyf di Octant, dan minta dia memeriksanya."}
+{"key":"TEXT_SUBSEA001_00111_SEQ_04","src":"bf9e9e7313de3beb","status":"draft","text":"Tanaman aneh itu ternyata Althyk lavender, yang sudah dikenal baik oleh penduduk Limsa Lominsa. Rupanya Niniya sekadar mengerjaimu, tetapi setidaknya kamu jadi berkenalan dengan Ahldskyf, kapten <italic(1)>Orion<italic(0)>. Pertemuan ini mungkin akan menguntungkan kalian berdua..."}
+{"key":"TEXT_SUBSEA001_00111_TODO_00","src":"dfbe9f9e6e17725f","status":"draft","text":"Bicara dengan Skaenrael."}
+{"key":"TEXT_SUBSEA001_00111_TODO_01","src":"c5cee2083b41c22a","status":"draft","text":"Kumpulkan tanaman aneh."}
+{"key":"TEXT_SUBSEA001_00111_TODO_02","src":"dadf0fd81c014606","status":"draft","text":"Antarkan tanaman aneh kepada Ahldskyf."}
+{"key":"TEXT_SUBSEA001_00111_NINIYA_000_0","src":"3f8bc622b3d1ba88","status":"draft","text":"Wah, wah, lihat ini─petualang baru yang masih mengilap. Dengar baik-baik, <if(gnum4,Nona,Bung)>, aku punya kabar yang bisa membuat namamu dikenal di Limsa."}
+{"key":"TEXT_SUBSEA001_00111_NINIYA_000_1","src":"b4b260864c91e779","status":"draft","text":"Belum lama ini aku lewat Bulwark Hall di bawah, dan kulihat banyak tanaman berserakan begitu saja di lantai. Aku tidak yakin betul, tapi kurasa itu barang pasar gelap yang disebut “bunga mimpi.”"}
+{"key":"TEXT_SUBSEA001_00111_NINIYA_000_2","src":"314c3169362d9a6b","status":"draft","text":"Limsa Lominsa ini pelabuhan ramai, dan tidak semua saudagar yang singgah dari seberang Strait itu bersih, kalau kamu paham maksudku. Kenapa tanaman itu bisa ada di Mizzenmast? Entahlah─mungkin transaksi yang gagal. Yang penting, namamu akan harum kalau kamu menyerahkannya."}
+{"key":"TEXT_SUBSEA001_00111_NINIYA_000_3","src":"b52d6904c3605292","status":"draft","text":"Bicaralah dengan Skaenrael, dia akan membawamu turun ke lantai pertama. Setelah itu tinggal pungut tanamannya dan bawa kepada Ahldskyf di Octant. Dia kapten yang banyak makan asam garam, jadi tahu sedikit-banyak soal barang haram begitu."}
+{"key":"TEXT_SUBSEA001_00111_SKAENRAEL_000_20","src":"2ff4b1645502f095","status":"draft","text":"Anda ingin ke Bulwark Hall di bawah? Crow's Lift siap kapan pun Anda siap."}
+{"key":"TEXT_SUBSEA001_00111_Q1_000_1","src":"1f497a064b84399a","status":"draft","text":"Naik Crow's Lift?"}
+{"key":"TEXT_SUBSEA001_00111_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_SUBSEA001_00111_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_SUBSEA001_00111_SKAENRAEL_000_21","src":"8f31ca7204a50a66","status":"draft","text":"Kalau Anda berniat menetap di Limsa Lominsa, saya sarankan turun ke geladak bawah dan menyelaraskan diri dengan aetheryte."}
+{"key":"TEXT_SUBSEA001_00111_SKAENRAEL_000_22","src":"dad19080e51fd785","status":"draft","text":"Hm? Ada yang terlupa? Yah, tak ada salahnya berhenti sejenak dan memikirkan tujuan Anda."}
+{"key":"TEXT_SUBSEA001_00111_SYSTEM_000_23","src":"ea378fb85f009bdd","status":"draft","text":"Untuk meninggalkan Drowning Wench, kamu harus menerima quest “Dekat dari Rumah” dengan berbicara kepada Baderon."}
+{"key":"TEXT_SUBSEA001_00111_AHLDSKYF_000_10","src":"312cf51beb495304","status":"draft","text":"Ya, aku Ahldskyf. Kau punya tanaman yang ingin kuperiksa?"}
+{"key":"TEXT_SUBSEA001_00111_AHLDSKYF_000_11","src":"2e5a8604a3fd3c63","status":"draft","text":"...Ya. Seperti dugaanmu, ini kembang terlarang yang disebut bunga mimpi. Inilah bahan utama “somnus”─zat yang konon wanginya bisa menidurkan orang dalam lelap kematian."}
+{"key":"TEXT_SUBSEA001_00111_AHLDSKYF_000_12","src":"6b5046999187191d","status":"draft","text":"...Maaf, aku tak tahan untuk tidak bergurau! Ini cuma Althyk lavender, barang ekspor biasa dari Limsa Lominsa. Malah, mungkin ini tumpah dari peti yang dimuat ke kapalku sendiri."}
+{"key":"TEXT_SUBSEA001_00111_AHLDSKYF_000_13","src":"50c33e87ea423741","status":"draft","text":"Sepertinya ada yang iseng mengerjaimu, <if(gnum4,Nona,Nak)>. Tapi jangan kecil hati! Kau dapat sedikit ilmu, juga kenalan baru. Senang bertemu denganmu!"}

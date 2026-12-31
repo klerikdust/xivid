@@ -1,0 +1,19 @@
+{"key":"TITLE","src":"fedd67015c22d8cd","status":"draft","text":"Kalau Kau Ingkar pada yang Mati"}
+{"key":"TEXT_SUBFST067_00383_SEQ_00","src":"e9281b7509802708","status":"draft","text":"Finnea punya pekerjaan untuk petualang yang suka ikut campur."}
+{"key":"TEXT_SUBFST067_00383_SEQ_01","src":"1070bb2826fe2133","status":"draft","text":"Finnea tidak begitu peduli pada para petualang di Gridania, tetapi dia mau menunjukkan orang yang mungkin membutuhkan jasamu. Temui Balarr, penjaga makam Tam<-->Tara Deepcroft."}
+{"key":"TEXT_SUBFST067_00383_SEQ_02","src":"a1ee042cbd6d80d3","status":"draft","text":"Balarr ternyata senang menerimamu, dan memintamu memberi persembahan untuk menenangkan arwah mereka yang dimakamkan di Deepcroft. Letakkan Nymeia lily di puncak setiap gundukan makam."}
+{"key":"TEXT_SUBFST067_00383_SEQ_03","src":"9e2952585e2914d7","status":"draft","text":"Dengan khidmat kamu meletakkan lily di setiap gundukan makam. Kembalilah kepada Balarr dan kabarkan bahwa tugasnya selesai."}
+{"key":"TEXT_SUBFST067_00383_SEQ_04","src":"a90dad2d5059bf9c","status":"draft","text":"Balarr berterima kasih karena kamu membantu menenangkan arwah gelisah orang-orang mati Gridania. Namun, seberapa besar pengaruhnya masih harus dilihat..."}
+{"key":"TEXT_SUBFST067_00383_TODO_00","src":"6472755d59b6889c","status":"draft","text":"Bicara dengan Balarr."}
+{"key":"TEXT_SUBFST067_00383_TODO_01","src":"302a06a82d2671a4","status":"draft","text":"Letakkan Nymeia lily di puncak gundukan makam."}
+{"key":"TEXT_SUBFST067_00383_TODO_02","src":"11c5e1eeda24ff87","status":"draft","text":"Lapor kepada Balarr."}
+{"key":"TEXT_SUBFST067_00383_FINNEA_000_1","src":"1995e1af73c3b958","status":"draft","text":"Petualang keparat lagi yang gatal ingin mencampuri urusan semua orang, ya? Kalau begitu, cari penjaga makam Tam<-->Tara Deepcroft."}
+{"key":"TEXT_SUBFST067_00383_FINNEA_000_2","src":"5d8cc78cc974dbb4","status":"draft","text":"Dia ada di gubuk tepat di luar pintu masuk. Si pertapa itu memang betah tinggal dekat tempat kerjanya."}
+{"key":"TEXT_SUBFST067_00383_FINNEA_000_3","src":"26f7799aa75b1a28","status":"draft","text":"Terakhir kali aku berpatroli di sana, makiannya dari dalam gubuk terdengar sampai jalan. Entah apa yang mengusiknya, tapi kurasa dia akan lebih senang melihatmu daripada aku."}
+{"key":"TEXT_SUBFST067_00383_BALARR_000_11","src":"8d64e0aa3767c8d2","status":"draft","text":"Cari kerjaan, ya? Yah, aku memang punya tugas. Bawa Nymeia lily ini, dan taruh di puncak tiap gundukan makam."}
+{"key":"TEXT_SUBFST067_00383_BALARR_000_12","src":"8323760f3f1f5ede","status":"draft","text":"Kau pasti sudah lihat tulang-belulang yang dihidupkan lagi oleh sihir <italic(1)>busuk<italic(0)>, berjalan terseok dan mengganggu kawan-kawannya yang masih hidup. <italic(1)>Jiwaku<italic(0)> perih melihatnya, petualang─aku tak tahan menyaksikan <italic(1)>penistaan<italic(0)> macam itu!"}
+{"key":"TEXT_SUBFST067_00383_BALARR_000_13","src":"2e58f26b5ab9243a","status":"draft","text":"Harapanku, bunga lily ini menenangkan arwah mereka dan membantu mereka kembali ke pangkuan sang Matron. Temui aku kalau sudah selesai."}
+{"key":"TEXT_SUBFST067_00383_BALARR_000_21","src":"e9f4c4898693d827","status":"draft","text":"Kau sudah berbuat amal suci <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> ini, <if(gnum4,Nona,Bung)>."}
+{"key":"TEXT_SUBFST067_00383_BALARR_000_22","src":"009452cfcbc3fbd4","status":"draft","text":"Entah apa yang bisa membuat orang mati bangkit dan mau mencelakai kita, aku tak sanggup membayangkannya. Tapi kudoakan semoga ini membantu mengakhirinya."}
+{"key":"TEXT_SUBFST067_00383_BALARR_000_23","src":"578a242d874786fa","status":"draft","text":"Semoga sang Matron menjagamu dan melindungimu."}
+{"key":"TEXT_SUBFST067_00383_POP_MESSAGE","src":"aafad4aa757ad964","status":"draft","text":"Seberkas cahaya angker menarik perhatianmu..."}

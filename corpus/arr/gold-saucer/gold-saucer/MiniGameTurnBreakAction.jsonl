@@ -1,0 +1,8 @@
+{"key":"1.1","src":"0dd8c33215c27b2a","status":"draft","text":"Memberi <num(lnum1)> damage ke satu target di depanmu.<br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"2.1","src":"4299aeeeeff6a626","status":"draft","text":"Memberi <num(lnum1)> damage ke semua musuh di area yang berpusat <num(lnum2)> petak di depanmu.<br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"3.1","src":"69b29e3670738166","status":"draft","text":"Memberi <num(lnum1)> damage ke semua musuh.<br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"4.1","src":"ca8002c350096829","status":"draft","text":"Memulihkan <num(lnum1)> HP.<br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"5.1","src":"f5df32ef31202ac1","status":"draft","text":"Menghapus semua efek pelemah kecuali Doom.<br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"6.1","src":"f616193429cd02bd","status":"draft","text":"Memasang barrier pelindung di sekelilingmu.<br>Giliran Efek: <num(lnum5)><br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"7.1","src":"1258aa9594d536e2","status":"draft","text":"Memberi kekebalan terhadap efek lantai.<br>Giliran Efek: <num(lnum5)><br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}
+{"key":"8.1","src":"f9ce50c084aff2e2","status":"draft","text":"Membuatmu bangkit otomatis saat KO selama efek berlangsung.<br>Biaya MP: <num(lnum3)>   Giliran Cooldown: <num(lnum4)>"}

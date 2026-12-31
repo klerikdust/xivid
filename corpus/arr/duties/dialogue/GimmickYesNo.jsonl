@@ -1,0 +1,459 @@
+{"key":"1.0","src":"e4f05c84df9fcabb","status":"draft","text":"Ambil magitek photocell?"}
+{"key":"1.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"1.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"4.0","src":"54db02a53e322737","status":"draft","text":"Hancurkan cultist rosary?"}
+{"key":"4.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"4.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"5.0","src":"605bf287f94e5d00","status":"draft","text":"Pasang magitek photocell ke terminal?"}
+{"key":"5.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"5.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"6.0","src":"426d8efbf47e40fa","status":"draft","text":"Tinggalkan <string(gstr56)>?"}
+{"key":"6.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"6.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"8.0","src":"f3e95bb81ce3c949","status":"draft","text":"Tinggalkan duty?"}
+{"key":"8.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"8.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"9.0","src":"cf883234bf827243","status":"draft","text":"Buka pintu tersegel dengan tiny key?"}
+{"key":"9.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"9.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"11.0","src":"714dbd3c48bbd66a","status":"draft","text":"Lanjutkan peledakan?"}
+{"key":"11.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"11.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"12.0","src":"4101f6b6f3a2c2ce","status":"draft","text":"Kamu menemukan sakelar. Tekan?"}
+{"key":"12.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"12.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"13.0","src":"1382e827530e19e6","status":"draft","text":"Ambil kuncinya?"}
+{"key":"13.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"13.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"18.0","src":"b420b4a0524e17d3","status":"draft","text":"Gunakan tiny key untuk membuka pintu?"}
+{"key":"18.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"18.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"19.0","src":"8f26ab9342565ba3","status":"draft","text":"Buka kunci Ivy Door?"}
+{"key":"19.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"19.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"20.0","src":"59073185cfbf27d2","status":"draft","text":"Buka kunci Carnation Door?"}
+{"key":"20.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"20.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"21.0","src":"e22469b18d70a52b","status":"draft","text":"Buka kunci Lily Door?"}
+{"key":"21.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"21.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"22.0","src":"1b23ec61ac0db1df","status":"draft","text":"Buka kunci Rose Door?"}
+{"key":"22.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"22.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"25.0","src":"498c2992b7151bc4","status":"draft","text":"Padamkan void lamp?"}
+{"key":"25.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"25.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"26.0","src":"e6cb4d9168590bea","status":"draft","text":"Tarik tuas dan buka gerbang?"}
+{"key":"26.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"26.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"29.0","src":"da30e66e296b1c65","status":"draft","text":"Gunakan cultist rosary?"}
+{"key":"29.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"29.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"30.0","src":"b084cd89aa6f1dd3","status":"draft","text":"Gunakan transporter magitek?"}
+{"key":"30.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"30.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"31.0","src":"165e47e2dcf56f47","status":"draft","text":"Baca perkamen berdarah?"}
+{"key":"31.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"31.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"32.0","src":"925f6aa60c8d3fce","status":"draft","text":"Tarik tuas lift?"}
+{"key":"32.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"32.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"33.0","src":"925f6aa60c8d3fce","status":"draft","text":"Tarik tuas lift?"}
+{"key":"33.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"33.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"34.0","src":"8d53e94fcd56bd08","status":"draft","text":"Aktifkan blasting device?"}
+{"key":"34.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"34.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"35.0","src":"33a5d5ee3577935d","status":"draft","text":"Tambahkan 12 onze firesand ke ruang mesiu?"}
+{"key":"35.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"35.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"36.0","src":"94ec2613a11f1219","status":"draft","text":"Gunakan jalan pintas?"}
+{"key":"36.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"36.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"37.0","src":"5d51fc7a6eb86eed","status":"draft","text":"Buka kunci Runstop Headgate?"}
+{"key":"37.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"37.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"38.0","src":"0944370e770efb17","status":"draft","text":"Gunakan <ennoun(EventItem,3,lnum1,1,1)>?"}
+{"key":"38.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"38.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"39.0","src":"4101f6b6f3a2c2ce","status":"draft","text":"Kamu menemukan sakelar. Tekan?"}
+{"key":"39.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"39.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"40.0","src":"6752538de1a9d8f6","status":"draft","text":"Masuki aliran aether?"}
+{"key":"40.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"40.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"41.0","src":"6752538de1a9d8f6","status":"draft","text":"Masuki aliran aether?"}
+{"key":"41.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"41.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"42.0","src":"a23c9e0fb01d3b47","status":"draft","text":"Picu jebakan?"}
+{"key":"42.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"42.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"43.0","src":"e6cb4d9168590bea","status":"draft","text":"Tarik tuas dan buka gerbang?"}
+{"key":"43.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"43.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"44.0","src":"e517f143cf0ebbf2","status":"draft","text":"Buka kunci pintu kabin kapten?"}
+{"key":"44.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"44.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"45.0","src":"0e4b4c783bf863e9","status":"draft","text":"Buka kunci Waverider Gate?"}
+{"key":"45.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"45.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"46.0","src":"fa8f4ad8932a0372","status":"draft","text":"Buka kunci pintu ke Hole?"}
+{"key":"46.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"46.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"47.0","src":"99801dffff5e5342","status":"draft","text":"Miringkan Scales of Judgment?"}
+{"key":"47.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"47.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"48.0","src":"19e35424a94c4fa5","status":"draft","text":"Lompat ke pasir isap?"}
+{"key":"48.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"48.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"49.0","src":"cc4be16c6fea0ec5","status":"draft","text":"Gunakan imperial identification key untuk mematikan kunci?"}
+{"key":"49.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"49.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"50.0","src":"3562d7deea43e789","status":"draft","text":"Lompat ke saluran pembuangan?"}
+{"key":"50.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"50.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"51.0","src":"013ebe91ded46c76","status":"draft","text":"Lanjut ke area berikutnya?"}
+{"key":"51.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"51.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"52.0","src":"1b38a0732ed3b808","status":"draft","text":"Gunakan imperial identification key?"}
+{"key":"52.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"52.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"53.0","src":"f0b2c9d2e5a61adb","status":"draft","text":"Gunakan incendiary #37?"}
+{"key":"53.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"53.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"54.0","src":"a402ce181cc28ca1","status":"draft","text":"Aktifkan Echelon?<br>※Semua anggota party akan ikut denganmu."}
+{"key":"54.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"54.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"55.0","src":"bbeca7d6bdab2987","status":"draft","text":"Buka pintu masuk Porta Decumana?<br>※Semua anggota party akan ikut denganmu."}
+{"key":"55.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"55.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"56.0","src":"a5b3c71620a4dbbd","status":"draft","text":"Panggil lift?"}
+{"key":"56.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"56.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"57.0","src":"46e1edbda3498352","status":"draft","text":"Aktifkan lift?"}
+{"key":"57.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"57.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"58.0","src":"2841e03c0af243eb","status":"draft","text":"Naiki zirah magitek?"}
+{"key":"58.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"58.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"59.0","src":"3d36bd05eac11901","status":"draft","text":"Gunakan minyak lentera?"}
+{"key":"59.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"59.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"60.0","src":"41c0d9ef5ff27190","status":"draft","text":"Gunakan teleporter?"}
+{"key":"60.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"60.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"61.0","src":"013ebe91ded46c76","status":"draft","text":"Lanjut ke area berikutnya?"}
+{"key":"61.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"61.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"62.0","src":"e37766fdee356fb7","status":"draft","text":"Masuki Sneakway?"}
+{"key":"62.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"62.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"63.0","src":"54fbfcb9a372e57f","status":"draft","text":"Buka kunci Swiftmake Checkgate?"}
+{"key":"63.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"63.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"64.0","src":"fddf711a16474652","status":"draft","text":"Serahkan dirimu pada cahaya bola kristal?"}
+{"key":"64.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"64.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"65.0","src":"fddf711a16474652","status":"draft","text":"Serahkan dirimu pada cahaya bola kristal?"}
+{"key":"65.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"65.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"66.0","src":"e22469b18d70a52b","status":"draft","text":"Buka kunci Lily Door?"}
+{"key":"66.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"66.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"67.0","src":"1b23ec61ac0db1df","status":"draft","text":"Buka kunci Rose Door?"}
+{"key":"67.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"67.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"68.0","src":"cf883234bf827243","status":"draft","text":"Buka pintu tersegel dengan tiny key?"}
+{"key":"68.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"68.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"69.0","src":"a236f277c1fec3e6","status":"draft","text":"Lanjut ke tahap kedua?"}
+{"key":"69.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"69.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"70.0","src":"50f707764f630619","status":"draft","text":"Lanjut ke tahap ketiga?"}
+{"key":"70.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"70.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"71.0","src":"1e9f27f1cd2b5b64","status":"draft","text":"Pasang lempeng batu ke lekukan?"}
+{"key":"71.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"71.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"72.0","src":"63b07d4d9e21b36a","status":"draft","text":"Buka kunci gerbang gudang utama?"}
+{"key":"72.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"72.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"73.0","src":"5c827757bf4688c5","status":"draft","text":"Tarik tuas pompa pembuangan?"}
+{"key":"73.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"73.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"74.0","src":"e4d1315754b4b5cc","status":"draft","text":"Pasang sun sphere ke lekukan di pintu?"}
+{"key":"74.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"74.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"75.0","src":"65a93009d942dce1","status":"draft","text":"Putar katup?"}
+{"key":"75.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"75.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"76.0","src":"f558f8bde3e28481","status":"draft","text":"Buka pintunya?"}
+{"key":"76.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"76.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"77.0","src":"1701af779e6f618d","status":"draft","text":"Pasang moon sphere ke lekukan di pintu?"}
+{"key":"77.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"77.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"78.0","src":"3e85a0021ec01e7a","status":"draft","text":"Pasang sun sphere ke lekukan di alas?"}
+{"key":"78.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"78.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"79.0","src":"2d7eb5c91fb13bef","status":"draft","text":"Pasang moon sphere ke lekukan di alas?"}
+{"key":"79.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"79.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"80.0","src":"df854ebe9b98cffa","status":"draft","text":"Pasang star sphere ke lekukan di alas?"}
+{"key":"80.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"80.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"81.0","src":"d24f658746f03f7a","status":"draft","text":"Buka pintu ke Silence?"}
+{"key":"81.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"81.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"82.0","src":"15a62c63cbdab114","status":"draft","text":"Buka pintu ke Oblivion?"}
+{"key":"82.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"82.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"83.0","src":"013ebe91ded46c76","status":"draft","text":"Lanjut ke area berikutnya?"}
+{"key":"83.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"83.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"84.0","src":"bb937070731c2bba","status":"draft","text":"Tinggalkan kapel?"}
+{"key":"84.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"84.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"86.0","src":"11ba4035b3ddafb2","status":"draft","text":"Gunakan imperial identification key untuk mematikan penghalang?"}
+{"key":"86.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"86.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"87.0","src":"f3e95bb81ce3c949","status":"draft","text":"Tinggalkan duty?"}
+{"key":"87.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"87.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"89.0","src":"d2b2c9e3db69e713","status":"draft","text":"Letakkan thunder egg di altar?"}
+{"key":"89.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"89.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"90.0","src":"6bc347d050817279","status":"draft","text":"Gunakan tuas baja untuk memperbaiki kerekan gerbang?"}
+{"key":"90.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"90.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"91.0","src":"15a00055155f4b5a","status":"draft","text":"Buka kunci pintu barak?"}
+{"key":"91.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"91.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"92.0","src":"9bfb916098e90ccc","status":"draft","text":"Buka kunci pintu ruang lord commander?"}
+{"key":"92.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"92.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"93.0","src":"1c5ffb8ad2fd8e3e","status":"draft","text":"Aktifkan terminal?"}
+{"key":"93.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"93.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"94.0","src":"4defebd583b4402e","status":"draft","text":"Buka pintu mercusuar?"}
+{"key":"94.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"94.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"95.0","src":"901a19898ee4ea80","status":"draft","text":"Buka gerbang?"}
+{"key":"95.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"95.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"96.0","src":"3db577907b4ebec9","status":"draft","text":"Naiki conveyance unit?"}
+{"key":"96.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"96.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"97.0","src":"dc3dd1ea3018c84b","status":"draft","text":"Periksa kristal putih bersih?"}
+{"key":"97.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"97.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"98.0","src":"4cf93030956e1b2e","status":"draft","text":"Periksa kristal hitam pekat?"}
+{"key":"98.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"98.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"99.0","src":"8d36ece9d3b46a5d","status":"draft","text":"Kamu merasakan kehadiran yang mengancam.<br>Periksa area ini?"}
+{"key":"99.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"99.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"100.0","src":"013ebe91ded46c76","status":"draft","text":"Lanjut ke area berikutnya?"}
+{"key":"100.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"100.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"101.0","src":"13870f8ccbcbcb2c","status":"draft","text":"Kembali ke greater hold?"}
+{"key":"101.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"101.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"102.0","src":"ce17ce22b9c5a8f3","status":"draft","text":"Buka peti harta?"}
+{"key":"102.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"102.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"103.0","src":"556cfdacbd5abb0a","status":"draft","text":"Simpan kemajuan dan tinggalkan area ini?"}
+{"key":"103.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"103.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"104.0","src":"35159438d14e91ff","status":"draft","text":"Ada anggota party yang sedang offline.<br>Kemajuan disimpan sampai saat anggota itu<br>keluar dari party.<br>Tinggalkan area ini?"}
+{"key":"104.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"104.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"105.0","src":"8f1d9f2f7fb788d7","status":"draft","text":"Keluar dengan inventaris penuh bisa membuatmu kehilangan hadiah. Simpan kemajuan dan tinggalkan area ini?"}
+{"key":"105.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"105.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"106.0","src":"cdd7b848a6791692","status":"draft","text":"Buka kunci pintu?"}
+{"key":"106.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"106.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"107.0","src":"1016c4f590f6cc72","status":"draft","text":"Jalankan lift?"}
+{"key":"107.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"107.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"108.0","src":"f558f8bde3e28481","status":"draft","text":"Buka pintunya?"}
+{"key":"108.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"108.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"109.0","src":"38e222a3c7a93ac7","status":"draft","text":"Operasikan relik?"}
+{"key":"109.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"109.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"110.0","src":"c953c385b3d541ef","status":"draft","text":"Tinggalkan Battlehall?<br>※Pertandingan yang menunggu akan dibatalkan."}
+{"key":"110.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"110.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"111.0","src":"7fb304e6c147c50d","status":"draft","text":"Buka peti labu?"}
+{"key":"111.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"111.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"112.0","src":"63a91eba31b68fb4","status":"draft","text":"Operasikan terminal keamanan?"}
+{"key":"112.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"112.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"113.0","src":"da2a9b81b4b40081","status":"draft","text":"Aktifkan platform?"}
+{"key":"113.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"113.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"114.0","src":"dc3dd1ea3018c84b","status":"draft","text":"Periksa kristal putih bersih?"}
+{"key":"114.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"114.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"115.0","src":"4cf93030956e1b2e","status":"draft","text":"Periksa kristal hitam pekat?"}
+{"key":"115.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"115.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"116.0","src":"1000465de9ba01da","status":"draft","text":"Pasang jebakan?"}
+{"key":"116.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"116.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"118.0","src":"f557386ef2b353d1","status":"draft","text":"Setelah meninggalkan Missing Gem, kamu mungkin tidak bisa kembali. Kalau KO, kamu akan kembali ke titik masuk.<br><br>Lanjutkan?"}
+{"key":"118.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"118.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"120.0","src":"a84cce1f9a7a6297","status":"draft","text":"Picu energi siput?"}
+{"key":"120.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"120.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"121.0","src":"901a19898ee4ea80","status":"draft","text":"Buka gerbang?"}
+{"key":"121.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"121.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"122.0","src":"b0c26df5c8ec0346","status":"draft","text":"Tunggangi yol?"}
+{"key":"122.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"122.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"123.0","src":"1103cbda2c345caa","status":"draft","text":"Pindah ke Titik II?"}
+{"key":"123.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"123.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"124.0","src":"21b85786accfdc8c","status":"draft","text":"Tebak lebih tinggi?"}
+{"key":"124.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"124.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"125.0","src":"3e2656189f4a17a9","status":"draft","text":"Tebak lebih rendah?"}
+{"key":"125.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"125.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"126.0","src":"3715411c30992e08","status":"draft","text":"Pindah ke Titik III?"}
+{"key":"126.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"126.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"127.0","src":"8df2566ebc3a1435","status":"draft","text":"Teleportasi dengan kristal?"}
+{"key":"127.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"127.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"128.0","src":"867e61e25d43e212","status":"draft","text":"Tarik tuas?"}
+{"key":"128.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"128.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"129.0","src":"89d5b709e36643ca","status":"draft","text":"Pilih kartu ini?"}
+{"key":"129.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"129.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"130.0","src":"6f9f37770a478dac","status":"draft","text":"Kembali ke gerbong barang?"}
+{"key":"130.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"130.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"131.0","src":"7d07f99cd73c5797","status":"draft","text":"Patahkan segel naga?"}
+{"key":"131.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"131.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"132.0","src":"7b60de54ae546358","status":"draft","text":"Pindah ke area baru?"}
+{"key":"132.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"132.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"133.0","src":"e3a19ccce7752f94","status":"draft","text":"Mulai invokasi?"}
+{"key":"133.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"133.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"134.0","src":"aa6a14e7d1fe6b1f","status":"draft","text":"Tinggalkan wahana?"}
+{"key":"134.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"134.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"135.0","src":"83b961027046e06f","status":"draft","text":"Tinggalkan markas?"}
+{"key":"135.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"135.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"136.0","src":"7a93ebecf568aea6","status":"draft","text":"Gunakan titik akses?"}
+{"key":"136.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"136.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"137.0","src":"9c1c7e3fe5f6654a","status":"draft","text":"Pilih jimat ini?"}
+{"key":"137.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"137.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"138.0","src":"4c14ea0e8cf5ea4b","status":"draft","text":"Letakkan telapak tangan di patung opo-opo?"}
+{"key":"138.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"138.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"139.0","src":"45a6cb7d16007882","status":"draft","text":"Letakkan telapak tangan di patung serigala?"}
+{"key":"139.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"139.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"140.0","src":"6b866b5437495892","status":"draft","text":"Letakkan telapak tangan di patung burung hantu?"}
+{"key":"140.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"140.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"141.0","src":"7e907a50f94a1711","status":"draft","text":"Letakkan telapak tangan di patung coeurl?"}
+{"key":"141.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"141.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"142.0","src":"0941701e0ef94cec","status":"draft","text":"Letakkan telapak tangan di patung ular?"}
+{"key":"142.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"142.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"143.0","src":"ddd0e593b99986ab","status":"draft","text":"Letakkan telapak tangan di patung colibri?"}
+{"key":"143.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"143.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"144.0","src":"013ebe91ded46c76","status":"draft","text":"Lanjut ke area berikutnya?"}
+{"key":"144.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"144.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"145.0","src":"af768739e4a48db6","status":"draft","text":"Menuju Grimegrot?"}
+{"key":"145.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"145.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"146.0","src":"e1fa66cc9bece8af","status":"draft","text":"Menuju Wandering Well?"}
+{"key":"146.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"146.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"147.0","src":"fceaf16ca961d22c","status":"draft","text":"Menuju Flame's Fantasia?"}
+{"key":"147.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"147.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"148.0","src":"1bdfbb801f84c35e","status":"draft","text":"Kembali ke Sorcerer's Interstice?"}
+{"key":"148.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"148.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"149.0","src":"8df2566ebc3a1435","status":"draft","text":"Teleportasi dengan kristal?"}
+{"key":"149.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"149.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"150.0","src":"7a93ebecf568aea6","status":"draft","text":"Gunakan titik akses?"}
+{"key":"150.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"150.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"151.0","src":"fe350f256914d717","status":"draft","text":"Gunakan pedestal of passage?"}
+{"key":"151.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"151.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"152.0","src":"f3033094965316bf","status":"draft","text":"Pergi ke Moraby Drydocks?"}
+{"key":"152.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"152.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"153.0","src":"9ce78a5ceb86fd76","status":"draft","text":"Kembalikan arca ke alasnya?"}
+{"key":"153.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"153.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"154.0","src":"99801dffff5e5342","status":"draft","text":"Miringkan Scales of Judgment?"}
+{"key":"154.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"154.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"155.0","src":"41c0d9ef5ff27190","status":"draft","text":"Gunakan teleporter?"}
+{"key":"155.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"155.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"156.0","src":"e680b6717d5fe8a5","status":"draft","text":"Kembali ke kamp utama ekspedisi?"}
+{"key":"156.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"156.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"157.0","src":"43b0bdc129926344","status":"draft","text":"Putar patung Suzaku?"}
+{"key":"157.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"157.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"158.0","src":"ffa268701a1d8f5f","status":"draft","text":"Putar patung Seiryu?"}
+{"key":"158.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"158.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"159.0","src":"7631c6fff413ce25","status":"draft","text":"Sentuh auspice glass?"}
+{"key":"159.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"159.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"160.0","src":"be1c54dc1e2d34a0","status":"draft","text":"Pedang itu berdenyut dengan energi yang mengancam.<br>Tutup petinya?"}
+{"key":"160.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"160.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"161.0","src":"224b5a1c8bf6b721","status":"draft","text":"Buka pintu?"}
+{"key":"161.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"161.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"162.0","src":"96fcaa10d6e60e74","status":"draft","text":"Tarik tali?"}
+{"key":"162.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"162.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"163.0","src":"96fcaa10d6e60e74","status":"draft","text":"Tarik tali?"}
+{"key":"163.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"163.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"164.0","src":"611ee0c74d3151dd","status":"draft","text":"Biarkan dirimu dipindahkan?"}
+{"key":"164.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"164.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"165.0","src":"cd17ab3bacd23c02","status":"draft","text":"Sebuah arca kecil tertanam di batang pohon.<br>Cabut?"}
+{"key":"165.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"165.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"166.0","src":"5727f4d0a10c493f","status":"draft","text":"Ini tampaknya sebuah altar.<br>Letakkan dogu di atasnya?"}
+{"key":"166.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"166.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"167.0","src":"aaccf223ec578fa2","status":"draft","text":"Aktifkan alat teleportasi?"}
+{"key":"167.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"167.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"168.0","src":"da234ef35ee1b3ec","status":"draft","text":"Ulurkan tangan dan sentuh celah itu?"}
+{"key":"168.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"168.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"169.0","src":"8bceff3589b1b334","status":"draft","text":"Aktifkan mesin hypnoslot?"}
+{"key":"169.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"169.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

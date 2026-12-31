@@ -1,0 +1,116 @@
+{"key":"TITLE","src":"153cc41bdea64fcd","status":"draft","text":"Menjerat Pemburu Liar"}
+{"key":"TEXT_CLSARC004_00070_SEQ_00","src":"bbfa3616f1aa398c","status":"draft","text":"Ketua Guild Luciane ingin kamu pergi ke Buscarron's Druthers."}
+{"key":"TEXT_CLSARC004_00070_SEQ_01","src":"fd7ad41bef9db058","status":"draft","text":"Archers' Guild menerima permohonan dari seorang pria bernama Buscarron, pengelola kedai minum di South Shroud. Pergilah ke Buscarron's Druthers dan bicaralah dengan pemiliknya."}
+{"key":"TEXT_CLSARC004_00070_SEQ_02","src":"03eb910cac4d355d","status":"draft","text":"Buscarron memintamu menyelidiki gerombolan pemburu liar yang menurutnya dipimpin Pawah Mujuuk yang tersohor kejahatannya. Telusuri hutan untuk mencari petunjuk keberadaan mereka."}
+{"key":"TEXT_CLSARC004_00070_SEQ_03","src":"0e17d68774be9119","status":"draft","text":"Kamu menemukan beberapa benda mencurigakan di hutan sebelah barat laut Buscarron's Druthers. Kembalilah ke kedai dan ceritakan temuanmu kepada Leih dan Silvairre."}
+{"key":"TEXT_CLSARC004_00070_SEQ_04","src":"dc27788ef1d6fc1e","status":"draft","text":"Silvairre menduga botol-botol itu diambil dari simpanan mead buatan Buscarron yang termasyhur, yang dikira musnah saat pos jaganya dahulu runtuh. Selidiki Buscarron's Scar dan cari tanda-tanda kegiatan baru."}
+{"key":"TEXT_CLSARC004_00070_SEQ_05","src":"49b68cc2cdf5f30f","status":"draft","text":"Di Buscarron's Scar, kamu disergap Pawah Mujuuk dan gerombolan pemburu liarnya. Pertempuran kecil pecah, dan kamu berhasil memukul mundur musuh. Sampaikan kabar ini kepada Buscarron, yang menunggumu di Druthers."}
+{"key":"TEXT_CLSARC004_00070_SEQ_06","src":"08b4bd7ac9389e41","status":"draft","text":"Buscarron jelas kesal membayangkan para pemburu liar menenggak mead kebanggaannya, dan senang sekali mendengar mereka kena batunya. Karena keadaan sudah terkendali, kamu bisa kembali ke Archers' Guild dan melaporkan semuanya kepada Luciane."}
+{"key":"TEXT_CLSARC004_00070_SEQ_07","src":"d7b1af4b29af336a","status":"draft","text":"Di Archers' Guild, Luciane memuji jasamu yang luar biasa di Buscarron's Scar. Dia juga berterima kasih karena kamu membantu Leih dan Silvairre bekerja sama, dan memintamu terus berkarya demi guild. Terdorong oleh pengakuan itu, kamu kembali berlatih dengan semangat yang belum pernah ada sebelumnya.<br><br>※Quest archer berikutnya bisa diambil dari Luciane setelah mencapai level 25."}
+{"key":"TEXT_CLSARC004_00070_TODO_00","src":"e8ea26d3b8ffea09","status":"draft","text":"Bicara dengan Buscarron."}
+{"key":"TEXT_CLSARC004_00070_TODO_01","src":"910b8bbdfcffa674","status":"draft","text":"Cari petunjuk."}
+{"key":"TEXT_CLSARC004_00070_TODO_02","src":"9c4fbbf443e3684b","status":"draft","text":"Berunding dengan Leih dan Silvairre."}
+{"key":"TEXT_CLSARC004_00070_TODO_03","src":"f930ef02978d7fbe","status":"draft","text":"Selidiki Buscarron's Scar."}
+{"key":"TEXT_CLSARC004_00070_TODO_04","src":"51f42b8a20164d44","status":"draft","text":"Lapor kepada Buscarron."}
+{"key":"TEXT_CLSARC004_00070_TODO_05","src":"701cc30426a08907","status":"draft","text":"Lapor kepada Luciane."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_1","src":"fcd4910f0e81bf0e","status":"draft","text":"Kau datang di saat yang tepat, <split(<string(gstr1)>, ,1)>. Ada tugas untukmu."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_2","src":"12abc3556185eb03","status":"draft","text":"Sebuah permohonan datang dari pemilik Buscarron's Druthers di South Shroud."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_3","src":"487e6ac50c04d909","status":"draft","text":"Pemohonnya, Buscarron sendiri, meminta bantuan kita untuk mengurus gerombolan pemburu liar. Aku ingin kalian bertiga menemuinya dan menyelidiki laporannya."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_4","src":"d881fe2aff4ec499","status":"draft","text":"Kami <italic(1)>bertiga<italic(0)>? Maksudmu <split(<string(gstr1)>, ,1)>, aku, dan...?"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_5","src":"5b27ff775cd36e60","status":"draft","text":"Lebih baik aku pergi sendiri, Luciane. Si Miqo'te dan...yang satu lagi itu hanya akan membebaniku."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_6","src":"d0b7ee08ded27c3b","status":"draft","text":"Tidak, Silvairre, kalian pergi bertiga. Dan sudah lewat waktunya kau mengakui <split(<string(gstr1)>, ,1)> sebagai sesama archer."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_7","src":"b7c0ec780924b3a5","status":"draft","text":"Aku tidak mau. Soal keberadaannya di sini aku sudah menahan lidah, tapi lebih dari itu aku takkan mengalah."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_8","src":"fa0628a64f374a09","status":"draft","text":"Demi tujuh neraka, kaupikir siapa dirimu─Bowlord Lewin!? Kalau kau lupa, kau bahkan sudah bukan anggota Quiver lagi!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_9","src":"ba1f932d89d0d29c","status":"draft","text":"Boleh jadi, tapi darahku pernah tumpah demi mempertahankan perbatasan kita─tidak seperti kau, orang liar."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_10","src":"d4f1059a2cc5dd5e","status":"draft","text":"“Orang liar”!? Kau <italic(1)>tak tahu<italic(0)> apa-apa tentang aku, dasar picik anak─"}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_11","src":"a9f32fa0489bdba9","status":"draft","text":"Cukup!"}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_12","src":"ef9bf2342b72fe9e","status":"draft","text":"Satu kata lagi saja, dan kalian akan menyesali kelakuan kekanak-kanakan ini. Kalian bertiga <italic(1)>akan<italic(0)> pergi ke Buscarron's Druthers di South Shroud. Sekarang, enyah dari hadapanku!"}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_20","src":"66a8bfae8687a9e5","status":"draft","text":"Ah, kalian pasti dari Archers' Guild. Selamat datang, kawan-kawan."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_21","src":"1bf5d0aa1e2e4824","status":"draft","text":"Nah, seperti yang pasti sudah dibilang ketua guild kalian, aku minta dikirimi archer bermata tajam untuk membantuku melacak gerombolan pemburu liar yang bikin onar di sekitar sini."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_22","src":"2aeb41d6dc21f8cb","status":"draft","text":"Kalau boleh kusela─pemburu liar bukan hal langka di daerah ini. Memang disayangkan, tapi Gods' Quiver maupun Wood Wailers menganggap mereka tak layak diurusi. Lalu kenapa kau mengira mereka layak diurusi oleh kami?"}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_23","src":"ae475c45b140a1c5","status":"draft","text":"Karena yang ini bukan pemburu liar biasa. Ini gerombolan Pawah Mujuuk."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_25","src":"19e0ae1437b95d05","status":"draft","text":"Katanya dia dan orang-orangnya selalu berpindah, selalu selangkah di depan. Tapi firasatku bilang dia sembunyi di sekitar sini."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_26","src":"1f4d1f39c3449452","status":"draft","text":"Masalahnya, aku nggak bisa seenaknya menyuruh orang-orangku mencari. Aku punya perjanjian dengan bandit Redbelly─kami nggak masuk wilayah mereka, mereka nggak bikin ribut di Druthers."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_27","src":"bd8dfb367f5bbde1","status":"draft","text":"Makanya, kalau kupanggil Wood Wailers dan orang-orang Quiver ramai-ramai, tujuh neraka langsung jebol semua...itu pun kalau mereka menganggap urusan ini <italic(1)>layak diurusi<italic(0)>, tentunya. Jelas itu bukan pilihan. Untungnya, sekarang ada tiga archer bermata tajam yang bisa membereskannya─tanpa bikin siapa pun curiga."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_28","src":"fec44cc580536a93","status":"draft","text":"...Kami mengerti. Serahkan urusan ini kepada kami."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_29","src":"317035f480e6852d","status":"draft","text":"Leih, <split(<string(gstr1)>, ,1)>─berpencarlah dan sisir daerah ini. Cari jejak para pemburu liar."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_30","src":"e62db2f6dcae7f43","status":"draft","text":"Kalau menemukan sesuatu, kembalilah kemari dan tunggu. Sebentar lagi kita berkumpul dan membandingkan temuan. Pergilah."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_40","src":"1887c3ec5ebb0458","status":"draft","text":"Jerat kaki dari besi dan anak panah pemburu liar... Keduanya bukti perburuan gelap, tapi tak ada yang membantu kita menemukan Pawah."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_41","src":"acf64bba84bb7890","status":"draft","text":"Dan botol-botol mead ini cuma sampah lama, dari masa sebelum Druthers dibangun. Tak ada hubungannya dengan gerombolan itu."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_42","src":"d36e18d363cb7350","status":"draft","text":"...Apa yang kau tahu tentang perempuan bernama Pawah ini, Silvairre?"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_43","src":"c556ce98c62cbf41","status":"draft","text":"Aku tahu dialah pemburu liar paling terkenal kejahatannya yang pernah menginjak Twelveswood."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_44","src":"9d2915a1bd9fbfe3","status":"draft","text":"Pemimpin sejak lahir, mematikan dengan busur, dan membentuk gerombolannya sendiri dari para pemburu Miqo'te."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_45","src":"9ddf9003103f5997","status":"draft","text":"Dia pernah tertangkap sekali, dan seharusnya diadili...andai dia tidak memperdaya seorang penjaga muda yang tolol agar membebaskannya, lalu lenyap tanpa jejak."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_46","src":"f6f802fd635cf172","status":"draft","text":"...Begitu, ya?"}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_47","src":"8bda4959d31438fc","status":"draft","text":"Pokoknya, kita sudah menyisir daerah ini dan tak menemukan apa-apa. Dari mana kita tahu Pawah ini benar-benar pernah ada di sini?"}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_48","src":"af2da50e3c2ed18f","status":"draft","text":"Menurutku, kita kabari saja Gods' Quiver dan Wood Wailers, tanpa menyeret nama Buscarron, lalu biar mereka yang mengurus sisanya. Ini bukan urusan Archers' Guild."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_49","src":"e0bfba2a37f71f41","status":"draft","text":"Ini urusan <italic(1)>Gridania<italic(0)>, Leih! Pawah Mujuuk pemburu liar yang buas dan sama sekali tak bermoral. Perbuatannya, meski tidak langsung, mengancam kesejahteraan kota."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_50","src":"35577c44cad6e172","status":"draft","text":"Tapi tahu apa gelandangan macam kau soal kewajiban kepada tanah air? Kurasa tak lebih dari <italic(1)>dia<italic(0)> itu."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_51","src":"3e400335dedd334d","status":"draft","text":"Berani-beraninya kau! Dan kau, <split(<string(gstr1)>, ,1)>─katakan sesuatu!"}
+{"key":"TEXT_CLSARC004_00070_Q1_000_1","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_CLSARC004_00070_A1_000_1","src":"0cdb02f5327dfdc5","status":"draft","text":"Sekarang bukan waktunya bertengkar!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_55","src":"efb17bfdd25e281f","status":"draft","text":"Kaulihat? Dia saja tahu itu benar. Diamnya sudah menjelaskan semuanya."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_56","src":"15683a3634d8df01","status":"draft","text":"Sialan, <split(<string(gstr1)>, ,1)>─katakan sesuatu!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_60","src":"414381c53e3106df","status":"draft","text":"Hmph. Baiklah. Kita kembali ke pokok persoalan. Mungkin petunjuk yang terkumpul perlu kita periksa sekali lagi."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_61","src":"911ba322dfb2373d","status":"draft","text":"Periksa saja sepuasmu. Jerat dan anak panah yang kita temukan memang menunjukkan ada perburuan liar, tapi keduanya sama sekali tidak istimewa."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_62","src":"55b3f14912274319","status":"draft","text":"Menurut<italic(1)>mu<italic(0)> apa yang harus kita periksa, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_CLSARC004_00070_Q2_000_1","src":"49a325f073fcf23f","status":"draft","text":"Apa yang akan kamu periksa?"}
+{"key":"TEXT_CLSARC004_00070_A2_000_1","src":"a11d7dcdd52730c4","status":"draft","text":"Anak panah pemburu liar."}
+{"key":"TEXT_CLSARC004_00070_A2_000_2","src":"a85976d6095a98b1","status":"draft","text":"Jerat kaki dari besi."}
+{"key":"TEXT_CLSARC004_00070_A2_000_3","src":"65b6428b259717ab","status":"draft","text":"Botol mead kosong."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_65","src":"572589fa5a5c6f9a","status":"draft","text":"Kita tahu ini anak panah pemburu liar. Selebihnya, tak ada yang bisa kita gali."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_66","src":"853815f9291f068d","status":"draft","text":"Jerat ini alat biasa untuk berburu binatang."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_67","src":"20166ea1e302f28f","status":"draft","text":"Alat begini tak membedakan kawan dan lawan, dan sudah banyak membawa petaka bagi manusia maupun chocobo. Pemburu Gridania takkan pernah serendah itu."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_68","src":"0122d3b09cc7b90a","status":"draft","text":"Pemburu liar, sebaliknya, gemar menebar benda terkutuk ini di lantai hutan. Meski begitu, aku tak melihat apa pun yang bisa menuntun kita kepada Pawah."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_70","src":"e5d8068d18542cdb","status":"draft","text":"Kenapa sampah itu masih kaubawa? Sudah kubilang, botol-botol itu lebih tua dari Druthers. Tak ada hubungannya dengan urusan ini."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_71","src":"99fe887e89ed5595","status":"draft","text":"...Tapi kalau botol-botol ini setua itu, kenapa masih berbau mead? Pasti baru-baru ini dibuka."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_72","src":"4f17db4fa86f519f","status":"draft","text":"Tunggu. Sebelum Calamity, Buscarron pernah bertugas sebagai penjaga. Waktu itu pun dia kadang bercerita ingin punya kedai sendiri...dan sudah rahasia umum dia menyeduh minuman untuk disimpan sendiri. Kalau ada yang selamat..."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_73","src":"9f7aa112e734d255","status":"draft","text":"Tentu saja! Buscarron's Scar─pos pengintaiannya yang lama!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_74","src":"7494c694546369cc","status":"draft","text":"Mungkin saja bukan Pawah Mujuuk, tapi kita harus segera memeriksanya!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_0001","src":"974c00f84ae10bb9","status":"draft","text":"Ada tanda-tanda?"}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_0002","src":"0e7acb946ab0441f","status":"draft","text":"Lihat─tanahnya penuh jejak kaki Miqo'te."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_0003","src":"3206d8bc85ac5d71","status":"draft","text":"Jejak ini masih baru─<italic(1)>sangat<italic(0)> baru. Aku berani bertaruh mereka tahu kita datang lalu kabur...atau malah bersembunyi di dekat─"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_0004","src":"10fb35fe3c679471","status":"draft","text":"Berlindung!"}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_0005","src":"92c1da79ae2da56c","status":"draft","text":"...Eh? Kukira yang kena jebakan kita tadi orang-orang bertopeng sialan yang suka ikut campur itu..."}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_0006","src":"9fd407d8735c1278","status":"draft","text":"Bukannya aku mengeluh─menutupi muka padahal belum kenalan itu <italic(1)>nggak sopan<italic(0)>, sialan."}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_0007","src":"49ce13330eb6e7f6","status":"draft","text":"Ngomong-ngomong soal sopan santun, apa kalian nggak tahu kalau menerobos kamar tidur seorang nona tanpa mengetuk itu kurang ajar!?"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_0008","src":"03695532a7b41c46","status":"draft","text":"...Kau menceramahi kami soal sopan santun? Sungguh, lengkap sudah."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_0009","src":"319c0dd89f0f7680","status":"draft","text":"Kita kalah jumlah. Sebaiknya kita berpencar."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_0010","src":"ccf6893cbe2ff36e","status":"draft","text":"Pemimpinnya bagianku! Akan kucoba memisahkannya dari kawanannya!"}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_0011","src":"da5ca72b1e8e03ea","status":"draft","text":"Silvairre, <split(<string(gstr1)>, ,1)>─sisanya kuserahkan kepada kalian berdua."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_0012","src":"45825a5c15440ab0","status":"draft","text":"Terserah kau."}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_1001","src":"dff5933670213cfd","status":"draft","text":"Itu yang terakhir?"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_1002","src":"a8011f3ab90fb2de","status":"draft","text":"Kaulihat Aliapoh?"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_1003","src":"2557b8e3999cb7b7","status":"draft","text":"Ikut aku, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_1004","src":"5f7ecfe126bb0eae","status":"draft","text":"Ck-ck. Payah betul kau, Saudari."}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_1005","src":"c51ed11255c5eedf","status":"draft","text":"Begitu kok mengaku seorang Keeper? Pemburu tanpa taring itu cuma <italic(1)>mangsa<italic(0)>."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_1006","src":"4dcb71f5bfeb57f6","status":"draft","text":"Tidak!"}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_1007","src":"3641e8eef094a2e9","status":"draft","text":"Yaah, brengsek. Kayaknya waktu mainnya habis."}
+{"key":"TEXT_CLSARC004_00070_PAWAHMUJUUK_000_1008","src":"22a1699cf21da7e4","status":"draft","text":"Sampai ketemu lagi, Saudari!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_000_100","src":"b71f1467b4e4217f","status":"draft","text":"Jadi memang Pawah Mujuuk. Buscarron harus diberi tahu."}
+{"key":"TEXT_CLSARC004_00070_LEIHALIAPOH_000_105","src":"1999bdd53b3af130","status":"draft","text":"Pawah Mujuuk... Aku...aku bukan tandingannya..."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_80","src":"002f6d6451bd6b43","status":"draft","text":"Tujuh neraka! Mereka ada di posku yang lama? Dan mead lamaku mereka minum!?"}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_81","src":"0d9c1f527585a43b","status":"draft","text":"Itu yang paling bikin perih... Yah, sudah waktunya pihak yang berwenang dikabari. Akan kukirim utusan ke Wood Wailers dan Gods' Quiver."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_82","src":"757d621dff0c6bf1","status":"draft","text":"Bandit Redbelly pasti nggak bakal senang, tapi akan kupastikan mereka tahu persis siapa yang diburu tentara. Mudah-mudahan itu cukup..."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_83","src":"81d9d03a882524b5","status":"draft","text":"Tapi Pawah Mujuuk itu nggak bodoh. Sekarang dia tahu sudah ketahuan, dia bakal membongkar kemah dan menghilang sebelum jam berikutnya berdentang. Jejaknya juga nggak bakal lama bertahan..."}
+{"key":"TEXT_CLSARC004_00070_BUSCARRON_000_84","src":"fa28ba98d65ead1a","status":"draft","text":"Yang jelas, kalian sudah sangat menolongku, kawan-kawan. Bilang pada Luciane, aku berterima kasih atas bantuannya."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_90","src":"c4e23dd0338e6bf5","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Kata Silvairre, kalian berhadapan dengan Pawah Mujuuk."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_91","src":"c26b7da0edf3fbc8","status":"draft","text":"Tak ada warga Gridania yang tidak mengenal nama itu, saking sering dan getirnya diucapkan orang."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_92","src":"9b0feb7ef2fb7438","status":"draft","text":"Kurasa kita tak cukup kuat untuk menghadapinya sendiri. Ini urusan Gods' Quiver dan Wood Wailers."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_93","src":"5a7fc149213fa55f","status":"draft","text":"Kau berhadapan dengannya dan selamat, itu bukti makin matangnya penguasaanmu atas seni kita. Ah, dan aku terkejut melihat Leih dan Silvairre tidak bertengkar sekembalinya kemari. Kuduga keadaan yang ganjil ini berkat pengaruhmu yang menyejukkan?"}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_94","src":"fb805f44ed3f4d07","status":"draft","text":"...Bukan? Rendah hati sampai akhir. Sungguh, setiap tindakanmu mencerminkan kejernihan pandangan yang jauh melampaui usiamu."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_95","src":"3bce40b54370ef13","status":"draft","text":"Kumohon, bagikan sudut pandang itu kepada rekan-rekanmu, dan bantulah mereka tumbuh menjadi archer yang lebih baik dan lebih bijak."}
+{"key":"TEXT_CLSARC004_00070_LUCIANE_000_96","src":"cf8ad51e5ba08355","status":"draft","text":"Selagi kau pergi menempa diri di medan tempur, ingatlah bahwa kami selalu menantikan kepulanganmu."}
+{"key":"TEXT_CLSARC004_00070_POP_MESSAGE","src":"a1d5bdce906d9b51","status":"draft","text":"Kamu merasakan kehadiran musuh!"}
+{"key":"TEXT_CLSARC004_00070_QIB_TODO_001","src":"458927ad7b1a53eb","status":"draft","text":"Kalahkan para pemburu liar!"}
+{"key":"TEXT_CLSARC004_00070_INSTANCE_BATTLE_YESNO_TITLE","src":"0d324f1a1bffe916","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Menjerat Pemburu Liar”?"}
+{"key":"TEXT_CLSARC004_00070_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSARC004_00070_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSARC004_00070_UNNOWN_BATTLETALK_01","src":"a9abf01a13222d54","status":"draft","text":"Demi Pawah! Habisi para keparat itu!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_BATTLETALK_01","src":"6e3663996e94f16c","status":"draft","text":"Incar sasaranku, <split(<string(gstr1)>, ,1)>! Mereka lebih cepat tumbang kalau kita bekerja sama!"}
+{"key":"TEXT_CLSARC004_00070_UNNOWN_BATTLETALK_02","src":"87b28d344172a001","status":"draft","text":"Jangan sampai mereka lolos!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_BATTLETALK_02","src":"d4cc54d15c93f37c","status":"draft","text":"Jangan biarkan conjurer itu mengulur pertarungan!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_BATTLETALK_03","src":"5a2acdf2cd824ebe","status":"draft","text":"Ingat teknik-teknikmu! Cepat habisi dia selagi lemah!"}
+{"key":"TEXT_CLSARC004_00070_UNNOWN_BATTLETALK_03","src":"6652cf6e0d39b5ae","status":"draft","text":"Neraka sialan! Kenapa kalian berdua nggak mati-mati!?"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_BATTLETALK_04","src":"37c424f20e24b8d9","status":"draft","text":"Tetap waspada, <split(<string(gstr1)>, ,1)>! Yang ini lebih gesit dari yang lain!"}
+{"key":"TEXT_CLSARC004_00070_SILVAIRRE_BATTLETALK_05","src":"d2f92a2f542949fa","status":"draft","text":"Perhatikan gerakan mereka dan hindari serangannya!"}

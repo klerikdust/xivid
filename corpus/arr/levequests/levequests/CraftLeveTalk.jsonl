@@ -1,0 +1,185 @@
+{"key":"1.0","src":"10bd3a8bfa84f659","status":"draft","text":"Sudah kaubawa?"}
+{"key":"1.1","src":"1aa7b1c1d5fb1fd6","status":"draft","text":"Makasih!"}
+{"key":"2.0","src":"772a017e8b58dea6","status":"draft","text":"Pesanannya sudah selesai?"}
+{"key":"2.1","src":"1e5b9c4d7c7853fa","status":"draft","text":"Bagus sekali!"}
+{"key":"2.2","src":"1e2d45f53be229a0","status":"draft","text":"Kalau begitu, kerjakan!"}
+{"key":"2.3","src":"abf7830268ec3385","status":"draft","text":"Mau buat lagi?"}
+{"key":"2.4","src":"8f53db4177c671b6","status":"draft","text":"Kalau berubah pikiran, bilang, ya!"}
+{"key":"2.5","src":"8fb753e424347f9d","status":"draft","text":"Terima kasih untuk semuanya!"}
+{"key":"3.0","src":"2c45e886a668eaa6","status":"draft","text":"Datang soal pekerjaan itu, ya? Kalau begitu, tak perlu basa-basi. Tunjukkan hasil kerjamu."}
+{"key":"3.1","src":"773ce52dd935f159","status":"draft","text":"Coba kulihat...<br>Hm... Kurasa ini cukup. Ini bayaran yang dijanjikan."}
+{"key":"3.2","src":"c7b52ae2a01eff27","status":"draft","text":"Tak ada lagi yang perlu kukatakan sebelum pesananku selesai."}
+{"key":"4.0","src":"0064a08593092b92","status":"draft","text":"Ah, Anda pasti petualang yang kata guild akan mereka kirim. Sudah lama sekali saya menanti kedatangan Anda. Barangkali pesanannya Anda bawa?"}
+{"key":"4.1","src":"86547d5fdd57221d","status":"draft","text":"Bagus sekali. Anda patut dipuji, <if(gnum4,Nona,Tuan)> yang baik. Saya rasa ini imbalan yang pantas atas jasa Anda."}
+{"key":"4.2","src":"38626491a79efd3c","status":"draft","text":"Baiklah, kalau begitu. Tak perlu terburu-buru. Saya tidak mau Anda mengorbankan mutu hanya agar saya menghemat beberapa jam. Anda tahu harus mencari saya di mana."}
+{"key":"5.0","src":"fcf6861a4683cc8e","status":"draft","text":"Kedatanganmu <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> ini sudah diramalkan bintang-bintang. Ada sesuatu yang...harus kauserahkan, bukan?"}
+{"key":"5.1","src":"ae49e2f3f50ad2b8","status":"draft","text":"Ah, ya, keberhasilanmu memang tak pernah diragukan. Semesta berkenan dan menganugerahimu imbalan."}
+{"key":"5.2","src":"0b7e805193f75582","status":"draft","text":"Ssst. Tenanglah. Sang Spinner telah menetapkan jalanmu. Berkaryalah, anakku. Berkaryalah."}
+{"key":"5.3","src":"05806023878de8f0","status":"draft","text":"Tapi tunggu... Apa yang kurasakan ini? Hasrat untuk berkarya lagi?"}
+{"key":"5.4","src":"e64ecc8be01055c1","status":"draft","text":"Mungkinkah bintang-bintang keliru? Bah! Firasatku berkata kau akan kembali, anakku, dan aku akan menunggu di sini saat itu tiba."}
+{"key":"5.5","src":"19b75bb40493ac02","status":"draft","text":"Beribu terima kasih, anakku! Sampai jalan kita bersilang lagi!"}
+{"key":"6.0","src":"126823613cab291c","status":"draft","text":"Sudahkah permintaan saya selesai? Saya tahu kalian para petualang orang sibuk, tetapi saya juga punya tenggat."}
+{"key":"6.1","src":"038f077b7b524df8","status":"draft","text":"Hasil synthesis yang indah. Terimalah kekaguman dan rasa terima kasih saya...dalam bentuk imbalan, tentu saja."}
+{"key":"6.2","src":"a339d8d2e904e5a4","status":"draft","text":"Yah, semoga sang Builder menjaga usaha Anda. Tapi ingat, Black Rabbit Traders <italic(1)>juga<italic(0)> menghargai ketepatan waktu."}
+{"key":"6.3","src":"e64433b9ef0d7be6","status":"draft","text":"Nah, kalau Anda mencari pekerjaan lagi, saya bersedia memberi tawaran serupa untuk barang yang sama. Bagaimana?"}
+{"key":"6.4","src":"5b396ff47b761276","status":"draft","text":"Baiklah. Anda tahu harus mencari saya di mana, kalau nanti akal sehat Anda kembali."}
+{"key":"6.5","src":"a990efc1489ab7c7","status":"draft","text":"Terima kasih, petualang. Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>."}
+{"key":"7.0","src":"97e7bcbc5b2dbc22","status":"draft","text":"Jadi, Anda yang menerima permintaan unit saya. Baiklah. Mari kita lihat apa yang Anda bawa."}
+{"key":"7.1","src":"cea38eb0dfdcce7f","status":"draft","text":"Ya, ya... Ini tampaknya memenuhi standar Wood Wailers. Unit saya berterima kasih, <split(<string(gstr1)>, ,1)>. Imbalan Anda segera saya siapkan."}
+{"key":"7.2","src":"a95d4eb69d83e57f","status":"draft","text":"Saya dan anak buah saya membutuhkan perbekalan itu sekarang juga. Setiap saat Anda berlama-lama, kami terancam tidak siap menghadapi serangan."}
+{"key":"8.0","src":"8e1afcab7e001a3c","status":"draft","text":"Dari Adventurers' Guild, ya? Bagus, bagus sekali."}
+{"key":"8.1","src":"eeec99ddc55991d4","status":"draft","text":"Sudah selesai, ya? Coba saya lihat.<br>Ya... Ya... Bagus. Bagus sekali, sungguh. Kerja Anda hari ini hebat, <split(<string(gstr1)>, ,1)>. Atasan saya di Consortium pasti senang bukan kepalang."}
+{"key":"8.2","src":"6d099a80d840d339","status":"draft","text":"Brugaire Consortium terkenal cepat memenuhi pesanan. Kalau Anda menolak menyelesaikan barang yang saya minta, saya tinggal menyewa petualang lain. Para dewa tahu, di kota ini petualang berkeliaran lebih dari cukup untuk dipilih."}
+{"key":"8.3","src":"59be397b11f56a43","status":"draft","text":"Dan saya yakin mereka akan <italic(1)>lebih<italic(0)> senang lagi kalau saya kembali ke gudang dengan banyak kelebihan barang pesanan. Anda tampak cukup cakap di bidang Anda. Maukah Anda mengayunkan palu beberapa kali lagi, ibaratnya, demi Brugaire?"}
+{"key":"8.4","src":"d6f744b211745d6f","status":"draft","text":"Begitu. Kalau begitu, silakan pergi. Saya orang sibuk, dan klien saya menunggu."}
+{"key":"8.5","src":"2db94b2c4e3ce4ed","status":"draft","text":"Anda sudah berjasa bagi Consortium. Sumbangsih Anda akan saya catat dengan semestinya. Kalau begitu, selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>."}
+{"key":"9.0","src":"1c38811a2ec77983","status":"draft","text":"Terima kasih banyak sudah menerima permintaan saya. Saya merasa cukup pandai sebagai perajin, tetapi di beberapa bidang, memakai jasa orang lain ternyata sering menguntungkan kedua belah pihak."}
+{"key":"9.1","src":"e6736d28721202d2","status":"draft","text":"Luar biasa! Mutu kerja Anda memang sudah tersohor. Saya akan mengingat Anda kalau nanti butuh bantuan lagi."}
+{"key":"9.2","src":"126823613cab291c","status":"draft","text":"Sudahkah permintaan saya selesai? Saya tahu kalian para petualang orang sibuk, tetapi saya juga punya tenggat."}
+{"key":"10.0","src":"05414ae211be6222","status":"draft","text":"Hmph. Tampang Anda tidak seperti perajin. Tapi saya memang tidak membayar tampang. Buatkan apa yang saya minta, dan semua pihak akan puas."}
+{"key":"10.1","src":"52227adbe8d395ee","status":"draft","text":"Hasil kerja Anda lebih dari memuaskan. Terimalah terima kasih saya. Semoga kita bertemu lagi."}
+{"key":"10.2","src":"e29dd34886854ea8","status":"draft","text":"Saya menunggu Anda menyelesaikan tugas yang saya minta."}
+{"key":"11.0","src":"cfe44f86cb470c21","status":"draft","text":"Kau <if(gnum4,gadis,pemuda)> yang dikirim Adventurers' Guild buat mengerjakan synthesis-ku? Aku H'rhanbolo, kapten <italic(1)>Ice Princess<italic(0)>─kapal dagang tercepat ketiga di seluruh Limsa."}
+{"key":"11.1","src":"9d83543ed4887acf","status":"draft","text":"Semuanya kelihatan beres; kerja bagus, menurutku. Kalau suatu hari kau mau gantung celana petualangmu, kabari aku. Mungkin ada tempat buatmu di <italic(1)>Princess<italic(0)>."}
+{"key":"11.2","src":"4862eef433e26ca8","status":"draft","text":"Sang Navigator menuntunmu dengan baik kemari, tapi jangan harap dia menyelamatkanmu kalau pesananku nggak segera siap."}
+{"key":"11.3","src":"c0637b955ea650f2","status":"draft","text":"Tapi sebelum kau menukar kaki daratmu, boleh perempuan ini minta tolong sekali lagi? Barang yang kuminta tadi...bisa kaubuatkan beberapa lagi? Ada uangnya, jangan khawatir."}
+{"key":"11.4","src":"3b99111efeba772e","status":"draft","text":"Sayang sekali. Aku dan awakku segera berlayar, dan aku bukan orang yang suka menunggu. Lain kali saja, mungkin."}
+{"key":"11.5","src":"3849683e9dd97fb9","status":"draft","text":"Bagus benar hasilnya! Entah kau ahli di bidangmu, atau kau ahli mencari orang yang ahli di bidangnya supaya kau kelihatan ahli di bidangmu. Yang mana pun, Princess dapat perbekalannya, dan kau dapat imbalanmu. Semua menang!"}
+{"key":"12.0","src":"4ab2c80db1df9456","status":"draft","text":"Dari lubang pantat Thal sebelah mana kau baru muncul? Ada kerjaan menunggu. Ayo, ayo, kerjakan! Perniagaan dan industri nggak menunggu Lalafell mana pun! Apalagi kalau Lalafell itu Master Gegeruju."}
+{"key":"12.1","src":"8c3245c2076ac19d","status":"draft","text":"Akhirnya selesai juga, ya? Lupa tadi lagi menyepuh atau menyulam, begitu? Sini, serahkan! Senang berbisnis denganmu dan sebagainya!"}
+{"key":"12.2","src":"a53ca4741cd22bf1","status":"draft","text":"Kau mau mulai mengerjakannya, atau aku yang harus mulai mengerjaimu!?"}
+{"key":"12.3","src":"a4efc464ad255553","status":"draft","text":"Eh, tunggu. Mau ke mana? Aku belum selesai. Orang secakap kau berminat membuat beberapa lagi barang bagus itu? Tuanku suka kalau semuanya selalu tersedia."}
+{"key":"12.4","src":"ac5420f8ce41c634","status":"draft","text":"Nggak ada semangat dalam darahmu? Sayang... Yah, tuanku punya cara <italic(1)>lain<italic(0)> untuk mendapat yang dia butuhkan."}
+{"key":"12.5","src":"0adfc447cc7dd9f9","status":"draft","text":"Bagus sekali. Kata Master Gegeruju, “Kenapa punya satu kalau bisa punya selusin?”"}
+{"key":"13.0","src":"e30c3a7fd2861e70","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, petualang. Menyerahkan atau mengambil? Mohon tunggu sebentar."}
+{"key":"13.1","src":"8dbbe4b24b86d526","status":"draft","text":"Menyerahkan? Tanda tangan di sini. Terima kasih, semoga hari Anda menyenangkan. Berikutnya!"}
+{"key":"13.2","src":"1914feb2d2cc4b1d","status":"draft","text":"Kontrak Anda tidak bisa saya sahkan sebelum pesanannya selesai. Berikutnya!"}
+{"key":"13.3","src":"b507a9219c44f257","status":"draft","text":"Kalau tidak ada urusan mendesak, bolehkah Ashgana Exports membujuk Anda memperpanjang kontrak? Anda akan dibayar sepantasnya."}
+{"key":"13.4","src":"997fb180ab51e6b9","status":"draft","text":"Tidak bersedia? Baiklah. Tanda tangan di sini. Berikutnya!"}
+{"key":"13.5","src":"316fd09abc350e89","status":"draft","text":"Menyerahkan kelebihan barang? Tanda tangan di sini. Terima kasih, semoga hari Anda luar biasa. Berikutnya!"}
+{"key":"14.0","src":"6c4fc67bfdc45395","status":"draft","text":"<italic(1)>Bocah<italic(0)> ini yang mereka kirim untuk menjawab panggilanku? Kuharap kau paham betapa <italic(1)>pentingnya<italic(0)> pekerjaan ini?"}
+{"key":"14.1","src":"077ed02d56b9a787","status":"draft","text":"Yah, kurasa ini <italic(1)>memadai<italic(0)>. Kau boleh kembali ke <italic(1)>petualangan<italic(0)> yang kaugembar<-->gemborkan itu."}
+{"key":"14.2","src":"4dcf368474d630fd","status":"draft","text":"Tak perlu kita <italic(1)>berbelit-belit<italic(0)>. Seventy-Seven Caravans menuntut <italic(1)>kesempurnaan<italic(0)>. Titik. Yang dipertaruhkan <italic(1)>nama baikmu<italic(0)>, dan juga <italic(1)>nama baikku<italic(0)>. Mulailah <italic(1)>sekarang juga<italic(0)>."}
+{"key":"15.0","src":"a37b327e2626aef2","status":"draft","text":"Hah? Mau kauserahkan, atau cuma berdiri di situ sambil melongo?"}
+{"key":"15.1","src":"4f8041df9ead84d3","status":"draft","text":"Hmph. Ya sudah, begini pun jadilah. Urusanmu sudah selesai. Sana, enyah."}
+{"key":"15.2","src":"6b1fb5402637b79f","status":"draft","text":"Kau melenggang ke sini dengan tangan kosong? Mestinya kujewer kupingmu, bocah kurang ajar. Sekarang mulai kerja atau mulai berdarah. Pilih sendiri."}
+{"key":"16.0","src":"b457e91892a9eb14","status":"draft","text":"Ya, ada yang bisa kubantu? ...Oh! Oh, petualang! Dari guild itu! Guild yang mana, ya? Ah, ya! Adventurers' Guild! Lalu kamu ke sini untuk apa, ya? Ah, pesanannya!"}
+{"key":"16.1","src":"14fbbed128eb2e8d","status":"draft","text":"Eh... Kamu yakin ini yang kuminta? Apa, sih, yang waktu itu kupiki─ Ah? Oh, sudahlah, nanti juga aku ingat! Terima kasih!"}
+{"key":"16.2","src":"dbf7786ee33c41fb","status":"draft","text":"Jangan bilang kamu lupa membawa pesanannya! Ingatanku ini setajam perangkap baja, lho. Aku tak tahan dengan orang pelupa. Hm? Oh ya, pesanannya! Kamu bawa? Belum? Kalau begitu, ayo kerjakan!"}
+{"key":"16.3","src":"e6a358e04ceb4d01","status":"draft","text":"Oh, tapi sebelum kamu pergi ke mana pun petualang biasanya pergi, boleh kuminta kamu buatkan beberapa lagi? Firasatku tak enak, jangan-jangan yang sudah kamu serahkan ini nanti...eh, terselip entah di mana."}
+{"key":"16.4","src":"35b0c5b2663af43a","status":"draft","text":"Tidak? Oh... Yah, pasti kamu punya alasan... Apa pun itu."}
+{"key":"16.5","src":"604a274f2e465998","status":"draft","text":"Bagus sekali... Kayaknya. Ini <italic(1)>memang<italic(0)> yang kupesan, kan?"}
+{"key":"18.0","src":"f6b5b8ad4221929a","status":"draft","text":"Dari guild, ya? Kata mereka akan ada yang mengantar pesanan saya...tapi dari gambarannya, saya kira Anda lebih <italic(1)>tinggi<italic(0)>."}
+{"key":"18.1","src":"359f514c3e8ba657","status":"draft","text":"Bagus sekali! Menjadi pedagang perbekalan bagi orang Ishgard itu berkah sekaligus kutukan. Perang tanpa akhir melawan naga memang bagus untuk bisnis, tapi letaknya yang terpencil membuat stok saya sulit dijaga. Kalian para petualang sungguh kiriman the Twelve!"}
+{"key":"18.2","src":"5c355475695bbe2c","status":"draft","text":"Katanya, orang sabar disayang dewa. Jelas yang bilang begitu tak punya pesanan yang harus dipenuhi."}
+{"key":"18.3","src":"c13c581065d506c3","status":"draft","text":"Kalian para petualang sungguh kiriman the Twelve! Tapi tahukah Anda apa yang paling saya sukai dari kalian? Kalian selalu mau kerja lebih asalkan ada uang tambahannya. Oh, lihat ini. Saya punya uang tambahan! Bersediakah Anda mengadakan beberapa barang lagi?"}
+{"key":"18.4","src":"6ad3358ee1db31a3","status":"draft","text":"Sudah saya bilang ada uangnya, kan? Yah, tak apa. Untuk sementara kebutuhan saya sudah cukup. Kalau perlu lagi, saya tinggal mencari petualang lain."}
+{"key":"18.5","src":"f7dcddb3f6eadbe5","status":"draft","text":"Ya, ya. Persis inilah yang saya butuhkan. Mungkin dengan laba dari kelebihan barang ini, akhirnya saya bisa membeli jaket bulu snow wolf yang sudah lama saya incar. Di hawa sedingin ini, setiap lapis tambahan sangat berarti."}
+{"key":"19.0","src":"bf50018b68d7747a","status":"draft","text":"Membawa kiriman? Bagus, mari kita selesaikan dengan cepat. Tak ada yang tahu kapan gerombolan naga akan menyerang lagi, dan saya ingin stok saya aman saat itu terjadi."}
+{"key":"19.1","src":"5f7d84db132263ce","status":"draft","text":"Buatannya bagus sekali. Para kesatria yang saya layani akan sangat senang... Soal apakah mereka hidup cukup lama untuk menikmatinya, itu urusan lain. Tapi begitulah perang."}
+{"key":"19.2","src":"e381776aebc077e0","status":"draft","text":"Nyawa orang-orang di tempat ini bergantung pada bisa tidaknya saya menyediakan perlengkapan bermutu tepat waktu. Kalau Anda tak sanggup memenuhi permintaan saya, bagaimana kalau Anda carikan orang yang sanggup?"}
+{"key":"19.3","src":"7294e99dfedc1b56","status":"draft","text":"Kesatria yang nasibnya paling malang mungkin tak sempat menemui saya sebelum stok saya habis lagi. Sebanyak apa pun saya sediakan, permintaan selalu lebih besar. Nah, andai saja ada cara menambah stok saya..."}
+{"key":"19.4","src":"1fdc1597ba6470ea","status":"draft","text":"Oh, saya mengerti. Hidup petualang bukan cuma memastikan para kesatria berperlengkapan layak agar pulang ke keluarganya dalam keadaan hidup, bukan dalam beberapa potong."}
+{"key":"19.5","src":"40c044f084da4687","status":"draft","text":"Terima kasih atas kerja kerasnya, <if(gnum4,Nona,Tuan)> yang baik. Mengetahui pekerjaan kita mungkin menyelamatkan satu nyawa saja... Semua ini jadi terasa berarti."}
+{"key":"20.0","src":"675ef915feccc98e","status":"draft","text":"Kamu pasti petualang dari guild itu...apa ya namanya? Oh ya, Adventurers' Guild! Harus kucatat di suatu tempat. Ah, tapi ke urusan kita. Susah tidak mencari kami di sini? Barang yang kuminta ada di dalam tasmu yang misterius itu? Kamu akan menghentikanku? Sebab kalau tidak, mungkin aku terus bicara sampai salah satu dari kita ambruk."}
+{"key":"20.1","src":"b4a475590d816f07","status":"draft","text":"Sepertinya itu semua barang di daftar yang kutitipkan di guild. Sons of Saint Coinach berterima kasih kepadamu, petualang!"}
+{"key":"20.2","src":"89129bdd97e5af5f","status":"draft","text":"Kamu <italic(1)>masih<italic(0)> ingat apa yang harus kamu buat, kan? Sebab aku, eh, tidak. Aku yakin daftarnya ada di sekitar sini, tapi kalau aku punya waktu mencarinya, aku takkan berdiri di sini mengobrol denganmu, kan? Bagaimana logikaku, eh?"}
+{"key":"20.3","src":"9376dd1c23462b88","status":"draft","text":"Sepertinya itu semua barang di daftar yang kutitipkan di guild. Nah, ada juga urusan daftar yang <italic(1)>lain<italic(0)>─mirip dengan yang kuberikan kepada Adventurers' Guild, tapi dengan beberapa barang tambahan. Bukan yang aneh-aneh, kok, cuma barang yang sama. Andai saja di hadapanku ada orang yang cukup terampil untuk memenuhi pesanan baru ini. Oh, ternyata ada!"}
+{"key":"20.4","src":"309cf4a30c515d4c","status":"draft","text":"Yah... Kurasa salahku sendiri tidak memasukkan barang tambahan itu ke daftar yang asli. Akan kucatat supaya lain kali tidak lupa."}
+{"key":"20.5","src":"1728dbd7cedc0aff","status":"draft","text":"Biar kuambilkan lap untuk menyeka keringat dari jerih payahmu! Sons of Saint Coinach berterima kasih kepadamu, petualang!"}
+{"key":"21.0","src":"36ac3a1824e61779","status":"draft","text":"Nggak usah basa-basi, ya? Kau serahkan ikannya, kuselipkan sekantong uang. Semua senang."}
+{"key":"21.1","src":"bc28ff7b278bf135","status":"draft","text":"Nah! Ini akan memberi rasa yang kurang pada mahakaryaku berikutnya! Lidahku berterima kasih kepadamu, petualang!"}
+{"key":"21.2","src":"bcf6e2f9cffff5cc","status":"draft","text":"Aku sudah biasa dibuat menunggu oleh si licik Wawalago, tapi nggak kusangka petualang juga begitu. Kau yakin umpanmu benar?"}
+{"key":"21.3","src":"a226cb8982e478f0","status":"draft","text":"...Tapi apa ini <italic(1)>cukup<italic(0)>? Kurasa nggak ada ruginya kalau barang bagus <italic(1)>kelebihan<italic(0)> sedikit. Jadi bagaimana, petualang? Mau melempar kail sekali lagi buat si tua Unsynwilf?"}
+{"key":"21.4","src":"5d23c8e6cace493d","status":"draft","text":"Ya sudah, nggak kupaksa. Lain kali, mungkin, ya?"}
+{"key":"21.5","src":"62b7f9d36e95fcb2","status":"draft","text":"Hah hah! Semur malam ini akan jadi mahakarya kuliner terhebat dalam sejarah Limsa Lominsa─bukan, dalam sejarah umat manusia! Dan semua ini berkat kau, petualang!"}
+{"key":"22.0","src":"8249a3f60d8c9f98","status":"draft","text":"Berhenti di situ. Katamu kau yang dikirim untuk mengantar barang pesananku? Hmmm."}
+{"key":"22.1","src":"dd5c458f4f540516","status":"draft","text":"Takkan ada kejutan menjijikkan yang berenang di antara ikan-ikan ini, kan? Kita harus selalu waspada, kau tahu."}
+{"key":"22.2","src":"4d54c93324176e7d","status":"draft","text":"Kau di sini, tapi tak membawa apa-apa. Baiklah, silakan nikmati kemurahan hatiku dan habiskan sedikit waktu lagi di tepi air, tapi ingat: aku mengawasimu."}
+{"key":"22.3","src":"9232ebd570d010ce","status":"draft","text":"Pesanannya tampaknya sudah terpenuhi, tapi sama saja aku menampik rezeki kalau tak menarik benang takdir yang begitu murah hati direntangkan sang Spinner di antara kita. Tertarik memperpanjang kontrak kecil kita?"}
+{"key":"22.4","src":"e4bc87ea68857e03","status":"draft","text":"Aku mengerti. Takkan kutahan lebih lama lagi."}
+{"key":"22.5","src":"ee2347c95e703552","status":"draft","text":"Rupanya kecurigaanku tak beralasan. Senang sekali bekerja sama denganmu...kali ini. Untuk berikutnya, aku tak janji."}
+{"key":"23.0","src":"fd97537d148dca42","status":"draft","text":"Kau ke sini mengantar ikanku, <if(gnum4,Nona,Bung)>?"}
+{"key":"23.1","src":"51b11241e569e428","status":"draft","text":"Coba kulihat... Yak, semua yang ada di daftar sudah kaubawa. Makasih banyak."}
+{"key":"23.2","src":"1113e555d894b208","status":"draft","text":"Nggak bisa kaubawa ikannya sedikit-sedikit begini, <if(gnum4,Nona,Nak)>. Pastikan cocok dengan pesanan sebelum bicara lagi denganku. Kiriman setengah-setengah nggak lebih berharga dari kerang pecah."}
+{"key":"23.3","src":"bb9df4a5a92bf412","status":"draft","text":"Coba kulihat... Yak, semua yang ada di daftar sudah kaubawa. Makasih banyak. Tapi aku berani bertaruh kerang seberat badanku, kau pasti mau mempertebal kantongmu selapis lagi. Coba bilang aku salah."}
+{"key":"23.4","src":"fe73e3157903b2fd","status":"draft","text":"Ah, soal taruhan itu... Orang terpelajar macam kau nggak perlu kuberi tahu kalau itu cuma kiasan, 'kan?"}
+{"key":"23.5","src":"738738173a7a02ec","status":"draft","text":"Kau berhasil! Aku nggak pernah ragu, lho."}
+{"key":"24.0","src":"6007026a6e2a0837","status":"draft","text":"Mengantarkan hasil tangkapan? Baik sekali Anda! Meski firasat saya bilang Anda tidak melakukannya karena kebaikan hati semata. Ah hah hah hah. Jangan khawatir. Uangnya sudah siap di sini."}
+{"key":"24.1","src":"fabd448485d8bbcb","status":"draft","text":"Bagus. Bagus sekali. Sangat, sangat bagus. Semuanya tampak beres. Jasa Anda besar sekali bagi saya dan para pelanggan saya, petualang."}
+{"key":"24.2","src":"f6409efccc67cbaa","status":"draft","text":"Ah, tetapi tampaknya <italic(1)>Anda<italic(0)> belum memenuhi bagian kesepakatan <italic(1)>Anda<italic(0)>. <italic(1)>Anda<italic(0)> boleh berlama-lama sesuka <italic(1)>Anda<italic(0)>, tetapi sementara itu, <italic(1)>saya<italic(0)> akan memegang imbalan ini."}
+{"key":"24.3","src":"5575291ba19b7b67","status":"draft","text":"Sebelum saya berterima kasih atas tangkapan hari ini, bagaimana kalau kita bicarakan perpanjangan kesepakatan kita? Kios saya selalu lebih laris kalau penuh, sebagaimana <italic(1)>Anda<italic(0)> pasti lebih senang kalau <italic(1)>kantong<italic(0)> Anda penuh."}
+{"key":"24.4","src":"87281884789fa90f","status":"draft","text":"Menarik. Jarang ada petualang yang tidak mau melakukan...apa saja asalkan ada uangnya. Maaf, saya telah salah menilai Anda."}
+{"key":"24.5","src":"5f5f0eba7d6cff8b","status":"draft","text":"Bagus. Bagus sekali. Sangat, sangat bagus. Pesanannya, bagaimana kata orang, “beres”. Sekali lagi terima kasih atas waktu tambahan Anda, petualang."}
+{"key":"25.0","src":"30fe71c44e113a9c","status":"draft","text":"<italic(1)>Ke mana<italic(0)> saja Anda, <if(gnum4,Nona,Tuan)> yang baik? Tolong katakan barang pesanan saya sudah ada."}
+{"key":"25.1","src":"d12fd31d884bb3b7","status":"draft","text":"Syukurlah, demi the Twelve. Dunia terus berputar, dan jasa Anda kepada Master Gegeruju akan dikenang."}
+{"key":"25.2","src":"6541b46813955625","status":"draft","text":"Oh, demi para dewa, tidak! Apa Anda tidak diberi tahu ini mendesak!? Terjun ke air dan pakai tangan kalau perlu, tapi cepat! Cepat, kata saya! Ada tiga hal di dunia ini yang tak bisa ditoleransi Master Gegeruju: dibuat menunggu, dibuat menunggu, dan dibuat menunggu!"}
+{"key":"25.3","src":"52376384e867e64f","status":"draft","text":"Ada kabar baik dan kabar buruk. Kabar buruknya, saking tergesanya mencari petualang yang bisa mendapatkan pesanan Master Gegeruju, saya lupa salah satu dari sekian banyak semboyannya─kenapa punya satu kalau bisa punya selusin? Kabar baiknya, masih ada uang yang bisa Anda dapatkan kalau berminat. Bilang Anda berminat!"}
+{"key":"25.4","src":"bdc1bfa9aff2d974","status":"draft","text":"Kalau begitu, saya cuma bisa berdoa semoga Master terlalu sibuk bermesraan dengan wanita penghibur terbarunya sampai tak sadar hidangannya kurang."}
+{"key":"25.5","src":"04e7bc1e25a66bb8","status":"draft","text":"Oh, lega sekali! Terakhir kali saya lupa menggandakan pesanan ikan untuk Master, saya disuruh berdiri di pojok dengan seember jeroan sepuluh ponze di kepala selama lima jam penuh. Itu pun karena beliau sedang berbelas kasihan."}
+{"key":"26.0","src":"5c75e214f36411e3","status":"draft","text":"Pertama-tama, terima kasih sudah menyetujui kontrak ini. Warga Coerthas tak bisa lagi menolak bantuan orang luar kalau ingin bertahan dalam musim dingin abadi yang dibawa Calamity."}
+{"key":"26.1","src":"51ffaa1447ddb82f","status":"draft","text":"Ketekunanmu telah menyelamatkan nyawa beberapa keluarga, sebab dengan ikan ini mereka takkan kelaparan."}
+{"key":"26.2","src":"2bedbac1692f97cf","status":"draft","text":"Aku hanya pemancing langit seorang diri, dan Sea of Clouds sering kali kejam. Karena itulah aku meminta bantuan Adventurers' Guild, agar kontrakku dengan keluarga-keluarga lembah terpenuhi dan mereka tak kelaparan. Kalau petualang kiriman guild tak bisa memenuhi bagiannya, mungkin aku terpaksa mencari yang lain."}
+{"key":"26.3","src":"ddc3c3708be37035","status":"draft","text":"Ketekunanmu telah menyelamatkan nyawa beberapa keluarga, sebab malam ini mereka takkan kelaparan. Tapi besok hari yang lain lagi... Kecuali kalau aku bisa mendapat lebih banyak ikan langit."}
+{"key":"26.4","src":"df14548e64dd8574","status":"draft","text":"Tak apa-apa. Dengan serangan naga yang makin banyak setiap hari, belum tentu juga keluarga-keluarga ini masih hidup besok."}
+{"key":"26.5","src":"a8b874cb328c179a","status":"draft","text":"Aku berterima kasih kepadamu, begitu pula Coerthas...meski mungkin tak langsung kelihatan."}
+{"key":"27.0","src":"a93c924773ebc582","status":"draft","text":"Dinginnya tempat terkutuk ini tak membuatmu menyerah memenuhi pesananku, kan?"}
+{"key":"27.1","src":"3b5c5839c739cd57","status":"draft","text":"Cuacanya boleh kaucela sesukamu, tapi udara beku di sini ampuh sekali menjaga kesegaran daging mati. Pesananmu ini bisa kutinggal dalam tong di luar, dan rasanya masih akan seperti ditangkap kemarin."}
+{"key":"27.2","src":"7ba617770188436a","status":"draft","text":"Aku tak peduli berapa lama kau memenuhi pesananku. Tapi ketahuilah, banyak orang lain yang bekerja untukku, dan setiap kiriman <italic(1)>mereka<italic(0)> berarti sekantong uang lagi di tangan <italic(1)>mereka<italic(0)>, padahal bisa jadi milikmu."}
+{"key":"27.3","src":"aeb7a724e19f5c64","status":"draft","text":"Setelah terbukti kau orang yang memegang janji, bagaimana kalau kontraknya kita tambah? Guild tak perlu tahu. Aku tak usah repot, dan kau boleh mengantongi komisi mereka yang mencekik itu."}
+{"key":"27.4","src":"346bd8f20903d34f","status":"draft","text":"Aku tak heran. Kalau aku jadi kau, aku pun tak mau punya alasan untuk berlama-lama di dingin jahanam ini."}
+{"key":"27.5","src":"9d3f4b01d2ccfa4e","status":"draft","text":"Nah, ini dia, sudah termasuk komisinya, persis seperti janjiku."}
+{"key":"28.0","src":"4db9d8749e0a14be","status":"draft","text":"Orang berilmu pun harus makan, tapi haruskah kami mencari makanan sendiri? Kurasa tidak. Untuk itulah <italic(1)>kau<italic(0)> ada. Oh, eh... Bukan berarti tugas-tugasmu itu...eh, dengan cara apa pun...anu, rendahan... Anu...jadi...eh, apa yang kaubawa untuk kami hari ini?"}
+{"key":"28.1","src":"1f822e2819231488","status":"draft","text":"Ah, ya. Ikan. Selalu ikan, ya. Kurasa itu salahku sendiri, karena akulah yang menulis pesanannya."}
+{"key":"28.2","src":"8048d1e46d3a9502","status":"draft","text":"Rekan-rekanku tak bisa diharapkan membuat penemuan terbesar dalam hidupnya kalau terus-menerus berperang melawan lapar. Carikan ikan itu, kawan, agar perut kami kenyang dan otak kami jalan."}
+{"key":"28.3","src":"4208db0b90b6eefa","status":"draft","text":"Daya deduksiku berkata kau cukup mahir memainkan jorammu itu. Bisakah kubujuk kau mengeluarkannya dan menggenggamnya sekali lagi demi melayani Sons of Saint Coinach?"}
+{"key":"28.4","src":"42def4783cd63cbf","status":"draft","text":"Apa mungkin karena caraku mengatakannya?"}
+{"key":"28.5","src":"ca2c522ee6c660da","status":"draft","text":"Aku jarang salah, tapi tetap saja rasanya senang kalau benar, dan oh, betapa benarnya aku memintamu menambah pesanan. Kerja bagus, petualang. Imbalanmu sudah ada di sini."}
+{"key":"29.0","src":"fcead27c6e84f069","status":"draft","text":"Banyak yang enggan mencari pasokan dari orang luar dan kaum kafir, tetapi lord commander bersikeras bahwa keahlian para perajin Eorzea bagian bawah tiada tandingannya. Saya percaya Anda takkan mengecewakan?"}
+{"key":"29.1","src":"a9edb59db1b1c17f","status":"draft","text":"Mengesankan. Anda terbukti sangat berharga bagi Holy See. Imbalan Anda segera saya siapkan."}
+{"key":"29.2","src":"580a4f7129ad8ade","status":"draft","text":"Lord commander memang juga bilang bahwa kaum Anda bekerja menurut iramanya sendiri. \\<menghela napas>"}
+{"key":"29.3","src":"359f37ea62b13cb9","status":"draft","text":"Kalian kaum kafir tak henti-hentinya membuat saya takjub. Bagaimana orang yang begitu jauh dari sabda sang Fury bisa menciptakan sesuatu yang hanya bisa disebut ilahi...takkan pernah saya pahami. Namun, bodoh sekali kalau saya tidak meminta lebih banyak karya Anda yang luar biasa ini."}
+{"key":"29.4","src":"efd6e1fc1f3dba56","status":"draft","text":"Hm... Rupanya saya terlalu cepat memuji."}
+{"key":"29.5","src":"dfe0275e4a8e6752","status":"draft","text":"Wah, ini bahkan lebih bagus daripada bayangan saya. Lord commander akan segera saya kabari...ah, setelah bayaran Anda saya hitung, tentu saja!"}
+{"key":"30.0","src":"fb9b8073e70208a0","status":"draft","text":"Belum pernah saya bertemu ikan yang tidak saya sukai...cuma banyak sekali yang tak bisa saya tangkap...karena itulah saya menyewa Anda! Sudah Anda bawakan permintaan saya?"}
+{"key":"30.1","src":"e07e00cdf7f0ae52","status":"draft","text":"Ini akan jadi santapan istimewa! Sayang bukan saya yang akan menyantapnya. Biar saya siapkan imbalan Anda."}
+{"key":"30.2","src":"b9fdaf4a296b2be2","status":"draft","text":"Lho, kenapa Anda tidak pergi memancing? Banyak mulut lapar yang rindu diberi makan!"}
+{"key":"30.3","src":"1e2591b1607ed4a5","status":"draft","text":"Indah sekali! Ini akan jadi santapan luar biasa! Sayang bukan saya yang akan menyantapnya. Kecuali...kalau Anda membawakan lebih banyak. Tampaknya ada sisa uang dari pesanan pertama, yang saya yakin takkan dicari-cari Suster Amianne. Bagaimana? Mau melempar kail lagi?"}
+{"key":"30.4","src":"164551c10d74271f","status":"draft","text":"Ah, yah... Untunglah nasib buruk saya diimbangi banyaknya pemancing andal di negara<-->kota ini."}
+{"key":"30.5","src":"9655152c7f70d3c1","status":"draft","text":"Oh, betapa saya merindukan sesuatu selain sup bit, dan kini, berkat kebaikan Anda dan kelalaian Menteri Keuangan, saya mendapatkannya─sup bit dengan ikan!"}
+{"key":"31.0","src":"d4e6f35fc27225e7","status":"draft","text":"Semua yang perlu Anda ketahui tentang permintaan ini tertulis di secarik perkamen yang menyertai pelat leve, termasuk jumlah dan mutunya. Kalau sudah selesai, serahkan kepada saya, dan akan saya pastikan barangnya sampai ke tangan klien."}
+{"key":"31.1","src":"0a23e0e9725b6f55","status":"draft","text":"Anda melampaui diri sendiri, <split(<string(gstr1)>, ,1)>. Klien pasti sangat senang."}
+{"key":"31.2","src":"750835641ac19ec7","status":"draft","text":"Saya paham, segudang petualangan di segala penjuru negeri bisa menjauhkan orang dari tugas yang <italic(1)>lebih kecil<italic(0)> seperti ini. Tapi saya minta Anda ingat, nafkah banyak klien Anda bergantung pada selesainya permintaan mereka tepat waktu."}
+{"key":"31.3","src":"b962b23233143b14","status":"draft","text":"Anda melampaui diri sendiri, <split(<string(gstr1)>, ,1)>! Bahkan, saya berani bilang kiriman ini akan sangat menyenangkan klien─dan itu membawa saya ke tawaran berikutnya. Dalam hal seperti ini, saya diminta menawarkan kesempatan membuat lebih banyak...dengan bayaran tambahan, tentu saja. Apakah tugas seperti itu menarik bagi Anda?"}
+{"key":"31.4","src":"95961ecc47b25f8b","status":"draft","text":"Tentu saja. Ada orang lain yang akan senang menerima permintaan ini."}
+{"key":"31.5","src":"408f0a545a900d73","status":"draft","text":"Atas nama klien, saya berterima kasih. Bayaran untuk pekerjaan tambahannya sudah dimasukkan ke bayaran Anda."}
+{"key":"32.0","src":"4562e6ba262555cc","status":"draft","text":"Kau pasti pemancing yang mau bantu soal levequest itu! Orang baik hati macam kau inilah yang bikin negeri ini nggak jatuh ke dalam kekacauan. Kalau ikannya sudah dapat, bawa ke aku, nanti kuantar ke tujuannya."}
+{"key":"32.1","src":"08d724a1f4fdd24a","status":"draft","text":"Yak, kelihatannya beres semua. Kau pasti mau imbalan yang dijanjikan. Jangan takut, sudah ada di sini."}
+{"key":"32.2","src":"b163c878c3da1895","status":"draft","text":"Udara asin mungkin sudah mengasinkan otakku sedikit, tapi mataku belum pernah menipuku. Balik lagi kalau yang diminta sudah ada."}
+{"key":"32.3","src":"b0f280778795b453","status":"draft","text":"Yak, rupanya sang Navigator dan sang Matron sama-sama tersenyum padamu di hari cerah ini. Di sini sudah lebih dari cukup buat kami, tapi kalau kau mau tambah uang sedikit, mungkin aku mau tambah ikan sedikit..."}
+{"key":"32.4","src":"14d83acb0c2405ea","status":"draft","text":"Ya sudah, nggak apa-apa. Nanti juga ada yang lain menyambar umpan. Heh heh."}
+{"key":"32.5","src":"aa542464268ee2e9","status":"draft","text":"Belum pernah kulihat pemancing sehebat kau, kawan. Kurasa ikan-ikan ini sudah masuk jaringmu lebih cepat dari orang memfilet flounder. Dan bukan, aku nggak bilang begitu ke semua klien. Sumpah, demi biji kiri Thal!"}
+{"key":"33.0","src":"0d6eabea04d5d36d","status":"draft","text":"Sudahkah pesanannya selesai? Saya akan siap menunggu di sini sampai Anda selesai."}
+{"key":"33.1","src":"1680ea71a164bd0e","status":"draft","text":"Ya, ini tampaknya sesuai. Sejauh yang saya lihat, tak ada masalah."}
+{"key":"33.2","src":"c7ddb26d67a8fc43","status":"draft","text":"Ah, bukankah Anda seharusnya membawakan sesuatu? Jangan bilang Anda lupa...?"}
+{"key":"33.3","src":"f583b3e59dfd6771","status":"draft","text":"Bagus, bagus sekali. Tapi...kalau tidak merepotkan, bisakah Anda membawakan lebih banyak? Anda akan dibayar sepantasnya, tentu saja."}
+{"key":"33.4","src":"c737f24a8be386ab","status":"draft","text":"Saya mengerti. Kami dengan senang hati berpegang pada kesepakatan semula."}
+{"key":"33.5","src":"991a843d7f201b4a","status":"draft","text":"Terima kasih banyak! Terimalah bayaran tambahan ini disertai salam hormat saya."}
+{"key":"34.0","src":"091b779b4d902eb5","status":"draft","text":"Kau pemancing yang katanya bakal datang? Baiklah. Kalau barangnya ada, sini kulihat."}
+{"key":"34.1","src":"ed6324037225d65f","status":"draft","text":"Semuanya kelihatan beres. Biar kusiapkan bayaranmu..."}
+{"key":"34.2","src":"cbcd0a5bac8eedbe","status":"draft","text":"Hah, ini kayaknya nggak pas. Yakin nggak ada yang ketinggalan? Nggak?"}
+{"key":"34.3","src":"fcd1b9f74bd966e4","status":"draft","text":"Terima kasih banyak. Tapi sebelum pergi─bisa tambah sedikit lagi? Nanti kau dibayar lebih juga atas repotnya."}
+{"key":"34.4","src":"79a1ea200c7b3d26","status":"draft","text":"Terlalu sibuk, ya? Wajar, kok. Aku nggak bermaksud memaksa."}
+{"key":"34.5","src":"9f2519b99059ddac","status":"draft","text":"Semua yang kami minta, bahkan lebih. Baik sekali kau ini. Sesuai janji, ini bonusmu."}
+{"key":"35.0","src":"93cdfb9d24ee141a","status":"draft","text":"Ada kiriman untukku, ya? Baiklah, mana sini."}
+{"key":"35.1","src":"40ce4c706eb3c460","status":"draft","text":"Ya, ini bagus. Ini bayaranmu, sesuai kesepakatan."}
+{"key":"35.2","src":"bf5abf3b816e5f3e","status":"draft","text":"Kalau tak ada apa-apa untukku, bagaimana kalau kau kembali bekerja? Klien kita mulai tak sabar."}
+{"key":"36.0","src":"ea990c6477c0e49e","status":"draft","text":"Katanya bakal ada ahli pancing yang mengantar ikan. Kau orangnya, ya?"}
+{"key":"36.1","src":"b614a19feed2cf33","status":"draft","text":"Wah, wah! Rupanya kau memang pemancing sehebat kata orang. Baiklah. Ini imbalanmu."}
+{"key":"36.2","src":"1b4315bd979b76f5","status":"draft","text":"Kalau kau mau bayaran, maaf saja, ikan yang disepakati harus dibawa dulu."}
+{"key":"37.0","src":"677106aed1972d3b","status":"draft","text":"Saya bisa menerima barang pesanan apa pun yang sudah Anda buat."}
+{"key":"37.1","src":"94993ba64176ece9","status":"draft","text":"Hasil yang luar biasa. Klien pasti girang sekali."}
+{"key":"37.2","src":"e1fd43f73a4227c4","status":"draft","text":"Terselip di dalam tas, kata Anda? Jangan khawatir─saya di sini kapan pun Anda siap."}
+{"key":"38.0","src":"8f19e522b9b30a01","status":"draft","text":"Halo, kawan! Ada ikan buatku?"}
+{"key":"38.1","src":"24d0652ad6a8b52e","status":"draft","text":"Sempurna! Persis seperti yang kami harapkan. Ambillah ini, dengan salam dari kami."}
+{"key":"38.2","src":"355b20895e579d74","status":"draft","text":"Ikannya ketinggalan? Wah, malu-maluin, tuh... Semoga lain kali lebih beruntung, ya?"}

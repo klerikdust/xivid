@@ -1,0 +1,64 @@
+{"key":"TITLE","src":"f3d89081f2e657bd","status":"draft","text":"Yang Paling Dicari di Ul'dah"}
+{"key":"TEXT_CLSGLA100_00261_SEQ_00","src":"6b9921f1879fbc40","status":"draft","text":"First Sword Mylla butuh bantuanmu segera dalam urusan berbahaya."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_01","src":"fa0e87da7dc33998","status":"draft","text":"Segerombolan lancer telah membunuhi pria Hyur yang membawa pedang. Mylla menyuruhmu pergi ke Stonesthrow dan menyelidiki laporan tentang orang asing mencurigakan di sana."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_02","src":"11a1939747cd0f05","status":"draft","text":"Setibanya di Stonesthrow, kamu disergap dua lancer bayaran Duskwight, tetapi berhasil mengalahkan keduanya. Bicara dengan gladiator pengecut itu dan pastikan dia tidak terluka."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_03","src":"647faaecd426b0b8","status":"draft","text":"Kamu mendapat tahu bahwa para lancer bayaran itu mencari pria bernama Aldis. Kembalilah kepada Mylla dan kabarkan kematian mereka."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_04","src":"8430a3721ef98818","status":"draft","text":"Belum sempat kamu merayakan kemenangan, sesama gladiator bernama Bruce menerobos masuk ke guild dan melaporkan bahwa sisa lancer bayaran bersembunyi di terowongan di selatan Black Brush Station. Mylla menyuruhmu dan Bruce menyerbu terowongan itu dan membereskan mereka."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_05","src":"24302f07e8c0aa22","status":"draft","text":"Meski banyak, musuh bukan tandingan ilmu pedangmu yang hebat. Bicara dengan Bruce dan pastikan dia tidak terluka."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_06","src":"98c7446b232e7502","status":"draft","text":"Tugas selesai, dan Bruce pamit pulang ke Ul'dah untuk minum merayakannya. Kembalilah ke Gladiators' Guild dan laporkan keberhasilanmu kepada Mylla."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_07","src":"1c2c895f6ba49013","status":"draft","text":"Terkesan oleh kemajuanmu, Mylla mengizinkanmu bergabung dengan guild lain─walau dia berharap kamu tetap mengasah kemampuanmu sebagai gladiator. Sebelum berpisah, dia menanyakan motif para lancer bayaran itu. Sayangnya, jawabanmu tidak memuaskannya.<br><br>※Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 15."}
+{"key":"TEXT_CLSGLA100_00261_TODO_00","src":"c094c07e4552e751","status":"draft","text":"Cari para lancer bayaran di Stonesthrow."}
+{"key":"TEXT_CLSGLA100_00261_TODO_01","src":"372f878545e86bba","status":"draft","text":"Bicara dengan gladiator pengecut."}
+{"key":"TEXT_CLSGLA100_00261_TODO_02","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA100_00261_TODO_03","src":"95854efbf0cf5026","status":"draft","text":"Sergap para lancer bayaran."}
+{"key":"TEXT_CLSGLA100_00261_TODO_04","src":"8b3dd8d861733e56","status":"draft","text":"Bicara dengan Bruce."}
+{"key":"TEXT_CLSGLA100_00261_TODO_05","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_1","src":"a6df376ce170e55c","status":"draft","text":"Kau tampak sehat, <split(<string(gstr1)>, ,1)>. Kuharap kau siap untuk tugas berikutnya, karena aku butuh bantuanmu segera."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_2","src":"9bfa72d7b8900c80","status":"draft","text":"Belakangan ini terjadi beberapa pembunuhan keji, dan semua korbannya pria Hyur."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_3","src":"8420613055af3156","status":"draft","text":"Melihat banyaknya luka tusuk tombak di tubuh para korban, kami yakin pelakunya para lancer."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_4","src":"9f1c6d41e6529fd1","status":"draft","text":"Pembunuhan ini bukan hanya mencoreng kota kita. Aku khawatir tinggal menunggu waktu sampai salah satu dari kita ikut diincar."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_5","src":"092b44591f956937","status":"draft","text":"Aku baru saja menerima laporan tentang lancer asing yang mengendap-endap di Stonesthrow. Melihat keadaannya, besar kemungkinan merekalah pelakunya."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_6","src":"7655ce6295742522","status":"draft","text":"Kita tak bisa membiarkan pembunuhan ini berlanjut. Pergilah ke Stonesthrow, di luar Gate of Nald, dan tanyai siapa pun yang ada di sana. Kalau beruntung, kita bisa menemukan lancer itu sebelum mereka beraksi lagi."}
+{"key":"TEXT_CLSGLA100_00261_NPCA_000_40","src":"f61695ee9b9cbd13","status":"draft","text":"Jangan bunuh aku, kumohon! Bukan aku yang kalian cari!"}
+{"key":"TEXT_CLSGLA100_00261_NPCA_000_50","src":"f5d80f772d08e043","status":"draft","text":"Terima kasih, <italic(1)>terima kasih<italic(0)>! M<-->Mereka muncul entah dari mana, menodongkan tombak, lalu tanya apa aku Aldis. Kubilang bukan, tapi tetap saja aku diserang! A<-->Apa salahku sampai begini?"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_60","src":"01e0db31b02515e5","status":"draft","text":"Jadi memang merekalah pembunuh yang kita cari!"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_64","src":"3e8c2d1aaa07e86c","status":"draft","text":"Tapi apa yang membawa lancer bayaran Duskwight jauh-jauh dari Black Shroud?"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_65","src":"7164b91e20807a9d","status":"draft","text":"Dan kenapa mereka membunuhi pria Hyur yang membawa pedang?"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_67","src":"bbff7b98d6da7061","status":"draft","text":"Ada apa?"}
+{"key":"TEXT_CLSGLA100_00261_BRUCE_000_68","src":"e5aa01a62b1da6d2","status":"draft","text":"Lancer, First Sword! Segerombolan, ngumpet di terowongan di selatan Black Brush Station!"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_69","src":"5baf0e1ba090fae0","status":"draft","text":"Hmph, rupanya kita belum lepas dari mereka. <split(<string(gstr1)>, ,1)>, sekalian saja tuntaskan apa yang kaumulai. Pergilah ke Central Thanalan dan habisi sisa lancer bayaran itu."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_72","src":"844ba6ef0f27e096","status":"draft","text":"Bruce, temani <split(<string(gstr1)>, ,1)>. Jangan sampai dia mati."}
+{"key":"TEXT_CLSGLA100_00261_BRUCE_000_75","src":"384fc48b56196da9","status":"draft","text":"Yah, aku nggak bisa mencegah dia ketusuk, tapi bakal kutambal sebisaku."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_76","src":"51c1ed34d7bb45c5","status":"draft","text":"<split(<string(gstr1)>, ,1)>, lindungi Bruce. Dia menguasai sihir penyembuh yang ampuh, tapi baru bisa memakainya kalau kau menyibukkan semua musuh. Pastikan seluruh perhatian mereka tertuju kepadamu setiap saat."}
+{"key":"TEXT_CLSGLA100_00261_BRUCE_000_82","src":"8ccfb5808fa29945","status":"draft","text":"Ya, kuandalkan kau buat menjauhkan keparat-keparat itu dariku. Jaga punggungku, nanti kujaga punggungmu."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_83","src":"c8c927f86b6d16f8","status":"draft","text":"Kalian sudah dengar perintahnya, gladiator! Kirim para lancer bayaran itu ke Gerbang Ketujuh!"}
+{"key":"TEXT_CLSGLA100_00261_BRUCE_000_100","src":"5f2f20da500b3fa8","status":"draft","text":"Hmmm...kayaknya nggak ada orang di rumah. Gimana kalau kita tunggu di sini, terus kita sergap begitu mereka balik?"}
+{"key":"TEXT_CLSGLA100_00261_BRUCE_000_AFTER","src":"1a76bdd1c6d09896","status":"draft","text":"Kayaknya beres sudah. Ayo pulang, <split(<string(gstr1)>, ,1)>─aku butuh minum."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_120","src":"1fbd708c90bb5832","status":"draft","text":"Selamat, tugasmu kaukerjakan dengan baik, <split(<string(gstr1)>, ,1)>. Kata Bruce, kau tidak mengecewakan."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_121","src":"b13b4c6c6cc4c276","status":"draft","text":"Kemajuanmu luar biasa sejak bergabung dengan kami...dan meski berat bagiku, kau sudah berhak mendapatkannya."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_122","src":"0947e7c8172b38f7","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kuizinkan kau bergabung dengan guild lain."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_123","src":"1f975048bc9d04bc","status":"draft","text":"Seperti yang tentu kauketahui, di Ul'dah ada Pugilists' Guild dan Thaumaturges' Guild. Tapi ada juga guild yang mengajarkan tradisi yang lebih damai. Kau bahkan boleh bergabung dengan guild di negeri lain, kalau itu maumu."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_124","src":"261d275ca5cfd081","status":"draft","text":"Ketahuilah, aku menghormati keputusanmu...apa pun itu."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_125","src":"48cfd3d2bba6af11","status":"draft","text":"Asal jangan kaulupakan bahwa kau, di atas segalanya, seorang gladiator!"}
+{"key":"TEXT_CLSGLA100_00261_SYSTEM_000_140","src":"85533fd756124b02","status":"draft","text":"Sekarang kamu bisa memakai sistem Armoury. Quest untuk membuka class lain bisa diterima dengan berbicara kepada resepsionis di guild yang bersangkutan."}
+{"key":"TEXT_CLSGLA100_00261_SYSTEM_000_141","src":"eb8b557492688a7c","status":"draft","text":"Di Eorzea ada beragam class yang bisa ditekuni petualang. Namun agar pengalamanmu lebih memuaskan, sebaiknya kuasai dulu class-mu saat ini."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_150","src":"bbb81c4fbade2509","status":"draft","text":"Sebelum kau pergi, ada yang ingin kutanyakan─Bruce yakin para lancer bayaran itu mengincar uang buruan. Bagaimana pendapatmu, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_CLSGLA100_00261_Q1_000_160","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_CLSGLA100_00261_A1_000_161","src":"0cd8720a2d202eaf","status":"draft","text":"Mereka melacak pria bernama Aldis."}
+{"key":"TEXT_CLSGLA100_00261_A2_000_162","src":"e87f3c1d6fe1669a","status":"draft","text":"Motif mereka ikut mati bersama mereka."}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_165","src":"cecbabd6e6c77e52","status":"draft","text":"<italic(1)>Aldis<italic(0)>!? Kau yakin nama itu yang kaudengar!?"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_166","src":"1c342ca8106cd71d","status":"draft","text":"Dia...dia masih hidup? Tapi bagaimana...?"}
+{"key":"TEXT_CLSGLA100_00261_MYLLA_000_170","src":"e54e4d4c04c397a0","status":"draft","text":"Begitu... Mungkin sebaiknya kita lupakan saja urusan kotor ini. Tapi tetap saja, aku jadi bertanya-tanya..."}
+{"key":"TEXT_CLSGLA100_00261_SYSTEM_000_180","src":"8375556f2adc5800","status":"draft","text":"Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 15."}
+{"key":"TEXT_CLSGLA100_00261_POP_MESSAGE","src":"e84fb2f0de0b2926","status":"draft","text":"Kamu mendengar langkah kaki beberapa orang mendekat..."}
+{"key":"TEXT_CLSGLA100_00261_SCENE00005_INSTANCE_BATTLE_YESNO_TITLE","src":"18b4edb931104937","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“CLSGLA100”?"}
+{"key":"TEXT_CLSGLA100_00261_SCENE00005_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSGLA100_00261_SCENE00005_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSGLA100_00261_QIB_TODO001","src":"d8030161cc645b42","status":"draft","text":"Kalahkan para lancer bayaran Duskwight!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_004","src":"bd8328d91f6d723a","status":"draft","text":"Hah, bisa juga keparat-keparat ini bikin aku keringetan!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_005","src":"88a50c96e20af883","status":"draft","text":"Ho, ada yang ngamuk, kayak buburnya habis dikencingi orang!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_PLAYER_HP50","src":"a8a180b43f4562f8","status":"draft","text":"Ya, begitu! Jauhkan mereka dariku!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_PLAYER_HP40","src":"304ae6c7f65e2fa6","status":"draft","text":"Tombaknya dihindari, dong, jangan malah disambut!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_GILMEN_HP80","src":"6f834f7d98888132","status":"draft","text":"Singkirkan mereka dariku! Kalau aku mati, kau ikut mati!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_GILMEN_HP40","src":"39f03a04e6670eab","status":"draft","text":"Bantu sedikit di sini, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_CLSGLA100_00261_GUILDMEMBER_A_BATTLETALK_GILMEN_HP0","src":"798db2833637c8f7","status":"draft","text":"Ugh...sialan..."}

@@ -31,6 +31,8 @@ internal sealed class Translation(
     private string? _failure;
     private int _lastRead;
     private bool _disposed;
+    private List<Line> _on = [];
+    private (long At, int Lines) _loaded;
 
     public IReadOnlyList<Pack> Packs { get; private set; } = [];
 
@@ -53,13 +55,18 @@ internal sealed class Translation(
                 return "Reading the text files...";
             }
 
-            var on = LinesOn();
-            if (on.Count == 0 || _hooks is null)
+            if (_on.Count == 0 || _hooks is null)
             {
                 return "Nothing is switched on. xivid is not touching the game.";
             }
 
-            return $"{on.Count:N0} lines on. The game has {on.Count(line => line.InUse > 0):N0} of them loaded, using {_hooks.Rows.AddedBytes / 1024.0:F1} KB. Time spent so far: {_hooks.Rows.TimeSpent.TotalMilliseconds:F1} ms.";
+            // The window asks in every frame, and there can be hundreds of thousands of lines.
+            if (Environment.TickCount64 - _loaded.At >= 500)
+            {
+                _loaded = (Environment.TickCount64, _on.Count(line => line.InUse > 0));
+            }
+
+            return $"{_on.Count:N0} lines on. The game has {_loaded.Lines:N0} of them loaded, using {_hooks.Rows.AddedBytes / 1024.0:F1} KB. Time spent so far: {_hooks.Rows.TimeSpent.TotalMilliseconds:F1} ms.";
         }
     }
 
@@ -138,13 +145,13 @@ internal sealed class Translation(
         try
         {
             _labels.Know(Packs.SelectMany(pack => pack.Lines));
-            var lines = LinesOn();
-            if (lines.Count > 0)
+            (_on, _loaded) = (LinesOn(), default);
+            if (_on.Count > 0)
             {
                 _hooks ??= new GameHooks(_layout, (ExcelLanguage)data.Language.ToLumina(), interop, log);
             }
 
-            _hooks?.Show(new LineIndex(lines));
+            _hooks?.Show(new LineIndex(_on));
             framework.Update -= Update;
             framework.Update += Update;
         }

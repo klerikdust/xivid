@@ -1,0 +1,27 @@
+{"key":"TITLE","src":"c8a67821f53d926f","status":"draft","text":"Tidak Ada Apa-Apa di Sini"}
+{"key":"TEXT_SUBWIL025_00671_SEQ_00","src":"2386225df254314b","status":"draft","text":"Kepala stasiun Papashan punya tugas sederhana untuk petualang pemula."}
+{"key":"TEXT_SUBWIL025_00671_SEQ_01","src":"52da21b599ab6003","status":"draft","text":"Papashan bersimpati kepada para Sultansworn yang ditugaskan menjaga Dispatch Yard, dan ingin ikut membantu agar para penjaga yang letih itu tetap kuat berdiri. Ambil twilight pretzel dari Papashan dan antarkan kepada para prajurit patroli yang kelelahan."}
+{"key":"TEXT_SUBWIL025_00671_SEQ_02","src":"4470fbb420a76315","status":"draft","text":"Para penjaga sangat berterima kasih atas pretzel dari Papashan. Kembalilah kepada kepala stasiun Lalafell itu dan kabarkan bahwa Dispatch Yard tetap terjaga dengan baik."}
+{"key":"TEXT_SUBWIL025_00671_SEQ_03","src":"05ee19e131ef0097","status":"draft","text":"Papashan berterima kasih atas bantuanmu, tetapi tampaknya ada hal lain yang membebani pikirannya."}
+{"key":"TEXT_SUBWIL025_00671_TODO_00","src":"ee549b1ade239424","status":"draft","text":"Antarkan twilight pretzel kepada para penjaga."}
+{"key":"TEXT_SUBWIL025_00671_TODO_01","src":"042ba69347cd3bd0","status":"draft","text":"Bicara dengan Papashan."}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_1","src":"89dfbd259af112ca","status":"draft","text":"Berhubung Anda sudah datang jauh-jauh kemari, barangkali Anda bersedia mengerjakan satu hal untuk saya."}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_2","src":"e626ce232ac0d03a","status":"draft","text":"Kebetulan, sejumlah penjaga dikirim untuk mengawal daerah ini. Dispatch Yard mendapat kiriman, begitulah kira-kira."}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_3","src":"cb9e6782be06ca90","status":"draft","text":"Sudah lama mereka jauh dari keteduhan kota dan kasur empuknya. Siang yang terik dan malam yang dingin di sini bisa menyiksa badan dan pikiran."}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_4","src":"da901c2f6e2c4373","status":"draft","text":"Tidak seberapa memang, tetapi maukah Anda memberikan twilight pretzel ini kepada mereka? Bagi saya, makanan kesukaan selalu menolong saat rasanya saya ingin mengakhiri hidup saja."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUA_000_10","src":"2f15b9e7c8958d4f","status":"draft","text":"Front barat, aman! Front timur, aman!"}
+{"key":"TEXT_SUBWIL025_00671_GINCHUA_000_11","src":"90f79b3f23d8c599","status":"draft","text":"Untuk saya? Dari Papashan? Twilight pretzel... Kesukaan saya! Kok beliau bisa tahu!?"}
+{"key":"TEXT_SUBWIL025_00671_GINCHUA_000_12","src":"55520474f648fd3e","status":"draft","text":"Mana bisa bertarung dengan perut kosong, bukan? Sebenarnya...dengan perut kenyang pun saya tidak bisa. Yah, boleh dibilang, urusan bertarung memang membuat saya...mulas."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUA_000_13","src":"799bd9535523a0c5","status":"draft","text":"Awas kalian, para bandit! Sultansworn siap melayani dan melindungi!"}
+{"key":"TEXT_SUBWIL025_00671_GINCHUB_000_20","src":"e946e927a4c5bcc6","status":"draft","text":"Berhenti! <if(gnum4,Nona,Tuan)>, saya minta Anda meletakkan pretzel itu di tanah dan mengangkat kedua tangan!"}
+{"key":"TEXT_SUBWIL025_00671_GINCHUB_000_21","src":"9f2320977728a46e","status":"draft","text":"Sebutkan nama dan keperluan Anda! Twilight pretzel dari Papashan? Demi para dewa, maafkan saya! Boleh dibilang, tugas baru ini membuat saraf saya...terpilin."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUB_000_22","src":"8097b940b18c1222","status":"draft","text":"Saya...saya sungguh minta maaf soal tadi. Ehem, ya, pokoknya, tenang saja, Dispatch Yard aman selama saya berjaga."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUB_000_23","src":"4042f4f604e5965c","status":"draft","text":"Tolong sampaikan terima kasih saya kepada Papashan, dan katakan betapa saya ingin bisa membalas kebaikan beliau..."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUB_000_25","src":"02b3eaecebe6fe53","status":"draft","text":"Tidak ada yang perlu dilaporkan di sini. Satu hari damai lagi di Central Thanalan."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUC_000_30","src":"1235d2799d1c94cd","status":"draft","text":"The Twelve, tolonglah saya. Siang memanggang... Malam membeku... Tugas ini bakal menghabisi saya."}
+{"key":"TEXT_SUBWIL025_00671_GINCHUC_000_31","src":"dc8c6ffa29434338","status":"draft","text":"Twilight pretzel? Wah, saya tidak menolak!"}
+{"key":"TEXT_SUBWIL025_00671_GINCHUC_000_32","src":"ff660338d0e28df9","status":"draft","text":"Ahhh, ini baru pretzel yang menyegarkan, demi segala dewa! Saya seperti lahir kembali!"}
+{"key":"TEXT_SUBWIL025_00671_GINCHUC_000_33","src":"b4dd2cbc7f049a57","status":"draft","text":"\\<menghela napas> Berat mengatakannya, tapi pretzel ini tidak mengubah kenyataan bahwa <if([gnum11<12],<if([gnum11<4],malam yang dingin,siang yang terik)>,<if([gnum11<17],siang yang terik,malam yang dingin)>)> di sini benar-benar sialan, tidak tertahankan..."}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_40","src":"336f6c95c08ff6f7","status":"draft","text":"Anda sudah kembali─dan pretzel-nya jauh berkurang, rupanya! Katakan, bagaimana keadaan para penjaga Sultansworn kita? Adakah yang mereka laporkan, sekecil apa pun!?"}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_41","src":"517cfbe0697b8878","status":"draft","text":"Apa? Tidak ada? Anda yakin? Saya...oh, celaka."}
+{"key":"TEXT_SUBWIL025_00671_PAPASHAN_000_42","src":"87128626f4f5fd46","status":"draft","text":"Kalau begitu, terimalah ini atas jerih payah Anda. Dan tunggu sebentar─masih ada yang ingin saya mintakan kepada Anda."}

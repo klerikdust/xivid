@@ -1,0 +1,54 @@
+{"key":"TITLE","src":"eb33680c373b69de","status":"draft","text":"Jamuan Sang Sultana"}
+{"key":"TEXT_MANWIL009_00552_SEQ_00","src":"f7016580006b7384","status":"draft","text":"Momodi ingin melepas kepergianmu ke perjamuan."}
+{"key":"TEXT_MANWIL009_00552_SEQ_01","src":"977108a484cdc366","status":"draft","text":"Perjamuan akan segera dimulai. Kenakan Voice of the Just dan pergilah ke Royal Promenade, tempat Bartholomew menunggu."}
+{"key":"TEXT_MANWIL009_00552_SEQ_02","src":"b37054e308973c96","status":"draft","text":"Di perjamuan, Raubahn menuturkan jasa para pahlawan yang hanya setengah diingat, yang kini disebut orang Eorzea sebagai Warriors of Light. Kisah itu memicu penglihatan dalam benakmu tentang saat-saat terakhir Battle of Carteneau. Saat siuman, kamu terkejut mendapati dirimu di sebuah kamar di Hourglass, tanpa tahu bagaimana kamu sampai di sana. Dengan wajah lega bercampur geli, Momodi menjelaskan bahwa kamu ambruk, dan sang Jenderal ingin bertemu denganmu. Pergilah ke Hall of Flames dan mintalah audiensi dengannya."}
+{"key":"TEXT_MANWIL009_00552_SEQ_03","src":"b40afc18c3a7baf4","status":"draft","text":"Flame General menyatakan ada pekerjaan yang harus dilakukan─dan dia ingin kamu yang melakukannya. Bicara lagi dengannya kalau kamu siap memulai."}
+{"key":"TEXT_MANWIL009_00552_TODO_00","src":"5b832a8cdf904624","status":"draft","text":"Kenakan Voice of the Just dan bicara dengan Bartholomew."}
+{"key":"TEXT_MANWIL009_00552_TODO_01","src":"8023d04dc2890d4f","status":"draft","text":"Bicara dengan Raubahn di Hall of Flames."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_1","src":"f5ba69cb905114fe","status":"draft","text":"Ini dia saatnya, <split(<string(gstr1)>, ,1)>─penampilan perdanamu di kalangan atas Ul'dah!"}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_2","src":"c156822b9be645f0","status":"draft","text":"Perjamuannya di Fragrant Chamber. Pergi saja ke Royal Promenade, nanti Bartholomew yang mengantarmu masuk. Oh, tapi pakai dulu antingnya, kalau nggak, kamu bakal diusir."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_3","src":"87d46195a510517c","status":"draft","text":"Nah, kurasa itu saja. Jangan gugup melihat segala kemegahan dan upacaranya. Jadi dirimu sendiri saja, pasti beres!"}
+{"key":"TEXT_MANWIL009_00552_BARTHOLOMEW_000_10","src":"df982a2ca28b371f","status":"draft","text":"Perjamuan yang diselenggarakan Yang Mulia sultana akan segera dimulai. Hanya tamu undangan yang boleh masuk. Mohon beri jalan bagi para tamu."}
+{"key":"TEXT_MANWIL009_00552_BARTHOLOMEW_000_11","src":"032b79ed584913a4","status":"draft","text":"Suatu kehormatan bagi kami menyambut Anda, <if(gnum4,Nona,Tuan)>. Silakan masuk."}
+{"key":"TEXT_MANWIL009_00552_BARTHOLOMEW_000_12","src":"670cd90d8ebd9a1e","status":"draft","text":"Ehem. Mohon menjauh dari pintu, <if(gnum4,Nona,Tuan)>. Kalau Anda menerima undangan, ingatlah syarat masuknya."}
+{"key":"TEXT_MANWIL009_00552_BARTHOLOMEW_000_13","src":"59ee2284d3cb3960","status":"draft","text":"Dan semoga the Twelve menolong Anda kalau barang yang diperlukan itu sampai hilang! Bisa saya bayangkan betapa ngerinya Nyonya Serendipity kalau harus membuatkan sepasang lagi untuk Anda..."}
+{"key":"TEXT_MANWIL009_00552_000010_RAUBAHN","src":"f978eb3be450b615","status":"draft","text":"Hormat kepada sang sultana!"}
+{"key":"TEXT_MANWIL009_00552_000020_RAUBAHN","src":"08b7fd82c1ca6a69","status":"draft","text":"Yang Mulia."}
+{"key":"TEXT_MANWIL009_00552_000040_NANAMOULNAMO","src":"b67d37be47ad9488","status":"draft","text":"Atas hak wangsa kerajaan Ul, aku, Nanamo, yang ketujuh belas dari garis keturunanku, telah memanggil kalian kemari."}
+{"key":"TEXT_MANWIL009_00552_000050_NANAMOULNAMO","src":"d421a59be790c4ca","status":"draft","text":"Hari ini kami mendapat kehormatan dengan hadirnya pahlawan Ul'dah, dan sahabat karib mahkota."}
+{"key":"TEXT_MANWIL009_00552_000060_NANAMOULNAMO","src":"fe4f7b036180e8d7","status":"draft","text":"Para tamu yang terhormat, inilah jawara kita!"}
+{"key":"TEXT_MANWIL009_00552_000070_NANAMOULNAMO","src":"d2bd8c579fc02da6","status":"draft","text":"Kini, silakan nikmati hidangannya."}
+{"key":"TEXT_MANWIL009_00552_000080_RAUBAHN","src":"23110e0f30471132","status":"draft","text":"Bukan mau merusak seleramu, tapi Ul'dah tak semakmur yang dikesankan jamuan ini. Selagi kita makan sampai kekenyangan, anak-anak kelaparan di jalanan."}
+{"key":"TEXT_MANWIL009_00552_000090_RAUBAHN","src":"45a24520597b116c","status":"draft","text":"Yang Mulia pun tak bisa menolong mereka. Setiap langkahnya dijegal anggota Syndicate, yang memeras hartanya dari kemiskinan kaum pekerja."}
+{"key":"TEXT_MANWIL009_00552_000100_RAUBAHN","src":"74f9c8b9a52c0cd8","status":"draft","text":"Di balik topeng ketenangannya yang agung, beliau pilu melihat nasib rakyatnya."}
+{"key":"TEXT_MANWIL009_00552_000110_RAUBAHN","src":"aa0225cf1949e513","status":"draft","text":"Tapi takkan ada harapan bagi rakyat banyak sebelum mahkota kembali berkuasa."}
+{"key":"TEXT_MANWIL009_00552_000120_RAUBAHN","src":"962572cd49846fb9","status":"draft","text":"Aku sungguh berterima kasih atas semua yang kaulakukan bagi Ul'dah. Tapi masih banyak lagi yang harus dilakukan."}
+{"key":"TEXT_MANWIL009_00552_000130_RAUBAHN","src":"d4515fe64283ac55","status":"draft","text":"Cahaya itu─apa itu?"}
+{"key":"TEXT_MANWIL009_00552_000140_RAUBAHN","src":"7ab354f04dd58a9c","status":"draft","text":"Terang sekali... Hampir seperti... Demi the Twelve!"}
+{"key":"TEXT_MANWIL009_00552_000150_RAUBAHN","src":"421ac56a0dacf86a","status":"draft","text":"Jawab dengan jujur─belakangan ini, apa kau diganggu mimpi aneh? Penglihatan─tentang sang Kristal?"}
+{"key":"TEXT_MANWIL009_00552_000160_RAUBAHN","src":"d43b268ea7703650","status":"draft","text":"Mungkin kaukira itu karena kelebihan aether?"}
+{"key":"TEXT_MANWIL009_00552_000170_RAUBAHN","src":"7315ec5a1f9b820f","status":"draft","text":"Ya. Kau seperti <italic(1)>mereka<italic(0)> dulu..."}
+{"key":"TEXT_MANWIL009_00552_000180_RAUBAHN","src":"67c1bb16c2761213","status":"draft","text":"Biar kujelaskan. Sebelum kau datang ke Eorzea, ada orang-orang lain sepertimu yang bertarung melawan para primal."}
+{"key":"TEXT_MANWIL009_00552_000190_RAUBAHN","src":"c57b9e9ff92b3697","status":"draft","text":"Mereka bukan orang sini. Tapi saat Garlean Empire mengancam negeri ini, merekalah yang ikut mempersatukan ketiga Grand Company."}
+{"key":"TEXT_MANWIL009_00552_000200_RAUBAHN","src":"f93f2ca5b81ff204","status":"draft","text":"Dan mereka berdiri bersama kami di Carteneau, pada hari naas lima tahun lalu..."}
+{"key":"TEXT_MANWIL009_00552_000210_RAUBAHN","src":"40b09b35364621c6","status":"draft","text":"...Hari kami kehilangan mereka."}
+{"key":"TEXT_MANWIL009_00552_000220_RAUBAHN","src":"82c3d55baa1c8d1b","status":"draft","text":"Tak seorang pun yang selamat melupakan pengorbanan para pahlawan itu, dan tak ada yang menyangkal bahwa mereka bertarung di sisi kami..."}
+{"key":"TEXT_MANWIL009_00552_000230_RAUBAHN","src":"ee634811b06f8725","status":"draft","text":"Tapi nama mereka tak kunjung sampai ke bibir kami. Lembaran kisah yang dulu kami hafal kini kosong."}
+{"key":"TEXT_MANWIL009_00552_000240_RAUBAHN","src":"39bebb1b7c603533","status":"draft","text":"Dan di mata batin kami, wajah mereka tinggal siluet di tengah cahaya yang menyilaukan..."}
+{"key":"TEXT_MANWIL009_00552_000250_RAUBAHN","src":"e19b40ac7b58b9d2","status":"draft","text":"Karena itulah kami menyebut mereka Warriors of Light."}
+{"key":"TEXT_MANWIL009_00552_000260_RAUBAHN","src":"57f062dca56cfdae","status":"draft","text":"Saat melihatmu, mau tak mau aku teringat pada mereka, dan pada apa yang mungkin bisa kaucapai."}
+{"key":"TEXT_MANWIL009_00552_000270_RAUBAHN","src":"aa3ca8482848e4f5","status":"draft","text":"Kristal itu harus kaujaga, apa pun taruhannya."}
+{"key":"TEXT_MANWIL009_00552_000280_RAUBAHN","src":"8434f79505127a5f","status":"draft","text":"Itu anugerah dari Hydaelyn, Ibu segalanya─dan bukan tanpa alasan Dia memberikannya kepadamu."}
+{"key":"TEXT_MANWIL009_00552_000290_RAUBAHN","src":"fc380d7f9790dff5","status":"draft","text":"Kisahmu bukan kisah biasa. Kalau aku benar, nasib negeri ini kelak bisa bergantung pada perbuatanmu."}
+{"key":"TEXT_MANWIL009_00552_000300_RAUBAHN","src":"bc2b6e6f8cc12e06","status":"draft","text":"Hanya pahlawan dan martir yang sanggup memikul beban seperti itu. Mari berdoa semoga kau termasuk para pahlawan."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_50","src":"891ee9d70a02730b","status":"draft","text":"Bagaimana rasanya, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_51","src":"10383317c5586e14","status":"draft","text":"Katanya kamu pingsan di tengah-tengah cerita sang Jenderal. Aku sampai harus menyuruh orang menggotongmu ke Hourglass."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_52","src":"90d8a491b092334c","status":"draft","text":"Kurasa tamu-tamu lain terkesan sekali padamu─walau mungkin bukan kesan yang kamu harapkan."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_53","src":"e82454a10dc25200","status":"draft","text":"Kamu yakin istirahatmu cukup, <split(<string(gstr1)>, ,1)>? Hidup petualang itu lumayan menguras tenaga, lho."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_54","src":"8fe8f92c5f0611f3","status":"draft","text":"Pokoknya, aku senang kamu sudah pulih. Jangan tersinggung, ya, tapi lama-lama capek juga mengurusmu."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_55","src":"3b6e5a8ab08bbb92","status":"draft","text":"Oh, sebelum lupa, sang Jenderal menitipkan pesan. Katanya, kalau kamu sudah kuat, temui dia di Hall of Flames."}
+{"key":"TEXT_MANWIL009_00552_MOMODI_000_56","src":"73b5f87410fb3bba","status":"draft","text":"Mungkin dia mau menamatkan cerita yang kamu tinggal tidur itu."}
+{"key":"TEXT_MANWIL009_00552_RAUBAHN_000_60","src":"638d954a136852af","status":"draft","text":"Sudah kutunggu kau, <split(<string(gstr1)>, ,1)>. Kau sudah pulih sepenuhnya, bukan?"}
+{"key":"TEXT_MANWIL009_00552_RAUBAHN_000_61","src":"baa6a6c14274796b","status":"draft","text":"Bagus, karena banyak pekerjaan yang harus dilakukan─pekerjaan yang kuingin kau yang melakukannya..."}
+{"key":"TEXT_MANWIL009_00552_SERENDIPITY_070","src":"3ddfa39083572a7e","status":"draft","text":"Kamu mau <italic(1)>apa<italic(0)>!? Kamu pasti bercanda! <italic(1)>Ya para dewa<italic(0)>..."}
+{"key":"TEXT_MANWIL009_00552_SERENDIPITY_071","src":"9147007db55174bc","status":"draft","text":"Sekali ini saja, tapi ingat─hidup bukan nyanyian penyair, dan kamu bukan pahlawan terpilih. Jadi jangan berharap orang selalu memaafkanmu, sesembrono apa pun ulahmu."}

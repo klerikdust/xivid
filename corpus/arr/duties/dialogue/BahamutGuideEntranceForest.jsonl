@@ -1,0 +1,38 @@
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_ANAELLE_000_000","src":"96a2450a44429eff","status":"draft","text":"Beruntung tak ada tentara kekaisaran yang menghalangi jalan Anda ke pecahan Dalamud ini, tapi jangan remehkan bahaya yang mengintai di luar. Soal bahaya di dalam, tak banyak yang bisa saya sarankan selain hal yang sudah terlalu jelas: bersiaplah untuk yang terburuk."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_Q1_000_010","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A1_000_011","src":"b9f1379e6446b11d","status":"draft","text":"Tanya tentang Second Coil of Bahamut."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A1_100_011","src":"d9c21ce23f34780c","status":"draft","text":"Tanya tentang Second Coil of Bahamut (Savage)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A1_000_012","src":"039069192130f9d9","status":"draft","text":"Masuk ke <lowerhead(<sheet(InstanceContent,lnum1,3)>)>."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A1_100_012","src":"53de8e61ea2fed77","status":"draft","text":"Masuk ke <lowerhead(<sheet(InstanceContent,lnum2,3)>)>."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A1_000_013","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_00105_Q3_000_015","src":"1bff09a02bf1d1a5","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_00105_A3_000_016","src":"19f7876499e9b54d","status":"draft","text":"Syarat masuk Second Coil of Bahamut."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A3_100_016","src":"3899ba79f11bfe7c","status":"draft","text":"Syarat masuk Second Coil of Bahamut (Savage)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_00105_A3_000_017","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_ANAELLE_000_020","src":"1980d8a83943fe2c","status":"draft","text":"Sejauh pemahaman saya, mekanisme pengendali internment hulk itu kemungkinan berada di bagian terdalam pecahan. Sulit saya bayangkan berapa lapis pertahanan mengerikan yang menghadang Anda sebelum sampai ke sana..."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_050","src":"d4e6c5513e38178f","status":"draft","text":"Second Coil of Bahamut terdiri dari beberapa dungeon, yang disebut <colortype(500)><edgecolortype(501)>turn<edgecolortype(0)><colortype(0)>. Perhatikan bahwa spell Return tidak bisa dipakai di turn tertentu."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_051","src":"4520069348d3079c","status":"draft","text":"Progres tiap pemain di Second Coil of Bahamut disimpan di lokasi tertentu, dan kamu bisa melanjutkan penjelajahan dari tempat terakhir."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_052","src":"0b2e86534cc18175","status":"draft","text":"Progres direset setiap <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_053","src":"53f2da75c0a973e0","status":"draft","text":"Untuk masuk ke Second Coil of Bahamut, kamu harus berada dalam party berisi delapan Disciple of War atau Magic level 50 ke atas."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_054","src":"5a3402c677e56b15","status":"draft","text":"Semua anggota juga harus sudah menyelesaikan quest “Satu Putaran Coil Lagi.”"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_055","src":"2fa505ae2860461e","status":"draft","text":"Titik awal ditentukan oleh progres ketua party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_056","src":"e1f8d640fe1027d1","status":"draft","text":"Anggota party yang progresnya belum sejauh ketua party tetap bisa ikut, asalkan memenuhi syarat masuk."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_0561","src":"cb8658c770496010","status":"draft","text":"Dalam hal ini, progres mereka akan disamakan dengan progres ketua party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_057","src":"fbe655c017e64905","status":"draft","text":"Namun, party dengan anggota yang progresnya lebih jauh daripada ketua party tidak bisa melanjutkan penjelajahan."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_058","src":"ed49d21049b91543","status":"draft","text":"Setiap penjelajahan Second Coil of Bahamut dibatasi 90 menit (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_059","src":"88e4194958d80133","status":"draft","text":"Semua item di daftar loot pemain otomatis dipindahkan ke inventarisnya setelah semua anggota party lain meninggalkan area."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_060","src":"1e397cc50aef99c0","status":"draft","text":"Item yang tidak bisa diterima akan hilang."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_070","src":"e72e5973c43cf1a6","status":"draft","text":"Sesuai namanya, Second Coil of Bahamut (Savage) adalah versi yang luar biasa sulit dari raid bernama sama."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_071","src":"fa459e31c137eb6e","status":"draft","text":"Semua anggota harus sudah menyelesaikan quest “Nyanyikan Satu Lagu Lagi.”"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_072","src":"33d071e5be9cb8a0","status":"draft","text":"Progres di Second Coil of Bahamut (Savage) menjadi satu dengan versi normal raid ini."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_073","src":"ade946e6a97a1352","status":"draft","text":"Perhatikan bahwa Second Coil of Bahamut (Savage) tidak memberi hadiah yang lebih baik. Namun, menyelesaikan raid ini akan memberimu achievement."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_074","src":"da78d55b2349aa84","status":"draft","text":"Rincian seperti batas waktu dan susunan party sama dengan versi normal raid ini. Untuk informasi lebih lanjut, lihat syarat masuk Second Coil of Bahamut."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_Q2_000_100","src":"89e4e269d35c6999","status":"draft","text":"Masuk ke <sheet(InstanceContent,lnum1,3)>?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A2_000_101","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A2_000_102","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_110","src":"9aadb3ed99475796","status":"draft","text":"Kamu tidak bisa masuk ke <sheet(InstanceContent,lnum2,3)>. Pastikan kamu dan party-mu memenuhi semua syarat."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_ANAELLE_000_200","src":"c0aed0c5d8dc295f","status":"draft","text":"Berhati-hatilah saat menjelajahi bagian selatan Alder Springs. Saya mengerti keinginan untuk melihat struktur raksasa itu dari dekat, tapi golem bertubuh besar berkeliaran di sekitarnya."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_210","src":"98bf89dea78936ac","status":"draft","text":"Kamu baru saja menyelesaikan Second Coil of Bahamut, dan tidak bisa masuk lagi sampai progres direset."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_SYSTEM_000_211","src":"0b2e86534cc18175","status":"draft","text":"Progres direset setiap <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_Q3_000_300","src":"1a6d5c28f7d210a6","status":"draft","text":"Menunggu konfirmasi masuk dari anggota party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEFOREST_A3_000_301","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}

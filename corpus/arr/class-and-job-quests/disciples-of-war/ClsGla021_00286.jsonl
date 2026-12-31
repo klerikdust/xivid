@@ -1,0 +1,17 @@
+{"key":"TITLE","src":"31ed9bf1ac3985f5","status":"draft","text":"Gladius Pertamaku"}
+{"key":"TEXT_CLSGLA021_00286_SEQ_00","src":"d359efa0adb6ac4a","status":"draft","text":"First Sword Mylla ingin mengukur bakatmu dalam berpedang."}
+{"key":"TEXT_CLSGLA021_00286_SEQ_01","src":"849f57fd4917b1cb","status":"draft","text":"Sang ketua guild menyuruhmu membunuh marmot, hornet, dan shrew di luar gerbang Ul'dah. Dengan pedang di tangan, pergilah dan hadapi hewan-hewan itu."}
+{"key":"TEXT_CLSGLA021_00286_SEQ_02","src":"04234a23a878ccd8","status":"draft","text":"Kamu telah membunuh hewan-hewan itu sesuai perintah dan makin terbiasa dengan senjata barumu. Kembalilah ke Gladiators' Guild dan bicara dengan Mylla."}
+{"key":"TEXT_CLSGLA021_00286_SEQ_03","src":"992e9f44e1a2f5e4","status":"draft","text":"Menurut Mylla, untuk menguasai pedang kamu harus mengingat dan merenungkan setiap pengalaman bertarung. Kamu meresapi kata-katanya dan bertekad mencari lawan baru untuk menguji diri.<br><br>※Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 5."}
+{"key":"TEXT_CLSGLA021_00286_TODO_00","src":"0447a99902a75e6d","status":"draft","text":"Bunuh star marmot sebagai gladiator."}
+{"key":"TEXT_CLSGLA021_00286_TODO_01","src":"e96911341ba1f0b5","status":"draft","text":"Bunuh huge hornet sebagai gladiator."}
+{"key":"TEXT_CLSGLA021_00286_TODO_02","src":"7515c1bb91bef549","status":"draft","text":"Bunuh snapping shrew sebagai gladiator."}
+{"key":"TEXT_CLSGLA021_00286_TODO_03","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_1","src":"b01a42bfea3d5713","status":"draft","text":"Heh, sebilah pedang bisa mengubah orang sebanyak ini. Raut wajahmu, sikap tubuhmu...kau sudah penuh percaya diri."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_2","src":"ceb5df274af63b37","status":"draft","text":"Mari kita lihat apakah kepercayaan diri itu beralasan."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_3","src":"5f50b44958c7ca3b","status":"draft","text":"Tepat di luar gerbang Ul'dah ada banyak marmot, hornet, dan shrew. Bunuh masing-masing tiga ekor, lalu kembali ke sini."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_4","src":"4d36bbb174c553f4","status":"draft","text":"Oh, dan pakai pedangmu, <split(<string(gstr1)>, ,1)>. Aku gladiator, dan aku berniat melatihmu menjadi gladiator pula. Sekarang, berangkatlah."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_10","src":"9f6cdbdf2799d527","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Hewan-hewan itu pasti sudah kaubereskan, dan dengan mudah."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_11","src":"f972a9c1605dc153","status":"draft","text":"Setiap tebasan dan tusukan memberimu pengalaman berharga. Ingat dan renungkan semuanya, kalau kau ingin mengenali kekurangan dalam teknikmu dan menghapusnya."}
+{"key":"TEXT_CLSGLA021_00286_MYLLA_000_12","src":"54be7cc4dbf41c86","status":"draft","text":"Latihanmu di bawah bimbinganku berlanjut begitu gagang pedang itu terasa begitu pas di tanganmu, sampai kau tak bisa membayangkan menggenggam benda lain. Sampai saat itu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSGLA021_00286_SYSTEM_000_15","src":"96712eb73d27a199","status":"draft","text":"Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 5."}

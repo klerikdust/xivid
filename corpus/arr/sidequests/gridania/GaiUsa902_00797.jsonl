@@ -1,0 +1,11 @@
+{"key":"TITLE","src":"563479b4798ae135","status":"draft","text":"Menggali dalam Gelap"}
+{"key":"TEXT_GAIUSA902_00797_SEQ_00","src":"dc2f4bca0757b031","status":"draft","text":"Ademar kegelapan dan butuh bantuan petualang."}
+{"key":"TEXT_GAIUSA902_00797_SEQ_01","src":"b6ba70615cc6a333","status":"draft","text":"Minyak lentera Ademar habis, sehingga dia tidak bisa menambang di malam hari. Carikan sumber cahaya lain dengan melemahkan bright balloon, lalu menangkapnya dengan lampu miliknya."}
+{"key":"TEXT_GAIUSA902_00797_SEQ_02","src":"b9c80f0cb7212a24","status":"draft","text":"Kamu berhasil membuat dua lampu balon. Antarkan kepada Ademar."}
+{"key":"TEXT_GAIUSA902_00797_SEQ_03","src":"d8fad2d2570051fb","status":"draft","text":"Ademar berterima kasih, lalu segera kembali menggali. Hidup penambang tak menyisakan banyak waktu untuk mengobrol."}
+{"key":"TEXT_GAIUSA902_00797_TODO_00","src":"e5f3c7d3d0148dcf","status":"draft","text":"Lemahkan bright balloon, lalu tangkap dengan lampu."}
+{"key":"TEXT_GAIUSA902_00797_TODO_01","src":"4106657a6ad278ca","status":"draft","text":"Antarkan lampu kepada Ademar."}
+{"key":"TEXT_GAIUSA902_00797_ADEMAR_000_000","src":"e86b01c30c14d8f1","status":"draft","text":"Tolong bantu aku, Kawan. Minyak lenteraku habis total, dan aku takut nggak bisa menggali <if([gnum11<12],<if([gnum11<4],sepanjang malam,sampai lewat senja)>,<if([gnum11<17],sampai lewat senja,sepanjang malam)>)>."}
+{"key":"TEXT_GAIUSA902_00797_ADEMAR_000_001","src":"dcf0d5ce176a5f9c","status":"draft","text":"Aku sendiri belum pernah coba, tapi katanya kita bisa bikin lentera darurat dengan mengurung balon terbang itu di dalam lampu ini. Yah, mungkin perlu sedikit dipaksa dulu biar mau masuk, kalau kau paham maksudku."}
+{"key":"TEXT_GAIUSA902_00797_ADEMAR_000_020","src":"d743d6d30791edf2","status":"draft","text":"Lampunya berhasil kaubikin, Kawan?"}
+{"key":"TEXT_GAIUSA902_00797_ADEMAR_000_025","src":"1aebe992d5223533","status":"draft","text":"Kau kiriman para dewa. Berkat kau, <if([gnum11<12],<if([gnum11<4],aku bisa lanjut menggali,malam ini aku bisa menggali sampai lewat senja)>,<if([gnum11<17],malam ini aku bisa menggali sampai lewat senja,aku bisa lanjut menggali)>)>. Ada emas di bukit sana, hai-ho!♪"}

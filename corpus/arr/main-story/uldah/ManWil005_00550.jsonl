@@ -1,0 +1,81 @@
+{"key":"TITLE","src":"1b6387672614c623","status":"draft","text":"Di Bawah Naungan Sultantree"}
+{"key":"TEXT_MANWIL005_00550_SEQ_00","src":"da98ecfadd7e9e83","status":"draft","text":"Papashan sangat membutuhkan bantuanmu."}
+{"key":"TEXT_MANWIL005_00550_SEQ_01","src":"2f2bc225ab3c675a","status":"draft","text":"Kepala stasiun itu menjelaskan bahwa dia dan para Sultansworn sebenarnya sedang mencari Lady Lilira, bangsawan muda yang kabur dari rumah. Dia memintamu mencari Lilira di daerah selatan, dekat Sultantree."}
+{"key":"TEXT_MANWIL005_00550_SEQ_02","src":"47c97f5928fc81ac","status":"draft","text":"Di Sultantree, kamu menemukan gadis yang kabur itu bersama seorang pria bermulut tajam yang tampaknya sangat mengenalnya. Tak lama kemudian, voidsent menyerang, dan kalian terpaksa bekerja sama melindungi Lady Lilira."}
+{"key":"TEXT_MANWIL005_00550_SEQ_03","src":"e12d78275a5acdbc","status":"draft","text":"Begitu makhluk-makhluk itu kalian kalahkan, kamu dilanda penglihatan aneh yang tidak kamu pahami artinya. Saat siuman, kamu lega melihat Lady Lilira selamat, dan rupanya ingin segera pulang ke kota. Kembalilah ke Ul'dah Dispatch Yard dan laporkan semuanya kepada Papashan."}
+{"key":"TEXT_MANWIL005_00550_SEQ_04","src":"cf3ea4a510fcf83a","status":"draft","text":"Papashan menjelaskan bahwa pria muda itu kemungkinan besar Thancred, cendekiawan yang meneliti hal-hal seputar aether. Kepala stasiun itu berterima kasih karena kamu telah melindungi Lady Lilira, dan memintamu menunjukkan kebaikan yang sama kepada warga Thanalan lainnya."}
+{"key":"TEXT_MANWIL005_00550_TODO_00","src":"79b51bbd9fe9b7e6","status":"draft","text":"Cari Lilira di dekat Sultantree."}
+{"key":"TEXT_MANWIL005_00550_TODO_01","src":"f929c1f54572b923","status":"draft","text":"Lapor kepada Papashan."}
+{"key":"TEXT_MANWIL005_00550_TODO_02","src":"f929c1f54572b923","status":"draft","text":"Lapor kepada Papashan."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_000","src":"c91805afa0e048f4","status":"draft","text":"<split(<string(gstr1)>, ,1)>, baru saja saya─ Tidak! Tidak, tak ada gunanya lagi ditutup-tutupi! Sebenarnya, sebelum saya meminta Anda mengantar pretzel itu pun, saya sudah menerima kabar yang amat meresahkan!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_001","src":"fa940533ee19fd2e","status":"draft","text":"...Dan itulah alasan <italic(1)>sebenarnya<italic(0)> saya mengutus Anda menemui para Sultansworn tadi."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_002","src":"05fc52927490c18f","status":"draft","text":"Seorang bangsawan muda dari keluarga yang <italic(1)>sangat<italic(0)> terpandang telah kabur dari rumah, dan saya diperintahkan memastikan ia pulang dengan selamat."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_003","src":"837f5e52b19b5ac6","status":"draft","text":"Para Sultansworn yang Anda temui tadi ikut membantu pencarian. Sayangnya, mereka belum menemukan jejaknya."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_004","src":"d757a6337fcc839a","status":"draft","text":"Maafkan saya karena tidak berterus terang sejak awal, tetapi kita harus berhati-hati─jika kabar hilangnya beliau tersebar, saya khawatir orang-orang dengan niat kurang terpuji akan ikut memburunya."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_005","src":"68a0ee8b728ae467","status":"draft","text":"Dan andai beliau sampai terluka, seratus kali hukuman pancung pun takkan cukup..."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_006","src":"b5fb1ae191124f6f","status":"draft","text":"Itu tidak boleh terjadi, <split(<string(gstr1)>, ,1)>. <italic(1)>Tidak boleh<italic(0)>!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_007","src":"990c2eae4d2bac7e","status":"draft","text":"Saya butuh bantuan Anda untuk menemukannya!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_008","src":"451bc129b70abbaf","status":"draft","text":"Puji the Twelve, saya tahu Anda bisa diandalkan!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_009","src":"055be5cdbd51b12e","status":"draft","text":"Yang lain sudah saya perintahkan memperluas pencarian, tetapi Thanalan begitu luas dan jumlah kami terbatas."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_010","src":"0d6bc9a5ecb7316d","status":"draft","text":"Nama bangsawan muda itu Lady Lilira. Saya ingin Anda pergi ke selatan dan mencarinya di sekitar Sultantree. Semoga berhasil!"}
+{"key":"TEXT_MANWIL005_00550_LILILA_000_15","src":"252a6e4338ee2efe","status":"draft","text":"Wahai Sultantree..."}
+{"key":"TEXT_MANWIL005_00550_000010_LILILA","src":"2d987585119ffdcd","status":"draft","text":"Wahai Sultantree, roh suci leluhurku, ampunilah kelemahanku. Kegagalanku telah menuntut harga yang mahal..."}
+{"key":"TEXT_MANWIL005_00550_000020_LILILA","src":"3ea2605d578a0225","status":"draft","text":"Tunjukkan dirimu!"}
+{"key":"TEXT_MANWIL005_00550_000030_THANCRED","src":"d42f786ace52c18d","status":"draft","text":"(-???-)Seperti titahmu, wahai Lilira."}
+{"key":"TEXT_MANWIL005_00550_000040_THANCRED","src":"9b04f6fb311527f8","status":"draft","text":"(-???-)Ampunilah hamba yang begitu egois ingin memastikan keselamatanmu."}
+{"key":"TEXT_MANWIL005_00550_000050_LILILA","src":"7351d0ea7f169372","status":"draft","text":"Seingatku, aku tak pernah meminta pengawal! Anggap saja kita tak pernah bertemu, dan lanjutkan perjalananmu."}
+{"key":"TEXT_MANWIL005_00550_000060_THANCRED","src":"2fec1e4264b13630","status":"draft","text":"(-???-)Kita sama-sama tahu itu mustahil. Di sini tak aman untukmu seorang diri."}
+{"key":"TEXT_MANWIL005_00550_000070_THANCRED","src":"08bf67ba478ce74d","status":"draft","text":"(-???-)Tak aman untuk <italic(1)>siapa pun<italic(0)>─apalagi dengan gangguan aether ini... Rasanya seolah orang-orang mati sedang mengawasi kita..."}
+{"key":"TEXT_MANWIL005_00550_000080_THANCRED","src":"346130cc98f22bbf","status":"draft","text":"(-???-)Dan kalau boleh memilih, aku lebih suka tidak menyusul mereka."}
+{"key":"TEXT_MANWIL005_00550_000090_THANCRED","src":"e26e2b40be5db2f6","status":"draft","text":"(-???-)Ah, kau pasti orang yang disebut Papashan. Selamat, kau berhasil menemukan nona kecil kami yang licin ini."}
+{"key":"TEXT_MANWIL005_00550_000100_THANCRED","src":"8c55e07f00c6324f","status":"draft","text":"(-???-)Maklumi saja Paduka Yang Gegabah ini. Soal disiplin dia kurang, tapi soal keras kepala dia berlebih."}
+{"key":"TEXT_MANWIL005_00550_000110_THANCRED","src":"4218eebaa0af5e5f","status":"draft","text":"(-???-)Aneh sekali... Aku berani sumpah kita pernah bertemu, tapi sama sekali tak ingat di mana atau kapan."}
+{"key":"TEXT_MANWIL005_00550_000120_THANCRED","src":"1be50e1c264e15ce","status":"draft","text":"(-???-)Pasti ulah hawa panas sialan ini. Sebaiknya aku pulang sebelum mulai melihat yang bukan-bukan."}
+{"key":"TEXT_MANWIL005_00550_000130_THANCRED","src":"9e57a0ef1b17b824","status":"draft","text":"(-???-)Kau ikutlah pulang bersama kami. Kepala stasiun pasti ingin berterima kasih langsung kepada pelindung Lady Lilira."}
+{"key":"TEXT_MANWIL005_00550_000140_THANCRED","src":"8bc719a914a8c6de","status":"draft","text":"(-???-)Sayang sekali, kepala stasiun harus menunggu."}
+{"key":"TEXT_MANWIL005_00550_000150_THANCRED","src":"f80f091be6a84df6","status":"draft","text":"(-???-)Lilira sayang, demi aku, tolong menjauhlah dari bahaya."}
+{"key":"TEXT_MANWIL005_00550_000160_THANCRED","src":"83eb2b0dcab80f4a","status":"draft","text":"(-???-)Dan kau, sahabatku─demi Lilira─tolong <italic(1)>jangan<italic(0)> menjauh dari bahaya!"}
+{"key":"TEXT_MANWIL005_00550_100180_MOTHERCRYSTAL","src":"244a862f69aed4b9","status":"draft","text":"Dengar... Rasakan... Pikirkan..."}
+{"key":"TEXT_MANWIL005_00550_300190_THANCRED","src":"53d667b46194282d","status":"draft","text":"(-???-)Ah, siuman juga akhirnya."}
+{"key":"TEXT_MANWIL005_00550_300200_LILILA","src":"6e40810d650d9b45","status":"draft","text":"Bersediakah kau menjelaskan apa itu tadi?"}
+{"key":"TEXT_MANWIL005_00550_300210_THANCRED","src":"68bfbde49d4432a9","status":"draft","text":"(-???-)Andai aku tahu. Yang jelas, penghuni void."}
+{"key":"TEXT_MANWIL005_00550_300220_LILILA","src":"fb7c93056c932fcd","status":"draft","text":"Voidsent? Di sini? Bagaimana mungkin?"}
+{"key":"TEXT_MANWIL005_00550_300230_THANCRED","src":"693ba9a28a5afc82","status":"draft","text":"(-???-)Pertanyaannya bukan “bagaimana”, melainkan “siapa”─lawan kita ini bukan bandit buta huruf."}
+{"key":"TEXT_MANWIL005_00550_300240_THANCRED","src":"1d6f1d9c2551d1e9","status":"draft","text":"(-???-)Jangan-jangan jawabannya datang kepadamu lewat mimpi?"}
+{"key":"TEXT_MANWIL005_00550_300250_THANCRED","src":"bbc73f6a2d1c9b91","status":"draft","text":"(-???-)Begitu makhluk itu kautumbangkan, kau sendiri tumbang tertidur. Kebanyakan aether, tak salah lagi."}
+{"key":"TEXT_MANWIL005_00550_300260_THANCRED","src":"a96288dfc724515f","status":"draft","text":"(-???-)Menarik... Tak terpikir olehku soal sang Kristal."}
+{"key":"TEXT_MANWIL005_00550_300270_THANCRED","src":"1d9efa70d551b5ed","status":"draft","text":"(-???-)Tentu saja... Ini mengubah segalanya."}
+{"key":"TEXT_MANWIL005_00550_300280_THANCRED","src":"c3ed1d9c153cbdb8","status":"draft","text":"(-???-)Hm? Oh, aku cuma berpikir keras-keras. Pokoknya, tak ada waktu yang boleh terbuang. Aku harus kembali dan melaporkan ini sekarang juga."}
+{"key":"TEXT_MANWIL005_00550_300290_THANCRED","src":"a5b12058aedee71f","status":"draft","text":"(-???-)Lady Lilira kuserahkan ke tanganmu yang cakap!"}
+{"key":"TEXT_MANWIL005_00550_300300_LILILA","src":"8e7fb8f6a75017c6","status":"draft","text":"<italic(1)>Berani-beraninya<italic(0)> kalian mengoperku seperti bayi dalam bedungan!"}
+{"key":"TEXT_MANWIL005_00550_300310_LILILA","src":"31bee5163007e59c","status":"draft","text":"Aku akan pulang dan memberi tahu mereka <italic(1)>sendiri<italic(0)>!"}
+{"key":"TEXT_MANWIL005_00550_300320_THANCRED","src":"03a2056822fac3af","status":"draft","text":"(-???-)Sesuai kehendakmu, Paduka Yang Gegabah."}
+{"key":"TEXT_MANWIL005_00550_300330_THANCRED","src":"888cb0aff58dc764","status":"draft","text":"(-???-)Firasatku, tak lama lagi kita akan bertemu lagi."}
+{"key":"TEXT_MANWIL005_00550_300340_THANCRED","src":"7b054759349a6d24","status":"draft","text":"(-???-)Sampai saat itu, usahakan jangan tertidur, ya!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_020","src":"8931a1b6b067bd63","status":"draft","text":"Syukur kepada para dewa, Anda sudah kembali! Kami semua cemas sekali!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_021","src":"3762cf53aa28bd92","status":"draft","text":"Anda <italic(1)>tentu<italic(0)> sadar apa jadinya jika orang semulia Anda sampai terluka─atau lebih buruk lagi?"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_022","src":"2ca19f2a2f32b8e7","status":"draft","text":"Wah, Yang Mulia sultana akan <italic(1)>hancur hatinya<italic(0)> karena duka─begitu pula rakyatnya! Saya berani bilang mereka akan menangis di jalanan!"}
+{"key":"TEXT_MANWIL005_00550_LILILA_023","src":"a90da0d733ef89c2","status":"draft","text":"Tapi aku memang sudah memberimu alasan untuk menangis, Papashan...kau dan rakyat Ul'dah..."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_024","src":"739a2aa61c73ea12","status":"draft","text":"Saya mohon, Yang─ Anda tidak boleh berkata begitu! Kami akan menemukannya, saya bersumpah!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_025","src":"4a5e1762194b1883","status":"draft","text":"Bukan hak saya untuk menuntut, N-Nona, tetapi saya memohon, <italic(1)>tolong<italic(0)> jauhilah bahaya."}
+{"key":"TEXT_MANWIL005_00550_LILILA_026","src":"de40e885c80fc0be","status":"draft","text":"...Maafkan aku karena membuatmu cemas, Papashan. Mulai sekarang, aku takkan bepergian tanpa pengawal."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_027","src":"78f6254cad861476","status":"draft","text":"Terima kasih tak terhingga, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_028","src":"b8ae434ae78e92d9","status":"draft","text":"Saya dengar Anda bertarung dengan gagah berani melindungi Lady Lilira dari serangan voidsent."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_029","src":"d33dc8878d2b5568","status":"draft","text":"Atas jasa sebesar itu, Anda pantas menerima seluruh isi ruang harta istana. Sayangnya, hanya tanda terima kasih kecil ini yang bisa saya berikan."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_030","src":"0b7ea1eb3c27ec69","status":"draft","text":"...Hm? Pria bermulut tajam dengan alat aneh terikat di bahunya?"}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_031","src":"c65ae23b2d9367da","status":"draft","text":"Rupanya Anda bertemu Thancred. Dia cendekiawan yang sehari-hari menyelidiki keganjilan pada aether. Agak terlalu gemar mendengar suaranya sendiri untuk selera saya, tetapi sama sekali tidak berbahaya."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_032","src":"8ab478acea16cc31","status":"draft","text":"Sedangkan Anda, <split(<string(gstr1)>, ,1)>─petualang seperti Andalah yang kami butuhkan di sini."}
+{"key":"TEXT_MANWIL005_00550_PAPASHAN_033","src":"dec6f40ba0817b04","status":"draft","text":"Semoga Anda menunjukkan kebaikan yang sama kepada warga Thanalan, seperti yang Anda tunjukkan kepada kami hari ini."}
+{"key":"TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_TITLE","src":"f0f7bd6fb22b0d35","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“MANWIL005”?"}
+{"key":"TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL005_00550_SCENE00002_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL005_00550_SYSTEM_000_40","src":"ca5aad58d8bcbf56","status":"draft","text":"Kamu akan memasuki pertempuran instance. Pertempuran instance hanya terjadi dalam quest dan misi tertentu."}
+{"key":"TEXT_MANWIL005_00550_SYSTEM_000_41","src":"cb5ea54298587f6a","status":"draft","text":"Luangkan waktu untuk membaca informasi di jendela Bantuan Aktif sebelum menjawab panggilan tugas."}
+{"key":"TEXT_MANWIL005_00550_QIB_TODO001","src":"1cfc49b52a42383f","status":"draft","text":"Kalahkan para blanga!"}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_SQ_01_01","src":"db2e76c82b14a4c7","status":"draft","text":"Ayo, kita layani tamu tak diundang ini!"}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_SQ_02_01","src":"187e6589fb1f95ab","status":"draft","text":"Bagus sekali, dia bawa teman!"}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_SQ_02_02","src":"2f581d21949f1a29","status":"draft","text":"Serahkan yang besar padaku! Sisanya urusanmu!"}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_SQ_02_03","src":"ba261f7283eaf8f8","status":"draft","text":"Jangan jauh-jauh kalau mau kusembuhkan!"}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_SQ_03_01","src":"f3e239c4bbafa6c4","status":"draft","text":"Masih ada lagi!?<br>Aduh, keramahan kami pun ada batasnya!"}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_SQ_HP15","src":"1bf686777b60d362","status":"draft","text":"Sedikit lagi..."}
+{"key":"TEXT_MANWIL005_00550_THANCRED_BATTLETALK_PLAYER_ALMOST_DOWN","src":"a77ad32bd1c2168a","status":"draft","text":"Hei, bertahanlah!"}

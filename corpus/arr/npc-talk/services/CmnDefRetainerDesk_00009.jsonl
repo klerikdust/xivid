@@ -1,0 +1,377 @@
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DEFAULT_TALK_1","src":"1ac899e7437dc8dd","status":"draft","text":"Salam! Pasti Anda menemui saya untuk urusan retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DEFAULT_TALK_2","src":"70d2ac04b8ae10c9","status":"draft","text":"Retainer adalah pemuda-pemudi rajin yang akan membantu mengurus hasil rampasan Anda sehabis membantai naga, atau apa pun yang biasa dikerjakan para petualang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DEFAULT_TALK_3","src":"12603541f6165c2e","status":"draft","text":"Sayangnya, membunuh seekor eft saja Anda tampaknya belum sanggup, apalagi naga. Jadi saya terpaksa menolak permohonan apa pun untuk mempekerjakan retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DEFAULT_TALK_4","src":"c760c1b969f4d70c","status":"draft","text":"Tapi kalau nama Anda sudah dikenal di kota ini, apa pun yang Anda perlukan akan saya sediakan. Bagaimana kalau Anda mulai dengan kembali ke Adventurers' Guild dan mencari tahu apakah ada pekerjaan di sana?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_TITLE","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_TALK","src":"fa7655530280af0e","status":"draft","text":"Mengobrol."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_CREATE","src":"f9db0765c41f6352","status":"draft","text":"Pekerjakan retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REMOVE","src":"27e96a8b7b3f8b31","status":"draft","text":"Berhentikan retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REMAKE","src":"6bce6b7917605de0","status":"draft","text":"Ubah penampilan dan nama panggilan retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_EXPLANATION","src":"496a273c14ba11c7","status":"draft","text":"Tanyakan soal retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_JOBCHANGE","src":"3d26f26a87064522","status":"draft","text":"Tanyakan soal job retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_CHECK_CASHBACK","src":"e4a6396eaf1f1e47","status":"draft","text":"Lihat tarif pajak market."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_CANCEL","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_LIMSA","src":"4b6aca5fd5c91ab6","status":"draft","text":"Kirim retainer ke Limsa Lominsa."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_GRIDANIA","src":"98144fda6fb2fb4e","status":"draft","text":"Kirim retainer ke Gridania."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_ULDAH","src":"ddb2f30d51f9e248","status":"draft","text":"Kirim retainer ke Ul'dah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_ISHGARD","src":"46dfba931d7f815e","status":"draft","text":"Kirim retainer ke Ishgard."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_TOWN40","src":"1f37b98a0b2d9287","status":"draft","text":"Kirim retainer ke Kugane."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_OLDSHARLAYAN","src":"3f33f89364f62312","status":"draft","text":"Kirim retainer ke Old Sharlayan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_REGISTER_VER70","src":"ba3543a898d92e29","status":"draft","text":"Kirim retainer ke Tuliyollal."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_EXPLANATION_MENU_TITLE","src":"8e6274f364d6624e","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_EXPLANATION_MENU_WHAT_IS","src":"f0e9fc32fb5cc31c","status":"draft","text":"Siapa itu retainer?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_EXPLANATION_MENU_ABOUT","src":"65f534308a653b8d","status":"draft","text":"Jasa apa saja yang diberikan retainer?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_EXPLANATION_MENU_CALL","src":"b792ecbce1eb721a","status":"draft","text":"Bagaimana cara memanggil retainer?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_BACK","src":"67e1bca0889ba21c","status":"draft","text":"Tidak ada"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ABOUT_TALK_01","src":"3c81c8b270ca9a07","status":"draft","text":"Retainer adalah orang-orang yang menawarkan jasanya demi upah. Mereka memang jarang secerdas petualang seperti Anda, tapi mereka terbiasa dengan pekerjaan remeh─pekerjaan yang bagi kaum Anda mungkin hanya membuang waktu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ABOUT_TALK_02","src":"a3a7be1c2e16fb97","status":"draft","text":"Retainer bisa memberi beragam jasa, dari mengurus barang sampai menjaga gil Anda. Oh, dan soal upah, Anda tak perlu cemas. Adventurers' Guild bukan hanya menanggung gajinya, tapi juga mengganti barang yang hilang, seandainya suatu pagi Anda terbangun dan mendapati harta serta retainer Anda sama-sama raib."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ITEMS_GIL_TALK_01","src":"13cf7f1538501880","status":"draft","text":"Retainer juga sering diminta mengurus barang yang dijual di pasar─urusan yang malas dikerjakan sendiri oleh banyak petualang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ITEMS_GIL_TALK_02","src":"fda9958f671dc0aa","status":"draft","text":"Kalau Anda ingin merasakan sendiri suasana pasar, silakan datangi salah satu market board di dekat sini."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CALL_TALK_01","src":"e20bc56aeb1d48c0","status":"draft","text":"Retainer yang Anda pekerjakan bisa dipanggil kapan saja dengan lonceng khusus, seperti yang ada di dekat sini."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CALL_TALK_02","src":"fdde5299a8ffb2c7","status":"draft","text":"Summoning bell juga ada di berbagai penjuru negeri, di tempat-tempat ramai seperti pasar kota dan penginapan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_TITLE","src":"54eab8b37981eeb1","status":"draft","text":"Tarif Pajak Market Saat Ini:"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_LIMSA","src":"2d2c314ab4c249fa","status":"draft","text":"Limsa Lominsa: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_GRIDANIA","src":"0dc84ba16259077a","status":"draft","text":"Gridania: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_ULDAH","src":"87ab8813e4e53744","status":"draft","text":"Ul'dah: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_ISHGARD","src":"5f86f2aa8d8c7463","status":"draft","text":"Ishgard: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_TOWN40","src":"32a528864e1143b4","status":"draft","text":"Kugane: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK","src":"b53f7b7d57b0f14c","status":"draft","text":"<sheet(Town,lnum1,0)>: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_LIMSA","src":"9f5d64a22aff6a24","status":"draft","text":"Pajak barang yang dijual di market Limsa Lominsa diturunkan menjadi <num(lnum2)>% sampai <settime(lnum3)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_GRIDANIA","src":"1e0ced41c7e147e1","status":"draft","text":"Pajak barang yang dijual di market Gridania diturunkan menjadi <num(lnum2)>% sampai <settime(lnum3)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ULDAH","src":"ef5d74eede7f356d","status":"draft","text":"Pajak barang yang dijual di market Ul'dah diturunkan menjadi <num(lnum2)>% sampai <settime(lnum3)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ISHGARD","src":"69c311852c64283b","status":"draft","text":"Pajak barang yang dijual di market Ishgard diturunkan menjadi <num(lnum2)>% sampai <settime(lnum3)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_TOWN40","src":"d8a409d00a54b93f","status":"draft","text":"Pajak barang yang dijual di market Kugane diturunkan menjadi <num(lnum2)>% sampai <settime(lnum3)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK","src":"b78b4940ff70c6fc","status":"draft","text":"Pajak barang yang dijual di market <sheet(Town,lnum1,0)> diturunkan menjadi <num(lnum4)>% sampai <settime(lnum2)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_CASHBACK_LIMSA","src":"613c86a92eebf12c","status":"draft","text":"Pajak barang yang dijual di market Limsa Lominsa mengikuti tarif normal, <num(lnum1)>%."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_CASHBACK_GRIDANIA","src":"944e0cb8eae134f3","status":"draft","text":"Pajak barang yang dijual di market Gridania mengikuti tarif normal, <num(lnum1)>%."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_CASHBACK_ULDAH","src":"c9b0643a742f5351","status":"draft","text":"Pajak barang yang dijual di market Ul'dah mengikuti tarif normal, <num(lnum1)>%."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_CASHBACK_ISHGARD","src":"6994e54f4be3a260","status":"draft","text":"Pajak barang yang dijual di market Ishgard mengikuti tarif normal, <num(lnum1)>%."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_CASHBACK_TOWN40","src":"bbdb822f190b6b90","status":"draft","text":"Pajak barang yang dijual di market Kugane mengikuti tarif normal, <num(lnum1)>%."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_CASHBACK","src":"f7ffe212bc535247","status":"draft","text":"Pajak barang yang dijual di market <sheet(Town,lnum1,0)> mengikuti tarif normal, <num(lnum2)>%."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_ASK_ABOUT","src":"aecc9374f9dd0156","status":"draft","text":"Pelajari soal Pajak Market"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_EXPLANATION","src":"02e0049e6094449b","status":"draft","text":"Supaya pasarnya lebih menarik bagi calon penjual, setiap kota sering menurunkan persentase pajak yang dipungut dari tiap penjualan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CASHBACK_CAUTION","src":"2a07787884f28189","status":"draft","text":"Masa penurunan pajak bisa berakhir lebih cepat dari yang tertera kalau area perlu pemeliharaan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CREATE_TALK_01","src":"2108fb8768c7e06e","status":"draft","text":"Menurut catatan kami, Anda boleh mempekerjakan hingga <num(lnum1)> retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_RETAINERS_TALK","src":"56e3af50ccbb5728","status":"draft","text":"Saat ini Anda belum mempekerjakan retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_HAVE_RETAINERS_TALK","src":"fa96a5a9fd64fa1b","status":"draft","text":"Saat ini Anda mempekerjakan <num(lnum1)> retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CUSTOMIZE_WARNING","src":"91b4dad226788c62","status":"draft","text":"Selama mengatur penampilan retainer, kamu tidak bisa berkomunikasi dengan pemain lain atau melakukan kegiatan lain."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CUSTOMIZE_TALK","src":"73a5dd0b32605f5d","status":"draft","text":"Bagus sekali. Daftar kami memuat cukup banyak pria dan wanita, jadi silakan gambarkan retainer yang Anda inginkan, sampai ke hal yang sekecil-kecilnya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DUTY_FINDER_WARNING","src":"c81b3ee849c887b4","status":"draft","text":"Memulai pembuatan retainer akan otomatis membatalkan pendaftaran Pencari Duty-mu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DUTY_FINDER_CONFIRM","src":"ff35fb065d78ebe3","status":"draft","text":"Batalkan pendaftaran duty dan pekerjakan retainer?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_TALK","src":"4560897ad96350d6","status":"draft","text":"Ada beberapa retainer yang persis seperti gambaran Anda. Anehnya, kepribadian mereka sangat bertolak belakang. Kalau Anda berkenan menyebutkan yang Anda sukai, saya akan sangat terbantu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_TITLE","src":"9687496ded4df66b","status":"draft","text":"Pilih kepribadian retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_CHEERFUL","src":"86be8208a370f147","status":"draft","text":"Sopan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_WILD","src":"87e51e57aba66b78","status":"draft","text":"Kasar."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_COOLHEADED","src":"16cbde63b79034b2","status":"draft","text":"Serius."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_CAREFREE","src":"2fd59501df49399c","status":"draft","text":"Santai."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_PROBLEMATIC","src":"b6d8702323769fb0","status":"draft","text":"Mandiri."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_PLAYFUL","src":"686c3853f74aab89","status":"draft","text":"Ceria."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CHECK_PERSONALITY_ENTER","src":"aa83be00b4c5e191","status":"draft","text":"Baiklah, saya punya orang yang cocok. Saat dipanggil, retainer ini akan menyapa Anda seperti ini:"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CHECK_PERSONALITY_LEAVE","src":"d2033b223c13c07f","status":"draft","text":"Dan saat dipersilakan pergi, retainer ini akan berpamitan seperti ini:"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CHECK_PERSONALITY_CONFIRM","src":"59676eb8f03a7277","status":"draft","text":"Pekerjakan retainer ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NAME_ASK","src":"15ae521444cb4756","status":"draft","text":"Bagus sekali. Sudah menjadi kebiasaan pula untuk memberi retainer sebutan buatan sendiri─nama panggilan, begitulah. Menurut pengalaman kami, ini mempererat hubungan klien dengan retainer-nya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NAME_PROMPT_TITLE","src":"0c9854c3fee525b5","status":"draft","text":"Nama Panggilan Retainer"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NAME_PROMPT_MESSAGE0","src":"c77d2255c2a4efbf","status":"draft","text":"Beri nama panggilan untuk retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NAME_PROMPT_MESSAGE1","src":"bc8df7ef20378899","status":"draft","text":"Nama minimal 3 karakter dan boleh berisi huruf, apostrof, dan tanda hubung. Namun, tanda hubung tidak boleh dipakai berurutan atau diletakkan tepat sebelum atau sesudah apostrof."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CANCEL_CONFIRM","src":"378738b00c2c819c","status":"draft","text":"Yakin ingin membatalkan proses perekrutan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CREATE_CONFIRM","src":"6250044384b48304","status":"draft","text":"Gunakan jasa <string(lstr1)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_CREATE","src":"e03a0b263e4d61e4","status":"draft","text":"Pekerjakan retainer?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_CREATE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_CREATE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CREATING_RETAINER","src":"4226eda55ba18736","status":"draft","text":"Mohon tunggu sebentar, saya siapkan dulu dokumennya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CREATE_SUCCESS_01","src":"13f8714fecd582f3","status":"draft","text":"Selamat! <head(<string(lstr1)>)> kini bekerja untuk Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CREATE_SUCCESS_02","src":"c76d924c5532fe69","status":"draft","text":"Retainer baru Anda bisa dipanggil dengan lonceng di dekat sini."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CREATE_SUCCESS_03","src":"9386e4f33555651d","status":"draft","text":"Kalau ada pertanyaan atau permintaan lain, jangan ragu menyampaikannya kepada saya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_CREATE_FAILED_NAME","src":"e5b27f1b9eb5fff5","status":"draft","text":"Nama yang kamu pilih tidak tersedia. Pilih nama lain."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_CREATE_FULL","src":"737795ccaa894e5e","status":"draft","text":"Maaf, Anda tidak bisa mempekerjakan retainer lagi."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_CREATE_CANCEL","src":"358bc37330840f8f","status":"draft","text":"Dimengerti. Kalau Anda berubah pikiran, bicaralah lagi dengan saya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_LIMSA_01","src":"273650d43f274763","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Limsa Lominsa."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_LIMSA","src":"979f1ace272a193e","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Limsa Lominsa?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_LIMSA","src":"8cfb609875cbc2f7","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Limsa Lominsa."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_LIMSA","src":"4c8401e10932a922","status":"draft","text":"Retainer itu sudah berada di Limsa Lominsa."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_GRIDANIA_01","src":"6c95b7d39d6ea17e","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Gridania."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_GRIDANIA","src":"cc6da25bc035ba8a","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Gridania?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_GRIDANIA","src":"3653e30bd349026f","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Gridania."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_GRIDANIA","src":"9291174d0c79d1bd","status":"draft","text":"Retainer itu sudah berada di Gridania."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_ULDAH_01","src":"2aee100faeef197a","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Ul'dah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_ULDAH","src":"2a472987405fce73","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Ul'dah?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_ULDAH","src":"28410434a4533b39","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Ul'dah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_ULDAH","src":"893efd34e7087fac","status":"draft","text":"Retainer itu sudah berada di Ul'dah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_ISHGARD_01","src":"218ee2e7c8431d4d","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Ishgard."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_ISHGARD","src":"76b7be9a61d6d45c","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Ishgard?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_ISHGARD","src":"1fcd2c729376285c","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Ishgard."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_ISHGARD","src":"dad4bf5ba01c1c5d","status":"draft","text":"Retainer itu sudah berada di Ishgard."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_TOWN40_01","src":"48157d76a64987cd","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Kugane."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_TOWN40","src":"86461a39845d7632","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Kugane?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_TOWN40","src":"7e486cf6b680e8ca","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Kugane."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_TOWN40","src":"48ec68fd8aa221ea","status":"draft","text":"Retainer itu sudah berada di Kugane."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_OLDSHARLAYAN_01","src":"ec1bd04f8505b101","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Old Sharlayan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_OLDSHARLAYAN","src":"5f5da7b032678374","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Old Sharlayan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_OLDSHARLAYAN","src":"931f9adfb5b45a9d","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Old Sharlayan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_OLDSHARLAYAN","src":"b1f241d97f8fc783","status":"draft","text":"Retainer itu sudah berada di Old Sharlayan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_TALK_VER70_01","src":"ac3f1bff58a4a4bf","status":"draft","text":"Pilih retainer yang mau kamu kirim ke market Tuliyollal."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_VER70","src":"1b627b7fb58a7c2f","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Tuliyollal?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_SUCCESS_VER70","src":"00d3091e0995b5b8","status":"draft","text":"<head(<string(lstr1)>)> telah dikirim ke Tuliyollal."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ALREADY_VER70","src":"32833a32e3240024","status":"draft","text":"Retainer itu sudah berada di Tuliyollal."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_ASK_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMAKE_RETAINER_EXPLANATION","src":"54def3d6ef468f3d","status":"draft","text":"Anda...tidak puas dengan salah satu retainer Anda? Baiklah. Kalau Anda berkenan memberi tahu retainer mana yang mengecewakan, kita bisa memulai proses peninjauan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMAKE_RETAINER_TALK","src":"c2d058f78f99921e","status":"draft","text":"Anda bisa mengganti nama panggilan retainer atau menyuruhnya mengunjungi aesthetician kapan saja. Kalau Anda menginginkan perubahan yang lebih besar pada penampilan atau kepribadiannya, retainer vocate akan membantu mencarikan pengganti dengan keahlian dan pengalaman setara."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMAKE","src":"c3806526419a23ad","status":"draft","text":"Tinjau ulang kriteria untuk <head(<string(lstr1)>)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMAKE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMAKE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMAKE_CANCEL","src":"e6adfa7d333a0766","status":"draft","text":"Jadi, Anda <italic(1)>memang<italic(0)> sudah puas dengan retainer Anda? Dimengerti. Silakan bicara lagi dengan saya kalau selera Anda berubah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_DUTY_FINDER_CONFIRM_REMAKE","src":"6e52aa44f3e1833b","status":"draft","text":"Batalkan pendaftaran duty dan tinjau ulang retainer-mu?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMAKE_TALK","src":"ac27cff5c6751924","status":"draft","text":"Baiklah. Pertama-tama, mari kita tinjau penampilan retainer Anda saat ini. Tolong jelaskan dengan rinci bagian mana yang kurang berkenan, dan seperti apa yang Anda inginkan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_PERSONALITY_TALK_REMAKE","src":"91974dc336b1e9bb","status":"draft","text":"Begitu, ya... Selanjutnya, mohon pastikan kepribadian yang Anda sukai. “Retainer yang tepat untuk orang yang tepat,” begitu kami biasa berkata."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CHECK_PERSONALITY_REMAKE_ENTER","src":"00c8e3489b7c1036","status":"draft","text":"Supaya tidak ada salah paham, beginilah cara retainer Anda akan menyapa Anda:"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CHECK_PERSONALITY_CONFIRM_REMAKE","src":"3aa5123a1273250d","status":"draft","text":"Kamu sudah puas dengan kepribadian ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NAME_ASK_REMAKE","src":"848d66b841430db3","status":"draft","text":"Dimengerti. Terakhir, saya perlu memastikan nama panggilan untuk retainer Anda. Anda boleh mendaftarkan nama yang sama kalau mau."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CANCEL_CONFIRM_REMAKE","src":"8bec8d98870bfc55","status":"draft","text":"Yakin ingin membatalkan proses peninjauan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMAKE_CONFIRM","src":"670ac58c93feb56e","status":"draft","text":"Selesaikan peninjauan <string(lstr1)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMEKE_RETAINER","src":"4226eda55ba18736","status":"draft","text":"Mohon tunggu sebentar, saya siapkan dulu dokumennya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_EQUIP_HAVE_RETAINER","src":"4e9598aac2684936","status":"draft","text":"Maaf, tapi Anda harus menyuruh retainer Anda melepas semua perlengkapannya dulu. Tindakan pencegahan yang perlu, mengingat kejadian-kejadian yang lalu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_VENTURE_RETAINER","src":"f0f3df7dbd347225","status":"draft","text":"Menurut catatan kami, retainer Anda sedang menjalankan venture. Selama belum selesai, sayangnya kami tidak bisa memulai proses peninjauan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMAKE_FAILED","src":"c6d093b83ccc9825","status":"draft","text":"Karena keadaan yang tak terduga, kami belum bisa meninjau retainer Anda saat ini."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMAKE_SUCCESS_01","src":"429c02e2d4fd6c4a","status":"draft","text":"Dengan senang hati saya kabarkan bahwa peninjauan Anda sudah diproses, dan <string(lstr1)> kini siap melayani Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMAKE_SUCCESS_02","src":"5a39c0fb325ee0c7","status":"draft","text":"Retainer Anda bisa dipanggil dengan lonceng di dekat sini."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMOVE_RETAINER_EXPLANATION","src":"3f395036a6b45d73","status":"draft","text":"Baiklah. Mohon tunggu sebentar, saya carikan dulu dokumen Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_NO_RETAINERS_AVAILABLE","src":"d2284369eead31c6","status":"draft","text":"Sepertinya saat ini tidak ada retainer yang bekerja untuk Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMOVE_RETAINER_TALK","src":"3da55aee5193a699","status":"draft","text":"Pastikan retainer yang mau kamu berhentikan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMOVE","src":"d2df3b65da79fdc5","status":"draft","text":"Berhentikan <head(<string(lstr1)>)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMOVE_HASHOUSE","src":"dada659b86902960","status":"draft","text":"Berhentikan <head(<string(lstr1)>)>?<br>Perhatikan bahwa retainer yang ditempatkan di estate tidak akan dipindahkan secara otomatis."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMOVE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_REMOVE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMOVE_SUCCESS","src":"a027a81fe7a01c5b","status":"draft","text":"<head(<string(lstr1)>)> telah diberhentikan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMOVE_FAILED_INVENTORY","src":"97d439604220fe48","status":"draft","text":"Menurut catatan kami, retainer yang ingin Anda berhentikan masih memegang sejumlah barang Anda, dan mungkin sebagian sedang dijual di pasar."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMOVE_FAILED_INVENTORY2","src":"92a6cefc92d6ccdc","status":"draft","text":"Anda harus mengambil dulu barang-barang itu sebelum saya bisa menyetujui pemberhentiannya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMOVE_CANCEL","src":"575cad063c76a168","status":"draft","text":"Dimengerti. Retainer itu tetap bekerja untuk Anda. Bicaralah lagi dengan saya kalau Anda berubah pikiran."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_MENU_TITLE","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_MENU_HOWTO","src":"0824311889144455","status":"draft","text":"Tanyakan cara memberi job pada retainer."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_MENU_RELATION","src":"ab97c42fedc9c167","status":"draft","text":"Tanyakan syarat job."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_MENU_OBTAIN","src":"9a4dbf30820b88df","status":"draft","text":"Beli satu eksemplar <italic(1)>Modern Vocation<italic(0)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_MENU_CANCEL","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_HOWTO_TALK_01","src":"d60c3943e78fa63e","status":"draft","text":"Atas permintaan banyak orang, kami telah menyusun buku panduan lengkap untuk membantu klien yang ingin melatih retainer-nya dalam tradisi kuno atau langka."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_HOWTO_TALK_02","src":"7ceaa0798d470a0a","status":"draft","text":"Untuk memberi <colortype(500)><edgecolortype(501)>job<edgecolortype(0)><colortype(0)> pada retainer, Anda harus lebih dulu memiliki <ennoun(Item,3,lnum1,1,1)>, yang bisa dibeli dari retainer vocate seharga 40 venture."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_HOWTO_TALK_03","src":"e64958d0f9d8175e","status":"draft","text":"Selain itu, Anda sendiri harus sudah mencapai level 50 pada job yang ingin Anda berikan. Perlu diingat, job yang bisa diberikan bergantung pada class retainer. Limited job tidak tersedia."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_JOB_HOWTO_TALK_04","src":"a74920d6ef513a0b","status":"draft","text":"Kalau Anda ingin memberi retainer level 50 sebuah job yang saat ini tidak tersedia, class-nya harus direset dan diganti."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RELATION_TALK_01","src":"f355880a387e4680","status":"draft","text":"Seperti yang mungkin Anda tahu, retainer butuh pengalaman tertentu sebelum bisa berlatih dalam tradisi yang lebih tinggi."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RELATION_MENU_TITLE","src":"c22cc9f3e7cd1075","status":"draft","text":"Pilih class."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RELATION_MENU_CANCEL","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_TALK_01","src":"badf74b14daac6d1","status":"draft","text":"Retainer dengan class <sheet(ClassJob,lnum1,0)> bisa berlatih dalam tradisi berikut:"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_MENU_TITLE","src":"90bc05b363504080","status":"draft","text":"Pilih job."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_MENU_CANCEL","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_TALK_10","src":"46e0c1539c22e334","status":"draft","text":"Untuk memberi retainer job <sheet(ClassJob,lnum1,0)>, Anda sendiri harus lebih dulu mencapai level 50 sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>. Selain itu, retainer Anda harus sudah mencapai level 30 sebagai <if([lnum2==10],<sheet(ClassJob,lnum2,0)>,<if([lnum2==14],<sheet(ClassJob,lnum2,0)>,<if([lnum2==5],<sheet(ClassJob,lnum2,0)>,<if([lnum2==26],<sheet(ClassJob,lnum2,0)>,<if([lnum2==33],<sheet(ClassJob,lnum2,0)>,<sheet(ClassJob,lnum2,0)>)>)>)>)>)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_TALK_20","src":"4db0d04c31b60bcf","status":"draft","text":"Untuk memberi retainer job <sheet(ClassJob,lnum1,0)>, Anda sendiri harus lebih dulu mencapai level 50 sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>. Selain itu, retainer Anda harus sudah mencapai level 50 sebagai Disciple of War atau Magic."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_TALK_30","src":"462be1da8ddf9b2c","status":"draft","text":"Untuk memberi retainer job <sheet(ClassJob,lnum1,0)>, Anda sendiri harus lebih dulu mencapai level 60 sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>. Selain itu, retainer Anda harus sudah mencapai level 60 sebagai Disciple of War atau Magic."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_TALK_40","src":"0b2162f770ba5e9e","status":"draft","text":"Untuk memberi retainer job <sheet(ClassJob,lnum1,0)>, Anda sendiri harus lebih dulu mencapai level 70 sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>. Selain itu, retainer Anda harus sudah mencapai level 70 sebagai Disciple of War atau Magic."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_CONDITIONS_TALK_50","src":"df2d21a87b0e6f1a","status":"draft","text":"Untuk memberi retainer job <sheet(ClassJob,lnum1,0)>, Anda sendiri harus lebih dulu mencapai level 80 sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>. Selain itu, retainer Anda harus sudah mencapai level 80 sebagai Disciple of War atau Magic."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_HAS_ALREADY","src":"9fe36315782714f7","status":"draft","text":"Ehem. Kalau saya tidak salah, bukankah Anda sudah punya buku itu?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_TALK_01","src":"31d96d44934dad2a","status":"draft","text":"Kamu sudah memiliki <italic(1)>Modern Vocation<italic(0)>. Kamu bisa memanggil retainer dan memberinya job, asalkan syaratnya terpenuhi."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_SCROLL_TRADE","src":"a519924fc6937caa","status":"draft","text":"Tukar 40 venture dengan <ennoun(Item,3,lnum1,1,1)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_SCROLL_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_SCROLL_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_FULL_BAG","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_SHORTAGE_COIN","src":"b48e3abe9d7f312a","status":"draft","text":"Tidak bisa membeli <ennoun(Item,3,lnum1,1,1)>. Venture-mu tidak cukup."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_SHORTAGE_EXCHANGE_GUIDE","src":"475d433ca3c312ad","status":"draft","text":"Kalau kamu punya venture promissory note, kamu bisa menukarnya dengan venture lewat Calamity salvager."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_TRADE_TALK_01","src":"ae853f4301141580","status":"draft","text":"Kamu menukar 40 venture dengan <ennoun(Item,3,lnum1,1,1)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_TRADE_TALK_02","src":"ddf4acd57eda34e8","status":"draft","text":"Sekarang kamu bisa memanggil retainer dan memberinya job, asalkan syaratnya terpenuhi."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_MALE_TYPE1","src":"2892a18bcc71a33e","status":"draft","text":"(-Polite Hyuran Male-)Saya sudah datang, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_MALE_TYPE2","src":"e7f8c162cf5fff49","status":"draft","text":"(-Rough Hyuran Male-)Santai, biar aku yang urus."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_MALE_TYPE3","src":"43bc08b5c6b8d5ba","status":"draft","text":"(-Serious Hyuran Male-)Anda memanggil?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_MALE_TYPE4","src":"2efcfdbbeb7a2005","status":"draft","text":"(-Carefree Hyuran Male-)Ya? \\<menghela napas> Semoga ini nggak lama..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_MALE_TYPE5","src":"6bf1b770d29c9d82","status":"draft","text":"(-Independent Hyuran Male-)Mau lihat cara seorang ahli berdagang di bazar?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_MALE_TYPE6","src":"9912bbdf531f050c","status":"draft","text":"(-Lively Hyuran Male-)Halo, halo! Ada yang memanggil?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_FEMALE_TYPE1","src":"afe906460f5d2cf5","status":"draft","text":"(-Polite Hyuran Female-)Siap melayani Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_FEMALE_TYPE2","src":"835ae4bf716b70a8","status":"draft","text":"(-Rough Hyuran Female-)Mau apa kali ini, Sayang?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_FEMALE_TYPE3","src":"69ba1972d7e00ffe","status":"draft","text":"(-Serious Hyuran Female-)Apa yang Anda perlukan?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_FEMALE_TYPE4","src":"f4f6b27412d70082","status":"draft","text":"(-Carefree Hyuran Female-)Maaf sudah membuat Anda menunggu, <if(gnum4,Nona,Tuan)>. Maaf sekali, sungguh."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_FEMALE_TYPE5","src":"371ebae9d29beeb4","status":"draft","text":"(-Independent Hyuran Female-)Cepat sedikit, aku masih punya urusan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HYURAN_FEMALE_TYPE6","src":"0592cf562a7f1c2c","status":"draft","text":"(-Lively Hyuran Female-)Wah, ini dia klien kesayanganku! Selalu senang ketemu Anda, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_MALE_TYPE1","src":"ba466fdb20f5bc5d","status":"draft","text":"(-Polite Elezen Male-)Ya, <if(gnum4,Nona,Tuan)>? Apa perintah Anda?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_MALE_TYPE2","src":"34ddf0c4e230ce47","status":"draft","text":"(-Rough Elezen Male-)Apa agenda kita, Bos? Menguras gil hasil keringat orang-orang lugu?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_MALE_TYPE3","src":"9d4fbce19d400e88","status":"draft","text":"(-Serious Elezen Male-)Saya sudah datang. Silakan mulai."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_MALE_TYPE4","src":"d9ec5d75ccc62532","status":"draft","text":"(-Carefree Elezen Male-)Oh, halo. Ada angin apa ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_MALE_TYPE5","src":"331522baa7a48649","status":"draft","text":"(-Independent Elezen Male-)Aku datang untuk urusan bisnis, dan hanya bisnis."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_MALE_TYPE6","src":"e97b50f65f877cbe","status":"draft","text":"(-Lively Elezen Male-)Anda tampak sehat, <if(gnum4,Nona,Tuan)>. Apa yang bisa saya bantu pada <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> yang cerah ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_FEMALE_TYPE1","src":"475b9420a60bf251","status":"draft","text":"(-Polite Elezen Female-)Apa yang harus saya kerjakan, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_FEMALE_TYPE2","src":"87b4fbae99a2273c","status":"draft","text":"(-Rough Elezen Female-)Biasanya aku yang memanggil, dan orang lain yang menunggu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_FEMALE_TYPE3","src":"61bbb5baa54109d2","status":"draft","text":"(-Serious Elezen Female-)Ada yang bisa saya bantu?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_FEMALE_TYPE4","src":"014950b162f3c1b6","status":"draft","text":"(-Carefree Elezen Female-)Aduh, kenapa harus memanggilku di saat begini...?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_FEMALE_TYPE5","src":"471e5efc593901c7","status":"draft","text":"(-Independent Elezen Female-)Pasti ada penjelasan yang bagus kenapa aku dipanggil."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ELEZEN_FEMALE_TYPE6","src":"2e3a34106db09c27","status":"draft","text":"(-Lively Elezen Female-)Tahu tidak, aku sudah menduga kamu akan memanggilku. Tenang saja, aku siap dan bersemangat melayani."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_MALE_TYPE1","src":"58911c12a1b47037","status":"draft","text":"(-Polite Lalafellin Male-)Salam hormat, <if(gnum4,Nona,Tuan)>. Hamba yang rendah hati ini mendengar panggilan Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_MALE_TYPE2","src":"405888a2d5ec634c","status":"draft","text":"(-Rough Lalafellin Male-)Salam sejahtera, <if(gnum4,Nona,Tuan)>. Sebut saja maumu, nanti kuusahakan mati-matian."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_MALE_TYPE3","src":"efa0939848e44519","status":"draft","text":"(-Serious Lalafellin Male-)Aku sudah bertanya-tanya kapan kau akan memanggilku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_MALE_TYPE4","src":"ecf9114a2429c6fd","status":"draft","text":"(-Carefree Lalafellin Male-)Bisa singkat saja, nggak? Ada si manis yang lagi menungguku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_MALE_TYPE5","src":"bbd70e1e1375532a","status":"draft","text":"(-Independent Lalafellin Male-)Apa?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_MALE_TYPE6","src":"8c9ba0c15aa43e7a","status":"draft","text":"(-Lively Lalafellin Male-)Aku di sini, aku di sini!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_FEMALE_TYPE1","src":"c0b8942c6e1b783c","status":"draft","text":"(-Polite Lalafellin Female-)Saya di sini, <if(gnum4,Nona,Tuan)>, sesuai permintaan Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_FEMALE_TYPE2","src":"310553d10378479f","status":"draft","text":"(-Rough Lalafellin Female-)Halo, Sayang. Apa agenda kita?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_FEMALE_TYPE3","src":"5cd7c9d45817b2bc","status":"draft","text":"(-Serious Lalafellin Female-)Aku tak pernah melewatkan kesempatan mempertebal dompet."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_FEMALE_TYPE4","src":"b0e872fbfe9a2bf9","status":"draft","text":"(-Carefree Lalafellin Female-)Wah, tak disangka! Mau apa, nih?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_FEMALE_TYPE5","src":"94b353f9043d70d5","status":"draft","text":"(-Independent Lalafellin Female-)Apa lagi sekarang?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_LALAFELL_FEMALE_TYPE6","src":"829b7c1d20f5f466","status":"draft","text":"(-Lively Lalafellin Female-)Aku dataaaaang!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_MALE_TYPE1","src":"ae9f550d750a7251","status":"draft","text":"(-Polite Miqo'te Male-)Apa yang bisa saya kerrrjakan, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_MALE_TYPE2","src":"665251ecd4da41cd","status":"draft","text":"(-Rough Miqo'te Male-)Di luar sana perang, <if(gnum4,Nona,Bung)>. Kau nggak bakal bisa membayangkannya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_MALE_TYPE4","src":"a7c4ff6fa77f5a45","status":"draft","text":"(-Carefree Miqo'te Male-)Urusan bisnis atau senang-senang?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_MALE_TYPE5","src":"59aa4f96c339b7ff","status":"draft","text":"(-Independent Miqo'te Male-)Kuduga kau memanggilku bukan semata-mata karena rindu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_MALE_TYPE6","src":"2c498f8f51c1565e","status":"draft","text":"(-Lively Miqo'te Male-)Ini dia <if(gnum4,gadis jelita,pria tampan)> yang ingin kutemui! Katakan apa keinginan hatimu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_FEMALE_TYPE1","src":"4f8708a3efe02744","status":"draft","text":"(-Polite Miqo'te Female-)Semoga Anda memanggil kucing ini bukan untuk memarahinya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_FEMALE_TYPE2","src":"e51f2b3b9d7439bc","status":"draft","text":"(-Rough Miqo'te Female-)Memanggilku, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_FEMALE_TYPE3","src":"e150217ca386788b","status":"draft","text":"(-Serious Miqo'te Female-)Telinga kucing jarang melewatkan apa pun─apalagi sebuah panggilan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_FEMALE_TYPE4","src":"84788efa0648472e","status":"draft","text":"(-Carefree Miqo'te Female-)Rasa penasaran memanggil si kucing. Ada apa untukku hari ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_FEMALE_TYPE5","src":"61f62abb87f7a667","status":"draft","text":"(-Independent Miqo'te Female-)Siap kapan pun kau siap."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_MIQOTE_FEMALE_TYPE6","src":"f30efece0d1bc634","status":"draft","text":"(-Lively Miqo'te Female-)Aku baru saja memikirkanmu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_MALE_TYPE1","src":"8b1168129c4f4e4e","status":"draft","text":"(-Polite Roegadyn Male-)Apa yang Anda perlukan dari saya hari ini, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_MALE_TYPE2","src":"e5ead5ec9b800e8b","status":"draft","text":"(-Rough Roegadyn Male-)Bwahahaha! Ada kerjaan yang harus dibereskan? Tunjukkan saja arahnya, sialan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_MALE_TYPE3","src":"5afb3f50450a6db4","status":"draft","text":"(-Serious Roegadyn Male-)Aku datang. Ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_MALE_TYPE4","src":"ed9d7058fb2f1613","status":"draft","text":"(-Carefree Roegadyn Male-)Hei─hik─<if(gnum4,Nona,Bung)>! Mau minum segelas sama aku?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_MALE_TYPE5","src":"1e764551f10a9931","status":"draft","text":"(-Independent Roegadyn Male-)Aku nggak bisa lebih cepat dari ini. Mana kerjaannya?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_MALE_TYPE6","src":"dde4a1365fe1c511","status":"draft","text":"(-Lively Roegadyn Male-)Begitu dengar lonceng, aku langsung lari! Butuh sesuatu, Bos?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_FEMALE_TYPE1","src":"d2efd5ce158d0007","status":"draft","text":"(-Polite Roegadyn Female-)Saya siap menerima perintah, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_FEMALE_TYPE2","src":"397ae8517fd56b67","status":"draft","text":"(-Rough Roegadyn Female-)Ada kerjaan buatku, Kapten?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_FEMALE_TYPE3","src":"0130c4e8730662db","status":"draft","text":"(-Serious Roegadyn Female-)Silakan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_FEMALE_TYPE4","src":"98ac454cad4095ee","status":"draft","text":"(-Carefree Roegadyn Female-)Kita bikin singkat saja, ya?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_FEMALE_TYPE5","src":"22c6d064838a3e4b","status":"draft","text":"(-Independent Roegadyn Female-)Ini nggak perlu terjadi kalau urusan keuanganmu dipercayakan kepadaku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_ROEGADYN_FEMALE_TYPE6","src":"8832f237793e1362","status":"draft","text":"(-Lively Roegadyn Female-)Jadi─jualan, belanja, mabuk, main perempuan? Hari ini mau yang mana?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_MALE_TYPE1","src":"5a2eafe9dfb4fd5a","status":"draft","text":"(-Polite Auri Male-)Salam, <if(gnum4,Nona,Tuan)>. Apa yang bisa saya bantu?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_MALE_TYPE2","src":"5ac0f118f2b24fbc","status":"draft","text":"(-Rough Auri Male-)Mau apa, <if(gnum4,Nona,Bung)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_MALE_TYPE3","src":"3e2bc77295b9bfad","status":"draft","text":"(-Serious Auri Male-)Sebutkan keperluanmu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_MALE_TYPE4","src":"bcdb7bef0c12bf5a","status":"draft","text":"(-Carefree Auri Male-)Bagaimana kabarmu pada <if([gnum11<12],<if([gnum11<4],malam,hari)>,<if([gnum11<17],hari,malam)>)> yang indah ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_MALE_TYPE5","src":"046858836425161b","status":"draft","text":"(-Independent Auri Male-)Yah... Ini aku...<if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_MALE_TYPE6","src":"16e2a8dc34ef64a0","status":"draft","text":"(-Lively Auri Male-)Kami menjaga kios pasar,♪<br>Seragam kami rapi menawan;♪<br>Tak pernah mabuk, selalu benar,♪<br>Setia menjalankan kewajiban!♪"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_FEMALE_TYPE1","src":"26c8a52dc320681f","status":"draft","text":"(-Polite Auri Female-)<if(gnum4,Nona,Tuan)>. Apa yang Anda kehendaki dari saya?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_FEMALE_TYPE2","src":"5bf07359b085e44e","status":"draft","text":"(-Rough Auri Female-)Jadi. Kita mulai, nih?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_FEMALE_TYPE3","src":"92cb6425ff07990b","status":"draft","text":"(-Serious Auri Female-)Ya?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_FEMALE_TYPE4","src":"222bfa73a74e87f5","status":"draft","text":"(-Carefree Auri Female-)Hei, ini...ini kamu! Halo lagi, kamu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_FEMALE_TYPE5","src":"4caec267d16a1928","status":"draft","text":"(-Independent Auri Female-)B-Bukan berarti aku mau menjualkan barangmu, ya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_AURA_FEMALE_TYPE6","src":"3f8e055d3b282cc2","status":"draft","text":"(-Lively Auri Female-)Ada apa untukku? Ayo, ayo! Jangan malu-malu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_MALE_TYPE1","src":"f8efa48479b13bbe","status":"draft","text":"(-Polite Hrothgar Male-)Anda memanggil, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_MALE_TYPE2","src":"aa74ca7b36b3002f","status":"draft","text":"(-Rough Hrothgar Male-)Semoga ini sepadan dengan waktuku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_MALE_TYPE3","src":"3e775796e5fed67f","status":"draft","text":"(-Serious Hrothgar Male-)<italic(1)>Apa<italic(0)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_MALE_TYPE4","src":"9bd7c0d2292d7a99","status":"draft","text":"(-Carefree Hrothgar Male-)Apa pun kebutuhanmu, serahkan padaku! Aku punya cara sendiri."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_MALE_TYPE5","src":"34eebcf80a68ba19","status":"draft","text":"(-Independent Hrothgar Male-)Gahaha! Ternyata <if(gnum4,Nona,Tuan)> kesayanganku!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_MALE_TYPE6","src":"154ba758aa5d9af8","status":"draft","text":"(-Lively Hrothgar Male-)Inilah aku, retainer-mu yang paling setia dan cakap!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_FEMALE_TYPE1","src":"69cc07bdafa3248d","status":"draft","text":"(-Polite Viera Female-)Mau apa, Sayang?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_FEMALE_TYPE2","src":"b063f553b8009282","status":"draft","text":"(-Rough Viera Female-)Perintahmu! Sebutkan sekarang juga!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_FEMALE_TYPE3","src":"5b08603f72f326f9","status":"draft","text":"(-Serious Viera Female-)Kalau ada yang ingin kauminta, mintalah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_FEMALE_TYPE4","src":"636d5a50dc1a9784","status":"draft","text":"(-Carefree Viera Female-)Ya...? Ada yang bisa─\\<menguap>─kubantu?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_FEMALE_TYPE5","src":"03a19adc53944aea","status":"draft","text":"(-Independent Viera Female-)Tugas untukku? Semoga yang seru, ya!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_FEMALE_TYPE6","src":"a12d0ebff2532429","status":"draft","text":"(-Lively Viera Female-)Aku siap menjalankan semua perintahmu, <if(gnum4,Nona,Tuan)>! Minta apa saja, apa pun itu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_MALE_TYPE1","src":"5df1b655b04cb7cd","status":"draft","text":"(-Polite Viera Male-)Saya sudah menantikan panggilan Anda, <if(gnum4,Nona,Tuan)>. Apa yang Anda kehendaki dari saya pada <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> yang cerah ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_MALE_TYPE2","src":"2a4ce9b12ed88e23","status":"draft","text":"(-Rough Viera Male-)Apa yang bisa kubantu, <if(gnum4,Nyonya Besar,Tuan Besar)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_MALE_TYPE3","src":"4c2c2c3c570d73a8","status":"draft","text":"(-Serious Viera Male-)Anda memanggil, <if(gnum4,Nona,Tuan)>...?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_MALE_TYPE4","src":"b75e57e1322bb1fa","status":"draft","text":"(-Carefree Viera Male-)Kau─hik─memanggil?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_MALE_TYPE5","src":"11676995b82e58b8","status":"draft","text":"(-Independent Viera Male-)Butuh bantuanku, ya? Kalau begitu, kita selesaikan cepat-cepat."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_VIERA_MALE_TYPE6","src":"af64bc7724609d7a","status":"draft","text":"(-Lively Viera Male-)Telingaku siap mendengar, <if(gnum4,Nona,Tuan)>. Dua-duanya, malah!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_FEMALE_TYPE1","src":"1eeb5c1d54c01e1b","status":"draft","text":"(-Polite Hrothgar Female-)Anda memanggil saya, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_FEMALE_TYPE2","src":"5b098e24efa1dc0f","status":"draft","text":"(-Rough Hrothgar Female-)Tinggal panggil, aku langsung datang!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_FEMALE_TYPE3","src":"783670037d347415","status":"draft","text":"(-Serious Hrothgar Female-)Kau memanggil, dan aku datang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_FEMALE_TYPE4","src":"c332b2237d4eaa92","status":"draft","text":"(-Carefree Hrothgar Female-)Akhirnya─kukira aku <italic(1)>nggak<italic(0)> bakal dipanggil. <if(gnum4,Nona,Tuan)> perlu apa dariku?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_FEMALE_TYPE5","src":"4c53f347d7f206a2","status":"draft","text":"(-Independent Hrothgar Female-)Mungkinkah...? <split(<string(gstr1)>, ,1)> yang tersohor itu memanggil <italic(1)>aku<italic(0)>? \\<terkekeh>"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_ENTER_HROTHGAR_FEMALE_TYPE6","src":"aefb64935825c5cc","status":"draft","text":"(-Lively Hrothgar Female-)Ya, ya, aku di sini! Selalu siap setiap saat!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_MALE_TYPE1","src":"9f61f87b2b4c0bcc","status":"draft","text":"(-Polite Hyuran Male-)Kalau tidak ada lagi, saya mohon pamit, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_MALE_TYPE2","src":"35f1549c389d38d4","status":"draft","text":"(-Rough Hyuran Male-)Jaga dirimu baik-baik, ya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_MALE_TYPE3","src":"676a0d34abd81b33","status":"draft","text":"(-Serious Hyuran Male-)Sampai jumpa lagi."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_MALE_TYPE4","src":"0fc3c29fa72fbdf3","status":"draft","text":"(-Carefree Hyuran Male-)Nah, akhirnya selesai juga. Dah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_MALE_TYPE5","src":"38734564931ba429","status":"draft","text":"(-Independent Hyuran Male-)Rasanya aku pantas dapat ucapan terima kasih."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_MALE_TYPE6","src":"493bdfcb244509dc","status":"draft","text":"(-Lively Hyuran Male-)Aku pergi dulu, ya!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_FEMALE_TYPE1","src":"f46374696abcf3e6","status":"draft","text":"(-Polite Hyuran Female-)Dengan seizin Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_FEMALE_TYPE2","src":"c0d07c761a55f86f","status":"draft","text":"(-Rough Hyuran Female-)Nggak usah khawatir sama sekali. Biar aku yang bereskan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_FEMALE_TYPE3","src":"70134028fff40a5b","status":"draft","text":"(-Serious Hyuran Female-)Kalau begitu, selamat tinggal."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_FEMALE_TYPE4","src":"db2d874d2349a413","status":"draft","text":"(-Carefree Hyuran Female-)Kalau tidak ada lagi, <if(gnum4,Nona,Tuan)>, saya pergi sekarang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_FEMALE_TYPE5","src":"5b034e0bc974d99f","status":"draft","text":"(-Independent Hyuran Female-)Itu saja? Baiklah, sampai lain kali."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HYURAN_FEMALE_TYPE6","src":"cef56ddf5d90f57a","status":"draft","text":"(-Lively Hyuran Female-)Oh, cuma itu untuk hari ini? Ya sudah, tapi janji ya, cepat kembali!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_MALE_TYPE1","src":"47e332de9495b8d8","status":"draft","text":"(-Polite Elezen Male-)Seperti biasa, <if(gnum4,Nona,Tuan)>, suatu kehormatan bagi saya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_MALE_TYPE2","src":"ae410c136f716a9e","status":"draft","text":"(-Rough Elezen Male-)Percayakan padaku, Bos─aku tahu cara membereskan urusan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_MALE_TYPE3","src":"c35526b40b4045db","status":"draft","text":"(-Serious Elezen Male-)Sering-seringlah mampir."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_MALE_TYPE4","src":"54036ae3be82a0fa","status":"draft","text":"(-Carefree Elezen Male-)Aku bersumpah akan kukerjakan. Entah kapan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_MALE_TYPE5","src":"b8c51c7e161a08b7","status":"draft","text":"(-Independent Elezen Male-)Sesuai kehendakmu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_MALE_TYPE6","src":"06f6b13561fe8bdb","status":"draft","text":"(-Lively Elezen Male-)Hebat! Perintah Anda akan segera saya laksanakan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_FEMALE_TYPE1","src":"77ff4d55a030196c","status":"draft","text":"(-Polite Elezen Female-)Saya menanti panggilan Anda berikutnya, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_FEMALE_TYPE2","src":"a35bb663a5603e3a","status":"draft","text":"(-Rough Elezen Female-)Jangan kelamaan meninggalkanku sendirian, ya?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_FEMALE_TYPE3","src":"1823445bec1be27b","status":"draft","text":"(-Serious Elezen Female-)Senang bertemu, seperti biasa."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_FEMALE_TYPE4","src":"d84bb189afade468","status":"draft","text":"(-Carefree Elezen Female-)Itu saja, kan? Kalau begitu, permisi dulu..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_FEMALE_TYPE5","src":"ae759f6917c9d11f","status":"draft","text":"(-Independent Elezen Female-)Kurasa urusan kita selesai untuk saat ini."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ELEZEN_FEMALE_TYPE6","src":"33a56193466da527","status":"draft","text":"(-Lively Elezen Female-)Yakin tidak mau yang lain lagi? Apa saja? Baiklah, aku pamit dulu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_MALE_TYPE1","src":"72498c978e52f5f9","status":"draft","text":"(-Polite Lalafellin Male-)Setiap keinginan Anda akan saya laksanakan dengan cepat, cermat, dan penuh perhatian."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_MALE_TYPE2","src":"a4c23a25b5174202","status":"draft","text":"(-Rough Lalafellin Male-)Paling cuma sebentar, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_MALE_TYPE3","src":"e17a19a48693ea4d","status":"draft","text":"(-Serious Lalafellin Male-)Aku pergi dulu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_MALE_TYPE4","src":"672878a1711be721","status":"draft","text":"(-Carefree Lalafellin Male-)Syukurlah sudah selesai. Aku punya rencana menaruh tanganku di tempat-tempat yang belum pernah kulihat...kalau kau paham maksudku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_MALE_TYPE5","src":"ba637b59efde6192","status":"draft","text":"(-Independent Lalafellin Male-)Jaga dirimu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_MALE_TYPE6","src":"bf0808d60da93359","status":"draft","text":"(-Lively Lalafellin Male-)Aku pergi, aku pergi!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_FEMALE_TYPE1","src":"eb1f309b37e67219","status":"draft","text":"(-Polite Lalafellin Female-)Sampai kita bertemu lagi!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_FEMALE_TYPE2","src":"c7d2e9fb3eb659e4","status":"draft","text":"(-Rough Lalafellin Female-)Semoga the Twelve memberkatimu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_FEMALE_TYPE3","src":"24cfb9d2586e26bb","status":"draft","text":"(-Serious Lalafellin Female-)Semoga Nald'thal berkenan mempertebal dompet kita!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_FEMALE_TYPE4","src":"7753eae8a614dd5c","status":"draft","text":"(-Carefree Lalafellin Female-)Siap, <if(gnum4,Nona,Tuan)>! Keinginanmu adalah perintah bagiku, dan seterusnya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_FEMALE_TYPE5","src":"66f84ac28cce17a0","status":"draft","text":"(-Independent Lalafellin Female-)Kau tahu cara menghubungiku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_LALAFELL_FEMALE_TYPE6","src":"cdf6a12cf7a759e3","status":"draft","text":"(-Lively Lalafellin Female-)Sudah waktunya berpisah? Aku bakal kangen kamu..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_MALE_TYPE1","src":"184ed45790eed039","status":"draft","text":"(-Polite Miqo'te Male-)Terjadilah kehendak Anda."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_MALE_TYPE2","src":"35a74ef04ebbafa4","status":"draft","text":"(-Rough Miqo'te Male-)Pasar memang medan perang jahanam, tapi aku ini prajurit tulen, sialan. Andalkan aku, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_MALE_TYPE4","src":"7943aadd1f3e23d6","status":"draft","text":"(-Carefree Miqo'te Male-)Kok serrrius sekali? \\<menghela napas> Ya sudahlah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_MALE_TYPE5","src":"719356f9fe5f37f5","status":"draft","text":"(-Independent Miqo'te Male-)Rasanya urusan begini tak perlu sampai aku yang datang, tapi ya sudah, terlanjur."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_MALE_TYPE6","src":"a42c2e442cbab2d0","status":"draft","text":"(-Lively Miqo'te Male-)Jadi semua kebutuhanmu sudah terpuaskan? Bagus sekali! Aku memang paling senang melayani klienku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_FEMALE_TYPE1","src":"f12cbb85ea92b544","status":"draft","text":"(-Polite Miqo'te Female-)Untuk sementarrra, sampai jumpa, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_FEMALE_TYPE2","src":"d9bb39480946cfca","status":"draft","text":"(-Rough Miqo'te Female-)Oke, ayo kita kerjakan!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_FEMALE_TYPE3","src":"61773223264eda36","status":"draft","text":"(-Serious Miqo'te Female-)Tak ada yang perrrlu dicemaskan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_FEMALE_TYPE4","src":"3fa5a7e29421e18a","status":"draft","text":"(-Carefree Miqo'te Female-)Kalau majikannya pergi, kucingnya berpesta."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_FEMALE_TYPE5","src":"edbef088d25aedd0","status":"draft","text":"(-Independent Miqo'te Female-)Astaga, capek banget..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_MIQOTE_FEMALE_TYPE6","src":"080530a70cca7819","status":"draft","text":"(-Lively Miqo'te Female-)Kamu nggak mau bersamaku lagi? \\<tersedu>"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_MALE_TYPE1","src":"fb6db188ceadff2a","status":"draft","text":"(-Polite Roegadyn Male-)Keinginan Anda akan saya laksanakan sesuai petunjuk, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_MALE_TYPE2","src":"85636604133bb799","status":"draft","text":"(-Rough Roegadyn Male-)Bwahahaha! Aku ada di bazarmu, menjual daganganmu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_MALE_TYPE3","src":"fad6471d9a327703","status":"draft","text":"(-Serious Roegadyn Male-)Aku pergi sekarang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_MALE_TYPE4","src":"686c0f93a894ccb3","status":"draft","text":"(-Carefree Roegadyn Male-)Aaah, sial. Kayaknya aku harus mulai kerja..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_MALE_TYPE5","src":"77d571d38c126557","status":"draft","text":"(-Independent Roegadyn Male-)Aku nggak suka pamitan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_MALE_TYPE6","src":"34db7628ff5d5572","status":"draft","text":"(-Lively Roegadyn Male-)Tidurlah dulu, Bos. Tampangmu kacau sekali!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_FEMALE_TYPE1","src":"b925198a1ec035b7","status":"draft","text":"(-Polite Roegadyn Female-)Hanya itu untuk hari ini, <if(gnum4,Nona,Tuan)>? Dimengerti."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_FEMALE_TYPE2","src":"ded2247d8702452b","status":"draft","text":"(-Rough Roegadyn Female-)Siap, Kapten!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_FEMALE_TYPE3","src":"cbd194754231db8b","status":"draft","text":"(-Serious Roegadyn Female-)Sudah kucatat."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_FEMALE_TYPE4","src":"5cc4d4d0beba8051","status":"draft","text":"(-Carefree Roegadyn Female-)Bukan begini aku mau menghabiskan hari, tapi mau bagaimana lagi."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_FEMALE_TYPE5","src":"48952900eca0c339","status":"draft","text":"(-Independent Roegadyn Female-)Bukan bagian kita bertanya mengapa. Bagian kita hanya bekerja, lalu binasa."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_ROEGADYN_FEMALE_TYPE6","src":"3df6afc9ba362d67","status":"draft","text":"(-Lively Roegadyn Female-)Profesional sejati seperti biasa, ya. Lain kali saja, deh."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_MALE_TYPE1","src":"1cedd70489926200","status":"draft","text":"(-Polite Auri Male-)Kalau tidak ada lagi, saya mohon pamit."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_MALE_TYPE2","src":"5754d6c7516926d4","status":"draft","text":"(-Rough Auri Male-)Itu saja? Ya sudah, aku jalan dulu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_MALE_TYPE3","src":"b8f09dc1473f6c03","status":"draft","text":"(-Serious Auri Male-)Ada permintaan terakhir? Baiklah. Heh heh heh... Ehem."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_MALE_TYPE4","src":"b26348e694dda7d9","status":"draft","text":"(-Carefree Auri Male-)Ah, ya, tentu saja. Tugas memanggil!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_MALE_TYPE5","src":"3d60e9f6f8e38db4","status":"draft","text":"(-Independent Auri Male-)Jadi kau sudah selesai denganku?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_MALE_TYPE6","src":"abfd53e4dd27e570","status":"draft","text":"(-Lively Auri Male-)Hari ini datang, besok berlalu;♪<br>Ya, aku tahu─♪<br>Memang begitu!♪"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_FEMALE_TYPE1","src":"230e2ac730952bef","status":"draft","text":"(-Polite Auri Female-)Kalau suatu saat Anda membutuhkan saya, bunyikan saja loncengnya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_FEMALE_TYPE2","src":"be8dfc3dd7a914ae","status":"draft","text":"(-Rough Auri Female-)Selalu senang bertemu, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_FEMALE_TYPE3","src":"2bc16e63ce12f8f8","status":"draft","text":"(-Serious Auri Female-)Baiklah."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_FEMALE_TYPE4","src":"1a48be9defb2d4d0","status":"draft","text":"(-Carefree Auri Female-)Sudah selesai? Ya sudah kalau begitu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_FEMALE_TYPE5","src":"855c2c6bdac40ea0","status":"draft","text":"(-Independent Auri Female-)Kamu sudah mau pergi? Ya sudah! B-Bukan berarti aku mau kamu tinggal lebih lama, ya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_AURA_FEMALE_TYPE6","src":"b08395d3aa7103ea","status":"draft","text":"(-Lively Auri Female-)Siap, <if(gnum4,Nona,Tuan)>! Siap sekali!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_MALE_TYPE1","src":"a66d4622ad186cc5","status":"draft","text":"(-Polite Hrothgar Male-)Selalu senang bisa melayani Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_MALE_TYPE2","src":"40325b1ddc072640","status":"draft","text":"(-Rough Hrothgar Male-)Hmph. Kuharap lain kali kau punya tugas yang lebih berarti untukku."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_MALE_TYPE3","src":"2e8a2ae4eabb5ee6","status":"draft","text":"(-Serious Hrothgar Male-)<italic(1)>Selamat tinggal<italic(0)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_MALE_TYPE4","src":"f0082f1730e7b650","status":"draft","text":"(-Carefree Hrothgar Male-)Nah, aku pergi dulu. Banyak tempat menunggu, banyak orang harus kutemui."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_MALE_TYPE5","src":"3483aa088c2bd1f3","status":"draft","text":"(-Indepedent Hrothgar Male-)Bahahaha! Sampai lain kali, kawanku!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_MALE_TYPE6","src":"205ce94d16089afb","status":"draft","text":"(-Lively Hrothgar Male-)Panggil aku kapan pun kamu mau! Kamu tahu aku tak pernah mengecewakanmu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_FEMALE_TYPE1","src":"a73facbabfd6556c","status":"draft","text":"(-Polite Viera Female-)Haruskah kita berpisah secepat ini?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_FEMALE_TYPE2","src":"8165cca8e2ab1263","status":"draft","text":"(-Rough Viera Female-)Aku berangkat!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_FEMALE_TYPE3","src":"b9d98e93bda1c6ec","status":"draft","text":"(-Serious Viera Female-)Panggil aku sesukamu. Kalau sedang ingin, aku akan datang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_FEMALE_TYPE4","src":"613f2d7ef3d04c99","status":"draft","text":"(-Carefree Viera Female-)Itu saja, ya...? \\<menguap> Baiklah..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_FEMALE_TYPE5","src":"264cf2d3cd1f5fe9","status":"draft","text":"(-Indepedent Viera Female-)Itu saja? Yah, padahal aku berharap lebih..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_FEMALE_TYPE6","src":"bb6c2213038669c8","status":"draft","text":"(-Lively Viera Female-)Hanya itu yang kamu perlukan dariku? Padahal masih banyak cara lain aku bisa melayanimu!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_MALE_TYPE1","src":"4fad3f03a49e22b2","status":"draft","text":"(-Polite Viera Male-)Jangan ragu memanggil saya lagi. Semoga berhasil dalam segala urusan Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_MALE_TYPE2","src":"3830e87d55bc41c5","status":"draft","text":"(-Rough Viera Male-)Bilang saja, <if(gnum4,Nyonya Besar,Tuan Besar)>, dan aku bakal muncul sebelum loncengnya selesai berdentang."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_MALE_TYPE3","src":"040272ab8b255044","status":"draft","text":"(-Serious Viera Male-)Kalau Anda sudah tidak membutuhkan jasa saya..."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_MALE_TYPE4","src":"c85215e46c701a9a","status":"draft","text":"(-Carefree Viera Male-)Kalau begitu, aku mau minum segelas lagi. Kau tahu harus mencariku di mana!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_MALE_TYPE5","src":"f9ebe0416a14afc3","status":"draft","text":"(-Independent Viera Male-)Lho─cuma itu? Kau <italic(1)>yakin<italic(0)> butuh retainer?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_VIERA_MALE_TYPE6","src":"d302e49ea0a7108b","status":"draft","text":"(-Lively Viera Male-)Tidak ada lagi? Kalau begitu, aku melompat pergi dulu."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_FEMALE_TYPE1","src":"4dadb0f8e31e5775","status":"draft","text":"(-Polite Hrothgar Female-)Senang bisa membantu. Jangan terlalu memaksakan diri, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_FEMALE_TYPE2","src":"142fc340d6cae156","status":"draft","text":"(-Rough Hrothgar Female-)Sudah puas sama aku, ya? Oke deh! Bilang saja kalau butuh yang lain!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_FEMALE_TYPE3","src":"45f2de9dbeecf1a2","status":"draft","text":"(-Serious Hrothgar Female-)Sudah selesai? Kalau begitu, aku pamit."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_FEMALE_TYPE4","src":"72693c69c44a244a","status":"draft","text":"(-Carefree Hrothgar Female-)<if(gnum4,Nona,Tuan)> nggak perlu apa-apa lagi? Kalau begitu, aku asah cakar dulu sambil menunggu panggilan berikutnya."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_FEMALE_TYPE5","src":"c1ff23cc0b19222b","status":"draft","text":"(-Independent Hrothgar Female-)Nggak ada lagi? Oke... Aku pergi, ya!"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_LEAVE_HROTHGAR_FEMALE_TYPE6","src":"a62ec3bb4e524884","status":"draft","text":"(-Lively Hrothgar Female-)Semua yang kamu perlukan sudah ada? Kalau begitu, aku tidur siang sebentar."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_ORDER_FAILED_NO_CHARGE","src":"50260ae87eba827c","status":"draft","text":"Kamu tidak bisa melakukan tindakan ini sebelum membeli jasa retainer tambahan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REMOVE_INVENTORY_EXPLANATION","src":"d9b5340420f6af85","status":"draft","text":"Retainer tidak bisa diberhentikan selama masih memegang item atau gil."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_MAIN_MENU_EXPLANATION_01","src":"7b3091d59ac78a86","status":"draft","text":"Apa yang ingin kamu ketahui?"}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_REMOVE_FAILED","src":"1ef32bab04ba9a42","status":"draft","text":"Retainer itu gagal diberhentikan."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_CREATE_FAILED","src":"c21772c4ba2e178d","status":"draft","text":"Permohonanmu untuk mempekerjakan retainer ditolak."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_CALL_FAILED","src":"f46096d9280e7d03","status":"draft","text":"Retainer-mu tidak bisa dipanggil."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_REGISTER_MARKET_FAILED","src":"fe71401fc3e4855e","status":"draft","text":"Retainer itu tidak bisa berangkat."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_NAME_TOO_SHORT","src":"d64b62034da61d19","status":"draft","text":"Nama panggilan harus terdiri dari 3 sampai 20 karakter."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_RETAINER_CONTRACT_ENDED","src":"a1014752378d8419","status":"draft","text":"Kontrak retainer ini telah ditangguhkan."}

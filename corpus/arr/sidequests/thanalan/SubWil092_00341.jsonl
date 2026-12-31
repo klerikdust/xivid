@@ -1,0 +1,16 @@
+{"key":"TITLE","src":"0a7db1c63a882c14","status":"draft","text":"Semerbak Harum Mongrel"}
+{"key":"TEXT_SUBWIL092_00341_SEQ_00","src":"a9928b11dfcbe4b8","status":"draft","text":"Chechezan, anggota Brass Blades di Horizon, punya tugas untuk petualang yang sedang menganggur."}
+{"key":"TEXT_SUBWIL092_00341_SEQ_01","src":"59f3d30e6abc3281","status":"draft","text":"Chechezan memintamu mendapatkan empat botol darah mongrel. Temukan makhluk itu di selatan Horizon, dan bunuh mereka untuk diambil darahnya."}
+{"key":"TEXT_SUBWIL092_00341_SEQ_02","src":"249db2719009b7b5","status":"draft","text":"Kamu telah mendapatkan cukup darah mongrel. Cari Nononzo di sepanjang Royal Allagan Sunway, dan antarkan cairan berbau busuk itu kepadanya."}
+{"key":"TEXT_SUBWIL092_00341_SEQ_03","src":"a50b8d81ead95626","status":"draft","text":"Nononzo menjelaskan bahwa bau darah mongrel yang dibakar ampuh untuk mengusir musuh alami makhluk itu─yang kebetulan mencakup hampir semua hewan buas lain. Berkat bantuanmu, jalanan kini jauh lebih aman bagi Brass Blades maupun para pedagang keliling."}
+{"key":"TEXT_SUBWIL092_00341_TODO_00","src":"39435b7da3796e81","status":"draft","text":"Kumpulkan darah mongrel."}
+{"key":"TEXT_SUBWIL092_00341_TODO_01","src":"d32e2825e830ff98","status":"draft","text":"Antarkan darah mongrel kepada Nononzo."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_000","src":"14718a9d08d46bc8","status":"draft","text":"Cari kerjaan buat mengisi <if([gnum11<12],<if([gnum11<4],malam ini,pagi ini)>,<if([gnum11<17],hari ini,malam ini)>)>, petualang? Mungkin aku punya yang cocok, asal kau tak gampang jijik."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_001","src":"64b64fb90e86bf9c","status":"draft","text":"Begini tugasnya: ambilkan darah mongrel yang berkeliaran di selatan sini, empat botol penuh."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_002","src":"f88e656f584e5e8c","status":"draft","text":"Kalau sudah cukup, bawa cairan busuk itu kepada seorang Brass Blade bernama Nononzo."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_003","src":"d44fae0d06c5927a","status":"draft","text":"Dia mestinya ada di jalan di luar Horizon, pasti sedang meratapi nasib malangnya. Selamat berburu."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_010","src":"005ca0730b501fd5","status":"draft","text":"Mau apa kau denganku?"}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_011","src":"c1dec7df16523088","status":"draft","text":"\\<mendengus> Ini darah mongrel!? Syukurlah! Akhirnya aku bisa pulang ke Horizon."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_012","src":"337e1a4863a88222","status":"draft","text":"Mongrel itu musuh alami hampir semua pemangsa lain. Siramkan darah kentalnya ke api, dan baunya bakal bikin hewan buas kabur sampai bermalm-malm jauhnya."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_013","src":"8b755f5bc042901d","status":"draft","text":"Patroli kami jadi enteng...asalkan stok cairan menjijikkan itu tak putus. Dan kau pasti bisa menebak Brass Blade mana yang kali ini apes kebagian tugas membunuh mongrel."}
+{"key":"TEXT_SUBWIL092_00341_CHECHEZAN_014","src":"3d7738a06e1d9d20","status":"draft","text":"Tapi berkat kau, aku bisa pergi menikmati makanan hangat dan segelas besar bir! Semoga balairung emas Thal menantimu di alam baka!"}

@@ -1,0 +1,37 @@
+{"key":"TITLE","src":"7eea9a03b5b4b8be","status":"draft","text":"Jalan Gladiator"}
+{"key":"TEXT_CLSGLA020_00253_SEQ_00","src":"625cd066755a5d76","status":"draft","text":"Lulutsu ingin kamu menegaskan kembali keinginanmu untuk bergabung dengan Gladiators' Guild."}
+{"key":"TEXT_CLSGLA020_00253_SEQ_01","src":"1263265fd3b093cd","status":"draft","text":"Lulutsu menyuruhmu menemui First Sword Mylla. Persetujuannya wajib kamu dapatkan kalau ingin bergabung dengan guild."}
+{"key":"TEXT_CLSGLA020_00253_SEQ_02","src":"e2c7242d08187c21","status":"draft","text":"Sang ketua guild menyuruhmu membunuh marmot, hornet, dan shrew di luar gerbang Ul'dah. Pergilah dan hadapi hewan-hewan itu."}
+{"key":"TEXT_CLSGLA020_00253_SEQ_03","src":"053a687e9d64a230","status":"draft","text":"Kamu telah membunuh hewan-hewan itu sesuai perintah dan makin terbiasa dengan senjatamu. Kembalilah ke Gladiators' Guild dan bicara dengan Mylla."}
+{"key":"TEXT_CLSGLA020_00253_SEQ_04","src":"992e9f44e1a2f5e4","status":"draft","text":"Menurut Mylla, untuk menguasai pedang kamu harus mengingat dan merenungkan setiap pengalaman bertarung. Kamu meresapi kata-katanya dan bertekad mencari lawan baru untuk menguji diri.<br><br>※Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 5."}
+{"key":"TEXT_CLSGLA020_00253_TODO_00","src":"8dd88fa9b7b57c16","status":"draft","text":"Bicara dengan First Sword Mylla."}
+{"key":"TEXT_CLSGLA020_00253_TODO_01","src":"4d0c1fc170c66e19","status":"draft","text":"Bunuh star marmot."}
+{"key":"TEXT_CLSGLA020_00253_TODO_02","src":"74915eead8b5babc","status":"draft","text":"Bunuh huge hornet."}
+{"key":"TEXT_CLSGLA020_00253_TODO_03","src":"ec3587cfcc44f297","status":"draft","text":"Bunuh snapping shrew."}
+{"key":"TEXT_CLSGLA020_00253_TODO_04","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA020_00253_LULUTSU_000_1","src":"1d102b41adc66936","status":"draft","text":"Jadi, bagaimana? Maukah Anda menjulang di atas orang kebanyakan dan mengukir nama dalam legenda, atau pasrah menjadi orang biasa dan mati tanpa dikenal?"}
+{"key":"TEXT_CLSGLA020_00253_Q1_000_1","src":"62a291df687479e8","status":"draft","text":"Bergabung dengan Gladiators' Guild?"}
+{"key":"TEXT_CLSGLA020_00253_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSGLA020_00253_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSGLA020_00253_LULUTSU_000_2","src":"6ade14dacfa5bfdb","status":"draft","text":"Oh, jadi pilihannya mati tanpa dikenal... Yah, kalau nanti akal sehat Anda kembali, silakan temui saya kapan saja untuk melanjutkan pendaftaran."}
+{"key":"TEXT_CLSGLA020_00253_LULUTSU_000_4","src":"8f5f9c7e66093be1","status":"draft","text":"Keputusan yang takkan Anda sesali. Tunggu sebentar─beri jalan untuk <string(gstr1)>! Daging segar mau lewat!"}
+{"key":"TEXT_CLSGLA020_00253_LULUTSU_000_5","src":"53952abfb19583ea","status":"draft","text":"Nah, sebelum pendaftaran Anda dianggap sah, Anda harus menghadap First Sword Mylla. Temui beliau dan dapatkan persetujuannya."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_10","src":"3a57ed8faa266b80","status":"draft","text":"Ya, aku sudah dengar suara Lulutsu. Jadi kau <string(gstr1)>. Nama yang bagus dan gagah."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_11","src":"72a5c3919791b95c","status":"draft","text":"Atas nama Gladiators' Guild, kuucapkan selamat datang. Aku Mylla, ketua guild di sini."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_12","src":"85c7445e0387aab6","status":"draft","text":"Jadi, kau ingin mempelajari seni kami. Tentu kau punya alasan memilih pedang di antara semua senjata. Mungkin kaukira pedang paling mudah dipelajari."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_15","src":"2ef97df9d418a31c","status":"draft","text":"Pedang memang senjata yang sederhana. Tapi memainkannya dengan baik sama sekali tidak sederhana."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_16","src":"59281abb35356ae2","status":"draft","text":"Untuk setiap jawara Coliseum yang lahir dari guild ini, ada tak terhitung banyaknya murid mengecewakan yang gagal meraih kejayaan."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_17","src":"9342b8bf32ef4810","status":"draft","text":"Camkan itu sebelum menjawab, <split(<string(gstr1)>, ,1)>, sebab pertanyaan ini tidak kuajukan dengan enteng: cukup kuatkah kau untuk hidup dengan pedang dan─jika memang takdirmu─mati karenanya?"}
+{"key":"TEXT_CLSGLA020_00253_Q2_000_1","src":"d5bf1622d4d19be4","status":"draft","text":"Cukup kuatkah kamu untuk hidup dengan pedang?"}
+{"key":"TEXT_CLSGLA020_00253_A2_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSGLA020_00253_A2_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_20","src":"17921921c45cda1c","status":"draft","text":"Kalau begitu, mungkin jalanmu bukan di sini. Jika suatu hari jalan itu membawamu kembali kepada kami, kita bicarakan lagi masa depanmu."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_22","src":"4aae44030b123e8b","status":"draft","text":"Kalau begitu, selamat datang di rumah barumu, gladiator!"}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_23","src":"32fb36351d214b21","status":"draft","text":"Jangan buang waktu. Aku ingin mengukur bakatmu dalam berpedang."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_24","src":"5f50b44958c7ca3b","status":"draft","text":"Tepat di luar gerbang Ul'dah ada banyak marmot, hornet, dan shrew. Bunuh masing-masing tiga ekor, lalu kembali ke sini."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_25","src":"84721f4db7dcd12f","status":"draft","text":"Tugas sederhana, tapi tetap penting bagi latihanmu. Sekarang, berangkatlah."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_30","src":"9f6cdbdf2799d527","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Hewan-hewan itu pasti sudah kaubereskan, dan dengan mudah."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_31","src":"9a6c6cf2e07e47ee","status":"draft","text":"Tenang saja, tantangan yang jauh lebih besar akan datang. Kalau ingin menguasai pedang, kau harus menguji diri melawan beragam musuh. Untuk itu, kuberikan log perburuan ini kepadamu."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_32","src":"62cc0ff15db3bcc0","status":"draft","text":"Isinya keterangan tentang makhluk yang cocok bagi calon gladiator. Memburu mereka pasti memberimu pengalaman berharga. Hanya dengan latihan seperti itu kau bisa mengenali kekurangan dalam teknikmu dan menghapusnya."}
+{"key":"TEXT_CLSGLA020_00253_MYLLA_000_33","src":"54be7cc4dbf41c86","status":"draft","text":"Latihanmu di bawah bimbinganku berlanjut begitu gagang pedang itu terasa begitu pas di tanganmu, sampai kau tak bisa membayangkan menggenggam benda lain. Sampai saat itu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSGLA020_00253_SYSTEM_000_34","src":"96712eb73d27a199","status":"draft","text":"Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 5."}

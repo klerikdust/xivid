@@ -1,0 +1,31 @@
+{"key":"1","src":"cda83535c635368a","status":"draft","text":"Tiba di perairan yang belum terpetakan. Menetapkan haluan ke <sheet(SubmarineExploration,lnum1,0)>."}
+{"key":"2","src":"057ddb89e22bfbf8","status":"draft","text":"Tiba di <sheet(SubmarineExploration,lnum1,0)>. Memulai survei awal."}
+{"key":"3","src":"db67eed932a067c3","status":"draft","text":"Tiba di <sheet(SubmarineExploration,lnum1,0)>. Memulai survei."}
+{"key":"4","src":"b9d15e1e871e9aff","status":"draft","text":"Laut jernih dan tenang. <sheet(SubmarineSpecCategory,lnum2,0)> <italic(1)><string(lstr1)><italic(0)> memadai untuk eksplorasi."}
+{"key":"5","src":"a0554a7b1f9f0eb5","status":"draft","text":"Diterpa arus kuat. <sheet(SubmarineSpecCategory,lnum2,0)> submersible tidak terpengaruh, tetapi kemampuan eksplorasi mungkin sedikit terhambat."}
+{"key":"6","src":"51f8cd1a97c8ae40","status":"draft","text":"Aktivitas vulkanik terdeteksi di dekat sini. <sheet(SubmarineSpecCategory,lnum2,0)> submersible tidak terpengaruh, tetapi kemampuan eksplorasi mungkin sangat terhambat."}
+{"key":"7","src":"8d271b89958507bf","status":"draft","text":"Tidak ada arus kuat. <sheet(SubmarineSpecCategory,lnum2,0)> submersible normal."}
+{"key":"8","src":"3655fc2dade4ce08","status":"draft","text":"Diterpa arus kuat. <sheet(SubmarineSpecCategory,lnum2,0)> submersible normal, tetapi kemampuan eksplorasi mungkin sangat terhambat."}
+{"key":"9","src":"c413a9c0a9b024d9","status":"draft","text":"<sheet(SubmarineSpecCategory,lnum2,0)> submersible menurun. Eksplorasi dilanjutkan sampai tidak memungkinkan lagi."}
+{"key":"10","src":"ca0010b6d646aade","status":"draft","text":"Beberapa <ennoun(Item,3,lnum1,1,1)> HQ ditemukan. Pengambilan dimulai setelah sampel terbaik dipilih."}
+{"key":"11","src":"533a7582446d6adc","status":"draft","text":"<ennoun(Item,3,lnum1,1,1)> HQ ditemukan. Memulai pengambilan."}
+{"key":"12","src":"c1508a08b909cff9","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditemukan. Memulai pengambilan."}
+{"key":"13","src":"c1508a08b909cff9","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditemukan. Memulai pengambilan."}
+{"key":"14","src":"0442ea80f409a073","status":"draft","text":"<sheet(SubmarineSpecCategory,lnum2,0)> optimal, hasil pengambilan sangat memuaskan."}
+{"key":"15","src":"85ca2fd5c96ebedf","status":"draft","text":"<sheet(SubmarineSpecCategory,lnum2,0)> normal, hasil pengambilan rata-rata."}
+{"key":"16","src":"7d2beb9ec76f85a3","status":"draft","text":"<sheet(SubmarineSpecCategory,lnum2,0)> buruk, hasil pengambilan mengecewakan."}
+{"key":"17","src":"4f162baa19d7d97d","status":"draft","text":"<colortype(500)><edgecolortype(501)><if([lnum2==1],<head(<ennoun(Item,3,lnum1,1,1)>)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> diperoleh!<edgecolortype(0)><colortype(0)>"}
+{"key":"18","src":"56c6fc2826750635","status":"draft","text":"Anomali lain terdeteksi. Melanjutkan eksplorasi."}
+{"key":"19","src":"31013e134facda09","status":"draft","text":"Anomali lain terdeteksi. Namun, kondisi submersible tidak memadai untuk eksplorasi lebih lanjut. Beralih haluan ke tujuan berikutnya."}
+{"key":"20","src":"c235d0c45da5e6ae","status":"draft","text":"Tidak ada anomali lain di sektor ini."}
+{"key":"21","src":"940418897a26f301","status":"draft","text":"Survei <sheet(SubmarineExploration,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai luar biasa."}
+{"key":"22","src":"a790437e4a50c20d","status":"draft","text":"Survei <sheet(SubmarineExploration,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai baik."}
+{"key":"23","src":"bb2218c87f60015b","status":"draft","text":"Survei <sheet(SubmarineExploration,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai cukup."}
+{"key":"24","src":"f3a30b3d6d36d3c8","status":"draft","text":"Survei <sheet(SubmarineExploration,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai kurang."}
+{"key":"25","src":"cc8b6a74f98c83c3","status":"draft","text":"Survei <sheet(SubmarineExploration,lnum1,0)> selesai. Kinerja <italic(1)><string(lstr2)><italic(0)> dinilai sangat buruk."}
+{"key":"26","src":"608affb1fb197176","status":"draft","text":"<colortype(502)><edgecolortype(503)><italic(1)><head(<string(lstr1)>)><italic(0)> mendapat <num(lnum2)><if([lnum3==0],,\\(+<num(lnum3)>%\\))> EXP.<edgecolortype(0)><colortype(0)>"}
+{"key":"27","src":"90c214656052868c","status":"draft","text":"Beralih haluan ke <sheet(SubmarineExploration,lnum1,0)>."}
+{"key":"28","src":"9286af65768008ac","status":"draft","text":"Semua lokasi telah disurvei. Kembali ke workshop."}
+{"key":"29","src":"8c02bb0807c9d1a6","status":"draft","text":"<colortype(502)><edgecolortype(503)><head(<sheet(SubmarineExploration,lnum1,0)>)> ditemukan!<edgecolortype(0)><colortype(0)>"}
+{"key":"30","src":"112146115627853f","status":"draft","text":"<colortype(502)><edgecolortype(503)>Izin mendaftarkan satu submersible tambahan diberikan!<edgecolortype(0)><colortype(0)>"}
+{"key":"31","src":"32f32f662e8a1404","status":"draft","text":"<colortype(502)><edgecolortype(503)><sheet(SubmarineMap,lnum1,0)> ditemukan!<edgecolortype(0)><colortype(0)>"}

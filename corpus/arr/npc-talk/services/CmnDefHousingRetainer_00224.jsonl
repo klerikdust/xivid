@@ -1,0 +1,18 @@
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_TITLE","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_SALE_LIST","src":"ee46cce1a5a4bc30","status":"draft","text":"Lihat item yang dijual."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_SALE_HISTORY","src":"4d78915635e2673d","status":"draft","text":"Lihat riwayat penjualan."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_SALE_HISTORY_OPEN","src":"d85d2cf2d7a3de21","status":"draft","text":"Ubah privasi riwayat penjualan. (Saat ini: <if([lnum1>0],Umum,Pribadi)>)"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_WEAPON_SHOW","src":"6feede385f4cc4ce","status":"draft","text":"Ubah tampilan senjata. (Saat ini: <if([lnum1>0],Ditampilkan,Disembunyikan)>)"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_POSE","src":"810dea48560e7578","status":"draft","text":"Ubah pose."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_SET_RETAINER","src":"5b764fb28b6095de","status":"draft","text":"Ganti retainer."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_UPDATE","src":"b16293f53853d9a5","status":"draft","text":"Perbarui penampilan retainer."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_CANCEL","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_SALE_HISTORY_SWITCH_DESC","src":"7aa98578d2d01810","status":"draft","text":"Perhatikan bahwa kalau diatur ke umum, riwayat penjualan retainer-mu bisa dilihat semua pemain."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_SALE_HISTORY_SWITCH","src":"e1a2870cfd5ecce9","status":"draft","text":"Ubah riwayat penjualan retainer-mu menjadi <if([lnum1>0],pribadi,umum)>?"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_ASK_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_ASK_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_WEAPON_SHOW_SWITCH","src":"aa9f3803c528e037","status":"draft","text":"<if([lnum1>0],Sembunyikan,Tampilkan)> senjata retainer-mu?"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_WEAPON_SHOW_SWITCH_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_WEAPON_SHOW_SWITCH_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_POSE_CANCEL","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_CMNDEFHOUSINGRETAINER_00224_MENU_POSE_CAPTION","src":"c80ddaf6ce053d4f","status":"draft","text":"Pilih salah satu. (Saat ini: Pose <num(lnum1)>)"}

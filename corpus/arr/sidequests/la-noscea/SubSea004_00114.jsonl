@@ -1,0 +1,19 @@
+{"key":"TITLE","src":"de5dcb66b2a9f177","status":"draft","text":"Harga Pas"}
+{"key":"TEXT_SUBSEA004_00114_SEQ_00","src":"4535a2e9e3777744","status":"draft","text":"Swozblaet, saudagar besar Hawkers' Alley, ingin kamu menyelidiki harga pasar saat ini."}
+{"key":"TEXT_SUBSEA004_00114_SEQ_01","src":"000dc3c5c87fed7b","status":"draft","text":"Swozblaet memintamu berpura-pura jadi pembeli dan melihat-lihat dagangan Iron Thunder, Kyokyoroon, dan Syneyhil. Ajak ketiga pedagang itu mengobrol, lalu catat harga barang mereka diam-diam."}
+{"key":"TEXT_SUBSEA004_00114_SEQ_02","src":"a31a6ce71cbdfc1e","status":"draft","text":"Survei harga pasar telah selesai. Antarkan daftar harga kepada Baensyng di West Hawkers' Alley."}
+{"key":"TEXT_SUBSEA004_00114_SEQ_03","src":"ce8af582e69a396a","status":"draft","text":"Laporanmu telah kamu serahkan kepada Baensyng. Menurut harga yang kamu catat, pasar tampaknya masih bersih dari permainan curang untuk satu hari lagi."}
+{"key":"TEXT_SUBSEA004_00114_TODO_00","src":"f4885569474583ae","status":"draft","text":"Bicara dengan Iron Thunder."}
+{"key":"TEXT_SUBSEA004_00114_TODO_01","src":"2bbb6aafc7f9004e","status":"draft","text":"Bicara dengan Kyokyoroon."}
+{"key":"TEXT_SUBSEA004_00114_TODO_02","src":"7922b279abf001b9","status":"draft","text":"Bicara dengan Syneyhil."}
+{"key":"TEXT_SUBSEA004_00114_TODO_03","src":"280551b144e2d7e1","status":"draft","text":"Antarkan daftar harga kepada Baensyng."}
+{"key":"TEXT_SUBSEA004_00114_SWOZBLAET_000_0","src":"73f2b8bf46036892","status":"draft","text":"Nah, <if(gnum4,Nona,Tuan)>─ya, Anda, petualang. Saya punya pekerjaan. Berpura-puralah jadi pembeli dan amati harga pasar saat ini."}
+{"key":"TEXT_SUBSEA004_00114_SWOZBLAET_000_1","src":"d42c6490ff40dd6b","status":"draft","text":"Masa Anda gentar oleh tugas semudah itu? Cukup ajak para pemilik kios mengobrol, lalu lirik dagangan mereka."}
+{"key":"TEXT_SUBSEA004_00114_SWOZBLAET_000_2","src":"05d34e56df7f3f77","status":"draft","text":"Ada tiga pedagang yang menarik perhatian saya: Iron Thunder, Kyokyoroon, dan Syneyhil."}
+{"key":"TEXT_SUBSEA004_00114_SWOZBLAET_000_3","src":"e31b8407e343bc2d","status":"draft","text":"Catat semua yang Anda lihat di daftar harga ini, dan serahkan kepada Baensyng di West Hawkers' Alley. Dia akan memberi imbalan atas jasa Anda."}
+{"key":"TEXT_SUBSEA004_00114_IRONTHUNDER_000_10","src":"d9ef9ab154cb92c2","status":"draft","text":"Halo, <if(gnum4,Nona,Bung)>! Cuci matamu dengan barang-barang cantik ini! Setitik karat pun tak ada! Semuanya baru keluar dari tempaan Naldiq & Vymelli's!"}
+{"key":"TEXT_SUBSEA004_00114_KYOKYOROON_000_20","src":"1d2453916045659f","status":"draft","text":"Kyokyoroon sambut datang pelanggan yang datang disambut! Kyokyoroon sayang dagangan tersayangnya! Barang Kyokyoroon baik-baik dibuat baik!"}
+{"key":"TEXT_SUBSEA004_00114_SYNEYHIL_000_30","src":"3e65be7c5bcd9b81","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, <if(gnum4,Nona,Tuan)>. Ada yang bisa saya tawar─ Lho, sepertinya semuanya menarik perhatian Anda, ya? Jangan-jangan ini penyelidikan lagi!? Silakan, tak ada yang saya sembunyikan!"}
+{"key":"TEXT_SUBSEA004_00114_BAENSYNG_000_40","src":"2207afd08cbe5d3c","status":"draft","text":"Kau yang bikin daftar buat Swozblaet? Sini, kulihat."}
+{"key":"TEXT_SUBSEA004_00114_BAENSYNG_000_41","src":"56c39a81c1ae88a7","status":"draft","text":"Mmm, pasarnya aman-aman saja, sejauh yang kulihat."}
+{"key":"TEXT_SUBSEA004_00114_BAENSYNG_000_42","src":"9dd9c9fa70f4e1b2","status":"draft","text":"Kadang ada bajak laut yang menjual barang curian dengan harga banting, dan itu bikin harga di seluruh Hawkers' Alley anjlok. Tapi berkat laporan begini, sekali lirik kami langsung tahu kalau ada yang main curang. Kerja bagus, <if(gnum4,Nona,Bung)>."}

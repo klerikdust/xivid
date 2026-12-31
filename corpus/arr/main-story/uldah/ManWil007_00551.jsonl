@@ -1,0 +1,134 @@
+{"key":"TITLE","src":"b98671b0cb2060c4","status":"draft","text":"Tugas, Kehormatan, Tanah Air"}
+{"key":"TEXT_MANWIL007_00551_SEQ_00","src":"1e1110071914a69d","status":"draft","text":"Momodi ingin meminta bantuan seorang sahabat tepercaya Ul'dah."}
+{"key":"TEXT_MANWIL007_00551_SEQ_01","src":"ced128939789187e","status":"draft","text":"Setelah menyuruhmu bersumpah menjaga rahasia, Momodi mengungkapkan bahwa mahkota kerajaan telah dicuri. Menurutnya, kalau pencurian itu sampai diketahui umum, nama baik sultana akan tercoreng. Dia menduga surat yang ditemukan Fufulupa di antara barang-barang Baldewyn ditulis oleh para pelakunya. Momodi memintamu membawa surat itu kepada penerima sebenarnya, Owyne dari Sultansworn, dan menawarkan bantuan."}
+{"key":"TEXT_MANWIL007_00551_SEQ_02","src":"4c34f193cf6d2776","status":"draft","text":"Owyne membenarkan bahwa surat itu surat tebusan dari para pencuri, berisi tuntutan mereka untuk mengembalikan mahkota. Merasa tak ada jalan lain, Sultansworn yang dihantui rasa bersalah itu memutuskan memenuhi permintaan para penjahat. Temui dia di Unholy Heir, di Central Thanalan, dan pastikan pertukarannya berjalan sesuai rencana."}
+{"key":"TEXT_MANWIL007_00551_SEQ_03","src":"84883f45586c6b18","status":"draft","text":"Setelah menerima bayaran, para pencuri, seperti yang sudah bisa ditebak, mencoba membunuhmu. Namun, dengan bantuan Papashan dan sepasukan Sultansworn, kamu mengalahkan mereka."}
+{"key":"TEXT_MANWIL007_00551_SEQ_04","src":"1f06d6b1e87dacf7","status":"draft","text":"Setelah para Sultansworn pergi, kamu tinggal berhadapan dengan penyihir bertopeng yang mendalangi pencurian itu, dan pertempuran kembali pecah. Untung Thancred datang membantu, dan bersama-sama kalian keluar sebagai pemenang. Maksud “Ascian” ini masih misteri, tetapi rencananya kini hancur berantakan. Kembalilah ke Heart of the Sworn dan cari tahu apakah para Sultansworn sudah mendapatkan kembali mahkota itu."}
+{"key":"TEXT_MANWIL007_00551_SEQ_05","src":"e9a7c9612c6f8fcc","status":"draft","text":"Sultana mengunjungi Heart of the Sworn untuk berterima kasih langsung kepadamu karena telah membantu merebut kembali mahkota, dan mengundangmu ke perjamuan mendatang sebagai tamu kehormatannya. Kamu sempat kehilangan kata-kata, tetapi segera menguasai diri dan menerimanya, sudah tak sabar menantikan pertemuan berikutnya."}
+{"key":"TEXT_MANWIL007_00551_TODO_00","src":"46cb96dff7232e8d","status":"draft","text":"Antarkan surat kepada Owyne."}
+{"key":"TEXT_MANWIL007_00551_TODO_01","src":"5f6c0c6cdfd25720","status":"draft","text":"Temui Owyne di Unholy Heir."}
+{"key":"TEXT_MANWIL007_00551_TODO_02","src":"a6ecb263334dbb62","status":"draft","text":"Bicara dengan Papashan di Heart of the Sworn."}
+{"key":"TEXT_MANWIL007_00551_TODO_03","src":"a6ecb263334dbb62","status":"draft","text":"Bicara dengan Papashan di Heart of the Sworn."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_050_1","src":"e35af2878efaccf2","status":"draft","text":"Kamu bisa jaga rahasia, <split(<string(gstr1)>, ,1)>? Kalau bisa, dengar baik-baik..."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_1","src":"02acb6db4341551b","status":"draft","text":"Orang luar mengira Ul'dah itu kesultanan yang diperintah Sultana Nanamo Ul Namo. Padahal kenyataannya, yang paling berkuasa itu enam orang terkaya di kota ini─Syndicate."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_2","src":"50b4db0df2810be8","status":"draft","text":"Tapi biarpun begitu, sultana masih didukung rakyat..."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_3","src":"9c214a2844a2d594","status":"draft","text":"Cuma, dukungan itu pun bisa lepas kalau ada satu kejadian yang sampai ketahuan umum."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_4","src":"03ccb362f0fe8908","status":"draft","text":"Berat rasanya mengatakan ini, tapi mahkota Yang Mulia, lambang wangsa kerajaan, sudah dicuri orang."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_5","src":"5c702b15d73a40b4","status":"draft","text":"Dan Owyne...Owyne-lah Sultansworn yang bertugas menjaganya malam itu."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_6","src":"20b4939ea47a1ac1","status":"draft","text":"Aku berani taruhan apa saja, surat ini ditulis para bajingan yang membawa kabur mahkota itu."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_7","src":"eb0a1185915cfab8","status":"draft","text":"Orang yang jelas-jelas bergaul dengan pencuri, kok bisa menyimpan surat buat Owyne, pas di saat begini pula. Nggak mungkin itu kebetulan."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_8","src":"ade268b5e962f628","status":"draft","text":"Bawa ini langsung ke orangnya, <split(<string(gstr1)>, ,1)>. Bilang Momodi yang mengirimmu, dan ini soal pusaka yang hilang."}
+{"key":"TEXT_MANWIL007_00551_MOMODI_000_9","src":"0af4b72a841c1bb8","status":"draft","text":"Kalau kelihatannya dia butuh bantuan, tolong bantu dia. Masa depan kota kami yang elok ini mungkin bergantung padanya."}
+{"key":"TEXT_MANWIL007_00551_SULTANSWORMA_000_10","src":"b98f2f8c1e6ae7bc","status":"draft","text":"Di balik pintu ini Heart of the Sworn. Sebutkan keperluan Anda."}
+{"key":"TEXT_MANWIL007_00551_SULTANSWORMA_000_11","src":"c377adde088c7e1a","status":"draft","text":"...Maaf? Anda bilang <italic(1)>pusaka yang hilang<italic(0)>? Ehem. Silakan masuk."}
+{"key":"TEXT_MANWIL007_00551_Q1_000_1","src":"ba1a9193875d0c8a","status":"draft","text":"Menuju Heart of the Sworn?"}
+{"key":"TEXT_MANWIL007_00551_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL007_00551_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL007_00551_SULTANSWORMA_000_12","src":"c1d842e68555e1ce","status":"draft","text":"Apa maksud Anda, petualang? Benarkah Momodi yang mengutus Anda? Kalau ini cuma lelucon, <italic(1)>pasti<italic(0)> ada akibatnya!"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_20","src":"f2666bdd2c3720ee","status":"draft","text":"Selamat datang, petualang. Urusan apa yang membawa Anda kemari hari ini?"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_21","src":"32f38ed73bbae104","status":"draft","text":"...Surat? Baiklah, coba saya lihat."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_22","src":"e0e9a153a90112fa","status":"draft","text":"...Anda sudah membacanya, petualang?"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_23","src":"4a1aebefbcc288d0","status":"draft","text":"Begitu. Tetapi saya rasa Anda sudah bisa menduga isinya."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_24","src":"14ca13748e7c78a4","status":"draft","text":"Nyonya Momodi tentu sudah menjelaskan arti mahkota itu, dan apa akibat kehilangannya bagi Yang Mulia sultana... \\<menghela napas> Pencurian ini aib bagi Sultansworn─dan terutama bagi saya."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_25","src":"5bcd25abfabd6669","status":"draft","text":"Sayalah yang bersalah. Saya lengah dalam bertugas, dan pada satu saat yang ceroboh..."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_26","src":"e13aab9b3b760798","status":"draft","text":"Tidak, tak ada gunanya menceritakannya sekarang.<br>Sejak saat pencurian itu, kami mati-matian mencari jejak atau bisikan apa pun tentang keberadaan mahkota. Kami tidak menemukan apa-apa."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_27","src":"8002077d9f0e4273","status":"draft","text":"Jati diri para pencuri dan maksud mereka seakan ditakdirkan tetap menjadi misteri─sampai Anda datang membawa surat tebusan ini."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_28","src":"c7a26e693c626166","status":"draft","text":"Di dalamnya, para penjahat menyebutkan harga untuk mengembalikan mahkota Yang Mulia."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_29","src":"ff2a3d5e07230c3a","status":"draft","text":"Berat mengatakannya, tetapi saya khawatir saya terpaksa memenuhi tuntutan mereka. Terlalu besar taruhannya. Mahkota itu lambang hak lahir Yang Mulia, dan menandai beliau sebagai pemegang warisan Ul. Mahkota itu <italic(1)>harus<italic(0)> kembali."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_30","src":"6d831476b774f463","status":"draft","text":"Saya akan pergi ke Unholy Heir dan membayar tebusannya."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_31","src":"248e2b57324636f5","status":"draft","text":"Saya tidak sebodoh itu untuk menemui mereka sendirian seperti yang mereka tuntut, tetapi saya juga tidak berani membawa serombongan rekan, takut para pencuri itu kabur. Kawan─bersediakah <italic(1)>Anda<italic(0)> hadir dalam pertukaran itu?"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_32","src":"f2a3ab47e0b5bc08","status":"draft","text":"Nyonya Momodi selalu memuji Anda setinggi langit, dan sampai sekarang saya belum pernah punya alasan meragukan penilaian beliau."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_33","src":"11ec7b6c49fa947a","status":"draft","text":"Atas nama semua yang masih setia kepada sultana, saya memohon─tolonglah kami di saat genting ini."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_40","src":"f0a270e14ed51e9d","status":"draft","text":"Temui saya di Unholy Heir, di Central Thanalan, sebelah timur Black Brush Station. Kalau para dewa berkenan, pertukarannya akan berjalan lancar..."}
+{"key":"TEXT_MANWIL007_00551_INSTANCE_BATTLE_YESNO_TITLE","src":"a883cacc8cb65532","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“MANWIL007”?"}
+{"key":"TEXT_MANWIL007_00551_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL007_00551_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_50","src":"ed4c60a0b327e727","status":"draft","text":"Aku datang sesuai kesepakatan! Sekarang, tunjukkan mahkotanya!"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_51","src":"ba8dee1c8666f7e4","status":"draft","text":"Ya, mahkota kesayanganmu pasti kauterima─setelah kami dibayar sepantasnya."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_52","src":"f169211017e93099","status":"draft","text":"Kaukira aku bodoh!? Apa jaminannya kau akan menepati bagianmu?"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_53","src":"bc458e8d7ba010af","status":"draft","text":"Wah, wah, Owyne...di sini kaulah yang paling tak bisa dipercaya. Bukan saja mahkota itu dicuri saat <italic(1)>kau<italic(0)> yang berjaga, sepertinya kau juga melanggar syarat pertukaran kita. Bukankah sudah kami bilang, datanglah sendirian?"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_54","src":"c7213152568e3bfe","status":"draft","text":"Dan karena kau <italic(1)>tidak<italic(0)> sendirian, apa jaminan kami bahwa saat ini tak ada sepasukan pemanah mengepung, siap menghujani aku dan anak buahku dengan panah begitu mahkotanya terlihat?"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_55","src":"408eb0a0338847b4","status":"draft","text":"Kau telah mempermainkan kepercayaan kami. Kesepakatan batal."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_56","src":"0bbd64f0e8429669","status":"draft","text":"Tunggu! Ini bayarannya, seperti yang kujanjikan!"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_57","src":"79bbde43bab4b136","status":"draft","text":"\\<mendengus> \\<mendengus> ...Ya, ini yang asli."}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_58","src":"c864287ec2b6f013","status":"draft","text":"Ahahaha! Seribu terima kasih untukmu, Nak! Puluhan pencuri sudah gagal, dan kau berhasil!"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_59","src":"6d9a3d3ed6f5a7ce","status":"draft","text":"Dan sekarang, akhirnya, milik kamilah kekuatan untuk menciptakan pasukan prajurit yang tak bisa mati─<italic(1)>The Traders' Spurn<italic(0)>!"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_60","src":"30ae4ba8a90b3267","status":"draft","text":"Tidak...tidak, tidak mungkin! Apa yang telah kulakukan!?"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_61","src":"a66ca353617d3ec1","status":"draft","text":"Masa kau tak pernah bertanya-tanya benda apa yang kauserahkan─benda apa yang bagi kami seberharga mahkota itu bagimu? Atau kaukira kami sedang <italic(1)>bermurah hati<italic(0)>?"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_62","src":"0cfb3276468745ce","status":"draft","text":"Ah, pasti pedih rasanya, tahu bahwa kau membawakan kami malapetaka yang membinasakan Sil'dih. Jangan khawatir, Nak─kami akan memberimu kematian yang cepat, supaya kau tak perlu menanggung aib lebih lama."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_63","src":"4b5622e72fcede62","status":"draft","text":"Jumlah mereka terlalu banyak, <split(<string(gstr1)>, ,1)>! Lari! Lari selagi bisa! Saya...saya akan menunaikan tugas saya."}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_64","src":"47253ba9f7e985a0","status":"draft","text":"(-???-)Tugasmu mengabdi pada sultana, Nak─dan kau masih akan menjalankannya untuk waktu yang lama!"}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_65","src":"4e1565da5d07bba3","status":"draft","text":"Sultansworn! Hunus pedang, habisi para pencuri ini dan amankan mahkotanya!"}
+{"key":"TEXT_MANWIL007_00551_GARIBALD_000_66","src":"d1a2b0087bcc36c2","status":"draft","text":"Sultansworn!? Hah! Tak masalah! Bunuh mereka semua!"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_70","src":"c40ed3f5d7fd9046","status":"draft","text":"Tuan Papashan! Tapi kenapa...? Bagaimana...?"}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_71","src":"4293aa4b9f135ada","status":"draft","text":"Sang Jenderal melihatmu menyelinap ke ruang harta, Owyne."}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_72","src":"a82dbe206cdff674","status":"draft","text":"Beliau curiga ada yang tidak beres, dan memerintahkan kami mengawasimu."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_73","src":"7b21706e134dff6e","status":"draft","text":"Flame General...? Beliau memerintahkan Anda menjaga saya?"}
+{"key":"TEXT_MANWIL007_00551_SULTANSWORM_000_74","src":"23d179192df1419b","status":"draft","text":"Tuan Papashan! Masih ada lagi di utara!"}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_75","src":"587047de5ac85407","status":"draft","text":"Kejar mereka, Sultansworn─mahkotanya ada pada mereka! Gerombolan ini hanya mengulur waktu kita!"}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_76","src":"1550d21675f3b449","status":"draft","text":"Kita bicara lagi di kota nanti!"}
+{"key":"TEXT_MANWIL007_00551_MASKEDMAGUS_000_77","src":"c0555ac659d35dae","status":"draft","text":"Sumber kekuatannya mulai terlihat jelas..."}
+{"key":"TEXT_MANWIL007_00551_MASKEDMAGUS_000_78","src":"971418a5378d915e","status":"draft","text":"Golem itu boleh saja kaukalahkan, tapi hari ini nasibmu takkan sebaik itu."}
+{"key":"TEXT_MANWIL007_00551_MASKEDMAGUS_000_79","src":"59f116e0dbd34a0b","status":"draft","text":"<colortype(547)>Wahai suara ciptaan yang pilu! Kirimkanlah kepadaku makhluk dari jurang kelam, budak yang tunduk pada perintahku, agar kuhancurkan musuh-musuhku!<colortype(0)>"}
+{"key":"TEXT_MANWIL007_00551_MASKEDMAGUS_000_80","src":"9857d59c14330772","status":"draft","text":"Keberadaanmu saja sudah mengancam rencana kami. Kau tak boleh dibiarkan hidup."}
+{"key":"TEXT_MANWIL007_00551_MASKEDMAGUS_000_90","src":"629489d2de527579","status":"draft","text":"Unnngh... Kebijaksanaan Paragons...tumbang...di tangan makhluk fana..."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_91","src":"5f7a50cf6de2c5f1","status":"draft","text":"Paragon? Ini sungguh kabar yang meresahkan..."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_92","src":"715428d54b56aa2e","status":"draft","text":"Sudah lama kami menduga Bringers of Chaos terlibat─<italic(1)>Ascian<italic(0)>, kalau memakai nama asli mereka."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_93","src":"8ad180330115af5e","status":"draft","text":"Tapi baru sekarang kami yakin merekalah biang gangguan belakangan ini. Seolah kesultanan ini masih kekurangan musuh saja..."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_94","src":"7cdb85ce04c3c9c0","status":"draft","text":"Hm? Apa kami orang Sharlayan pernah berurusan dengan Ascian sebelumnya? Yah, kami memang─ Tunggu. Seingatku, aku tak pernah bercerita soal kampung halamanku."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_95","src":"4f493d546e745171","status":"draft","text":"Ah, ya, benar juga─kau salah satu dari mereka yang berbakat."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_96","src":"aa80af055982be9f","status":"draft","text":"Tahukah kau, ini sudah ketiga kalinya kutemukan kau di tengah masalah. Kalau tak tahu, bisa-bisa kukira kau ini magnetnya!"}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_97","src":"a94771859608099a","status":"draft","text":"Pokoknya, untung aku mulai membuntutimu. Entah persekongkolan besar apa lagi yang bakal kausandung berikutnya!?"}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_98","src":"f2892627dbcf1e12","status":"draft","text":"Bercanda, bercanda... Kalau aku benar-benar mengawasi setiap gerak-gerikmu, takkan selama itu aku turun tangan dalam keributanmu barusan."}
+{"key":"TEXT_MANWIL007_00551_THANCRED_000_99","src":"69286959bb24f296","status":"draft","text":"Tapi yang penting akhirnya baik, bukan? Kawan kita yang bertopeng sudah tiada. Kuragukan dia yang terakhir dari jenisnya, tapi kematiannya mungkin memberi kita <italic(1)>sedikit<italic(0)> waktu bernapas. Nah, aku harus pergi. Sampai jumpa lagi, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANWIL007_00551_SULTANSWORMA_000_110","src":"6918c773c4e5c4dc","status":"draft","text":"Semua orang sudah menunggu Anda, petualang."}
+{"key":"TEXT_MANWIL007_00551_SULTANSWORMA_000_111","src":"07a4589e45bd2784","status":"draft","text":"Mohon jangan buat rekan-rekan saya menunggu."}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_200","src":"9b213b54b233c20e","status":"draft","text":"Kaget melihat saya berpakaian begini, <split(<string(gstr1)>, ,1)>? Saya dulu seorang Sultansworn, tetapi sudah lima belas tahun sejak saya meletakkan pedang dan menjadi kepala stasiun."}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_201","src":"b74a85ef6fb02b33","status":"draft","text":"Jangan salah, jabatan itu pun saya emban dengan kebanggaan yang sama. Setiap kali Yang Mulia keluar gerbang kota, sayalah yang mendapat kehormatan melindungi beliau."}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_202","src":"af23b57e4f13857b","status":"draft","text":"Belum pernah saya melihat beliau semurung saat kabar pencurian mahkota itu sampai ke telinganya."}
+{"key":"TEXT_MANWIL007_00551_PAPASHAN_000_203","src":"2ecf6d409d1b2787","status":"draft","text":"Tetapi berkat perjuangan Anda yang gagah berani, beliau kembali ceria seperti dulu. Setiap Sultansworn berterima kasih kepada Anda, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANWIL007_00551_400010_LADYSMAID","src":"ea3322b48e9f619d","status":"draft","text":"Wadah agung Nald'thal, pelindung Thanalan, pewaris ketujuh belas takhta Ul'dah, Sri Baginda Nanamo Ul Namo, berkenan hadir!"}
+{"key":"TEXT_MANWIL007_00551_400020_SULTANSWORM","src":"5660b1aef6a8d239","status":"draft","text":"Panjang umur Nanamo! Jayalah sang Sultana! Semoga beliau bertakhta selamanya!"}
+{"key":"TEXT_MANWIL007_00551_400030_SULTANSWORM","src":"5660b1aef6a8d239","status":"draft","text":"Panjang umur Nanamo! Jayalah sang Sultana! Semoga beliau bertakhta selamanya!"}
+{"key":"TEXT_MANWIL007_00551_400040_NANAMOULNAMO","src":"fa956b8b80fcf465","status":"draft","text":"Mereka menyuguhiku kisah tentang jawara di antara para jawara, yang pengabdiannya tak kenal lelah pada mahkota layak diganjar kehormatan tertinggi yang bisa kami anugerahkan."}
+{"key":"TEXT_MANWIL007_00551_400050_NANAMOULNAMO","src":"18850fd4973f77b0","status":"draft","text":"Tak pernah terlintas di benakku bahwa orang itu ternyata kau. Bawa kemari!"}
+{"key":"TEXT_MANWIL007_00551_400060_NANAMOULNAMO","src":"25838cdf9c123f99","status":"draft","text":"Sebagai tanda terima kasih dan penghargaan kami, aku, Nanamo Ul Namo, Sultana Ul'dah, menganugerahkan hadiah ini kepadamu."}
+{"key":"TEXT_MANWIL007_00551_400080_RAUBAHN","src":"08b7fd82c1ca6a69","status":"draft","text":"Yang Mulia."}
+{"key":"TEXT_MANWIL007_00551_400090_NANAMOULNAMO","src":"3624a0cbcc8aefe1","status":"draft","text":"Pastikan jawara kita hadir di perjamuan sebagai tamu pribadiku."}
+{"key":"TEXT_MANWIL007_00551_400100_RAUBAHN","src":"3490e66cf9fce64f","status":"draft","text":"Sesuai titah Yang Mulia."}
+{"key":"TEXT_MANWIL007_00551_400110_RAUBAHN","src":"1e5d8fb660860266","status":"draft","text":"Kalau yang mereka katakan benar, Ul'dah berutang besar padamu."}
+{"key":"TEXT_MANWIL007_00551_400120_RAUBAHN","src":"433d469feaf0a5db","status":"draft","text":"Aneh, kita belum pernah bertemu sebelum hari ini..."}
+{"key":"TEXT_MANWIL007_00551_400130_RAUBAHN","src":"0e5a24cb23ddfd7d","status":"draft","text":"...Kurasa jiwa kita serupa."}
+{"key":"TEXT_MANWIL007_00551_400140_RAUBAHN","src":"9e4e8f0354f61959","status":"draft","text":"Aku tidak percaya takhayul, tapi aku berani bersumpah, kisah kita tertulis dalam hikayat yang sama."}
+{"key":"TEXT_MANWIL007_00551_400150_RAUBAHN","src":"b17df541c37cfa9e","status":"draft","text":"Aku Raubahn Aldynn. Dengan restu Yang Mulia, akulah yang mengurus jalannya kesultanan ini."}
+{"key":"TEXT_MANWIL007_00551_400160_RAUBAHN","src":"67b255ccd1d54874","status":"draft","text":"Jiwa pemberani langka di zaman seperti ini. Setiap kali menemukan satu, aku bersyukur."}
+{"key":"TEXT_MANWIL007_00551_400170_RAUBAHN","src":"df11fbe1b316cc3e","status":"draft","text":"Yang Mulia mengundangmu ke perjamuan mendatang. Kuharap kita bertemu di sana."}
+{"key":"TEXT_MANWIL007_00551_400180_SULTANSWORM","src":"cc6703e7ddbd1ccd","status":"draft","text":"Sungguh suatu kehormatan!"}
+{"key":"TEXT_MANWIL007_00551_400190_SULTANSWORM","src":"7507e86604ef6c6d","status":"draft","text":"Hore! Mari, pahlawan!"}
+{"key":"TEXT_MANWIL007_00551_400200_RAUBAHN","src":"dc41ca5b7683ca9b","status":"draft","text":"Sampai saat itu."}
+{"key":"TEXT_MANWIL007_00551_400210_RAUBAHN","src":"c6aa4fea6954f46c","status":"draft","text":"Demi Yang Mulia, dan demi kejayaan kesultanan, semoga kau melangkah dalam terang sang Kristal."}
+{"key":"TEXT_MANWIL007_00551_OWYNE_000_120","src":"91dc156f070ab6fd","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>, karena telah membantu menjaga nama baik Yang Mulia, dan menghindarkan Sultansworn dari aib yang lebih besar. Saya rasa Tuan Papashan ingin berterima kasih langsung kepada Anda."}
+{"key":"TEXT_MANWIL007_00551_QIB_TODO001","src":"5a552e318183861c","status":"draft","text":"Kalahkan Garibald the Fargone dan anak buahnya!"}
+{"key":"TEXT_MANWIL007_00551_QIB_PAPASHAN_BATTLETALK01","src":"19f548e58bb8d3fd","status":"draft","text":"Bertarunglah demi sultanamu, Nak! Bertarunglah demi Ul'dah!"}
+{"key":"TEXT_MANWIL007_00551_QIB_PAPASHAN_BATTLETALKBOSS_HP25_REACT","src":"7a603e4a573fc312","status":"draft","text":"Menyerah atau mati, pencuri! Aku takkan meminta dua kali!"}
+{"key":"TEXT_MANWIL007_00551_QIB_OWYNE_BATTLETALK01","src":"1e890b3a1b4b75e9","status":"draft","text":"Siap laksanakan, Tuan Papashan!<br>Bersama saya, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_MANWIL007_00551_QIB_OWYNE_BATTLETALKBALLOON_01","src":"1e7f5665ee417b5a","status":"draft","text":"Ugh...banyak sekali mereka..."}
+{"key":"TEXT_MANWIL007_00551_QIB_GARIBALD_BATTLETALK_BALLOON_01","src":"8e4a04ada414cea6","status":"draft","text":"Orang tua jangan main pedang!"}
+{"key":"TEXT_MANWIL007_00551_QIB_GARIBALD_BATTLETALK_BALLOON_02","src":"4811f7f7378be7cc","status":"draft","text":"Akan kucungkil jantungmu, orang tua!"}
+{"key":"TEXT_MANWIL007_00551_QIB_PAPASHAN_BATTLETALK02","src":"06a05a816078cbba","status":"draft","text":"Bertahan di tempat, Sultansworn!"}
+{"key":"TEXT_MANWIL007_00551_QIB_OWYNE_BATTLETALK02","src":"12a818d7d662c0ae","status":"draft","text":"Apakah itu <italic(1)>voidsent<italic(0)>!?"}
+{"key":"TEXT_MANWIL007_00551_QIB_GARIBALD_BATTLETALK_01","src":"0e999c9c31b757cd","status":"draft","text":"Dasar tukang ikut campur! Kalian tak tahu siapa lawan kalian!"}
+{"key":"TEXT_MANWIL007_00551_QIB_GARIBALD_BATTLETALK_03","src":"002d59c83ca71b38","status":"draft","text":"Dengarkan aku, penghuni jurang kegelapan!<br>Bantai para pengganggu ini dan santaplah jiwa mereka!"}
+{"key":"TEXT_MANWIL007_00551_QIB_PAPASHAN_BATTLETALKHP50","src":"c8e7cc0317f52267","status":"draft","text":"Apa pun yang terjadi, jangan biarkan mereka lolos membawa mahkota!"}
+{"key":"TEXT_MANWIL007_00551_QIB_PAPASHAN_BATTLETALKDEAD","src":"15f58a579e002cfd","status":"draft","text":"Ugh...aku gagal..."}
+{"key":"TEXT_MANWIL007_00551_QIB_OWYNE_BATTLETALKDEAD","src":"81cc96603d6271d4","status":"draft","text":"Mahkotanya... Kita harus..."}
+{"key":"TEXT_MANWIL007_00551_QIB_SULTANSWORMA_DEAD","src":"5108e44d7242775f","status":"draft","text":"Aku...aku tak sanggup..."}
+{"key":"TEXT_MANWIL007_00551_QIB_SULTANSWORMB_DEAD","src":"30600224f21db5ba","status":"draft","text":"Maafkan aku, saudara-saudaraku..."}
+{"key":"TEXT_MANWIL007_00551_QIB_TODO002","src":"000ebe5ea9da7bef","status":"draft","text":"Kalahkan penyihir bertopeng!"}
+{"key":"TEXT_MANWIL007_00551_QIB_MASKEDMAGUS_BATTLETALK_001","src":"794fe1f327dfdd27","status":"draft","text":"Sebentar lagi, bakat terkutukmu itu akan kaubawa ke liang kubur!"}
+{"key":"TEXT_MANWIL007_00551_QIB_MASKEDMAGUS_BATTLETALK_POISON","src":"0bfc143052bc66b6","status":"draft","text":"Mwahahaha!<br>Menggeliatlah selagi racun ini menggerogoti nadimu!"}
+{"key":"TEXT_MANWIL007_00551_QIB_MASKEDMAGUS_BATTLETALK_01","src":"2b34e24231dd084b","status":"draft","text":"Tamu tak diundang. Tak mengapa, semua akan tumbang di hadapanku!"}
+{"key":"TEXT_MANWIL007_00551_QIB_MASKEDMAGUS_BATTLETALK_HP60","src":"6b5305b28275631a","status":"draft","text":"Dari mana datangnya kekuatan tak wajar ini!?"}
+{"key":"TEXT_MANWIL007_00551_QIB_SANCRED_ENTER","src":"85537add1b0d8046","status":"draft","text":"Kau memang berbakat mencari masalah!"}
+{"key":"TEXT_MANWIL007_00551_QIB_MASKEDMAGUS_BATTLETALK_HP40","src":"b5788b263a69c211","status":"draft","text":"Mustahil makhluk fana sekuat ini!"}
+{"key":"TEXT_MANWIL007_00551_QIB_SANCRED_MASKEDMAGUS_BATTLETALK_HP20","src":"2378d102faaebfba","status":"draft","text":"Terus begitu, <split(<string(gstr1)>, ,1)>!<br>Sedikit lagi dia kalah!"}

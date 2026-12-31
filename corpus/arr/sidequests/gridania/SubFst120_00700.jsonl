@@ -1,0 +1,30 @@
+{"key":"TITLE","src":"dbcf16d7fb6acc84","status":"draft","text":"Chocobo Kecilku (Twin Adder)"}
+{"key":"TEXT_SUBFST120_00700_SEQ_00","src":"debe5ff34cb8ef56","status":"draft","text":"Vorsaile merasa sudah waktunya kamu diberi chocobo pribadi."}
+{"key":"TEXT_SUBFST120_00700_SEQ_01","src":"5824f857aff22f95","status":"draft","text":"Untuk mendapatkan chocobo pribadi, kamu harus menyerahkan Serpent Chocobo Issuance kepada Cingur. Dokumen ini bisa kamu peroleh dengan menukarkan company seal kepada serpent quartermaster. Semoga kamu rajin menabung seal..."}
+{"key":"TEXT_SUBFST120_00700_SEQ_02","src":"196e9d4fc40861e2","status":"draft","text":"Cingur membawakan burungmu, dan kalian saling jatuh cinta pada pandangan pertama. Beri nama sahabat barumu, dan jadikan dia resmi milikmu."}
+{"key":"TEXT_SUBFST120_00700_SEQ_03","src":"e3373db92328f3f6","status":"draft","text":"Setelah lama menimbang-nimbang, kamu memilih nama yang pantas bagi tunggangan termulia. Beri tahu Cingur untuk menuntaskan urusan terakhir."}
+{"key":"TEXT_SUBFST120_00700_SEQ_04","src":"21dbf0c3be5774d6","status":"draft","text":"Maka dimulailah petualangan <string(gstr1)> dan <string(gstr55)>. Semoga persahabatan mereka abadi selamanya!"}
+{"key":"TEXT_SUBFST120_00700_TODO_00","src":"f796ee60f87c7d23","status":"draft","text":"Serahkan Serpent Chocobo Issuance kepada Cingur."}
+{"key":"TEXT_SUBFST120_00700_TODO_01","src":"a14809c4119cdeb7","status":"draft","text":"Beri nama chocobo-mu."}
+{"key":"TEXT_SUBFST120_00700_TODO_02","src":"96de01160c9d0cd9","status":"draft","text":"Bicara dengan Cingur."}
+{"key":"TEXT_SUBFST120_00700_Vorsaile_000","src":"0ef90a97c046d3a6","status":"draft","text":"Ah, <head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>. Saya dengar Anda bekerja tanpa lelah atas nama Gridania. Anda sungguh teladan bagi sesama Serpent."}
+{"key":"TEXT_SUBFST120_00700_Vorsaile_001","src":"6127b8f5f00a077d","status":"draft","text":"Tapi katakan, pernahkah Anda merasa perjalanan Anda terlalu lambat? Mungkin Anda perlu sepasang kaki yang lebih gesit?"}
+{"key":"TEXT_SUBFST120_00700_Vorsaile_002","src":"e378e4d28c1b15d8","status":"draft","text":"Kalau ya, mungkin Anda bisa mempertimbangkan chocobo pribadi. Anda belum mendapat burung sendiri, bukan? Dengan bakat sebesar itu, Anda pasti bisa memperolehnya dalam waktu singkat. Izinkan saya menjelaskan caranya."}
+{"key":"TEXT_SUBFST120_00700_Vorsaile_003","src":"b56f1e5b8beba590","status":"draft","text":"Pertama, Anda harus memperoleh Serpent Chocobo Issuance dengan menukarkan company seal kepada quartermaster. Setelah mendapatkannya, serahkan surat itu kepada petugas kami, Cingur, dan dia akan memberi Anda burung yang cocok."}
+{"key":"TEXT_SUBFST120_00700_Vorsaile_010","src":"3cf2ce5599fc0ec3","status":"draft","text":"Untuk mendapatkan chocobo pribadi, Anda harus lebih dulu memperoleh Serpent Chocobo Issuance dengan menukarkan company seal kepada quartermaster. Setelah mendapatkannya, serahkan surat itu kepada petugas kami, Cingur, dan dia akan memberi Anda burung yang cocok."}
+{"key":"TEXT_SUBFST120_00700_Cingur_000","src":"f3e3002861b4bba1","status":"draft","text":"Anda ingin mendapat burung? Kalau begitu, saya perlu melihat Serpent Chocobo Issuance Anda."}
+{"key":"TEXT_SUBFST120_00700_Cingur_010","src":"ade74f06fe65a21b","status":"draft","text":"Ya, semuanya tampak beres."}
+{"key":"TEXT_SUBFST120_00700_Cingur_011","src":"15dfbbc938224c68","status":"draft","text":"Mohon tunggu sebentar. Saya segera kembali dengan chocobo Anda."}
+{"key":"TEXT_SUBFST120_00700_Cingur_012","src":"972e924345006163","status":"draft","text":"Nah, ini dia! Beberapa jam terakhir dia riang sekali. Pasti dia merasakan tuannya akan datang!"}
+{"key":"TEXT_SUBFST120_00700_Cingur_013","src":"2331615b06bfec01","status":"draft","text":"Sekarang, supaya resmi, silakan beri nama tunggangan gagah Anda ini."}
+{"key":"TEXT_SUBFST120_00700_Cingur_020","src":"f4b63c64a171e4b0","status":"draft","text":"Anda ingin mendapat burung? Kalau begitu, saya perlu melihat Serpent Chocobo Issuance Anda. Anda bisa memperolehnya dari serpent quartermaster di Adders' Nest."}
+{"key":"TEXT_SUBFST120_00700_Cingur_021","src":"6684de0c34102abe","status":"draft","text":"Tentu saja, Anda perlu menukarkan Serpent Seal. Seal bisa didapat dengan mengerjakan tugas bagi Order of the Twin Adder, Grand Company Gridania."}
+{"key":"TEXT_SUBFST120_00700_Cingur_030","src":"2331615b06bfec01","status":"draft","text":"Sekarang, supaya resmi, silakan beri nama tunggangan gagah Anda ini."}
+{"key":"TEXT_SUBFST120_00700_Cingur_040","src":"16fe54420f722f53","status":"draft","text":"Heh heh! Kelihatannya dia suka namanya!"}
+{"key":"TEXT_SUBFST120_00700_Cingur_041","src":"30e335e58ba89888","status":"draft","text":"Ini peluit chocobo milik Anda sendiri. Cukup ditiup, dan sahabat berbulu Anda akan berlari menghampiri."}
+{"key":"TEXT_SUBFST120_00700_Cingur_042","src":"607ec4c8fdffbdb2","status":"draft","text":"Tapi maafkan dia kalau tidak datang saat dipanggil di tengah kota yang ramai atau di sarang monster. Chocobo memang pemberani, tetapi mereka juga punya batas."}
+{"key":"TEXT_SUBFST120_00700_Cingur_043","src":"543cd742d6ded934","status":"draft","text":"Dan terakhir, saya serahkan surat izin penunggang chocobo, sesuai ketentuan hukum."}
+{"key":"TEXT_SUBFST120_00700_Cingur_044","src":"3bb9797ad53e4211","status":"draft","text":"Dengan ini semua urusan resmi selesai! Semoga Anda dan chocobo Anda bersahabat bahagia sampai bertahun-tahun!"}
+{"key":"TEXT_SUBFST120_00700_CHOCOBO_PROMPT_TITLE","src":"a778c41cc6e22db0","status":"draft","text":"Namai Chocobo-mu"}
+{"key":"TEXT_SUBFST120_00700_CHOCOBO_PROMPT_CAPTION","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"TEXT_SUBFST120_00700_CHOCOBO_PROMPT_MES0","src":"04230b2f52acdf18","status":"draft","text":"Nama harus terdiri dari 2 sampai 20 huruf alfabet."}

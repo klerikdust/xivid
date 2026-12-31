@@ -1,0 +1,80 @@
+{"key":"TITLE","src":"637bafb5e53996de","status":"draft","text":"Buruan yang Lolos"}
+{"key":"TEXT_CLSARC006_00076_SEQ_00","src":"f55698de3cdad1d2","status":"draft","text":"Ketua Guild Luciane sedang berdebat sengit dengan Silvairre. Mungkin sebaiknya kamu menengahi."}
+{"key":"TEXT_CLSARC006_00076_SEQ_01","src":"a5b01b309d2ab821","status":"draft","text":"Silvairre mengungkapkan bahwa dia sudah menemukan keberadaan Pawah Mujuuk, lalu bergegas pergi sendirian untuk menangkapnya. Susul dia ke South Shroud dan pastikan dia tidak celaka."}
+{"key":"TEXT_CLSARC006_00076_SEQ_02","src":"87821b0021163b1a","status":"draft","text":"Kamu menemukan Silvairre di tengah mayat gerombolan pemburu liar tak dikenal, kelelahan tetapi tidak terluka. Setelah kamu menghabisi para penyerang yang mengejar, Silvairre menjelaskan rencananya memancing Pawah keluar dari persembunyian. Pergilah ke tanah lapang yang ditentukan, lalu pakai peluit tulang pemberian Silvairre untuk memanggil Pawah dan gerombolannya."}
+{"key":"TEXT_CLSARC006_00076_SEQ_03","src":"95d12157efcd7c5b","status":"draft","text":"Setelah pertempuran sengit, kalian bertiga berhasil menaklukkan Pawah, dan gerombolannya yang tersohor kejahatannya tinggal sejarah. Kembalilah ke Archers' Guild dan ceritakan kemenangan kalian kepada Luciane."}
+{"key":"TEXT_CLSARC006_00076_SEQ_04","src":"a54a875fbcc630ee","status":"draft","text":"Luciane lega kamu kembali dengan selamat, dan bangga memiliki petualang yang begitu tekun dan berbelas kasih. Sebagai terima kasih atas sumbangsihmu kepada guild, dia mengajarkan teknik baru: Windbite. Jalan menuju penguasaan memang panjang dan mudah membuat tersesat, tetapi Luciane yakin kamu akan menemukan arahmu."}
+{"key":"TEXT_CLSARC006_00076_TODO_00","src":"ec85522ea6ea5fc8","status":"draft","text":"Temukan Silvairre."}
+{"key":"TEXT_CLSARC006_00076_TODO_01","src":"b7619d8de2f39e02","status":"draft","text":"Panggil gerombolan Pawah Mujuuk."}
+{"key":"TEXT_CLSARC006_00076_TODO_02","src":"701cc30426a08907","status":"draft","text":"Lapor kepada Luciane."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_1","src":"0739993eccbf9a15","status":"draft","text":"Syukurlah kau datang, <split(<string(gstr1)>, ,1)>! Mungkin kau bisa menyadarkan si tolol keras kepala ini!"}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_2","src":"1751d898da6f78ac","status":"draft","text":"Tenanglah, Silvairre. Setidaknya biarkan kami meminta Order of the Twin Adder untuk─"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_3","src":"55cd6470106e3562","status":"draft","text":"Tidak ada <italic(1)>waktu<italic(0)>, Luciane! Pawah keburu lenyap sebelum pasukan mereka sempat berkumpul!"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_4","src":"d067e12bab714531","status":"draft","text":"Kalau sendirian, aku bisa bergerak lebih cepat, menyergap para pemburu liar ini, dan memaksa mereka membocorkan keberadaannya."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_5","src":"e62600b1c8d015bd","status":"draft","text":"Kami mengerti perasaanmu, Silvairre, tapi ini terlalu nekat! Setidaknya izinkan aku dan <split(<string(gstr1)>, ,1)> menemanimu."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_6","src":"c3899d25154f3a3b","status":"draft","text":"<italic(1)>Kalian<italic(0)>? Si petualang dan si orang liar? Kalian tidak─kalian <italic(1)>tak mungkin<italic(0)> mengerti."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_8","src":"130f6dea07e51be1","status":"draft","text":"Tapi aku <italic(1)>memang<italic(0)> mengerti! Aku tahu rasanya bangga pada kampung halaman, ingin melindunginya lebih dari apa pun...dan digerogoti rasa bersalah saat tak mampu melakukannya. Aku <italic(1)>melihat<italic(0)> apa yang sedang kaualami, Silvairre, dan aku...aku mengerti."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_9","src":"5d993941108ebf6d","status":"draft","text":"Guild ini mengajariku membuka mata dan melihat dengan jernih. Kumohon, Silvairre, bukalah matamu! Kau punya kawan di sini, yang siap bertarung. Kau punya <italic(1)>kami<italic(0)>."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_10","src":"ce064d9e42f3dfa5","status":"draft","text":"...Aku tak pernah menganggap kalian kawan. <italic(1)>Jangan<italic(0)> ikuti aku."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_11","src":"cd6a4659dba7581f","status":"draft","text":"...Yah, bohongnya jelas belum ada kemajuan. \\<menghela napas>"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_12","src":"32c689c57109776b","status":"draft","text":"Kalau dia sungguh mengira melarang kita ikut campur itu sebuah kebaikan, dia lebih tolol lagi dari yang kubayangkan. Ayo, <split(<string(gstr1)>, ,1)>! Ke South Shroud!"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_21","src":"45d54e0c5241d235","status":"draft","text":"\\<terengah> \\<terengah> Nah, ini...sungguh sial."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_23","src":"b4ae2d0a83b5110e","status":"draft","text":"Leih!? <split(<string(gstr1)>, ,1)>!? Sudah kubilang jangan ikuti aku! Aku tidak butuh dan tidak mau─"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_24","src":"bf34bcd4ff675440","status":"draft","text":"Jangan anggap aku bodoh. Kau tak bisa menyembunyikan kebenaran dari mata archer yang <italic(1)>ini<italic(0)>!"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_25","src":"da1389d1bfeb8651","status":"draft","text":"<split(<string(gstr1)>, ,1)>, yang lain sudah hampir sampai. Kita harus bertahan di sini dan melindungi Silvairre!"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_30","src":"323115397d5eeab0","status":"draft","text":"...Sudah kubilang, aku tak butuh dan tak mau bantuan kalian. Entah apa yang membuat kalian berkhayal bahwa─"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_31","src":"c5f700a7164d8559","status":"draft","text":"Kaulah yang berkhayal! Mengira bisa menipu kami, padahal orang buta pun tahu kau menutup mulut setiap kali berbohong."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_33","src":"2bf3883eef53ef22","status":"draft","text":"Amati dengan niat, jangan lewatkan hal sekecil apa pun. Kenali ciri khas sasaranmu, dan temukan pola dalam perilakunya."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_34","src":"0315fc656114dd70","status":"draft","text":"Semua itu kupelajari dari Luciane...dan darimu."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_35","src":"1342883cb32383fc","status":"draft","text":"Dan persetan kalau aku harus diam menontonmu mengantar nyawa! Masih begitu banyak yang belum kutahu tentang Gridania dan seni memanah Wildwood, begitu banyak yang...yang harus kauajarkan kepadaku!"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_36","src":"8bef4e54f0179b10","status":"draft","text":"...Hmph. Memperbaiki sikap tubuhmu itu kurasa hal paling kecil yang bisa kulakukan."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_37","src":"5025d2ab1d131806","status":"draft","text":"Hei, kau ini─"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_38","src":"f232a0fcaf240085","status":"draft","text":"Gerombolan Pawah sudah bergerak. Kita cuma punya satu kesempatan untuk menangkap mereka."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_39","src":"ecc100250564e13f","status":"draft","text":"Pemburu liar di seluruh Twelveswood memakai peluit tulang seperti ini untuk saling memberi isyarat. Dengan ini, aku yakin kita bisa memancing Pawah keluar─asalkan dia belum pindah."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_40","src":"96c5d86d4f249608","status":"draft","text":"Jadi itu sebabnya kau datang ke Takers' Rot...demi peluit gerombolan ini."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_41","src":"155493b1195df2e3","status":"draft","text":"<split(<string(gstr1)>, ,1)>─kalau kau bersikeras membantuku, ada tugas untukmu."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_42","src":"6636327dd8628f8b","status":"draft","text":"Pawah terakhir terlihat di dekat Issom-Har. Di timur kemah itu, lewat batang pohon yang berongga, ada tanah lapang tempat dua sungai kecil bertemu dan kawanan eft biasa berkumpul. Di sanalah kita pasang jebakan, dan kaulah umpannya."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_43","src":"83331e45bc971912","status":"draft","text":"Jangan takut, <split(<string(gstr1)>, ,1)>. Demi kehormatanku sebagai archer Gridania, aku bersumpah kau takkan celaka."}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_000_0000","src":"97dabefeecbe4a15","status":"draft","text":"Bangsat. Sudah <italic(1)>kuduga<italic(0)>, harusnya aku percaya firasatku."}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_000_0001","src":"04561179c23703c4","status":"draft","text":"...Ada saja laki-laki yang nggak tahu kalau sudah ditolak."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_0002","src":"cbb598a9c8e04821","status":"draft","text":"Aku <italic(1)>sungguh<italic(0)> berharap kau memaafkan kelancanganku, Nona."}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_000_0003","src":"b9868d54616c92c7","status":"draft","text":"Nggak, nggak, Tuan...aku malah <italic(1)>tersanjung<italic(0)>."}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_000_0004","src":"adf0d434b4a85143","status":"draft","text":"Betul nggak, Saudari-saudari!? Gimana kalau kita tunjukkan kepada pengagum Wildwood kita yang gagah ini dan kawan-kawannya betapa kita menghargai perhatian mereka!?"}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_000_0005","src":"3c92293e55187689","status":"draft","text":"Kuharap kau suka yang kasar, Sayang!"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_1001","src":"05828e5f333bb5b9","status":"draft","text":"Padahal kukira matamu cuma tertuju padaku..."}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_000_1001","src":"1fc4315e2139564e","status":"draft","text":"...Aku nggak bisa...aku nggak sudi..."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_70","src":"ef391ff096479908","status":"draft","text":"Hmph. Apa tak ada yang kaupelajari dari ajaranku? Gayamu jauh sekali dari teknik Wildwood yang benar. Tapi...yah, kurasa kau cukup berhasil."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_000_71","src":"6272c9c13faf9202","status":"draft","text":"Pawah biar aku yang urus. Kalau dia mencoba kabur, jangan harap aku seiba dulu."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_75","src":"9c50b731da336436","status":"draft","text":"Kaulihat tadi, <split(<string(gstr1)>, ,1)>? Tembakan yang sempurna!"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_000_76","src":"e4ba2963efcd8610","status":"draft","text":"Luciane harus mendengar ini! Ayo cepat kembali ke Gridania!"}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_60","src":"bb95b0d1ce2c5e27","status":"draft","text":"Lega rasanya melihatmu lagi, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_61","src":"bf38089a17938200","status":"draft","text":"Andai kalian bertiga tidak bersatu tujuan, Pawah Mujuuk pasti masih bebas, dan satu atau beberapa dari kalian pasti sudah mati."}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_62","src":"c5ee9c004881f2d9","status":"draft","text":"Aku bangga sekali padamu, <split(<string(gstr1)>, ,1)>. Kau bukan hanya menguasai ajaran kami, tapi juga membantu rekan-rekanmu menemukan kembali sudut pandang yang hilang. Atas kepedulianmu itu, aku ingin mengajarimu teknik baru─Windbite."}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_63","src":"2b9626b4f06e25f3","status":"draft","text":"Dengan Windbite, kau bisa menghantam lawan dengan kekuatan udara di sekelilingmu. Dan mereka akan terus menderita, lama setelah kau memasang anak panah berikutnya. Aku yakin teknik ini akan sangat berguna dalam pertempuran."}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_64","src":"060f720c69cbf60e","status":"draft","text":"Semua archer menempuh jalan yang sama, <split(<string(gstr1)>, ,1)>, menuju kemajuan dan penemuan. Selama matamu mampu melihat jalan di depan, kau akan terus bertumbuh dan unggul."}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_65","src":"db27bd9bf0f4f03f","status":"draft","text":"Tapi suatu saat kita semua bisa lelah dan kehilangan arah. Bila itu menimpamu, aku tak ragu kau akan menemukan jalan pulang kepada kami."}
+{"key":"TEXT_CLSARC006_00076_LUCIANE_000_66","src":"144371dd221bbc3b","status":"draft","text":"Percayalah pada matamu, <split(<string(gstr1)>, ,1)>. Mata itu takkan pernah menyesatkanmu."}
+{"key":"TEXT_CLSARC006_00076_QIB_TODO_001","src":"458927ad7b1a53eb","status":"draft","text":"Kalahkan para pemburu liar!"}
+{"key":"TEXT_CLSARC006_00076_QIB_TODO_002","src":"c7be544983640d42","status":"draft","text":"Kalahkan Pawah Mujuuk the Ghost!"}
+{"key":"TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_TITLE","src":"2ec1dec1a6bf4ba5","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Buruan yang Lolos”?"}
+{"key":"TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_TITLE_2","src":"2ec1dec1a6bf4ba5","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Buruan yang Lolos”?"}
+{"key":"TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_YES_2","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSARC006_00076_INSTANCE_BATTLE_YESNO_NO_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSARC006_00076_UNNOWN_BATTLETALK_01","src":"b7d0b57d7b547691","status":"draft","text":"Bawa teman, ya!? Bagus, jadi kau nggak perlu mati sendirian!"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_BATTLETALK_01","src":"6e1d20e74d95be35","status":"draft","text":"Kalau kalian menginginkannya, kemari dan ambil sendiri!"}
+{"key":"TEXT_CLSARC006_00076_UNNOWN_BATTLETALK_02","src":"fadcac0e454609a9","status":"draft","text":"Awas, yang ini galak-galak!"}
+{"key":"TEXT_CLSARC006_00076_UNNOWN_BATTLETALK_03","src":"7e2070b5948e8001","status":"draft","text":"Keparat Gridania! Berani-beraninya kalian menyerang orang-orang kami!"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_BATTLETALK_DEAD","src":"90886fc2c9286557","status":"draft","text":"Ugh... Lindungi Silvairre... Aku tak apa-apa..."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_BATTLETALK_01","src":"e7bd478645180165","status":"draft","text":"Leih, <split(<string(gstr1)>, ,1)>─urus yang lain. Aku punya urusan yang belum selesai dengan Pawah."}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_BATTLETALK_02","src":"538215c411b71433","status":"draft","text":"Heh, <italic(1)>terserah kau<italic(0)>!"}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_BATTLETALK_03","src":"ed6a49a501fc727e","status":"draft","text":"Kalau mau mengajak dansa, tinggal bilang saja!"}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_BATTLETALK_04","src":"e5b5a5ee2644b145","status":"draft","text":"Saudari-saudariku nggak sesuai seleramu? Terlalu pilih-pilih, itu masalahmu!"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_BATTLETALK_05","src":"fcad3faae6b880f3","status":"draft","text":"Ugh, lenganku...kauapakan aku!?"}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_BATTLETALK_06","src":"fcba1c5f2b8299d6","status":"draft","text":"Taruhan, ketua guild-mu nggak pernah mengajarkan yang itu!"}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_BATTLETALK_07","src":"2cf87dad74b80ae0","status":"draft","text":"Perasaanku saja, atau udaranya mulai agak dingin?"}
+{"key":"TEXT_CLSARC006_00076_PAWAHMUJUUK_BATTLETALK_08","src":"615c9e2567fe26d7","status":"draft","text":"Jangan khawatir, semuanya─biar kubikin kalian hangat dan gosong!"}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_BATTLETALK_09","src":"2b7de60f44a9daaf","status":"draft","text":"Leih, <split(<string(gstr1)>, ,1)>─menyebar! Dia punya panah berminyak!"}
+{"key":"TEXT_CLSARC006_00076_LEIHALIAPOH_BATTLETALK_DEAD_02","src":"41214bc2382c1d34","status":"draft","text":"Masa kalah darimu...siapa pun asal bukan kau..."}
+{"key":"TEXT_CLSARC006_00076_SILVAIRRE_BATTLETALK_DEAD_02","src":"3f39ca19c293c068","status":"draft","text":"Ugh...jadi begini akhirnya, ya..."}

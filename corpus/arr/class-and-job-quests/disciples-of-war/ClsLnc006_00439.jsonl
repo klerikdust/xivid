@@ -1,0 +1,66 @@
+{"key":"TITLE","src":"2fc3bc42ed469568","status":"draft","text":"Bukti Kekuatan"}
+{"key":"TEXT_CLSLNC006_00439_SEQ_00","src":"b3b0bef9064937d9","status":"draft","text":"Ketua Guild Ywain ingin memberimu ujian terakhir."}
+{"key":"TEXT_CLSLNC006_00439_SEQ_01","src":"3cd7a570e591db1b","status":"draft","text":"Kunjunganmu ke Lancers' Guild berubah tak terduga─Foulques rupanya menyerang sekelompok lancer pemula di Central Shroud, sehingga ujianmu harus ditunda. Ywain memintamu bergegas menolong rekan-rekanmu, dan memberimu kebebasan penuh memakai kekerasan bila itu bisa mencegah pertumpahan darah lebih lanjut."}
+{"key":"TEXT_CLSLNC006_00439_SEQ_02","src":"5f3a86592f04a093","status":"draft","text":"Menurut lancer yang kamu selamatkan, Foulques menuju ke arah North Shroud. Hadang dia sebelum sempat mencelakai orang lagi."}
+{"key":"TEXT_CLSLNC006_00439_SEQ_03","src":"83941139bf1b7bda","status":"draft","text":"Kamu telah mengalahkan Foulques yang kalap. Kabarkan kematiannya kepada Ywain, yang menunggu di Lancers' Guild."}
+{"key":"TEXT_CLSLNC006_00439_SEQ_04","src":"10a7ecd7bd40362a","status":"draft","text":"Atas keberanianmu mengalahkan Foulques, Ywain menyatakan kamu siap menguasai teknik baru yang dahsyat: Lance Charge. Setelah mempelajari semua yang bisa diajarkan ketua guild-mu, kamu mengarahkan pandangan pada tantangan yang belum dikenal. Simpan pelajaranmu di hati, melangkahlah, dan rintis jalan baru dengan tombak di tangan."}
+{"key":"TEXT_CLSLNC006_00439_TODO_00","src":"72416b9a914fe52c","status":"draft","text":"Selidiki tempat Foulques menyerang."}
+{"key":"TEXT_CLSLNC006_00439_TODO_01","src":"a900a09a5662dda8","status":"draft","text":"Lacak Foulques di North Shroud."}
+{"key":"TEXT_CLSLNC006_00439_TODO_02","src":"5e8c4c15cf867fe3","status":"draft","text":"Lapor kepada Ywain."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_1","src":"b89ae8efa8eea060","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Melihatmu selalu menyejukkan mata."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_2","src":"33d9a3da228273d9","status":"draft","text":"Kau kembali, berarti kau sudah siap untuk ujian terakhir. Baiklah, mari kita─"}
+{"key":"TEXT_CLSLNC006_00439_EDDARD_000_3","src":"91195062b72f5790","status":"draft","text":"K-Ketua Ywain!"}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_4","src":"f78543323115290f","status":"draft","text":"Kau terluka! Apa yang terjadi!?"}
+{"key":"TEXT_CLSLNC006_00439_EDDARD_000_5","src":"fbfcc3028574a48d","status":"draft","text":"Kami diserang, Ketua...oleh lancer Duskwight...waktu berlatih di hutan."}
+{"key":"TEXT_CLSLNC006_00439_EDDARD_000_6","src":"66e0980117436f21","status":"draft","text":"Dia... Kuatnya nggak masuk akal...seperti iblis... Dia terus berteriak soal...mengajari kami keberanian sejati."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_7","src":"e6a4963351033228","status":"draft","text":"Tidak. Jangan dia. Jangan Foulques..."}
+{"key":"TEXT_CLSLNC006_00439_EDDARD_000_8","src":"7d4921cef68c4a53","status":"draft","text":"Kami ada...di sudut barat laut Central Shroud...waktu itu terjadi. Aku berhasil lolos...tapi yang lain... <italic(1)>Tolong selamatkan yang lain<italic(0)>!"}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_10","src":"8a98312b45eb875c","status":"draft","text":"Bertahanlah!"}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_11","src":"559241d729ce8fd6","status":"draft","text":"Maaf, <split(<string(gstr1)>, ,1)>─ujianmu harus menunggu."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_12","src":"ba21ff2ee3cf34bf","status":"draft","text":"Bergegaslah ke Central Shroud dan tolong rekan-rekanmu.<br>Dan, <split(<string(gstr1)>, ,1)>─kalau Foulques memaksamu...lakukan apa yang harus dilakukan. Semoga the Twelve melancarkan langkahmu."}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_000_30","src":"14214d52495c7238","status":"draft","text":"Tolong! Demi the Twelve, tolong aku!"}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_000_31","src":"5350caaa044cea45","status":"draft","text":"Aku berutang nyawa kepadamu, kawan. Telat satu tarikan napas saja, aku sudah jadi santapan wurm."}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_000_32","src":"8e55838ffae4f25e","status":"draft","text":"Lancer Duskwight melepaskan makhluk-makhluk itu ke arah kami, katanya untuk menempa keberanian kami! Coba kaulihat sorot matanya waktu bilang begitu─bajingan gila!"}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_000_33","src":"05bca400757b4152","status":"draft","text":"Hm? Di mana dia sekarang? Eh...kurasa dia pergi ke arah North Shroud, mungkin menuju Fallgourd Float...? Aku nggak yakin─waktu itu aku lagi sibuk dengan makhluk-makhluk bersisik tadi."}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_000_34","src":"1162bb4b7c17fccb","status":"draft","text":"Kalau kau mau membuat perhitungan, sepertinya kau bakal kecewa. Teman-temanku yang berhasil lari dari para wurm pasti sudah melapor ke para Wailer."}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_000_35","src":"991c8f14ad96776f","status":"draft","text":"Berani taruhan, sekarang si Duskwight itu sudah ditodong tombak, mengemis nyawanya yang tak berharga sambil duduk di genangan kencingnya sendiri. Rasakan, dasar bajingan!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0001","src":"1c9e27496d6d4d67","status":"draft","text":"Kenapa lama sekali?"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0002","src":"e3f668b349db2093","status":"draft","text":"Menolong rekan-rekanmu, katamu? Bodoh. Kau membuang belas kasihan pada teman palsu."}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0003","src":"8ba60315d1f91f72","status":"draft","text":"Tinggal tunggu waktu sampai mereka mengkhianatimu. Ya, persis seperti para bedebah yang membuatku dipenjara dan diasingkan."}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0004","src":"fef056960e05cdf4","status":"draft","text":"Dulu aku warga Gridania yang lurus, dan anggota Lancers' Guild. Tapi hidup tidaklah mudah. Karena tak punya uang untuk kebutuhan paling dasar sekalipun, aku bersekongkol dengan kawan-kawan terdekatku mencuri dari kas guild."}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0005","src":"5125321befccdbf3","status":"draft","text":"Pencurian itu segera terungkap. Tak ada tersangka, tapi jelas pelakunya orang dalam. Sejak hari itu kecurigaan menggantung pekat di guild, sampai akhirnya, tak sanggup menanggung rasa bersalah, aku membujuk komplotanku untuk mengaku bersama..."}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0006","src":"07b6bb85dbf12b9d","status":"draft","text":"...Tapi setelah aku maju dan mengakui bagianku, mereka mengunci mulut <italic(1)>pengecut<italic(0)> mereka! Maka akulah yang menanggung semua kesalahan sendirian! “<italic(1)>Tentu saja<italic(0)> si Duskwight,” kata semua orang. “Memangnya siapa lagi?” Semuanya terasa begitu masuk akal!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0007","src":"bae5fab4eb5cea5e","status":"draft","text":"Sekalipun aku memohon sepenuh hati, mereka yang mengaku kawanku menyangkal terlibat. Mereka malah memakiku dengan sebutan-sebutan kotor yang tak sudi kuulangi. Bisakah kaubayangkan betapa terguncang dan pedihnya aku dikhianati?"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0008","src":"7f529f4be2117bf1","status":"draft","text":"Seandainya saja aku punya kekuatan untuk memaksa para pengkhianat itu berkata jujur!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0009","src":"c6078646fe75d765","status":"draft","text":"Seandainya saja aku punya keberanian untuk kabur dari sel bawah tanahku, sekalipun harus merenggut nyawa seorang penjaga yang malang!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0010","src":"38c1cc792151529b","status":"draft","text":"Didorong dendam dan kebencian yang tidak sedikit pada diriku sendiri, aku bertekad menempa keberanianku dari awal."}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0011","src":"1fd157c9bbb172a8","status":"draft","text":"Aku melangkah ke sarang makhluk-makhluk rakus dengan tubuh berlumur darah! Kutusuk anak-anak mereka yang tak berdaya, supaya aku bisa menghadapi amukan induknya yang tak terkekang!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0012","src":"ef3e78f40d576a37","status":"draft","text":"Dari semua itu kuperoleh keberanian tertinggi─keberanian yang ditempa di tengah bahaya dan disepuh amarah!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_0013","src":"a5c441229ec6931f","status":"draft","text":"Aku tak takut pada apa pun! Akulah lancer terhebat sepanjang masa!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_1001","src":"7be7882a58648ffa","status":"draft","text":"...M-Mustahil!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_1002","src":"ff889da57afdf226","status":"draft","text":"K-Keberanianku mutlak!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_000_1003","src":"0ffe734df278b3dc","status":"draft","text":"Tidaaak! Jangan mendekat!"}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_40","src":"df21a27606ec5847","status":"draft","text":"Jadi Foulques sudah tiada..."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_41","src":"a2a59badfb7f48bc","status":"draft","text":"Kisahnya tragis...padahal bisa saja sangat berbeda. Andai takdir tak sekejam itu kepadanya, mungkin dia sudah menempati kedudukan terhormat di balai ini."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_42","src":"fbbce25cb0c31967","status":"draft","text":"Tapi tak ada gunanya meratapi apa yang mungkin terjadi. Cukuplah bagiku kau masih bersama kami, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_43","src":"cfdb4a1d736d2058","status":"draft","text":"Kalau kau bertanya-tanya soal ujian terakhirmu...ujian itu tak ada lagi─aku sudah melihat semua yang perlu kulihat. Tanpa keraguan sedikit pun, kau telah membuktikan bahwa keberanianmu tulen."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_44","src":"7a9d26a1645936e2","status":"draft","text":"Sebagai pengakuan atas hal itu, akan kuwariskan kepadamu rahasia Lance Charge, salah satu kemampuan terampuh yang kita miliki."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_45","src":"08c47fcd7ab24891","status":"draft","text":"Sekarang kau lancer yang berdiri di atas kakimu sendiri─tak ada lagi yang bisa kuajarkan. Mulai dari sini, kau sendirilah yang harus mencari tantangan yang akan membuatmu tumbuh."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_46","src":"44dd24f0f111a20e","status":"draft","text":"Yang serupa saling tarik-menarik, dan yang kuat tertarik pada kekuatan. Seperti aku dulu tahu pasti bahwa aku ditakdirkan menghadapi Penguasa Bramble Patch, kau pun akan menemukan─atau ditemukan─lawan yang sepadan."}
+{"key":"TEXT_CLSLNC006_00439_YWAIN_000_47","src":"c0b9858b1c523bab","status":"draft","text":"Tak seorang pun tahu apa yang akan dibawa takdir, tapi dengan keberanianmu, tak ada yang perlu kautakuti. Simpanlah di hatimu semua pelajaran dari sini, dan rintislah jalan baru dengan tombak di tangan."}
+{"key":"TEXT_CLSLNC006_00439_QIB_TODO_001","src":"23ecf1f3cc4468f3","status":"draft","text":"Kalahkan para lindwurm!"}
+{"key":"TEXT_CLSLNC006_00439_QIB_TODO_002","src":"3168befb870a1df9","status":"draft","text":"Kalahkan Foulques of the Mist!"}
+{"key":"TEXT_CLSLNC006_00439_INSTANCE_BATTLE_YESNO_TITLE","src":"5ad57d3788f66cfc","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Bukti Kekuatan”?"}
+{"key":"TEXT_CLSLNC006_00439_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSLNC006_00439_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSLNC006_00439_INSTANCE_BATTLE_YESNO_TITLE_2","src":"5ad57d3788f66cfc","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Bukti Kekuatan”?"}
+{"key":"TEXT_CLSLNC006_00439_INSTANCE_BATTLE_YESNO_YES_2","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSLNC006_00439_INSTANCE_BATTLE_YESNO_NO_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_BATTLETALK_01","src":"ea14b948767b87b8","status":"draft","text":"Tolong aku! Kumohon!"}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_BATTLETALK_02","src":"fc34563bad644e3c","status":"draft","text":"J-Jauhkan mereka dariku!"}
+{"key":"TEXT_CLSLNC006_00439_THIBAIN_BATTLETALK_03","src":"5cc4612d4c4cedcd","status":"draft","text":"Tidaaak! Aku nggak mau mati!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_BATTLETALK_04","src":"f9cd595f1c031dad","status":"draft","text":"Kita tuntaskan semuanya sekarang juga!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_BATTLETALK_05","src":"fee84ec22b5952ef","status":"draft","text":"Urgh! Kau takkan bisa mengungguliku!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_BATTLETALK_06","src":"e1fcb560ec901cf2","status":"draft","text":"Kaupikir aku tak punya kehormatan? Persetan dengan kehormatanmu!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_BATTLETALK_07","src":"0427ffed123f21af","status":"draft","text":"Aku bertarung demi kemenangan, dan akan kulakukan apa saja untuk meraihnya!"}
+{"key":"TEXT_CLSLNC006_00439_FOULQUES_BATTLETALK_08","src":"89ec468d1a0e4a8d","status":"draft","text":"Kaulah satu-satunya lancer yang pantas menyandang nama itu!<br>Dengan mengalahkanmu, akan kubuktikan keberanianku!"}

@@ -1,0 +1,17 @@
+{"key":"TITLE","src":"4ca6d7f3013e99d1","status":"draft","text":"Bekal untuk Penambang"}
+{"key":"TEXT_GAIUSA901_00796_SEQ_00","src":"01921487497ab452","status":"draft","text":"Aeluuin ingin memintamu melakukan pengantaran istimewa."}
+{"key":"TEXT_GAIUSA901_00796_SEQ_01","src":"1d2c06c2dfebdb54","status":"draft","text":"Aeluuin memintamu mengantarkan makanan kepada tiga penambang di Finders' Bluff: Laughing Fury, Vavapu, dan Ademar."}
+{"key":"TEXT_GAIUSA901_00796_SEQ_02","src":"22c288fa9003ee51","status":"draft","text":"Ketiga penambang senang bukan main menerima makanan yang sudah lama ditunggu. Beri tahu Aeluuin bahwa mereka tidak lapar lagi."}
+{"key":"TEXT_GAIUSA901_00796_SEQ_03","src":"83ddacaf21141041","status":"draft","text":"Aeluuin sungguh senang mendengar para penambang di Finders' Bluff menikmati makanannya. Jelas sekali dia sangat peduli kepada pelanggannya."}
+{"key":"TEXT_GAIUSA901_00796_TODO_00","src":"5b599c2575c02646","status":"draft","text":"Antarkan makanan kepada para penambang."}
+{"key":"TEXT_GAIUSA901_00796_TODO_01","src":"9e01afed6b91a7c4","status":"draft","text":"Lapor kepada Aeluuin."}
+{"key":"TEXT_GAIUSA901_00796_AELUUIN_000_000","src":"05f19b58a693c05f","status":"draft","text":"<if(gnum4,Nona,Bung)>, berani kubilang kau lebih bisa diandalkan daripada semua pegawaiku digabung jadi satu. Untung atau ruginya, itu berarti aku punya kerjaan lagi buatmu."}
+{"key":"TEXT_GAIUSA901_00796_AELUUIN_000_001","src":"8e73c01619290adc","status":"draft","text":"Aku punya tiga keranjang bekal yang harus diantarkan ke Finders' Bluff. Petualang yang terakhir kusuruh malah melahap ketiganya sendirian, terus kabur tanpa bayar. Jadi aku butuh orang yang bisa dipercaya."}
+{"key":"TEXT_GAIUSA901_00796_LAUGHINGFURY_000_010","src":"b5eb0ae3ee1db69e","status":"draft","text":"Menggali emas siang malam bikin perutku lapar. Sudah waktunya <if([gnum11<12],<if([gnum11<4],makan malam,sarapan)>,<if([gnum11<17],makan siang,makan malam)>)> belum?"}
+{"key":"TEXT_GAIUSA901_00796_LAUGHINGFURY_000_015","src":"46dacdd8248732c1","status":"draft","text":"Bekal keranjang istimewa buatan Tuan Aeluuin? Wah, kalau begitu aku nggak akan menolak!"}
+{"key":"TEXT_GAIUSA901_00796_VAVAPU_000_030","src":"58b9393c1e485dcc","status":"draft","text":"Ah! Perutku ini tak mau berhenti keroncongan, ya? Perut! Kuperintahkan kau! Berhenti berbunyi!"}
+{"key":"TEXT_GAIUSA901_00796_VAVAPU_000_035","src":"74f632981bb3f9b6","status":"draft","text":"Dari Aeluuin, katamu? Aku dan perutku sangat berterima kasih!"}
+{"key":"TEXT_GAIUSA901_00796_ADEMAR_000_050","src":"c56aebf584072bd6","status":"draft","text":"Petualang rakus sialan, nyolong makanan orang jujur yang banting tulang..."}
+{"key":"TEXT_GAIUSA901_00796_ADEMAR_000_055","src":"e76ac7219b74092c","status":"draft","text":"Mataku nggak salah lihat, 'kan!? Makasih, Kawan. Syukurlah masih ada <italic(1)>beberapa<italic(0)> petualang yang bisa dipercaya."}
+{"key":"TEXT_GAIUSA901_00796_AELUUIN_000_070","src":"f8df593d3de5944d","status":"draft","text":"Bekal keranjang Aeluuin yang tersohor memang pas di perut, 'kan? Sudah kuduga! Para penambang di Finders' Bluff menggali bukan cuma demi kekayaan sendiri, lho─tiap onze emas ikut memakmurkan daerah ini. Aku senang bisa membalasnya."}
+{"key":"TEXT_GAIUSA901_00796_AELUUIN_000_071","src":"78da86b39fb762f8","status":"draft","text":"Kau sudah membantuku jauh lebih dari yang kuminta, dan aku berterima kasih. Lain kali kau ingin ale, cerita, atau sekadar rehat dari jalanan, ingatlah selalu ada tempat buatmu di Bobbing Cork."}

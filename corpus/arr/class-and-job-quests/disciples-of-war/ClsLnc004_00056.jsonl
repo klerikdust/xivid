@@ -1,0 +1,78 @@
+{"key":"TITLE","src":"ad4b539d446ae3e1","status":"draft","text":"Tombak Takdir"}
+{"key":"TEXT_CLSLNC004_00056_SEQ_00","src":"d26acf1306bcfbe7","status":"draft","text":"Ketua Guild Ywain sudah menyiapkan ujian yang tampaknya lebih berbahaya daripada semua yang pernah kamu hadapi."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_01","src":"91f82066a0a9458e","status":"draft","text":"Untuk membuktikan kesiapanmu menghadapi ujian yang akan datang, kamu harus mengalahkan tiga lancer berpengalaman berturut-turut. Siapkan senjatamu dan ambil posisi di tempat latihan."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_02","src":"b89d96a4ce1f2ca3","status":"draft","text":"Kamu mengalahkan rekan-rekanmu dengan telak, dan terbukti layak menjalani ujian. Bicara dengan Ywain untuk mendapat petunjuk selanjutnya."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_03","src":"47281203495dc5fb","status":"draft","text":"Demi kelangsungan Lancers' Guild, kamu harus membuktikan keberanianmu di hadapan Penguasa Bramble Patch. Sebelum itu, kamu harus mengambil sepuluh taring berdarah dari babi hutan yang tinggal di wilayahnya. Pergilah ke Bramble Patch di East Shroud, dan hunuskan tombakmu kepada babi-babi hutan di sana."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_04","src":"de52e1664fd9a2bd","status":"draft","text":"Kamu telah mendapatkan sepuluh taring babi hutan berdarah. Letakkan di tanah yang terinjak-injak sebagai persembahan."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_05","src":"71cd9dfea1728dd1","status":"draft","text":"Kamu telah mempersembahkan taring babi hutan berdarah. Sekarang kamu tinggal menunggu Penguasa Bramble Patch berkenan menampakkan diri."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_06","src":"73c780ef7d29a77b","status":"draft","text":"Berkat keberanianmu, kamu memenangi pertandingan ini. Kembalilah ke Lancers' Guild, tempat Ywain menunggu."}
+{"key":"TEXT_CLSLNC004_00056_SEQ_07","src":"7daf9e2f4958c223","status":"draft","text":"Tak tahan menanggung cemoohan Ywain, Foulques melarikan diri ke kedalaman hutan. Walau pahit, mungkin pengalaman ini akan membuatnya memikirkan kembali keyakinannya...begitulah harapannya. Ywain memuji penampilanmu di Bramble Patch, dan memintamu berlatih keras untuk ujian selanjutnya. Didorong kata-katanya, kamu terus melangkah di jalan mulia seorang lancer.<br><br>※Quest lancer berikutnya tersedia dari Ywain setelah kamu mencapai level 25."}
+{"key":"TEXT_CLSLNC004_00056_TODO_00","src":"26750b20e7a82243","status":"draft","text":"Ambil posisi di tempat latihan."}
+{"key":"TEXT_CLSLNC004_00056_TODO_01","src":"1ca6a90085bb934f","status":"draft","text":"Bicara dengan Ywain."}
+{"key":"TEXT_CLSLNC004_00056_TODO_02","src":"91fa903cb661624a","status":"draft","text":"Dapatkan taring berdarah dari wild boar."}
+{"key":"TEXT_CLSLNC004_00056_TODO_03","src":"666e5091efab44a8","status":"draft","text":"Letakkan taring babi hutan berdarah di tanah yang terinjak-injak."}
+{"key":"TEXT_CLSLNC004_00056_TODO_04","src":"92ef432a83d97952","status":"draft","text":"Tunggu di dekat taring babi hutan berdarah."}
+{"key":"TEXT_CLSLNC004_00056_TODO_05","src":"f6c1aac8045f4c06","status":"draft","text":"Lapor kepada Ywain di Lancers' Guild."}
+{"key":"TEXT_CLSLNC004_00056_BATTLE_TALK_0","src":"8f1e324c6d6f0f35","status":"draft","text":"Berikutnya!"}
+{"key":"TEXT_CLSLNC004_00056_BATTLE_TALK_2","src":"a9f32fa0489bdba9","status":"draft","text":"Cukup!"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_BATTLETALK_01","src":"244f5b1547ec22e9","status":"draft","text":"Jangan ada yang menahan diri! Mulai!"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_BATTLETALK_02","src":"5a871e895fbbac2b","status":"draft","text":"Berikutnya! "}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_BATTLETALK_03","src":"8f1e324c6d6f0f35","status":"draft","text":"Berikutnya!"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_BATTLETALK_04","src":"572a21baffe733d4","status":"draft","text":"Cukup! Turunkan tombakmu!"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_1","src":"dd1b4ad43ed1a875","status":"draft","text":"Aku sudah menunggumu, <split(<string(gstr1)>, ,1)>. Kau berlatih keras, bukan?"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_2","src":"0fb28304a2d94357","status":"draft","text":"Aku ingin memberimu ujian berikutnya─lebih berbahaya daripada semua yang pernah kauhadapi."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_3","src":"58a2eca4ad783275","status":"draft","text":"Tapi aku takkan mengirim orang yang belum siap ke liang kuburnya. Sebelum kita lanjutkan, aku harus melihat kemajuanmu dengan mataku sendiri."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_4","src":"e17e3f42c82d1034","status":"draft","text":"Kau akan melawan tiga lancer berpengalaman satu lawan satu. Kalahkan mereka berturut-turut, dan kau terbukti layak menjalani ujian itu."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_5","src":"61d843400f736ee7","status":"draft","text":"Siapkan senjatamu dan ambil posisi di tempat latihan. Kita mulai begitu kau siap."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_10","src":"97235984b4b92fc5","status":"draft","text":"Kerja bagus, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_20","src":"392e13b7dd11ce88","status":"draft","text":"Mengesankan, <split(<string(gstr1)>, ,1)>. Sangat mengesankan. Kau siap menghadapi ujian itu."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_21","src":"70830966d2e7bdcc","status":"draft","text":"Tapi aku tak melebih-lebihkan saat kubilang ujian ini berbahaya. Jangan salah─menjalaninya berarti mempertaruhkan nyawa."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_22","src":"e7e8532f9e64b267","status":"draft","text":"Setelah tahu itu, apakah kau masih mau melanjutkan?"}
+{"key":"TEXT_CLSLNC004_00056_Q1_000_1","src":"a000d7298ffeb280","status":"draft","text":"Lanjutkan ujian?"}
+{"key":"TEXT_CLSLNC004_00056_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSLNC004_00056_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_30","src":"60826325581d5772","status":"draft","text":"...Begitu. Aku takkan berusaha membujukmu. Aku yakin kau sudah siap, tapi keputusan ini milikmu sendiri. Tenang saja, tak seorang pun di sini akan memandangmu rendah karena butuh waktu."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_31","src":"3cb59fdb9eeae842","status":"draft","text":"Kalau suatu saat kau memutuskan menerima tantangan ini, aku ada di sini."}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_40","src":"10f8b7246759ed52","status":"draft","text":"Kau mengecewakanku."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_41","src":"3a44acfa89b0c807","status":"draft","text":"Datang lagi kau rupanya?"}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_42","src":"c955789a572a5230","status":"draft","text":"Dialah satu-satunya orang berbakat di tempat menyedihkan yang kalian sebut guild ini."}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_43","src":"31402ea7a4197c81","status":"draft","text":"Karena itulah kunasihati dia agar meninggalkan kalian. Sayang, dia memilih bertahan di sarang pengecutmu. Sungguh mubazir."}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_44","src":"2bc48a34c7f7de36","status":"draft","text":"Guild ini sudah tak ada gunanya lagi, dan aku berniat menutup serta memalang pintunya untuk selamanya. Kalau kau keberatan, silakan sampaikan dengan tombak di tangan."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_45","src":"e84f1cb3a9ee5f80","status":"draft","text":"Rasa percaya dirimu memang tak kurang. Tapi jawab ini: apa dendammu kepada kami? Dari sekian banyak perjuangan, kenapa kau memilih yang ini?"}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_46","src":"2760eb6ff8020594","status":"draft","text":"Aku muak pada pengecut yang mengaku-aku pemberani, dan tak ada yang lebih kusukai daripada meremukkan mereka. Itu alasanku."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_47","src":"8829475f93003916","status":"draft","text":"Hmm...tekadmu jelas, walau alasanmu tidak. Baiklah. Yang pasti, kau takkan mendapatkan keinginanmu tanpa perlawanan."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_48","src":"7f714fed94f4925f","status":"draft","text":"Oh, tapi jangan kira akulah lawanmu. Tidak, kau harus menghadapi lancer yang dengan pongahnya kauaku sebagai <italic(1)>muridmu<italic(0)>─satu-satunya di antara kami yang “bakatnya” sudi kauakui. <split(<string(gstr1)>, ,1)> akan mewakili kami semua. Sebagai ketua, kupertaruhkan nasib guild ini pada tombaknya."}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_49","src":"9a69e428ac5cfc97","status":"draft","text":"Ha! Lakukan sesukamu, <italic(1)>pengecut<italic(0)>─toh guild-mu sendiri yang kaubuang. Kau bahkan boleh menentukan aturan pertandingannya."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_50","src":"2dfdaa147ef8e563","status":"draft","text":"Baiklah. <split(<string(gstr1)>, ,1)> ada di sini untuk menjalani ujian. Kutantang kau menyelesaikannya lebih dulu daripada dia."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_51","src":"f928c901bc737a21","status":"draft","text":"Kalian harus pergi ke East Shroud dan membuktikan keberanian di hadapan Penguasa Bramble Patch."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_52","src":"bfce4611d26a483c","status":"draft","text":"Dia raksasa di antara babi hutan, tak tertandingi dalam kekuatan dan keganasan, dan penguasa seluruh kaumnya. Kalian harus menghadap makhluk mengerikan ini dan tak mundur selangkah pun."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_53","src":"ca72e54bc29e53a7","status":"draft","text":"Tapi ketahuilah, Penguasa Bramble Patch tak sudi menemui sembarang orang. Kalian harus mempersembahkan taring berdarah milik rakyatnya─babi-babi hutan yang menghuni wilayahnya."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_54","src":"70ac77282a22a403","status":"draft","text":"Setelah persembahan itu siap, letakkan di tanah yang terinjak-injak. Terpancing bau darah, Penguasa Bramble Patch akan segera muncul."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_55","src":"569748ce453e8700","status":"draft","text":"Itu saja. Ada pertanyaan?"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_56","src":"49971645607072c7","status":"draft","text":"...Tidak?"}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_57","src":"5341703be446e936","status":"draft","text":"Kalau begitu, ujian dimulai!"}
+{"key":"TEXT_CLSLNC004_00056_TALK_SCENE00004_000","src":"6a4d18dd415c266d","status":"draft","text":"Bukan ini teks yang kaucari."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0001","src":"592240d979d48761","status":"draft","text":"Dua orang ini takkan memberimu banyak hiburan."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0002","src":"06bfcc242ea7f363","status":"draft","text":"Datanglah lain hari, kawan."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0003","src":"f2913bb18e8d0d05","status":"draft","text":"Kerja bagus, <split(<string(gstr1)>, ,1)>. Kau telah menyelesaikan ujian ini."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0004","src":"85904b792a3356e8","status":"draft","text":"Kuharap sekarang kau melihat kebenaran ucapanku. Melemparkan diri ke tengah bahaya bukanlah keberanian─itu kebodohan."}
+{"key":"TEXT_CLSLNC004_00056_FOULQUES_000_0005","src":"11c01b8764281ee3","status":"draft","text":"Tidak... Ini tak membuktikan apa-apa... Aku tak mau... Aku tak mau menerima..."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0007","src":"6cac68ee0fff9021","status":"draft","text":"Kau tak mau menerima kelemahan dalam dirimu."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0008","src":"f4779e4378768ce6","status":"draft","text":"Jangan, <split(<string(gstr1)>, ,1)>. Biarkan dia."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_0009","src":"76b323af6fb02ea8","status":"draft","text":"Tugasmu di sini sudah selesai. Kembalilah ke guild─aku segera menyusul."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_70","src":"4b0c4c484adb2292","status":"draft","text":"Aku takkan membohongimu: kau bukan tandingan Penguasa Bramble Patch. Kalau tadi kau menunjukkan secercah saja rasa takut, dalam sekejap dia akan menyerudukmu dan berpesta dengan isi perutmu."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_71","src":"7f7d29bcf9102ce0","status":"draft","text":"Tapi kau tak mundur, dan berpegang teguh pada ketenangan dan keteguhanmu. Itulah sebabnya kau bisa menatap teror tepat di matanya dan selamat tanpa segores luka."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_72","src":"80a1b0b322c61ccb","status":"draft","text":"Kerja bagus, <split(<string(gstr1)>, ,1)>. Rintangan terbesar untuk menguasai keberanianmu sendiri sudah kaulewati."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_73","src":"c48485e8b418dcfc","status":"draft","text":"Mulai sekarang, terhadap musuh seperkasa apa pun, kau bisa mengerahkan seluruh kemampuanmu."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_74","src":"2397ea393e029310","status":"draft","text":"Sedangkan Foulques...yah, kalau masih ada secuil akal sehat dalam dirinya, hari ini dia memetik pelajaran yang sama denganmu. Pasti menyakitkan baginya, tapi kita hanya bisa berharap pengalaman itu membuka matanya pada kebenaran."}
+{"key":"TEXT_CLSLNC004_00056_YWAIN_000_75","src":"17a33c3f16d8adae","status":"draft","text":"Pergilah, <split(<string(gstr1)>, ,1)>, dan persiapkan dirimu untuk ujian selanjutnya. Aku menantikan pertemuan kita berikutnya."}
+{"key":"TEXT_CLSLNC004_00056_QIB_TODO_001","src":"f73676c7c0e889d0","status":"draft","text":"Kalahkan tiga lancer berturut-turut!"}
+{"key":"TEXT_CLSLNC004_00056_INSTANCE_BATTLE_YESNO_TITLE","src":"b0f47db16cdebd0a","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Tombak Takdir”?"}
+{"key":"TEXT_CLSLNC004_00056_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSLNC004_00056_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSLNC004_00056_QIB_002_TODO_1","src":"c3f64067071b6dec","status":"draft","text":"Kalahkan Kamapuaa, Penguasa Bramble Patch!"}
+{"key":"TEXT_CLSLNC004_00056_QIB_002_FOULQUES_BATTLETALK_01","src":"8c45ee335c1d7d04","status":"draft","text":"Taruhan ini sudah pasti kumenangkan! Saksikanlah makna keberanian yang <italic(1)>sejati<italic(0)>!"}
+{"key":"TEXT_CLSLNC004_00056_QIB_002_FOULQUES_BATTLETALK_02","src":"a49a45b8652975ed","status":"draft","text":"Ungh... Kekuatan yang luar biasa..."}
+{"key":"TEXT_CLSLNC004_00056_QIB_002_FOULQUES_BATTLETALK_03","src":"4dcb56cf825b9be9","status":"draft","text":"Tapi saat tenagaku surut pun, keberanianku kian meluap! Hahaha!"}
+{"key":"TEXT_CLSLNC004_00056_QIB_002_FOULQUES_BATTLETALK_04","src":"6ba09c06adcc5a86","status":"draft","text":"Keberanian sejati ditemukan...di ambang kematian!"}
+{"key":"TEXT_CLSLNC004_00056_QIB_002_FOULQUES_BATTLETALK_05","src":"821d71451cd1ac2f","status":"draft","text":"Akan...kukalahkan kau...monster! Yaaarrrgh!"}

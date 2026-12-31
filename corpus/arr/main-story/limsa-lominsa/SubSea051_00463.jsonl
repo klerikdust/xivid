@@ -1,0 +1,15 @@
+{"key":"TITLE","src":"6c2eea49cf440e59","status":"draft","text":"Dandanan Siap Tempur"}
+{"key":"TEXT_SUBSEA051_00463_SEQ_00","src":"2f47c834034d9c18","status":"draft","text":"Staelwyrn, pemilik Summerford Farms, ingin memeriksa perlengkapanmu untuk menilai kesiapanmu menjalankan tugas-tugas darinya."}
+{"key":"TEXT_SUBSEA051_00463_SEQ_01","src":"cf20820050108636","status":"draft","text":"Untuk mendapat tugas dari Staelwyrn, kamu harus menyiapkan perlengkapan yang layak dulu. Kenakan perlengkapan item level 5 atau lebih di kepala, badan, tangan, kaki, dan alas kaki, lalu temui Staelwyrn untuk diperiksa."}
+{"key":"TEXT_SUBSEA051_00463_SEQ_02","src":"2ea652b7a6c5809c","status":"draft","text":"Staelwyrn menyukai penampilanmu, dan sudah menyiapkan pekerjaan kapan pun kamu siap."}
+{"key":"TEXT_SUBSEA051_00463_TODO_00","src":"a35388a265fc7ccf","status":"draft","text":"Temui Staelwyrn untuk diperiksa."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_1","src":"245e9692285cfd72","status":"draft","text":"Aku mau memberimu tugas, <split(<string(gstr1)>, ,2)>, tapi sebelum itu, aku harus yakin perlengkapanmu memadai."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_2","src":"49db60291f545bb7","status":"draft","text":"Bajak laut tak sudi berunding dengan pesolek, asal kau tahu. Orang-orang di sini memang sudah menukar pedang dengan bajak, tapi hatinya tetap hati begundal."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_3","src":"025dcb38b8d1aac3","status":"draft","text":"Aku tahu perlengkapan bagus kalau melihatnya. Kembalilah kalau kau merasa pakaianmu sudah lebih pantas."}
+{"key":"TEXT_SUBSEA051_00463_SYSTEM_000_4","src":"fdf71b8dc3d22981","status":"draft","text":"Kenakan perlengkapan item level 5 atau lebih di kepala, badan, tangan, kaki, dan alas kaki, lalu bicara dengan Staelwyrn."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_11","src":"0eb05b287e77bc76","status":"draft","text":"Coba kulihat dulu dirimu."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_12","src":"c98875ddddae211d","status":"draft","text":"Oho! Kalau <italic(1)>selengkap ini<italic(0)>, aku tak akan merasa bersalah melemparmu ke kawanan hiu."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_13","src":"0980af7971876d42","status":"draft","text":"Mantan bajak laut itu gampang naik darah. Mereka mabuk kepayang pada laut, dan tak peduli hukum di darat."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_14","src":"0a55578e85562c26","status":"draft","text":"Tapi mereka menghormati kekuatan, dan melihat tampangmu, rasanya tak sulit bagimu membuat mereka menoleh."}
+{"key":"TEXT_SUBSEA051_00463_STAELWYRN_000_15","src":"eb6a694371a51b9e","status":"draft","text":"Wah, jangan, <if(gnum4,Nona,Bung)>. Aku tak bisa memberimu pekerjaan kalau tampangmu begitu. Ini bukan cuma soal bisa berkelahi. Berpakaianlah sampai musuhmu <italic(1)>gemetar ketakutan<italic(0)> dan menyesal sudah menantangmu."}
+{"key":"TEXT_SUBSEA051_00463_SYSTEM_000_16","src":"fdf71b8dc3d22981","status":"draft","text":"Kenakan perlengkapan item level 5 atau lebih di kepala, badan, tangan, kaki, dan alas kaki, lalu bicara dengan Staelwyrn."}

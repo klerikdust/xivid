@@ -1,0 +1,14 @@
+{"key":"TITLE","src":"f4857adf31437ef2","status":"draft","text":"Lidah Kelu, Pena Bicara"}
+{"key":"TEXT_SUBFST001_00024_SEQ_00","src":"6a889a5781b41482","status":"draft","text":"F'mibhas dari Archers' Guild ingin kamu mengantarkan surat tersegel ke pasar."}
+{"key":"TEXT_SUBFST001_00024_SEQ_01","src":"22261045b843bf53","status":"draft","text":"Bawa surat tersegel dari F'mibhas ke pasar, dan antarkan kepada Parnell di Shaded Bower."}
+{"key":"TEXT_SUBFST001_00024_SEQ_02","src":"ae63ce864355cce5","status":"draft","text":"Parnell mengungkapkan bahwa surat F'mibhas hanya menanyakan persediaan barang di pasar. Dia heran kenapa petualang itu tidak bertanya langsung kepadanya, lalu merenungkan kesan orang luar bahwa warga Gridania itu ketus."}
+{"key":"TEXT_SUBFST001_00024_TODO_00","src":"d076e7c03d32e740","status":"draft","text":"Antarkan surat tersegel kepada Parnell di pasar."}
+{"key":"TEXT_SUBFST001_00024_FMIBHAS_000_1","src":"22547d64a9a8a752","status":"draft","text":"Hai, petualang! Ada waktu sebentar?"}
+{"key":"TEXT_SUBFST001_00024_FMIBHAS_000_2","src":"1ea9dac5f363dcce","status":"draft","text":"Aku butuh orang tepercaya untuk mengantarkan surat kepada Parnell. Dia ada di Shaded Bower, di tengah-tengah pasar."}
+{"key":"TEXT_SUBFST001_00024_FMIBHAS_000_3","src":"7f97a565e53c0705","status":"draft","text":"Hm? Kenapa tidak kudatangi dan kuajak bicara sendiri?"}
+{"key":"TEXT_SUBFST001_00024_FMIBHAS_000_4","src":"a09957a5828704ea","status":"draft","text":"Yah, anu...kau pasti sudah lihat sendiri...orang Gridania itu cenderung agak... Ehem. Maksudku...kalau <italic(1)>bertatap muka<italic(0)>, mereka bisa...yah...sedikit ketus."}
+{"key":"TEXT_SUBFST001_00024_FMIBHAS_000_5","src":"125a97569b5ead15","status":"draft","text":"Tidak mendesak, kok─berikan saja suratnya kapan-kapan kau ke pasar. Tolonglah, anggap saja bantuan sesama petualang!"}
+{"key":"TEXT_SUBFST001_00024_PARNELL_000_10","src":"e1a26680ecc8095a","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Apakah Anda ingin memakai jasa retainer?"}
+{"key":"TEXT_SUBFST001_00024_PARNELL_000_11","src":"d109d4dd901b5cba","status":"draft","text":"Apa ini? Surat dari F'mibhas, kata Anda? Kira-kira soal apa, ya? Coba saya lihat...<br>...Hm? Dia ingin tahu persediaan potion di pasar."}
+{"key":"TEXT_SUBFST001_00024_PARNELL_000_12","src":"3224d621e7216010","status":"draft","text":"Begini saja pakai surat, sampai menyewa kurir pula! Kenapa dia tidak bertanya langsung? \\<menghela napas> Sepertinya petualang dari luar menganggap orang Gridania agak sulit dihadapi."}
+{"key":"TEXT_SUBFST001_00024_PARNELL_000_13","src":"cb8ef6a7fb2f67bc","status":"draft","text":"Apakah kami sedingin itu? Kalau kami mencurigai orang luar, itu karena terlalu banyak dari mereka yang membawa kekacauan ke Twelveswood─dan dosa seperti itu tidak mudah dilupakan. Tapi...<italic(1)>mungkin<italic(0)> kami bisa berusaha sedikit lebih...hangat."}

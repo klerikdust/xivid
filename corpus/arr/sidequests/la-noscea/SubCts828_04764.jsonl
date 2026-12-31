@@ -1,0 +1,26 @@
+{"key":"TITLE","src":"e1f109674a1473c9","status":"draft","text":"Dongeng Faerie Jadi Nyata"}
+{"key":"TEXT_SUBCTS828_04764_SEQ_00","src":"92cd198d25231bdc","status":"draft","text":"Thubyrgeim butuh bantuanmu untuk membuktikan teorinya."}
+{"key":"TEXT_SUBCTS828_04764_SEQ_01","src":"e34926f81b51067e","status":"draft","text":"Thubyrgeim mendengar penelitianmu tentang para scholar dan kemampuan barumu memanggil faerie, dan berharap kamu mau membantunya menguji sebuah teori. Dia mengundangmu turun ke area latihan guild."}
+{"key":"TEXT_SUBCTS828_04764_SEQ_02","src":"aa3b16f3696ffed9","status":"draft","text":"Mengikuti petunjuk Thubyrgeim, setelah memusatkan pikiran sejenak, kamu memanggil faerie-mu, tetapi wujudnya Topaz Carbuncle. Puas melihat teorinya terbukti, Thubyrgeim mengajakmu kembali ke atas."}
+{"key":"TEXT_SUBCTS828_04764_SEQ_03","src":"11c0c8b96829da63","status":"draft","text":"Thubyrgeim berterima kasih atas peragaanmu dan mendorongmu memanfaatkan apa yang telah kamu pelajari."}
+{"key":"TEXT_SUBCTS828_04764_TODO_00","src":"7eac79724f4d203e","status":"draft","text":"Tunggu di tempat yang ditentukan."}
+{"key":"TEXT_SUBCTS828_04764_TODO_01","src":"1c0f6f97f7a2a11c","status":"draft","text":"Bicara dengan Thubyrgeim."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_001","src":"e5cc27cea0dd051f","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kebetulan sekali. Kau punya waktu sebentar?"}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_002","src":"5555d5d0f23cad8b","status":"draft","text":"Belum lama ini kudengar kau meneliti para scholar dari Nym atas permintaan seorang anggota Marauders' Guild. Benar begitu?"}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_003","src":"226b1e4d31785342","status":"draft","text":"Begitu... Dan hasilnya, sekarang kau bisa memanggil faerie untuk membantumu. Menarik sekali!"}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_004","src":"009d915712b0410a","status":"draft","text":"Bisakah kau menemuiku di area latihan di bawah? Ada sesuatu yang sangat ingin kuminta kaucoba."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_005","src":"0a814bc950038373","status":"draft","text":"Tunggulah aku di bawah. Aku segera menyusul."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_010","src":"abd5a7a53d9173ab","status":"draft","text":"Maaf membuatmu menunggu."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_011","src":"a7cac8d392315a42","status":"draft","text":"Maaf membuatmu menunggu. Yang ingin kuminta kaucoba ini teknik yang mirip dengan yang sudah kaupakai pada egi-mu."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_012","src":"241fea14620a4aa7","status":"draft","text":"Nah, maukah kau memanggil faerie-mu?"}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_013","src":"ad525f3c78cec77b","status":"draft","text":"Menawan sekali! Dongeng-dongeng itu tak sanggup menggambarkan keindahannya."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_014","src":"236fd3d6876793ce","status":"draft","text":"Wujud faerie ini pasti mengikuti gambaran yang paling lekat di benakmu tentang faerie. Tapi menurut penelitianku, wujud ini bisa diubah."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_015","src":"44617e7870fed3c5","status":"draft","text":"Memang, mantra aslinya mungkin memuat suatu wujud dasar. Tapi dengan konsentrasi yang cukup, aku yakin wujud itu bisa diganti dengan gambaran makhluk lain. Coba panggil faerie itu sekali lagi─kali ini, bayangkan Carbuncle di benakmu."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_016","src":"acda603a5623896b","status":"draft","text":"Luar biasa! Dan hanya dengan sekali coba!"}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_017","src":"8b249c0160f97b67","status":"draft","text":"Rupanya teoriku benar. Artinya, perubahan ini semestinya hanya di permukaan dan sama sekali tidak memengaruhi kemampuan penyembuhannya. Bagus sekali."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_018","src":"337048e8824fd212","status":"draft","text":"Dengan begitu, percobaan kecil kita selesai. Mari ikut aku ke atas."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_020","src":"f9d1b28199e4dd98","status":"draft","text":"Sekali lagi terima kasih atas bantuanmu, <split(<string(gstr1)>, ,1)>. Pemandangan tadi sungguh mengesankan."}
+{"key":"TEXT_SUBCTS828_04764_THUBYRGEIM_000_021","src":"ed67ff3e317f44f2","status":"draft","text":"Kuharap kau memanfaatkan apa yang kita pelajari hari ini. Bisa jadi wujud faerie-mu tidak ada batasnya."}
+{"key":"TEXT_SUBCTS828_04764_SYSTEM_000_022","src":"3617dae0c01bef9f","status":"draft","text":"Sekarang penampilan faerie-mu bisa diubah dengan <colortype(546)><sheet(TextCommand,33,8)><colortype(0)>."}
+{"key":"TEXT_SUBCTS828_04764_SYSTEM_000_023","src":"3d87343aade27500","status":"draft","text":"Misalnya, jika ingin mengubah penampilan Eos menjadi Ruby Carbuncle, gunakan perintah teks <colortype(546)>/petglamour “eos” “ruby carbuncle”<colortype(0)>."}
+{"key":"TEXT_SUBCTS828_04764_SYSTEM_000_024","src":"3e49076d9f8000f2","status":"draft","text":"Untuk rincian lebih lanjut, ketik <colortype(546)>/? /petglamour<colortype(0)>."}

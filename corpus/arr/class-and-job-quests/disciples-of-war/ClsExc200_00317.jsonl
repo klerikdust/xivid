@@ -1,0 +1,65 @@
+{"key":"TITLE","src":"922783d46f5385ca","status":"draft","text":"Gunung yang Melangkah"}
+{"key":"TEXT_CLSEXC200_00317_SEQ_00","src":"522705715fa0a5e1","status":"draft","text":"Axemaster Wyrnzoen butuh bantuanmu dalam sebuah perkembangan yang meresahkan."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_01","src":"6e5c9594d64f04b1","status":"draft","text":"Wyrnzoen mengabarkan bahwa Sighard, bocah yang orang tuanya dibunuh Kujata, menghilang. Karena kamu sudah mengenalnya, sang axemaster menunjukmu untuk mencari bocah itu. Temui Solkwyb di Bismarck, dan bahas cara terbaik memulai pencarian."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_02","src":"5abff78e452ddec5","status":"draft","text":"Solkwyb menyarankan agar kamu lebih dulu mendengar cerita hilangnya Sighard langsung dari kakeknya. Pergilah ke Red Rooster Stead di Lower La Noscea dan bicaralah dengan Neddard."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_03","src":"b851652f16b2dd94","status":"draft","text":"Dari cerita Neddard, kamu menyimpulkan bahwa Sighard kemungkinan besar lari ke arah Aleport untuk mencari Kujata. Bicaralah dengan Solkwyb untuk merencanakan langkah berikutnya."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_04","src":"c6b631dd6706080f","status":"draft","text":"Solkwyb menyebut seorang kenalan di Aleport yang mungkin tahu keberadaan Sighard. Pergilah ke permukiman pesisir di Western La Noscea itu, dan tanyai penjaga gerbang bernama Pfarstym."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_05","src":"fda19bf45ed75b61","status":"draft","text":"Pfarstym bercerita bahwa dia melihat bocah yang mirip Sighard pergi ke utara. Karena mencemaskan keselamatannya, dia mendesakmu bergegas sebelum kawanan pemangsa lebih dulu menemukan Sighard. Sisir daerah sekitar Aleport, dan coba temukan jejak bocah itu."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_06","src":"f030b55944ff9739","status":"draft","text":"Kamu menemukan beberapa barang milik Sighard, tetapi bocah itu sendiri tak terlihat di mana pun. Susul Solkwyb, dan lihat apakah pencariannya lebih membuahkan hasil."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_07","src":"f775ccb4a99ad4a4","status":"draft","text":"Bersama Solkwyb, dan berkat kedatangan Wyrnzoen yang tiba-tiba, kamu berhasil menyelamatkan Sighard dari kawanan jackal yang buas dan kelaparan. Kembalilah ke Red Rooster Stead dan bicaralah dengan Neddard yang sudah menunggu."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_08","src":"15fee08fbae1f5cb","status":"draft","text":"Setelah mendengar cerita penyelamatan itu, Neddard meminta maaf atas kenekatan cucunya. Tampaknya tak banyak lagi yang bisa kamu lakukan untuk Sighard selain memberinya waktu untuk pulih. Kembalilah ke Marauders' Guild dan bahas langkah selanjutnya dengan Wyrnzoen."}
+{"key":"TEXT_CLSEXC200_00317_SEQ_09","src":"2db3b00ddc4af491","status":"draft","text":"Wyrnzoen memaklumi ketidaksabaran Sighard, dan menyuruhmu melanjutkan latihan. Sekali lagi sang axemaster bersumpah akan menempamu menjadi senjata yang cukup mematikan untuk menumbangkan Kujata yang perkasa sekalipun.<br><br>※Quest marauder berikutnya tersedia dari Wyrnzoen setelah kamu mencapai level 25."}
+{"key":"TEXT_CLSEXC200_00317_TODO_00","src":"f3bba9f1a9c10c13","status":"draft","text":"Bicara dengan Solkwyb."}
+{"key":"TEXT_CLSEXC200_00317_TODO_01","src":"c35db6242344a3df","status":"draft","text":"Bicara dengan Neddard di Red Rooster Stead."}
+{"key":"TEXT_CLSEXC200_00317_TODO_02","src":"f3bba9f1a9c10c13","status":"draft","text":"Bicara dengan Solkwyb."}
+{"key":"TEXT_CLSEXC200_00317_TODO_03","src":"cc2bb400393f050a","status":"draft","text":"Bicara dengan Pfarstym di Aleport."}
+{"key":"TEXT_CLSEXC200_00317_TODO_04","src":"2a756f94b4951dba","status":"draft","text":"Temukan jejak Sighard."}
+{"key":"TEXT_CLSEXC200_00317_TODO_05","src":"f3bba9f1a9c10c13","status":"draft","text":"Bicara dengan Solkwyb."}
+{"key":"TEXT_CLSEXC200_00317_TODO_06","src":"c35db6242344a3df","status":"draft","text":"Bicara dengan Neddard di Red Rooster Stead."}
+{"key":"TEXT_CLSEXC200_00317_TODO_07","src":"25b25bf798cb0c8e","status":"draft","text":"Bicara dengan Wyrnzoen di Marauders' Guild."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_0","src":"79e1174dd4f0bb49","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ada masalah. Ingatkah kau pada bocah yang orang tuanya dibunuh Kujata?"}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_1","src":"9232df89764f05eb","status":"draft","text":"Kakeknya, Neddard, baru saja mengirim kabar yang mencemaskan─Sighard menghilang."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_2","src":"3e764c4f60c0a013","status":"draft","text":"Kujata terlihat di daerah itu, dan rupanya bocah itu merasa harus mencarinya sendiri."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_4","src":"3940ff3ca269d1e3","status":"draft","text":"Karena kau mengenal bocah itu dan kisah pilunya, kuminta kau menangani urusan ini. Adikku, Solkwyb, menunggumu di Bismarck. Dia sudah tahu duduk perkaranya, dan akan membantumu menyusun langkah yang tepat."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_10","src":"1b4e606ab4f67a13","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Kurasa kau datang untuk membahas anak yang hilang itu, bukan untuk mencicipi semangkuk sup domba?"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_11","src":"5980080b50cebe0b","status":"draft","text":"Pertama-tama, kusarankan jangan langsung melesat dan mengintip ke balik setiap batu di pedesaan. Kita butuh lebih banyak keterangan supaya pencarian kita terarah."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_12","src":"19200f2d6dc3ef56","status":"draft","text":"Sebaiknya kita ke Red Rooster Stead, dan mencari tahu lebih banyak dari Pak Tua Neddard."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_20","src":"f8cf40de4ee78e9b","status":"draft","text":"Syukurlah kau datang. Cucuku itu bisanya cuma bikin repot kalian saja."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_21","src":"a37a29016e5ba13a","status":"draft","text":"Tapi kau pasti paham perasaannya─betapa dia mendidih saking bencinya sama binatang pembunuh itu."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_22","src":"48542ee0ab919165","status":"draft","text":"Dan waktu itu, kau datang bagai malaikat pembalas dan memperlihatkan kehebatan kapakmu. Nah, sejak itu ada api menyala di dadanya."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_23","src":"a7f1821e4a6d501b","status":"draft","text":"Dia pasti kepikiran mau balas dendam sendiri. Dasar bocah tolol..."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_24","src":"29c6848b7c65b1d2","status":"draft","text":"Pokoknya, begitu dengar Kujata terlihat dekat Aleport, dia melesat keluar pintu macam anak panah, dan sejak itu nggak kelihatan lagi."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_25","src":"8cb3d9467b2c05d8","status":"draft","text":"Kumohon, temukan Sighard kecilku sebelum dia mati terinjak-injak. Aurochs keparat itu sudah terlalu banyak menumpahkan darah keluargaku..."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_110","src":"55f33072961161ad","status":"draft","text":"Urusan bicara kuserahkan kepadamu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_30","src":"ade729e692cd73ba","status":"draft","text":"Tujuan kita sudah jelas. Kita harus berangkat ke Aleport sekarang juga."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_31","src":"7a41b3a7a6372672","status":"draft","text":"Seorang...kenalan lamaku, Pfarstym, sering berjaga di gerbang pelabuhan. Mungkin dia tahu ke mana bocah itu pergi."}
+{"key":"TEXT_CLSEXC200_00317_PFARSTYM_000_60","src":"71fc4bd8a902c699","status":"draft","text":"Apa saya melihat anak laki-laki berkeliaran sendirian? Kebetulan sekali, saya dan rekan penjaga ini baru saja melihat seorang bocah berjalan ke utara. Kami sedang berdebat, apa sebaiknya kami tinggalkan pos dan menjemputnya sendiri."}
+{"key":"TEXT_CLSEXC200_00317_PFARSTYM_000_62","src":"92e07e6a18501667","status":"draft","text":"Belakangan ini kawanan besar jackal berkeliaran di alam liar, jadi kalau Anda mau menyusulnya, cepatlah. Bahkan mungkin sebaiknya saya kirim kabar ke Marauders' Guild─lebih aman kalau ada satu dua kapak tambahan di belakang Anda."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_100_80","src":"ff20ad68f8c7e30f","status":"draft","text":"Apa kau menemukan jejak Sighard?"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_80","src":"f5a69c3d3de0cdf0","status":"draft","text":"Dia pasti sangat terburu-buru sampai membuang barang-barangnya sembarangan begini. Aku sendiri menemukan kapak penebang ini─mungkin perkakas yang dia ambil dari Stead?"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_81","src":"6e6d86bd320a4cd6","status":"draft","text":"Demi para dewa! <split(<string(gstr1)>, ,1)>, di sebelah sana!"}
+{"key":"TEXT_CLSEXC200_00317_INSTANCE_BATTLE_YESNO_TITLE","src":"f24514448a415d41","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Gunung yang Melangkah”?"}
+{"key":"TEXT_CLSEXC200_00317_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSEXC200_00317_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_50","src":"38b63f73e5720a19","status":"draft","text":"Minggir!"}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_53","src":"ba21165acb132140","status":"draft","text":"Dia masih bernapas!"}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_54","src":"7a596a7b9792493e","status":"draft","text":"Kita mundur ke Red Rooster Stead. Ikuti aku, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_90","src":"34a154f35554fc5c","status":"draft","text":"Kau membawanya pulang! Makasih saja rasanya nggak cukup!"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_111","src":"a8d5d9e695fdf3f0","status":"draft","text":"Aku harus berkonsentrasi. Tolong jangan ganggu aku."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_91","src":"b98a957b5dd22b9b","status":"draft","text":"Masa terburuknya sudah lewat. Tapi kepalanya terbentur saat jatuh, dan mungkin butuh waktu sebelum dia membuka mata."}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_000_92","src":"9ecf6a8014034543","status":"draft","text":"Terima kasih sudah datang, Kak. Kalau tadi kau tidak menghalau para jackal itu..."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_93","src":"93a209718aa2acd7","status":"draft","text":"Aku tak melakukan apa pun yang layak mendapat terima kasih. Saat mendengar kabar dari Aleport, aku sadar bahayanya lebih besar daripada dugaanku. Marauder mana pun takkan sanggup memukul mundur kawanan sebanyak itu seorang diri."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_94","src":"9de22bf5a7aa5c65","status":"draft","text":"Maafkan aku, Neddard. Kau meminta tolong kepada kami, tapi kini cucumu terbaring di hadapanmu, remuk dan babak belur..."}
+{"key":"TEXT_CLSEXC200_00317_NEDDARD_000_95","src":"1ee393c8d3b8f3d0","status":"draft","text":"Kalian mempertaruhkan nyawa demi Sighard kecil─mana bisa aku menyalahkan kalian? Mestinya aku yang minta maaf atas luka yang kalian dapat gara-gara melindungi cucuku yang bodoh."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_96","src":"04ec94ec132e6778","status":"draft","text":"Kau tak perlu mencemaskan keadaan kami. Kami memang berlatih untuk hal-hal seperti ini."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_97","src":"90a7801432785760","status":"draft","text":"Tak ada lagi yang bisa kita lakukan di sini, <split(<string(gstr1)>, ,1)>. Sudah waktunya kita kembali ke guild dan memusatkan perhatian pada tugas lain."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_100","src":"2cfc9f3036e0a03a","status":"draft","text":"Aku lega bocah itu selamat, tapi kurasa ini bukan terakhir kalinya Sighard membuang akal sehat demi membalas dendam kepada Kujata."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_101","src":"f72455446d26d5f0","status":"draft","text":"Luka di hatinya bernanah dan membara, membuatnya tak sabar karena kita seolah diam saja."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_102","src":"5df22b49442a7b57","status":"draft","text":"Tapi jangan kita berburuk sangka padanya. Jadikan amarahnya yang tak berdaya itu cambuk bagi usaha kita."}
+{"key":"TEXT_CLSEXC200_00317_WYRNZOEN_000_103","src":"b8893ae42e032c0e","status":"draft","text":"Kukatakan sekali lagi, <split(<string(gstr1)>, ,1)>: Kujata akan tumbang di tanganmu. Dan aku akan menempamu menjadi senjata mematikan yang dibutuhkan untuk itu."}
+{"key":"TEXT_CLSEXC200_00317_POP_MESSAGE","src":"a1d5bdce906d9b51","status":"draft","text":"Kamu merasakan kehadiran musuh!"}
+{"key":"TEXT_CLSEXC200_00317_QIB_TODO001","src":"40f7463f6fe049be","status":"draft","text":"Kalahkan para jackal!"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_BATTLETALK_01","src":"d4d4b250aa213868","status":"draft","text":"Cepat! Anjing-anjing liar itu haus darah!"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_BATTLETALK_11","src":"f2a1c0c1760236b1","status":"draft","text":"Awasi kiri kananmu!"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_BATTLETALK_21","src":"ef6948d1c1688952","status":"draft","text":"Ada lagi yang mencium bau kita!"}
+{"key":"TEXT_CLSEXC200_00317_SOLKWYB_BATTLETALK_31","src":"56cd112b99107988","status":"draft","text":"Awas, rahang yang satu ini beracun!"}

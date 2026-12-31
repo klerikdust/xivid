@@ -1,0 +1,27 @@
+{"key":"TITLE","src":"30198e4362494202","status":"draft","text":"Jalan Sang Goldsmith"}
+{"key":"TEXT_CLSGLD011_00608_SEQ_00","src":"0835c568d422049a","status":"draft","text":"Jemime ingin kamu menegaskan kembali niatmu untuk bergabung dengan Goldsmiths' Guild."}
+{"key":"TEXT_CLSGLD011_00608_SEQ_01","src":"28ba529f04fabbbf","status":"draft","text":"Resepsionis itu menyuruhmu menghadap Serendipity, nona muda yang memimpin guild. Temui dia dan tunjukkan hasratmu yang membara untuk menjadi goldsmith."}
+{"key":"TEXT_CLSGLD011_00608_SEQ_02","src":"8ff38e6fd7c3c06c","status":"draft","text":"Nona Serendipity menyambutmu dengan gembira dan menghadiahimu weathered chaser hammer. Dengan alat kerja barumu di tangan, bicaralah sekali lagi dengan ketua guild untuk memulai perjalananmu sebagai goldsmith."}
+{"key":"TEXT_CLSGLD011_00608_TODO_00","src":"adb608ba0f92555a","status":"draft","text":"Bicara dengan Nona Serendipity."}
+{"key":"TEXT_CLSGLD011_00608_JEMIME_000_1","src":"631bb0894f52a559","status":"draft","text":"Sebelum memulai perjalanan Anda sebagai goldsmith, Anda harus menghadap ketua guild kami lebih dulu. Apakah Anda sudah siap?"}
+{"key":"TEXT_CLSGLD011_00608_JEMIME_000_2","src":"235f78d02d848e0c","status":"draft","text":"Nona Serendipity ada di lantai bengkel, tepat di bawah tangga."}
+{"key":"TEXT_CLSGLD011_00608_JEMIME_000_3","src":"9418978aff41a877","status":"draft","text":"Tunjukkan hasrat belajar Anda yang membara, dan beliau pasti mengizinkan Anda bergabung."}
+{"key":"TEXT_CLSGLD011_00608_JEMIME_000_4","src":"29b52e26cdbb8b4d","status":"draft","text":"Gugup, ya? Biasanya napas yang dalam dan pelan bisa menenangkan saya. Silakan dicoba, dan beri tahu saya kalau Anda sudah siap bertemu ketua guild."}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_5","src":"ec9de9db563d029a","status":"draft","text":"Berhenti di situ, pengacau kecil! Orang sedang bekerja di sini!"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_6","src":"935c951b32e7146e","status":"draft","text":"Oh! Maaf, kukira kamu mammet. Sesaat tadi aku─"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_7","src":"8d8cb182474aaad3","status":"draft","text":"\\<menghela napas> Kita ulangi dari awal, ya? Ada perlu apa ke sini, petualang? Jangan-jangan kamu bercita-cita jadi goldsmith?"}
+{"key":"TEXT_CLSGLD011_00608_A1_000_1","src":"412ea9fec66a0eca","status":"draft","text":"Apakah kamu bercita-cita jadi goldsmith?"}
+{"key":"TEXT_CLSGLD011_00608_Q1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSGLD011_00608_Q1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_8","src":"eee359b92066fe0b","status":"draft","text":"Maaf, maaf. Aku salah sangka, hari ini melelahkan sekali. Biasanya aku nggak keberatan ada tamu, tapi sekarang aku sibuk sekali. Permisi, ya..."}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_9","src":"44bbe588e331a2e7","status":"draft","text":"<italic(1)>Sungguh<italic(0)>!?"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_10","src":"d1556e796a8d85f8","status":"draft","text":"Bagus sekali! Selamat datang, <italic(1)>selamat datang<italic(0)>! Aku Serendipity, tapi panggil saja Sera."}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_11","src":"3538f8f2615697ec","status":"draft","text":"Atau itu terlalu akrab, ya?"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_12","src":"d6444a525710adf9","status":"draft","text":"Maaf, aku masih belum terbiasa dengan urusan “ketua guild” ini... Ah, iya! Tadi siapa namamu? <if(gnum4,Adrian,Apollo)>?"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_13","src":"9666f0e41a7b5c7f","status":"draft","text":"Oh, benar─<string(gstr1)>! Nah, <string(gstr1)>! Bekerjalah dengan giat, dan suatu hari karyamu mungkin terpajang di rak Eshtaime's Aesthetics. Percayalah pada dirimu, dan kamu bisa meraih apa saja!"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_14","src":"f288e123596d794d","status":"draft","text":"Tadi itu cukup membakar semangat, kan?"}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_15","src":"3b8158153bc066b9","status":"draft","text":"Bagus! Urusan berikutnya: ini chaser hammer barumu. Yah...kubilang “baru,” padahal sebenarnya sudah agak usang."}
+{"key":"TEXT_CLSGLD011_00608_SERENDIPITY_000_16","src":"a8ecf923523d07f8","status":"draft","text":"Tapi jangan dipikirkan! Tunjukkan saja kalau kamu tahu cara memegangnya, supaya kita bisa mulai."}
+{"key":"TEXT_CLSGLD011_00608_SYSTEM_000_20","src":"0c4b53edc6a5b266","status":"draft","text":"Class baru telah terbuka! Kamu bisa berganti ke class ini kapan saja dengan memakai senjata yang kamu terima dari quest ini."}
+{"key":"TEXT_CLSGLD011_00608_SYSTEM_000_21","src":"1814089b1a704aef","status":"draft","text":"Saat berganti class, <colortype(500)><edgecolortype(501)>gear set<edgecolortype(0)><colortype(0)> memungkinkanmu mendaftarkan dan menyimpan perlengkapan. Dengan begitu, kamu bisa langsung berganti class tanpa harus memasang senjata dan perlengkapan satu per satu."}
+{"key":"TEXT_CLSGLD011_00608_SYSTEM_000_22","src":"c4e8a4bd90c399f0","status":"draft","text":"Tombol untuk membuka Gear Set ada di bagian atas jendela <colortype(500)><edgecolortype(501)>Karakter<edgecolortype(0)><colortype(0)>."}

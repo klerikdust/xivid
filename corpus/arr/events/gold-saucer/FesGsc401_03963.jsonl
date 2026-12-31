@@ -1,0 +1,118 @@
+{"key":"TITLE","src":"528a4c08b0bcf8da","status":"draft","text":"Kurang Tangan, Kurang Orang"}
+{"key":"TEXT_FESGSC401_03963_SEQ_00","src":"97bf3497a3cb5439","status":"draft","text":"Nanaphon menoleh ke sana kemari dengan agak putus asa.<br>※Quest ini hanya tersedia untuk waktu terbatas."}
+{"key":"TEXT_FESGSC401_03963_SEQ_01","src":"cac48f5cc3c18207","status":"draft","text":"Dengan penuh harap, Nanaphon meminta bantuanmu untuk mengatasi masalah kekurangan pegawai di Gold Saucer. Rupanya kampanye MGP yang sangat sukses mendatangkan begitu banyak pengunjung sampai pegawainya kewalahan, dan kini mereka mencari tenaga bantuan sementara. Setelah kamu menyatakan bersedia, Nanaphon memintamu pergi ke Saucer dan menemui atasannya di Entrance Square.<br><br>※Quest ini tidak bisa diselesaikan setelah event musiman berakhir. Untuk rinciannya, kunjungi Lodestone."}
+{"key":"TEXT_FESGSC401_03963_SEQ_02","src":"e29f4a49e1c54b72","status":"draft","text":"Tak lama setelah kamu tiba di Entrance Square, Roland menyambutmu dengan penuh syukur. Dia memperkenalkanmu kepada kepala petugas, dan dimulailah masa kerjamu sebagai pegawai Gold Saucer. Tugas pertamamu: menemui pemandu di setiap area dan mempelajari dasar-dasar atraksi yang ada, supaya kamu bisa memberi saran kepada tamu yang bimbang atau kewalahan."}
+{"key":"TEXT_FESGSC401_03963_SEQ_03","src":"c7a61702b97d6c86","status":"draft","text":"Kamu telah menyimak penjelasan para pemandu Gold Saucer dengan tekun. Sudah waktunya kembali kepada kepala petugas dan menguji pengetahuanmu tentang beragam hiburan di Saucer."}
+{"key":"TEXT_FESGSC401_03963_SEQ_04","src":"b0fae10a4012deff","status":"draft","text":"Percaya bahwa kamu sudah siap, kepala petugas langsung menyuruhmu melayani para pengunjung yang kebingungan. Setelah melayani tamu dalam waktu singkat tetapi padat, kini saatnya mengambil upahmu di Entrance Square."}
+{"key":"TEXT_FESGSC401_03963_SEQ_05","src":"78889583b3b58967","status":"draft","text":"Kamu kembali lagi kepada kepala petugas, yang menilai hasil kerjamu. Roland sendiri tak segan memuji dan menghargai jerih payahmu, tetapi tampaknya masalah kekurangan pegawai di Saucer belum berakhir..."}
+{"key":"TEXT_FESGSC401_03963_TODO_00","src":"4a87310553fa22e0","status":"draft","text":"Tunggu di tempat yang ditentukan di Gold Saucer."}
+{"key":"TEXT_FESGSC401_03963_TODO_01","src":"1be0717968d6d602","status":"draft","text":"Bicara dengan pemandu Minion Square."}
+{"key":"TEXT_FESGSC401_03963_TODO_02","src":"43d1f1e21115bb8f","status":"draft","text":"Bicara dengan pemandu Card Square."}
+{"key":"TEXT_FESGSC401_03963_TODO_03","src":"ffa3cf921da65812","status":"draft","text":"Bicara dengan pemandu Round Square."}
+{"key":"TEXT_FESGSC401_03963_TODO_04","src":"075835ec4644532a","status":"draft","text":"Bicara dengan pemandu Event Square."}
+{"key":"TEXT_FESGSC401_03963_TODO_05","src":"de08e4753b201894","status":"draft","text":"Bicara dengan pemandu Wonder Square."}
+{"key":"TEXT_FESGSC401_03963_TODO_06","src":"879f4ebe444ad7bc","status":"draft","text":"Bicara dengan kepala petugas."}
+{"key":"TEXT_FESGSC401_03963_TODO_07","src":"9b1493fc9ed01f3b","status":"draft","text":"Bicara lagi dengan kepala petugas."}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_000","src":"6c5a4cb19ec8c557","status":"draft","text":"Permisi! Ya, kamu, <if(gnum4,Nona,Tuan)>! Boleh minta waktunya sebentar?"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_001","src":"150e21aec356d402","status":"draft","text":"Namaku─ Oh! Aku kenal kamu! Ini aku─Nanaphon! Kamu membantuku ikut audisi di Gold Saucer, ingat nggak!?"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_100_001","src":"fbafb12d5f0295fe","status":"draft","text":"Kamu pasti belum lupa penampilanku, kan!?"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_002","src":"63e13e0670d67a80","status":"draft","text":"Namaku Nanaphon, dan aku di sini mewakili Gold Saucer."}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_003","src":"043964c18a350419","status":"draft","text":"Jadi begini, majikanku sedang mengadakan salah satu event khusus berbatas waktu. Semua atraksi memberi MGP lima puluh persen lebih banyak..."}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_004","src":"0fd92a2f1f08de56","status":"draft","text":"Tapi kampanyenya <italic(1)>terlalu<italic(0)> sukses, sampai-sampai kami kewalahan melayani lautan pengunjung yang nggak disangka-sangka ini!"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_005","src":"4f3c1a85ecef8f30","status":"draft","text":"...Makanya kamu melihatku mencegat orang lewat dan menawarkan pekerjaan sementara sebagai pemandu atraksi. Apa kamu berminat membantu dengan bayaran yang lumayan besar?"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_006","src":"1572244e5e1f5dc2","status":"draft","text":"Asyik! Akan kuberi tahu atasanku supaya menunggumu di Entrance Square, Gold Saucer!"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_007","src":"f88f798a0ef29fa7","status":"draft","text":"Kamu...kamu sudah pernah ke Saucer, kan? Kalau nggak punya tiket masuk, kudengar pemuda di sebelah sana membagikannya cuma-cuma!"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_000_008","src":"6d666da3f07273c0","status":"draft","text":"Untuk menjalankan quest ini, kamu harus lebih dulu menyelesaikan quest “Siapa Tahu Giliranmu,” yang bisa diambil pada level 15."}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_009","src":"1642587364d8fbcb","status":"draft","text":"Seperti kataku tadi, atasanku akan menemuimu di Entrance Square. Kamu nggak bakal menunggu lama!"}
+{"key":"TEXT_FESGSC401_03963_NANAPHON_000_010","src":"975d697f5a781509","status":"draft","text":"Dan kalau kamu kesulitan naik kapal udaranya, andalkan saja kebaikan orang asing. Kebetulan pemuda berduit di sebelah sana terkenal murah hati luar biasa!"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_000_011","src":"6d666da3f07273c0","status":"draft","text":"Untuk menjalankan quest ini, kamu harus lebih dulu menyelesaikan quest “Siapa Tahu Giliranmu,” yang bisa diambil pada level 15."}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_020","src":"daf5a40406a0636e","status":"draft","text":"Oho! Saya datang untuk menyambut tenaga bantuan kami, dan ternyata orangnya <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>!"}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_021","src":"56639a6f0620d767","status":"draft","text":"(-???-)Salam, <if(gnum4,Nona,Tuan)> yang baik, dan terima kasih sudah datang! Semoga Anda tidak menunggu terlalu lama?"}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_022","src":"cf886e26c1553795","status":"draft","text":"Saya Roland, orang yang dipercaya mengawasi urusan sehari-hari tempat yang indah ini."}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_023","src":"45bda822e62f91a6","status":"draft","text":"Seperti yang tentu sudah dijelaskan Nanaphon, kami mencari tenaga sementara untuk membantu para pegawai Saucer yang sudah kewalahan."}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_024","src":"6ae7e8b2a22ac14e","status":"draft","text":"Banyaknya atraksi bisa membuat tamu bingung, karena itu perlu pemandu khusus. Selain memberi keterangan, salah satu tugas terpenting mereka adalah menyarankan hiburan yang paling cocok dengan selera tiap orang."}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_025","src":"23741c772f9b6393","status":"draft","text":"Jadi, tugas pertama Anda adalah mendatangi pegawai di kelima area dan mendengarkan penjelasan tentang atraksi yang ada."}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_026","src":"99eda7ee249608ab","status":"draft","text":"Setelah Anda merasa cukup paham, silakan bicara dengan kepala petugas kami ini. Dia akan menguji pengetahuan baru Anda lewat praktik langsung!"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_027","src":"11b1eb988b7e6146","status":"draft","text":"Datangi setiap area satu per satu, dan simak baik-baik penjelasan para pegawai. Saya menunggu di sini..."}
+{"key":"TEXT_FESGSC401_03963_STAFFA_000_030","src":"78e5293c867e4082","status":"draft","text":"Di Minion Square ini, para tamu bisa saling menantang dalam adu strategi yang dikenal sebagai “Lord of Verminion.”"}
+{"key":"TEXT_FESGSC401_03963_STAFFA_000_031","src":"18e8696bf7b073c9","status":"draft","text":"Entah Anda ingin menguji kecemerlangan taktik Anda atau sekadar menikmati kekacauan para minion yang menggemaskan, inilah permainan untuk Anda!"}
+{"key":"TEXT_FESGSC401_03963_STAFFB_000_032","src":"b23df0a1bdaa798e","status":"draft","text":"Card Square adalah rumah bagi permainan yang dipuji dan dicintai di mana-mana, yaitu “Triple Triad”!"}
+{"key":"TEXT_FESGSC401_03963_STAFFB_000_033","src":"785dfab05707f204","status":"draft","text":"Dalam permainan ini, merencanakan penempatan kartu sejak awal adalah kunci kemenangan. Mereka yang suka berpikir jauh ke depan pasti betah di meja kami!"}
+{"key":"TEXT_FESGSC401_03963_STAFFC_000_034","src":"6501a316c7709da7","status":"draft","text":"Tuan Roland sudah memberi tahu saya bahwa Anda akan bekerja di sini. Kita mulai pelajaran tentang atraksi di Round Square?"}
+{"key":"TEXT_FESGSC401_03963_Q1_000_000","src":"90b0c41b77a5ec70","status":"draft","text":"Atraksi mana yang ingin kamu tanyakan?"}
+{"key":"TEXT_FESGSC401_03963_A1_000_003","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_FESGSC401_03963_STAFFC_000_035","src":"f9e7a7bcbdf929c1","status":"draft","text":"Di Cliffhanger, seekor anak chocobo terjebak di puncak gunung yang angker. Siapa pun yang ingin menyelamatkan makhluk malang itu harus menerobos hujan bom goblin yang mendebarkan!"}
+{"key":"TEXT_FESGSC401_03963_STAFFC_000_036","src":"6d8b4ba8433558d7","status":"draft","text":"Atraksi ini wajib bagi pencari sensasi dan pencinta bahaya, tapi agak sulit dianjurkan kepada orang yang cuma ingin mengelus kawan berbulu."}
+{"key":"TEXT_FESGSC401_03963_STAFFC_000_037","src":"17501412e71e620c","status":"draft","text":"Dalam ujian ketangkasan yang berat ini, satu-satunya arah hanyalah ke atas. Kami mengundang mereka yang mantap kakinya dan kuat tekadnya untuk menaklukkan ketinggian memusingkan di atraksi penantang maut ini."}
+{"key":"TEXT_FESGSC401_03963_STAFFC_000_038","src":"3cb0f3ce0bc9d34a","status":"draft","text":"Rasanya tak perlu dikatakan lagi, tamu yang tidak nyaman dengan batas waktu dan jurang yang curam lebih baik mencari hiburan lain."}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_039","src":"9c5b22753920ea9c","status":"draft","text":"Ah, Anda pasti calon pemandu baru kami. Kita mulai dari mana?"}
+{"key":"TEXT_FESGSC401_03963_Q2_000_000","src":"90b0c41b77a5ec70","status":"draft","text":"Atraksi mana yang ingin kamu tanyakan?"}
+{"key":"TEXT_FESGSC401_03963_A2_000_005","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_040","src":"22cc776a98933266","status":"draft","text":"Typhon adalah voidsent sungguhan, yang dipanggil lewat spell seorang murid thaumaturgy dan kemudian bekerja di Saucer. Dalam event ini, Anda harus menebak ke mana ledakan bersinnya yang berikut akan mengarah, lalu pindah ke tempat yang menurut Anda aman."}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_041","src":"72eedee093c39df9","status":"draft","text":"Keberuntungan sangat menentukan, jadi siapa pun bisa ikut, sekuat atau selemah apa pun badannya. Any Way the Wind Blows wajib dicoba oleh mereka yang ingin menikmati serunya hal tak terduga!"}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_042","src":"7bdc4b89ed51b683","status":"draft","text":"The Slice Is Right adalah event yang menuntut gabungan keberuntungan dan keterampilan. Makin lama Anda bertahan, makin besar hadiahnya, tapi Anda harus menghadapi Yojimbo yang menakutkan!"}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_043","src":"5ee5f4e9683f74c3","status":"draft","text":"Merasa cukup gesit untuk menghindari sabetan kilat sang pendekar pedang? Kalau begitu, atraksi ini memang dibuat untuk Anda!"}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_044","src":"5debb04316b1cc81","status":"draft","text":"Ah, ya. Cuff-a-Cur. Ayo, siapa saja boleh, ujilah kekuatan Anda."}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_045","src":"3f8115fc569d4e3c","status":"draft","text":"Kerasnya pukulan memang penting, tapi ketepatannya juga sama penting!"}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_046","src":"7eef0ce623573620","status":"draft","text":"Kendalikan moogle-nya, ambil bolanya, dan menangkan hadiah MGP Anda!"}
+{"key":"TEXT_FESGSC401_03963_STAFFD_000_047","src":"3c4c38dfa1dddbe4","status":"draft","text":"Banyak pencinta mesin yang datang ke permainan ini. Banyak juga, ehem, “pengagum” para petugas di dekatnya, kalau diperhatikan..."}
+{"key":"TEXT_FESGSC401_03963_STAFFE_000_056","src":"5b5f99a13e1900ff","status":"draft","text":"Wah, ada daging segar untuk digiling, ya? Selamat bergabung di keluarga kami!"}
+{"key":"TEXT_FESGSC401_03963_Q3_000_000","src":"90b0c41b77a5ec70","status":"draft","text":"Atraksi mana yang ingin kamu tanyakan?"}
+{"key":"TEXT_FESGSC401_03963_A3_000_003","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_FESGSC401_03963_STAFFE_000_048","src":"7711612a02594e20","status":"draft","text":"Cara menang di Crystal Tower Striker adalah menghantamkan palu pada saat yang tepat."}
+{"key":"TEXT_FESGSC401_03963_STAFFE_000_049","src":"e3de1dbf9b6124c0","status":"draft","text":"Permainan ini cocok untuk orang yang lihai memakai palu, atau yang sabar menunggu saat paling tepat untuk menghantam."}
+{"key":"TEXT_FESGSC401_03963_STAFFE_000_050","src":"99d695e0cac8b499","status":"draft","text":"Dalam Doman mahjong, empat pemain berlomba mengumpulkan ubin dan menyusun kombinasi kemenangan, sambil berusaha tidak menghadiahkan kemenangan kepada lawan."}
+{"key":"TEXT_FESGSC401_03963_STAFFE_000_051","src":"cfe958af747f56c3","status":"draft","text":"Aturannya banyak dan beragam, tapi adu akal dan kecerdikanlah yang membuat orang kembali lagi. Tak ada yang menyamainya, apalagi bagi yang berminat pada budaya Far East!"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_060","src":"3a39f6511b1cfe8b","status":"draft","text":"Pemandu baru kita kembali! Apakah Anda merasa siap menemui dan membantu tamu sungguhan?"}
+{"key":"TEXT_FESGSC401_03963_Q4_000_000","src":"88015113078a63f2","status":"draft","text":"Apakah kamu siap?"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_061","src":"6fe16c40e9257fd9","status":"draft","text":"Kalau begitu, langsung saja kita bekerja! Mari ikut!"}
+{"key":"TEXT_FESGSC401_03963_HAMON_000_062","src":"7dbd62f223e2aeec","status":"draft","text":"(-???-)Hah hah hah! Apa itu <italic(1)>kau<italic(0)>, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_FESGSC401_03963_HAMON_000_063","src":"2d36b210e99de2f1","status":"draft","text":"...Kerja jadi pemandu, katamu? Wah, aku memang sedang butuh saran."}
+{"key":"TEXT_FESGSC401_03963_HAMON_000_064","src":"4851c7fcb4fc9d39","status":"draft","text":"(-???-)Hah hah hah! Kelihatannya kau orang yang suka menolong!"}
+{"key":"TEXT_FESGSC401_03963_HAMON_000_065","src":"474ccb5f04feba4a","status":"draft","text":"Begini, aku bingung setengah mati memilih permainan. Waktu muda dulu, kupikat para wanita dengan jurus pugilist-ku yang perkasa. Tapi apa jago di salah satu hiburan ini bisa memberi hasil yang sama, ya...?"}
+{"key":"TEXT_FESGSC401_03963_Q5_000_000","src":"77f24a90dc558c87","status":"draft","text":"Atraksi mana yang kamu sarankan?"}
+{"key":"TEXT_FESGSC401_03963_A5_000_001","src":"4997f62880de9024","status":"draft","text":"Bagaimana kalau Doman mahjong?"}
+{"key":"TEXT_FESGSC401_03963_A5_000_002","src":"187007d414fe197b","status":"draft","text":"Bagaimana kalau Cuff-a-Cur?"}
+{"key":"TEXT_FESGSC401_03963_A5_000_003","src":"6958e9471df75247","status":"draft","text":"Bagaimana kalau Triple Triad?"}
+{"key":"TEXT_FESGSC401_03963_HAMON_000_066","src":"4031835314ad694b","status":"draft","text":"Oho, kenapa tak terpikir olehku! Minggir─sang Holyfist mau pergi mencetak skor suci setinggi langit!"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_100_066","src":"b4966494e1846694","status":"draft","text":"Hamon tampak sangat antusias dengan saranmu!"}
+{"key":"TEXT_FESGSC401_03963_HAMON_000_067","src":"d176057600eafcfd","status":"draft","text":"...Hm. Aku tak yakin itu bisa bikin para jelita berlarian datang, tapi mungkin ada juga yang suka pria pemikir."}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_100_067","src":"c9b61508645e4efd","status":"draft","text":"Hamon tampak kurang antusias dengan saranmu..."}
+{"key":"TEXT_FESGSC401_03963_MYLLA_000_068","src":"e3bb0bacc90ebe3d","status":"draft","text":"(-???-)<split(<string(gstr1)>, ,1)>! Apa yang membawamu ke Gold Saucer?"}
+{"key":"TEXT_FESGSC401_03963_MYLLA_000_069","src":"2732c93eb961bba0","status":"draft","text":"...Begitu. Kalau begitu, mungkin kau bisa membantuku."}
+{"key":"TEXT_FESGSC401_03963_MYLLA_000_070","src":"a45c8fe913ce41d2","status":"draft","text":"(-???-)Permisi, boleh aku minta bantuan?"}
+{"key":"TEXT_FESGSC401_03963_MYLLA_000_071","src":"4f485fc3fb1125ca","status":"draft","text":"Aku butuh waktu sejenak jauh dari Coliseum, tapi saat bermain pun aku ingin mencari cara mengasah ilmu pedangku. Adakah hiburan di sini yang cocok untuk itu?"}
+{"key":"TEXT_FESGSC401_03963_Q6_000_000","src":"77f24a90dc558c87","status":"draft","text":"Atraksi mana yang kamu sarankan?"}
+{"key":"TEXT_FESGSC401_03963_A6_000_001","src":"70cd4ff9a4dbd119","status":"draft","text":"Bagaimana kalau Any Way the Wind Blows?"}
+{"key":"TEXT_FESGSC401_03963_A6_000_002","src":"92621f3947a118de","status":"draft","text":"Bagaimana kalau Crystal Tower Striker?"}
+{"key":"TEXT_FESGSC401_03963_A6_000_003","src":"25bd879495272948","status":"draft","text":"Bagaimana kalau The Slice Is Right?"}
+{"key":"TEXT_FESGSC401_03963_MYLLA_000_072","src":"63e0a8b4544d4021","status":"draft","text":"Ah, jadi kita harus membaca dan menghindari sabetan pedang, ya? Kedengarannya sempurna!"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_100_072","src":"ee3739fae284a8b2","status":"draft","text":"Mylla tampak sangat antusias dengan saranmu!"}
+{"key":"TEXT_FESGSC401_03963_MYLLA_000_073","src":"2ed055c626c92220","status":"draft","text":"Sulit kubayangkan bagaimana itu bisa mengasah ilmu pedangku, tapi akan kulihat kalau ada waktu luang..."}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_100_073","src":"622daa8d68ee4db3","status":"draft","text":"Mylla tampak kurang antusias dengan saranmu..."}
+{"key":"TEXT_FESGSC401_03963_ADALBERTA_000_074","src":"58815ecfa19e1833","status":"draft","text":"(-???-)Nggak kusangka ketemu kamu di sini. Lagi istirahat dari urusan memecah batu, ya?"}
+{"key":"TEXT_FESGSC401_03963_ADALBERTA_000_075","src":"fd487e3811c10069","status":"draft","text":"...Ah, ternyata lebih banyak kerja daripada mainnya. Pokoknya, aku butuh sedikit saran..."}
+{"key":"TEXT_FESGSC401_03963_ADALBERTA_000_076","src":"d45468d23360ee09","status":"draft","text":"(-???-)Kamu kerja di sini, ya? Kalau ada waktu, aku butuh sedikit saran..."}
+{"key":"TEXT_FESGSC401_03963_ADALBERTA_000_077","src":"9294b7c82979d890","status":"draft","text":"Hiburan apa yang cocok untuk penambang seperti aku? Aku sudah menghabiskan waktu tak terhitung memanjat gunung dan semacamnya, jadi lompat dan panjat bukan masalah."}
+{"key":"TEXT_FESGSC401_03963_Q7_000_000","src":"77f24a90dc558c87","status":"draft","text":"Atraksi mana yang kamu sarankan?"}
+{"key":"TEXT_FESGSC401_03963_A7_000_001","src":"fc327309756a53e9","status":"draft","text":"Bagaimana kalau The Moogle's Paw?"}
+{"key":"TEXT_FESGSC401_03963_A7_000_002","src":"cfd72be349cbfd56","status":"draft","text":"Bagaimana kalau Leap of Faith?"}
+{"key":"TEXT_FESGSC401_03963_A7_000_003","src":"3049f2009a0720df","status":"draft","text":"Bagaimana kalau Lord of Verminion?"}
+{"key":"TEXT_FESGSC401_03963_ADALBERTA_000_078","src":"b28ff989b75a70e0","status":"draft","text":"Oh, itu baru tantangan! Pengalamanku di tempat berbatu mestinya jadi keuntungan, tapi kita lihat saja nanti!"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_100_078","src":"508739844304b4d9","status":"draft","text":"Adalberta tampak sangat antusias dengan saranmu!"}
+{"key":"TEXT_FESGSC401_03963_ADALBERTA_000_079","src":"ae6e0c2a64d36b71","status":"draft","text":"Kata orang, sekali-sekali kita harus melupakan pekerjaan, tapi apa yang seperti itu bisa bikin aku betah, ya...?"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_100_079","src":"b0c3e04c99d2c2dd","status":"draft","text":"Adalberta tampak kurang antusias dengan saranmu..."}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_080","src":"94b4e54cd108a05e","status":"draft","text":"Terima kasih, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>─untuk saat ini sudah cukup. Nah, saya sudah membaca laporan hasil kerja Anda..."}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_081","src":"2459207727acb6a0","status":"draft","text":"...Dan rupanya setiap tamu yang Anda layani sangat puas dengan saran Anda! Kerja yang luar biasa! Wah, saya nyaris tergoda untuk mengangkat Anda jadi pegawai tetap!"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_082","src":"20e8fe569d6c088b","status":"draft","text":"...Dan rupanya satu dua saran Anda tepat sasaran. Hasil yang lumayan, mengingat Anda belum berpengalaman di pekerjaan ini!"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_083","src":"ce6dbd1c010c5ee2","status":"draft","text":"...Dan rupanya semua tamu kita, tanpa kecuali, kurang terkesan oleh saran Anda. Mungkin Anda perlu lebih memperhatikan isyarat halus tentang kesukaan tiap pengunjung, hmm?"}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_084","src":"3f6377295109e577","status":"draft","text":"Lepas dari tingkat keberhasilannya, saya pribadi terkesan oleh semangat tulus dan kesopanan Anda yang tak pernah luntur."}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_085","src":"e6d5ff5bf3a95157","status":"draft","text":"Bagaimana menurut Anda, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>? Maukah Anda bergabung dengan keluarga Gold Saucer secara lebih resmi?"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_086","src":"d707028d6e80511f","status":"draft","text":"Ehem! Tuan Roland! Kalau Anda ingat pembicaraan kita, ini hanya pekerjaan sementara─"}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_087","src":"703149bc764a0d76","status":"draft","text":"Ahahaha! Bercanda, kawan, cuma bercanda! Mana mungkin aku meminta <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)> meninggalkan profesi pilihannya demi mengatasi masalah yang kita buat sendiri!"}
+{"key":"TEXT_FESGSC401_03963_ROLAND_000_088","src":"103500f31c25dc85","status":"draft","text":"Tapi sekali lagi saya berterima kasih karena Anda menyumbangkan waktu Anda yang berharga. Terimalah rasa syukur saya yang tulus...dan jangan lupa mengambil upah Anda sebelum pergi!"}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_090","src":"f9ecace9a3f5b229","status":"draft","text":"Saya pun harus sekali lagi berterima kasih atas bantuan Anda yang tepat waktu."}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_091","src":"8212555922fe0931","status":"draft","text":"“Masalah” ini, seperti kata Tuan Roland, memang serius, dan saya khawatir kekurangan pemandu bisa berujung bencana. Kalau Anda bersedia tinggal sedikit lebih lama, masih ada pekerjaan..."}
+{"key":"TEXT_FESGSC401_03963_STAFFF_000_092","src":"b0c8d829056ac5f2","status":"draft","text":"Tapi mari kita bereskan pembayarannya dulu. Ini upah Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_000_093","src":"e163ee4b12c9b493","status":"draft","text":"Kamu telah mempelajari emote <colortype(500)><edgecolortype(501)>Hmm<edgecolortype(0)><colortype(0)>!"}
+{"key":"TEXT_FESGSC401_03963_SYSTEM_000_094","src":"64f18681377f96be","status":"draft","text":"Kamu juga bisa berbicara dengan si penyamar yang ramah dan ikut pesta topeng meriah di Haunted Manor."}

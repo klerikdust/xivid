@@ -1,0 +1,13 @@
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR01","src":"16bda3eb0b284cdd","status":"draft","text":"Saya OIC officer of arms dari <switch(lnum1,Maelstrom,Order of the Twin Adder,Immortal Flames)>."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_Q1","src":"81ec95af94ac141a","status":"draft","text":"Sebutkan keperluanmu."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_A1","src":"03f9f8242af0c914","status":"draft","text":"Edit desain lambang company."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_A2","src":"61cb761b2f059a9d","status":"draft","text":"Pasang atau lepas lambang company pada perlengkapan."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_A3","src":"3c639c14bb808fc0","status":"draft","text":"Pelajari lambang company."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_A4","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_010","src":"4587acbdd5e98ad6","status":"draft","text":"Lambang adalah tanda pengenal company Anda. Lambang mencerminkan jati diri Anda dan rekan-rekan, dan membedakan Anda dari segala ordo, konfederasi, persaudaraan, dan sindikat lainnya."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_011","src":"3891d5ef4b7b54e3","status":"draft","text":"Anda bukan hanya bisa merancang lambang sendiri, tetapi juga memasangnya di semua perlengkapan Anda, supaya musuh tahu siapa yang menghajar mereka."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_012","src":"c88a3783c973e171","status":"draft","text":"Untuk merancang dan memasang lambang company, company Anda harus lebih dulu memperoleh hak untuk itu."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ACTOR_013","src":"36b7457c4ebcbf2f","status":"draft","text":"Anda juga harus menjadi master free company, atau diberi wewenang untuk mengedit lambang company."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ERR1","src":"f701058335a451bf","status":"draft","text":"Tampaknya Anda bukan anggota free company. Mana mungkin punya lambang company kalau company-nya saja tidak ada, bukan?"}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ERR2","src":"16bda3eb0b284cdd","status":"draft","text":"Saya OIC officer of arms dari <switch(lnum1,Maelstrom,Order of the Twin Adder,Immortal Flames)>."}
+{"key":"TEXT_COMDEFFREECOMPANYCREST_00101_TALK_ERR3","src":"2380e767b16db238","status":"draft","text":"Free company Anda tampaknya tidak tercatat di daftar kami. Kalau Anda ingin mengubah lambang company, sayangnya saya tidak bisa membantu."}

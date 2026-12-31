@@ -1,0 +1,613 @@
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_INACTIVE_TASK_ABORT","src":"448dea33111df611","status":"draft","text":"Venture yang ditugaskan sudah tidak tersedia. Venture itu akan dibatalkan dan venture-mu dikembalikan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LVUP_NO_CLASS","src":"03e1f2d452add471","status":"draft","text":"<ennoun(Item,3,lnum1,1,1)> tidak bisa dipakai. Kamu harus menetapkan class retainer-mu lebih dulu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LVUP_NO_EFFECT","src":"fab072958a7bc209","status":"draft","text":"<ennoun(Item,3,lnum1,1,1)> tidak bisa dipakai. Retainer-mu sudah mencapai level <num(lnum2)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LVUP_CAP_PLAYER","src":"849f3427af887c42","status":"draft","text":"Level retainer-mu tidak bisa melebihi level-mu sendiri."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_PLAYER_LVSYNC","src":"eb00ceef0c729f08","status":"draft","text":"Retainer-mu hanya bisa dinaikkan sampai level <num(lnum1)>, sesuai level-mu saat ini. Lanjutkan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LVUP_NO_ITEM","src":"6f57f3865adcccef","status":"draft","text":"Kamu tidak memiliki <ennoun(Item,3,lnum1,1,1)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_USE_LVUP_ITEM","src":"c1ca4d1780857a39","status":"draft","text":"Berikan <ennoun(Item,3,lnum1,1,1)> kepada retainer-mu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_USE_LVUP_ITEM_CHECK","src":"b58a06aa18067196","status":"draft","text":"Naikkan retainer ke level <num(lnum1)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_RETAINER_ENTER_1","src":"219ed899b71de6ef","status":"draft","text":"Salam, <split(<string(gstr1)>, ,1)>. Anda memanggil?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_MALE_TYPE1","src":"11513380b19bb731","status":"draft","text":"Saya datang, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_MALE_TYPE2","src":"2dc8761289db6aba","status":"draft","text":"Tenang saja, nggak ada yang perlu kaupusingkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_MALE_TYPE3","src":"93552428f161501d","status":"draft","text":"Memanggilku?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_MALE_TYPE4","src":"ce7b5db940be256a","status":"draft","text":"Ya? \\<menghela napas> Kuharap ini tidak lama..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_MALE_TYPE5","src":"b5b29b42dc2a770a","status":"draft","text":"Anda ingin melihat bagaimana seorang ahli mengelola lapak?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_MALE_TYPE6","src":"b5b6c1327fade35a","status":"draft","text":"Halo, halo! Kamu memanggil?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_FEMALE_TYPE1","src":"e4598266e529964e","status":"draft","text":"Siap melayani, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_FEMALE_TYPE2","src":"35bf25e82b1f740b","status":"draft","text":"Kali ini apa lagi, Sayang?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_FEMALE_TYPE3","src":"e127eab1653d18e7","status":"draft","text":"Apa permintaanmu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_FEMALE_TYPE4","src":"5fbbae31a07e5d4d","status":"draft","text":"Maaf sekali membuat Anda menunggu, <if(gnum4,Nona,Tuan)>. Maaf, maaf sekali."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_FEMALE_TYPE5","src":"5c18ce82b18b87e0","status":"draft","text":"Lekaslah, saya masih ada urusan lain."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_HYURAN_FEMALE_TYPE6","src":"8f9ecfe749c4f382","status":"draft","text":"Wah, klien favoritku datang! Selalu senang bertemu denganmu, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_MALE_TYPE1","src":"e4a5cbc36e2747e2","status":"draft","text":"Ya, <if(gnum4,Nona,Tuan)>? Apa perintah Anda?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_MALE_TYPE2","src":"9a4fa323908f4b8d","status":"draft","text":"Agendanya apa, Bos? Menguras gil orang-orang lugu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_MALE_TYPE3","src":"8929fd311d660429","status":"draft","text":"Aku sudah datang. Silakan mulai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_MALE_TYPE4","src":"3c82fc6c1f219926","status":"draft","text":"Oh, halo. Ada angin apa, nih?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_MALE_TYPE5","src":"8d5c6dfbd3683930","status":"draft","text":"Saya datang untuk urusan bisnis, dan hanya bisnis."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_MALE_TYPE6","src":"fd1da3ac49eabd6c","status":"draft","text":"Anda tampak sehat, <if(gnum4,Nona,Tuan)>. Apa yang bisa saya bantu pada <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> yang indah ini?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_FEMALE_TYPE1","src":"d2e2b52deac83090","status":"draft","text":"Apa yang Anda kehendaki dari saya, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_FEMALE_TYPE2","src":"ece982aff6b9e70f","status":"draft","text":"Biasanya aku yang memanggil, dan orang lain yang nunggu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_FEMALE_TYPE3","src":"634e0f925c6ded5c","status":"draft","text":"Ada yang bisa kubantu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_FEMALE_TYPE4","src":"6253d90c187962bb","status":"draft","text":"Aduh, kenapa harus memanggilku di saat begini...?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_FEMALE_TYPE5","src":"c6c3d8dde513885c","status":"draft","text":"Saya yakin ada alasan yang sangat bagus di balik panggilan ini."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ELEZEN_FEMALE_TYPE6","src":"a1d1e5f5ac98dead","status":"draft","text":"Tahu tidak, sudah kukira kamu bakal memanggilku. Tenang saja, aku siap dan tak sabar melayani."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_MALE_TYPE1","src":"6483c4c2b969b0c6","status":"draft","text":"Salam hormat, <if(gnum4,Nona,Tuan)>. Hamba yang rendah ini telah mendengar panggilan Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_MALE_TYPE2","src":"5d831e02f499c81c","status":"draft","text":"Salam sejahtera, <if(gnum4,Tuan Putri,Tuanku)>. Sebut saja maunya apa, nanti kukerjakan mati-matian."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_MALE_TYPE3","src":"9cd1faade3b926f7","status":"draft","text":"Aku sudah bertanya-tanya kapan kau akan memanggilku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_MALE_TYPE4","src":"ae7b41a1e68db5e5","status":"draft","text":"Bisa singkat saja, nggak? Ada si manis yang lagi menunggu aku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_MALE_TYPE5","src":"a4949e2c96de2668","status":"draft","text":"Apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_MALE_TYPE6","src":"2aea890df46ef57f","status":"draft","text":"Aku datang, aku datang!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_FEMALE_TYPE1","src":"8b10041f21f30741","status":"draft","text":"Saya datang, <if(gnum4,Nyonya,Tuan)>, sesuai permintaan Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_FEMALE_TYPE2","src":"dd9d55317b1c17db","status":"draft","text":"Halo, Sayang. Hari ini acaranya apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_FEMALE_TYPE3","src":"71ab5ab7d9e04ea3","status":"draft","text":"Aku tak pernah melewatkan kesempatan mengisi kantong."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_FEMALE_TYPE4","src":"f91f08112b1dfbdd","status":"draft","text":"Wah, kejutan! Mau apa, nih?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_FEMALE_TYPE5","src":"49766a0d0b8c6b59","status":"draft","text":"Sekarang apa lagi?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_LALAFELL_FEMALE_TYPE6","src":"d8ce277733600d8d","status":"draft","text":"Aku dataaaaaang!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_MALE_TYPE1","src":"dbf4c02b48c52404","status":"draft","text":"Anda perrrlu bantuan apa, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_MALE_TYPE2","src":"7eaeb2df40aabbec","status":"draft","text":"Di luar sana itu perang, <if(gnum4,Nona,Bung)>. Kau nggak bakal bisa membayangkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_MALE_TYPE4","src":"ac8ac449f245addb","status":"draft","text":"Bisnis atau bersenang-senang?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_MALE_TYPE5","src":"31a2081097cafb1d","status":"draft","text":"Saya kira Anda memanggil bukan semata-mata karena rindu ditemani saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_MALE_TYPE6","src":"e8a6a529a7ccd8ce","status":"draft","text":"<if(gnum4,Nona cantik,Tuan tampan)> yang memang kuharapkan! Katakan apa keinginan hatimu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_FEMALE_TYPE1","src":"19f6d9a89392e152","status":"draft","text":"Semoga panggilan untuk kucing ini bukan tanda Anda kecewa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_FEMALE_TYPE2","src":"9f0e2c173a01e08a","status":"draft","text":"Ada yang manggil, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_FEMALE_TYPE3","src":"75b76c63d0014f3d","status":"draft","text":"Telinga kucing jarang kecolongan―apalagi oleh sebuah panggilan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_FEMALE_TYPE4","src":"a23b287ba31ea18f","status":"draft","text":"Rasa penasaran memanggil si kucing. Hari ini kamu punya apa untukku?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_FEMALE_TYPE5","src":"182bf2ce919b1a73","status":"draft","text":"Aku siap kalau kau siap."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_MIQOTE_FEMALE_TYPE6","src":"61dedf22b9f72b7d","status":"draft","text":"Aku baru saja memikirkanmu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_MALE_TYPE1","src":"678ca1b03c64974b","status":"draft","text":"Apa yang Anda perlukan dari saya hari ini, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_MALE_TYPE2","src":"16419cdde11dc698","status":"draft","text":"Bwahahaha! Ada kerjaan yang harus dibereskan? Tunjuk saja arahnya, sialan!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_MALE_TYPE3","src":"32b9f4dc33340e07","status":"draft","text":"Aku datang. Ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_MALE_TYPE4","src":"5920eefa719e5e02","status":"draft","text":"Hei─hik─<if(gnum4,Nona,Bung)>! Mau menemaniku minum segelas?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_MALE_TYPE5","src":"10b8fb39901b6806","status":"draft","text":"Nggak bisa lebih cepat lagi. Mana kerjaannya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_MALE_TYPE6","src":"b4b7ddb7ff6b0f1e","status":"draft","text":"Begitu dengar bel, aku langsung lari! Butuh sesuatu, Bos?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_FEMALE_TYPE1","src":"147516dc5c261cd7","status":"draft","text":"Saya siap diperintah, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_FEMALE_TYPE2","src":"aa3d4a5808ec3060","status":"draft","text":"Ada tugas buatku, Kapten?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_FEMALE_TYPE3","src":"57ef1dfb735c481d","status":"draft","text":"Silakan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_FEMALE_TYPE4","src":"c6e5d5d7545bd2db","status":"draft","text":"Yang singkat dan padat saja, ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_FEMALE_TYPE5","src":"f2bc1d264f2e3826","status":"draft","text":"Ini tak perlu terjadi andai urusan keuangan Anda dipercayakan kepada saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_ROEGADYN_FEMALE_TYPE6","src":"5bf77a1e20704b64","status":"draft","text":"Jadi─jualan, belanja, mabuk, main ke rumah bordil? Hari ini yang mana?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_MALE_TYPE1","src":"3be838195d8e1ce8","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Ada yang bisa saya bantu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_MALE_TYPE2","src":"c951dcfa44e3ffca","status":"draft","text":"Mau apa, <if(gnum4,Nona,Bung)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_MALE_TYPE3","src":"3e1024b141da9306","status":"draft","text":"Sebutkan urusanmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_MALE_TYPE4","src":"53dfd00941aad9d1","status":"draft","text":"Bagaimana kabar Anda pada <if([gnum11<12],<if([gnum11<4],malam,hari)>,<if([gnum11<17],hari,malam)>)> yang indah ini?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_MALE_TYPE5","src":"1cce564576a947a9","status":"draft","text":"Yah... Ini saya...<if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_MALE_TYPE6","src":"d9809bba2966bbc3","status":"draft","text":"Kami menjaga lapak pasar,♪<br>Berseragam rapi nan menawan;♪<br>Kami jujur dan tak kasar,♪<br>Sigap menjalankan pesanan!♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_FEMALE_TYPE1","src":"09cc8c2c563c65b0","status":"draft","text":"<if(gnum4,Tuan Putri,Tuanku)>. Apa yang Anda minta dari saya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_FEMALE_TYPE2","src":"8d3619e45e15b331","status":"draft","text":"Jadi. Kita mulai, nih?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_FEMALE_TYPE3","src":"b8b7cfdf4758ef90","status":"draft","text":"Ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_FEMALE_TYPE4","src":"98ac68cc11ea351c","status":"draft","text":"Hei, ini...ini kamu! Halo lagi, kamu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_FEMALE_TYPE5","src":"f68c45fe4580edda","status":"draft","text":"B-bukan berarti aku mau menjualkan barang-barangmu atau apa, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER_AURA_FEMALE_TYPE6","src":"936e6b47e399fb91","status":"draft","text":"Kamu punya apa untukku? Ayo, ayo! Jangan malu-malu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_MALE_TYPE1","src":"17a59112c4962491","status":"draft","text":"Kalau hanya itu, saya pamit dulu, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_MALE_TYPE2","src":"193d15179f03d542","status":"draft","text":"Jaga dirimu baik-baik, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_MALE_TYPE3","src":"90153071f85a7853","status":"draft","text":"Sampai jumpa lagi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_MALE_TYPE4","src":"2a5236624ea8364f","status":"draft","text":"Nah, akhirnya selesai juga. Selamat tinggal."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_MALE_TYPE5","src":"90cca93798299fe1","status":"draft","text":"Saya rasa Anda patut berterima kasih."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_MALE_TYPE6","src":"689cc0369f3f63ac","status":"draft","text":"Aku berangkat, ya!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_FEMALE_TYPE1","src":"22628c51912e96c6","status":"draft","text":"Saya mohon diri, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_FEMALE_TYPE2","src":"5ccbeeb917d961b2","status":"draft","text":"Kamu nggak usah khawatir. Biar aku yang urus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_FEMALE_TYPE3","src":"f294f1ce8c1f6954","status":"draft","text":"Kalau begitu, selamat tinggal."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_FEMALE_TYPE4","src":"4fb8819985f72011","status":"draft","text":"Kalau tidak ada lagi, <if(gnum4,Nona,Tuan)>, saya pergi dulu, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_FEMALE_TYPE5","src":"56d3dcb085560cd4","status":"draft","text":"Hanya itu? Baiklah, sampai lain waktu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_HYURAN_FEMALE_TYPE6","src":"604a67ebff9f6e70","status":"draft","text":"Oh, hari ini cukup segitu? Baiklah, tapi janji ya, cepat kembali!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_MALE_TYPE1","src":"e1fa371584b174b6","status":"draft","text":"Seperti biasa, <if(gnum4,Nona,Tuan)>, ini kehormatan dan kebanggaan bagi saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_MALE_TYPE2","src":"c00ac96fe6a960de","status":"draft","text":"Serahkan padaku, Bos─aku tahu cara membereskan urusan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_MALE_TYPE3","src":"fa8e20534709767c","status":"draft","text":"Sering-seringlah mampir."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_MALE_TYPE4","src":"307537509fa18b3e","status":"draft","text":"Sumpah, pasti kukerjakan. Suatu saat nanti."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_MALE_TYPE5","src":"bb4c5f3714954e89","status":"draft","text":"Sesuai kehendak Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_MALE_TYPE6","src":"5326070f2a8a0656","status":"draft","text":"Bagus sekali! Perintah Anda akan segera saya laksanakan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_FEMALE_TYPE1","src":"645fa0546331e30f","status":"draft","text":"Saya nantikan panggilan Anda berikutnya, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_FEMALE_TYPE2","src":"e39926d20507b95e","status":"draft","text":"Jangan tinggalkan aku kelamaan, ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_FEMALE_TYPE3","src":"20cbadfb76fa3e57","status":"draft","text":"Selalu menyenangkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_FEMALE_TYPE4","src":"d9f1590d3c4a9d56","status":"draft","text":"Sudah semuanya, kan? Kalau begitu, permisi..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_FEMALE_TYPE5","src":"9e8118d67948004f","status":"draft","text":"Saya rasa urusan kita selesai untuk saat ini."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ELEZEN_FEMALE_TYPE6","src":"9b26d621361f6a63","status":"draft","text":"Kamu yakin tidak mau apa-apa lagi? Apa saja, deh? Baiklah, aku pamit."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_MALE_TYPE1","src":"7abe2076ec040e90","status":"draft","text":"Setiap keinginan Anda akan segera dilaksanakan dengan saksama dan penuh perhatian."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_MALE_TYPE2","src":"9b3676df164e3e0e","status":"draft","text":"Paling cuma sebentar, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_MALE_TYPE3","src":"0517b634aca1c9b4","status":"draft","text":"Kalau begitu, aku pergi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_MALE_TYPE4","src":"98ac275380e114f6","status":"draft","text":"Syukurlah sudah selesai. Tanganku ada janji menjelajahi tempat-tempat yang belum pernah kulihat...paham kan maksudku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_MALE_TYPE5","src":"aa225fe0ad6ca7b3","status":"draft","text":"Jaga diri."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_MALE_TYPE6","src":"568f6816a6a190a7","status":"draft","text":"Aku pergi, aku pergi!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_FEMALE_TYPE1","src":"1924c2a7e91da7c7","status":"draft","text":"Sampai kita bertemu lagi!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_FEMALE_TYPE2","src":"9b8a143177c46e37","status":"draft","text":"Semoga berkah the Twelve menyertaimu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_FEMALE_TYPE3","src":"8060519c342287ba","status":"draft","text":"Semoga Nald'thal berkenan menebalkan kantong kita!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_FEMALE_TYPE4","src":"912d6618d35ea6c5","status":"draft","text":"Baik sekali, <if(gnum4,Nona,Tuan)>! Titahmu adalah perintah bagiku, dan seterusnya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_FEMALE_TYPE5","src":"ddf21c958b47c02e","status":"draft","text":"Kau tahu cara menghubungiku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_LALAFELL_FEMALE_TYPE6","src":"50703a18320cad57","status":"draft","text":"Sudah waktunya berpisah? Aku bakal kangen kamu..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_MALE_TYPE1","src":"c2cf7d9bb6f16df5","status":"draft","text":"Terjadilah kehendak Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_MALE_TYPE2","src":"ea80c4a1ab7c10f8","status":"draft","text":"Pasar itu boleh jadi medan perang sialan, tapi aku prajurit tulen. Andalkan aku, <if(gnum4,Nona,Bung)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_MALE_TYPE4","src":"8720a3803c632374","status":"draft","text":"Kenapa serrrius begitu? \\<menghela napas> Ya sudah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_MALE_TYPE5","src":"ec54e75c83c54002","status":"draft","text":"Rasanya hal itu tak perlu sampai saya datang sendiri, tetapi apa boleh buat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_MALE_TYPE6","src":"f2842ff2d43fb166","status":"draft","text":"Jadi semua kebutuhanmu sudah kupuaskan? Bagus! Aku memang senang sekali melayani klien."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_FEMALE_TYPE1","src":"0842c469382e40d4","status":"draft","text":"Sampai berrrtemu lagi, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_FEMALE_TYPE2","src":"4bbd8ed589a9ff9f","status":"draft","text":"Oke, ayo kita kerjakan!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_FEMALE_TYPE3","src":"cfd4e5d18ab2c758","status":"draft","text":"Tak ada yang perrrlu dikhawatirkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_FEMALE_TYPE4","src":"f3aad2660f449501","status":"draft","text":"Kalau majikan pergi, si kucing berpesta."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_FEMALE_TYPE5","src":"269e1995307df3f4","status":"draft","text":"Ya ampun, capeknya..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_MIQOTE_FEMALE_TYPE6","src":"57999814d807f4f4","status":"draft","text":"Kamu nggak mau bersamaku lagi? \\<tersedu>"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_MALE_TYPE1","src":"4c5d785aff621a38","status":"draft","text":"Keinginan Anda akan saya laksanakan sesuai perintah, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_MALE_TYPE2","src":"c95f41af242ccf7c","status":"draft","text":"Bwahahaha! Aku ada di lapakmu, menjual barang-barangmu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_MALE_TYPE3","src":"14611a950da79555","status":"draft","text":"Aku pergi sekarang."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_MALE_TYPE4","src":"7da61018a1f3526e","status":"draft","text":"Yaaah, sialan. Kayaknya harus kerja, nih..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_MALE_TYPE5","src":"33af2c479e45fdc0","status":"draft","text":"Aku nggak suka basa-basi perpisahan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_MALE_TYPE6","src":"b4c7ebcd85189287","status":"draft","text":"Pergilah tidur dulu, Bos. Tampangmu parah!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_FEMALE_TYPE1","src":"b84ed94775747066","status":"draft","text":"Hanya itu untuk hari ini, <if(gnum4,Tuan Putri,Tuanku)>? Saya mengerti."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_FEMALE_TYPE2","src":"0aa9c18a689903d3","status":"draft","text":"Siap, siap, Kapten!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_FEMALE_TYPE3","src":"c1390f9141c64b0f","status":"draft","text":"Kucatat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_FEMALE_TYPE4","src":"7a7d33e2dfe6c71e","status":"draft","text":"Bukan begini hari yang kuharapkan, tapi mau bagaimana lagi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_FEMALE_TYPE5","src":"b90e06fa9d33434e","status":"draft","text":"Bukan bagian kita bertanya mengapa. Bagian kita: laksanakan, atau binasa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_ROEGADYN_FEMALE_TYPE6","src":"390706d6639c5195","status":"draft","text":"Profesional sejati, ya, seperti biasa. Lain kali, kalau begitu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_MALE_TYPE1","src":"8996f7e124c98b94","status":"draft","text":"Kalau tidak ada lagi, saya mohon diri."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_MALE_TYPE2","src":"46525007a3f8b670","status":"draft","text":"Cuma itu? Ya sudah, aku jalan dulu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_MALE_TYPE3","src":"f6008ff623f86025","status":"draft","text":"Ada permintaan terakhir? Baiklah. Heh heh heh... Ehem."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_MALE_TYPE4","src":"b04373595a4531a3","status":"draft","text":"Ah, ya, tentu saja. Tugas memanggil!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_MALE_TYPE5","src":"6cd377f9dabf1a30","status":"draft","text":"Jadi, Anda sudah selesai dengan saya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_MALE_TYPE6","src":"0312ad140fb15c54","status":"draft","text":"Hari ini ada, besok tiada;♪<br>Ya, aku tahu─♪<br>Memang begitu!♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_FEMALE_TYPE1","src":"c2ee2ca466ff728a","status":"draft","text":"Kapan pun Anda membutuhkan saya, bunyikan saja belnya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_FEMALE_TYPE2","src":"da6be9cd3d53ebdb","status":"draft","text":"Selalu menyenangkan, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_FEMALE_TYPE3","src":"81cb77b3004d60c6","status":"draft","text":"Baiklah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_FEMALE_TYPE4","src":"b3a8c0560ad4c4cd","status":"draft","text":"Sudah selesai? Ya sudah, kalau begitu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_FEMALE_TYPE5","src":"6f47270570417668","status":"draft","text":"Sudah mau pergi? Ya sudah! B-bukan berarti aku mau kamu tetap di sini atau apa, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE_AURA_FEMALE_TYPE6","src":"0ee4753425ff3e70","status":"draft","text":"Bagus sekali, <if(gnum4,Nona,Tuan)>! Sungguh bagus sekali!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_RETAINER_LEAVE_1","src":"7a388fe01640e6c5","status":"draft","text":"Kalau Anda perlu apa-apa lagi, saya siap menunggu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_TITLE","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih salah satu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_INVENTORY","src":"e8491a15fcad7459","status":"draft","text":"Titipkan atau ambil item."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_GIL","src":"33721c02b013f846","status":"draft","text":"Titipkan atau ambil gil."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_MARKET_FROM_PLAYER","src":"5f57899c6b0c4e47","status":"draft","text":"Jual item dari inventarismu di market."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_MARKET_FROM_RETAINER","src":"1387311b4eca921f","status":"draft","text":"Jual item dari inventaris retainer di market."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_SELLHISTORY","src":"4d78915635e2673d","status":"draft","text":"Lihat riwayat penjualan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_CLOSE","src":"1efaa595217945da","status":"draft","text":"Keluar."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_DEFAULT_TALK","src":"64501d82531053ba","status":"draft","text":"Kamu belum mendapat izin untuk mempekerjakan retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_NO_RETAINERS_AVAILABLE","src":"f8e92cb58863a567","status":"draft","text":"Kamu belum mempekerjakan retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_BELL_TALK","src":"ee5d98b1f549feca","status":"draft","text":"Pilih retainer yang mau dipanggil."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CALL_RETAINER_FAILED","src":"7e572f8e0b3be1c4","status":"draft","text":"Retainer-mu tidak menjawab."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_RETAINER_TASK","src":"766f6d7313dd4f41","status":"draft","text":"Beri venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_RETAINER_TASK_STATUS","src":"f4a3a3a93c971a56","status":"draft","text":"Lihat laporan venture. (Tidak ada yang berjalan)"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_RETAINER_TASK_STATUS_2","src":"d1ba8ccedcb3f7f0","status":"draft","text":"Lihat laporan venture. (Sedang berjalan)"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_RETAINER_TASK_STATUS_3","src":"a611d71e54e7a3f0","status":"draft","text":"Lihat laporan venture. (Selesai)"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_CHARACTER","src":"f5742d54a2e02699","status":"draft","text":"Lihat atribut dan perlengkapan retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CALL_FAILED_NO_CHARGE","src":"f186193981d39d9d","status":"draft","text":"Retainer itu tidak bisa dipanggil sebelum kamu melanjutkan pembayaran jasanya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_RESET_ERROR_EQUIPMENT","src":"d20772dfeef86764","status":"draft","text":"Class/job retainer-mu tidak bisa diganti sebelum semua perlengkapannya dilepas."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_NO_CURRENT_TASK","src":"a7c57e22558dfbb1","status":"draft","text":"Retainer-mu belum diberi venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_RESET_MENU","src":"ac7ae7658fca4bdd","status":"draft","text":"Reset class/job retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_RECOMMEND_JOB_CHANGE","src":"0c6b0d49a1a30931","status":"draft","text":"Retainer-mu sudah layak dilatih dalam tradisi yang lebih tinggi. Pilih <colortype(500)><edgecolortype(501)>Tetapkan job retainer<edgecolortype(0)><colortype(0)> untuk melanjutkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_SUGGEST_JOB_CHANGE","src":"63756e416ea18f0b","status":"draft","text":"Untuk melatih retainer-mu dalam tradisi yang lebih tinggi, pilih <colortype(500)><edgecolortype(501)>Tetapkan job retainer<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_SUGGEST_JOB_SCROLL","src":"7fb347f522408ac3","status":"draft","text":"Untuk memberi job pada retainer, kamu harus memiliki <ennoun(Item,3,lnum1,1,1)>, yang bisa dibeli dari retainer vocate."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_ERROR_EQUIPMENT","src":"09be2325ea3a3195","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum semua perlengkapannya dilepas."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_ERROR_NEED_RETAINER_LEVEL","src":"3fe0b3c63853a4c3","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum dia mencapai level <num(lnum2)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_ERROR_NEED_PLAYER_LEVEL","src":"fd9a623b37444bcf","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum kamu mencapai level <num(lnum2)> sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_ERROR_LOW_PLAYER_LEVEL","src":"50c1ff07f4c174a9","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum kamu sendiri mencapai level yang lebih tinggi sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_ERROR_NO_ITEM","src":"0d0a10909ce36bce","status":"draft","text":"Tidak bisa melanjutkan. Kamu tidak memiliki <ennoun(Item,3,lnum1,1,1)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_CHANGE_SUCCESS","src":"0386fbcdb8aee5fe","status":"draft","text":"Retainer-mu kini menjadi <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_JOB_CHANGE_FAILED","src":"6673ad3cf23953c9","status":"draft","text":"Kamu tidak bisa memberi job pada retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_BE_CHANGE_JOB","src":"9e85b86d8456ad7b","status":"draft","text":"Pengalaman retainer-mu sudah cukup untuk diberi job. Tetapkan job-nya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_CHANGE_JOB","src":"5485393a7acef14b","status":"draft","text":"Titipkan buku <italic(1)>Modern Vocation<italic(0)> milikmu kepada retainer-mu dan suruh dia mempelajari jalan <sheet(ClassJob,lnum2,0)>?<br><br><colortype(500)><edgecolortype(501)>Retainer tidak bisa berganti job tanpa mereset seluruh kemajuannya.<edgecolortype(0)><colortype(0)>"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_CHANGE_JOB_CHECK","src":"55d815e33e33e0e3","status":"draft","text":"Tetapkan job."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_RESET_JOB","src":"fdaf35f28a3410a7","status":"draft","text":"Buku <italic(1)>Modern Vocation<italic(0)> milik retainer-mu akan dibuang selamanya. Kamu yakin ingin melanjutkan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_RESET_CLASS","src":"934648dd6b02d2df","status":"draft","text":"Reset class/job <string(lstr1)>?<br>(<head(<sheet(ClassJob,lnum2,0)>)>: Level <num(lnum3)>)<br><colortype(506)><edgecolortype(507)>※Class/job ini akan kembali ke level 1.<edgecolortype(0)><colortype(0)><br>"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_GO_BACK","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_NO_CLASS_WARNING","src":"4fd41f9701c992cf","status":"draft","text":"Pilih class retainer-mu lebih dulu sebelum memberi venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_CATEGORY","src":"eb324ba0d405425c","status":"draft","text":"Pilih kategori."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_NORMAL","src":"9940025a674227ed","status":"draft","text":"Perburuan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_TREASURE","src":"37f374b0c390c447","status":"draft","text":"Eksplorasi Lapangan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_MINER_1","src":"e2b0c8ecce6f9803","status":"draft","text":"Penambangan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_MINER_2","src":"95cb7d160c66ed06","status":"draft","text":"Eksplorasi Dataran Tinggi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_BOTANIST_1","src":"df773afeb80428a1","status":"draft","text":"Botani."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_BOTANIST_2","src":"41d3e625b1ac3826","status":"draft","text":"Eksplorasi Hutan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_FISHER_1","src":"4b57aaf5ab3b49e6","status":"draft","text":"Memancing."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_FISHER_2","src":"fe0c4037508753f9","status":"draft","text":"Eksplorasi Perairan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_EXPLAIN_BATTLE","src":"3c5148053bbc4b19","status":"draft","text":"Sebagai Disciple of War atau Magic, retainer-mu bisa menjalankan venture perburuan dan eksplorasi lapangan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_EXPLAIN_MINER","src":"4ba8b4ac2c275acd","status":"draft","text":"Sebagai miner, retainer-mu bisa menjalankan venture penambangan dan eksplorasi dataran tinggi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_EXPLAIN_BOTANIST","src":"89ec108e5c889761","status":"draft","text":"Sebagai botanist, retainer-mu bisa menjalankan venture botani dan eksplorasi hutan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_EXPLAIN_FISHER","src":"632b5aae2fea8d92","status":"draft","text":"Sebagai fisher, retainer-mu bisa menjalankan venture memancing dan eksplorasi perairan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_NOT_UNLOCKED","src":"9f1f3d985866642e","status":"draft","text":"Kamu belum membuka class ini, jadi class ini tidak bisa ditetapkan bagi retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_CONFIRM_ASK","src":"969b86f277c15d6e","status":"draft","text":"<string(lstr1)> akan menjadi <if([lnum2==10],<sheet(ClassJob,lnum2,0)>,<if([lnum2==14],<sheet(ClassJob,lnum2,0)>,<if([lnum2==5],<sheet(ClassJob,lnum2,0)>,<if([lnum2==26],<sheet(ClassJob,lnum2,0)>,<if([lnum2==33],<sheet(ClassJob,lnum2,0)>,<sheet(ClassJob,lnum2,0)>)>)>)>)>)>. Kamu yakin ingin melanjutkan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_RESET_DONE","src":"fe075337ff1b61aa","status":"draft","text":"<string(lstr1)> bukan lagi <if([lnum2==10],<sheet(ClassJob,lnum2,0)>,<if([lnum2==14],<sheet(ClassJob,lnum2,0)>,<if([lnum2==5],<sheet(ClassJob,lnum2,0)>,<if([lnum2==26],<sheet(ClassJob,lnum2,0)>,<if([lnum2==33],<sheet(ClassJob,lnum2,0)>,<sheet(ClassJob,lnum2,0)>)>)>)>)>)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_PLEASE_SET_CLASS","src":"9a4a152c161f7f4a","status":"draft","text":"Tetapkan class retainer-mu sebelum melihat atribut dan perlengkapannya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_NO_RESET_DURING_TASK","src":"013212ee45642334","status":"draft","text":"Class/job retainer yang sedang menjalankan venture tidak bisa di-reset."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_RESET_CLASS_QUESTION","src":"c3a0189557eb1904","status":"draft","text":"Kamu akan mereset class/job retainer-mu. Proses ini tidak bisa dibatalkan, dan seluruh kemajuannya akan hilang selamanya. Kamu yakin ingin melanjutkan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ASK_RETURN_WITH_BUYBACK","src":"9d8958bc33d6f8e8","status":"draft","text":"Setelah disuruh pulang, retainer-mu tidak bisa lagi memproses pembelian kembali item. Kamu yakin ingin melanjutkan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CURRENCY_CHANGE1","src":"be69ea2abf584e6d","status":"draft","text":"Venture promissory note tidak bisa langsung dipakai dan harus ditukar menjadi venture dulu. Jumlah venture milikmu ditampilkan di jendela Mata Uang."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_MALE_TYPE1","src":"944d0e850bd27053","status":"draft","text":"Perintah Anda akan dilaksanakan, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_MALE_TYPE2","src":"0ac771423a187dc7","status":"draft","text":"Santai, santai. Biar kuurus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_MALE_TYPE3","src":"520022660ff9f77f","status":"draft","text":"Maka dimulailah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_MALE_TYPE4","src":"825a6c4a8c96960b","status":"draft","text":"Baiklah, kalau memang harus..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_MALE_TYPE5","src":"70f956302f949601","status":"draft","text":"Mulai dari sini, biar saya yang tangani."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_MALE_TYPE6","src":"f73dbcec679240e9","status":"draft","text":"Serahkan kepadaku!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_FEMALE_TYPE1","src":"5c3ffc1eaa8aca2c","status":"draft","text":"Saya mengerti, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_FEMALE_TYPE2","src":"186b5ea76a5ebf12","status":"draft","text":"Hah! Belum sempat kamu kedip, aku sudah pulang."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_FEMALE_TYPE3","src":"d7a4afe9ead14bbd","status":"draft","text":"Kalau memang itu permintaanmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_FEMALE_TYPE4","src":"3503c5f571cfee10","status":"draft","text":"Akan saya usahakan sebaik mungkin, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_FEMALE_TYPE5","src":"e24d0b48d291e888","status":"draft","text":"Usaha Anda berada di tangan yang cakap, percayalah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_HYURAN_FEMALE_TYPE6","src":"b07dfdfd43d0cb08","status":"draft","text":"Aku nggak akan mengecewakanmu, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_MALE_TYPE1","src":"4c66172f444100fa","status":"draft","text":"Saya tidak akan mengecewakan Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_MALE_TYPE2","src":"f53a9f1aa4f1dcae","status":"draft","text":"Nggak usah khawatir, Bos─ini memang keahlianku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_MALE_TYPE3","src":"2787e327622e4cf1","status":"draft","text":"Serahkan padaku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_MALE_TYPE4","src":"a5e434ccc8e3392b","status":"draft","text":"Terserah kau saja."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_MALE_TYPE5","src":"e7e6c9754dd2f78d","status":"draft","text":"Bagus. Saya lebih suka bekerja sendirian."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_MALE_TYPE6","src":"e34cb2f304e298b3","status":"draft","text":"Ahhh, saya memang suka jalan-jalan sesekali!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_FEMALE_TYPE1","src":"e51a9a3d43358462","status":"draft","text":"Permintaan Anda akan saya laksanakan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_FEMALE_TYPE2","src":"8de3425bbabf6d2f","status":"draft","text":"Ada kerjaan, ya? Oke, deh."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_FEMALE_TYPE3","src":"f4113a42c50d3d83","status":"draft","text":"Semuanya biar kuurus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_FEMALE_TYPE4","src":"9b31f3b67e356b82","status":"draft","text":"Venture? <italic(1)>Sekarang<italic(0)>? Yah, kalau kau memaksa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_FEMALE_TYPE5","src":"221f0a7cebd5276e","status":"draft","text":"Saya tahu betul bagaimana ini berjalan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ELEZEN_FEMALE_TYPE6","src":"5d89c548ac6b50f1","status":"draft","text":"Kedengarannya asyik! Kamu ikut juga, kan? <italic(1)>Tidak<italic(0)>? Oh."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_MALE_TYPE1","src":"cbb2b67b4ae27954","status":"draft","text":"Anda tidak akan kecewa, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_MALE_TYPE2","src":"7d2de6053248c3cd","status":"draft","text":"Beres, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_MALE_TYPE3","src":"59682ee1aedf758a","status":"draft","text":"Itu saja? Baiklah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_MALE_TYPE4","src":"d7df7a0b684f4cf0","status":"draft","text":"Jangan harap aku buru-buru, ya. Aku maunya pelan-pelan dan nikmat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_MALE_TYPE5","src":"b66ce0f5e577cbd2","status":"draft","text":"Kurasa sisanya bisa kutangani."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_MALE_TYPE6","src":"6ca3dd6152a9b267","status":"draft","text":"Kukerjakan, kukerjakan!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_FEMALE_TYPE1","src":"a09b16fcaa2db9dc","status":"draft","text":"Melayani Anda adalah kehormatan bagi saya, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_FEMALE_TYPE2","src":"b947c9a00e056293","status":"draft","text":"Cuma itu? Enteng!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_FEMALE_TYPE3","src":"a9d650eded2564e1","status":"draft","text":"Kalau ada untung yang bisa diraup, pasti kuraup."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_FEMALE_TYPE4","src":"889a9ab83e0ae41c","status":"draft","text":"Setiap detik hidupku akan kuabdikan untukmu, dan lain sebagainya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_FEMALE_TYPE5","src":"19f540af35444f6b","status":"draft","text":"Baiklah...untuk kali ini. Tapi permintaanmu agak keterlaluan, mengingat bayaranku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_LALAFELL_FEMALE_TYPE6","src":"53a384e19ca17916","status":"draft","text":"Waktunya bersinar, hi hi!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_MALE_TYPE1","src":"83a4f2b27f0e8f85","status":"draft","text":"Keputusan tepat, <if(gnum4,Nona,Tuan)>. Venturrre memang keahlian saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_MALE_TYPE2","src":"b840d8a2b40d2a24","status":"draft","text":"Misi solo khusus? Keparat, kenapa nggak bilang dari tadi! Jelas kuambil!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_MALE_TYPE4","src":"2be34f9510d15864","status":"draft","text":"Bisnis. Denganmu selalu bisnis. Baiklah..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_MALE_TYPE5","src":"08dd2559e017428b","status":"draft","text":"Biarkan saya bekerja, dan kita sama-sama puas."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_MALE_TYPE6","src":"7cc4d677592306c7","status":"draft","text":"Kamu bakal senang sekali dengan hasilnya. Kujamin!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_FEMALE_TYPE1","src":"465b73388e5cb079","status":"draft","text":"Akan segerrra saya laksanakan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_FEMALE_TYPE2","src":"886a94b4dc827c6b","status":"draft","text":"Ah, kebetulan aku lagi ingin jalan-jalan di luar!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_FEMALE_TYPE3","src":"e5829b73541a227b","status":"draft","text":"Tak perrrlu bicara lagi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_FEMALE_TYPE4","src":"e58b047f6c923d65","status":"draft","text":"Kumulai sekarang, kalau itu maumu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_FEMALE_TYPE5","src":"4ac1768ca3cd2138","status":"draft","text":"Bukan <italic(1)>ad<italic(0)>venture sungguhan, tapi miriplah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_MIQOTE_FEMALE_TYPE6","src":"fa94a6154ac5983b","status":"draft","text":"Aku akan melakukan apa pun katamu, persis seperti katamu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_MALE_TYPE1","src":"a6fed68cfbac0576","status":"draft","text":"Saya tidak akan membuat Anda menunggu terlalu lama, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_MALE_TYPE2","src":"90014b8fdc5f5dec","status":"draft","text":"Bwahahaha! Jadi ini toh urusannya! Biar kutangani!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_MALE_TYPE3","src":"334328a126b2f6fb","status":"draft","text":"Dimengerti."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_MALE_TYPE4","src":"2505915e9d6c669d","status":"draft","text":"Gampang─hik─gampang banget!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_MALE_TYPE5","src":"5b86e83258bf4b6a","status":"draft","text":"Aku boleh pergi sekarang, kan? Bagus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_MALE_TYPE6","src":"3848df0487b8287e","status":"draft","text":"Bakal kukerahkan semua tenagaku, Bos!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_FEMALE_TYPE1","src":"97a2ad55b7434c55","status":"draft","text":"Saya tidak akan lama, <if(gnum4,Tuan Putri,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_FEMALE_TYPE2","src":"01e230a40b60aad4","status":"draft","text":"Kau memilih perempuan yang tepat buat tugas ini, Kapten!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_FEMALE_TYPE3","src":"7d3819c3bc980eeb","status":"draft","text":"Begitu. Baiklah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_FEMALE_TYPE4","src":"ffa39419e979be75","status":"draft","text":"Oh, demi segala─ Serius? Sialan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_FEMALE_TYPE5","src":"aca671fe939b6107","status":"draft","text":"Rupanya Anda akhirnya cukup bijak untuk memberi saya keleluasaan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_ROEGADYN_FEMALE_TYPE6","src":"ca542fd0383f165c","status":"draft","text":"Oho, jadi venture, ya! Bakalan seru, nih."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_MALE_TYPE1","src":"f8bb773efa86d934","status":"draft","text":"Hujan, badai es, maupun binatang buas takkan menghalangi saya dari tugas."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_MALE_TYPE2","src":"780f272f1e495be6","status":"draft","text":"Venture, ya? Gampang itu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_MALE_TYPE3","src":"341773573dfe7bb4","status":"draft","text":"Oh, aku akan sibuk. Aku akan sangat sibuk."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_MALE_TYPE4","src":"2b41b340a7008050","status":"draft","text":"Apa? Maksud saya, saya tersanjung Anda menganggap saya mampu, tapi..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_MALE_TYPE5","src":"b28ffd927fcf85c3","status":"draft","text":"Seingat saya, ini tidak ada dalam kontrak saya..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_MALE_TYPE6","src":"e61370c51755cc9e","status":"draft","text":"Pelayan jelata, miskin harta,♪<br>Tak bersekolah, tak ternama,♪<br>Banting tulang sejak pagi buta,♪<br>Demi sesuap, sampai larut lama!♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_FEMALE_TYPE1","src":"7187048bf9f783fb","status":"draft","text":"<if(gnum4,Tuan Putri,Tuanku)> tidak akan kecewa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_FEMALE_TYPE2","src":"b5560e36bfc86f98","status":"draft","text":"Boleh, kenapa nggak? Kucoba, deh!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_FEMALE_TYPE3","src":"420c703b11610f7b","status":"draft","text":"Begitu, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_FEMALE_TYPE4","src":"86d8497de489b7bc","status":"draft","text":"Aku mau! Akan kurampok─ Eh, maksudku, ya, yang kamu bilang tadi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_FEMALE_TYPE5","src":"2e3e0b65248d1e44","status":"draft","text":"V-venture!? Bagus! Bukan berarti aku lebih suka menghabiskan waktu denganmu atau apa, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ACCEPT_AURA_FEMALE_TYPE6","src":"9690d64d4e07fbdb","status":"draft","text":"Oh, tantangan! Mana mungkin aku menolakmu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_MALE_TYPE1","src":"e53a2e7d7d5815f4","status":"draft","text":"Semoga ini memuaskan Anda, <if(gnum4,Nyonya,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_MALE_TYPE2","src":"5492480a2cf83cb1","status":"draft","text":"Gimana, mantap nggak?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_MALE_TYPE3","src":"ee32b371f2b98aaf","status":"draft","text":"Ambillah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_MALE_TYPE4","src":"900d619c78590192","status":"draft","text":"Jangan diulang dulu untuk sementara, ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_MALE_TYPE5","src":"deb65ef362925834","status":"draft","text":"Jangan berlagak tidak terkesan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_MALE_TYPE6","src":"b29e1d3cb97ef2dd","status":"draft","text":"Lumayan, kan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_FEMALE_TYPE1","src":"ad8c258b95297711","status":"draft","text":"Semoga berkenan di hati Anda, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_FEMALE_TYPE2","src":"d1da82dff0a019aa","status":"draft","text":"Sekarang gimana, suka padaku, Sayang?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_FEMALE_TYPE3","src":"67720a35e2dd5fbb","status":"draft","text":"Ya, begitulah adanya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_FEMALE_TYPE4","src":"267c7f8e80ee48ff","status":"draft","text":"Ini yang terakhir."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_FEMALE_TYPE5","src":"a5e8d998cf39dbdb","status":"draft","text":"Tentu saja berhasil. Anda meragukan saya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_HYURAN_FEMALE_TYPE6","src":"c2981afa9a411414","status":"draft","text":"Menurutku lancar, ya kan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_MALE_TYPE1","src":"e6109cee17e9ab87","status":"draft","text":"Dengan senang hati, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_MALE_TYPE2","src":"a7b19745a65d4f66","status":"draft","text":"Sukses besar, kalau boleh kubilang sendiri."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_MALE_TYPE3","src":"a050561a1dfa13c7","status":"draft","text":"Cukup?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_MALE_TYPE4","src":"193f6891fe45cc68","status":"draft","text":"Semuanya untukmu. Selamat menikmati."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_MALE_TYPE5","src":"783ce11bb013305e","status":"draft","text":"Saya harap tidak ada keluhan? Bagus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_MALE_TYPE6","src":"d8bde5173e1600ab","status":"draft","text":"Andai saja saya bisa melakukan ini setiap saat!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_FEMALE_TYPE1","src":"848c07419417fc8c","status":"draft","text":"Apakah Anda berkenan, <if(gnum4,Tuan Putri,Tuanku)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_FEMALE_TYPE2","src":"124f9589a87a10bc","status":"draft","text":"Suatu hari nanti, akulah yang bakal memberi perintah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_FEMALE_TYPE3","src":"f9e0feb74228faba","status":"draft","text":"Kabari aku kalau mau kutangani yang lain lagi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_FEMALE_TYPE4","src":"5c364143c150b850","status":"draft","text":"Hasilnya biasa-biasa saja, maaf. Aku maklum kok kalau kau memutuskan tidak memberiku venture lagi sesudah ini."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_FEMALE_TYPE5","src":"a6ace92d45e2e10c","status":"draft","text":"Nah, demikianlah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ELEZEN_FEMALE_TYPE6","src":"a37ff96235317f70","status":"draft","text":"Aku hidup untuk melayanimu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_MALE_TYPE1","src":"8f2025087a5b8748","status":"draft","text":"Hamba yang rendah ini berharap hasil jerih payahnya berkenan bagi Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_MALE_TYPE2","src":"8af30c21aa0aa679","status":"draft","text":"Bisa lebih bagus, tapi bisa juga lebih jelek."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_MALE_TYPE3","src":"d8e652af2d006541","status":"draft","text":"Nih, sesuai janji."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_MALE_TYPE4","src":"22fbad22202d42c8","status":"draft","text":"Sudah kuduga aku bisa memuaskan kebutuhanmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_MALE_TYPE5","src":"2e25cc8c6bc71f7e","status":"draft","text":"Ini."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_MALE_TYPE6","src":"410e0de4f9475ba8","status":"draft","text":"Ambillah, ambillah!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_FEMALE_TYPE1","src":"9c90aa7f7f81a8c4","status":"draft","text":"Satu-satunya penyesalan saya adalah tidak bisa kembali lebih cepat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_FEMALE_TYPE2","src":"819c394eb834735b","status":"draft","text":"Ayo, Sayang, ambil!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_FEMALE_TYPE3","src":"64b92ae8d7e229b0","status":"draft","text":"Venture yang sangat menguntungkan, menurutku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_FEMALE_TYPE4","src":"71b9294d99a59107","status":"draft","text":"Selalu senang melayani, dan seterusnya, dan seterusnya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_FEMALE_TYPE5","src":"124eb273f9a0a470","status":"draft","text":"Sama-sama."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_LALAFELL_FEMALE_TYPE6","src":"3a1135bab53c99aa","status":"draft","text":"Ini salah satu karya terbaikku sejauh ini!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_MALE_TYPE1","src":"b5e5c0d1b484663f","status":"draft","text":"Melayani Anda adalah kehorrrmatan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_MALE_TYPE2","src":"8cfdddd9f401b5a7","status":"draft","text":"Kutunggu perintahmu, <if(gnum4,Nona,Bung)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_MALE_TYPE4","src":"f27e8a690dd22199","status":"draft","text":"Bagaimana kalau kita berdua santai dulu sebentar?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_MALE_TYPE5","src":"944e79a899ce1b5a","status":"draft","text":"Dan dengan begitu, kita bisa beralih ke urusan yang lebih penting."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_MALE_TYPE6","src":"032d213358102ce8","status":"draft","text":"Apakah semuanya sesuai harapanmu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_FEMALE_TYPE1","src":"96e42dc248d42ad5","status":"draft","text":"Barrrang Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_FEMALE_TYPE2","src":"5f0c633b90cef839","status":"draft","text":"Pas seperti yang kaumau, betul nggak?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_FEMALE_TYPE3","src":"6a455a8303b51880","status":"draft","text":"Terima kasih atas kepercayaanmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_FEMALE_TYPE4","src":"19d4749ad119fb3e","status":"draft","text":"Aku boleh pergi sekarang?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_FEMALE_TYPE5","src":"0bdd66ba2063bcbd","status":"draft","text":"Dan tamatlah bab yang itu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_MIQOTE_FEMALE_TYPE6","src":"7b1d2eb76c2ec88e","status":"draft","text":"Semoga kamu suka..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_MALE_TYPE1","src":"f0afde717bc758d7","status":"draft","text":"Kalau Anda memerlukan hal lain, tinggal katakan saja."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_MALE_TYPE3","src":"2e25cc8c6bc71f7e","status":"draft","text":"Ini."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_MALE_TYPE4","src":"a283a1e4926f2a30","status":"draft","text":"Gimana kalau keberhasilan kita dirayakan dengan segelas dua gelas?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_MALE_TYPE5","src":"65b0a80eccd3f5b6","status":"draft","text":"Kalau mau, aku bisa langsung ambil yang lain sekarang juga."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_MALE_TYPE6","src":"a792013949a11e3e","status":"draft","text":"Semuanya lengkap, Bos. Aku berani sumpah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_FEMALE_TYPE1","src":"6f967755bfcdd0b1","status":"draft","text":"Semoga <if(gnum4,Tuan Putri,Tuanku)> puas?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_FEMALE_TYPE2","src":"79b809a19000869f","status":"draft","text":"Hasil yang bagus, kalau dihitung-hitung."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_FEMALE_TYPE3","src":"1b82ed39a48af075","status":"draft","text":"Senang seperti biasa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_FEMALE_TYPE4","src":"6b5359d92640591d","status":"draft","text":"Semoga kau puas, sialan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_FEMALE_TYPE5","src":"3cb8aa2c4d999d02","status":"draft","text":"Anda sendiri pun takkan bisa lebih baik."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_ROEGADYN_FEMALE_TYPE6","src":"ac33968a1ac84d0d","status":"draft","text":"Begini mestinya sudah cukup."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_MALE_TYPE1","src":"9443c3024374818a","status":"draft","text":"Semoga Anda senang dengan hasilnya, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_MALE_TYPE2","src":"6cc8652c3d56a915","status":"draft","text":"Taruhan, kau pasti nggak menyangka hasilnya <italic(1)>begitu<italic(0)>, 'kan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_MALE_TYPE3","src":"a606f60d0fe6434f","status":"draft","text":"Ah, rindunya aku pada masa ketika venture masih menjadi hobi kaum terhormat..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_MALE_TYPE4","src":"c11abf18721bf22a","status":"draft","text":"Boleh kubilang sendiri, ya, kerjaku kali ini lumayan bagus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_MALE_TYPE5","src":"98ccf95d8ae2bc95","status":"draft","text":"Pasti nanti saya disuruh melakukannya lagi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_MALE_TYPE6","src":"31df3ef9b9c71693","status":"draft","text":"Sanggupkah kutahan derita ini,♪<br>Atau hidup merana sampai mati,♪<br>Persembahanku ditolak dan dihina?♪<br>Tidak, tidak, mana bisa diterima!♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_FEMALE_TYPE1","src":"560cddd67628e911","status":"draft","text":"Hidup saya untuk melayani <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_FEMALE_TYPE2","src":"97c5428963230001","status":"draft","text":"Yang penting hasil akhirnya, bukan begitu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_FEMALE_TYPE3","src":"9df2697e068f8814","status":"draft","text":"Itu dia."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_FEMALE_TYPE4","src":"230a806bf72c03bc","status":"draft","text":"Semuanya didapat sesuai hukum setempat, lho. \\<kedip> \\<kedip>"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_FEMALE_TYPE5","src":"52e9505a43c148fa","status":"draft","text":"Nih, ambil barang sialanmu, dan berhenti melototi bokongku.<br>...Apa? Masa kau berharap aku terus-terusan meladeni kelainanmu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_COMPLETE_AURA_FEMALE_TYPE6","src":"413e201860a68709","status":"draft","text":"Memang bukan karya terbaikku, tapi aku nggak malu mengakuinya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_INTRO_1","src":"713121692b16cafc","status":"draft","text":"Sekarang kamu bisa mengirim retainer-mu dalam ekspedisi pencarian barang yang disebut <colortype(500)><edgecolortype(501)>venture<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_INTRO_2","src":"6b6aa4edaf40c88d","status":"draft","text":"Namun, class mereka harus ditetapkan lebih dulu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_INTRO_3","src":"0e08599b2192a7a8","status":"draft","text":"Setelah memanggil retainer, pilih <colortype(500)><edgecolortype(501)>Tetapkan class retainer<edgecolortype(0)><colortype(0)> di menu retainer untuk memulai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_1","src":"4350ec4840c60f85","status":"draft","text":"Retainer-mu tidak bisa menjalankan venture sebelum class-nya ditetapkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_2","src":"d0afb1896965572d","status":"draft","text":"Kamu boleh memilih class apa saja, kecuali class Disciple of the Hand."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_3","src":"be127f1899637a7f","status":"draft","text":"Class retainer-mu menentukan venture apa saja yang bisa dijalankannya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_4","src":"011267c894ab4aea","status":"draft","text":"Class yang belum kamu buka tidak bisa ditetapkan bagi retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_CLASS_1","src":"063443eb60724d40","status":"draft","text":"<string(lstr1)> kini menjadi <if([lnum2==10],<sheet(ClassJob,lnum2,0)>,<if([lnum2==14],<sheet(ClassJob,lnum2,0)>,<if([lnum2==5],<sheet(ClassJob,lnum2,0)>,<if([lnum2==26],<sheet(ClassJob,lnum2,0)>,<if([lnum2==33],<sheet(ClassJob,lnum2,0)>,<sheet(ClassJob,lnum2,0)>)>)>)>)>)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_CLASS_2","src":"641f18d606509a52","status":"draft","text":"Sekarang kamu harus memasangkan senjata utama pada retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_CLASS_3","src":"b7aa1531d67906f1","status":"draft","text":"Pilih <colortype(500)><edgecolortype(501)>Lihat atribut dan perlengkapan retainer<edgecolortype(0)><colortype(0)> di menu retainer untuk melanjutkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_SECOND_CLASS_1","src":"063443eb60724d40","status":"draft","text":"<string(lstr1)> kini menjadi <if([lnum2==10],<sheet(ClassJob,lnum2,0)>,<if([lnum2==14],<sheet(ClassJob,lnum2,0)>,<if([lnum2==5],<sheet(ClassJob,lnum2,0)>,<if([lnum2==26],<sheet(ClassJob,lnum2,0)>,<if([lnum2==33],<sheet(ClassJob,lnum2,0)>,<sheet(ClassJob,lnum2,0)>)>)>)>)>)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_SECOND_CLASS_2","src":"1626ce78ab345fe8","status":"draft","text":"Retainer-mu harus memakai senjata utama untuk bisa menjalankan venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_RESET_1","src":"c6ab19e0cb2cefc9","status":"draft","text":"Kalau ingin menetapkan class lain bagi retainer-mu, reset dulu class-nya yang sekarang."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_RESET_2","src":"02609f7be64f78d3","status":"draft","text":"Kalau perlu, suruh retainer-mu pulang dan lepas semua perlengkapannya untuk melanjutkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_EQUIP_1","src":"21354895618e928f","status":"draft","text":"Kamu bisa memasangkan item apa pun di inventaris atau Peti Perlengkapanmu pada retainer-mu, asalkan dia memenuhi syaratnya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_EQUIP_2","src":"cd7edc5fdf3f1f76","status":"draft","text":"Pasangkan senjata utama pada retainer-mu untuk melanjutkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_WEAPON_1","src":"66590ac168eb0869","status":"draft","text":"Kamu memasangkan senjata utama pada <string(lstr1)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_WEAPON_2","src":"abe9f4f927bd6876","status":"draft","text":"Retainer-mu kini siap menjalankan venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_WEAPON_3","src":"2f7a4ef20463d889","status":"draft","text":"Pilih <colortype(500)><edgecolortype(501)>Berikan venture<edgecolortype(0)><colortype(0)> di menu retainer untuk melanjutkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_1","src":"a2a43fcf8bb6c8f8","status":"draft","text":"Kamu tidak punya venture di inventarismu, jadi retainer-mu tidak bisa diberi venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_2","src":"657369836d05ee62","status":"draft","text":"Venture bisa didapat dengan berbagai cara, seperti menukar company seal, memenuhi tujuan leve, dan menyelesaikan quest allied society."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_3","src":"c47b8851d199413d","status":"draft","text":"Kalau punya venture promissory note, kamu bisa menukarnya dengan venture lewat Calamity salvager atau retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_EXPLAIN_START","src":"662bd200e052f296","status":"draft","text":"Seperti yang mungkin kamu ingat, venture yang bisa dijalankan retainer-mu ditentukan oleh class-nya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_VENTURES_1","src":"6686d11dec4081ea","status":"draft","text":"Ada dua jenis utama venture yang bisa kamu berikan kepada retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_VENTURES_2","src":"23a1ac1b6d3fb7a7","status":"draft","text":"Jenis pertama adalah Perburuan, Penambangan, Botani, dan Memancing. Di sini kamu menentukan item yang harus dicari retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_VENTURES_3","src":"b22501a2e9f7af79","status":"draft","text":"Jenis kedua adalah venture eksplorasi. Di sini retainer-mu menyisir wilayah pilihanmu untuk mencari item yang (semoga) berharga."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_VENTURES_4","src":"dfd97e9e6de11686","status":"draft","text":"Namun, retainer-mu tidak akan menjalankan venture tanpa menerima bayaran yang layak lebih dulu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_VENTURES_5","src":"7590833d15d9512d","status":"draft","text":"Memberi venture memerlukan pembayaran dengan mata uang khusus yang bernama sama─<colortype(500)><edgecolortype(501)>venture<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_VENTURES_6","src":"657369836d05ee62","status":"draft","text":"Venture bisa didapat dengan berbagai cara, seperti menukar company seal, memenuhi tujuan leve, dan menyelesaikan quest allied society."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_VENTURE_1","src":"27f8c11afa70c22e","status":"draft","text":"Kamu telah memberi <string(lstr1)> sebuah venture!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_VENTURE_2","src":"b7667ff9571bc6e3","status":"draft","text":"Untuk melihat sisa waktu venture, pilih <colortype(500)><edgecolortype(501)>Sisa Waktu<edgecolortype(0)><colortype(0)> di bawah Duty pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>, lalu pilih <colortype(500)><edgecolortype(501)>Venture<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_VENTURE_3","src":"8e861a3e4776ba7f","status":"draft","text":"Sisa waktunya juga bisa dilihat dengan memilih <colortype(500)><edgecolortype(501)>Lihat laporan venture<edgecolortype(0)><colortype(0)> di menu retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_VENTURE_4","src":"a78a309f04509831","status":"draft","text":"Kalau ingin membatalkan venture dan memanggil pulang retainer-mu, kamu bisa melakukannya saat melihat laporan venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_VENTURE_5","src":"6ba24235f47ed59f","status":"draft","text":"Namun, itu tidak perlu dilakukan kecuali kamu ingin memberi venture lain kepada retainer-mu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_VENTURE_6","src":"cffa36617f280b65","status":"draft","text":"Meski venture sedang berjalan, kamu tetap bisa menitipkan atau mengambil item dan gil, atau menjual item di market."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_COMPLETED_1","src":"1c5135b14ed4115b","status":"draft","text":"<string(lstr1)> telah menyelesaikan venture!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FIRST_COMPLETED_2","src":"723a81551cb2849d","status":"draft","text":"Untuk mengambil hasil kerja retainer-mu, pilih <colortype(500)><edgecolortype(501)>Lihat laporan venture<edgecolortype(0)><colortype(0)> di menu retainer."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FINISHED_1","src":"32bacebbaf7ca68d","status":"draft","text":"<string(lstr1)> mendapat EXP karena menyelesaikan venture!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FINISHED_2","src":"db64c8a4552da540","status":"draft","text":"Sama sepertimu, retainer-mu bisa mendapat EXP dan naik level."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FINISHED_3","src":"92401b0535b1ecfb","status":"draft","text":"Dengan begitu, retainer-mu bisa menjalankan lebih banyak ragam venture dan membawa pulang item yang lebih menarik."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FINISHED_4","src":"f33cab6e43900f52","status":"draft","text":"Selain itu, memasangkan perlengkapan tambahan pada retainer-mu akan menaikkan jumlah dan kualitas item yang didapat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TASK_CATEGORY_FORTUNE","src":"ec16aa682164fbf1","status":"draft","text":"Eksplorasi Cepat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FORTUNE_TASK_UNLOCK_1","src":"8d0ee22c6f522aaf","status":"draft","text":"Retainer-mu kini cukup berpengalaman untuk menjalankan <colortype(500)><edgecolortype(501)>venture eksplorasi cepat<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_FORTUNE_TASK_UNLOCK_2","src":"2f7a4ef20463d889","status":"draft","text":"Pilih <colortype(500)><edgecolortype(501)>Berikan venture<edgecolortype(0)><colortype(0)> di menu retainer untuk melanjutkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_FORTUNE_TASK_1","src":"a6a137af5b5e8bf2","status":"draft","text":"Venture eksplorasi cepat adalah tugas singkat: kamu mengirim retainer-mu tanpa petunjuk apa pun."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_FORTUNE_TASK_2","src":"0a439653ba1ebe07","status":"draft","text":"Item yang didapat retainer-mu dari venture ini bisa berupa barang tak berguna sampai barang tak ternilai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_FORTUNE_TASK_3","src":"bdddf8898d2b3eee","status":"draft","text":"Selain itu, EXP yang diterima retainer-mu setelah menyelesaikan venture eksplorasi cepat ditentukan oleh item yang didapat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_FORTUNE_TASK_4","src":"d28ca927d3a8aa75","status":"draft","text":"Meski hasil venture ini mustahil ditebak, manfaatnya jangan diremehkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_MALE_TYPE1","src":"cb5d5be57a71d33a","status":"draft","text":"Ada lagi yang Anda perlukan, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_MALE_TYPE2","src":"093580eed8f3d517","status":"draft","text":"Kau tahu aku lagi di tengah venture-mu, 'kan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_MALE_TYPE3","src":"bbff7b98d6da7061","status":"draft","text":"Ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_MALE_TYPE4","src":"27223e8889dec925","status":"draft","text":"Apa lagi, sih? Aku sibuk."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_MALE_TYPE5","src":"7ee66e54d9810f38","status":"draft","text":"Tentunya ada alasan untuk gangguan ini?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_MALE_TYPE6","src":"4ba419dd97a82628","status":"draft","text":"Aku datang secepat mungkin! Ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_FEMALE_TYPE1","src":"795047116e71c271","status":"draft","text":"Ya, <if(gnum4,Nona,Tuanku)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_FEMALE_TYPE2","src":"492a1a76f33e8333","status":"draft","text":"Ada lagi, Sayang?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_FEMALE_TYPE3","src":"4c73bc5790ce07b3","status":"draft","text":"Nah? Ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_FEMALE_TYPE4","src":"c6576d860bd83e78","status":"draft","text":"Kamu benar-benar memilih waktu yang paling merepotkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_FEMALE_TYPE5","src":"4efa415a8c055a73","status":"draft","text":"Semoga ini sepadan dengan waktu saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_HYURAN_FEMALE_TYPE6","src":"35370b4db47997ab","status":"draft","text":"Ada apa, <if(gnum4,Nona,Tuan)>? Ada yang mendesak?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_MALE_TYPE1","src":"f5156d1419fd9000","status":"draft","text":"Ada perintah tambahan, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_MALE_TYPE2","src":"8629e2a9e4847af8","status":"draft","text":"Jangan bilang ada kerjaan lagi buatku, Bos!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_MALE_TYPE3","src":"a9984b8e0218b436","status":"draft","text":"Anda menyela venture saya. Silakan bicara."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_MALE_TYPE4","src":"8790f79958cb4384","status":"draft","text":"Yah, aku sudah di sini, jadi..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_MALE_TYPE5","src":"bf3fcd22f46da21a","status":"draft","text":"Kau menyela tugasku. Kenapa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_MALE_TYPE6","src":"279c3b14bfe69a95","status":"draft","text":"Maaf sudah menunggu, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_FEMALE_TYPE1","src":"4482420ea3b1b6a6","status":"draft","text":"<if(gnum4,Nona,Tuanku)> punya tugas lain untuk saya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_FEMALE_TYPE2","src":"3633002a45416a30","status":"draft","text":"Aku agak sibuk, sih, tapi ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_FEMALE_TYPE3","src":"a3725cf1710206c2","status":"draft","text":"Apa ada hal lain?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_FEMALE_TYPE4","src":"e7398eec49ff68de","status":"draft","text":"Dipanggil? <italic(1)>Sekarang<italic(0)>? Ya sudah, kalau kamu memaksa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_FEMALE_TYPE5","src":"b518f3205c035b3a","status":"draft","text":"Anda paham cara kerjanya, kan? Anda memberi saya venture, lalu membiarkan saya mengerjakannya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ELEZEN_FEMALE_TYPE6","src":"1c26f38bdab8d15c","status":"draft","text":"Kamu kangen aku, ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_MALE_TYPE1","src":"cbd88434b5778a48","status":"draft","text":"Salam hormat, <if(gnum4,wahai Nona,wahai Tuan)>. Hamba telah meninggalkan tugas dan bergegas ke sisi Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_MALE_TYPE2","src":"e664cf963bf34cfa","status":"draft","text":"Kenapa aku dipanggil balik dari venture, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_MALE_TYPE3","src":"b9416db8a59c8812","status":"draft","text":"Sekarang benar-benar bukan waktu yang tepat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_MALE_TYPE4","src":"a1289898a05d8b59","status":"draft","text":"Katanya aku boleh mengerjakan ini dengan caraku sendiri?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_MALE_TYPE5","src":"2514bf5ff1e2d557","status":"draft","text":"Apa!?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_MALE_TYPE6","src":"c23261d67c1d6c99","status":"draft","text":"Aku balik, aku balik!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_FEMALE_TYPE1","src":"e40927bfaccb934d","status":"draft","text":"Apa yang bisa saya lakukan untuk Anda, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_FEMALE_TYPE2","src":"62485115ba601571","status":"draft","text":"Ada apa nih, Manis?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_FEMALE_TYPE3","src":"128e6dc41da37600","status":"draft","text":"Wah, ada apa ini? Kesempatan berbuat usil lagi?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_FEMALE_TYPE4","src":"ce0065612aefdad0","status":"draft","text":"\\<menguap> Asal kamu tahu saja, aku lagi sibuk mengerjakan tugasmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_FEMALE_TYPE5","src":"b6a3bd24675c5901","status":"draft","text":"Sebaiknya ini memang penting."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_LALAFELL_FEMALE_TYPE6","src":"6660d372ca0badaa","status":"draft","text":"Ada apaaa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_MALE_TYPE1","src":"71bde98d53bc201e","status":"draft","text":"Saya sudah kembali, <if(gnum4,Nona,Tuan)>. Siap menerrrima perintah."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_MALE_TYPE2","src":"1194322f1a5ae7db","status":"draft","text":"<if(gnum4,Nona,Tuan)>, prajurit yang sedang menjalankan misi tidak boleh diganggu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_MALE_TYPE4","src":"0ef7ba72fd2008f3","status":"draft","text":"Kau mau membebaniku dengan tugas tambahan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_MALE_TYPE5","src":"96655397a6be1712","status":"draft","text":"Bukankah saya sudah minta dibiarkan bekerja?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_MALE_TYPE6","src":"e6b99f74e8904ddd","status":"draft","text":"Anda memerlukan layanan tambahan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_FEMALE_TYPE1","src":"335986987ce4d25d","status":"draft","text":"Maaf, <if(gnum4,Nona,Tuan)>, tapi panggilan pus-pus Anda datang di waktu yang kurrrang tepat."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_FEMALE_TYPE2","src":"3e61c8c2dc67db30","status":"draft","text":"Sialan, padahal aku baru mulai asyik!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_FEMALE_TYPE3","src":"ef21ac0c7c096cb3","status":"draft","text":"Kucing harus dibiarkan fokus pada tugasnya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_FEMALE_TYPE4","src":"1d57ad28d68c1a82","status":"draft","text":"Kamu tahu venture-nya belum selesai, kan? Benarrr, kan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_FEMALE_TYPE5","src":"975990a8c8d0e201","status":"draft","text":"Bisa jelaskan ini soal apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_MIQOTE_FEMALE_TYPE6","src":"5c43fcb371dfa5c6","status":"draft","text":"Kamu itu, ya, jangan memanggilku waktu aku sedang di tengah venture, dong!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_MALE_TYPE1","src":"67686ed82809e2e4","status":"draft","text":"Apa ada hal lain yang Anda perlukan, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_MALE_TYPE2","src":"138d68d918a24825","status":"draft","text":"Bwahahaha! Butuh apa lagi kau?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_MALE_TYPE3","src":"ff2984aa0915a437","status":"draft","text":"Aku sudah kembali. Ada apa lagi?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_MALE_TYPE4","src":"1641e63a55e45931","status":"draft","text":"Ya? Aku tadi lagi menikmati segelas─hik─eh, venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_MALE_TYPE5","src":"66661683e36b7c28","status":"draft","text":"Venture ini saja sudah bikin tanganku penuh, tapi ada apa?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_MALE_TYPE6","src":"9be81835b3476461","status":"draft","text":"Butuh apa lagi, Bos?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_FEMALE_TYPE1","src":"73d4125b47bd0e1a","status":"draft","text":"Saya selalu siap memenuhi panggilan <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_FEMALE_TYPE2","src":"88a89997e1bf7d59","status":"draft","text":"Mau apa kita, Kapten?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_FEMALE_TYPE3","src":"5e05275705d349cf","status":"draft","text":"<if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_FEMALE_TYPE4","src":"07109247d4ff9055","status":"draft","text":"Sialan, apa lagi sekarang?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_FEMALE_TYPE5","src":"74e8e9e2f80d6c56","status":"draft","text":"Aku tidak suka diganggu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_ROEGADYN_FEMALE_TYPE6","src":"e690877bc796a608","status":"draft","text":"Sialan, <if(gnum4,Nona,Bung)>, kau lupa aku lagi pergi venture?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_MALE_TYPE1","src":"6e266b48b3e11718","status":"draft","text":"Ada yang tidak beres, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_MALE_TYPE2","src":"526e3961323beb70","status":"draft","text":"Lagi ada pikiran, <if(gnum4,Nona,Sobat)>?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_MALE_TYPE3","src":"1d032f508aa93321","status":"draft","text":"Hidupku bukan cuma tentang <italic(1)>kau<italic(0)>, tahu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_MALE_TYPE4","src":"59d9df65456bd11d","status":"draft","text":"Asal kamu tahu, di luar sana benar-benar kacau balau. Jujur saja, masih hidup pun aku sudah untung! Tapi aku mendengar panggilanmu, dan aku tahu aku harus datang."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_MALE_TYPE5","src":"0c4571d61420666e","status":"draft","text":"Khawatir soal venture Anda? Tidak perlu. Atau ada alasan lain Anda memanggil saya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_MALE_TYPE6","src":"7e5c0ec064fe9023","status":"draft","text":"Wahai rembulan, untukmu kubernyanyi,♪<br>Ratu terang di langit tinggi,♪<br>Mengapa gerangan semua di sini♪<br>Kacau balau tiada henti?♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_FEMALE_TYPE1","src":"27556e2c2c42b734","status":"draft","text":"<if(gnum4,Nona,Tuanku)>. Ada lagi yang Anda perlukan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_FEMALE_TYPE2","src":"78d77d68c55e11ee","status":"draft","text":"Jujur, aku nggak menyangka. Apa yang bisa kubantu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_FEMALE_TYPE3","src":"5b9e9ee5353f6842","status":"draft","text":"Ceritakan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_FEMALE_TYPE4","src":"676c92eb879b14ef","status":"draft","text":"Nah, sebelum kamu menyimpulkan yang bukan-bukan, aku cuma mau─ Oh! Ada yang bisa kubantu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_FEMALE_TYPE5","src":"6621d6b574303d62","status":"draft","text":"B-Bukannya aku kerja mati-matian supaya kau senang atau apa, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER2_AURA_FEMALE_TYPE6","src":"bc8b1b439c09c75c","status":"draft","text":"Ada lagi yang bisa kubantu, <if(gnum4,Nona,Tuan)>? Bilang saja, nggak usah sungkan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_MALE_TYPE1","src":"7b802fb509e98d1a","status":"draft","text":"Saya akan segera kembali bertugas."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_MALE_TYPE2","src":"4233afe193e644a7","status":"draft","text":"Oke, deh. Balik kerja."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_MALE_TYPE3","src":"28529e1668f9b749","status":"draft","text":"Kalau begitu, permisi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_MALE_TYPE4","src":"c87bacaf8d6bef76","status":"draft","text":"Kalau nggak ada lagi..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_MALE_TYPE5","src":"fd59d3264f7d4799","status":"draft","text":"Saya akan kembali mengerjakan pekerjaan <italic(1)>Anda<italic(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_MALE_TYPE6","src":"d1cbe7f85cdee11d","status":"draft","text":"Siap, beres!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_FEMALE_TYPE1","src":"752144298259bd50","status":"draft","text":"Saya mohon diri, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_FEMALE_TYPE2","src":"d9b7baa453ed7ee1","status":"draft","text":"Aku jalan dulu, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_FEMALE_TYPE3","src":"fa120587cef0d232","status":"draft","text":"Permisi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_FEMALE_TYPE4","src":"847a4b913880dfa5","status":"draft","text":"Ya sudah, aku balik ke venture yang kamu suruh itu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_FEMALE_TYPE5","src":"c6742871b681a5a0","status":"draft","text":"Tadi itu tidak sepadan dengan waktu saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_HYURAN_FEMALE_TYPE6","src":"4152481713ec02fc","status":"draft","text":"Biar saya yang urus, <if(gnum4,Nona,Tuan)>, jangan khawatir!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_MALE_TYPE1","src":"be3795c30575c95d","status":"draft","text":"Sesuai kehendak Anda, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_MALE_TYPE2","src":"3bba7bacbe8ff1ee","status":"draft","text":"Jangan lupa, aku lagi sibuk sama venture-mu ini, Bos!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_MALE_TYPE3","src":"db64c33690942331","status":"draft","text":"Saya harus pergi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_MALE_TYPE4","src":"10bc3e3f394f045d","status":"draft","text":"Ya, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_MALE_TYPE5","src":"bcb03347c414c716","status":"draft","text":"Ada yang harus kukerjakan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_MALE_TYPE6","src":"f79242ca57f137ee","status":"draft","text":"Dimengerti, <if(gnum4,Nona,Tuan)>! Oh, dan jangan cemas─venture ini akan selesai tepat waktu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_FEMALE_TYPE1","src":"3046bc63b4d89092","status":"draft","text":"Saya akan menjalankan kehendak <if(gnum4,Nona,Tuanku)> sebaik mungkin."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_FEMALE_TYPE2","src":"de84364a17836d7f","status":"draft","text":"Sudah? Venture itu nggak bakal selesai sendiri, lho."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_FEMALE_TYPE3","src":"e51f780d0a31ff61","status":"draft","text":"Baiklah kalau begitu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_FEMALE_TYPE4","src":"0d912a2a08551ab7","status":"draft","text":"Kalau boleh permisi, ada venture yang harus kuselesaikan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_FEMALE_TYPE5","src":"1eb50ed8c8f4ac72","status":"draft","text":"Kecuali mendesak, jangan panggil saya lagi di tengah venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ELEZEN_FEMALE_TYPE6","src":"1c54d49ba4b0690e","status":"draft","text":"Sudah selesai? Yah..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_MALE_TYPE1","src":"8d14d889b70a405d","status":"draft","text":"Jangan ragu memanggil hamba lagi, <if(gnum4,wahai Nona,wahai Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_MALE_TYPE2","src":"5bbb6ebc50b4c041","status":"draft","text":"Kuusahakan sebisanya, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_MALE_TYPE3","src":"e038cdd0b4275cac","status":"draft","text":"Kembali ke venture-ku, kalau begitu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_MALE_TYPE4","src":"fea84d3683a5fe8a","status":"draft","text":"Masa aku harus lari bolak-balik menemuimu terus di tengah venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_MALE_TYPE5","src":"06ddfbea2f6fd7ed","status":"draft","text":"Baik."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_MALE_TYPE6","src":"4dc62e93a3a16b09","status":"draft","text":"Aku pergi, aku pergi!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_FEMALE_TYPE1","src":"4d9edcc6f7a66230","status":"draft","text":"Seperti biasa, suatu kehormatan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_FEMALE_TYPE2","src":"2fab3fcaedb24087","status":"draft","text":"Kerjaan segunung, waktunya cuma sejumput!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_FEMALE_TYPE3","src":"8f03a724c9def47d","status":"draft","text":"Sebaiknya kita urus tugas masing-masing, ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_FEMALE_TYPE4","src":"b2e721a79ca58b11","status":"draft","text":"Jangan panggil aku, nanti aku yang panggil kamu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_FEMALE_TYPE5","src":"f9ab10896a414bd2","status":"draft","text":"\\<menghela napas> Bayaran saya tidak cukup untuk semua ini."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_LALAFELL_FEMALE_TYPE6","src":"840907e813c7f951","status":"draft","text":"Nanti kita ngobrol lagi, ya!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_MALE_TYPE1","src":"75a30190d55c4bbd","status":"draft","text":"Kalau tidak ada lagi, saya akan melanjutkan venture. Perrrmisi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_MALE_TYPE2","src":"e4617bcff0eecb01","status":"draft","text":"Sekali lagi, maju ke medan laga!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_MALE_TYPE4","src":"10f44eab83e9da8b","status":"draft","text":"Venture-nya juga masih harus kuselesaikan, kan? \\<menghela napas>"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_MALE_TYPE5","src":"a8ab0f79390f09d1","status":"draft","text":"Mohon jangan ganggu saya sampai venture ini selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_MALE_TYPE6","src":"6d53d71b9c054b92","status":"draft","text":"Sabar, <if(gnum4,Nona yang baik,Tuan yang baik)>. Venture Anda akan selesai pada waktunya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_FEMALE_TYPE1","src":"562b77ef7fee21a6","status":"draft","text":"Saya akan kembali ke venture saya, <if(gnum4,Nona,Tuan)>. Perrrmisi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_FEMALE_TYPE2","src":"54e4011fc3ccd308","status":"draft","text":"Alam liar memanggilku, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_FEMALE_TYPE3","src":"a0d6927dfc58781f","status":"draft","text":"Sampai nanti."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_FEMALE_TYPE4","src":"f64fa5983bfb4e07","status":"draft","text":"Sudah kubilang bakal kuurus, jadi jangan khawatir terus."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_FEMALE_TYPE5","src":"56b8d6a8523785c2","status":"draft","text":"Cuma itu? Hmph."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_MIQOTE_FEMALE_TYPE6","src":"e33c29110908679e","status":"draft","text":"...Sudah kucoba, tapi aku nggak bisa marah lama-lama sama kamu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_MALE_TYPE1","src":"f017faf1aa18b580","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, tapi saya harus kembali ke venture saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_MALE_TYPE2","src":"653e91e7bcf5a9e9","status":"draft","text":"Bwahahaha! Balik venture lagi aku!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_MALE_TYPE3","src":"c547da1d7f0ce633","status":"draft","text":"Aku harus pergi sekarang."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_MALE_TYPE4","src":"9ffa3441cebada7c","status":"draft","text":"Nah, kalau boleh─hik─permisi, ada venture yang mesti kubereskan!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_MALE_TYPE5","src":"530e658d2d5a2e82","status":"draft","text":"Baiklah. Serahkan padaku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_MALE_TYPE6","src":"234b49de4779a774","status":"draft","text":"Senang bisa bantu, Bos!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_FEMALE_TYPE1","src":"a035b326f68c46f0","status":"draft","text":"Dimengerti, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_FEMALE_TYPE2","src":"c417fe20bb3b52fb","status":"draft","text":"Venture yang itu tetap mau dijalankan juga, 'kan? Cuma memastikan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_FEMALE_TYPE3","src":"a2542670074ea3e0","status":"draft","text":"Diterima."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_FEMALE_TYPE4","src":"03197b9fa00b0284","status":"draft","text":"Sebelum kau tanya, aku nggak lupa soal venture-nya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_FEMALE_TYPE5","src":"1494cc247fd90425","status":"draft","text":"Kalau kau mau hasil bermutu, jangan ganggu aku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_ROEGADYN_FEMALE_TYPE6","src":"f32ed5816e7ef117","status":"draft","text":"Nah, sampai mana aku tadi..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_MALE_TYPE1","src":"84d0f59fb4fe2c46","status":"draft","text":"Kalau begitu saya permisi, saya harus kembali ke venture saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_MALE_TYPE2","src":"8876eec62bb74273","status":"draft","text":"Oke, deh. Aku mesti balik ke urusanmu yang itu. “Venture,” ya, namanya...?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_MALE_TYPE3","src":"4837c92aab620be7","status":"draft","text":"Kita akan berjumpa lagi, sahabat lama. Kini aku harus menyelinap ke dalam malam."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_MALE_TYPE4","src":"2c1f0dc99796a9f5","status":"draft","text":"Kalau aku nggak kembali, aku cuma mau kamu tahu... Ah, masa bodoh. Lain kali saja kuberi tahu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_MALE_TYPE5","src":"477394824302b535","status":"draft","text":"Sesuai kehendak Anda...<if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_MALE_TYPE6","src":"cc70c52a24f60bfd","status":"draft","text":"Ke sana kemari aku mengembara;♪<br>Tapi ke mana pun kakiku berkelana,♪<br>Kepadamu aku takkan pernah mendua!♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_FEMALE_TYPE1","src":"8ad061155bc5a3de","status":"draft","text":"<if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_FEMALE_TYPE2","src":"f3ef88ae504d76ea","status":"draft","text":"Venture-nya mau kuselesaikan juga, kan? Ya, ya. Buat apa juga aku tanya..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_FEMALE_TYPE4","src":"bf136e6c7d1d45f9","status":"draft","text":"Oke, jadi, kalau ada yang tanya, aku nggak pernah di sini, sepakat? Makasih."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_FEMALE_TYPE5","src":"161e6d427fb58f3f","status":"draft","text":"Sana, pergi. Pergilah. Bukannya aku punya urusan yang lebih penting atau apa, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_LEAVE2_AURA_FEMALE_TYPE6","src":"9e1bdf71925d6a4d","status":"draft","text":"Hm, hm. Benar nggak ada lagi yang mau ditanyakan? Ya sudah, kalau begitu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_MALE_TYPE1","src":"a097d003093cbbee","status":"draft","text":"Dengan senang hati saya sampaikan bahwa venture Anda telah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_MALE_TYPE2","src":"536e8d48985fa2a8","status":"draft","text":"Hei, venture-mu itu sudah kubereskan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_MALE_TYPE3","src":"6a3c827cd55b2d77","status":"draft","text":"Sudah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_MALE_TYPE4","src":"544d2f24c85875ac","status":"draft","text":"Haaah, capek banget..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_MALE_TYPE5","src":"c9223c3d25651063","status":"draft","text":"Venture Anda sudah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_MALE_TYPE6","src":"57e7881dd50ece6e","status":"draft","text":"Tebak apa yang sudah kuselesaikan!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_FEMALE_TYPE1","src":"fb2d76d0d75f55f7","status":"draft","text":"<if(gnum4,Nona,Tuanku)>, venture yang Anda perintahkan telah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_FEMALE_TYPE2","src":"90706f1951183a1c","status":"draft","text":"Oh ya, barangmu sudah ada, nih. Bilang saja kalau mau diambil."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_FEMALE_TYPE3","src":"f583129c0b290970","status":"draft","text":"Ada sesuatu untukmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_FEMALE_TYPE4","src":"f453601cabba4cb2","status":"draft","text":"Syukurlah, akhirnya selesai juga."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_FEMALE_TYPE5","src":"3fe95f369310aee5","status":"draft","text":"Laporan venture saya sudah siap."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_HYURAN_FEMALE_TYPE6","src":"21bf7b63bf98c6b3","status":"draft","text":"Kabar baik, <if(gnum4,Nona,Tuan)>! Venture-nya berhasil!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_MALE_TYPE1","src":"9b63e02dddaf5ae7","status":"draft","text":"<if(gnum4,Nona,Tuan)>, venture Anda telah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_MALE_TYPE2","src":"c064200f03589452","status":"draft","text":"Ada yang kubawa buatmu, Bos!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_MALE_TYPE3","src":"e632b64aa59098c4","status":"draft","text":"Saya datang membawa barang Anda."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_MALE_TYPE4","src":"d426fa5ac3cfd618","status":"draft","text":"Venture-nya sudah kuurus, tuh."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_MALE_TYPE5","src":"fe46df609885aea7","status":"draft","text":"Kau mau mendengar laporanku?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_MALE_TYPE6","src":"e07ccba62b2331bd","status":"draft","text":"Ahhh, tadi itu seru sekali!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_FEMALE_TYPE1","src":"cb74027fa20c31a3","status":"draft","text":"Saya datang membawa kabar gembira, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_FEMALE_TYPE2","src":"52fbe534c27540da","status":"draft","text":"Ini soal venture, ya? Sudah kubereskan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_FEMALE_TYPE3","src":"77a5ad94a3540f4a","status":"draft","text":"Itu dia kamu! Pesananmu sudah kubawa."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_FEMALE_TYPE4","src":"eebdf17c1b95648f","status":"draft","text":"Oh, kamu. Pasti mau mendengar soal venture-nya, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_FEMALE_TYPE5","src":"abe7d26cff791b71","status":"draft","text":"Bisa kita mulai?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ELEZEN_FEMALE_TYPE6","src":"6c0d3c6a3889b89d","status":"draft","text":"Aku sudah menunggu-nunggu panggilanmu."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_MALE_TYPE1","src":"0ade10c455b74012","status":"draft","text":"Salam hormat, <if(gnum4,wahai Nona,wahai Tuan)>. Dengan gembira hamba kabarkan bahwa venture ini berhasil."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_MALE_TYPE2","src":"c41a52a3903a3475","status":"draft","text":"Barangnya mau diambil sekarang atau nanti?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_MALE_TYPE3","src":"9d1fa796c3f44389","status":"draft","text":"Aku sudah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_MALE_TYPE4","src":"595f976755b71ece","status":"draft","text":"Lama banget, tapi venture-nya akhirnya selesai juga."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_MALE_TYPE5","src":"74d798e5ba7184f2","status":"draft","text":"Fiuh."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_MALE_TYPE6","src":"7d3bbb44ecf45581","status":"draft","text":"Aku berhasil, aku berhasil!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_FEMALE_TYPE1","src":"85b7a323ef349a16","status":"draft","text":"Apakah <if(gnum4,Nona,Tuan)> ingin mendengar laporan saya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_FEMALE_TYPE2","src":"182e4be6a8384221","status":"draft","text":"Halo, Manis. Mau ambil barangmu, ya?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_FEMALE_TYPE3","src":"4b4ddd2968fc6e3b","status":"draft","text":"Kantongku sampai mau jebol gara-gara barangmu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_FEMALE_TYPE4","src":"761bc65e4672b699","status":"draft","text":"Yah, sudah kuduga. Soal venture, kan?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_FEMALE_TYPE5","src":"643aba09ee4b7641","status":"draft","text":"Kita perlu membicarakan venture-nya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_LALAFELL_FEMALE_TYPE6","src":"5c9704f0d73f92d2","status":"draft","text":"Aku pulaaang!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_MALE_TYPE1","src":"f1ebb987df0d6ff2","status":"draft","text":"Laporrran saya sudah siap, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_MALE_TYPE2","src":"5470a08fb1780d64","status":"draft","text":"Misi selesai, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_MALE_TYPE4","src":"b9dbe854e9d262b6","status":"draft","text":"Setelah melapor, aku boleh pergi? Tidak? \\<menghela napas>"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_MALE_TYPE5","src":"beda3bf5f48428f6","status":"draft","text":"Saya sudah menyiapkan laporan resmi."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_MALE_TYPE6","src":"4fb4a3caff57292f","status":"draft","text":"Laporannya saya sampaikan sekarang, atau kita bahas urusan lain dulu?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_FEMALE_TYPE1","src":"58fbe03847669fb6","status":"draft","text":"Hadiah dari kucing ini, silakan diterrrima, <if(gnum4,Nona,Tuan)>..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_FEMALE_TYPE2","src":"5e985f282dc62392","status":"draft","text":"Mau dengar cerita lengkapnya, atau baca laporannya saja?"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_FEMALE_TYPE3","src":"cf4d19c94cf9768b","status":"draft","text":"Hanya tugas rrrutin, tidak lebih."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_FEMALE_TYPE4","src":"e0ce73dc143c401a","status":"draft","text":"Aku sudah berusaha sebaik mungkin, seperti janjiku."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_FEMALE_TYPE5","src":"48fef9e54f52e45f","status":"draft","text":"Semua yang perlu kautahu ada di laporan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_MIQOTE_FEMALE_TYPE6","src":"7ebab608fc259c63","status":"draft","text":"Banyak sekali yang mau kuceritakan!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_MALE_TYPE1","src":"dc860ae5f7b7e521","status":"draft","text":"Saya membawa apa yang Anda inginkan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_MALE_TYPE2","src":"e6f55c9a922736d4","status":"draft","text":"Bwahahaha! Asal kau tahu, venture tadi benar-benar <italic(1)>petualangan<italic(0)>!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_MALE_TYPE3","src":"1ecadef0599dd7cb","status":"draft","text":"Venture sudah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_MALE_TYPE4","src":"d58dd136fef655cc","status":"draft","text":"Venture? Demi tujuh neraka, kau ini ngomong─ Oh, <italic(1)>venture<italic(0)> itu! Ya, sudah kukerjakan."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_MALE_TYPE5","src":"d51b56ff12d188ec","status":"draft","text":"Ada kiriman untukmu. Tinggal bilang saja."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_MALE_TYPE6","src":"f8216516dc642f38","status":"draft","text":"Hei, Bos! Pesananmu sudah kudapat!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_FEMALE_TYPE1","src":"31cb114bbbbcbbc0","status":"draft","text":"Permintaan <if(gnum4,Nona,Tuanku)> sudah ada pada saya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_FEMALE_TYPE2","src":"56fb8e181d7e9597","status":"draft","text":"Barangnya sudah kudapat, Kapten!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_FEMALE_TYPE3","src":"44dfcf3a2f12dd22","status":"draft","text":"Venture selesai, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_FEMALE_TYPE4","src":"13a0da94969dc205","status":"draft","text":"Makan waktu lama, tapi venture-nya beres."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_FEMALE_TYPE5","src":"0635234229caeb29","status":"draft","text":"Sebenarnya, tadi aku yang mau memanggil <italic(1)>kau<italic(0)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_ROEGADYN_FEMALE_TYPE6","src":"64ce3a516181ec8c","status":"draft","text":"Kerjaan venture begini ternyata asyik juga!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_MALE_TYPE1","src":"a097d003093cbbee","status":"draft","text":"Dengan senang hati saya sampaikan bahwa venture Anda telah selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_MALE_TYPE2","src":"a80e2d07e306f19b","status":"draft","text":"Tebak apa yang kubawa buatmu! Serius, nih. Tebak!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_MALE_TYPE3","src":"ad068306eef92cff","status":"draft","text":"Sekali lagi aku menyatakan keberatan atas pekerjaan sia-sia itu. Sekarang secara lisan, nanti menyusul secara tertulis."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_MALE_TYPE4","src":"ed96f002e864a93f","status":"draft","text":"Tahu, nggak, kayaknya aku mulai jago, nih."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_MALE_TYPE5","src":"0d00c69f78b5f4d5","status":"draft","text":"Sesuai perintah Anda, venture telah saya selesaikan...<if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_MALE_TYPE6","src":"51e0dd70854eceb3","status":"draft","text":"Sebab dia sendiri yang berkata,♪<br>Dan sungguh mulia jasanya,♪<br>Bahwa dia seorang retainer!♪<br>Tetaplah dia retainer!♪"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_FEMALE_TYPE1","src":"5565a1166194f1a8","status":"draft","text":"Venture-nya sudah saya tuntaskan, <if(gnum4,Nona,Tuanku)>."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_FEMALE_TYPE2","src":"1f6f104f3b65b013","status":"draft","text":"Wah, banyak banget cerita seru dari venture tadi..."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_FEMALE_TYPE3","src":"7c10de9892c6f0c3","status":"draft","text":"Selesai."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_FEMALE_TYPE4","src":"d311b7ffa5914e97","status":"draft","text":"Heh, nggak nyangka dia bakal melawan segi─ Oh! Pas sekali, kamu yang kutunggu-tunggu!"}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_FEMALE_TYPE5","src":"2e0fce12ab8e2c0a","status":"draft","text":"B-Bukannya aku mempertaruhkan nyawa cuma demi membawakanmu barang-barang berkilau atau apa, ya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ENTER3_AURA_FEMALE_TYPE6","src":"d255a7de46285cb4","status":"draft","text":"Aduh, hari ini benar-benar luar biasa, kau pasti nggak bakal percaya!"}

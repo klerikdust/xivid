@@ -1,0 +1,9 @@
+{"key":"TEXT_CRAFTLEVECLIENT_ADDITIONAL_TRADE_SELECTION_TITLE","src":"89ce3069b1480245","status":"draft","text":"Serahkan item tambahan?"}
+{"key":"TEXT_CRAFTLEVECLIENT_ADDITIONAL_TRADE_SELECTION_0","src":"5f9a2b795615ba6a","status":"draft","text":"Ya."}
+{"key":"TEXT_CRAFTLEVECLIENT_ADDITIONAL_TRADE_SELECTION_1","src":"adae2939b2ba2274","status":"draft","text":"Tidak, selesaikan pesanan ini saja."}
+{"key":"TEXT_CRAFTLEVECLIENT_ADDITIONAL_TRADE_SELECTION_2","src":"f657c2700c682c1d","status":"draft","text":"Putuskan nanti."}
+{"key":"TEXT_CRAFTLEVECLIENT_SYSTEM_NO_ITEM","src":"59d376353c234542","status":"draft","text":"Item-mu tidak cukup."}
+{"key":"TEXT_CRAFTLEVECLIENT_CONFIRM_CANCEL_ADDITIONAL_TRADE_TITLE","src":"4283e154b588263c","status":"draft","text":"Selesaikan pesanan ini tanpa menyerahkan item tambahan?"}
+{"key":"TEXT_CRAFTLEVECLIENT_CONFIRM_CANCEL_ADDITIONAL_TRADE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CRAFTLEVECLIENT_CONFIRM_CANCEL_ADDITIONAL_TRADE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CRAFTLEVECLIENT_TALK_ADD_REWARD","src":"050105045caf0764","status":"draft","text":"Kiriman ini memuat <if([lnum1==1],setidaknya satu item HQ,<if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)> jenis item HQ)>. Hadiahmu bertambah <num(lnum2)>%."}

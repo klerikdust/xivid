@@ -1,0 +1,88 @@
+{"key":"TITLE","src":"a41670dc686cae94","status":"draft","text":"Alasan Kita Bertualang"}
+{"key":"TEXT_GAIUSE208_01352_SEQ_00","src":"6559f1c425a8fbcb","status":"draft","text":"Akhirnya Hozan dan rombongannya siap meninggalkan Vesper Bay."}
+{"key":"TEXT_GAIUSE208_01352_SEQ_01","src":"5135b03a0ce97acc","status":"draft","text":"Jalan ke Ul'dah memang rutin dipatroli Brass Blades, tapi Hozan akan lebih tenang kalau kamu ikut, jadi dia memintamu menemani rombongannya ke Ul'dah. Bicaralah dengan kusir kalau kamu siap berangkat."}
+{"key":"TEXT_GAIUSE208_01352_SEQ_02","src":"c2a568769dfb3767","status":"draft","text":"Kusir itu cemas karena belakangan ada yang melihat binatang buas di dekat jembatan ke Hammerlea, dan memintamu berjalan lebih dulu untuk mengamati daerah itu. Kalau kamu menemukan makhluk itu, nilailah ancamannya dan ambil tindakan yang tepat."}
+{"key":"TEXT_GAIUSE208_01352_SEQ_03","src":"d464f40aa3bd175d","status":"draft","text":"Berkat kamu, jalan itu kini aman lagi. Susuri kembali jalanmu dan cari kereta beserta kusirnya di luar Horizon."}
+{"key":"TEXT_GAIUSE208_01352_SEQ_04","src":"4bc7d123ff96e62c","status":"draft","text":"Selagi Hozan dan Homei bertutur panjang tentang utang budi mereka kepada Yugiri, Yozan dan Koharu menyela kedua orang dewasa itu dan mulai menghujanimu dengan pertanyaan. Alasanmu, pengalamanmu, rahasiamu─semuanya ingin mereka ketahui. Untung Hozan menengahi sebelum mereka sempat menanyakan hal yang terlalu memalukan. Terpukau oleh jalan hidupmu, kedua anak itu saat itu juga bertekad mendirikan Adventurers' Guild Doma setibanya di Revenant's Toll. Tapi sebelumnya, mereka harus beristirahat dulu di Ul'dah. Kabarkan kepada Alphinaud di Quicksand bahwa rombongan sudah tiba dengan selamat."}
+{"key":"TEXT_GAIUSE208_01352_SEQ_05","src":"2fe6ceb4b03a6af9","status":"draft","text":"Seperti yang sudah lama menjadi kebiasaannya, Alphinaud langsung membicarakan tugasmu berikutnya, padahal selesainya tugas yang tadi nyaris tak disinggungnya. Tahan helaan napas yang ingin lepas itu, dan mintalah penjelasan kepada sesama Scion-mu."}
+{"key":"TEXT_GAIUSE208_01352_TODO_00","src":"f14c471378d9bd5f","status":"draft","text":"Bicara dengan kusir Hyur."}
+{"key":"TEXT_GAIUSE208_01352_TODO_01","src":"f9021bf76a97a409","status":"draft","text":"Periksa jalan ke Ul'dah kalau-kalau ada binatang buas."}
+{"key":"TEXT_GAIUSE208_01352_TODO_02","src":"6ebde5860a01ef37","status":"draft","text":"Bicara dengan kusir Hyur di luar Horizon."}
+{"key":"TEXT_GAIUSE208_01352_TODO_03","src":"0050ff64d3483a4a","status":"draft","text":"Bicara dengan Alphinaud di Quicksand."}
+{"key":"TEXT_GAIUSE208_01352_SYSTEM_100_000","src":"d53e9bb0c38c3a42","status":"draft","text":"Untuk menerima quest ini, kamu harus membatalkan quest skenario utama yang sedang berjalan. Buka entri quest itu di jurnal atau daftar duty, lalu pilih “Batalkan.”"}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_000","src":"ff94f4e1d54e4865","status":"draft","text":"Karavan pertama akan segera berangkat, disusul yang lain secara berkala. Saya sekeluarga─termasuk ayah saya Homei yang keras kepala─akan naik kereta terdepan bersama Koharu kecil, yang saya rasa sudah Anda temui."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_001","src":"36ee7b78405a529a","status":"draft","text":"Saya tahu jalan ke Ul'dah rutin dipatroli Brass Blades, tetapi hati kami akan jauh lebih tenang kalau Anda bersedia menemani perjalanan kami..."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_002","src":"6defb86530b19c55","status":"draft","text":"Sekali lagi, terima kasih atas kebaikan Anda. Kalau sudah siap berangkat, silakan beri tahu kusir kami."}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_005","src":"335bb335b304e4ea","status":"draft","text":"Burung raksasa yang ditunggangi seperti kuda? Sungguh makhluk yang aneh..."}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_000_010","src":"3fdc209ad90a8673","status":"draft","text":"Sudah nggak sabar berangkat, ya? Nah, aku memang mau bicara soal itu. Kata kurir dari para Blade, mungkin ada masalah."}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_000_011","src":"fd1aa4ec39902c83","status":"draft","text":"Ada binatang yang tampangnya ganas kelihatan di selatan jembatan ke Hammerlea. Bisa jadi yang lihat cuma salah lihat, tapi di pekerjaan ini nggak ada untungnya bertaruh."}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_000_012","src":"dc66ae1eb95341aa","status":"draft","text":"Aku tahu kau jago berkelahi, tapi rombongan ini lain cerita. Jadi kupikir, bagaimana kalau kau jalan duluan dan lihat-lihat sebentar─memastikan daerahnya aman, begitu. Dan kalau ketemu yang berbahaya, kau tahu harus bagaimana."}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_000_013","src":"a0af4d13e985f8f7","status":"draft","text":"Kalau kau yakin jalannya sudah aman, temui kami di luar Horizon. Kata para Blade jalan ke sana aman, jadi kurasa kami bisa sampai situ sendiri─asal keparat-keparat itu nggak malah merampok kami."}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_000_015","src":"63dcb9afab3d3d24","status":"draft","text":"Kau duluan saja, <if(gnum4,Nona,Bung)>, dan temui kami di Horizon kalau urusan binatang itu sudah beres. Sebentar lagi kami menyusul."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_015","src":"b69f1f98c9e7e5ce","status":"draft","text":"Kabar tentang binatang besar di jalan ke Ul'dah ini sungguh mencemaskan..."}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_015","src":"c4a0cf2694131075","status":"draft","text":"Makhluk yang memikat... Dari mana asal mereka?"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_015","src":"5cc4114673a3e8d1","status":"draft","text":"Uh, Kakek enak banget. Burung kuda ini─<italic(1)>hoek<italic(0)>!─bau sekali!"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_015","src":"37a091204eba02ae","status":"draft","text":"Uwaa, ini...<italic(1)>lembut<italic(0)> banget!"}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_020","src":"14c97c6aad817706","status":"draft","text":"Harus saya akui, naik kereta ini ternyata nyaman juga! Mungkin perjalanan ke Revenant's Toll takkan seburuk itu."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_020","src":"b131c01e10b912f2","status":"draft","text":"Senang melihat Anda baik-baik saja. Mari, beri tahu kusir bahwa kita bisa melanjutkan perjalanan ke Ul'dah."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_020","src":"921317396429657c","status":"draft","text":"Menurut Kakak, kalau balapan, siapa yang menang? Kuda atau burung kuda?"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_020","src":"b63478e35ac32492","status":"draft","text":"Mereka punya sayap, berarti bisa terbang, dong? Terus kalau <italic(1)>kita<italic(0)> naik, kita juga bisa terbang!?"}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_100_020","src":"d3e76dba776d4c17","status":"draft","text":"Jadi binatangnya <italic(1)>tadinya<italic(0)> memang ada! “Tadinya”, itu kata kuncinya, eh!? Hah hah!"}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_021","src":"0c21c514ebdf7c45","status":"draft","text":"Pertarungan yang hebat, <if(gnum4,Nona,Tuan)>, hebat sekali! Ah, seandainya saya lebih sehat, saya akan bangga bertarung di sisi Anda!"}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_022","src":"2dc6c63b5700eb44","status":"draft","text":"Jangan hiraukan putra saya. Dia lupa, orang dengan tanggung jawab sebesar dia tak boleh nekat-nekatan."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_023","src":"3032046513244cdb","status":"draft","text":"Hmph. Biarpun begitu, saya tetap iri kepada Anda. Andai di Doma dulu ada pahlawan sekuat dan secakap Anda yang bisa kami panggil, keadaannya pasti jauh berbeda."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_024","src":"da0f96b58c57d771","status":"draft","text":"\\<menghela napas> Tetapi masa lalu tak bisa diubah. Mereka yang berjuang─dan gugur─takkan pernah kembali kepada kita."}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_025","src":"b997569075348496","status":"draft","text":"Tak kembali, tetapi takkan terlupakan─terlebih lagi kerabat Lady Yugiri. Merekalah yang bertarung paling sengit, padahal tahu betul semuanya sia-sia."}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_026","src":"b2d2b515f3176e1e","status":"draft","text":"Beliau berhak sepenuhnya untuk pergi, tetapi beliau memilih tinggal. Makanan, tempat berteduh, harapan akan hidup yang lebih baik─semua itu dan banyak lagi berkat beliau. Bagaimana orang bisa membalas budi sebesar itu?"}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_027","src":"8256adaf568445fa","status":"draft","text":"Dengan setimpal, Ayah. Beliau telah memberikan segalanya, maka kita pun akan memberikan segalanya."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_028","src":"99829187ac73f89e","status":"draft","text":"Pekerjaan apa pun akan kita lakukan tanpa banyak tanya. Menggali parit, menyusun bata, tidak masalah─Revenant's Toll akan tumbuh dan makmur lewat tangan kita."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_029","src":"cbecfb9eec660ce8","status":"draft","text":"Hei, Kak <split(<string(gstr1)>, ,1)>! Aku dan Koharu mau tahu, kenapa Kakak jadi petualang!"}
+{"key":"TEXT_GAIUSE208_01352_Q1_000_000","src":"ed20516d54b01fd9","status":"draft","text":"Kenapa kamu menjadi petualang?"}
+{"key":"TEXT_GAIUSE208_01352_A1_000_001","src":"a2dd87d7ca986562","status":"draft","text":"Demi kekuatan."}
+{"key":"TEXT_GAIUSE208_01352_A1_000_002","src":"c460e821b06e0e08","status":"draft","text":"Demi kejayaan."}
+{"key":"TEXT_GAIUSE208_01352_A1_000_003","src":"a730590d7396d2bf","status":"draft","text":"Demi harta melimpah."}
+{"key":"TEXT_GAIUSE208_01352_A1_000_004","src":"efa90dc979dc6a67","status":"draft","text":"Demi pergi ke tempat <italic(1)>mawar liar<italic(0)> bermekaran."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_030","src":"a9110c5f00d85611","status":"draft","text":"<italic(1)>Tuh<italic(0)>, benar! Aku sudah bilang begitu ke Koharu, tapi dia nggak percaya."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_031","src":"2873382b7f2c098c","status":"draft","text":"Kejayaan? Oh, maksudnya mengharumkan nama keluarga, ya!? Iya, Ayah selalu bicara soal itu."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_032","src":"6cb38f2ef8432cbd","status":"draft","text":"Uang, ya? Aku juga mau uang. Aku bisa melakukan banyak hal kalau punya uang lebih─eh, kalau punya uang <italic(1)>saja<italic(0)>..."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_033","src":"dde18739e446976b","status":"draft","text":"Jadi...Kakak suka mawar? Kayaknya aku mengerti... Memang sih, bagus dan segala macam... Tapi bukannya mawar tumbuh di mana-mana?"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_034","src":"8873153fca57460d","status":"draft","text":"Sekarang giliran<italic(1)>ku<italic(0)>! Permisi, Kak <split(<string(gstr1)>, ,1)>! Aku mau tanya! Revenant's Toll itu seperti apa? Bagus, nggak?"}
+{"key":"TEXT_GAIUSE208_01352_Q2_000_000","src":"9b4bd0f4032b4670","status":"draft","text":"Bagaimana kamu menggambarkan Revenant's Toll?"}
+{"key":"TEXT_GAIUSE208_01352_A2_000_000","src":"2662fb64943c55a8","status":"draft","text":"Pos ramai yang didatangi banyak petualang."}
+{"key":"TEXT_GAIUSE208_01352_A2_000_001","src":"09fe9f87fb500906","status":"draft","text":"Benteng peradaban di tengah alam liar yang ganas."}
+{"key":"TEXT_GAIUSE208_01352_A2_000_002","src":"768950cb56ab0b92","status":"draft","text":"Rumah bagi Scions of the Seventh Dawn."}
+{"key":"TEXT_GAIUSE208_01352_A2_000_003","src":"6c54afad386021c6","status":"draft","text":"Itu...cuma selemparan batu dari castrum kekaisaran?"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_035","src":"f5f082e04fda8df4","status":"draft","text":"Maksudnya...di sana banyak orang yang sekuat Kakak!? Wah, aku nggak sabar!"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_036","src":"00a028ea2e15f7a9","status":"draft","text":"Jadi...di sana banyak batu dan semacamnya? Agak seram, ya...tapi Kakak juga bakal ada di sana, kan?"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_037","src":"f481543d3b2c586f","status":"draft","text":"Oh, jadi Kakak tinggal di sana sama teman-teman Kakak! Berarti Kakak bakal selalu ada untuk melindungi kami!"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_038","src":"ab20fa46bce76655","status":"draft","text":"Ha! Aku nggak bisa ditipu! Nggak <italic(1)>mungkin<italic(0)> ada orang yang mau tinggal sedekat itu dengan castrum. Tukang bohong, celananya bolong!"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_039","src":"f4e90b0d16b05b41","status":"draft","text":"Sudah, Koharu! Giliranku lagi! Kak <split(<string(gstr1)>, ,1)>─kalau sudah besar, aku mau jadi kuat seperti Kakak. Aku harus bagaimana?"}
+{"key":"TEXT_GAIUSE208_01352_Q3_000_000","src":"00d1295d44d76627","status":"draft","text":"Apa cara terbaik untuk menjadi lebih kuat?"}
+{"key":"TEXT_GAIUSE208_01352_A3_000_001","src":"59f55401b1a97f28","status":"draft","text":"Cari pengalaman dan petualangan baru."}
+{"key":"TEXT_GAIUSE208_01352_A3_000_002","src":"2cc5dcd19169a76c","status":"draft","text":"Lawan binatang buas."}
+{"key":"TEXT_GAIUSE208_01352_A3_000_003","src":"61dceaefe3ba8a3d","status":"draft","text":"Berlatih setiap hari."}
+{"key":"TEXT_GAIUSE208_01352_A3_000_004","src":"b131f2ad66057629","status":"draft","text":"Beli senjata dan zirah dari Rowena."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_040","src":"7d1b55f8f37a0e1c","status":"draft","text":"Benar juga! Kalau mau jadi petualang yang lebih hebat, ya harus <italic(1)>bertualang<italic(0)>!"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_041","src":"81e70853408cadce","status":"draft","text":"Seperti makhluk yang tadi Kakak lawan itu, ya? Iya, iya!"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_042","src":"61bd9896d31a1792","status":"draft","text":"Aha! Jadi ayahku benar! Terus, latihannya bagaimana? Ayo, kasih tahu! Jangan ada yang dilewatkan!"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_043","src":"89c8ecb199abf361","status":"draft","text":"Rowena? Orangnya baik? Senjatanya murah? Sekarang aku nggak punya uang, tapi mungkin ayahku punya. Nanti kutanya, deh."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_044","src":"0f698b4028e3336a","status":"draft","text":"Sudah, sudah─ Cukup dulu pertanyaannya untuk Kak <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_045","src":"a663412a9fb40fe7","status":"draft","text":"Nggak adil! Kok Yozan boleh tanya dua kali? Aku kan juga mau tahu soal bertualang, sama seperti dia..."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_046","src":"f6deb312e41e3107","status":"draft","text":"Satu lagi saja─kumohon! Menurut Kakak, suatu hari nanti aku bisa jadi petualang seperti Kakak, nggak?"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_047","src":"df2fda77f18bb548","status":"draft","text":"Beneran!? Kalau begitu, aku mau! Terima kasih nasihatnya, Kak <split(<string(gstr1)>, ,1)>. Nggak akan kulupakan!"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_048","src":"a03eb769e4cd3d43","status":"draft","text":"Aku juga mau jadi petualang!"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_049","src":"71c62045fb4a098f","status":"draft","text":"Kalau sudah sampai di Revenant's Toll, ayo kita bikin Adventurers' Guild khusus orang Doma!"}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_050","src":"663e136abf12bf71","status":"draft","text":"Kita lindungi teman-teman dan hukum orang jahat─seperti Kak <split(<string(gstr1)>, ,1)> dan Lady Yugiri!"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_051","src":"cfd846163a928999","status":"draft","text":"Ya! Seperti Kak <split(<string(gstr1)>, ,1)> dan Lady Yugiri!"}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_052","src":"2e5a2ec6430489dd","status":"draft","text":"Obrolannya bisa kita lanjutkan di kereta. Anda ikut dengan kami?"}
+{"key":"TEXT_GAIUSE208_01352_HOUMEI_000_060","src":"a999850771f1ee9a","status":"draft","text":"Wah, coba lihat itu..."}
+{"key":"TEXT_GAIUSE208_01352_HOUZAN_000_060","src":"b290df826a43910b","status":"draft","text":"Senang rasanya bisa tidur di ranjang sungguhan lagi, meski hanya semalam."}
+{"key":"TEXT_GAIUSE208_01352_YOUZAN_000_060","src":"22f131ee2d402147","status":"draft","text":"Pasti satu legiun penuh pun nggak bisa menembus tembok itu!"}
+{"key":"TEXT_GAIUSE208_01352_KOHARU_000_060","src":"07b55383da89f20b","status":"draft","text":"Tangganya ada berapa, ya? Seratus? Aku mau hitung!"}
+{"key":"TEXT_GAIUSE208_01352_GYOSHA01348_000_060","src":"d574580adb8603b0","status":"draft","text":"Tolong kabari Master Alphinaud kalau kita sudah sampai, ya? Aku harus menjaga burung-burung ini."}
+{"key":"TEXT_GAIUSE208_01352_YUGIRI_000_060","src":"6937925a4775dbad","status":"draft","text":"Semoga mereka tidak terlalu terbiasa dengan perlakuan ini. Memang istirahat yang menyenangkan, tetapi jauh berbeda dari apa yang menanti kami di Revenant's Toll."}
+{"key":"TEXT_GAIUSE208_01352_KSASAGI_000_060","src":"ed7b247bcac56d9f","status":"draft","text":"Selamat datang kembali, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>."}
+{"key":"TEXT_GAIUSE208_01352_KIKYOU_000_060","src":"72fe9087dffc8934","status":"draft","text":"Rombongan pertama sudah tiba? Syukurlah! Tolong segera beri tahu Master Alphinaud."}
+{"key":"TEXT_GAIUSE208_01352_ALPHINAUD_000_060","src":"248225d52ba09305","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Rombongan pertama sudah tiba, rupanya? Bagus sekali."}
+{"key":"TEXT_GAIUSE208_01352_ALPHINAUD_000_061","src":"935068ad261ec0b2","status":"draft","text":"Hm? Masih ada yang lain? Tidak, tidak. Urusan di sini sudah kutangani dengan baik. Kau dan Lady Yugiri sebaiknya segera berangkat ke Revenant's Toll."}
+{"key":"TEXT_GAIUSE208_01352_POP_MESSAGE","src":"b14fdc8a58e3c8ea","status":"draft","text":"Kamu merasa ada yang mengawasimu..."}

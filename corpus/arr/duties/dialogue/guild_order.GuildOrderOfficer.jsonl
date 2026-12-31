@@ -1,0 +1,23 @@
+{"key":"TEXT_GUILDORDEROFFICER_MENU_TITLE","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_GUILDORDEROFFICER_MENU_00","src":"d2ec64e5354747da","status":"draft","text":"Mundur sendiri dari operasi."}
+{"key":"TEXT_GUILDORDEROFFICER_MENU_01","src":"e9eae1f26b3727ca","status":"draft","text":"Tarik mundur party dari operasi."}
+{"key":"TEXT_GUILDORDEROFFICER_MENU_02","src":"a4159bfbc9445209","status":"draft","text":"Kembali ke duty."}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_TITLE","src":"81a48d4d34ce0427","status":"draft","text":"Kamu akan dikeluarkan dari party. Lanjutkan?"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_ME_MENU_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_PARTY_MENU_TITLE","src":"b61144179fd5d8f5","status":"draft","text":"Batalkan duty saat ini?"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_PARTY_MENU_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_PARTY_MENU_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_CONFIRM_MENU_TITLE","src":"a659dce724b4cba7","status":"draft","text":"Kamu yakin?"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_CONFIRM_MENU_YES","src":"2612d3f71b5e38cf","status":"draft","text":"Yakin sekali"}
+{"key":"TEXT_GUILDORDEROFFICER_RETURN_CONFIRM_MENU_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_GUILDORDEROFFICER_RET_SUCCESS_SYSTEM_TALK_00","src":"0ccf5ba8f1f66e24","status":"draft","text":"Kamu akan keluar dari instance setelah semua anggota party mengambil hadiahnya."}
+{"key":"TEXT_GUILDORDEROFFICER_RET_FAIL_SYSTEM_TALK_00","src":"f38a539517e36895","status":"draft","text":"Kosongkan tempat di inventarismu, lalu bicaralah lagi dengan battlewarden untuk menerima hadiahmu."}
+{"key":"TEXT_GUILDORDEROFFICER_AFTER_RWD_MENU_TITLE","src":"291ec007248af931","status":"draft","text":"Keluar tanpa party-mu?"}
+{"key":"TEXT_GUILDORDEROFFICER_AFTER_RWD_MENU_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GUILDORDEROFFICER_AFTER_RWD_MENU_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_TITLE","src":"72a4abb19ead617e","status":"draft","text":"Kamu akan dikeluarkan dari party. Lanjutkan?"}
+{"key":"TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GUILDORDEROFFICER_AFTER_RWD_RETURN_MENU_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_GUILDORDEROFFICER_FIRST_BONUS_SYSTEM_TALK_00","src":"2d96f2d88fce1ae1","status":"draft","text":"Hadiahmu ditambah bonus karena pertama kali menyelesaikan guildhest sebagai <if([gnum68==10],<sheet(ClassJob,gnum68,0)>,<if([gnum68==14],<sheet(ClassJob,gnum68,0)>,<if([gnum68==5],<sheet(ClassJob,gnum68,0)>,<if([gnum68==26],<sheet(ClassJob,gnum68,0)>,<if([gnum68==33],<sheet(ClassJob,gnum68,0)>,<sheet(ClassJob,gnum68,0)>)>)>)>)>)>."}
+{"key":"TEXT_GUILDORDEROFFICER_FIRST_BONUS_SYSTEM_TALK_01","src":"74ec22a4047bf2d8","status":"draft","text":"<if(lnum1,Bonus tambahan,Bonus)> diberikan karena party-mu menyelesaikan operasi <switch(lnum2,dengan jumlah KO yang sangat sedikit,tanpa satu pun KO)>."}

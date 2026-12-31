@@ -1,0 +1,19 @@
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_TALK_ACTOR_02","src":"bd44c13bd1acf120","status":"draft","text":"...<string(lstr1)>, bukan? Kalau itu keinginan Anda, <if(gnum4,Nona,Tuan)>, akan saya laksanakan."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_001_Q1","src":"a37f18f7a3fe3ff4","status":"draft","text":"Pensiunkan <string(lstr1)>?<br>※Chocobo yang sudah pensiun tidak bisa didaftarkan lagi sebagai chocobo balap."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_001_A1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_001_A2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_001_01","src":"d52a3966bb7da9d9","status":"draft","text":"Rupanya tekad Anda sudah bulat. Baiklah. Kata perpisahan apa yang ingin Anda sampaikan kepada chocobo Anda?"}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_001_02","src":"9fd80aba9a95958f","status":"draft","text":"Memuji ability yang dipelajari chocobo akan mengubahnya menjadi ability turunan, yang bisa diwariskan dari generasi ke generasi."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_Q1","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_A1","src":"71ad84ed1ff7f32e","status":"draft","text":"Kerja bagus, chocobo. Kerja bagus."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_A2","src":"e5331a2a4caaf3f3","status":"draft","text":"Selamat jalan, sobat lama. Aku takkan melupakanmu─atau kehebatan <sheet(ChocoboRaceAbility,lnum1,0)>-mu, yang membawa kita menang!"}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_A3","src":"327f0ee945a2a6f1","status":"draft","text":"Tidak, jangan dulu! Aku belum siap mengucapkan selamat tinggal!"}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_01","src":"ea5602f98f6f8b9a","status":"draft","text":"...Chocobo Anda akan menikmati hidup yang mewah─soal itu Anda boleh tenang."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_02","src":"5a4aeb11a3231aeb","status":"draft","text":"Sekadar mengingatkan, jangan sampai retired chocobo registration form Anda hilang."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_03","src":"995693049f726b15","status":"draft","text":"Kalau ingin mengatur pengawinan, Anda perlu menunjukkannya kepada Katering di Moogle's Gift Mounts."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_003_01","src":"c1857b2b01ea9807","status":"draft","text":"Baiklah. Anda tidak perlu memikirkan yang satu ini lagi."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_001_01","src":"9193fd55b59e46b9","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, tapi tangan Anda sepertinya sedang penuh. Mungkin sebaiknya Anda bereskan barang bawaan dulu sebelum membicarakan hal ini dengan saya."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_001_02","src":"596da69c7b32e5a8","status":"draft","text":"Kamu tidak bisa memensiunkan chocobo tanpa ruang di inventaris untuk menyimpan retired chocobo registration form."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_TALK_ACTOR","src":"805a9460c6564aae","status":"draft","text":"Kalau itu keinginan Anda, <if(gnum4,Nona,Tuan)>, akan saya laksanakan."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_002_01","src":"5371107eee4a156f","status":"draft","text":"Aneh sekali. Tadi Anda bilang ingin memensiunkan chocobo, bukan? Tapi menurut catatan saya, Anda tidak punya chocobo balap yang terdaftar."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_002_02","src":"c915b8b05f05eaf2","status":"draft","text":"Hanya chocobo balap terdaftar dengan rank 40 atau lebih yang bisa dipensiunkan."}

@@ -1,0 +1,85 @@
+{"key":"TITLE","src":"1e3ae73d571bd170","status":"draft","text":"Kerja Bagai Sapi demi Mochi"}
+{"key":"TEXT_FESNYR702_03751_SEQ_00","src":"ef52b60df94a4bec","status":"draft","text":"Tatapan penuh harap di mata ushi bugyo hanya bisa berarti satu hal."}
+{"key":"TEXT_FESNYR702_03751_SEQ_01","src":"56b9770fd5f008f4","status":"draft","text":"Ushi bugyo menduga dengan tepat bahwa kamu jauh lebih mengenal jalan dan warga Limsa Lominsa daripada dirinya, sehingga kamulah pembantu yang ideal untuk mengantarkan advent cake kepada warga Limsa Lominsa. Bersama Wakamaru, kamu diminta mengunjungi beberapa tempat di negara-kota ini dan menawarkan penganan perayaan kepada orang yang lewat.<br><br>※Quest ini tidak bisa diselesaikan setelah event musiman berakhir. Untuk rinciannya, kunjungi Lodestone."}
+{"key":"TEXT_FESNYR702_03751_SEQ_02","src":"5997752e21462bde","status":"draft","text":"Dari ketua Fishermen's Guild sampai sang Laksamana Limsa Lominsa sendiri, kamu bertemu beragam orang yang tak terduga selama berkeliling Limsa Lominsa. Puas dengan hasil kerjamu, kamu kembali kepada ushi bugyo dengan kabar baik dan kantong kue yang jauh lebih ringan."}
+{"key":"TEXT_FESNYR702_03751_SEQ_03","src":"0c07450bcb815068","status":"draft","text":"Ushi bugyo menyambutmu dengan penuh terima kasih, dan kini memandangmu sebagai perwujudan sifat-sifat yang membuat sapi dihormati. Dia yakin sepenuhnya Heavensturn tahun ini akan sukses besar. Sekarang tinggal bersantai dan menikmati pesta."}
+{"key":"TEXT_FESNYR702_03751_TODO_00","src":"6fd48e8e391dada0","status":"draft","text":"Tunggu orang yang lewat di tempat-tempat yang ditentukan."}
+{"key":"TEXT_FESNYR702_03751_TODO_01","src":"c557cf12596d4eb5","status":"draft","text":"Bicara dengan ushi bugyo."}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_000","src":"86b9f020c4bb5a42","status":"draft","text":"Siap mengantarkan advent cake kepada orang banyak, ya? Bagus."}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_001","src":"2adc8932b5010db2","status":"draft","text":"Tugasnya mestinya tidak terlalu sulit─saya bayangkan orang-orang akan senang sekali menerima penganan ini. Kalau Anda bisa pergi ke empat tempat ini dan membagikannya kepada orang yang lewat, itu sudah cukup untuk menyebarkan kabar perayaan kita."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_002","src":"0daa60a743888024","status":"draft","text":"Moo!"}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_003","src":"53f1f44a7b6a4f14","status":"draft","text":"Dan sepertinya Wakamaru ingin menemani Anda lagi. Sempurna. Dengan dia di sisi Anda, semua orang langsung tahu maksud kedatangan Anda."}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_004","src":"f38077f725a4ca1d","status":"draft","text":"Nah, saya takkan menahan Anda lebih lama lagi. Pergilah, dan kabarkan kepada warga bahwa Heavensturn telah tiba!"}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_005","src":"0daa60a743888024","status":"draft","text":"Moo!"}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_006","src":"a83c5141123d82f9","status":"draft","text":"Saya percaya Anda jauh lebih mengenal jalan-jalan di sini daripada saya, tapi saya sudah menandai empat tempat yang cocok di peta Anda. Kalau ada yang penasaran melihat Wakamaru dan advent cake Anda, beri dia satu, lalu lanjutkan ke tempat berikutnya."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_010","src":"0daa60a743888024","status":"draft","text":"Moo!"}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_000_011","src":"7174e1c4b21017ff","status":"draft","text":"<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>, sungguh kejutan yang menyenangkan. Ditemani anak sapi pula... Kalau Anda bekerja dengan delegasi Far East, tentunya Anda membawa advent cake. Boleh saya minta satu?"}
+{"key":"TEXT_FESNYR702_03751_BADERON_000_011","src":"15eb6c04b6f50930","status":"draft","text":"(-???-)R'ashaht! Bukannya kau harusnya di posmu?"}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_000_012","src":"f84c33d7f8266303","status":"draft","text":"Ah! B-Begini, letnannya sedang istirahat, jadi...anu..."}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_000_013","src":"14ef4515d96bef1f","status":"draft","text":"...Oh, ternyata kau, Baderon. Tolong jangan mengagetkanku begitu!"}
+{"key":"TEXT_FESNYR702_03751_BADERON_000_014","src":"715066135d31bcf9","status":"draft","text":"Heh heh, maaf, Komandan. Habis, nggak tahan sih."}
+{"key":"TEXT_FESNYR702_03751_BADERON_100_014","src":"558e3cb9dae5d70e","status":"draft","text":"Heh. <italic(1)>Komandan<italic(0)>..."}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_100_014","src":"1aab71072736899f","status":"draft","text":"Kenapa? Ada yang mau kaukatakan?"}
+{"key":"TEXT_FESNYR702_03751_BADERON_200_014","src":"93353793c46c5b13","status":"draft","text":"Nggak ada apa-apa, Nak. Cuma masih aneh rasanya memanggilmu pakai pangkat."}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_000_015","src":"5b75226cfbd8ebb4","status":"draft","text":"Apa maksudmu? Menurutmu aku tidak pantas dengan jabatanku?"}
+{"key":"TEXT_FESNYR702_03751_BADERON_000_016","src":"98454ec9343a188d","status":"draft","text":"Bukan, bukan. Cuma...tiap kali melihatmu, yang kulihat masih si petualang muda penuh semangat, yang ngotot mau menolong hampir semua orang yang lewat di depannya."}
+{"key":"TEXT_FESNYR702_03751_BADERON_100_016","src":"40beefe85d143233","status":"draft","text":"Gadis baik hati itu masih ada, sih, tapi dia juga sudah tumbuh. Nggak terpikir olehku ada orang yang lebih cocok memimpin Foreign Levy. Aku bangga padamu, Nak."}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_110_016","src":"aac8b1666a8d5a12","status":"draft","text":"Aku...aku tidak tahu harus bilang apa."}
+{"key":"TEXT_FESNYR702_03751_BADERON_000_017","src":"3e278d6c65c83915","status":"draft","text":"Omong-omong, kau lagi membagikan kue itu, 'kan? Bagi satu dong, makasih banget nih."}
+{"key":"TEXT_FESNYR702_03751_RASHAHT_000_018","src":"b814b833e0488385","status":"draft","text":"Ehem. Kalau Anda tidak keberatan, tolong rahasiakan percakapan tadi. Nah, permisi, saya harus kembali ke pos saya."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_019","src":"b2573b4e9ca9fa43","status":"draft","text":"Moo moo!"}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_030","src":"27f929c07834c22b","status":"draft","text":"Moo! Moo moo!"}
+{"key":"TEXT_FESNYR702_03751_LYNGSATH_000_031","src":"1373544a0edfe8c2","status":"draft","text":"Wah, apa ini? Lagi menyebarkan keceriaan Heavensturn, ya? Moga-moga itu artinya kau juga bawa advent cake buat dibagi."}
+{"key":"TEXT_FESNYR702_03751_NENEROON_000_032","src":"45d6a1263e9199dd","status":"draft","text":"Lyngsath! Neneroon tidak sangka bertemu pertemuan yang tak disangka-sangka."}
+{"key":"TEXT_FESNYR702_03751_LYNGSATH_000_033","src":"7b711eb1fc9cc99b","status":"draft","text":"Wah, wah, ini 'kan pembantu andalan kita dari festival tahun lalu."}
+{"key":"TEXT_FESNYR702_03751_NENEROON_000_034","src":"725ffd11e2720825","status":"draft","text":"Neneroon banyak bantu, tapi bantuan Lyngsath jauh lebih membantu. Banyak pembaca baca Harbor Herald, dan banyak yang datang rasakan rasa advent cake yang lezat."}
+{"key":"TEXT_FESNYR702_03751_NENEROON_000_035","src":"c1f05cb7542104f0","status":"draft","text":"Berkat kamu, orang temukan rasa hormat temuan baru untuk Qiqirn!"}
+{"key":"TEXT_FESNYR702_03751_LYNGSATH_000_036","src":"6929ec0daed7b73c","status":"draft","text":"Sudahlah, aku cuma kasih pendapat jujur soal makanannya. Yang bikin orang terpikat itu kerja kerasmu."}
+{"key":"TEXT_FESNYR702_03751_NENEROON_000_037","src":"115ad60ab2b6a315","status":"draft","text":"Lyngsath kurang hargai harga diri Lyngsath. Tanpa gambaran kue yang begitu tergambar, orang mungkin tak pernah coba."}
+{"key":"TEXT_FESNYR702_03751_LYNGSATH_000_038","src":"38679ce3169068c6","status":"draft","text":"Yah, siapa pun yang suka kue enak pasti bakal mampir juga lama-lama, tapi makasih buat pujianmu."}
+{"key":"TEXT_FESNYR702_03751_NENEROON_000_039","src":"34a154e8a292e7d6","status":"draft","text":"Tapi cukup omong-omong omongan! Neneroon mau santap santapan advent cake!"}
+{"key":"TEXT_FESNYR702_03751_NENEROON_000_040","src":"b30e24b4bde69e58","status":"draft","text":"Pekerja keras kerja keras bikin kue. Neneroon ingat mereka sambil kunyah kue kenyal yang dikunyah-kunyah!"}
+{"key":"TEXT_FESNYR702_03751_LYNGSATH_000_041","src":"1d9dbc10966f43fc","status":"draft","text":"Besar juga rasa tanggung jawabnya, dia itu..."}
+{"key":"TEXT_FESNYR702_03751_LYNGSATH_000_042","src":"dab67cd9587e29ff","status":"draft","text":"Nah, aku juga permisi. Mau cari tempat tenang yang enak buat menikmati bagianku."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_043","src":"0daa60a743888024","status":"draft","text":"Moo!"}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_050","src":"0daa60a743888024","status":"draft","text":"Moo!"}
+{"key":"TEXT_FESNYR702_03751_RHOSWEN_000_051","src":"0571fc776c3fbc57","status":"draft","text":"Apaan nih...? Ah, iya. Heavensturn. Sini, bagi kuenya satu."}
+{"key":"TEXT_FESNYR702_03751_RHOSWEN_000_052","src":"e424b830fc565c8d","status":"draft","text":"Eh, dua saja deh. Ada orang yang bakal ngambek berat kalau nggak kebagian."}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_053","src":"f0db12a6d590b0c9","status":"draft","text":"Ah, bukankah ini Rhoswen, sang rupawan rebutan ribuan rekan! Kemari mencari camilan ceria juga?"}
+{"key":"TEXT_FESNYR702_03751_RHOSWEN_000_054","src":"b946e22bfe8759f3","status":"draft","text":"W-Wawalago! Ngapain kau mengendap-endap di belakang orang begitu, sialan!?"}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_055","src":"e06de585bb8c7d7d","status":"draft","text":"Oho, bukan satu, tapi <italic(1)>dua<italic(0)> advent cake rupanya. Kalau aku tak tahu, kukira kau sedang menyimpan suguhan spesial untuk sang sosok istimewa!"}
+{"key":"TEXT_FESNYR702_03751_RHOSWEN_000_056","src":"0bd25aa40b9f2b1b","status":"draft","text":"S-Salah paham kau. A-Aku lagi kelaparan, tahu, dan satu kue nggak bakal bikin aku kenyang..."}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_057","src":"316c8d5d245acc7b","status":"draft","text":"Begitukah? Padahal kukira kue kedua itu khusus untuk kekasih kita, Carvallain!"}
+{"key":"TEXT_FESNYR702_03751_RHOSWEN_000_058","src":"4659b55735353781","status":"draft","text":"D-Dengar ya, kau! Ngomong sekali lagi, kupotong lidah embermu itu─masa bodoh soal utang!"}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_059","src":"e202ec1c086fb02d","status":"draft","text":"\\<menghela napas> Masih mudah murka dan meledak-ledak, ya... Pantas pancinganmu tak pernah dapat pacar pujaan."}
+{"key":"TEXT_FESNYR702_03751_RHOSWEN_000_060","src":"4b2f7d446631d95a","status":"draft","text":"Hmph! Aku ini pemimpin Sanguine Sirens. Mana sudi aku mengurus omong kosong begitu!"}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_061","src":"e8f7361797e9a765","status":"draft","text":"Keras kepala, keras kemauan... Kalau tak jujur pada perasaannya, dia takkan pernah menangkap ikan idaman impiannya."}
+{"key":"TEXT_FESNYR702_03751_CARVALLAIN_000_062","src":"cfdd2f65b55ddfcb","status":"draft","text":"Apa ini gerangan? Anak sapi? Ah, tentu saja─Heavensturn. Anda pasti sedang membagikan advent cake. Kalau masih ada, saya ingin satu."}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_063","src":"e29b4f47594e5abe","status":"draft","text":"T-Tunggu, Carvallain. Sudah ada yang mengambilkan kue untukmu."}
+{"key":"TEXT_FESNYR702_03751_CARVALLAIN_000_064","src":"980f6980db058175","status":"draft","text":"Untuk saya? Seingat saya, saya tidak pernah memberi perintah semacam itu kepada anak buah saya."}
+{"key":"TEXT_FESNYR702_03751_CARVALLAIN_000_065","src":"450c041e281e4b1d","status":"draft","text":"Yah, kalau ternyata mereka cukup tanggap untuk mengambilkan satu untuk saya, syukurlah. Tapi sampai hal itu terbukti─tolong, satu kue."}
+{"key":"TEXT_FESNYR702_03751_WAWALAGO_000_066","src":"b27d42a4cf47cef4","status":"draft","text":"Aduh, aduh. Keadaannya jadi selengket─walau sama sekali tak selezat─kue ini. Omong-omong soal kue...boleh minta satu juga?"}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_067","src":"9ee88e2e03988926","status":"draft","text":"Moo..."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_070","src":"0daa60a743888024","status":"draft","text":"Moo!"}
+{"key":"TEXT_FESNYR702_03751_HNAANZA_000_071","src":"8a4e46cc2225b527","status":"draft","text":"Pantas rasanya tadi kudengar lenguhan aneh... Brithael, kemari! Mereka membagikan advent cake!"}
+{"key":"TEXT_FESNYR702_03751_BRITHAEL_000_072","src":"08746a11ffcf0b53","status":"draft","text":"Kue...? Kayaknya perutku lagi nggak sanggup menampungnya..."}
+{"key":"TEXT_FESNYR702_03751_HNAANZA_000_073","src":"d133ffbc0d91b018","status":"draft","text":"Padahal kukira keadaanmu sudah membaik."}
+{"key":"TEXT_FESNYR702_03751_HNAANZA_000_074","src":"3f8628056093945a","status":"draft","text":"Ya sudahlah, boleh kuminta dua? Satu untukku, dan satu lagi untuk nanti kalau perutnya sudah mau diajak bekerja sama."}
+{"key":"TEXT_FESNYR702_03751_MERWYB_000_075","src":"d3b8263dd7adecce","status":"draft","text":"(-???-)Aku juga ingin satu, kalau boleh."}
+{"key":"TEXT_FESNYR702_03751_BRITHAEL_000_076","src":"7c5695a0beb8f771","status":"draft","text":"L-Laksamana!?"}
+{"key":"TEXT_FESNYR702_03751_MERWYB_000_077","src":"b7dfc15e76ae7278","status":"draft","text":"Wah, wah, bukankah ini para ketua guild-ku yang terhormat. Kalian juga datang untuk menikmati advent cake?"}
+{"key":"TEXT_FESNYR702_03751_HNAANZA_000_078","src":"6c847fe6e9dd6085","status":"draft","text":"Benar. Kami tidak tahu Anda juga menyukainya, Laksamana."}
+{"key":"TEXT_FESNYR702_03751_BRITHAEL_100_078","src":"c26da60128c7f697","status":"draft","text":"Iya. Dan sesibuk Anda, kukira Anda bakal menyuruh orang mengambilkannya."}
+{"key":"TEXT_FESNYR702_03751_MERWYB_000_079","src":"6ab55cc8881f930b","status":"draft","text":"Konon advent cake ini membawa keberuntungan, bukan? Kurasa keberuntungan takkan memihak orang yang tak mau bersusah payah menjemputnya sendiri."}
+{"key":"TEXT_FESNYR702_03751_HNAANZA_000_080","src":"016a1c519b7f9826","status":"draft","text":"Kami sangat paham perasaan itu, Laksamana. Para dewa pun tahu, kami kaum perajin ini percaya takhayul."}
+{"key":"TEXT_FESNYR702_03751_BRITHAEL_000_081","src":"8496be640a6be5d5","status":"draft","text":"Iya, dan terlepas dari kuenya, berada di sini di tengah perayaan saja sudah bikin badanku enakan. Kepalaku rasanya lebih enteng."}
+{"key":"TEXT_FESNYR702_03751_MERWYB_000_082","src":"a9037257eb25ec11","status":"draft","text":"Aku senang mendengarnya."}
+{"key":"TEXT_FESNYR702_03751_MERWYB_100_082","src":"2778b1d5ea38e9f7","status":"draft","text":"Aku pun menikmati kesempatan berada di luar sini seorang diri, sebagai warga biasa, tanpa pengawal bersenjata. Marshal Slafyrsyn pasti akan mengomel nanti, tapi ini sepadan."}
+{"key":"TEXT_FESNYR702_03751_MERWYB_000_083","src":"80f9a686ac3695ee","status":"draft","text":"Nah, kalau kau tidak keberatan..."}
+{"key":"TEXT_FESNYR702_03751_MERWYB_000_084","src":"413db4dc16f13b56","status":"draft","text":"Terima kasih. Dan sekarang, saatnya mencari tempat sepi untuk menikmati ini dengan tenang."}
+{"key":"TEXT_FESNYR702_03751_HNAANZA_000_085","src":"be093d9856394ca7","status":"draft","text":"Kami juga sebaiknya pamit. Sekali lagi, terima kasih kuenya."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_086","src":"339b2d337ae7a94e","status":"draft","text":"Moo, moo!"}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_090","src":"a95cb4310e0cc38d","status":"draft","text":"Ah, Anda sudah kembali, dan kuenya jauh lebih sedikit daripada saat Anda berangkat!"}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_091","src":"23346329aedd03a6","status":"draft","text":"Di Far East, ushi dianggap perwujudan kerja yang jujur dan keras─sifat yang saya lihat juga dimiliki para petualang negeri ini."}
+{"key":"TEXT_FESNYR702_03751_CUWMISSIONARY_000_092","src":"17af31ec156e0f64","status":"draft","text":"Saya yakin Heavensturn tahun ini akan sukses besar, dan jasa Anda di dalamnya tidak kecil."}
+{"key":"TEXT_FESNYR702_03751_WAKAMARU_000_093","src":"3a85f87e9db4b462","status":"draft","text":"Moo! Moo!"}

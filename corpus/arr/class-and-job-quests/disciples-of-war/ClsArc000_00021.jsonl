@@ -1,0 +1,45 @@
+{"key":"TITLE","src":"409fdf4cb2713eb4","status":"draft","text":"Jalan Sang Archer"}
+{"key":"TEXT_CLSARC000_00021_SEQ_00","src":"acb4248b14680a96","status":"draft","text":"Athelyna ingin kamu menegaskan kembali niatmu bergabung dengan Archers' Guild."}
+{"key":"TEXT_CLSARC000_00021_SEQ_01","src":"7e11e0e6fa8e6a56","status":"draft","text":"Kamu diarahkan kepada Luciane, ketua Archers' Guild. Temui dia di ruang belakang."}
+{"key":"TEXT_CLSARC000_00021_SEQ_02","src":"73438f3d5d0c2425","status":"draft","text":"Luciane ingin menguji apakah kamu layak bergabung dengan Archers' Guild. Pergilah ke luar kota dan bunuh tiga squirrel, tiga ladybug, dan tiga funguar."}
+{"key":"TEXT_CLSARC000_00021_SEQ_03","src":"9ded34e763c2bacd","status":"draft","text":"Kamu berhasil membunuh semua makhluk yang ditentukan. Lapor kembali kepada Luciane di Archers' Guild."}
+{"key":"TEXT_CLSARC000_00021_SEQ_04","src":"663e8ea6e9390cbe","status":"draft","text":"Karena kamu lulus ujian, Luciane mengangkatmu menjadi anggota Archers' Guild. Dia menyarankanmu melatih teknik yang benar, melepas anak panah demi anak panah sampai gerakan itu mendarah daging.<br><br>※Quest archer berikutnya bisa diambil dari Luciane setelah mencapai level 5."}
+{"key":"TEXT_CLSARC000_00021_TODO_00","src":"43caa9629c5f2463","status":"draft","text":"Bicara dengan Luciane, ketua Archers' Guild."}
+{"key":"TEXT_CLSARC000_00021_TODO_01","src":"ee1dbc85a7834f58","status":"draft","text":"Bunuh ground squirrel."}
+{"key":"TEXT_CLSARC000_00021_TODO_02","src":"dd1a1f4b38a2825f","status":"draft","text":"Bunuh little ladybug."}
+{"key":"TEXT_CLSARC000_00021_TODO_03","src":"20454e639ecb0688","status":"draft","text":"Bunuh forest funguar."}
+{"key":"TEXT_CLSARC000_00021_TODO_04","src":"d95270df0642b35a","status":"draft","text":"Lapor kepada Luciane di Archers' Guild."}
+{"key":"TEXT_CLSARC000_00021_ATHELYNA_000_1","src":"c65d22ab3330b9bc","status":"draft","text":"Jadi, sudah bulatkah tekad Anda untuk bergabung dengan Archers' Guild?"}
+{"key":"TEXT_CLSARC000_00021_ATHELYNA_000_2","src":"cf9e7b6509d14f86","status":"draft","text":"Anda masih perlu waktu untuk berpikir? Baiklah."}
+{"key":"TEXT_CLSARC000_00021_ATHELYNA_000_3","src":"9489f9d09b23a629","status":"draft","text":"Mata ketua guild kami begitu tajam, keraguan Anda sudah akan terbaca sebelum Anda mendekat dalam jarak lima puluh langkah. Sebaiknya jangan menghadap beliau sebelum Anda yakin dengan keinginan sendiri."}
+{"key":"TEXT_CLSARC000_00021_ATHELYNA_000_5","src":"f5b6082d763764e7","status":"draft","text":"Sorot mata Anda memancarkan tekad. Dengan senang hati saya akan memperkenalkan Anda kepada Ketua Guild Luciane."}
+{"key":"TEXT_CLSARC000_00021_ATHELYNA_000_6","src":"dc24744a2d724fc4","status":"draft","text":"Tak perlu cemas, Luciane orang yang ramah dan baik hati. Orang di luar guild pun sering datang meminta nasihatnya tentang berbagai hal, dan beliau selalu mendengarkan mereka dengan sungguh-sungguh."}
+{"key":"TEXT_CLSARC000_00021_ATHELYNA_000_7","src":"de8a55328e6af55f","status":"draft","text":"Luciane menunggu Anda di tempat latihan sebelah sana. Menghadaplah kepada beliau, dan yakinkan beliau bahwa Anda ingin bergabung dengan guild."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_10","src":"e8ab13dc3d527f65","status":"draft","text":"Salam, petualang. Kudengar kau ingin bergabung dengan kami."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_11","src":"64a285594893b52c","status":"draft","text":"Aku Luciane, ketua Archers' Guild. Selamat datang. Pintu kami terbuka bagi siapa saja yang punya kemauan untuk belajar."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_12","src":"8d1c8e631194eddc","status":"draft","text":"Izinkan aku menjelaskan dasar-dasar seni kami, sekaligus memberimu sedikit gambaran tentang apa yang kami ajarkan kepada anggota guild."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_13","src":"595db05c7ac6e248","status":"draft","text":"Keunggulan terbesar busur adalah jangkauannya. Berbeda dengan senjata aliran lain, busur memungkinkan kita menyerang musuh dari jauh."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_14","src":"5d15a9809b784d3a","status":"draft","text":"Daya hancurnya memang tak sehebat pedang atau tombak, tapi kekurangan itu terbayar lunas oleh beragam siasat yang bisa dimainkan. Archer berpengalaman bisa melumpuhkan musuh dengan memanah kakinya, atau menggerogoti tenaganya dengan panah beracun."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_15","src":"33da5cc319b3d615","status":"draft","text":"Jadilah seorang ahli panah sejati, dan hujan maut akan tunduk pada perintahmu, siap kaucurahkan ke atas kepala musuh-musuhmu."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_16","src":"543bf6f8be633473","status":"draft","text":"Dengan bertarung dari kejauhan, kita bisa membaca medan tempur dengan lebih jernih, lalu menentukan langkah yang paling menguntungkan."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_17","src":"099e9aef8268bfcd","status":"draft","text":"Ini teramat penting, karena peran kita dalam pertempuran adalah memanfaatkan kelemahan musuh. Asal tepat sasaran dan tepat waktu, satu anak panah saja bisa membalikkan keadaan."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_18","src":"0cdc32f8c15670b1","status":"draft","text":"Karena itulah guild berusaha menanamkan mata yang jeli pada setiap anggotanya, agar mereka mampu menyerang titik lemah dengan cepat dan pasti."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_19","src":"90dad127e5724611","status":"draft","text":"Orang dungu pun bisa menarik busur, tapi menjadi archer yang mahir bukan perkara mudah. Kau harus siap menempuh perjalanan yang panjang dan berat."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_20","src":"499762619cda4579","status":"draft","text":"Sanggupkah kau menempuh perjalanan itu sampai akhir?"}
+{"key":"TEXT_CLSARC000_00021_Q1_000_1","src":"3b27f64511c45e22","status":"draft","text":"Apakah kamu mau mengabdikan diri pada seni memanah?"}
+{"key":"TEXT_CLSARC000_00021_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSARC000_00021_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_25","src":"19fae81427abdb02","status":"draft","text":"Sayang sekali. Meski begitu, senang rasanya melihat orang yang tahu apa yang dia mau."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_26","src":"44dde79ba11e1583","status":"draft","text":"Kau bisa menjadi archer yang hebat─kalau saja ada kemauan. Bila suatu hari kau berubah pikiran, temuilah aku lagi di sini."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_30","src":"0eedb45ac38e601d","status":"draft","text":"Baiklah. Sebelum melangkah lebih jauh, aku harus mengukur bakat bawaanmu dalam memanah. Untuk itu, kuberikan ujian berikut..."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_31","src":"610b176ccbb2fdb5","status":"draft","text":"Bunuhlah squirrel, ladybug, dan funguar yang berkeliaran tak jauh dari gerbang kota─masing-masing tiga ekor sudah cukup."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_32","src":"6b0ae7b37b46bd7c","status":"draft","text":"Dengan begitu, kau membuktikan bahwa kau layak bergabung dengan Archers' Guild."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_33","src":"33da571ef9171d1f","status":"draft","text":"Lapor kembali kepadaku kalau sudah selesai. Kurasa ujian ini tidak akan terlalu menyulitkanmu."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_40","src":"6c542b6705ae2847","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Tampaknya kau telah lulus ujian."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_41","src":"586d7b4678177907","status":"draft","text":"Kau terbukti layak mendapat tempat di balai ini. Dengan senang hati kunyatakan kau sebagai archer guild kami."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_42","src":"9d9136b9fcddb9f5","status":"draft","text":"Sebagai sesama penempuh jalan ini, mari kita bersama-sama mengejar penguasaan seni kita yang lebih tinggi."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_43","src":"d4abbb9759605c4d","status":"draft","text":"Nah, meski kau sudah menjadi anggota Archers' Guild, jangan harap para seniormu akan memanjakanmu. Kau sendirilah yang harus mencari pengalaman untuk berkembang sebagai archer."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_44","src":"83b1c79cc028745b","status":"draft","text":"Karena itu, kuberikan log perburuan ini. Di dalamnya tertulis nama-nama makhluk yang pantas menjadi tantangan bagimu. Kalau kau kehilangan arah, bukalah log itu."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_45","src":"4ba94df020de0548","status":"draft","text":"Sebagai langkah pertama, latihlah teknik yang benar. Lepaskan anak panah demi anak panah, perhatikan betul sikap tubuhmu, sampai gerakan itu mendarah daging."}
+{"key":"TEXT_CLSARC000_00021_LUCIANE_000_46","src":"b70f68c80ce70754","status":"draft","text":"Bila menarik tali busur sudah sewajar menarik napas, dan dunia terasa lebih jernih saat dipandang dari balik batang panah, kembalilah kepadaku. Hati-hati di jalan, murid mudaku."}
+{"key":"TEXT_CLSARC000_00021_SYSTEM_000_50","src":"bd73ddedef2f7083","status":"draft","text":"Quest archer berikutnya bisa diambil dari Luciane setelah mencapai level 5."}

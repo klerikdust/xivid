@@ -1,0 +1,28 @@
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_1","src":"8a991ef61d603998","status":"draft","text":"Selamat datang, pengelana. Inilah penginapan sederhana Gridania, Roost."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_2","src":"e9eb797e45437a7a","status":"draft","text":"Saya sungguh minta maaf, tapi saya tidak bisa memberi Anda kamar tanpa izin langsung dari Ibu Miounne."}
+{"key":"TEXT_WARPINNGRIDANIA_Q1_000_1","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_WARPINNGRIDANIA_A1_000_1","src":"a5ab8705a6e22ba0","status":"draft","text":"Tanya soal Roost."}
+{"key":"TEXT_WARPINNGRIDANIA_A1_000_2","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_3","src":"5596d31b88266054","status":"draft","text":"Sudah bertahun-tahun para pengunjung kota indah kami berdatangan ke penginapan ini, yakin akan mendapat sambutan hangat."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_4","src":"9e1b66b76384dd1d","status":"draft","text":"Petualang itu bagaikan burung perantau, yang butuh tempat untuk mengistirahatkan sayapnya yang lelah."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_5","src":"d0fa2dcbec840b99","status":"draft","text":"Sayangnya, akibat Calamity dan kelangkaan yang menyusul, kami terpaksa memberlakukan aturan ketat: hanya sahabat tepercaya Gridania yang boleh menikmati keramahan kami. Persediaan kami yang terbatas tidak mengizinkan lebih dari itu."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_6","src":"b7908143f0d1725e","status":"draft","text":"Jadi, kalau Anda ingin memakai fasilitas kami, kami mohon Anda ikut membantu pemulihan negeri dengan menolong warga kami."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_10","src":"d56ce67312941c1a","status":"draft","text":"Apa yang bisa kami bantu <if([gnum11<12],<if([gnum11<4],malam ini,pagi ini)>,<if([gnum11<17],hari ini,malam ini)>)>?"}
+{"key":"TEXT_WARPINNGRIDANIA_Q2_000_1","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_WARPINNGRIDANIA_A2_000_1","src":"5f15fd48e5f8dd47","status":"draft","text":"Beristirahat di kamar penginapan."}
+{"key":"TEXT_WARPINNGRIDANIA_A2_000_2","src":"caa38412bc7a8a37","status":"draft","text":"Tanya soal <colortype(500)><edgecolortype(501)>beristirahat<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_WARPINNGRIDANIA_A2_000_3","src":"0392c9ed924f7215","status":"draft","text":"Tanya soal aturan penginapan."}
+{"key":"TEXT_WARPINNGRIDANIA_A2_000_4","src":"a5ab8705a6e22ba0","status":"draft","text":"Tanya soal Roost."}
+{"key":"TEXT_WARPINNGRIDANIA_A2_000_5","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_11","src":"a9e4e960c39fd03f","status":"draft","text":"Semoga Anda betah menginap di sini."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_12","src":"c23a67ecd3a3d5e6","status":"draft","text":"Kami di Roost percaya, petualangan Anda akan jauh lebih memuaskan kalau dihadapi dengan badan segar. Silakan beristirahat di kamar kami yang nyaman setiap kali Anda berada di Gridania."}
+{"key":"TEXT_WARPINNGRIDANIA_SYSTEM_000_13","src":"96463825c02fffc5","status":"draft","text":"Memasuki kamar penginapan memberimu status <colortype(500)><edgecolortype(501)>beristirahat<edgecolortype(0)><colortype(0)>. Artinya, kamu sedang mengumpulkan <colortype(500)><edgecolortype(501)>bonus istirahat<edgecolortype(0)><colortype(0)> sedikit demi sedikit. Kalau kamu log out di dalam kamar penginapan, prosesnya terus berjalan selama kamu offline."}
+{"key":"TEXT_WARPINNGRIDANIA_SYSTEM_000_14","src":"f5608d16fcb9c56e","status":"draft","text":"Selama bonus istirahat aktif, EXP dari pertempuran, synthesis, dan gathering bertambah 50%."}
+{"key":"TEXT_WARPINNGRIDANIA_SYSTEM_000_15","src":"a87e8c5c8d9c521e","status":"draft","text":"Saat kamu mendapat EXP, bonus istirahatmu berkurang secara sebanding."}
+{"key":"TEXT_WARPINNGRIDANIA_SYSTEM_000_16","src":"c6f1dc5e789b1ce1","status":"draft","text":"Setelah bonus istirahatmu habis, jumlah EXP yang kamu dapat kembali normal."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_17","src":"5f42f4d92845a838","status":"draft","text":"Demi kenyamanan tamu lain, kami mohon Anda tidak membuat kebisingan atau keributan selama menginap di sini."}
+{"key":"TEXT_WARPINNGRIDANIA_SYSTEM_000_18","src":"6f3b449cf0f10066","status":"draft","text":"Synthesis, perbaikan, dan pemasangan materia tidak bisa dilakukan di dalam kamar penginapan."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_19","src":"eae6d2e891545178","status":"draft","text":"Pengunjung kota indah kami pasti mencari penginapan di Roost, ingin mencicipi keramahan kami yang termasyhur."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_20","src":"cb1c7113505ce9a8","status":"draft","text":"Petualang itu bagaikan burung perantau, yang butuh tempat untuk mengistirahatkan sayapnya yang lelah."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_21","src":"7c6b0d778a8163c8","status":"draft","text":"Entah Anda ingin merenung dalam ketenangan atau melupakan beban di ranjang yang empuk, saya yakin kamar kami akan berkenan di hati Anda."}
+{"key":"TEXT_WARPINNGRIDANIA_ANTOINAUT_000_22","src":"6a6aec3d850d4678","status":"draft","text":"Petualang memang pada dasarnya tidak bisa diam dan enggan menyia-nyiakan sesaat pun, tapi ingatlah bahwa istirahat itu penting bagi kesehatan."}

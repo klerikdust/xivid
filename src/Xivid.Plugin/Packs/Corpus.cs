@@ -9,6 +9,7 @@ using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
+using System.Threading.Tasks;
 using Lumina.Data;
 using Lumina.Data.Structs.Excel;
 using Lumina.Excel;
@@ -32,13 +33,14 @@ internal static partial class Corpus
     /// <summary>Put before a draft when drafts are marked. The game's own texts use it, so its fonts have it.</summary>
     public const string DraftMark = "※ ";
 
-    /// <summary>How many texts of a row any list or quest needs, counted from the first.</summary>
-    private const int MostTexts = 5;
-
     /// <summary>The key of a quest's title. The game gives keys only to the lines inside a quest.</summary>
     private const string TitleKey = "TITLE";
 
-    /// <summary>The game's lists that a file can translate, by the file's name. The keys are row numbers.</summary>
+    /// <summary>
+    /// How to read the game's lists, by the name of the file that translates them. A list that is not named here holds
+    /// texts of the interface, and its first text is the one meant. The keys are row numbers. A key such as "120.1"
+    /// is another text of that row, counted from 0.
+    /// </summary>
     private static readonly Dictionary<string, GameList> Lists = new()
     {
         ["ActionTransient"] = new("ActionTransient", 0, TextKind.SkillDescription, "Action"),
@@ -67,19 +69,7 @@ internal static partial class Corpus
         ["ExtraCommand.Names"] = new("ExtraCommand", 0, TextKind.ActionsWindow, "ExtraCommand"),
         ["BgcArmyAction"] = new("BgcArmyAction", 0, TextKind.ActionsWindow, "BgcArmyAction"),
         ["Perform"] = new("Perform", 1, TextKind.ActionsWindow, "Perform") { NameText = 1 },
-        ["Addon"] = Interface("Addon"),
-        ["AchievementCategory"] = Interface("AchievementCategory"),
-        ["AchievementKind"] = Interface("AchievementKind"),
-        ["AddonTransient"] = Interface("AddonTransient"),
-        ["BannerObtainHintType"] = Interface("BannerObtainHintType"),
         ["BaseParam"] = Interface("BaseParam", 1),
-        ["CharaCardDesignCategory"] = Interface("CharaCardDesignCategory"),
-        ["CharaCardPlayStyle"] = Interface("CharaCardPlayStyle"),
-        ["ChatBubbleType"] = Interface("ChatBubbleType"),
-        ["CircleActivity"] = Interface("CircleActivity"),
-        ["ClassJobCategory"] = Interface("ClassJobCategory"),
-        ["ColorFilter"] = Interface("ColorFilter"),
-        ["CompanionMove"] = Interface("CompanionMove"),
         ["CompanyAction"] = Interface("CompanyAction", 1),
         ["ConfigKey"] = Interface("ConfigKey", 1),
         ["ContentRoulette"] = Interface("ContentRoulette", 3),
@@ -87,58 +77,54 @@ internal static partial class Corpus
         ["ContentRoulette.ShortNames"] = Interface("ContentRoulette", 1),
         ["ContentRoulette.Types"] = Interface("ContentRoulette", 4),
         ["ContentsNote"] = Interface("ContentsNote", 1),
-        ["ContentsNoteCategory"] = Interface("ContentsNoteCategory"),
-        ["ContentType"] = Interface("ContentType"),
-        ["ContentUICategory"] = Interface("ContentUICategory"),
-        ["DisposalShopFilterType"] = Interface("DisposalShopFilterType"),
-        ["EmoteCategory"] = Interface("EmoteCategory"),
-        ["FCActivity"] = Interface("FCActivity"),
-        ["FCActivityCategory"] = Interface("FCActivityCategory"),
-        ["FCAuthority"] = Interface("FCAuthority"),
-        ["FCAuthorityCategory"] = Interface("FCAuthorityCategory"),
-        ["FCProfile"] = Interface("FCProfile"),
-        ["FCReputation"] = Interface("FCReputation"),
         ["FCRights"] = Interface("FCRights", 1),
         ["FCRights.Names"] = Interface("FCRights"),
-        ["FieldMarker"] = Interface("FieldMarker"),
-        ["FurnitureCatalogCategory"] = Interface("FurnitureCatalogCategory"),
-        ["GCShopItemCategory"] = Interface("GCShopItemCategory"),
-        ["GroupPoseStampCategory"] = Interface("GroupPoseStampCategory"),
-        ["GuidePageString"] = Interface("GuidePageString"),
-        ["GuideTitle"] = Interface("GuideTitle"),
-        ["HousingAppeal"] = Interface("HousingAppeal"),
-        ["HousingMateAuthority"] = Interface("HousingMateAuthority"),
-        ["HousingPlacement"] = Interface("HousingPlacement"),
-        ["HousingUnplacement"] = Interface("HousingUnplacement"),
-        ["HowToCategory"] = Interface("HowToCategory"),
-        ["Hud"] = Interface("Hud"),
-        ["ItemSearchCategory"] = Interface("ItemSearchCategory"),
-        ["ItemSpecialBonus"] = Interface("ItemSpecialBonus"),
         ["ItemSpecialBonus.Sets"] = Interface("ItemSpecialBonus", 1),
-        ["ItemUICategory"] = Interface("ItemUICategory"),
-        ["JournalSection"] = Interface("JournalSection"),
-        ["LogFilter"] = Interface("LogFilter"),
-        ["Marker"] = Interface("Marker"),
-        ["MateAuthorityCategory"] = Interface("MateAuthorityCategory"),
-        ["MinionSkillType"] = Interface("MinionSkillType"),
-        ["MultipleHelp"] = Interface("MultipleHelp"),
         ["MultipleHelpString"] = Interface("MultipleHelpString", 1),
         ["MultipleHelpString.Titles"] = Interface("MultipleHelpString"),
-        ["NotebookDivisionCategory"] = Interface("NotebookDivisionCategory"),
-        ["OrchestrionCategory"] = Interface("OrchestrionCategory"),
-        ["PerformTransient"] = Interface("PerformTransient"),
-        ["QuestRedoChapterUITab"] = Interface("QuestRedoChapterUITab"),
-        ["TofuEditParam"] = Interface("TofuEditParam"),
-        ["TofuObjectCategory"] = Interface("TofuObjectCategory"),
-        ["TofuPreset"] = Interface("TofuPreset"),
-        ["TofuPresetCategory"] = Interface("TofuPresetCategory"),
         ["WebGuidance"] = Interface("WebGuidance", 2),
-        ["XBMActionEffectType"] = Interface("XBMActionEffectType"),
-        ["XBMActionTarget"] = Interface("XBMActionTarget"),
-        ["XBMElement"] = Interface("XBMElement"),
-        ["XBMItemType"] = Interface("XBMItemType"),
         ["XBMScoreBonus"] = Interface("XBMScoreBonus", 1),
         ["LogMessage"] = Interface("LogMessage") with { Kind = TextKind.Notification },
+        ["AirshipExplorationLog"] = Interface("AirshipExplorationLog") with { Kind = TextKind.Notification },
+        ["SubmarineExplorationLog"] = Interface("SubmarineExplorationLog") with { Kind = TextKind.Notification },
+        ["FishingSpot"] = Interface("FishingSpot") with { Kind = TextKind.Notification },
+        ["TextCommand"] = Interface("TextCommand", 2),
+        ["CustomTalk"] = Interface("CustomTalk", 31),
+        ["ChocoboRaceAbility"] = Interface("ChocoboRaceAbility", 1),
+        ["ChocoboRaceItem"] = Interface("ChocoboRaceItem", 1),
+        ["TripleTriadRule"] = Interface("TripleTriadRule", 1),
+        ["GoldSaucerArcadeMachine"] = Interface("GoldSaucerArcadeMachine", 1),
+        ["CompleteJournal"] = Interface("CompleteJournal") with { Kind = TextKind.QuestTitle },
+        ["DefaultTalk"] = new("DefaultTalk", 0, TextKind.Conversation, null),
+        ["GoldSaucerTalk"] = new("GoldSaucerTalk", 0, TextKind.Conversation, null),
+        ["HalloweenNpcSelect"] = new("HalloweenNpcSelect", 0, TextKind.Conversation, null),
+        ["Warp"] = new("Warp", 0, TextKind.Conversation, null),
+        ["NpcYell"] = new("NpcYell", 0, TextKind.Shout, null),
+        ["Balloon"] = new("Balloon", 0, TextKind.Shout, null),
+        ["InstanceContentTextData"] = new("InstanceContentTextData", 0, TextKind.DutyText, null),
+        ["PublicContentTextData"] = new("PublicContentTextData", 0, TextKind.DutyText, null),
+        ["ContentTalk"] = new("ContentTalk", 0, TextKind.DutyText, null),
+        ["GimmickBill"] = new("GimmickBill", 0, TextKind.DutyText, null),
+        ["GimmickYesNo"] = new("GimmickYesNo", 0, TextKind.DutyText, null),
+        ["GuildOrder"] = new("GuildOrder", 0, TextKind.DutyText, null),
+        ["Fate"] = new("Fate", 1, TextKind.Fate, "Fate"),
+        ["FateEvent"] = new("FateEvent", 0, TextKind.Fate, null),
+        ["Leve"] = new("Leve", 1, TextKind.Levequest, "Leve"),
+        ["LeveClient"] = new("LeveClient", 0, TextKind.Levequest, null),
+        ["GuildleveAssignmentTalk"] = new("GuildleveAssignmentTalk", 0, TextKind.Levequest, null),
+        ["CraftLeveTalk"] = new("CraftLeveTalk", 0, TextKind.Levequest, null),
+        ["LeveString"] = new("LeveString", 0, TextKind.Levequest, null),
+        ["Item"] = new("Item", 2, TextKind.ItemDescription, "Item") { NameText = 3 },
+        ["EventItemHelp"] = new("EventItemHelp", 0, TextKind.ItemDescription, "EventItem") { NameText = 2 },
+        ["FishParameter"] = new("FishParameter", 0, TextKind.ItemDescription, null),
+        ["CompanionTransient"] = new("CompanionTransient", 0, TextKind.ItemDescription, "Companion"),
+        ["MountTransient"] = new("MountTransient", 0, TextKind.ItemDescription, "Mount"),
+        ["OrnamentTransient"] = new("OrnamentTransient", 0, TextKind.ItemDescription, "Ornament"),
+        ["Glasses"] = new("Glasses", 2, TextKind.ItemDescription, "Glasses") { NameText = 3 },
+        ["Orchestrion"] = new("Orchestrion", 1, TextKind.ItemDescription, "Orchestrion"),
+        ["TripleTriadCard"] = new("TripleTriadCard", 2, TextKind.ItemDescription, "TripleTriadCard"),
+        ["Achievement"] = new("Achievement", 1, TextKind.Achievement, "Achievement"),
+        ["Adventure"] = new("Adventure", 1, TextKind.Achievement, "Adventure"),
     };
 
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web)
@@ -147,6 +133,9 @@ internal static partial class Corpus
         RespectNullableAnnotations = true,
         RespectRequiredConstructorParameters = true,
     };
+
+    /// <summary>How many files are read at the same time. The game needs the rest of the processor.</summary>
+    private static readonly ParallelOptions AtOnce = new() { MaxDegreeOfParallelism = Math.Clamp(Environment.ProcessorCount / 2, 1, 4) };
 
     private static readonly MacroStringParseOptions Strict = new(UtfEnumeratorFlags.Default, MacroStringParseExceptionMode.Throw);
 
@@ -165,6 +154,10 @@ internal static partial class Corpus
     }
 
     private static GameList Interface(string sheet, int text = 0) => new(sheet, text, TextKind.Interface, null);
+
+    /// <param name="Language">The language the game runs in. The text files follow the English in every language.</param>
+    /// <param name="Sheets">The names of the game's lists, such as "custom/000/RegFstAdvGuild_00005", by their last part. Where two share it, the second has its folder before it.</param>
+    private sealed record GameFiles(ExcelModule Excel, Language Language, IReadOnlyDictionary<string, string> Sheets);
 
     private sealed record GameText(string Sheet, uint Row, int Offset, ReadOnlySeString English)
     {
@@ -194,17 +187,28 @@ internal static partial class Corpus
     }
 
     /// <summary>A line with a problem is left out, so the game keeps its own text. The others are not affected.</summary>
-    /// <param name="language">The language the game runs in. The text files follow the English in every language.</param>
     public static (List<Pack> Packs, List<string> Problems) Read(string folder, ExcelModule excel, Language language, IReadOnlySet<string> packsOff, bool markDrafts)
     {
         List<Pack> packs = [];
         List<string> problems = [];
+        Dictionary<string, string> sheets = [];
+        foreach (var sheet in excel.SheetNames.OrderBy(sheet => sheet.Contains('/')))
+        {
+            var last = sheet[(sheet.LastIndexOf('/') + 1)..];
+            if (!sheets.TryAdd(last, sheet))
+            {
+                // A conversation can have the name of a list: "leve/GuildleveAssignment" is in "leve.GuildleveAssignment.jsonl".
+                sheets.TryAdd($"{sheet[..sheet.IndexOf('/')]}.{last}", sheet);
+            }
+        }
+
+        var game = new GameFiles(excel, language, sheets);
         foreach (var file in Directory.EnumerateFiles(folder, "pack.json", SearchOption.AllDirectories).Order(StringComparer.Ordinal))
         {
             try
             {
                 var pack = JsonSerializer.Deserialize<Pack>(File.ReadAllText(file), Json) ?? throw new InvalidDataException("The file is empty.");
-                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(pack, Path.GetDirectoryName(file)!, excel, language, markDrafts, problems) });
+                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(pack, Path.GetDirectoryName(file)!, game, markDrafts, problems) });
             }
             catch (Exception exception)
             {
@@ -215,47 +219,58 @@ internal static partial class Corpus
         return (packs, problems);
     }
 
-    private static List<Line> ReadLines(Pack pack, string folder, ExcelModule excel, Language language, bool markDrafts, List<string> problems)
+    private static List<Line> ReadLines(Pack pack, string folder, GameFiles game, bool markDrafts, List<string> problems)
+    {
+        // A region has more than a hundred quests, each with a list of its own in the game files.
+        var files = Directory.EnumerateFiles(folder, "*.jsonl").Order(StringComparer.Ordinal).ToArray();
+        var read = new (List<Line> Lines, List<string> Problems)[files.Length];
+        Parallel.For(0, files.Length, AtOnce, i => read[i] = ReadFile(pack, files[i], game, markDrafts));
+        problems.AddRange(read.SelectMany(file => file.Problems));
+        return [.. read.SelectMany(file => file.Lines)];
+    }
+
+    private static (List<Line> Lines, List<string> Problems) ReadFile(Pack pack, string file, GameFiles game, bool markDrafts)
     {
         List<Line> lines = [];
-        foreach (var file in Directory.EnumerateFiles(folder, "*.jsonl").Order(StringComparer.Ordinal))
+        List<string> problems = [];
+        var name = Path.GetFileNameWithoutExtension(file);
+        Source source;
+        string[] entries;
+        try
         {
-            var name = Path.GetFileNameWithoutExtension(file);
-            Source source;
-            string[] entries;
-            try
+            source = Lists.TryGetValue(name, out var list) ? ListSource(game.Excel, name, list, pack)
+                : !game.Sheets.TryGetValue(name, out var sheet) ? throw new InvalidDataException("The game has no list of this name.")
+                : !sheet.Contains('/') ? ListSource(game.Excel, name, Interface(sheet), pack)
+                : sheet.StartsWith("quest/", StringComparison.Ordinal) ? QuestSource(game.Excel, name, sheet, pack)
+                : ScriptSource(game.Excel, name, sheet, pack);
+            entries = File.ReadAllLines(file);
+        }
+        catch (Exception exception)
+        {
+            return ([], [$"{Path.GetFileName(file)}: {exception.Message}"]);
+        }
+
+        for (var i = 0; i < entries.Length; i++)
+        {
+            if (string.IsNullOrWhiteSpace(entries[i]))
             {
-                source = Lists.ContainsKey(name) ? ListSource(excel, name, pack) : QuestSource(excel, name);
-                entries = File.ReadAllLines(file);
-            }
-            catch (Exception exception)
-            {
-                problems.Add($"{Path.GetFileName(file)}: {exception.Message}");
                 continue;
             }
 
-            for (var i = 0; i < entries.Length; i++)
+            try
             {
-                if (string.IsNullOrWhiteSpace(entries[i]))
-                {
-                    continue;
-                }
-
-                try
-                {
-                    lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, source, excel, language, markDrafts));
-                }
-                catch (Exception exception)
-                {
-                    problems.Add($"{Path.GetFileName(file)}, line {i + 1}: {exception.Message}");
-                }
+                lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, source, game, markDrafts));
+            }
+            catch (Exception exception)
+            {
+                problems.Add($"{Path.GetFileName(file)}, line {i + 1}: {exception.Message}");
             }
         }
 
-        return lines;
+        return (lines, problems);
     }
 
-    private static Line Match(Entry entry, Source source, ExcelModule excel, Language language, bool markDrafts)
+    private static Line Match(Entry entry, Source source, GameFiles game, bool markDrafts)
     {
         var found = source.Find(entry.Key) ?? throw new InvalidDataException($"The game has no text {entry.Key} in {source.Name}.");
         if (Fingerprint(found.English.Data.Span) != entry.Src)
@@ -288,7 +303,7 @@ internal static partial class Corpus
             Sheet = found.Sheet.ToLowerInvariant(),
             Row = found.Row,
             Offset = found.Offset,
-            Original = excel.GetSheet<RawRow>(language, found.Sheet).GetRow(found.Row).ReadString((nuint)found.Offset).Data.ToArray(),
+            Original = game.Excel.GetSheet<RawRow>(game.Language, found.Sheet).GetRow(found.Row).ReadString((nuint)found.Offset).Data.ToArray(),
             Replacement = ReadOnlySeString.FromMacroString(text.AsSpan(), Strict).Data.ToArray(),
             EnglishText = Readable(englishText),
             IndonesianText = Readable(entry.Text),
@@ -296,21 +311,20 @@ internal static partial class Corpus
     }
 
     /// <summary>A quest's title and lines, straight from the game files.</summary>
-    private static Source QuestSource(ExcelModule excel, string quest)
+    private static Source QuestSource(ExcelModule excel, string quest, string sheet, Pack pack)
     {
-        // The lines of "ManSea001_00107" are in the sheet "quest/001/ManSea001_00107", as pairs of key and text.
-        // Its title is in row 0x10000 + 107 of the sheet "Quest", as the first text, followed by the quest's name.
-        Dictionary<string, GameText> texts = [];
-        var sheet = $"quest/{quest[^5..^2]}/{quest}";
-        foreach (var row in excel.GetSheet<RawRow>(Language.English, sheet))
+        // The title of "ManSea001_00107" is in row 0x10000 + 107 of the sheet "Quest", as the first text, followed by
+        // the quest's name. A few scripts, such as the arrival in the first city, have no title there.
+        var texts = Script(excel, sheet);
+        var name = $"{pack.Expansion} / {pack.Group} / {pack.Name} ({quest})";
+        if (excel.GetSheet<RawRow>(Language.English, "Quest").TryGetRow(0x10000 + uint.Parse(quest[^5..], CultureInfo.InvariantCulture), out var row)
+            && Text(row, "Quest", 1)?.English.ExtractText() == quest && Text(row, "Quest", 0) is { } title)
         {
-            var line = FirstTexts(row, sheet);
-            texts[line[0].English.ExtractText()] = line[1];
+            texts[TitleKey] = title;
+            name = $"{title.English.ExtractText()} ({quest})";
         }
 
-        var title = FirstTexts(excel.GetSheet<RawRow>(Language.English, "Quest").GetRow(0x10000 + uint.Parse(quest[^5..], CultureInfo.InvariantCulture)), "Quest");
-        texts[TitleKey] = title[1].English.ExtractText() == quest ? title[0] : throw new InvalidDataException("The quest's title was not found.");
-        return new Source($"{title[0].English.ExtractText()} ({quest})", key =>
+        return new Source(name, key =>
         {
             if (!texts.TryGetValue(key, out var text))
             {
@@ -322,10 +336,49 @@ internal static partial class Corpus
         });
     }
 
-    /// <summary>The texts of one of the <see cref="Lists"/>, straight from the game files.</summary>
-    private static Source ListSource(ExcelModule excel, string list, Pack pack)
+    /// <summary>The lines of a cutscene, a duty or a conversation outside quests, straight from the game files.</summary>
+    private static Source ScriptSource(ExcelModule excel, string name, string sheet, Pack pack)
     {
-        var from = Lists[list];
+        var kind = sheet[..sheet.IndexOf('/')] switch
+        {
+            "cut_scene" or "opening" => TextKind.Cutscene,
+            "content" or "dungeon" or "guild_order" or "raid" => TextKind.DutyText,
+            "leve" => TextKind.Levequest,
+            _ => TextKind.Conversation,
+        };
+        var texts = Script(excel, sheet);
+        return new Source($"{pack.Expansion} / {pack.Group} / {pack.Name} ({name})", key =>
+        {
+            if (!texts.TryGetValue(key, out var text))
+            {
+                return null;
+            }
+
+            // The menus and system messages of these files are named freely, so only what looks like a speaker is one.
+            var speaker = KeyPattern().Match(key).Groups[1].Value;
+            var isSpeaker = speaker.Length > 0 && !speaker.Contains('_') && !SystemPattern().IsMatch(speaker) && !ChoicePattern().IsMatch(speaker);
+            return text with { Kind = kind, Label = isSpeaker ? speaker[0] + speaker[1..].ToLowerInvariant() : "" };
+        });
+    }
+
+    /// <summary>The texts of a list whose rows are pairs of key and text, by key.</summary>
+    private static Dictionary<string, GameText> Script(ExcelModule excel, string sheet)
+    {
+        Dictionary<string, GameText> texts = [];
+        foreach (var row in excel.GetSheet<RawRow>(Language.English, sheet))
+        {
+            if (Text(row, sheet, 0) is { } key && Text(row, sheet, 1) is { } text)
+            {
+                texts[key.English.ExtractText()] = text;
+            }
+        }
+
+        return texts;
+    }
+
+    /// <summary>The texts of one of the <see cref="Lists"/>, straight from the game files.</summary>
+    private static Source ListSource(ExcelModule excel, string name, GameList from, Pack pack)
+    {
         RawRow? Row(string sheet, uint id) => excel.GetSheet<RawRow>(Language.English, sheet).TryGetRow(id, out var row) ? row : null;
         string Name(uint id)
         {
@@ -339,19 +392,34 @@ internal static partial class Corpus
                 id = Row(from.NamesBy, id) is { } link ? Convert.ToUInt32(link.ReadColumn(0), CultureInfo.InvariantCulture) : 0;
             }
 
-            return Row(from.Names, id) is { } row ? FirstTexts(row, from.Names)[from.NameText].English.ExtractText() : "";
+            return Row(from.Names, id) is { } row ? Text(row, from.Names, from.NameText)?.English.ExtractText() ?? "" : "";
         }
 
-        return new Source($"{pack.Expansion} / {pack.Group} / {pack.Name} ({list})", key =>
-            uint.TryParse(key, NumberStyles.None, CultureInfo.InvariantCulture, out var id) && Row(from.Sheet, id) is { } row
-                ? FirstTexts(row, from.Sheet)[from.Text] with { Kind = from.Kind, Label = Name(id) }
-                : null);
+        return new Source($"{pack.Expansion} / {pack.Group} / {pack.Name} ({name})", key =>
+        {
+            var parts = key.Split('.');
+            var text = from.Text;
+            return parts.Length <= 2 && uint.TryParse(parts[0], NumberStyles.None, CultureInfo.InvariantCulture, out var id)
+                && (parts.Length == 1 || int.TryParse(parts[1], NumberStyles.None, CultureInfo.InvariantCulture, out text))
+                && Row(from.Sheet, id) is { } row && Text(row, from.Sheet, text) is { } found
+                    ? found with { Kind = from.Kind, Label = Name(id) }
+                    : null;
+        });
     }
 
-    /// <summary>The first <see cref="MostTexts"/> texts of a row.</summary>
-    private static GameText[] FirstTexts(RawRow row, string sheet)
-        => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(MostTexts)
-            .Select(column => new GameText(sheet, row.RowId, column.Offset, row.ReadString((nuint)column.Offset)))];
+    /// <summary>One of the texts of a row, counted from 0, or null when it has fewer.</summary>
+    private static GameText? Text(RawRow row, string sheet, int index)
+    {
+        foreach (var column in row.Columns)
+        {
+            if (column.Type == ExcelColumnDataType.String && index-- == 0)
+            {
+                return new GameText(sheet, row.RowId, column.Offset, row.ReadString((nuint)column.Offset));
+            }
+        }
+
+        return null;
+    }
 
     internal static string Fingerprint(ReadOnlySpan<byte> english) => Convert.ToHexStringLower(SHA256.HashData(english))[..16];
 
@@ -372,15 +440,25 @@ internal static partial class Corpus
         {
             "SEQ" => (TextKind.Journal, ""),
             "TODO" => (TextKind.Objective, ""),
-            "SYSTEM" => (TextKind.System, ""),
-            ['Q' or 'A', >= '0' and <= '9', ..] => (TextKind.Choice, ""),
+            var name when SystemPattern().IsMatch(name) => (TextKind.System, ""),
+            var name when ChoicePattern().IsMatch(name) => (TextKind.Choice, ""),
             { Length: > 0 } speaker => (TextKind.Dialogue, speaker[0] + speaker[1..].ToLowerInvariant()),
             _ => throw new InvalidDataException($"{key} is not a key this version knows."),
         };
     }
 
-    [GeneratedRegex(@"^TEXT_[A-Z0-9]+_\d+_(.+?)(?:_\d+)*$")]
+    // The game writes a few keys in another way: "TEXT_ClsAcn101_00457_...", "TEXT_SUBSEA117_00414AHTBYRM_...".
+    // Lines during a fight are "QIB_001_OBORO_BATTLETALK_DEAD", its objectives "QIB_001_TODO" or "QIB_TODO001".
+    [GeneratedRegex(@"^TEXT_[A-Za-z0-9]+_\d{5}_?(?:QIB_)?(?:SCENE\d+_)?(?:\d+_)?(.+?)(?:_BATTLETALK.*)?(?:(?<=TODO)\d+)?(?:_\d+)*$")]
     private static partial Regex KeyPattern();
+
+    // Messages of the game itself, with the game's own spelling mistakes, and the question of a yes-or-no window.
+    [GeneratedRegex("^(?:SYS|SYSTEM|SYSTEMS|SYSYTEM|SYSTE|SISTEM|SYSMES|POPMESSAGE|(?:POP|ACCESS|RECTERROR)_MESSAGE|CHOCOBO_PROMPT_.+|.+_YESNO_TITLE)$")]
+    private static partial Regex SystemPattern();
+
+    // "Q1" and "A2", also after a name, and the two answers of a yes-or-no window.
+    [GeneratedRegex(@"^(?:.+_)?[QA]\d+$|_YESNO_(?:YES|NO)$")]
+    private static partial Regex ChoicePattern();
 
     // The codes, and the values they take from the game, such as "if" and "gnum72" in "<if([gnum72>=84],180,150)>".
     // "\<sigh>" is plain text: only an unescaped bracket starts a code.

@@ -1,0 +1,19 @@
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_NONE","src":"d0dc882adb286abf","status":"draft","text":"Tidak ada apa-apa di pot bunga ini."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_END_EVENT","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_SET_SEED","src":"6d0f569d757b7fde","status":"draft","text":"Tanam Benih"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_SET_FERTILIZER","src":"fd29851c1ea29d25","status":"draft","text":"Pupuk Tanaman"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_CARE","src":"2ae911512827e065","status":"draft","text":"Rawat Tanaman"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_DISPOSE","src":"3b293e2f020b2535","status":"draft","text":"Singkirkan Tanaman"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_HARVEST","src":"fc0ee87732d54706","status":"draft","text":"Panen Tanaman"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_DEAD","src":"1d04e8ee7768cfc0","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini sudah tak tertolong."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_VIGOROUS","src":"fdb7e80825dffbad","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini tumbuh dengan baik."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_DEPRESSED","src":"dd65b3ef6304b4c5","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini agak layu..."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_RIPE","src":"aa7400935cccf79d","status":"draft","text":"<sheet(Item,lnum1,9)><br>Tanaman ini siap dipanen."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_ASK_DISPOSE","src":"cd6e73833e241cc8","status":"draft","text":"Apakah kamu yakin mau menyingkirkan tanaman ini?"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_ASK_DISPOSE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_ASK_DISPOSE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_FLOWER_VIGOROUS","src":"d140c7e06879cf12","status":"draft","text":"<lower(<sheet(Item,lnum1,9)>)> sudah berakar, dan tanamannya tumbuh subur."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_TALK_FLOWER_DEPRESSED","src":"18c21a0aab28038d","status":"draft","text":"<lower(<sheet(Item,lnum1,9)>)> sudah berakar, tetapi tanamannya tampak kurang sehat..."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_FLOWER_PREDICT","src":"5eeb1838558c86e4","status":"draft","text":"Mungkin tanaman ini akan menghasilkan <switch(lnum1,bunga merah,bunga biru,bunga kuning,bunga hijau,bunga jingga,bunga ungu,bunga\\, tetapi entah apa warnanya)>..."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_FLOWER_PREDICT_UNKNOWN","src":"908e4b8110965877","status":"draft","text":"Mungkin tanaman ini akan menghasilkan bunga <switch(lnum1,merah,biru,kuning,hijau,jingga,ungu)>, atau mungkin bunga dengan warna yang lebih tak biasa..."}
+{"key":"TEXT_HOUFURPLANTPOT_00331_FLOWERED","src":"93c8e45ff9901ef9","status":"draft","text":"<sheet(Item,lnum1,9)><br>Bunga ini sedang mekar."}

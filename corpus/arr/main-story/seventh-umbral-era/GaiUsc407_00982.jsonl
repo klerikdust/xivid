@@ -1,0 +1,18 @@
+{"key":"TITLE","src":"83dc42248c1a1bfd","status":"draft","text":"Harapan di Monument Tower"}
+{"key":"TEXT_GAIUSC407_00982_SEQ_00","src":"4f32b33ef273c5cc","status":"draft","text":"Wedge sangat mencemaskan rekannya yang hilang."}
+{"key":"TEXT_GAIUSC407_00982_SEQ_01","src":"b67db45fd66fab79","status":"draft","text":"Wedge memohon kepadamu untuk mencari Biggs, yang masih sendirian di tengah hawa dingin dengan musuh di belakangnya. Mungkin salah satu orang Ishgard yang bertugas di Monument Tower melihat sesuatu. Mulailah dengan bertanya kepada Abelie."}
+{"key":"TEXT_GAIUSC407_00982_SEQ_02","src":"b7cffbe59a11b916","status":"draft","text":"Abelie tidak melihat Biggs, tetapi menurutnya, orang itu mungkin berlindung di Fury's Gaze, di selatan Monument Tower. Karena tidak ada petunjuk yang lebih baik, pergilah ke sana dan selidiki."}
+{"key":"TEXT_GAIUSC407_00982_SEQ_03","src":"9b6f74fbb214b2ed","status":"draft","text":"Pencarianmu di Fury's Gaze hanya menghasilkan pertarungan dengan arwah-arwah pendendam. Lapor kembali kepada Wedge, yang menunggumu di Monument Tower."}
+{"key":"TEXT_GAIUSC407_00982_SEQ_04","src":"0b30e56541238b8b","status":"draft","text":"Wedge tertunduk kecewa mendengar laporanmu, tetapi tekad si Lalafell untuk menemukan rekannya tidak surut sedikit pun."}
+{"key":"TEXT_GAIUSC407_00982_TODO_00","src":"10e47d84e6f8e4a5","status":"draft","text":"Bicara dengan Abelie."}
+{"key":"TEXT_GAIUSC407_00982_TODO_01","src":"151f90a009de8c4e","status":"draft","text":"Pergi ke Fury's Gaze dan selidiki."}
+{"key":"TEXT_GAIUSC407_00982_TODO_02","src":"a81b66be7d48cdc0","status":"draft","text":"Lapor kepada Wedge."}
+{"key":"TEXT_GAIUSC407_00982_WEDGE_000_000","src":"fb7c895a55c92797","status":"draft","text":"Aku sudah baikan berkatmu, tapi aku tak tahan membayangkan Biggs masih sendirian kedinginan, dikejar-kejar orang Garlean."}
+{"key":"TEXT_GAIUSC407_00982_WEDGE_000_001","src":"28649df9bfd01346","status":"draft","text":"Dia memancing musuh menjauh demi aku, dan sekarang dia menderita karenanya. Aku tak enak mengandalkanmu lagi, <split(<string(gstr1)>, ,1)>, tapi maukah kau mencari Biggs?"}
+{"key":"TEXT_GAIUSC407_00982_WEDGE_000_002","src":"dbdeae6be6418f21","status":"draft","text":"Aku sama sekali tak punya bayangan di mana dia sekarang, tapi mungkin─mungkin saja─orang-orang di sini melihat sesuatu."}
+{"key":"TEXT_GAIUSC407_00982_ABELIE_000_010","src":"b7e24051e0645aa2","status":"draft","text":"Seorang Roegadyn yang pakaiannya sama dengan teman Anda? Maaf, tapi dia tidak lewat sini. Hmmm, coba saya pikir dulu..."}
+{"key":"TEXT_GAIUSC407_00982_ABELIE_000_011","src":"f14ce3a74b17c8ce","status":"draft","text":"Saya tidak mau memberi harapan berlebihan, tetapi ada gua tak jauh di selatan sini. Kami menyebutnya Fury's Gaze, dan mungkin ada baiknya Anda selidiki."}
+{"key":"TEXT_GAIUSC407_00982_ABELIE_000_012","src":"32c92b6f5d456abc","status":"draft","text":"Saya menyarankannya karena teman Anda sepertinya orang yang tidak mementingkan diri. Daripada memancing musuh ke menara ini, barangkali dia memilih melewati kami saja."}
+{"key":"TEXT_GAIUSC407_00982_WEDGE_000_030","src":"b72a19cf0d124586","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Ada yang kautemukan!?"}
+{"key":"TEXT_GAIUSC407_00982_WEDGE_000_031","src":"3d8176d8b81b55a7","status":"draft","text":"...Tidak ada di daerah ini? Yah, masuk akal juga, sih, karena dia berusaha memancing orang Garlean <italic(1)>menjauh<italic(0)> dariku. Tapi di mana dia, di tengah lautan salju dan es seluas ini?"}
+{"key":"TEXT_GAIUSC407_00982_POP_MESSAGE_000","src":"eaa4adee39686edd","status":"draft","text":"Bulu kudukmu meremang!"}

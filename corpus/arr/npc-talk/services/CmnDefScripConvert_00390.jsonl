@@ -1,0 +1,8 @@
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_TALK_GREETING_00000","src":"19ea2e69e09c850d","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Kalau Anda punya <ennoun(Item,3,lnum1,1,1)> atau <ennoun(Item,3,lnum2,1,1)>, dengan senang hati saya menukarnya masing-masing dengan <ennoun(Item,3,lnum3,1,1)> dan <ennoun(Item,3,lnum4,1,1)>."}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_ASK_SCRIP_Q000","src":"1ca9b3ff70d555ff","status":"draft","text":"Pilih scrip yang ingin kamu tukar."}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_ASK_SCRIP_A003","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_ASK_EXCHANGE_Q000","src":"833ac84c77b2129c","status":"draft","text":"Tukar <if([lnum2==1],<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> dengan <if([lnum4==1],<num(lnum4)> <ennoun(Item,3,lnum3,1,1)>,<num(lnum4)> <ennoun(Item,3,lnum3,1,1)>)>?"}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_ASK_LIMIT_Q000","src":"8f5b7e5d914b4bb3","status":"draft","text":"Peringatan: Kamu tidak akan bisa menerima semua <ennoun(Item,3,lnum1,1,1)>. Tetap lanjutkan?"}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_SYSTEM_EXCHANGE_00000","src":"6c1e7d91c5cfa1a7","status":"draft","text":"Penukaran selesai."}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_TALK_NOTOBTAINABLE_00000","src":"f10dc3eebddafa1f","status":"draft","text":"Oh? Sepertinya Anda tidak punya <ennoun(Item,3,lnum1,1,1)>..."}
+{"key":"TEXT_CMNDEFSCRIPCONVERT_00390_TALK_MAXIMUM_00000","src":"d741ad04f73322c7","status":"draft","text":"Oh? Sepertinya jumlah <ennoun(Item,3,lnum1,1,1)> Anda sudah mencapai batas maksimum..."}

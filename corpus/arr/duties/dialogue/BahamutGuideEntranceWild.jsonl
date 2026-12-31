@@ -1,0 +1,30 @@
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_ERKENRAD_000_000","src":"94d64f0169a270e1","status":"draft","text":"Bilang saja kalau siap, dan akan saya kirim Anda dan rombongan Anda ke internment hulk yang menjulur dari pecahan Burning Wall. Kalau ada pertanyaan, sekaranglah saatnya."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_Q1_000_010","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_A1_000_011","src":"e3949eebf4009fb9","status":"draft","text":"Tanya tentang Final Coil of Bahamut."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_A1_000_012","src":"039069192130f9d9","status":"draft","text":"Masuk ke <lowerhead(<sheet(InstanceContent,lnum1,3)>)>."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_A1_000_013","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_00105_Q3_000_015","src":"1bff09a02bf1d1a5","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_00105_A3_000_016","src":"2f7db191074deb1a","status":"draft","text":"Syarat masuk Final Coil of Bahamut."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_00105_A3_000_017","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_ERKENRAD_000_020","src":"23e423d129708737","status":"draft","text":"Masih ada dua internment hulk yang harus dilumpuhkan. Anda memang sudah membereskan beberapa yang lain, tapi belum tentu kali ini sama saja. Pastikan persiapan Anda matang."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_050","src":"e5eea428754f2f86","status":"draft","text":"Final Coil of Bahamut terdiri dari beberapa dungeon, yang disebut <colortype(500)><edgecolortype(501)>turn<edgecolortype(0)><colortype(0)>. Perhatikan bahwa spell Return tidak bisa dipakai di turn tertentu."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_051","src":"956f7a812b0e50e9","status":"draft","text":"Progres tiap pemain di Final Coil of Bahamut disimpan di lokasi tertentu, dan kamu bisa melanjutkan penjelajahan dari tempat terakhir."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_052","src":"0b2e86534cc18175","status":"draft","text":"Progres direset setiap <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_053","src":"f03b567c130df4c0","status":"draft","text":"Untuk masuk ke Final Coil of Bahamut, kamu harus berada dalam party berisi delapan Disciple of War atau Magic level 50 ke atas."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_054","src":"aece07c9e51741a2","status":"draft","text":"Semua anggota juga harus sudah menyelesaikan quest “Pecahan Kebenaran.”"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_055","src":"2fa505ae2860461e","status":"draft","text":"Titik awal ditentukan oleh progres ketua party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_056","src":"e1f8d640fe1027d1","status":"draft","text":"Anggota party yang progresnya belum sejauh ketua party tetap bisa ikut, asalkan memenuhi syarat masuk."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_0561","src":"cb8658c770496010","status":"draft","text":"Dalam hal ini, progres mereka akan disamakan dengan progres ketua party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_057","src":"fbe655c017e64905","status":"draft","text":"Namun, party dengan anggota yang progresnya lebih jauh daripada ketua party tidak bisa melanjutkan penjelajahan."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_058","src":"11bee5abe592bc10","status":"draft","text":"Setiap penjelajahan Final Coil of Bahamut dibatasi 90 menit (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_059","src":"88e4194958d80133","status":"draft","text":"Semua item di daftar loot pemain otomatis dipindahkan ke inventarisnya setelah semua anggota party lain meninggalkan area."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_060","src":"1e397cc50aef99c0","status":"draft","text":"Item yang tidak bisa diterima akan hilang."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_Q2_000_100","src":"ce8d17914d9b7661","status":"draft","text":"Masuk ke <lowerhead(<sheet(InstanceContent,lnum1,3)>)>?"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_A2_000_101","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_A2_000_102","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_110","src":"0c47654670e48e99","status":"draft","text":"Kamu tidak bisa masuk ke <lowerhead(<sheet(InstanceContent,lnum2,3)>)>. Pastikan kamu dan party-mu memenuhi semua syarat."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_ERKENRAD_000_200","src":"408fbd2c174f87a6","status":"draft","text":"Di seluruh Northern Thanalan, Anda akan melihat formasi aneh dari kristal tercemar. Orang menyebutnya Dalamud's Talons, monumen suram dari datangnya Seventh Umbral Era yang penuh malapetaka."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_210","src":"dd2eb7f9a7f840e2","status":"draft","text":"Kamu baru saja menyelesaikan Final Coil of Bahamut, dan tidak bisa masuk lagi sampai progres direset."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_SYSTEM_000_211","src":"0b2e86534cc18175","status":"draft","text":"Progres direset setiap <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_Q3_000_300","src":"1a6d5c28f7d210a6","status":"draft","text":"Menunggu konfirmasi masuk dari anggota party."}
+{"key":"TEXT_BAHAMUTGUIDEENTRANCEWILD_A3_000_301","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}

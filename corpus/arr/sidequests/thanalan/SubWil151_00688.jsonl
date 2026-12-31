@@ -1,0 +1,18 @@
+{"key":"TITLE","src":"14efb6ca84293694","status":"draft","text":"Leve di Camp Drybone"}
+{"key":"TEXT_SUBWIL151_00688_SEQ_00","src":"43c43753baf6b995","status":"draft","text":"Poponagu, petugas levequest di Camp Drybone, mencari petualang untuk mengerjakan guildleve."}
+{"key":"TEXT_SUBWIL151_00688_SEQ_01","src":"f8f51fb51b2a955c","status":"draft","text":"Untuk mengukur kemampuanmu menangani berbagai guildleve miliknya, Poponagu memintamu menyelesaikan tugas percobaan."}
+{"key":"TEXT_SUBWIL151_00688_SEQ_02","src":"62412049b1404915","status":"draft","text":"Kamu berhasil menyelesaikan guildleve percobaan. Lapor kepada Poponagu di Camp Drybone."}
+{"key":"TEXT_SUBWIL151_00688_SEQ_03","src":"b604d9f113dbb203","status":"draft","text":"Poponagu kini yakin kamu sanggup menghadapi segala cobaan yang mungkin kamu temui di sekitar Camp Drybone. Buktikan nilaimu sebagai petualang, dan teruslah mengerjakan guildleve darinya."}
+{"key":"TEXT_SUBWIL151_00688_TODO_00","src":"a4b9116976117670","status":"draft","text":"Selesaikan guildleve percobaan dari Poponagu."}
+{"key":"TEXT_SUBWIL151_00688_TODO_01","src":"4ea0731ee78c344c","status":"draft","text":"Lapor kepada Poponagu."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_1","src":"30c51f10be3989a9","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, petualang. Saya Poponagu, wakil Adventurers' Guild."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_2","src":"63d464b5a1418182","status":"draft","text":"Saya punya sejumlah guildleve bagus, dan dengan senang hati akan saya serahkan kepada Anda─asalkan Anda terbukti cukup cakap, tentunya."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_3","src":"2a8291f742a3e0d5","status":"draft","text":"Begini, menurut aturan, saya harus memberi guildleve percobaan dulu. Sebelum itu selesai, saya tak bisa memberi yang lain."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_4","src":"983fae3a50cc3dc8","status":"draft","text":"Bagaimana dengan tugas ini? Pelajari rinciannya dan beri tahu saya apakah Anda siap menerima tantangannya."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_5","src":"5d1fc4ac190fedca","status":"draft","text":"Bagus sekali. Anda cukup melakukan <colortype(500)><edgecolortype(501)>beckon<edgecolortype(0)><colortype(0)> kepada Guttrix Sliverpicks, goblin yang gampang percaya itu, untuk menuntunnya ke tujuan."}
+{"key":"TEXT_SUBWIL151_00688_SYS_000_6","src":"0b09ea4a1f2b34d5","status":"draft","text":"Gunakan emote <colortype(500)><edgecolortype(501)>beckon<edgecolortype(0)><colortype(0)> untuk menuntun Guttrix Sliverpicks dengan selamat ke tujuan. Akan lebih mudah kalau emote itu dimasukkan ke hotbar sebelum guildleve dimulai."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_10","src":"ecfa17d35cf97ba9","status":"draft","text":"Anda boleh memulai levequest kapan saja."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_15","src":"25384596508e3a5a","status":"draft","text":"Rupanya panas gurun tak sampai mengalahkan Anda. Ini imbalannya. Jangan dihabiskan semua di kedai minum, ya!"}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_20","src":"0da58e60eaff1432","status":"draft","text":"Lho, bukankah Anda sudah memulai percobaannya? Tidakkah sebaiknya Anda menjaga goblin asuhan Anda?"}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_25","src":"d484faaef1ab215a","status":"draft","text":"Dengan begitu, semua syarat sudah Anda penuhi. Silakan ambil guildleve saya sesuka hati."}
+{"key":"TEXT_SUBWIL151_00688_POPONAGU_000_26","src":"59aa6bdcbcb9b200","status":"draft","text":"Di Camp Drybone selalu ada pekerjaan. Apa pun keahlian Anda, saya yakin selalu ada orang yang butuh bantuan dan bersedia membayar."}

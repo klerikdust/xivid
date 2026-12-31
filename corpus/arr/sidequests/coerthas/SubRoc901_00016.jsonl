@@ -1,0 +1,18 @@
+{"key":"TITLE","src":"7a63e2299a89abc3","status":"draft","text":"Leve di Observatorium"}
+{"key":"TEXT_SUBROC901_00016_SEQ_00","src":"62d7358f591d1c1b","status":"draft","text":"Cimeaurant, wakil Adventurers' Guild untuk levequest setempat di Observatorium, sedang mencari petualang yang mau mengerjakan guildleve."}
+{"key":"TEXT_SUBROC901_00016_SEQ_01","src":"8ad513239fcdd690","status":"draft","text":"Untuk mengukur kemampuanmu menangani berbagai guildleve yang dia tawarkan, Cimeaurant memintamu mengerjakan satu tugas pendahuluan."}
+{"key":"TEXT_SUBROC901_00016_SEQ_02","src":"a5efe98be48b162a","status":"draft","text":"Guildleve percobaan telah kamu selesaikan. Lapor kepada Cimeaurant di Observatorium."}
+{"key":"TEXT_SUBROC901_00016_SEQ_03","src":"58b000f57153c0ab","status":"draft","text":"Cimeaurant kini yakin kamu sanggup menghadapi segala cobaan yang mungkin menantimu di sekitar Observatorium. Buktikan kemampuanmu sebagai petualang, dan teruslah mengerjakan guildleve yang dia tawarkan."}
+{"key":"TEXT_SUBROC901_00016_TODO_00","src":"e759ea78e0c304d6","status":"draft","text":"Selesaikan guildleve percobaan dari Cimeaurant."}
+{"key":"TEXT_SUBROC901_00016_TODO_01","src":"197d6462b70e6800","status":"draft","text":"Lapor kepada Cimeaurant."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_000","src":"523facba86c2094b","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, <if(gnum4,Nona,Tuan)>. Nama saya Cimeaurant, wakil Adventurers' Guild di Observatorium ini."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_001","src":"616bfdb9d344a99d","status":"draft","text":"Kalau saya boleh lancang bertanya, berminatkah Anda mengerjakan satu-dua guildleve? Saya yakin pengalaman itu akan sangat berharga bagi Anda."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_002","src":"4c4b65f5c742b404","status":"draft","text":"Ah, tapi dengan berat hati saya sampaikan bahwa Anda harus menjalani leve percobaan lebih dulu. Mohon maafkan tawaran saya yang terburu-buru tadi."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_003","src":"f01ad22cffbd9940","status":"draft","text":"Leve ini cocok untuk dijadikan ujian. Kalau Anda bersedia, silakan terima sekarang."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_004","src":"57f01d6acbf95f34","status":"draft","text":"Terima kasih yang sedalam-dalamnya, <if(gnum4,Nona,Tuan)>. Naga dan kaki tangannya sudah meneror tanah air saya turun-temurun, dan kami menghargai siapa pun yang mau membantu perjuangan kami."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_005","src":"6bec0d63c45ce2bf","status":"draft","text":"Untuk memancing dua hewan buas yang mengancam Bessy tersayang, Anda harus membunuh snapjaw dan memakai dagingnya sebagai umpan."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_006","src":"01c7e06125dd62e6","status":"draft","text":"Cara ini jauh dari sempurna, dan saya khawatir makhluk kelaparan lainnya malah ikut terpancing."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_010","src":"f0cfd28aad69088a","status":"draft","text":"Silakan siapkan segala yang Anda anggap perlu sebelum memulai percobaan ini."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_011","src":"28cae61574b29e13","status":"draft","text":"Para levewatch bercerita tentang kecakapan dan keberanian Anda di lapangan. Terimalah imbalan ini atas jasa Anda."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_012","src":"35fb4e58bf43688b","status":"draft","text":"Rupanya percobaan Anda sudah dimulai. Semoga the Twelve menganugerahi Anda kesehatan dan keberuntungan, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_SUBROC901_00016_CIMEAURANT_000_020","src":"6166464478432035","status":"draft","text":"Sungguh suatu kehormatan bagi saya, <if(gnum4,Nona,Tuan)>. Semoga kami bisa mengandalkan jasa Anda lagi kelak."}

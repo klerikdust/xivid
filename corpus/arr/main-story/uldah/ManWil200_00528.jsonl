@@ -1,0 +1,194 @@
+{"key":"TITLE","src":"75336c665f0b6404","status":"draft","text":"Utusan Ul'dah"}
+{"key":"TEXT_MANWIL200_00528_SEQ_00","src":"12ffa617303fd51c","status":"draft","text":"Raubahn ingin mempercayakan tugas yang sangat penting kepadamu."}
+{"key":"TEXT_MANWIL200_00528_SEQ_01","src":"c105ca34e4aa7082","status":"draft","text":"Raubahn mengangkatmu sebagai utusan pribadinya, dan memintamu mengantarkan surat kepada dua pemimpin Eorzean Alliance lainnya. Untuk memudahkan perjalanan, dia memberimu airship pass, yang memungkinkanmu bepergian lewat udara di antara ketiga negeri sekutu. Sebelum menuju landasan kapal udara, tanyakan dulu kepada Momodi tentang apa yang menanti di luar gurun Thanalan."}
+{"key":"TEXT_MANWIL200_00528_SEQ_02","src":"1e8bb90c7d89f631","status":"draft","text":"Selain Ul'dah, Eorzean Alliance mencakup negara-kota Gridania dan Limsa Lominsa. Selesaikan persiapan terakhirmu, lalu naiklah Wellhead Lift ke landasan kapal udara dan bicara dengan Elyenora di lobi masuk."}
+{"key":"TEXT_MANWIL200_00528_SEQ_03","src":"1b71db8caaa7a64e","status":"draft","text":"Kamu siap memulai babak pertama perjalananmu, menuju Limsa Lominsa. Pergilah ke area landasan dan tunggu keberangkatan."}
+{"key":"TEXT_MANWIL200_00528_SEQ_04","src":"4cf9689e308aa4d4","status":"draft","text":"Setelah tiba dengan selamat di Limsa Lominsa, kamu harus meminta audiensi dengan sang Laksamana. Mintalah bantuan kepada storm honor guard."}
+{"key":"TEXT_MANWIL200_00528_SEQ_05","src":"37f64034c75c2d70","status":"draft","text":"Sang Laksamana menunggumu di ruang komandonya di Bridge. Naiklah Crow's Lift ke Bulwark Hall, dan serahkan surat Raubahn kepada Zanthael di depan Admiral's Lift agar diizinkan masuk."}
+{"key":"TEXT_MANWIL200_00528_SEQ_06","src":"02802a62b3fd905a","status":"draft","text":"Laksamana Bloefhiswyn menyambut baik usulan dalam surat Raubahn. Rupanya Garlean Empire masih menjadi ancaman besar bagi Eorzea. XIVth Imperial Legion, yang dipimpin Legatus Gaius van Baelsar, bercokol kuat di wilayah perbatasan. Urusanmu di Limsa Lominsa sudah tuntas, jadi pergilah ke landasan kapal udara dan bicara dengan L'nophlo."}
+{"key":"TEXT_MANWIL200_00528_SEQ_07","src":"ad9ca59cea91b73a","status":"draft","text":"Kamu siap memulai babak kedua perjalananmu, menuju Gridania. Pergilah ke area landasan dan tunggu keberangkatan."}
+{"key":"TEXT_MANWIL200_00528_SEQ_08","src":"fbeac9530f5a4a8e","status":"draft","text":"Setelah tiba dengan selamat di Gridania, kamu harus meminta bertemu dengan Elder Seedseer. Mintalah bantuan kepada serpent honor guard."}
+{"key":"TEXT_MANWIL200_00528_SEQ_09","src":"528f9d0f099a5f60","status":"draft","text":"Elder Seedseer menunggumu di Lotus Stand. Pergilah ke Nophica's Altar di Old Gridania, dan serahkan surat Raubahn kepada silent conjurer agar diizinkan masuk."}
+{"key":"TEXT_MANWIL200_00528_SEQ_10","src":"298b14674acefc15","status":"draft","text":"Pesan Raubahn telah kamu sampaikan kepada pemimpin Limsa Lominsa dan Gridania. Tugasmu sebagai utusan Flame General pun selesai, dan kamu mengetahui berbagai ancaman yang dihadapi Eorzea. Mengingat betapa besar kekuatan yang sedang bekerja, kamu bertanya-tanya apa arti sumbangsih seorang petualang bagi keselamatan negeri ini. Mungkin jawabannya akan tersingkap di hari-hari mendatang."}
+{"key":"TEXT_MANWIL200_00528_TODO_00","src":"7e2537ab9ebd4585","status":"draft","text":"Bicara dengan Momodi."}
+{"key":"TEXT_MANWIL200_00528_TODO_01","src":"828911c1f0278082","status":"draft","text":"Bicara dengan Elyenora di landasan kapal udara."}
+{"key":"TEXT_MANWIL200_00528_TODO_02","src":"bf90c0a07866d6f2","status":"draft","text":"Naiki kapal udara."}
+{"key":"TEXT_MANWIL200_00528_TODO_03","src":"610bfd409f2026ef","status":"draft","text":"Bicara dengan storm honor guard."}
+{"key":"TEXT_MANWIL200_00528_TODO_04","src":"c0177d2d2b3592f5","status":"draft","text":"Serahkan surat Raubahn kepada Zanthael di Bulwark Hall."}
+{"key":"TEXT_MANWIL200_00528_TODO_05","src":"287c3b578c984736","status":"draft","text":"Bicara dengan L'nophlo di landasan kapal udara."}
+{"key":"TEXT_MANWIL200_00528_TODO_06","src":"bf90c0a07866d6f2","status":"draft","text":"Naiki kapal udara."}
+{"key":"TEXT_MANWIL200_00528_TODO_07","src":"0d0b588a60814de0","status":"draft","text":"Bicara dengan serpent honor guard."}
+{"key":"TEXT_MANWIL200_00528_TODO_08","src":"46ff3a6bd936c63e","status":"draft","text":"Serahkan surat Raubahn kepada silent conjurer di Nophica's Altar."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_1","src":"ae7d2de272d774cf","status":"draft","text":"Dengar baik-baik, <split(<string(gstr1)>, ,1)>. Penjelasannya agak panjang."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_10","src":"9442b118f92f33b0","status":"draft","text":"Aku sudah menyiapkan surat-surat ini untuk rekan-rekanku di Eorzean Alliance."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_11","src":"ec77f40b086a2e0f","status":"draft","text":"Lima tahun lalu, kami hanya bisa menonton, tak berdaya, saat saudara-saudari kami direnggut di Carteneau─mula-mula oleh bangsa Garlean, lalu oleh primal terkutuk yang bangkit akibat kelicikan mereka."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_12","src":"78be66027fe1430c","status":"draft","text":"Tak sehari pun berlalu tanpa aku teringat kawan-kawanku yang gugur..."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_13","src":"0751059db7a77f1e","status":"draft","text":"...Juga pada Warriors of Light, yang lenyap tanpa jejak."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_14","src":"2d3220f7a26b40c2","status":"draft","text":"Tragedi Calamity tak mudah dilupakan─dan memang jangan dilupakan. Dengan mengingat semua yang hilang, kita sadar apa yang masih kita miliki."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_15","src":"71ba40d0665c05fc","status":"draft","text":"Karena itu, aku ingin memperingati lima tahun Battle of Carteneau dengan upacara untuk menghormati mereka yang gugur."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_16","src":"b3841fd8eebf89d0","status":"draft","text":"Kuharap rekan-rekanku di Aliansi mau melakukan hal yang sama."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_17","src":"8956c001b1a4c1d5","status":"draft","text":"Dan aku ingin <italic(1)>kau<italic(0)> yang membawa pesanku kepada mereka, sebagai utusan pribadiku."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_18","src":"2d8013cd54302206","status":"draft","text":"Kenapa kau? Karena jasamu membuatmu jadi orang yang paling mendekati Warrior of Light di sisiku. Tak ada yang lebih layak. Pertanyaannya: kau bersedia?"}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_19","src":"06f5468a22b9befc","status":"draft","text":"Kalau begitu, sepakat!"}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_20","src":"28f4555fd1d1ca45","status":"draft","text":"Kau akan pergi ke Gridania dan Limsa Lominsa sebagai wakil resmiku."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_21","src":"d557de7e7347ff81","status":"draft","text":"Nah, itu perjalanan bermalm-malm jauhnya, dan aku tak punya waktu maupun kesabaran menunggumu berjalan kaki."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_22","src":"970e2a9559fd8efa","status":"draft","text":"Dengan ini kuizinkan kau memakai jalur kapal udara yang menghubungkan ketiga negara-kota. Pass ini bukti hakmu."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_23","src":"0871900799ed03a8","status":"draft","text":"Sudah lewat masanya kapal udara bisa dinaiki siapa saja."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_24","src":"133fcf0a6c9552eb","status":"draft","text":"Ancaman serangan kekaisaran selalu ada. Demi keselamatan umum, kami terpaksa memberlakukan pembatasan ketat."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_25","src":"19e0846a0a0db481","status":"draft","text":"Pass ini hanya diberikan kalau keadaan menuntutnya─seperti sekarang."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_26","src":"5560b4cb9580fc61","status":"draft","text":"Meski ada <italic(1)>orang lain<italic(0)> yang berkeras kau harus diberi satu, apa pun keadaannya."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_27","src":"de496de2bb7c9299","status":"draft","text":"Ya, <split(<string(gstr1)>, ,1)>, bukan hanya aku yang melihatnya..."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_28","src":"a31741a93ae2ca89","status":"draft","text":"Bakatmu jelas terlihat."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_29","src":"f96a773a5bf1279a","status":"draft","text":"Tapi cukup sudah aku bicara. Atas nama sultana, berangkatlah."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_30","src":"2a3419945f04cbc6","status":"draft","text":"Lihatlah sendiri keajaiban negeri yang dibela Warriors of Light dengan segalanya. Sambut panggilanmu, dan buktikan kemampuanmu."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_31","src":"4b64dac5b0edf39d","status":"draft","text":"Dan kalau jalanmu dihalangi manusia atau binatang, seranglah dengan cepat dan tepat, sebab kemenangan milik para pemberani."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_32","src":"85a4de3862e42575","status":"draft","text":"Sekarang pergilah, <split(<string(gstr1)>, ,1)>, dan ikuti tuntunan sang Kristal kalau kau sampai kehilangan arah."}
+{"key":"TEXT_MANWIL200_00528_RAUBAHN_000_35","src":"f19fce019ce93263","status":"draft","text":"Pastikan surat-surat itu sampai ke tangan Laksamana dan Elder Seedseer, <split(<string(gstr1)>, ,1)>. Aku ingin seluruh Eorzea mengenang mereka yang gugur."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_40","src":"ebdc6f4f0313e93f","status":"draft","text":"Ah! Baru pulang ketemu Raubahn, ya? Apa kata orang besar itu?"}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_41","src":"eeb043e9890732db","status":"draft","text":"Eh, yang benar!?"}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_42","src":"ae73686658697642","status":"draft","text":"Utusan pribadi Flame General sendiri!"}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_43","src":"c27f32b270c63c39","status":"draft","text":"Jadi kamu bakal membawa pesan orang hebat itu ke para pemimpin Aliansi? Naik kapal udara, lagi! Busyet...itu sih kehormatan luar biasa."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_44","src":"641271b39719fbe7","status":"draft","text":"...Tapi nggak ada orang yang lebih pantas."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_45","src":"3d00164ac13ca498","status":"draft","text":"Aku bangga padamu, <split(<string(gstr1)>, ,1)>. Sungguh."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_46","src":"4051244b3db7ce2f","status":"draft","text":"Nah, Raubahn pasti sudah bilang, zaman sekarang nggak banyak orang yang bisa naik kapal udara. Malah kebanyakan orang masuk liang kubur tanpa pernah sekali pun melihat Eorzea dari atas..."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_47","src":"ce6b2245ba909976","status":"draft","text":"Kasihan, mereka berangkat menghadap Thal tanpa pernah tahu birunya laut Limsa Lominsa yang berkilauan, atau ribuan hijau di Gridania yang rimbun..."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_48","src":"f23812a750f6a2bd","status":"draft","text":"Tapi kamu nggak begitu, <split(<string(gstr1)>, ,1)>. Kamu bakal melihat semua itu dan lebih banyak lagi. Ke mana pun kamu pergi, kamu bakal ketemu orang-orang menarik dengan cerita yang menarik."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_49","src":"41348ab201563060","status":"draft","text":"Orang yang kamu temui, tempat yang kamu datangi─nikmati semuanya..."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_50","src":"508fe34966cf139c","status":"draft","text":"Karena semua itu nggak ternilai harganya."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_51","src":"025437d99838bac7","status":"draft","text":"Tapi biarpun begitu, aku lalai namanya kalau nggak mengingatkanmu supaya hati-hati di luar sana."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_52","src":"e62a11ffd2c86b48","status":"draft","text":"Bukan cuma Ul'dah yang dirundung masalah, nanti kamu lihat sendiri waktu ke Limsa dan Gridania."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_53","src":"64e72703be5021a7","status":"draft","text":"Sejujurnya, mungkin justru itu yang ingin sang Jenderal tunjukkan padamu. Kurasa dia tahu kamu orang macam apa, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_54","src":"e2f4563139fc42fc","status":"draft","text":"Orang macam apa, katamu? Ya jelas, orang yang nggak tahan kalau nggak ikut campur urusan orang lain─dan jangan pernah berubah, ya!"}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_55","src":"fde79645e48b0e97","status":"draft","text":"Selamat jalan, <split(<string(gstr1)>, ,1)>! Sampai ketemu kalau kamu pulang nanti."}
+{"key":"TEXT_MANWIL200_00528_ELYENORA_000_60","src":"16d1d756237a7f2d","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Ini loket pemesanan untuk penerbangan ke Limsa Lominsa."}
+{"key":"TEXT_MANWIL200_00528_ELYENORA_000_61","src":"bc21a8a82f770a35","status":"draft","text":"Kalau tidak salah, Anda <string(gstr1)>, utusan Flame General, bukan? Highwind Skyways siap melayani Anda. Apakah Anda akan terbang bersama kami hari ini?"}
+{"key":"TEXT_MANWIL200_00528_Q1_000_1","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_ELYENORA_000_62","src":"09302f7487672e15","status":"draft","text":"Kalau Anda berubah pikiran, cukup bicara dengan saya, dan saya akan menyiapkan tempat untuk Anda di kapal udara berikutnya."}
+{"key":"TEXT_MANWIL200_00528_Q2_000_1","src":"e752bf5ac7fe8339","status":"draft","text":"Naik kapal udara?"}
+{"key":"TEXT_MANWIL200_00528_A2_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A2_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_000_65","src":"7e9cada2605723d3","status":"draft","text":"Apakah Anda ingin meninggalkan area landasan?"}
+{"key":"TEXT_MANWIL200_00528_Q5_000_1","src":"d899f5087154a554","status":"draft","text":"Tinggalkan area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A5_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A5_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_000_66","src":"11677bbb41aefeab","status":"draft","text":"Semoga perjalanan Anda menyenangkan."}
+{"key":"TEXT_MANWIL200_00528_ELYENORA_000_70","src":"b7ada54dbbb4e942","status":"draft","text":"Kapal udara tujuan Limsa Lominsa akan segera berangkat. Apakah Anda siap naik, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_MANWIL200_00528_ELYENORA_000_71","src":"fc11014cd1f6e623","status":"draft","text":"Terima kasih telah menggunakan Highwind Skyways. Kapal udara tujuan Gridania akan segera berangkat."}
+{"key":"TEXT_MANWIL200_00528_Q6_000_1","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A6_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A6_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_ELYENORA_000_72","src":"82268eedf65fe657","status":"draft","text":"Baiklah. Beri tahu saya kalau Anda sudah siap naik."}
+{"key":"TEXT_MANWIL200_00528_ANNOUNCE_000_80","src":"068739234e4c674f","status":"draft","text":"Perhatian kepada seluruh penumpang: kapal udara tujuan Limsa Lominsa akan segera berangkat. Silakan menuju gerbang keberangkatan."}
+{"key":"TEXT_MANWIL200_00528_NANAMOULNAMO_100_80","src":"64bfe3c81c4c58ad","status":"draft","text":"Saat pertama kali kami bertemu di bawah Sultantree, aku merasakan ada yang tak biasa pada dirinya. Entah apakah mereka akan merasakan hal yang sama..."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_81","src":"2740553c7631d12c","status":"draft","text":"Selamat jalan, <split(<string(gstr1)>, ,1)>, semoga para dewa menyertaimu!"}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_82","src":"312a3eb1621bd23b","status":"draft","text":"Kalau dugaanku benar, sebentar lagi namamu bakal disanjung dari sini sampai Farreach."}
+{"key":"TEXT_MANWIL200_00528_MOMODI_000_83","src":"be413430d6df17a4","status":"draft","text":"Semoga kamu selalu melangkah dalam terang sang Kristal..."}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_000_85","src":"8af165b3b8075452","status":"draft","text":"Ah, Anda pasti utusan dari Ul'dah! Selamat datang di Limsa Lominsa, <if(gnum4,Nona,Tuan)>. Laksamana Bloefhiswyn menantikan kedatangan Anda."}
+{"key":"TEXT_MANWIL200_00528_Q7_000_1","src":"d899f5087154a554","status":"draft","text":"Tinggalkan area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A7_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A7_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_000_86","src":"6b9acfa75b99f594","status":"draft","text":"Beri tahu saya kalau Anda membutuhkan bantuan."}
+{"key":"TEXT_MANWIL200_00528_STORMA_000_90","src":"e2b6545222fb1800","status":"draft","text":"Anda utusan Ul'dah? Selamat datang di Limsa Lominsa."}
+{"key":"TEXT_MANWIL200_00528_STORMA_000_91","src":"9fe81547e3d87f50","status":"draft","text":"Laksamana sudah menantikan kedatangan Anda."}
+{"key":"TEXT_MANWIL200_00528_STORMA_000_92","src":"e9945ec5f3988db8","status":"draft","text":"Kapan pun Anda siap, silakan menuju Crow's Lift. Lift itu akan membawa Anda ke Bulwark Hall."}
+{"key":"TEXT_MANWIL200_00528_STORMA_000_93","src":"1ebf4ade0173fc15","status":"draft","text":"Setibanya di sana, bicaralah dengan Zanthael. Dengan senang hati dia akan mengantar Anda ke ruang komando Laksamana di Bridge."}
+{"key":"TEXT_MANWIL200_00528_STORMA_000_95","src":"cddc4e13c8090c10","status":"draft","text":"Bicaralah dengan Zanthael di Bulwark Hall. Dengan senang hati dia akan mengantar Anda ke ruang komando Laksamana di Bridge."}
+{"key":"TEXT_MANWIL200_00528_ZANTHAEL_000_100","src":"b05c06db89fd1f05","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>, dan selamat datang di kota kami yang indah. Izinkan saya memeriksa segel pada surat yang Anda bawa..."}
+{"key":"TEXT_MANWIL200_00528_ZANTHAEL_000_101","src":"1128763f8470df06","status":"draft","text":"Ya, semuanya tampak beres. Mohon maaf. Kami tidak boleh lengah, Anda tentu mengerti. Silakan, lewat sini."}
+{"key":"TEXT_MANWIL200_00528_800010_MERLWYB","src":"399e2c04069bedcc","status":"draft","text":"(-???-)Masuk."}
+{"key":"TEXT_MANWIL200_00528_700020_MERLWYB","src":"b9df2cbfc9b75c1b","status":"draft","text":"Jadi para saudagar bermulut manis itu mengirim petualang sebagai juru bicara mereka. Rupanya orang Ul'dah menaruh kepercayaan besar kepadamu."}
+{"key":"TEXT_MANWIL200_00528_700030_MERLWYB","src":"3fa545914a3f20e6","status":"draft","text":"Lewat sini."}
+{"key":"TEXT_MANWIL200_00528_700040_MERLWYB","src":"c003d9e70e54bc90","status":"draft","text":"Kuucapkan selamat datang."}
+{"key":"TEXT_MANWIL200_00528_700050_MERLWYB","src":"c31b752b13dd0b48","status":"draft","text":"Aku Merlwyb Bloefhiswyn, Laksamana Limsa Lominsa, dan panglima Maelstrom."}
+{"key":"TEXT_MANWIL200_00528_700060_MERLWYB","src":"4f09aab9a8e15ad4","status":"draft","text":"Nah, ada kabar apa dari Thanalan?"}
+{"key":"TEXT_MANWIL200_00528_700070_MERLWYB","src":"c85102bf40d519bf","status":"draft","text":"Sebelum mulai, aku ingin tahu namamu."}
+{"key":"TEXT_MANWIL200_00528_700080_MERLWYB","src":"c728fdd05fc6eece","status":"draft","text":"Aneh. Aku nyaris berani bersumpah bahwa aku mengenalmu, tapi rupanya aku keliru."}
+{"key":"TEXT_MANWIL200_00528_700090_MERLWYB","src":"bc5e634273b2e5b0","status":"draft","text":"Aku boleh saja lupa wajah kawan lama, tapi wajah musuh pasti kuingat. Celakalah Laksamana yang gagal dalam hal <italic(1)>itu<italic(0)>!"}
+{"key":"TEXT_MANWIL200_00528_700100_MERLWYB","src":"dc71edc6125bbf04","status":"draft","text":"Aku hanya bergurau. Silakan, lanjutkan."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_110","src":"90b57c503f901e83","status":"draft","text":"Hm. Upacara peringatan untuk menghormati mereka yang gugur."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_111","src":"83092be8632e651d","status":"draft","text":"Tujuh neraka... Sudah lima tahun rupanya?"}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_112","src":"32995c0f7dc51938","status":"draft","text":"Lima tahun sejak Garlean Empire berusaha merebut Eorzea dari genggaman kita..."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_113","src":"255c98dcca667738","status":"draft","text":"Untuk menjawab ancaman kekaisaran, ketiga negara-kota membentuk Grand Company dan menempa kembali Eorzean Alliance. Tapi Garlemald tidak puas mempertaruhkan segalanya pada adu kekuatan militer belaka. Mereka punya rencana lain─proyek Meteor."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_114","src":"a55e39df518d9e42","status":"draft","text":"Legatus Nael van Darnus─semoga neraka menelannya─berniat “membersihkan” negeri kita dengan merenggut bulan kecil, Dalamud, dari langit dan menjatuhkannya ke atas kepala kita. Demi mencegah rencana gila itu, kita menggerakkan pasukan ke Carteneau Flats dan bertempur melawan VIIth Imperial Legion di sana."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_115","src":"68333387a56dd101","status":"draft","text":"<italic(1)>Belum pernah<italic(0)> kusaksikan pertempuran seperti Battle of Carteneau─padahal sudah banyak pertempuran yang kulihat."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_116","src":"7a00a3e6257b04c1","status":"draft","text":"Tapi meski kita bertempur tanpa ampun, tanpa menyisakan satu <italic(1)>onze<italic(0)> pun tenaga...kita tak mampu mencegah apa yang terjadi sesudahnya."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_117","src":"72c3ac3d7b62a0d6","status":"draft","text":"Dari dalam cangkang Dalamud keluarlah mimpi buruk bersayap─naga sebesar sebuah kota. Dialah primal purba Bahamut, yang bertekad menjadikan Eorzea neraka kedelapan."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_118","src":"0270ed00ee570c95","status":"draft","text":"Dalam satu tarikan napas, legiun Kekaisaran habis dilalap api, dan nasib pasukan kita tak jauh lebih baik. Seakan seluruh dunia terbakar... Tak ada kata yang cukup untuk melukiskannya."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_119","src":"805048bad74177dd","status":"draft","text":"Namun...entah oleh keajaiban apa, segelintir dari kita selamat."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_120","src":"9be1b80fc1d98b1d","status":"draft","text":"Ketika aku sudah bersiap menyambut maut, cahaya putih menyilaukan menyelimutiku, dan aku kehilangan kesadaran."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_121","src":"07c8be3f77e1b0f6","status":"draft","text":"Saat aku siuman, naga itu sudah lenyap, dan tanah yang masih berasap itu berubah sampai tak bisa dikenali lagi."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_122","src":"ca04bef4c551988f","status":"draft","text":"Seandainya Archon Louisoix masih bersama kita, beliau pasti bisa menjelaskan kejadian yang tak terjangkau akal ini. Sayangnya beliau sudah tiada, dan kukhawatir kita akan merindukan kebijaksanaannya di hari-hari mendatang."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_123","src":"9d760caa701d2ad3","status":"draft","text":"Sebab, selagi negeri-negeri kita berjuang bangkit dari kehancuran, para manusia hewan memanggil primal terkutuk mereka untuk menyiksa kita lagi."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_124","src":"a42a8947dd2e41a5","status":"draft","text":"Kalau kita tidak mengesampingkan perselisihan dan membangun kembali <italic(1)>sekarang<italic(0)>, musuh akan menyergap kita selagi belum siap."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_125","src":"ae072593c0e50110","status":"draft","text":"Dan yang kumaksud bukan hanya manusia hewan. Jangan kira Kekaisaran sudah melepaskan tuntutannya atas Eorzea. Tentara kekaisaran berjejalan di perbatasan kita, menunggu saat menyerang."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_126","src":"bcfa5090a75c9e79","status":"draft","text":"Terkutuk, kita butuh jawara untuk menggantikan mereka yang telah tiada..."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_127","src":"d14ff2ceb3ba8645","status":"draft","text":"Tapi pikiran seperti itu lebih buruk daripada sia-sia. Waktu kita sempit, dan tak ada yang akan menyelamatkan kita selain diri kita sendiri. Setiap jiwa yang selamat dari Calamity wajib bahu-membahu demi Eorzea...dan mungkin justru upacara peringatan inilah yang akan mempersatukan kita."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_128","src":"0fa578b5a5dfd8af","status":"draft","text":"Ya, Raubahn benar. Kuterima usulannya."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_129","src":"ca3c61078a0cdb99","status":"draft","text":"Tugasmu di sini selesai, petualang─akan kupastikan Flame General menerima jawabanku."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_130","src":"3918ef8fe2824e35","status":"draft","text":"Berikutnya kau akan pergi ke Gridania, bukan?"}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_131","src":"60e65512a2c91dad","status":"draft","text":"Sampaikan salamku kepada Elder Seedseer. Oh, dan katakan kepadanya bahwa sang serigala mengendus-endus di sekitar kandang. Gurauan di antara kami─dan seleranya buruk─tapi sampaikan saja."}
+{"key":"TEXT_MANWIL200_00528_MERLWYB_000_132","src":"ecd5fc895281416c","status":"draft","text":"Selamat jalan, <split(<string(gstr1)>, ,1)>. Semoga sang Navigator menuntun perjalananmu."}
+{"key":"TEXT_MANWIL200_00528_LNOPHLO_000_140","src":"cfac99cfb70bbea0","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Ini loket untuk penumpang tujuan Gridania."}
+{"key":"TEXT_MANWIL200_00528_LNOPHLO_000_141","src":"a0348991505552a5","status":"draft","text":"Senang melayani Anda lagi, <if(gnum4,Nona,Tuan)>. Apakah Anda siap naik kapal udara ke Gridania?"}
+{"key":"TEXT_MANWIL200_00528_Q3_000_1","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A3_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A3_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_LNOPHLO_000_145","src":"67821b88cf1ed9ff","status":"draft","text":"Baiklah, <if(gnum4,Nona,Tuan)>. Dengan senang hati saya akan membantu begitu Anda siap."}
+{"key":"TEXT_MANWIL200_00528_Q4_000_1","src":"e752bf5ac7fe8339","status":"draft","text":"Naik kapal udara?"}
+{"key":"TEXT_MANWIL200_00528_A4_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A4_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_LNOPHLO_000_146","src":"7e9cada2605723d3","status":"draft","text":"Apakah Anda ingin meninggalkan area landasan?"}
+{"key":"TEXT_MANWIL200_00528_Q8_000_1","src":"d899f5087154a554","status":"draft","text":"Tinggalkan area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A8_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A8_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_100_146","src":"11677bbb41aefeab","status":"draft","text":"Semoga perjalanan Anda menyenangkan."}
+{"key":"TEXT_MANWIL200_00528_LNOPHLO_000_147","src":"bc977dfc624d934f","status":"draft","text":"Sudah siap berangkat, <if(gnum4,Nona,Tuan)>? Kapal udara tujuan Gridania akan segera berangkat."}
+{"key":"TEXT_MANWIL200_00528_Q9_000_1","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A9_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A9_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_LNOPHLO_100_147","src":"67821b88cf1ed9ff","status":"draft","text":"Baiklah, <if(gnum4,Nona,Tuan)>. Dengan senang hati saya akan membantu begitu Anda siap."}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_000_150","src":"aca5e495d2da6c93","status":"draft","text":"Ah, Anda pasti utusan dari Ul'dah! Selamat datang di Gridania, <if(gnum4,Nona,Tuan)>. Elder Seedseer menantikan kedatangan Anda."}
+{"key":"TEXT_MANWIL200_00528_Q10_000_1","src":"d899f5087154a554","status":"draft","text":"Tinggalkan area landasan?"}
+{"key":"TEXT_MANWIL200_00528_A10_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANWIL200_00528_A10_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANWIL200_00528_CABINCREW_000_151","src":"6b9acfa75b99f594","status":"draft","text":"Beri tahu saya kalau Anda membutuhkan bantuan."}
+{"key":"TEXT_MANWIL200_00528_SERPENT_000_160","src":"8c59dc778cfd4d9a","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_MANWIL200_00528_SERPENT_000_161","src":"f6ac1e1aa3ee13ad","status":"draft","text":"Anda utusan Ul'dah, bukan? Saya mendapat perintah untuk membantu Anda."}
+{"key":"TEXT_MANWIL200_00528_SERPENT_000_162","src":"f6d9f3800a3e49de","status":"draft","text":"Silakan masuk ke kota, lalu perkenalkan diri kepada conjurer di Nophica's Altar. Dia akan mempersilakan Anda masuk ke Lotus Stand, tempat Elder Seedseer menunggu."}
+{"key":"TEXT_MANWIL200_00528_SERPENT_000_165","src":"f6d9f3800a3e49de","status":"draft","text":"Silakan masuk ke kota, lalu perkenalkan diri kepada conjurer di Nophica's Altar. Dia akan mempersilakan Anda masuk ke Lotus Stand, tempat Elder Seedseer menunggu."}
+{"key":"TEXT_MANWIL200_00528_MONK_000_170","src":"3b2f7d761979675c","status":"draft","text":"Anda utusan Ul'dah? Mohon maaf, <if(gnum4,Nona,Tuan)>, bolehkah saya memeriksa surat yang Anda bawa?"}
+{"key":"TEXT_MANWIL200_00528_MONK_000_171","src":"9bff64ff5f48e95a","status":"draft","text":"Benar, ini segel panglima tertinggi Immortal Flames. Silakan ikut saya."}
+{"key":"TEXT_MANWIL200_00528_900110_KANESENNA","src":"e3976c2ffbcd5aec","status":"draft","text":"Jadi, Andalah utusan Ul'dah."}
+{"key":"TEXT_MANWIL200_00528_900120_KANESENNA","src":"91b06058808dd780","status":"draft","text":"Atas nama negeri kami yang elok, saya ucapkan selamat datang."}
+{"key":"TEXT_MANWIL200_00528_900130_KANESENNA","src":"6766f09fdc5eb26a","status":"draft","text":"Silakan."}
+{"key":"TEXT_MANWIL200_00528_900140_KANESENNA","src":"d4d8a5b0531ac863","status":"draft","text":"Izinkan saya memperkenalkan diri."}
+{"key":"TEXT_MANWIL200_00528_900150_KANESENNA","src":"ccf2e664ad49a963","status":"draft","text":"Saya Kan-E-Senna, Elder Seedseer Gridania, dan pemimpin Order of the Twin Adder, Grand Company negeri kami."}
+{"key":"TEXT_MANWIL200_00528_900160_KANESENNA","src":"925738e946712099","status":"draft","text":"Saya dengar Anda membawa pesan dari Flame General."}
+{"key":"TEXT_MANWIL200_00528_900170_KANESENNA","src":"6a677b4e1e64afec","status":"draft","text":"Tetapi...sebelum Anda mulai, bolehkah saya memandang wajah Anda lebih dekat?"}
+{"key":"TEXT_MANWIL200_00528_900180_KANESENNA","src":"0aa6519fcd081a9e","status":"draft","text":"Maafkan saya. Anda mengingatkan saya kepada seseorang yang pernah saya kenal─jiwa yang berani dan mulia."}
+{"key":"TEXT_MANWIL200_00528_900190_KANESENNA","src":"b391dd6e10d6bcfd","status":"draft","text":"Tetapi mari, kita kembali ke pokok persoalan."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_180","src":"a5bb9d656412e136","status":"draft","text":"Upacara peringatan bagi mereka yang gugur di Carteneau..."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_181","src":"57b0e988e09f599e","status":"draft","text":"Katakanlah, petualang─apa yang Anda ketahui tentang pertikaian kami dengan Kekaisaran?"}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_182","src":"ea5d5cb97f1c4442","status":"draft","text":"Rupanya rekan-rekan saya sudah menuturkan kisahnya dengan cukup terperinci. Syukurlah."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_183","src":"d20046d142612dd9","status":"draft","text":"Hm? Pesan dari Laksamana? ...Seekor serigala mengendus-endus di sekitar kandangnya, kata Anda? Begitu. Baiklah, dengan senang hati saya akan memberinya nasihat sebisa saya."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_184","src":"987a0d684a6e7d83","status":"draft","text":"Tetapi sebelumnya, sahabat dari sahabat saya, saya ingin bercerita lebih banyak tentang ancaman Garlean."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_185","src":"aecd62b1999c6c9b","status":"draft","text":"Sepanjang sebagian besar sejarahnya, Garlemald bahkan tidak termasuk negeri yang berpengaruh di Ilsabard, benua utara. Namun, sekitar lima puluh tahun lalu, terobosan di bidang magitek mengangkatnya dari negeri yang nyaris tak dikenal."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_186","src":"c69d91f25c88c4ea","status":"draft","text":"Dengan keberanian yang lahir dari teknologi itu, ia mulai menundukkan para tetangganya, dan dengan cepat menelan mereka ke dalam wilayahnya yang terus meluas. Dan ketika seluruh Ilsabard sudah di genggaman, ia mengarahkan tatapan laparnya ke Eorzea."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_187","src":"89c58e899f6c4816","status":"draft","text":"Namun, perubahan Garlemald tidak terjadi berkat magitek semata. Keberhasilannya banyak berutang pada kepemimpinan ulung kaisar pertamanya, yang masih bertakhta sampai kini."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_188","src":"4cbdf2069905a03d","status":"draft","text":"Solus zos Galvus─orang yang membangun kekaisaran dalam satu masa hidupnya. Tetapi usianya sudah lanjut, dan setelah lebih dari delapan puluh tahun, kabarnya ia kian rapuh dan kian sering jatuh sakit."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_189","src":"b0c34025b71f76ff","status":"draft","text":"Kalau kabar angin bisa dipercaya, soal pewaris takhta telah mengguncang istana kekaisaran. Itu menjelaskan mengapa Kekaisaran relatif tenang beberapa tahun ini, dan memberi kita waktu yang amat dibutuhkan untuk membangun kembali."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_190","src":"c4a32e49a97fae43","status":"draft","text":"Namun, kita tidak boleh terlena, sebab Garlemald masih menempatkan kekuatannya di Eorzea, yaitu XIVth Imperial Legion."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_191","src":"bbdcd97cecf4c05d","status":"draft","text":"Yang memimpin pasukan besar ini Legatus Gaius van Baelsar, orang yang ambisinya kami kenal betul. Selama ia masih menghirup udara Eorzea, tak seorang pun dari kita bisa tidur nyenyak."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_192","src":"39759a23e4d29275","status":"draft","text":"Calamity begitu hebat meluluhlantakkan negeri ini, sampai-sampai merawat luka saja kami sudah kepayahan, apalagi membangun kembali pertahanan. Singkatnya, kita tidak punya kekuatan untuk mengusir Kekaisaran."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_193","src":"f51d66188b9b6aed","status":"draft","text":"Dan seolah itu belum cukup, para beast tribe terus memanggil primal mereka, yang keberadaannya saja sudah menjadi kutukan bagi tanah ini."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_194","src":"c93f76b9bbb514e2","status":"draft","text":"Setiap negeri direpotkan masalah primal-nya sendiri, dan tak satu pun punya daya untuk menengok ke luar perbatasannya."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_195","src":"b3022731f3637d61","status":"draft","text":"Laksamana meminta nasihat saya tentang serigala yang lancang."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_196","src":"e1c5c49acf8bd6eb","status":"draft","text":"Maksudnya, Kekaisaran mungkin akan segera bergerak maju lagi."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_197","src":"165cf17729389f2a","status":"draft","text":"Para primal memang ancaman nyata bagi kelangsungan hidup kita, tetapi ancaman Garlean lebih besar lagi. Jelas sudah, tak satu pun negeri boleh hanya memikirkan apa yang terjadi di dalam perbatasannya sendiri."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_198","src":"f78fd02f98a06cd0","status":"draft","text":"Badai sedang berkumpul di cakrawala. Kalau ingin melewatinya, kita harus bersatu kembali. Upacara peringatan bisa menyalakan lagi semangat persatuan yang dulu menghimpun rakyat Eorzea, ketika Kekaisaran terakhir kali mengancam kemerdekaan kita."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_199","src":"393fe86ed42f3f29","status":"draft","text":"Usulan Flame General sungguh bijaksana, dan saya mendukungnya sepenuh hati. Segala keperluan upacara akan disiapkan di Gridania ini."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_200","src":"0f301a2eb0e4853b","status":"draft","text":"Tugas Anda di sini selesai, sahabat. Saya akan segera mengirimkan jawaban kepada Flame General."}
+{"key":"TEXT_MANWIL200_00528_KANESENNA_000_201","src":"fc91afacd2dba1bd","status":"draft","text":"Terima kasih telah datang. Semoga the Twelve mengantar Anda pulang dengan selamat."}
+{"key":"TEXT_MANWIL200_00528_SYSTEM_000_300","src":"791385622558fb0d","status":"draft","text":"Kamu sekarang bisa memakai jalur kapal udara yang menghubungkan ketiga negeri. Sebelum naik kapal udara, kamu harus membayar ongkosnya dengan gil."}

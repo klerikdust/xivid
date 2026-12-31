@@ -1,0 +1,28 @@
+{"key":"TITLE","src":"3d5dee63fccb25b6","status":"draft","text":"Jalan Sang Armorer"}
+{"key":"TEXT_CLSARM011_00273_SEQ_00","src":"b6cad95b651d5e0d","status":"draft","text":"G'wahnako ingin kamu menegaskan kembali niatmu untuk bergabung dengan Armorers' Guild."}
+{"key":"TEXT_CLSARM011_00273_SEQ_01","src":"c84e50bf734d74f8","status":"draft","text":"G'wahnako menyuruhmu berbicara dengan Forgemaster H'naanza. Dia ada di luar, di lantai kerja guild."}
+{"key":"TEXT_CLSARM011_00273_SEQ_02","src":"c6cb3337be9277a1","status":"draft","text":"Forgemaster H'naanza menyetujui permintaanmu untuk bergabung dengan Armorers' Guild. Pakai weathered doming hammer pemberiannya, lalu bicaralah lagi dengannya."}
+{"key":"TEXT_CLSARM011_00273_TODO_00","src":"80ba0b33063f59d1","status":"draft","text":"Bicara dengan H'naanza."}
+{"key":"TEXT_CLSARM011_00273_GWAHNAKO_000_1","src":"57e469e7cdcd08fd","status":"draft","text":"Sudah bulat tekadmu? Kau siap senasib sepenanggungan dengan kami para armorer?"}
+{"key":"TEXT_CLSARM011_00273_GWAHNAKO_000_2","src":"2333e84d97200b87","status":"draft","text":"Hmph. Rupanya belum."}
+{"key":"TEXT_CLSARM011_00273_GWAHNAKO_000_3","src":"0b43639d3bb8d208","status":"draft","text":"Yah, kau patut dipuji karena nggak gegabah mengambil keputusan─pekerjaan armorer itu butuh ketelitian, bukan buat orang yang nggak sabaran, <if(gnum4,Nona,Bung)>."}
+{"key":"TEXT_CLSARM011_00273_GWAHNAKO_000_4","src":"1b1c79496313d655","status":"draft","text":"Kalau begitu, sudah waktunya kau memperkenalkan diri kepada sang forgemaster."}
+{"key":"TEXT_CLSARM011_00273_GWAHNAKO_000_5","src":"b9a9c0be04894423","status":"draft","text":"Asal tahu saja, itu bukan gelar kosong─H'naanza itu pembuat kapal ternama, dan salah satu perajin terbaik di Limsa Lominsa."}
+{"key":"TEXT_CLSARM011_00273_GWAHNAKO_000_6","src":"33d044e923ab1eb7","status":"draft","text":"Pergilah ke luar. Dia pasti sedang menggembleng murid-murid terbaru kami sampai tangannya melepuh."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_11","src":"11b5838a6d957e0f","status":"draft","text":"Satu lagi calon armorer, ya? Selamat datang. Aku H'naanza, forgemaster guild ini."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_12","src":"2c7456b6298baeae","status":"draft","text":"G'wahnako tentu sudah menjelaskan sejarah dan seluk-beluk pekerjaan kami. Bagus. Tak banyak yang perlu kutambahkan, kecuali satu hal: hidup seorang armorer tidak mudah."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_13","src":"a1c4f2bbbdc56167","status":"draft","text":"Hari demi hari, kau akan mengadu darah dan dagingmu dengan besi dan api. Tanpa kecintaan pada tempaan, kau akan gagal. Tapi kecintaan saja tak akan menjadikanmu armorer."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_14","src":"64d1d35ab52d0d1a","status":"draft","text":"Untuk benar-benar menguasai pekerjaan ini, kemauanmu harus sekeras logam yang kautempa. Setelah tahu apa yang menantimu, cukup tabahkah kau untuk bertahan?"}
+{"key":"TEXT_CLSARM011_00273_Q1_000_1","src":"9f798172ca1aec36","status":"draft","text":"Cukup tabahkah kamu untuk bertahan?"}
+{"key":"TEXT_CLSARM011_00273_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSARM011_00273_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_21","src":"0ae6381caf84625e","status":"draft","text":"Hah! Orang yang jujur. Mengakui kelemahan bukan hal yang memalukan─dan tak ada lagi yang perlu kita bicarakan. Selamat jalan, petualang."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_25","src":"7a88ff4757f88ab5","status":"draft","text":"Hah! Rupanya kau tak takut kerja keras."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_26","src":"c26ca618a1392853","status":"draft","text":"Bagus. Anggap permintaanmu untuk bergabung dengan guild sudah disetujui."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_27","src":"a8df1588f7d7f9b0","status":"draft","text":"Tapi kalau sekali saja kau bekerja setengah hati, kau akan terlempar keluar pintu sebelum sadar sepatu botku sudah mendarat di pantatmu. Jelas?"}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_28","src":"f5a7dbb9e72a199d","status":"draft","text":"Bagus. Karena kita sudah saling mengerti, mari mulai dari dasar. Siapa namamu?"}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_29","src":"9d84c99ba96f3284","status":"draft","text":"<split(<string(gstr1)>, ,1)>? Baiklah, <split(<string(gstr1)>, ,1)>, alat ini namanya doming hammer. Ini, genggam erat-erat dan rasakan beratnya."}
+{"key":"TEXT_CLSARM011_00273_HNAANZA_000_30","src":"8c769e44c2109edb","status":"draft","text":"Beri tahu aku kalau tanganmu sudah terbiasa─nanti kuperiksa apakah caramu memegangnya sudah benar."}
+{"key":"TEXT_CLSARM011_00273_SYSTEM_000_40","src":"bf545a908535944f","status":"draft","text":"Class baru terbuka! Kamu bisa beralih ke class ini kapan saja dengan memakai peralatan yang didapat dari quest ini."}
+{"key":"TEXT_CLSARM011_00273_SYSTEM_000_41","src":"1814089b1a704aef","status":"draft","text":"Saat berganti class, <colortype(500)><edgecolortype(501)>gear set<edgecolortype(0)><colortype(0)> memungkinkanmu mendaftarkan dan menyimpan perlengkapan. Dengan begitu, kamu bisa langsung berganti class tanpa harus memasang senjata dan perlengkapan satu per satu."}
+{"key":"TEXT_CLSARM011_00273_SYSTEM_000_42","src":"c4e8a4bd90c399f0","status":"draft","text":"Tombol untuk membuka Gear Set ada di bagian atas jendela <colortype(500)><edgecolortype(501)>Karakter<edgecolortype(0)><colortype(0)>."}

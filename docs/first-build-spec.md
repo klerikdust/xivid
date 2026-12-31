@@ -4,7 +4,7 @@ Draft for review, 29 December 2026. The plugin is built; the command line tool i
 
 ## Goal
 
-Play the opening story of Limsa Lominsa in Bahasa Indonesia, with every part of the text switchable on its own. The story is small enough to review line by line, and building it exercises every piece the rest of A Realm Reborn needs.
+Play the quests of A Realm Reborn in Bahasa Indonesia, with every part of the text switchable on its own. The build started with the opening story of Limsa Lominsa, which is small enough to review line by line and exercises every piece the rest needs.
 
 ## Decisions
 
@@ -14,33 +14,67 @@ Play the opening story of Limsa Lominsa in Bahasa Indonesia, with every part of 
 | Translation | Drafted by AI, reviewed by nabil. Unreviewed lines are marked |
 | Tone | Neutral narration, characters in their own style. See the [style guide](style-guide.md) |
 | Names | Actions, items, jobs, places and characters stay in English, on every client |
-| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy" |
+| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed |
 | Holding a key to see English | Not in this build |
 
 ## Content
 
-24 quests plus the opening scenes, before the story joins the other cities.
+All 1,796 quests that the game files list for A Realm Reborn, and ten scripts that work like a quest but are not in that list (the arrival in each starting city and the ending of A Realm Reborn), as drafts.
 
-| Type of text | Lines | English words |
-|---|---|---|
-| Dialogue | 881 | 18,867 |
-| Journal | 124 | 3,955 |
-| Objectives | 82 | 520 |
-| Choices | 63 | 183 |
-| System messages | 25 | 477 |
-| Opening scenes | 94 | 1,580 |
-| Quest titles | 24 | |
-| **Total** | **1,293** | **25,582** |
+| Group | Packs | Quests | Lines | English words |
+|---|---|---|---|---|
+| Main story | 5 | 298 | 13,277 | 275,800 |
+| Chronicles | 3 | 31 | 1,767 | 43,600 |
+| Class and job quests | 5 | 304 | 15,147 | 347,700 |
+| Grand Company | 1 | 15 | 283 | 7,700 |
+| Side stories | 6 | 64 | 5,736 | 152,300 |
+| Sidequests | 5 | 455 | 9,027 | 208,400 |
+| Allied societies | 6 | 191 | 6,446 | 154,100 |
+| Events | 10 | 311 | 22,905 | 574,100 |
+| Unlisted quests | 1 | 137 | 4,315 | 96,000 |
+| **Total** | **42** | **1,806** | **78,903** | **1,859,800** |
 
-About 110 of the quest lines are repeats, mostly because "Close to Home" exists in two versions for different starting classes. 211 quest lines contain inserted values or markup.
+| Type of text | Lines |
+|---|---|
+| Dialogue | 55,891 |
+| Journal | 9,460 |
+| Objectives | 6,348 |
+| System messages | 2,902 |
+| Choices | 2,520 |
+| Quest titles | 1,782 |
 
-Not included: idle NPC chatter, FATEs, sidequests, class quests and the interface.
+A line whose Indonesian is the same as the English is left out, so 14 titles that are only a name are not counted. *Events* are the seasonal events and collaborations of every year. Most of them can no longer be played, but the game files still hold their text. The wedding quest is in *Side stories / Special quests*. *Unlisted quests* are the ones that the game puts in no category of the journal.
+
+Everything else that the game files hold for A Realm Reborn, or without an expansion, is translated too:
+
+| Group | What it holds | Packs | Lines |
+|---|---|---|---|
+| Cutscenes | the opening scenes and the voiced scenes from patch 2.2 on; older scenes belong to their quests | 1 | 1,524 |
+| NPC talk outside quests | people in towns and fields, clerks, guilds, travel, events, shouts and speech balloons | 7 | 26,004 |
+| Gold Saucer | talk, games and rules | 1 | 1,061 |
+| Talk and objectives in duties | bosses, objectives, short messages | 1 | 2,865 |
+| FATEs | descriptions, objectives and talk | 1 | 1,386 |
+| Levequests | names, letters, levemetes | 1 | 2,580 |
+| Items | descriptions, key items, fish, minions, mounts, cards, orchestrion rolls, facewear, fashion accessories | 6 | 8,289 |
+| Collections | conditions of achievements, sightseeing log, guardian deities | 3 | 1,300 |
+| List of quests in the Unending Journey | copies of the quest titles | 1 | 1,785 |
+| Remaining windows, shops, tutorials, commands, start screen, logs |  | 6 | 13,652 |
+| **Total** | | **28** | **60,446** |
+
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 164,361 lines in 154 packs.
+
+Not included:
+
+- the quests, cutscenes, NPCs, items and duties of the later expansions. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn and those without an expansion are translated;
+- large separate features of later expansions, such as the island sanctuary, Cosmic Exploration, Eureka Orthos and the Bozjan front;
+- names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
+- the dictionary of the auto-translate function, and the words that text commands accept.
 
 ## Switches
 
 1. Everything on or off.
 2. **Packs**, which decide what content is translated, such as *A Realm Reborn / Main story / Limsa Lominsa*. Each job's skills are a pack of their own, under the expansion that added the job, and its PvP skills are another. Buffs and debuffs are one pack per expansion, and so are the descriptions of duties. The window folds the packs by expansion and by group.
-3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, skill types and tooltip labels, the Actions & Traits window with the commands it lists, trait descriptions, buffs and debuffs, the blue magic spellbook, the other windows and menus, notifications and errors, duty descriptions. A client that is not in English has one more: English skill names.
+3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, skill types and tooltip labels, the Actions & Traits window with the commands it lists, trait descriptions, buffs and debuffs, the blue magic spellbook, the other windows and menus, notifications and errors, duty descriptions, texts inside duties, cutscenes, NPC talk outside quests, shouts and speech balloons, FATEs, levequests, item descriptions, achievements and collections. A client that is not in English has one more: English skill names.
 4. Reviewed lines only.
 5. Mark drafts on screen, which puts a small symbol before each unreviewed line.
 
@@ -49,7 +83,7 @@ A pack that is off is not opened. When nothing is on, the plugin installs no hoo
 ## Parts of the project
 
 ```
-corpus/arr/main-story/limsa-lominsa/   pack.json, and one .jsonl file per quest
+corpus/arr/main-story/limsa-lominsa/   pack.json, and one .jsonl file per quest, named after the quest's id
 src/Xivid.Core/                        pack file format and text types
 src/Xivid.Cli/                         command line tool
 src/Xivid.Plugin/Engine/               the only code that touches game memory
@@ -69,8 +103,10 @@ One line of text per row, so a review shows exactly what changed:
 {"key":"TEXT_MANSEA001_00107_BADERON_000_5","src":"568ca2f2ed139174","status":"draft","text":"Namaku Baderon, dan kedai paling ramah sejagat ini namanya Drowning Wench."}
 ```
 
-- `key` is the game's own name for the line. It also gives the type of text and the speaker.
-- Skills have no such names. Their files are named after the game's lists, and `key` is the row number:
+- `key` is the game's own name for the line. It also gives the type of text and the speaker. The title has no such name in the game, so its key is `TITLE`.
+- Most lines of a quest are named like `TEXT_<quest>_BADERON_000_5`. Some are not: speech during a fight (`..._QIB_001_OBORO_BATTLETALK_010`), the objectives of such a fight (`..._QIB_001_TODO`) and names with a number before the speaker (`..._300420_RAUBAHN`). The loader finds the type and the speaker in those too.
+- The game keeps other dialogue in files like those of quests: cutscenes, conversations with menus, travel, duties. Such a file has the same kind of keys, and the folder it is in inside the game decides the type of text. Five of them have the name of a list as well; those files have the folder before the name, such as `transport.Aetheryte.jsonl`.
+- Skills have no such names. Their files are named after the game's lists, and `key` is the row number. A row can hold several texts. Then a plain number is the text that the list is mainly used for, and `12.3` is the text in column 3 of row 12:
 
   | File | What it translates |
   |---|---|
@@ -94,15 +130,23 @@ One line of text per row, so a review shows exactly what changed:
   | `Addon.jsonl` | the texts of all other windows: titles, tabs, buttons, settings, help and questions |
   | `ContentFinderConditionTransient.jsonl` | the description of a dungeon, trial, raid or other duty in the Duty Finder |
   | `LogMessage.jsonl` | what the game reports in the chat log and on the screen |
-  | `ConfigKey.jsonl`, `Hud.jsonl`, `AddonTransient.jsonl`, `ItemUICategory.jsonl` and about 60 more | smaller lists that those windows show, such as keybinds, parts of the HUD, gamepad hints and kinds of items. `Lists` in `Corpus.cs` names them all |
+  | `ConfigKey.jsonl`, `Hud.jsonl`, `AddonTransient.jsonl`, `ItemUICategory.jsonl` and many more | smaller lists that those windows show, such as keybinds, parts of the HUD, gamepad hints and kinds of items. A list that `Corpus.cs` does not name is taken as one of these, with its first text |
+  | `DefaultTalk.jsonl` | what people say outside quests, up to three texts in a row |
+  | `NpcYell.jsonl`, `Balloon.jsonl` | shouts, and the balloons above heads |
+  | `ContentTalk.jsonl`, `InstanceContentTextData.jsonl`, `PublicContentTextData.jsonl`, `GimmickYesNo.jsonl` | talk, messages and questions inside duties |
+  | `Fate.jsonl`, `FateEvent.jsonl` | FATEs: description, objective, counter, talk |
+  | `Leve.jsonl`, `LeveClient.jsonl`, `CraftLeveTalk.jsonl` | levequests: name, letter, client, talk |
+  | `Item.jsonl`, `EventItemHelp.jsonl`, `FishParameter.jsonl`, `CompanionTransient.jsonl`, `MountTransient.jsonl`, `TripleTriadCard.jsonl` | descriptions of items, key items, fish, minions, mounts and cards |
+  | `Achievement.jsonl`, `Adventure.jsonl` | conditions of achievements, and the sightseeing log |
+  | `HowTo.jsonl`, `HowToPage.jsonl`, `TextCommand.jsonl`, `Lobby.jsonl` | tutorials, explanations of text commands, start screen |
 
 - Skills that several jobs share, such as role actions and limit breaks, are in `corpus/arr/skills/role-actions/`, and the PvP ones in `corpus/arr/pvp/role-actions/`. No line is in two packs.
 - `Addon` is the game's list of interface texts. The rows in `Addon.SkillTooltip.jsonl` are the ones the game's tooltip code asks for, so other windows keep theirs. The game puts most of them in again each time a tooltip opens. Three are part of the window's layout, and the game puts them in only once after login: *Acquired*, *Affinity* and *More: Ctrl+Alt*.
-- The windows that the main menu and the extras open are in `corpus/arr/interface/`, one pack per group of that menu. `windows-shared` has the texts that several groups use. Notifications are two packs, `messages` and `errors`. The rows of `Addon` were chosen by the layouts of those windows and by the rows between them, so windows outside that menu, such as shops and the market board, are still in English.
+- The windows that the main menu and the extras open are in `corpus/arr/interface/`, one pack per group of that menu. `windows-shared` has the texts that several groups use. Notifications are two packs, `messages` and `errors`. The rows of `Addon` were chosen by the layouts of those windows and by the rows between them. The remaining rows, such as those of shops and the market board, are in `windows-other`.
 - The texts of the Duty Finder, its settings, its confirmation and queue windows and the Raid Finder were found in the game's code: every row of `Addon` that the functions of these windows ask for is translated. The names of categories and roulettes are in `ContentType`, `ContentUICategory` and `ContentRoulette`, and "Disciples of War or Magic" and the like in `ClassJobCategory`. The names of duties stay in English.
-- The commands of the right-click menus are in `corpus/arr/interface/right-click-menus`, with the questions that some of them ask. They were found in the game's code as well: every row of `Addon` that is handed to the functions that add a line to such a menu, and the table of labels of the item menu, which the *Subcommand Settings* window shows too. Rows that a window's pack already had stay there. The menu of the character selection screen uses the list `Lobby`, which is not translated.
+- The commands of the right-click menus are in `corpus/arr/interface/right-click-menus`, with the questions that some of them ask. They were found in the game's code as well: every row of `Addon` that is handed to the functions that add a line to such a menu, and the table of labels of the item menu, which the *Subcommand Settings* window shows too. Rows that a window's pack already had stay there. The menu of the character selection screen uses the list `Lobby`.
 - A duty belongs to the expansion of the area it takes place in, so the first floors of the Palace of the Dead are in A Realm Reborn and the others in Heavensward.
-- Left out of the notifications: the battle log, the lines that emotes write, and the story-like messages of single duties and quests. The messages of large separate features are not translated yet either: Cosmic Exploration, the island sanctuary, the Occult Crescent, Eureka, deep dungeons, the beastmaster's Crucible and the PvP battlefields. The rows were chosen by reading the whole list, because a first selection by words had missed many.
+- The battle log and the lines that emotes write are a pack of their own, `log`. Everything else in `LogMessage` is in `messages` and `errors`, including the messages of large separate features (Cosmic Exploration, the island sanctuary, the Occult Crescent, Eureka, deep dungeons, the beastmaster's Crucible, the PvP battlefields) and the story-like messages of single duties and quests. A few rows that read the same in both languages have no line. In these messages the names of enemies, objects, places and followed characters stay in English, and the titles that a client gives the player are translated.
 - Many windows stay in memory after they are closed, with the labels of their layout as they were. After every change of the switches the plugin goes through the windows in memory and puts in again each label that still shows a former text of its row. Text that the game set itself is left alone. It changes when the game draws it again.
 - The title and tabs of the *Actions & Traits* window are part of its layout too. No other window's layout uses these rows.
 - The names of main commands, extras, squadron orders and instruments are translated, because no text command looks them up by name. The names of general actions such as Sprint stay in English like those of skills: `/ac` and `/gaction` look them up, and `/pac` and `/cac` do the same for orders to a pet and a companion.
@@ -184,12 +228,12 @@ On a Japanese, German or French client the engine also puts the English names in
 
 **In game**
 
-- New Game+ "A Realm Reborn - Part 1" replays 21 of the 24 quests.
+- New Game+ replays the main story and many of the other quests. "A Realm Reborn - Part 1" has 21 of the 24 quests of Limsa Lominsa's opening.
 - The first quest, both versions of "Close to Home" and the opening scenes need a new character.
 
 **The build is done when**
 
-- all 24 quests can be played in Indonesian without a crash;
+- the 24 quests of Limsa Lominsa's opening can be played in Indonesian without a crash;
 - each switch works without a restart, and switching everything off removes every hook;
 - a saved correction appears in game without a restart;
 - every line in the pack passes the checks.
@@ -203,13 +247,13 @@ Each step ends with something to review before the next one starts.
 3. Drafts of two quests, to settle the tone: "Coming to Limsa Lominsa" (57 lines, mostly Baderon) and "On to Summerford" (15 lines, replayable in New Game+).
 4. Engine with those two quests in game: on, off and unload.
 5. Settings, live reload and line viewer.
-6. The remaining 22 quests and the opening scenes, in batches for review.
+6. The remaining 22 quests, then all other quests of A Realm Reborn, in batches for review.
 
 ## Risks
 
 - **Evercold (8.0)** launches on [23 February 2027](https://www.gematsu.com/2026/10/final-fantasy-xiv-evercold-expansion-delayed-to-february-23-2027), with early access from 19 February. All four code patterns are present exactly once in both the installed game and the Evercold benchmark. That is a good sign, not a guarantee, and Dalamud has to be updated first either way.
 - **The engine we adapt is new.** It was released on 29 December 2026, so few people have used it yet.
-- **Review is the slow part.** Every line needs a human look, and the next packs are larger.
+- **Review is the slow part.** Every line needs a human look, and all quest lines are still drafts.
 
 ## Open point
 

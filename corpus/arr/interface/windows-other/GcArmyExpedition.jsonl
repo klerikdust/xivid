@@ -1,0 +1,68 @@
+{"key":"1","src":"3b8332a212a94e81","status":"draft","text":"Patroli Kota"}
+{"key":"1.1","src":"68f10a0f546267ce","status":"draft","text":"Berpatrolilah di jalan-jalan kota dan jaga ketertiban di <switch(lnum1,Limsa Lominsa,Gridania,Ul'dah)>."}
+{"key":"2","src":"92eaf61f72ae7d83","status":"draft","text":"Kurir Militer"}
+{"key":"2.1","src":"7d2ef1ded9458074","status":"draft","text":"Antarkan perintah tertulis kepada unit yang ditempatkan di <switch(lnum1,De Nevelle Checkpoint,Bannock,Sagolii Gate)>."}
+{"key":"3","src":"cfbd664576ce0266","status":"draft","text":"Patroli Pinggiran"}
+{"key":"3.1","src":"259604d961686635","status":"draft","text":"Berpatrolilah di <switch(lnum1,Middle La Noscea,Central Shroud,Central Thanalan)> dan singkirkan ancaman bagi para pelancong."}
+{"key":"4","src":"34ba0b649d540a20","status":"draft","text":"Pengintaian Manusia Hewan"}
+{"key":"4.1","src":"f66afde5b4bb08fb","status":"draft","text":"<switch(lnum1,Rombongan kobold pickman terlihat di Lower La Noscea,Gerombolan penjarah Ixal terlihat di South Shroud,Pasukan perang Amalj'aa terlihat di Central Thanalan)>. Pastikan keberadaan manusia hewan, lalu laporkan posisi mereka. JANGAN MENYERANG."}
+{"key":"5","src":"2ff7f043f691484f","status":"draft","text":"Pengawalan Gerobak Pasokan"}
+{"key":"5.1","src":"921ce9550ff2ce08","status":"draft","text":"Kawal gerobak pasokan ke <switch(lnum1,Camp Skull Valley,Amarissaix's Spire,Camp Drybone)>. Waspadai kemungkinan ancaman, dan pastikan pasokan tiba tanpa kerusakan."}
+{"key":"6","src":"9ea057b4c2e81f6c","status":"draft","text":"Pembasmian Hama"}
+{"key":"6.1","src":"365b8bc03a0243fa","status":"draft","text":"Warga <switch(lnum1,Middle La Noscea,Central Shroud,Central Thanalan)> meminta bantuan militer. Turunlah ke lokasi dan kurangi populasi <switch(lnum1,goobbue,treant,giant tortoise)>."}
+{"key":"7","src":"f6ca763423edfa73","status":"draft","text":"Misi Khusus: Pembasmian Voidsent"}
+{"key":"7.1","src":"538710846dc34ce7","status":"draft","text":"Komplotan voidsent kelas rendah terlihat di sekitar <switch(lnum1,Woad Whisper Canyon,Spirithold,Nophica's Wells)>. Turunlah ke lokasi dan lakukan “sapu bersih” secara menyeluruh."}
+{"key":"8","src":"ceced20741a09211","status":"draft","text":"Bantuan Garis Depan"}
+{"key":"8.1","src":"04ccf2fd656cdb3d","status":"draft","text":"Garnisun <switch(lnum1,Camp Skull Valley,Eugenia's Spire,Little Ala Mhigo)> meminta bala bantuan. Turunlah ke lokasi dan pukul mundur serangan <switch(lnum1,kobold,Ixal,Amalj'aa)>."}
+{"key":"9","src":"e0aea39ba821d855","status":"draft","text":"Pengawalan Perwira"}
+{"key":"9.1","src":"435d5678428df24a","status":"draft","text":"Perwira tinggi <switch(lnum1,serpent,flame,storm)> akan berkunjung ke kota untuk menyusun strategi Aliansi. Temui perwira tersebut di pendaratan kapal udara, dan jadilah pengawal pribadinya selama kunjungan."}
+{"key":"10","src":"3c9161d7203b8924","status":"draft","text":"Patroli Perbatasan"}
+{"key":"10.1","src":"e395dc95ea846795","status":"draft","text":"Berpatrolilah di <switch(lnum1,Eastern La Noscea,South Shroud,Southern Thanalan)> dan pastikan jalur dagang utama aman."}
+{"key":"11","src":"f8ddf9431a500666","status":"draft","text":"Pengintaian Benteng"}
+{"key":"11.1","src":"abb96cbef1b4a464","status":"draft","text":"Intai <switch(lnum1,Kobold Dig,lahan penebangan Ixal,perkemahan Amalj'aa)> dan taksir kekuatan musuh. Sebisa mungkin hindari pertempuran, tetapi keberhasilan misi diutamakan."}
+{"key":"12","src":"f76c7200e0df81cf","status":"draft","text":"Pencarian dan Penyelamatan"}
+{"key":"12.1","src":"8fc14ae5e880789b","status":"draft","text":"Kontak terputus dengan unit yang bertugas di wilayah kekuasaan musuh di <switch(lnum1,Outer La Noscea,North Shroud,Northern Thanalan)>. Temukan unit yang hilang dan evakuasi anggota yang selamat."}
+{"key":"13","src":"da215c5a38b25251","status":"draft","text":"Latihan Perang Gabungan"}
+{"key":"13.1","src":"abd17651ebe4e5cf","status":"draft","text":"<switch(lnum1,Immortal Flames,Maelstrom,Order of the Twin Adder)> mengundang kita mengikuti latihan perang gabungan. Wakili <switch(lnum1,Maelstrom,Order of the Twin Adder,Immortal Flames)>, dan jaga nama baik company kita."}
+{"key":"14","src":"1ac606849465147f","status":"draft","text":"Misi Khusus: Perebutan Kristal"}
+{"key":"14.1","src":"635adeea4c4b8648","status":"draft","text":"Operasi gabungan disiapkan untuk mencegah pemanggilan <switch(lnum1,Titan,Garuda,Ifrit)> oleh pasukan yang bercokol di <switch(lnum1,Kobold Dig,lahan penebangan Ixal,perkemahan Amalj'aa)>. Bekerjasamalah dengan sekutu untuk menyusup ke benteng dan merebut simpanan kristal ritual."}
+{"key":"15","src":"1ac606849465147f","status":"draft","text":"Misi Khusus: Perebutan Kristal"}
+{"key":"15.1","src":"635adeea4c4b8648","status":"draft","text":"Operasi gabungan disiapkan untuk mencegah pemanggilan <switch(lnum1,Titan,Garuda,Ifrit)> oleh pasukan yang bercokol di <switch(lnum1,Kobold Dig,lahan penebangan Ixal,perkemahan Amalj'aa)>. Bekerjasamalah dengan sekutu untuk menyusup ke benteng dan merebut simpanan kristal ritual."}
+{"key":"16","src":"78c0372c4d7ed771","status":"draft","text":"Penyerbuan Benteng"}
+{"key":"16.1","src":"8b68ccd355ab4dc1","status":"draft","text":"Temui pasukan Aliansi dan ikutlah dalam serangan dari berbagai arah ke <switch(lnum1,U'Ghamaro Mines,Natalan,Zahar'ak)>."}
+{"key":"17","src":"8da5018d0601d553","status":"draft","text":"Penertiban Pasar Gelap"}
+{"key":"17.1","src":"49fe312379123942","status":"draft","text":"Intelijen mengungkap rencana penjualan senjata di pasar gelap. Pergilah ke koordinat yang diberikan, dan tangkap semua yang terlibat dalam transaksi."}
+{"key":"18","src":"aef8084a1a32a846","status":"draft","text":"Pengintaian Kekaisaran"}
+{"key":"18.1","src":"a6b8d2581213e002","status":"draft","text":"Intai garnisun <switch(lnum1,Castrum Occidens,Castrum Centri,Castrum Meridianum)> dan laporkan jumlah serta kegiatan musuh."}
+{"key":"19","src":"35d299c92dd6fe8d","status":"draft","text":"Pengejaran Tentara Kekaisaran"}
+{"key":"19.1","src":"9026c1f5bdbd2a6d","status":"draft","text":"Pria yang diduga desertir tentara kekaisaran terlihat di <switch(lnum1,Eastern La Noscea,East Shroud,Northern Thanalan)>. Temukan tersangka dan bawa kemari untuk diinterogasi."}
+{"key":"20","src":"b4f7965d40ef4afd","status":"draft","text":"Serangan Tipuan ke Kekaisaran"}
+{"key":"20.1","src":"e2c72d81fff5df30","status":"draft","text":"Ikutlah dalam pengerahan pasukan gabungan melawan tentara kekaisaran di Mor Dhona. Pastikan operasi tipuan yang vital ini berhasil."}
+{"key":"21","src":"a488de7616914868","status":"draft","text":"Pemutusan Jalur Pasokan"}
+{"key":"21.1","src":"93f4bfe155db63f5","status":"draft","text":"Operasi besar disiapkan untuk mengacaukan <switch(lnum1,jalur pasokan Sahagin di Western La Noscea,jalur pasokan Ixal di North Shroud,jalur pasokan Amalj'aa di Southern Thanalan)>. Turunlah ke lokasi, dan lapor kepada perwira komando untuk perintah selanjutnya."}
+{"key":"22","src":"1d1b07dcfa79bedd","status":"draft","text":"Pengejaran Penjahat"}
+{"key":"22.1","src":"7cbdea170d4f32dd","status":"draft","text":"Penjahat berbahaya buronan <switch(lnum1,Immortal Flames,Maelstrom,Order of the Twin Adder)> dilaporkan kabur ke <switch(lnum1,La Noscea,Black Shroud,Thanalan)>. Berkoordinasilah dengan perwira <switch(lnum1,flame,storm,serpent)> yang menangani kasus ini dan bantu pengejaran."}
+{"key":"23","src":"0adbb8b4b6a04ad5","status":"draft","text":"Penghancuran Gerobak Pasokan"}
+{"key":"23.1","src":"44a2fd55343dae79","status":"draft","text":"Gunakan jadwal pengiriman kekaisaran yang diperoleh intelijen untuk menemukan dan menghancurkan gerobak pasokan Garlean yang menuju <switch(lnum1,Castrum Occidens,Castrum Centri,Castrum Meridianum)>."}
+{"key":"24","src":"8baf0df82951a45e","status":"draft","text":"Pembasmian Chimera"}
+{"key":"24.1","src":"432448d052ec1683","status":"draft","text":"<switch(lnum1,Minotaur berukuran luar biasa,Lamia yang menguasai sihir dahsyat,Chimera dengan keganasan tiada banding)> dilaporkan muncul di wilayah setempat. Temukan makhluk itu, dan pastikan ancamannya lenyap."}
+{"key":"25","src":"82774a3907566599","status":"draft","text":"Pengintaian Primal"}
+{"key":"25.1","src":"20cd04fb1d4133d9","status":"draft","text":"Operasi gabungan bersama Scions of the Seventh Dawn disiapkan untuk mengintai tanda-tanda pemanggilan oleh <switch(lnum1,kobold,Ixal,Amalj'aa)>. Temui <switch(lnum1,Slafswys,Dariustel,Alianne)> dan lakukan apa yang diminta sekutu kita."}
+{"key":"26","src":"21c0599cf38a931d","status":"draft","text":"Latihan Antimagitek"}
+{"key":"26.1","src":"96135bbe1c9e6e5a","status":"draft","text":"Latihan dengan senjata magitek hasil rampasan telah dijadwalkan. Kita diundang untuk ikut serta dan menyumbang pada pengembangan taktik antimagitek."}
+{"key":"27","src":"484600a2b017c577","status":"draft","text":"Menyusup dan Menyelamatkan"}
+{"key":"27.1","src":"3094f47ad461170b","status":"draft","text":"Warga sipil diculik oleh <switch(lnum1,Serpent Reavers,kaum Ixal,Flamefangs)>. Menyusuplah ke benteng musuh dan bebaskan para tawanan sebelum mereka dijadikan budak."}
+{"key":"28","src":"dd85e9b5da331c53","status":"draft","text":"Penumpasan Gerombolan"}
+{"key":"28.1","src":"bb2795bbe9cc819c","status":"draft","text":"Penjahat yang diduga pecahan dari <switch(lnum1,Mamool Ja,Coeurlclaws,Corpse Brigade)> telah menjadi ancaman yang tak bisa dibiarkan. Temukan dan habisi mereka seketika."}
+{"key":"29","src":"ce0993b129a59d66","status":"draft","text":"Penertiban Sekte"}
+{"key":"29.1","src":"e3e8e4dbba5f729b","status":"draft","text":"Lambs of Dalamud melakukan perekrutan ilegal di <switch(lnum1,Limsa Lominsa,Gridania,Ul'dah)>. Dengan menyamar sebagai warga sipil, dekati para pengikut sekte dan ungkap kegiatan mereka."}
+{"key":"30","src":"49a7f5114c545aa0","status":"draft","text":"Pembasmian Voidsent"}
+{"key":"30.1","src":"134d296981933034","status":"draft","text":"<switch(lnum1,Voidsent succubus,Voidsent troubadour,Voidsent bernama Anchag)> terlihat di dekat sini. Buru makhluk itu sebelum warga sipil celaka."}
+{"key":"31","src":"5dfed9005d94ae88","status":"draft","text":"Penghancuran Zirah Magitek"}
+{"key":"31.1","src":"6de312ac85e236b2","status":"draft","text":"Sebuah zirah magitek terbengkalai mengamuk tak terkendali. Bergegaslah ke lokasi dan berkoordinasilah dengan perwira yang bertugas untuk menghancurkan mesin itu."}
+{"key":"32","src":"d1f7bdf4168632b3","status":"draft","text":"Uji Coba di Tanah Orang"}
+{"key":"32.1","src":"c0a82f6b89b3d176","status":"draft","text":"Antek-antek Illuminati yang lancang menguji senjata di wilayah kedaulatan kita. Hadapi mereka dan akhiri percobaan tanpa izin itu."}
+{"key":"33","src":"f77b2e9825ad1168","status":"draft","text":"Awas Perwira Gadungan"}
+{"key":"33.1","src":"26e11ae9cad1239b","status":"draft","text":"Seorang pria kasar meneror warga sambil menyamar sebagai serpent sergeant. Demi kehormatan Aliansi, temukan dan tangkap si gadungan."}
+{"key":"34","src":"8c949a76f6ac661c","status":"draft","text":"Misi Khusus: Serangan Pasukan Zeni"}
+{"key":"34.1","src":"9a0f53fc80ff688b","status":"draft","text":"Intelijen melaporkan pasukan zeni kekaisaran di <switch(lnum1,Eastern La Noscea,East Shroud,Northern Thanalan)>, dalam perjalanan menghancurkan pertahanan kota. Turunlah ke lokasi, dan habisi unit musuh."}

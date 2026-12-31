@@ -1,0 +1,376 @@
+{"key":"TEXT_VOICEMAN_02400_000010_ILBERD","src":"1e4dc06bebd2fade","status":"draft","text":"Salam, Scion. Ada yang bisa kami bantu?"}
+{"key":"TEXT_VOICEMAN_02400_000020_ILBERD","src":"08d6d2f776135690","status":"draft","text":"...Komandan Leveilleur menyuruhmu membantu kami?"}
+{"key":"TEXT_VOICEMAN_02400_000030_ILBERD","src":"c099c976e3f03ea1","status":"draft","text":"Ini benar-benar kabar baik. Mengingat pekanya tugas ini, aku tak bisa mengandalkan orangku sendiri."}
+{"key":"TEXT_VOICEMAN_02400_000040_ILBERD","src":"a321c605b3bfa00b","status":"draft","text":"Yang akan kukatakan ini sangat rahasia. Jangan sampai bocor."}
+{"key":"TEXT_VOICEMAN_02400_000050_ILBERD","src":"dc592606f81208a0","status":"draft","text":"Beberapa hari lalu, kami menerima dokumen dari sumber tak bernama. Isinya, ada mata-mata Garlean di dalam salah satu Grand Company."}
+{"key":"TEXT_VOICEMAN_02400_000060_ILBERD","src":"5818e875cc245a35","status":"draft","text":"Setelah penyelidikan diam-diam, kami menemukan seorang tersangka di Immortal Flames dan menahannya untuk ditanyai."}
+{"key":"TEXT_VOICEMAN_02400_000070_ILBERD","src":"99a787cc53a9c5b7","status":"draft","text":"Sayang, bukan dia mata-matanya. Dia hanya satu dari sekian banyak kaki tangannya."}
+{"key":"TEXT_VOICEMAN_02400_000080_ILBERD","src":"9afdcc4a4a011b83","status":"draft","text":"Kami mendesak pengkhianat itu menyebut nama, tapi dia tak punya. Katanya dia tak pernah bertemu tuannya, yang hanya dikenalnya sebagai Ivy."}
+{"key":"TEXT_VOICEMAN_02400_000090_ILBERD","src":"d5e755202979bd3a","status":"draft","text":"Tapi dia yakin “tanaman rambat” ini sudah melilit setiap bagian Immortal Flames. Rupanya buruan kita sudah lama masuk, lalu pelan-pelan merekrut yang lain."}
+{"key":"TEXT_VOICEMAN_02400_000100_ILBERD","src":"db4edbfb3130c59b","status":"draft","text":"Para komplotan inilah sulur-sulurnya. Lewat mereka dia mencuri rahasia kita, tanpa pernah menampakkan diri."}
+{"key":"TEXT_VOICEMAN_02400_000110_ILBERD","src":"7eb3ffe92f526f04","status":"draft","text":"Tak mudah menemukan Ivy di tengah jalinan tipu daya ini. Tapi satu sulurnya sudah di tangan kita, dan akan kita telusuri sampai ke akarnya yang bengkok."}
+{"key":"TEXT_VOICEMAN_02400_000120_ILBERD","src":"3eba3c19b6bd955f","status":"draft","text":"Sebenarnya aku lebih suka bergerak hati-hati, tapi keadaan menuntut perkara ini selesai secepatnya."}
+{"key":"TEXT_VOICEMAN_02400_000130_ILBERD","src":"e214174eebdf7975","status":"draft","text":"Perang takhta Garlemald hampir berakhir, dan dikhawatirkan Kekaisaran akan segera melanjutkan geraknya ke Eorzea."}
+{"key":"TEXT_VOICEMAN_02400_000140_ILBERD","src":"a39a213d0482f6e7","status":"draft","text":"Saat itu tiba, kita tak boleh punya pengkhianat di antara kita. Ivy harus dicabut sekarang."}
+{"key":"TEXT_VOICEMAN_02400_000150_ILBERD","src":"a4052882e26fada7","status":"draft","text":"Pertama-tama, temuan kita harus disampaikan kepada Jenderal Raubahn. Ikutlah denganku ke Hall of Flames, dan berjagalah supaya semuanya lancar."}
+{"key":"TEXT_VOICEMAN_02400_000160_ILBERD","src":"d54d3f079f846c9d","status":"draft","text":"Kalau sulur Ivy memang seluas dugaan kita, dia pasti tahu ada penyelidikan. Kalau begitu, bisa jadi dia akan menyerang kita."}
+{"key":"TEXT_VOICEMAN_02400_000170_ILBERD","src":"d539124741173f08","status":"draft","text":"Kita harus siap menghadapi apa pun, tapi jangan sampai ketahuan karena <italic(1)>terlihat<italic(0)> siap. Gampang saja bagi <if(gnum4,wanita,pria)> yang setara satu pasukan sepertimu."}
+{"key":"TEXT_VOICEMAN_02400_100010_RAUBAHN","src":"ed644700ba173953","status":"draft","text":"Wah, wah. Ada apa kau kemari, Kawan?"}
+{"key":"TEXT_VOICEMAN_02400_100011_ILBERD","src":"341c965a5d98139b","status":"draft","text":"Dia datang atas permintaanku. Salam, Raubahn. Lama tak jumpa."}
+{"key":"TEXT_VOICEMAN_02400_100020_RAUBAHN","src":"1f027968a0dfe849","status":"draft","text":"Ilberd, bajingan tua! Waktu dengar kau mau berkunjung, aku hampir tak percaya!"}
+{"key":"TEXT_VOICEMAN_02400_100030_RAUBAHN","src":"03a7940bccb5ad17","status":"draft","text":"Tapi lihat dirimu! Kapten Crystal Braves yang terhormat! Siapa sangka, hah?"}
+{"key":"TEXT_VOICEMAN_02400_100040_ILBERD","src":"1c11068acfa433c3","status":"draft","text":"Tak banyak. Tapi lebih sedikit lagi yang menyangka takdirmu di dunia politik, kawan lama."}
+{"key":"TEXT_VOICEMAN_02400_100050_RAUBAHN","src":"160a4db93d1d1f65","status":"draft","text":"Ya...kita berdua sudah jauh melangkah, bukan?"}
+{"key":"TEXT_VOICEMAN_02400_100060_RAUBAHN","src":"31d4ffde2aac05e4","status":"draft","text":"Kalau kau heran, aku dan Ilberd sudah kenal lama. Kami sahabat sekaligus saingan sejak bocah."}
+{"key":"TEXT_VOICEMAN_02400_100070_RAUBAHN","src":"44fd124e2f70e7be","status":"draft","text":"Terakhir kali kami bertemu, Ala Mhigo baru saja jatuh, jadi kau bisa kira sudah berapa tahun. Dan selama itu, si bodoh ini tak pernah kirim kabar!"}
+{"key":"TEXT_VOICEMAN_02400_100080_ILBERD","src":"20d486eb2d32de7d","status":"draft","text":"Ah, urusanku kecil dan biasa saja...tidak seperti seseorang yang kukenal."}
+{"key":"TEXT_VOICEMAN_02400_100090_ILBERD","src":"17fa6a14c860070c","status":"draft","text":"Yang kudengar, begitu kau sampai di Thanalan, Brass Blades merantaimu dan menyeretmu untuk mati di pasir berdarah. Tapi dasar keras kepala, kau memenangi seribu pertandingan, dan sekalian merebut hati rakyat."}
+{"key":"TEXT_VOICEMAN_02400_100100_ILBERD","src":"4524f2e734d49a10","status":"draft","text":"Lalu, dengan segunung uang hadiah, kaubeli Coliseum dan kauraih kursi di Syndicate. Demi biji Thal, saudaraku─dari gembel jadi raja pun masih kurang menggambarkannya! Kau pahlawan rakyat jelata!"}
+{"key":"TEXT_VOICEMAN_02400_100110_RAUBAHN","src":"767e69910f9b5ad1","status":"draft","text":"Bah, sudahlah. Aku bukan pahlawan. Yang pantas menyandangnya ya kawan kita ini. Di sebelahnya, aku tak lebih dari tukang jagal yang diagung-agungkan."}
+{"key":"TEXT_VOICEMAN_02400_100120_RAUBAHN","src":"f92a2b4fab3a7ffc","status":"draft","text":"Tapi kau, Ilberd─kau merendah. Dari yang kudengar, kau petualang yang cukup punya nama."}
+{"key":"TEXT_VOICEMAN_02400_100130_ILBERD","src":"d65dd07a27d4ecee","status":"draft","text":"Aku ingin percaya bahwa aku sudah berbuat sesuatu demi kebaikan bersama. Tapi kalau kau bukan pahlawan, aku pun bukan petualang─tidak di hadapan <italic(1)>orang ini<italic(0)>. Omong-omong..."}
+{"key":"TEXT_VOICEMAN_02400_100140_ILBERD","src":"3b00a2d80c4ec478","status":"draft","text":"Aku bawa kabar."}
+{"key":"TEXT_VOICEMAN_02400_100150_RAUBAHN","src":"a579058d652370a3","status":"draft","text":"Berarti ada kemajuan."}
+{"key":"TEXT_VOICEMAN_02400_100160_RAUBAHN","src":"03c693bf9993cf46","status":"draft","text":"Sudah kusebarkan bahwa ini pertemuan dua kawan lama. Tak ada yang akan curiga pada kunjunganmu."}
+{"key":"TEXT_VOICEMAN_02400_100170_RAUBAHN","src":"ba10c59928d15685","status":"draft","text":"Bertemu di tempat lain justru menarik perhatian. Kita bicara di sini, di depan mata semua orang."}
+{"key":"TEXT_VOICEMAN_02400_100180_RAUBAHN","src":"10381038a9b6c1a0","status":"draft","text":"...Jadi kamilah yang disusupi."}
+{"key":"TEXT_VOICEMAN_02400_100190_RAUBAHN","src":"62fa0be7d68e15b2","status":"draft","text":"Akal bulus Teledji Adeledji sudah mengguncang Ul'dah sampai ke dasarnya. Di masa tak menentu begini, kesetiaan orang bisa dibeli dengan segenggam gil..."}
+{"key":"TEXT_VOICEMAN_02400_100200_RAUBAHN","src":"c9593225257c2af4","status":"draft","text":"Tapi kalau ular ini memang sudah selama itu di antara kami, ada kemungkinan yang jauh lebih gawat: persekongkolan. Jangan-jangan kaum Monetarist sejak awal bersekutu dengan Kekaisaran?"}
+{"key":"TEXT_VOICEMAN_02400_100210_RAUBAHN","src":"c20f925a13f9aa66","status":"draft","text":"Baiklah. Orang-orang kepercayaanku akan kusuruh menyelidiki. Sementara itu, teruskan penyelidikanmu."}
+{"key":"TEXT_VOICEMAN_02400_100220_RAUBAHN","src":"98b5333db2e80371","status":"draft","text":"Senang bertemu lagi denganmu, kawan lama. Lain kali, kita bertemu ditemani sekendi ale."}
+{"key":"TEXT_VOICEMAN_02400_100230_ILBERD","src":"817bb5246a4af2cc","status":"draft","text":"Kutunggu saat itu. Kita kenang masa lalu, dan minum demi masa depan tanah air kita."}
+{"key":"TEXT_VOICEMAN_02400_100240_ILBERD","src":"b8bca4d04b3dfeca","status":"draft","text":"Flame General... Jubah itu pantas untukmu, kawan lama. Aku harus bekerja keras supaya tak tertinggal."}
+{"key":"TEXT_VOICEMAN_02400_100250_ILBERD","src":"a1fb2f448e3b6444","status":"draft","text":"Yah, ternyata bantuanmu tak diperlukan. Kurasa itu berkat kehati-hatian Raubahn. Tapi aku tenang kau ada di sini. Terima kasih, Scion."}
+{"key":"TEXT_VOICEMAN_02400_300010_HAURCHEFANT","src":"34f394cb6926ff2b","status":"draft","text":"Yakinlah, kawanku. Kau hanya perlu bicara dengan mantap dan jelas."}
+{"key":"TEXT_VOICEMAN_02400_300020_AYMERIC","src":"e1e4021f2f926afd","status":"draft","text":"(-???-)Komandan Leveilleur. Sungguh suatu kehormatan dan kebahagiaan bertemu Anda."}
+{"key":"TEXT_VOICEMAN_02400_300030_AYMERIC","src":"8aa15a84e275a5ff","status":"draft","text":"Saya Aymeric, lord commander Temple Knights."}
+{"key":"TEXT_VOICEMAN_02400_300040_ALPHINAUD","src":"6a4660f230817442","status":"draft","text":"Alphinaud Leveilleur, siap melayani Anda."}
+{"key":"TEXT_VOICEMAN_02400_300050_ALPHINAUD","src":"555b70b99ea9393b","status":"draft","text":"Nama Anda sudah lama kudengar, Ser Aymeric. Kurasa kita akan menemukan banyak persamaan."}
+{"key":"TEXT_VOICEMAN_02400_300060_AYMERIC","src":"186bae1ad241d289","status":"draft","text":"Bicara soal nama, nama Anda menjulang di atas kami semua. Bukankah begitu?"}
+{"key":"TEXT_VOICEMAN_02400_300080_LUCIA","src":"70b31af96db1d8d7","status":"draft","text":"(-Taciturn Temple Knight-)Memang begitu, Lord Commander."}
+{"key":"TEXT_VOICEMAN_02400_300090_AYMERIC","src":"17bcdaa45cdb35f5","status":"draft","text":"Tanpa malu saya akui, saya mengikuti sepak terjang Anda dengan minat yang nyaris menjadi rasa takjub."}
+{"key":"TEXT_VOICEMAN_02400_300100_AYMERIC","src":"075a79268028fc7a","status":"draft","text":"Saya senang sekali mendengar Anda akan ikut hadir."}
+{"key":"TEXT_VOICEMAN_02400_300110_AYMERIC","src":"dedff45d6d71eca9","status":"draft","text":"Nah, bisa kita mulai?"}
+{"key":"TEXT_VOICEMAN_02400_300120_ALPHINAUD","src":"7575922a9274dbc4","status":"draft","text":"Kita tahu benar orang Garlean akan segera kembali dengan kekuatan penuh."}
+{"key":"TEXT_VOICEMAN_02400_300130_ALPHINAUD","src":"3cdd00d2d703ba22","status":"draft","text":"Selain itu, kita belum menang tuntas atas ancaman primal. Beast tribe terus memanggil dewa mereka, dan setiap wujudnya lebih kuat dari yang sebelumnya."}
+{"key":"TEXT_VOICEMAN_02400_300140_ALPHINAUD","src":"9d3476e97d2a8430","status":"draft","text":"Ishgard tidak kebal terhadap ancaman ini. Kutegaskan sekali lagi, sudah sepatutnya negeri Anda bergabung kembali dengan Eorzean Alliance."}
+{"key":"TEXT_VOICEMAN_02400_300150_AYMERIC","src":"0dbaaf8d8b0ed961","status":"draft","text":"Sekali lagi, dengan hormat saya tidak sependapat."}
+{"key":"TEXT_VOICEMAN_02400_300160_ALPHINAUD","src":"9c152b32790531c6","status":"draft","text":"Atas dasar apa?"}
+{"key":"TEXT_VOICEMAN_02400_300170_AYMERIC","src":"58ca216dab633612","status":"draft","text":"Meski ada di Coerthas, kaum Ixal bukan urusan kami. Yang mereka tuntut adalah tanah Gridania, dan rakyat Gridania-lah yang mereka ganggu."}
+{"key":"TEXT_VOICEMAN_02400_300180_AYMERIC","src":"c6e9617121eb2784","status":"draft","text":"Maka Holy See menilai ini urusan Gridania, dan Ishgard tidak mencampuri urusan dalam negeri bangsa lain."}
+{"key":"TEXT_VOICEMAN_02400_300190_AYMERIC","src":"704335c190223775","status":"draft","text":"Andai tidak begitu pun, seluruh pasukan kami terikat dalam perang melawan Dravania. Tak ada kesatria yang bisa kami lepaskan."}
+{"key":"TEXT_VOICEMAN_02400_300200_AYMERIC","src":"e934c9658391976f","status":"draft","text":"Soal orang Garlean, kami tidak buta sejarah. Kami menyaksikan bangkit dan meluasnya Kekaisaran, dan kami sependapat: tinggal menunggu waktu sampai mereka kembali menyerbu Eorzea."}
+{"key":"TEXT_VOICEMAN_02400_300220_ALPHINAUD","src":"89c4de7f12f9e0be","status":"draft","text":"Kalau begitu, bukankah sebaiknya kita bersatu menghadapi mereka?"}
+{"key":"TEXT_VOICEMAN_02400_300230_AYMERIC","src":"5aff2fbbf1614c90","status":"draft","text":"Kelak mungkin, tetapi belum sekarang."}
+{"key":"TEXT_VOICEMAN_02400_300240_AYMERIC","src":"1b69f5209217264c","status":"draft","text":"Gaius van Baelsar sudah mati, dan legiun wajib militer yang ditinggalkannya tak punya semangat bertempur. Menurut kami, kecil kemungkinan mereka keluar dari balik tembok castra dalam waktu dekat."}
+{"key":"TEXT_VOICEMAN_02400_300250_ALPHINAUD","src":"21e24d835ee55074","status":"draft","text":"Maaf, kalau sikap Ishgard tidak berubah, mengapa Anda menyetujui pertemuan ini?"}
+{"key":"TEXT_VOICEMAN_02400_300260_AYMERIC","src":"1c47c4d5ba71414c","status":"draft","text":"Saya datang bukan hanya sebagai wakil Ishgard."}
+{"key":"TEXT_VOICEMAN_02400_300270_ALPHINAUD","src":"1cd43bdac19214b2","status":"draft","text":"Maaf?"}
+{"key":"TEXT_VOICEMAN_02400_300280_AYMERIC","src":"998ed8a9a424da9f","status":"draft","text":"Mengubah kebijakan Ishgard di luar kuasa saya, apa pun perasaan pribadi saya. Namun, ada satu hal yang masih bisa saya pengaruhi."}
+{"key":"TEXT_VOICEMAN_02400_300290_AYMERIC","src":"1f4706f7c37187f7","status":"draft","text":"Perbekalan yang ditawarkan House Fortemps kepada Revenant's Toll dipersoalkan. Muncul tuntutan agar bantuan kepada pihak asing dibatasi."}
+{"key":"TEXT_VOICEMAN_02400_300300_AYMERIC","src":"20b84baa5065ff39","status":"draft","text":"Saya bisa menjamin kiriman itu terus mengalir."}
+{"key":"TEXT_VOICEMAN_02400_300310_HAURCHEFANT","src":"6af3141c4ae57c44","status":"draft","text":"Ser Aymeric, kami akan sangat berutang budi!"}
+{"key":"TEXT_VOICEMAN_02400_300320_AYMERIC","src":"13795831bf428ae8","status":"draft","text":"Tidak, sebab saya meminta imbalan."}
+{"key":"TEXT_VOICEMAN_02400_300330_AYMERIC","src":"5276f2e49a789809","status":"draft","text":"Belakangan ini kegiatan kaum Dravania meningkat tajam, dan tujuannya mula-mula tidak jelas."}
+{"key":"TEXT_VOICEMAN_02400_300340_AYMERIC","src":"27639f46543783f8","status":"draft","text":"Namun, para astrolog kami kemudian melihat perubahan yang mencemaskan di langit. Bintang naga bersinar terang tak wajar, dan ada bisik-bisik bahwa itu pertanda bangkitnya Midgardsormr."}
+{"key":"TEXT_VOICEMAN_02400_300350_ALPHINAUD","src":"6db66d46fce3f528","status":"draft","text":"Penjaga Silvertear Falls yang sudah tumbang itu? Tak masuk akal."}
+{"key":"TEXT_VOICEMAN_02400_300360_AYMERIC","src":"b94f0f23ba3e838c","status":"draft","text":"Sudah sering saya memandang bangkai naga itu, yang masih melilit <italic(1)>Agrius<italic(0)>, dan membayangkan betapa berbedanya dunia kita andai ia masih hidup dan menghantui langit."}
+{"key":"TEXT_VOICEMAN_02400_300370_AYMERIC","src":"75a4fdaf125ffaf4","status":"draft","text":"Saya tidak tahu, dan saya tidak ingin tahu. Begitu pula semua putra Ishgard. Tetapi kehadiran pasukan Dravania saja belum cukup untuk mengirim kesatria ke Mor Dhona, apa pun kata astrolog kami. Seperti saya bilang, kami kekurangan orang."}
+{"key":"TEXT_VOICEMAN_02400_300380_ALPHINAUD","src":"00454157a9a46620","status":"draft","text":"...Tapi kami punya. Jadi, Anda akan turun tangan demi kami kalau kami setuju mengawasi Keeper of the Lake."}
+{"key":"TEXT_VOICEMAN_02400_300390_AYMERIC","src":"b2cbf321d0908ad0","status":"draft","text":"Anda menerima syarat ini?"}
+{"key":"TEXT_VOICEMAN_02400_300400_ALPHINAUD","src":"39708ebef5126411","status":"draft","text":"Kuterima. Anda akan selalu kukabari tentang perkembangannya."}
+{"key":"TEXT_VOICEMAN_02400_300410_ALPHINAUD","src":"ff8e5d4c2be12d35","status":"draft","text":"Sayang kita tak mencapai kesepakatan serupa dalam hal lain, tapi aku mengerti Anda tidak bebas mengambil keputusan itu."}
+{"key":"TEXT_VOICEMAN_02400_300420_ALPHINAUD","src":"4e82daf31b8965c8","status":"draft","text":"Namun, kuharap hasil hari ini membuktikan kepada bangsa Anda bahwa kita bisa bekerja sama menuju satu tujuan. Mungkin kelak kita akan mengenang saat ini sebagai langkah pertama menuju Eorzea yang bersatu."}
+{"key":"TEXT_VOICEMAN_02400_300440_AYMERIC","src":"5746a40f576cbd4b","status":"draft","text":"Mungkin saja, Komandan."}
+{"key":"TEXT_VOICEMAN_02400_300450_HAURCHEFANT","src":"3a3824e155036cf7","status":"draft","text":"Ada apa ini!?"}
+{"key":"TEXT_VOICEMAN_02400_300460_CAVALRY02400","src":"bd9907708a2078b6","status":"draft","text":"Karavannya, Tuanku! Diserang!"}
+{"key":"TEXT_VOICEMAN_02400_300470_CAVALRY02400","src":"7221ffe2f2480edd","status":"draft","text":"Pelakunya <italic(1)>Iceheart<italic(0)>, Tuanku!"}
+{"key":"TEXT_VOICEMAN_02400_300480_HAURCHEFANT","src":"aa128c650fc069cf","status":"draft","text":"Apa!? Demi Fury! Semua penjagaan kita sia-sia!?"}
+{"key":"TEXT_VOICEMAN_02400_600010_ICEHEART","src":"546c8e3181750ebf","status":"draft","text":"(-???-)Kisah-kisah itu belum menggambarkan dirimu, Warrior of Light."}
+{"key":"TEXT_VOICEMAN_02400_600020_ICEHEART","src":"85638c4ea32a59d3","status":"draft","text":"(-???-)Ya, aku tahu siapa kau. Dan kau tahu siapa aku."}
+{"key":"TEXT_VOICEMAN_02400_600030_ICEHEART","src":"79821b2fcf08a983","status":"draft","text":"(-Iceheart-)Aku diberi nama Ysayle, tapi nama Iceheart kuraih sendiri."}
+{"key":"TEXT_VOICEMAN_02400_600040_ICEHEART","src":"e1e5d5f162bb2da7","status":"draft","text":"(-Iceheart-)Lingkaran tanpa akhir ini, kebencian, pertumpahan darah, duka─ Kau ingin itu berlanjut, wahai Warrior of Light yang mulia?"}
+{"key":"TEXT_VOICEMAN_02400_600050_ICEHEART","src":"369e0f791d41d3d0","status":"draft","text":"(-Iceheart-)Aku tidak. Aku <italic(1)>tak akan rela<italic(0)>. Akan kuakhiri perang antara naga dan manusia ini─berapa pun harganya."}
+{"key":"TEXT_VOICEMAN_02400_600080_ICEHEART","src":"1aa530fa9e344901","status":"draft","text":"(-Iceheart-)Kelak kau akan mengerti bahwa semua ini kami lakukan demi kebaikan yang lebih besar."}
+{"key":"TEXT_VOICEMAN_02400_600090_ICEHEART","src":"0b81af12b96c0205","status":"draft","text":"(-Iceheart-)Demi Eorzea. Demi Hydaelyn."}
+{"key":"TEXT_VOICEMAN_02400_900010_KANESENNA","src":"1c1bb433a01b2ac8","status":"draft","text":"Garlean Empire telah berubah, dan kita harus membahas akibatnya."}
+{"key":"TEXT_VOICEMAN_02400_900011_MERLWYB","src":"3144350ffbd951af","status":"draft","text":"Jadi kabar itu benar? Perang takhta sudah usai?"}
+{"key":"TEXT_VOICEMAN_02400_900020_KANESENNA","src":"e1bb0e7b77df5b2f","status":"draft","text":"Benar. Seorang kaisar baru bertakhta di Garlemald."}
+{"key":"TEXT_VOICEMAN_02400_900030_ALPHINAUD","src":"4b87ac1abbc4a2ba","status":"draft","text":"Siapa!?"}
+{"key":"TEXT_VOICEMAN_02400_900040_KANESENNA","src":"e128ce12a21188cf","status":"draft","text":"Lahirnya Garlean Empire dan perluasannya yang terlampau pesat kerap dikaitkan dengan kecemerlangan siasat Solus zos Galvus, tetapi dia tidak memerintah sendirian. Beberapa anggota keluarga kaisar pun menonjol pada masanya."}
+{"key":"TEXT_VOICEMAN_02400_900050_KANESENNA","src":"a84758c3f4c6d01c","status":"draft","text":"Meski begitu, putra sulungnyalah yang seharusnya mewarisi takhta─sampai dia wafat sebelum waktunya."}
+{"key":"TEXT_VOICEMAN_02400_900060_RAUBAHN","src":"c79da4b3132a62d3","status":"draft","text":"Kukira kita beruntung waktu kudengar Kaisar mati tanpa menunjuk pengganti."}
+{"key":"TEXT_VOICEMAN_02400_900070_ALPHINAUD","src":"0f4caa28272e6ef4","status":"draft","text":"Andai saja Garlean Empire ikut mati bersamanya."}
+{"key":"TEXT_VOICEMAN_02400_900080_RAUBAHN","src":"5b24b889fcb4f481","status":"draft","text":"Yang paling kuat haknya si cucu dan pamannya, bukan?"}
+{"key":"TEXT_VOICEMAN_02400_900090_KANESENNA","src":"2988e98aa2415820","status":"draft","text":"Benar. Namun, hak tak banyak artinya tanpa kekuatan untuk menegakkannya. High Legatus Varis yae Galvus pemimpin militer yang disegani─pamannya tidak."}
+{"key":"TEXT_VOICEMAN_02400_900100_MERLWYB","src":"a538715a20a665c4","status":"draft","text":"Jadi Varis muda merenggut mahkota dari genggaman pamannya, dan duduk di pucuk Kekaisaran."}
+{"key":"TEXT_VOICEMAN_02400_900120_KANESENNA","src":"5847f029ba64e732","status":"draft","text":"Mengingat ricuhnya suksesi itu, kaisar baru perlu waktu mengukuhkan kekuasaannya. Namun, jangan ragu bahwa dia akan berhasil, sebab tak tersisa lagi yang cukup kuat menentangnya."}
+{"key":"TEXT_VOICEMAN_02400_900130_RAUBAHN","src":"37faed02eb086591","status":"draft","text":"Sejak keberhasilan Operation Archon, sisa XIVth Legion dan pasukan pendudukan Ala Mhigo hanya memperkuat pertahanan."}
+{"key":"TEXT_VOICEMAN_02400_900140_RAUBAHN","src":"85ae914a9f9ed4ae","status":"draft","text":"Tapi yakinlah, mereka siap menyerbu kita lagi, kalau kaisarnya memberi perintah."}
+{"key":"TEXT_VOICEMAN_02400_900150_MERLWYB","src":"b90838b209bc4627","status":"draft","text":"Bukan soal kalau, tapi <italic(1)>kapan<italic(0)>. Konon Varis ini begitu berhasrat mencaplok Eorzea sampai dia menentang proyek Meteor."}
+{"key":"TEXT_VOICEMAN_02400_900160_KANESENNA","src":"cb6c47c63a8f0a0d","status":"draft","text":"Jelaslah, niat kaisar baru ini patut kita cemaskan bersama."}
+{"key":"TEXT_VOICEMAN_02400_900170_KANESENNA","src":"70b934cd3f0b1adf","status":"draft","text":"Saya usulkan kita kesampingkan dulu sengketa Carteneau, dan membahas persiapan Aliansi seandainya perang dengan Garlemald berkobar lagi."}
+{"key":"TEXT_VOICEMAN_02400_900171_KANESENNA","src":"bc5bb6a0f6107f27","status":"draft","text":"Selain itu, mari kita tinjau kembali cara membujuk bekas sekutu kita di Ishgard untuk kembali ke sisi kita. Andai Eorzea bersatu, itu pukulan berat bagi ambisi musuh."}
+{"key":"TEXT_VOICEMAN_02400_900180_ALPHINAUD","src":"1a5bc1d3b391b9a9","status":"draft","text":"Yah, patutlah kita syukuri mereka akhirnya mengakui bahwa serangan kekaisaran tak terelakkan. Siapa tahu, mereka bahkan akan berbuat sesuatu."}
+{"key":"TEXT_VOICEMAN_02400_900190_ALPHINAUD","src":"dfe6a08d7d810651","status":"draft","text":"Andai para pemimpin Ishgard mau meniru mereka, dan berhenti bersembunyi di balik gerbang sambil berdoa badai lewat begitu saja."}
+{"key":"TEXT_VOICEMAN_02400_900200_ALPHINAUD","src":"3884a2377485d20f","status":"draft","text":"Tapi itu pembicaraan lain waktu. Saat ini, aku lebih risau bahwa rencana persiapan Aliansi akan diketahui orang Garlean berbulan-bulan sebelum mereka datang."}
+{"key":"TEXT_VOICEMAN_02400_900210_ALPHINAUD","src":"40f64363694ec195","status":"draft","text":"Selama Ivy belum tertangkap, tak ada rahasia yang aman."}
+{"key":"TEXT_VOICEMAN_02400_B00010_MOENBRYDA","src":"6e6fd0296369dc99","status":"draft","text":"(-???-)Kau Minfilia, 'kan?"}
+{"key":"TEXT_VOICEMAN_02400_B00020_MINFILIA","src":"5747b7d1947aeee3","status":"draft","text":"Benar. Selamat datang di Revenant's Toll, dan terima kasih sudah menempuh perjalanan sejauh ini begitu mendadak."}
+{"key":"TEXT_VOICEMAN_02400_B00030_MOENBRYDA","src":"fc71707cc197fa1c","status":"draft","text":"(-???-)Hah! Mana bisa aku menolak permintaan Urianger!"}
+{"key":"TEXT_VOICEMAN_02400_B00040_MINFILIA","src":"5c3d0f8fcdeb03de","status":"draft","text":"Moenbryda ini cendekiawan Sharlayan yang ulung dan ahli teknologi aetheryte."}
+{"key":"TEXT_VOICEMAN_02400_B00050_MINFILIA","src":"8d6aecdbb6c2e2b9","status":"draft","text":"Perannya tak ternilai dalam pencarian kita akan cara menangkap jiwa Ascian."}
+{"key":"TEXT_VOICEMAN_02400_B00060_MOENBRYDA","src":"fb12a5ace0e29be2","status":"draft","text":"Senang bertemu denganmu."}
+{"key":"TEXT_VOICEMAN_02400_C00010_MINFILIA","src":"36de11dbd50ab5b5","status":"draft","text":"Semuanya, mohon perhatian!"}
+{"key":"TEXT_VOICEMAN_02400_C00011_MINFILIA","src":"e187800fe8a69aa2","status":"draft","text":"Kita kedatangan tamu terhormat dari Sharlayan yang akan membantu kita."}
+{"key":"TEXT_VOICEMAN_02400_C00020_YDA","src":"c770a8a7ffac60ee","status":"draft","text":"Moen! Ya ampun, sudah <italic(1)>lama banget<italic(0)>!"}
+{"key":"TEXT_VOICEMAN_02400_C00030_MOENBRYDA","src":"710d3ed6d3224081","status":"draft","text":"Lebih dari lama, saudariku!"}
+{"key":"TEXT_VOICEMAN_02400_C00040_YSHTOLA","src":"b2d2d3ccd9fbdad5","status":"draft","text":"Reuni yang sungguh gembira."}
+{"key":"TEXT_VOICEMAN_02400_C00050_YDA","src":"a10ecdba787906ae","status":"draft","text":"Ya jelas dong! Aku sama Moen kan kayak saudari kembar!"}
+{"key":"TEXT_VOICEMAN_02400_C00060_PAPALYMO","src":"25c2f41e07fe5463","status":"draft","text":"...Kecuali rupa dan kecerdasannya."}
+{"key":"TEXT_VOICEMAN_02400_C00070_MINFILIA","src":"32089f8f0e110c08","status":"draft","text":"Semuanya, tolong!"}
+{"key":"TEXT_VOICEMAN_02400_C00080_MINFILIA","src":"7d48123ea7ba32ea","status":"draft","text":"Kuminta Moenbryda bergabung untuk membagikan pengetahuannya yang luas tentang aetheryte."}
+{"key":"TEXT_VOICEMAN_02400_C00090_MINFILIA","src":"b99a4e8b4150c104","status":"draft","text":"Selain itu, seperti yang sudah banyak dari kalian tahu, dialah yang memimpin penelitian kita tentang white auracite─dan dia berbaik hati membawa contohnya."}
+{"key":"TEXT_VOICEMAN_02400_C00110_MOENBRYDA","src":"7146550986e60721","status":"draft","text":"Ya harus datang, dong! Cuma orang <italic(1)>dungu<italic(0)> yang menolak kesempatan begini. Mana ada tempat yang lebih cocok untuk uji terakhirku selain tanah yang begitu kental aether-nya sampai terasa di lidah!?"}
+{"key":"TEXT_VOICEMAN_02400_C00120_URIANGER","src":"7e77dfd6f7bfbd66","status":"draft","text":"Jelaslah, berlalunya tahun-tahun tiada memadamkan semangat mudamu..."}
+{"key":"TEXT_VOICEMAN_02400_C00130_URIANGER","src":"b446bf55f918c9fc","status":"draft","text":"...Dan sama sekali tiada memperbaiki kelakuan mudamu."}
+{"key":"TEXT_VOICEMAN_02400_C00140_MOENBRYDA","src":"144711cb57bd3f3d","status":"draft","text":"Urianger! Ke mana saja kau bersembunyi, hah?"}
+{"key":"TEXT_VOICEMAN_02400_C00150_URIANGER","src":"8d03bb1583476ad0","status":"draft","text":"Le...lepaskan aku."}
+{"key":"TEXT_VOICEMAN_02400_C00160_MOENBRYDA","src":"9cac81fd4b340407","status":"draft","text":"Sudah jauh-jauh kemari, dan cuma <italic(1)>itu<italic(0)> yang kaubilang!?"}
+{"key":"TEXT_VOICEMAN_02400_C00170_MOENBRYDA","src":"904d3551e8ef717d","status":"draft","text":"Aku lebih suka waktu kau memohon-mohon supaya kutinggalkan semuanya dan lari ke sisimu. Apa katamu waktu itu? “Tiada yang sanggup memenuhi kebutuhan ini selain engkau─”"}
+{"key":"TEXT_VOICEMAN_02400_C00180_THANCRED","src":"089e359f1cb52aee","status":"draft","text":"Teruskan..."}
+{"key":"TEXT_VOICEMAN_02400_C00190_URIANGER","src":"583a15c87a01abe5","status":"draft","text":"Ce-Ceroboh benar upayamu memelintir niatku nan teramat suci! Sungguh tak elok!"}
+{"key":"TEXT_VOICEMAN_02400_C00200_URIANGER","src":"6a5a362c9ca7937d","status":"draft","text":"Maksudku, sebagaimana engkau tahu benar, hanyalah menyampaikan gawatnya keadaan. Bila engkau ragu: sesosok makhluk serupa dewa akan segera dipanggil, kecuali engkau, dan bukan yang lain, membantu rekan-rekanku."}
+{"key":"TEXT_VOICEMAN_02400_C00210_MOENBRYDA","src":"a896252d4981cc60","status":"draft","text":"Jadi belum ketemu juga? Aetheryte kalian yang hilang itu?"}
+{"key":"TEXT_VOICEMAN_02400_C00220_MINFILIA","src":"a2c2b63086956a82","status":"draft","text":"Belum."}
+{"key":"TEXT_VOICEMAN_02400_C00230_MINFILIA","src":"2caf64b31b3dbdd4","status":"draft","text":"Kita tahu Iceheart berpindah ke aetheryte yang tak jauh dari yang pertama. Tapi setelah telaah yang cermat pun, suar kedua itu tak kami temukan."}
+{"key":"TEXT_VOICEMAN_02400_C00240_MINFILIA","src":"4ececd14a5a7eced","status":"draft","text":"Kini kami menduga kaum bidah menghancurkan aetheryte kedua untuk menghambat pengejaran."}
+{"key":"TEXT_VOICEMAN_02400_C00250_MINFILIA","src":"86f56347b459508a","status":"draft","text":"Sekutu kita terus menyisir Snowcloak mencari tempat suci Iceheart, tapi belum tentu berhasil. Padahal harus ditemukan, sebab saat ini pun Iceheart bersiap memanggil Saint Shiva."}
+{"key":"TEXT_VOICEMAN_02400_C00260_MOENBRYDA","src":"a5d11306a6ec8527","status":"draft","text":"Maaf saja, tapi...kalau aetheryte-nya sudah hancur, ya tamatlah."}
+{"key":"TEXT_VOICEMAN_02400_C00270_MOENBRYDA","src":"ce4c74f925ecdcfc","status":"draft","text":"Tapi... Kalian yakin betul dia pakai aetheryte pertama itu? Bukan cuma sihir teleportasi?"}
+{"key":"TEXT_VOICEMAN_02400_C00280_MINFILIA","src":"e48b0f57f7ea9707","status":"draft","text":"Salah satu dari kami menyaksikan dia lari. Aku bisa memastikan bahwa Iceheart memakai aetheryte itu."}
+{"key":"TEXT_VOICEMAN_02400_C00290_MOENBRYDA","src":"8745a29aa7a4ad45","status":"draft","text":"Kalau begitu, mungkin ada caranya─asal arus aether-nya masih mengalir."}
+{"key":"TEXT_VOICEMAN_02400_C00300_MINFILIA","src":"59755001b19235a9","status":"draft","text":"Sungguh? Bagaimana?"}
+{"key":"TEXT_VOICEMAN_02400_C00310_MOENBRYDA","src":"854eb5b2a69cc23c","status":"draft","text":"Pakai arus itu untuk menciptakan ulang suarnya."}
+{"key":"TEXT_VOICEMAN_02400_C00320_MOENBRYDA","src":"4d4b6422b59868e3","status":"draft","text":"Kalian tahu, aetheryte itu mirip mercusuar. Kita memakainya untuk menyusun kembali raga kita saat menyeberangi lautan aether. Tanpa itu, kita kehilangan arah dan tercerai-berai."}
+{"key":"TEXT_VOICEMAN_02400_C00350_MOENBRYDA","src":"2bb97fc863fbc5f6","status":"draft","text":"Tapi kita bukan cuma bergantung pada suar itu. Di antaranya ada arus aether yang mengalir─arus yang ikut menuntun kita ke tujuan."}
+{"key":"TEXT_VOICEMAN_02400_C00360_MOENBRYDA","src":"a203fb1818c96966","status":"draft","text":"Nah, kalau aetheryte-nya hancur, arus ini lama-lama menyusut sampai habis. Tapi kalau masih ada sisa aliran, sepelan apa pun, secara teori kita bisa memakainya untuk mengalirkan gelombang aether pekat ke lubang bekas suar itu sampai terisi lagi."}
+{"key":"TEXT_VOICEMAN_02400_C00380_THANCRED","src":"f0dc3020b0f39e69","status":"draft","text":"Seperti membuka pintu air untuk mengisi sungai kering. Tapi, koreksi kalau aku salah, bukankah kita butuh sebendungan penuh aether?"}
+{"key":"TEXT_VOICEMAN_02400_C00390_PAPALYMO","src":"afb57f86767b3016","status":"draft","text":"Bersama-sama, kita <italic(1)>mungkin<italic(0)> sanggup mengalirkan cukup banyak, tapi bukan itu yang paling kurisaukan."}
+{"key":"TEXT_VOICEMAN_02400_C00400_PAPALYMO","src":"d561b8eaed8a8375","status":"draft","text":"Mengarahkan aliran aether sebesar itu dengan ketepatan yang diperlukan saja sudah hampir mustahil."}
+{"key":"TEXT_VOICEMAN_02400_C00410_YSHTOLA","src":"2753dea5a6a81ed3","status":"draft","text":"Memindahkan orang ke suar yang belum diselaraskan saja aku nyaris gagal. Yang kaugambarkan kedengarannya jauh lebih sulit."}
+{"key":"TEXT_VOICEMAN_02400_C00420_MOENBRYDA","src":"65e134e016e00979","status":"draft","text":"Dan berbahaya! Semua orang yang pernah mencoba teleportasi begini mati. Tapi mereka nggak punya white auracite!"}
+{"key":"TEXT_VOICEMAN_02400_C00440_MOENBRYDA","src":"2b15d16d6ec3cbd3","status":"draft","text":"Dengan ini, semua aether yang kalian berikan bisa kualirkan ke aetheryte itu. Tapi white auracite tak bisa menahan aether lama-lama, jadi harus diisi tepat sebelum dipakai."}
+{"key":"TEXT_VOICEMAN_02400_C00450_MOENBRYDA","src":"b19ee08b9e799cd5","status":"draft","text":"Asal tahu saja, menurutku peluang berhasilnya jelas di atas separuh. Dan kalaupun yang terburuk terjadi, orang-orang kalian takkan celaka."}
+{"key":"TEXT_VOICEMAN_02400_C00490_MINFILIA","src":"cdf4b46b006ac7e9","status":"draft","text":"Meski mempertaruhkan nyawa orang-orang terbaik kita, kita tak punya waktu mencari jalan lain."}
+{"key":"TEXT_VOICEMAN_02400_C00500_MINFILIA","src":"3f0579b4d42ae0eb","status":"draft","text":"Kalau arus aether-nya masih mengalir, kita jalankan rencana Moenbryda."}
+{"key":"TEXT_VOICEMAN_02400_C00510_MOENBRYDA","src":"cc997ce46d9876a3","status":"draft","text":"Nah, begitu dong! Ayo kita lempar dadunya!"}
+{"key":"TEXT_VOICEMAN_02400_D00010_ICEHEART","src":"7eb4f319e34ad876","status":"draft","text":"Seharusnya kau tak pernah datang ke sini, Warrior of Light. Aku bekerja hanya demi perdamaian abadi."}
+{"key":"TEXT_VOICEMAN_02400_D00020_ICEHEART","src":"bc47d526de1c9d93","status":"draft","text":"Perdamaian yang hendak kaurampas dari kami karena ketidaktahuan dan iman yang buta."}
+{"key":"TEXT_VOICEMAN_02400_D00030_ICEHEART","src":"52127bf0aacf2d74","status":"draft","text":"Tak apa. Kalau takdir kita memang berseberangan, maka takdir<italic(1)>ku<italic(0)>-lah menumbangkanmu."}
+{"key":"TEXT_VOICEMAN_02400_D00040_ICEHEART","src":"8ca42092eebd4613","status":"draft","text":"Kami yang ditinggalkan dewa dan manusia akan menjadi penyelamat diri kami sendiri!"}
+{"key":"TEXT_VOICEMAN_02400_D00050_ICEHEART","src":"e4c38fbb8e2fae71","status":"draft","text":"Masukilah ragaku─penuhi bejana ini dengan cahayamu! Berjalanlah sekali lagi di antara saudara-saudarimu!"}
+{"key":"TEXT_VOICEMAN_02400_D00060_ICEHEART","src":"4bf58039d7e0f096","status":"draft","text":"Wahai Saint Shiva, redakan kebencian di hati kami dan berkati kami dengan rahmat abadi!"}
+{"key":"TEXT_VOICEMAN_02400_E00010_ICEHEART","src":"1325657b8d9e71e0","status":"draft","text":"(-Iceheart-)Bodoh... Buta dan bodoh."}
+{"key":"TEXT_VOICEMAN_02400_E00020_ICEHEART","src":"7fc15feff776c4fc","status":"draft","text":"(-Iceheart-)Kau yang paling seharusnya paham derita yang dilahirkan perang─bahwa tak ada pengorbanan yang terlalu besar bila bisa mengakhiri kekerasan."}
+{"key":"TEXT_VOICEMAN_02400_E00021_ICEHEART","src":"546558d2cf4743b9","status":"draft","text":"(-Iceheart-)Perjuangan<italic(1)>ku<italic(0)>-lah yang benar!"}
+{"key":"TEXT_VOICEMAN_02400_E00030_ICEHEART","src":"da4da24913d6420c","status":"draft","text":"(-Iceheart-)Kau bertempur dalam perang yang tak kaupahami─bidak para pembohong dan perencana licik."}
+{"key":"TEXT_VOICEMAN_02400_E00040_ICEHEART","src":"aff45a0b918a713a","status":"draft","text":"(-Iceheart-)Dan mereka sama butanya denganmu! Mengikuti keyakinan ayah mereka tanpa pernah bertanya mengapa."}
+{"key":"TEXT_VOICEMAN_02400_E00050_ICEHEART","src":"8687c519c1834632","status":"draft","text":"(-Iceheart-)Terjebak dalam khayalan buatan sendiri, dan buta akan kebenaran."}
+{"key":"TEXT_VOICEMAN_02400_E00060_ICEHEART","src":"e168b634453a854c","status":"draft","text":"(-Iceheart-)Warrior of Light, penebusan masih mungkin bagi kita."}
+{"key":"TEXT_VOICEMAN_02400_E00070_ICEHEART","src":"2e523f4d82d6ffd2","status":"draft","text":"(-Iceheart-)Kita yang berjalan di depan bisa menuntun mereka yang berjalan di belakang."}
+{"key":"TEXT_VOICEMAN_02400_E00080_ICEHEART","src":"bb16d9eb38bc7e8a","status":"draft","text":"(-Iceheart-)Carilah Keeper of the Lake. Lihatlah dengan mata yang jernih."}
+{"key":"TEXT_VOICEMAN_02400_E00090_ICEHEART","src":"fad1d483efb75340","status":"draft","text":"(-Iceheart-)Jangan...jangan sia-siakan karunia Bunda."}
+{"key":"TEXT_VOICEMAN_02400_E00100_ICEHEART","src":"533c6afa4f6c7153","status":"draft","text":"(-Iceheart-)Dengar... Rasakan... Pikirkan..."}
+{"key":"TEXT_VOICEMAN_02400_E00110_NABRIALES","src":"9b8b8c00b5102e00","status":"draft","text":"(-???-)<colortype(547)>Maka bejana itu pun mundur. Hasil yang mudah ditebak.<colortype(0)>"}
+{"key":"TEXT_VOICEMAN_02400_E00120_NABRIALES","src":"7c3ce6c4c01dc96c","status":"draft","text":"(-???-)<colortype(547)>Meski begitu, Lahabrea akan senang.<colortype(0)>"}
+{"key":"TEXT_VOICEMAN_02400_E00130_NABRIALES","src":"f58562ba7bf9f135","status":"draft","text":"(-???-)<colortype(547)>Sayang sekali.<colortype(0)>"}
+{"key":"TEXT_VOICEMAN_02400_F00010_AYMERIC","src":"06f55da9f803d576","status":"draft","text":"Atas nama Holy See di Ishgard, izinkan saya menyampaikan terima kasih yang sedalam-dalamnya."}
+{"key":"TEXT_VOICEMAN_02400_F00020_AYMERIC","src":"48cb93a87b27a35a","status":"draft","text":"Belum pernah kami harus menghadapi primal. Bahkan ada yang khawatir para kesatria kami takkan sanggup."}
+{"key":"TEXT_VOICEMAN_02400_F00030_AYMERIC","src":"fd01e03b08549f1f","status":"draft","text":"Dari yang kini kami ketahui tentang makhluk itu, saya yakin kami akan kehilangan banyak orang andai para Scion tidak turun tangan."}
+{"key":"TEXT_VOICEMAN_02400_F00040_ALPHINAUD","src":"a71aebdbb2b1c390","status":"draft","text":"Kalau begitu, alasan untuk menyerang lebih dulu sudah jelas dengan sendirinya. Mungkin sekarang Anda mau menimbang ulang usulku agar Ishgard menyerbu Natalan?"}
+{"key":"TEXT_VOICEMAN_02400_F00050_AYMERIC","src":"b8400f2977056d02","status":"draft","text":"Sebelum kita bertemu, usul serupa pernah diajukan─tetapi Holy See menetapkan bahwa kami hanya mengamati, dan baru angkat senjata untuk membela diri."}
+{"key":"TEXT_VOICEMAN_02400_F00060_AYMERIC","src":"d0d0efc1cb4f5612","status":"draft","text":"Kalau ditimbang, itu bukan keputusan yang keliru. Sejak Calamity, dua vigil jatuh ke tangan Horde, sedangkan Garuda tak pernah tampak berniat menyerbu Gates of Judgement."}
+{"key":"TEXT_VOICEMAN_02400_F00070_AYMERIC","src":"9a47b87119f2a74a","status":"draft","text":"...Karena itulah krisis tak terduga ini dan penyelesaiannya mungkin akan mengubah kebijakan."}
+{"key":"TEXT_VOICEMAN_02400_F00080_AYMERIC","src":"62e4504795284960","status":"draft","text":"Anda yang pernah menghadapi primal tahu benar ancamannya. Ishgard tidak─sampai sekarang."}
+{"key":"TEXT_VOICEMAN_02400_F00090_AYMERIC","src":"a539a11a7d0f28c8","status":"draft","text":"Dan tak ada yang mengubah pandangan orang seperti nyaris bertemu maut."}
+{"key":"TEXT_VOICEMAN_02400_F00110_HAURCHEFANT","src":"70e892b79dcc0d81","status":"draft","text":"Setidaknya, ini akan membungkam sisa-sisa keberatan atas kesepakatan kami dengan Revenant's Toll."}
+{"key":"TEXT_VOICEMAN_02400_F00120_HAURCHEFANT","src":"42bd376ad89e1744","status":"draft","text":"Bahkan mungkin Holy See tergerak memberi kami restu resmi."}
+{"key":"TEXT_VOICEMAN_02400_F00130_AYMERIC","src":"44f279b43271851b","status":"draft","text":"Sejauh yang memungkinkan, jasa para Scion akan kami balas."}
+{"key":"TEXT_VOICEMAN_02400_F00140_ALPHINAUD","src":"83e9c76625296c6f","status":"draft","text":"Kami bersyukur atas bantuan apa pun yang bisa Anda berikan."}
+{"key":"TEXT_VOICEMAN_02400_F00150_AYMERIC","src":"2fa278fff7ffd2e4","status":"draft","text":"Sebagai tanda itikad baik, saya cabut permintaan saya yang lalu. Orang-orang Anda pasti lebih dibutuhkan di tempat lain."}
+{"key":"TEXT_VOICEMAN_02400_F00160_ALPHINAUD","src":"529c694e46d32e08","status":"draft","text":"Itu tidak perlu."}
+{"key":"TEXT_VOICEMAN_02400_F00170_ALPHINAUD","src":"9efda512c0916bc0","status":"draft","text":"Kami pun berkepentingan mengawasi gerak-gerik Dravania."}
+{"key":"TEXT_VOICEMAN_02400_F00171_AYMERIC","src":"fa5c37c8008bd9d2","status":"draft","text":"Begitu. Sekali lagi, terima kasih."}
+{"key":"TEXT_VOICEMAN_02400_F00172_ALPHINAUD","src":"ebcbd88e8512b22a","status":"draft","text":"Ser Aymeric, kalau boleh bertanya... Anda sungguh percaya Midgardsormr bisa kembali?"}
+{"key":"TEXT_VOICEMAN_02400_F00180_AYMERIC","src":"bcffa74ef9c0b2aa","status":"draft","text":"Langit adalah jendela kebenaran, tetapi mereka yang membaca geraknya bisa keliru. Saya meminta bantuan Anda sebagai langkah jaga-jaga."}
+{"key":"TEXT_VOICEMAN_02400_F00190_ALPHINAUD","src":"620dd88ce03d78ad","status":"draft","text":"Ah, tentu saja... Sejak awal Anda mencari dalih untuk <italic(1)>membalas jasa<italic(0)> kami, karena Anda tahu akibatnya kalau Revenant's Toll direbut musuh Anda."}
+{"key":"TEXT_VOICEMAN_02400_F00200_ALPHINAUD","src":"db14ca5a94dfac81","status":"draft","text":"Ishgard memang tidak biasa membantu tetangganya, tapi itu tidak menghalanginya memperalat mereka demi kepentingannya sendiri."}
+{"key":"TEXT_VOICEMAN_02400_F00210_LUCIA","src":"e49ea963cd639b98","status":"draft","text":"(-Taciturn Temple Knight-)Hati-hati dengan kata-kata Anda berikutnya."}
+{"key":"TEXT_VOICEMAN_02400_F00220_AYMERIC","src":"774d3f283f88cc20","status":"draft","text":"Tahukah Anda orang macam apa yang menjadi lord commander Temple Knights?"}
+{"key":"TEXT_VOICEMAN_02400_F00230_AYMERIC","src":"a93b84018a9d8329","status":"draft","text":"Orang dari keturunan terpandang. Saya bukan, tetapi di sinilah saya. Menurut Anda, mengapa?"}
+{"key":"TEXT_VOICEMAN_02400_F00240_AYMERIC","src":"3d65535b3ad69d4b","status":"draft","text":"Karena saya cepat belajar membedakan kata-kata, perbuatan, dan keyakinan."}
+{"key":"TEXT_VOICEMAN_02400_F00250_AYMERIC","src":"45fdc1f55c8dc371","status":"draft","text":"...Anda benar, Master Leveilleur. Ishgard ingin Revenant's Toll berkembang, sebab ia akan menjadi batu sandungan bagi musuh kami dari selatan."}
+{"key":"TEXT_VOICEMAN_02400_F00260_ALPHINAUD","src":"7bc95827291379b5","status":"draft","text":"Kami senang sekali bisa berguna bagi Anda."}
+{"key":"TEXT_VOICEMAN_02400_F00270_AYMERIC","src":"5d4c09cc836a54a4","status":"draft","text":"Begitu pula sebaliknya. Jangan lupa, kesepakatan ini menguntungkan kedua pihak. Lahir dari keadaan yang memaksa."}
+{"key":"TEXT_VOICEMAN_02400_F00280_AYMERIC","src":"4deb3bc66c3d6f63","status":"draft","text":"Para naga makin gelisah setiap hari, dan kaum bidah mengusik kami nyaris tanpa henti."}
+{"key":"TEXT_VOICEMAN_02400_F00290_AYMERIC","src":"bff43423aa3a0cef","status":"draft","text":"Berabad-abad kami menghadapi kesulitan seperti itu, tetapi daya tahan kami pun ada batasnya."}
+{"key":"TEXT_VOICEMAN_02400_F00300_AYMERIC","src":"be4790b787d81dbf","status":"draft","text":"Namun, seperti orang papa enggan melepas hartanya yang sedikit, para pemimpin Ishgard tidak mudah memberikan kepercayaan kepada orang luar."}
+{"key":"TEXT_VOICEMAN_02400_F00310_AYMERIC","src":"763f870f05231108","status":"draft","text":"Tetapi dengan ketekunan di pihak <italic(1)>kita<italic(0)>, mata mereka masih bisa dibuka."}
+{"key":"TEXT_VOICEMAN_02400_F00320_AYMERIC","src":"80692ab05539827d","status":"draft","text":"Meski demikian, orang harus berhati-hati bila menapaki jalan yang jarang dilalui."}
+{"key":"TEXT_VOICEMAN_02400_F00330_ALPHINAUD","src":"aa5a3e4ac33ee14a","status":"draft","text":"Kata-kata bijak, Ser Aymeric. Akan kuingat baik-baik."}
+{"key":"TEXT_VOICEMAN_02400_F00340_ALPHINAUD","src":"1d531e1f12cc0e42","status":"draft","text":"Aku harus minta maaf atas luapanku tadi. Semoga hubungan baik kita tidak ternoda karenanya."}
+{"key":"TEXT_VOICEMAN_02400_F00350_AYMERIC","src":"41eee07695715187","status":"draft","text":"Sama sekali tidak. Anda hanya berbicara dari hati."}
+{"key":"TEXT_VOICEMAN_02400_F00360_AYMERIC","src":"2c5963893ccee8df","status":"draft","text":"Anda tentu maklum bahwa kadang tugas saya tak mengizinkan saya menemui Anda."}
+{"key":"TEXT_VOICEMAN_02400_F00370_AYMERIC","src":"bb5a00674c100897","status":"draft","text":"Pada saat seperti itu, tangan kanan saya akan berbicara mewakili saya."}
+{"key":"TEXT_VOICEMAN_02400_F00380_LUCIA","src":"9d917ef21ae5da12","status":"draft","text":"(-Lucia-)Lucia, siap melayani Anda."}
+{"key":"TEXT_VOICEMAN_02400_F00390_LUCIA","src":"119490d3189c44af","status":"draft","text":"(-Lucia-)Maafkan sikap kami yang tertutup. Kami hanya takut bicara terlalu bebas, kalau-kalau isi hati kami sampai ke telinga musuh."}
+{"key":"TEXT_VOICEMAN_02400_F00400_LUCIA","src":"c039e575c40aecc0","status":"draft","text":"(-Lucia-)Ketahuilah, saya dan lord commander sehati. Demi Ishgard─dan seluruh Eorzea─semoga bangsa kita bisa mengesampingkan perbedaan."}
+{"key":"TEXT_VOICEMAN_02400_F00410_LUCIA","src":"3406b6f44b00171f","status":"draft","text":"(-Lucia-)Yang hidup di masa lalu bisa kehilangan pandangan akan masa depan."}
+{"key":"TEXT_VOICEMAN_02400_F00420_AYMERIC","src":"6e68276c7f252f55","status":"draft","text":"Kalau sesuatu menimpa kiriman kami, segera beri tahu Lucia. Kepadanya pula Anda bisa menitipkan pesan yang hanya untuk saya."}
+{"key":"TEXT_VOICEMAN_02400_F00430_AYMERIC","src":"7e024de93f39e839","status":"draft","text":"Karena bukan kelahiran Ishgard, dia tak terikat pada keluarga bangsawan mana pun, dan itu membuatnya sulit disuap─hal yang langka di negeri saya. Singkatnya, saya memercayainya sepenuhnya, dan Anda pun boleh."}
+{"key":"TEXT_VOICEMAN_02400_F00440_AYMERIC","src":"e6bde19af1da9e82","status":"draft","text":"Saya jadi ingat─ Lord Haurchefant, kalau Anda berkenan."}
+{"key":"TEXT_VOICEMAN_02400_F00450_HAURCHEFANT","src":"e2d8594ef10f888a","status":"draft","text":"Tentu saja."}
+{"key":"TEXT_VOICEMAN_02400_F00460_AYMERIC","src":"1eb0b26716be8956","status":"draft","text":"Di masa seperti ini, kepercayaan selalu langka. Mungkin ini bisa sedikit memperbaikinya."}
+{"key":"TEXT_VOICEMAN_02400_F00470_AYMERIC","src":"3ee4e9a1b53bd7fc","status":"draft","text":"Hasil penyelidikan kami atas serangan kaum bidah belakangan ini, juga hasil pemeriksaan saudagar yang Anda tahan."}
+{"key":"TEXT_VOICEMAN_02400_F00480_ALPHINAUD","src":"93d38e92f7113c41","status":"draft","text":"Ser Aymeric... Entah bagaimana aku harus berterima kasih."}
+{"key":"TEXT_VOICEMAN_02400_F00490_AYMERIC","src":"f9e36fd5c1a82eeb","status":"draft","text":"Tak perlu dipikirkan. Ishgard boleh jadi banyak cacatnya, tetapi ia bukan sahabat Garlemald."}
+{"key":"TEXT_VOICEMAN_02400_F00500_HAURCHEFANT","src":"61d3ba87fda7bae3","status":"draft","text":"Bukankah sudah kubilang, kau hanya perlu yakin, kawanku?"}
+{"key":"TEXT_VOICEMAN_02400_G00010_MINFILIA","src":"d73a8c456f0a617f","status":"draft","text":"Tak ada kata yang cukup untuk menggambarkan betapa leganya aku melihatmu kembali dengan selamat."}
+{"key":"TEXT_VOICEMAN_02400_G00011_MINFILIA","src":"374f4957c7ea3140","status":"draft","text":"Tentu saja, aku ingin sekali mendengar ceritamu tentang kejadian di Coerthas─kalau kamu sudah siap membicarakannya?"}
+{"key":"TEXT_VOICEMAN_02400_G00020_MINFILIA","src":"d66a574cf60c33b9","status":"draft","text":"Bagus. Akan segera kupanggil yang lain."}
+{"key":"TEXT_VOICEMAN_02400_G00030_MINFILIA","src":"6fc0429afa4290f9","status":"draft","text":"Iceheart memakai <italic(1)>tubuhnya sendiri<italic(0)> sebagai bejana jiwa primal?"}
+{"key":"TEXT_VOICEMAN_02400_G00040_YSHTOLA","src":"ce9cd7068c71d055","status":"draft","text":"Tulisan Master Louisoix tidak pernah menyebut kemungkinan seperti itu. Yakinkah kita bahwa sosok itu primal?"}
+{"key":"TEXT_VOICEMAN_02400_G00050_PAPALYMO","src":"f35c42bed8ba7317","status":"draft","text":"Seyakin kita menyebut Good King Moggle Mog XII primal, kurasa. Dari luar, keduanya sama-sama dipanggil."}
+{"key":"TEXT_VOICEMAN_02400_G00060_THANCRED","src":"e3bec63ac7709bcd","status":"draft","text":"Jangan berdebat soal istilah. Yang lebih gawat, tampaknya Iceheart tetap memegang kehendaknya setelah dirasuki. Ini manusia fana yang memakai kekuatan primal!"}
+{"key":"TEXT_VOICEMAN_02400_G00070_YDA","src":"e587db87c5c24942","status":"draft","text":"Masa segampang itu, sih? Pasti ada tumbalnya, kan? Atau jangan-jangan dia memang istimewa?"}
+{"key":"TEXT_VOICEMAN_02400_G00080_URIANGER","src":"bf621599951dc9be","status":"draft","text":"Kelebihan apa nan dimiliki wanita itu, aku tiada tahu, namun aku yakin benar dia telah dipersiapkan untuk peran ini."}
+{"key":"TEXT_VOICEMAN_02400_G00090_URIANGER","src":"00a7bc216abafcaa","status":"draft","text":"Sedikit yang mengenal rahasia pemanggilan, dan hanya satu pihak nan beruntung bila rahasia itu disebarkan."}
+{"key":"TEXT_VOICEMAN_02400_G00100_MOENBRYDA","src":"1d906c625e078f67","status":"draft","text":"Yah, aku takkan sok tahu soal dari mana gadis itu belajar memanggil, tapi aku <italic(1)>berani<italic(0)> bilang yang dipanggilnya itu primal. Bacaannya sama, atau miripnya keterlaluan."}
+{"key":"TEXT_VOICEMAN_02400_G00110_MOENBRYDA","src":"a8e34eb8d53f3942","status":"draft","text":"Aneh memang kedengarannya, tapi sebenarnya tak beda dari yang sudah kalian hadapi."}
+{"key":"TEXT_VOICEMAN_02400_G00120_YSHTOLA","src":"5d8c39e725e22863","status":"draft","text":"Kalau begitu, mungkin sudah waktunya kita telaah ulang pertemuan-pertemuan kita yang lalu."}
+{"key":"TEXT_VOICEMAN_02400_G00130_PAPALYMO","src":"cf02c6cacccf26c7","status":"draft","text":"Kemasi barangmu, Yda. Kita kembali ke Gridania."}
+{"key":"TEXT_VOICEMAN_02400_G00140_YDA","src":"08fe654a5ad69041","status":"draft","text":"Siap, Pak!"}
+{"key":"TEXT_VOICEMAN_02400_G00150_MINFILIA","src":"d985396f266cf289","status":"draft","text":"Tentang kata-kata terakhir Iceheart kepadamu..."}
+{"key":"TEXT_VOICEMAN_02400_G00200_MINFILIA","src":"4a565c46da4eed71","status":"draft","text":"“Dengar... Rasakan... Pikirkan...”"}
+{"key":"TEXT_VOICEMAN_02400_G00210_MINFILIA","src":"d01ba357e4ee728e","status":"draft","text":"Hydaelyn juga berbicara kepada<italic(1)>nya<italic(0)>."}
+{"key":"TEXT_VOICEMAN_02400_G00211_MINFILIA","src":"a3d166c07b9e72b2","status":"draft","text":"Kalau Iceheart memang diberkati Echo, dia tentu memakainya untuk mencapai tujuannya."}
+{"key":"TEXT_VOICEMAN_02400_G00212_MINFILIA","src":"a6bc3623c4128a14","status":"draft","text":"...Atau mungkinkah justru wahyu dari Echo yang pertama kali menuntunnya ke jalan ini? Dia memang bilang orang Ishgard buta akan kebenaran."}
+{"key":"TEXT_VOICEMAN_02400_G00213_MINFILIA","src":"43a347ac7b2d4140","status":"draft","text":"Menurutmu, tahukah dia asal mula perang Ishgard dan Dravania? Itu bisa menjelaskan keyakinannya yang tak tergoyahkan."}
+{"key":"TEXT_VOICEMAN_02400_G00220_URIANGER","src":"30e0c7547fbdaf32","status":"draft","text":"Bukankah Lady Iceheart memohon agar engkau mencari Keeper of the Lake? Dan bukankah dia mengisyaratkan bahwa dengan demikian engkau akan melihat dengan mata nan jernih?"}
+{"key":"TEXT_VOICEMAN_02400_G00230_MINFILIA","src":"4b9cc2425a43c223","status":"draft","text":"Midgardsormr adalah raja di antara raja, yang berkuasa berabad-abad... Tapi dia sudah mati, dan kearifannya hilang ditelan zaman─kecuali kalau ketakutan orang Ishgard beralasan..."}
+{"key":"TEXT_VOICEMAN_02400_G00240_MINFILIA","src":"1aa9659559047836","status":"draft","text":"Tampaknya kita punya satu alasan lagi untuk mengawasi Keeper of the Lake. Untunglah, letak kita memang pas untuk itu."}
+{"key":"TEXT_VOICEMAN_02400_G00280_MINFILIA","src":"84700c729a896c96","status":"draft","text":"Iceheart, Shiva, Ascian, dan Midgardsormr. Aku bergidik membayangkan bagaimana semua itu berkaitan..."}
+{"key":"TEXT_VOICEMAN_02400_H00010_TELEDJIADELEDJI","src":"70c30c858cfeca50","status":"draft","text":"Saya sudah dengar. Sungguh merepotkan."}
+{"key":"TEXT_VOICEMAN_02400_H00020_TELEDJIADELEDJI","src":"384349a07249e4a8","status":"draft","text":"Tidak, dari sisi itu saya tak melihat masalah. Yang merisaukan Raubahn─entah apa yang bisa diperbuat si kasar itu."}
+{"key":"TEXT_VOICEMAN_02400_H00030_TELEDJIADELEDJI","src":"8131cdcfd31ba888","status":"draft","text":"Suruh Blades mengawasi dia dan Flames siang malam."}
+{"key":"TEXT_VOICEMAN_02400_H00040_TELEDJIADELEDJI","src":"ca745d67830aa1ca","status":"draft","text":"Serahkan Sultana kepada saya. Saya sendiri yang akan mendampingi Yang Mulia."}
+{"key":"TEXT_VOICEMAN_02400_H00060_TELEDJIADELEDJI","src":"bb56f077fa2b26b1","status":"draft","text":"Putuskan salah satu jalur dagang East Aldenard. Itu cukup untuk menyibukkan Lolorito sementara waktu."}
+{"key":"TEXT_VOICEMAN_02400_H00070_TELEDJIADELEDJI","src":"b849f6729e1bc19f","status":"draft","text":"Nanamo Ul Namo... Demi saya, jadilah sultana kecil yang manis sampai akhir."}
+{"key":"TEXT_VOICEMAN_02400_I00010_MINFILIA","src":"fd923f0cdfab3781","status":"draft","text":"Selamat datang kembali, Kawan. Aku sudah mendapat kabar dari Alphinaud."}
+{"key":"TEXT_VOICEMAN_02400_I00011_MINFILIA","src":"f46adb20f96292d8","status":"draft","text":"Tak kusangka Flame Marshal Roaille-lah mata-mata Garlean itu... Aku tak tahu harus berkata apa."}
+{"key":"TEXT_VOICEMAN_02400_I00020_MINFILIA","src":"c0786fa827e9cf72","status":"draft","text":"Bersama Raubahn, Eline memberi kita bantuan yang sangat dibutuhkan saat ordo kita didirikan. Dia terutama berapi-api soal perlunya menangani ancaman primal."}
+{"key":"TEXT_VOICEMAN_02400_I00030_MINFILIA","src":"dfdaef2d8139e3d6","status":"draft","text":"Setiap kali kami membicarakannya, matanya menyala penuh tekad. Apa pun dia sebenarnya, aku memilih percaya bahwa yang berbicara denganku waktu itu dirinya yang sejati..."}
+{"key":"TEXT_VOICEMAN_02400_I00040_MINFILIA","src":"7a84c76734a24623","status":"draft","text":"Tapi sekarang bukan waktunya berlarut-larut dalam hal itu."}
+{"key":"TEXT_VOICEMAN_02400_I00050_MINFILIA","src":"157963b7c5ed1c6f","status":"draft","text":"Ada pengumuman penting tentang upaya kita mengalahkan para Ascian. Kita mulai begitu semua berkumpul."}
+{"key":"TEXT_VOICEMAN_02400_I00060_MINFILIA","src":"30ada4df8e40449d","status":"draft","text":"Terima kasih sudah datang, kawan-kawan. Moenbryda, silakan."}
+{"key":"TEXT_VOICEMAN_02400_I00070_MOENBRYDA","src":"bd5698e14b57da8f","status":"draft","text":"Kalian pasti sudah kenal white auracite, bahan ajaib yang bisa kita pakai menangkap jiwa Ascian."}
+{"key":"TEXT_VOICEMAN_02400_I00080_MOENBRYDA","src":"ada16bf6419070da","status":"draft","text":"Di Snowcloak, sudah kita buktikan ia bisa menyerap aether dalam jumlah luar biasa."}
+{"key":"TEXT_VOICEMAN_02400_I00090_MOENBRYDA","src":"a179e69d1c5af1c1","status":"draft","text":"Sayang, soal kestabilan masih payah. Batu itu cuma bisa menyimpan aether sebentar sebelum memuntahkannya lagi."}
+{"key":"TEXT_VOICEMAN_02400_I00100_URIANGER","src":"0b95cbbce0276cd0","status":"draft","text":"Di samping batas bawaan auracite itu, kita pun mesti mewaspadai kekuatan musuh."}
+{"key":"TEXT_VOICEMAN_02400_I00110_URIANGER","src":"3f204c72e1fcb4aa","status":"draft","text":"Lawan kita menimba dari sumber kekuatan nan tak pernah kering. Sekalipun kita berhasil mengurungnya, batu itu takkan lama menahan murkanya."}
+{"key":"TEXT_VOICEMAN_02400_I00120_MOENBRYDA","src":"4afcc9b15cd43ef2","status":"draft","text":"Artinya, kalau mau membunuh si babi itu, kita harus gesit."}
+{"key":"TEXT_VOICEMAN_02400_I00130_URIANGER","src":"e9589edd29b43630","status":"draft","text":"Kami percaya bahwa jiwa Ascian dapat dimusnahkan selamanya bila dihantam ledakan aether murni nan cukup pekat."}
+{"key":"TEXT_VOICEMAN_02400_I00140_MOENBRYDA","src":"bd5ed3513c76c13c","status":"draft","text":"Masalahnya, kita nggak tahu pasti sepekat apa ledakannya... Tanpa tahu berapa banyak aether penyusun jiwa Ascian, kita cuma main tebak."}
+{"key":"TEXT_VOICEMAN_02400_I00150_URIANGER","src":"3f08b617b5bd592e","status":"draft","text":"Satu-satunya petunjuk kita terletak pada pertarunganmu melawan Lahabrea."}
+{"key":"TEXT_VOICEMAN_02400_I00160_MINFILIA","src":"04740764f734184d","status":"draft","text":"Dalam pertarungan itu, Hydaelyn menyuruhmu menempa apa yang disebut-Nya “bilah Cahaya”, senjata berwujud aliran energi yang bersinar."}
+{"key":"TEXT_VOICEMAN_02400_I00170_MINFILIA","src":"8830c7e64cdd1cae","status":"draft","text":"Berdasarkan ceritamu, kami percaya “bilah” yang mengalahkan musuhmu itu tersusun dari aether."}
+{"key":"TEXT_VOICEMAN_02400_I00180_MINFILIA","src":"3c6426a0369cc8f6","status":"draft","text":"Memang, kemenanganmu tak bertahan lama, karena Lahabrea bisa lari dengan Crystal of Darkness ke ruang di antara dunia kita dan kehampaan."}
+{"key":"TEXT_VOICEMAN_02400_I00190_MINFILIA","src":"aa251ca31c793024","status":"draft","text":"Namun, tetap saja Hydaelyn telah menaruh sarana untuk memusnahkan Ascian di tanganmu."}
+{"key":"TEXT_VOICEMAN_02400_I00200_MINFILIA","src":"875f2d1d1a86708b","status":"draft","text":"Biarpun begitu, tak bijak mengira Dia akan berbuat sama saat kita bertemu musuh seperti itu lagi."}
+{"key":"TEXT_VOICEMAN_02400_I00210_URIANGER","src":"2f615587f345f844","status":"draft","text":"Benar sekali, Nona. Kita mesti menemukan cara menempa bilah aether kita sendiri─nan setara dengan yang dengan murah hati dianugerahkan Hydaelyn kepada pejuang-Nya."}
+{"key":"TEXT_VOICEMAN_02400_I00220_PAPALYMO","src":"97587a9c9facdb9d","status":"draft","text":"Semua itu bagus, tapi kurasa membuat bilah seperti itu butuh aether dalam jumlah luar biasa. Dari mana datangnya, coba?"}
+{"key":"TEXT_VOICEMAN_02400_I00230_YDA","src":"141815609162992a","status":"draft","text":"Ummm... Oh! Gimana kalau kita pakai <italic(1)>dua<italic(0)> white auracite? Satu buat mengurung Ascian-nya, satu lagi buat menyimpan aether bilahnya!"}
+{"key":"TEXT_VOICEMAN_02400_I00240_MOENBRYDA","src":"5582284755f9a563","status":"draft","text":"Usaha bagus, tapi seperti kubilang: batu itu tak bisa menahan aether lama-lama. Maaf saja, aether-nya tetap harus dikumpulkan saat itu juga."}
+{"key":"TEXT_VOICEMAN_02400_I00250_THANCRED","src":"a221cb8540c64b02","status":"draft","text":"Dan di situlah ganjalannya: menemukan cara menciptakan bilah itu kapan pun dan di mana pun kita mau."}
+{"key":"TEXT_VOICEMAN_02400_I00260_YSHTOLA","src":"fa7eb8a8f90bc3f2","status":"draft","text":"Tampaknya masih perlu penelitian lagi."}
+{"key":"TEXT_VOICEMAN_02400_I00270_MOENBRYDA","src":"ff8ecda2bdd208fd","status":"draft","text":"Aku mau tinggal dulu di sini─menguji auracite-nya beberapa kali lagi."}
+{"key":"TEXT_VOICEMAN_02400_I00280_MOENBRYDA","src":"58a66a5596d8f6fb","status":"draft","text":"Dan aku butuh bantuan. Urianger, bagaimana kalau kau saja?"}
+{"key":"TEXT_VOICEMAN_02400_I00290_URIANGER","src":"d4d72f7ae5abe25f","status":"draft","text":"M-Mohon maaf, tenagaku dibutuhkan di Waking Sands."}
+{"key":"TEXT_VOICEMAN_02400_I00300_URIANGER","src":"625e67f1c271d2b9","status":"draft","text":"Lady Minfilia memercayakan tempat itu kepadaku seorang diri. Tak patut kiranya kutinggalkan tanpa penjaga."}
+{"key":"TEXT_VOICEMAN_02400_I00310_MOENBRYDA","src":"809eb72889a3650a","status":"draft","text":"“Seorang diri”, katamu? Jadi...di sana kau pada dasarnya <italic(1)>sendirian<italic(0)>, begitu? Nah, beres! Aku saja yang datang ke tempatmu!"}
+{"key":"TEXT_VOICEMAN_02400_I00320_MINFILIA","src":"708d70c9bf516bb5","status":"draft","text":"Selagi kamu pergi, datang kabar dari tanah air Sharlayan."}
+{"key":"TEXT_VOICEMAN_02400_I00330_MINFILIA","src":"5e26b606ae3ca043","status":"draft","text":"Kamu ingat ada tim penyelidik yang dikirim ke Isle of Val. Temuan mereka sungguh meresahkan."}
+{"key":"TEXT_VOICEMAN_02400_I00340_MINFILIA","src":"a53ddcb23fb5c0ec","status":"draft","text":"Menurut laporannya, pulau itu terhapus dari keberadaan. Seolah-olah ada lubang yang robek pada kain kenyataan itu sendiri."}
+{"key":"TEXT_VOICEMAN_02400_I00350_URIANGER","src":"a03fe2cca622fe94","status":"draft","text":"Benar...namun misterinya tiada berakhir dengan lenyapnya pulau itu."}
+{"key":"TEXT_VOICEMAN_02400_I00360_URIANGER","src":"ce4d802770733904","status":"draft","text":"Terungkap pula bahwa sejumlah cendekiawan di berbagai tempat lain dilaporkan hilang pada saat yang hampir sama."}
+{"key":"TEXT_VOICEMAN_02400_I00370_MOENBRYDA","src":"7d98709997b29783","status":"draft","text":"Dan lagi, mereka semua punya satu kesamaan dengan kepala Students of Baldesion. Semuanya sedang meneliti gejala yang disebut kompresi dimensi─atau “Rejoining”, menurut naskah kuno. Sumpah, <italic(1)>itu<italic(0)> mustahil kebetulan."}
+{"key":"TEXT_VOICEMAN_02400_I00380_MINFILIA","src":"0a06a3b337b14a1f","status":"draft","text":"Semua petunjuk mengarah pada para Ascian, tapi kurasa ada kekuatan yang lebih besar lagi di baliknya─sosok yang disebut makhluk gelap itu “satu-satunya dewa sejati”..."}
+{"key":"TEXT_VOICEMAN_02400_I00390_MINFILIA","src":"44cbeca7d0a969f4","status":"draft","text":"Semoga sahabatku Krile segera sadar. Kalau dia menyaksikan saat-saat terakhir Isle of Val, mungkin dia bisa memberi titik terang bagi misteri ini..."}
+{"key":"TEXT_VOICEMAN_02400_J00010_RAUBAHN","src":"2f91c2f6172f5ca0","status":"draft","text":"Setelah Calamity, pasukan XIVth Imperial Legion bercokol di tempat-tempat strategis di seluruh Eorzea."}
+{"key":"TEXT_VOICEMAN_02400_J00020_RAUBAHN","src":"ce03d7087dadf693","status":"draft","text":"Begitu cepatnya sampai kami curiga ada yang membantu. Tak kusangka, bantuan itu dari Roaille... Tangan kananku."}
+{"key":"TEXT_VOICEMAN_02400_J00030_ILBERD","src":"0a9bdb5ce4cdcfb3","status":"draft","text":"Masih ada lagi. Kami punya alasan untuk percaya Roaille tidak hanya berurusan dengan XIVth. Dia juga tunduk pada atasan yang lebih tinggi di Garlemald."}
+{"key":"TEXT_VOICEMAN_02400_J00040_ILBERD","src":"4168d12453572ba9","status":"draft","text":"Tapi atasan ini tak mungkin sang Kaisar. Dengan menyetujui proyek Meteor, Solus zos Galvus menunjukkan bahwa dia lebih peduli menghentikan pengaruh primal daripada merebut Eorzea. Dia rela semuanya jadi abu."}
+{"key":"TEXT_VOICEMAN_02400_J00050_ILBERD","src":"6192d3af749ae80f","status":"draft","text":"Kami yakin sejumlah petinggi keluarga kaisar menentang keputusan itu, tapi mereka cukup pintar untuk tidak menentangnya terang-terangan. Tentu saja, itu tak menghalangi mereka menyiapkan rencana rahasia, dan Roaille punya peran di dalamnya."}
+{"key":"TEXT_VOICEMAN_02400_J00060_ALPHINAUD","src":"592bd30d10a4b2e4","status":"draft","text":"Sayang, rencana itu tidak mencegah jatuhnya Dalamud, dan kekacauan sesudahnya mengubah wajah negeri ini selamanya. Tapi Eorzea bertahan."}
+{"key":"TEXT_VOICEMAN_02400_J00070_ALPHINAUD","src":"24730aec037fe116","status":"draft","text":"Pada dasarnya proyek Meteor telah gagal, dan Kekaisaran hanya bisa menyesali ketiadaan cara ampuh untuk memusnahkan primal. Sampai mereka tersandung Ultima Weapon."}
+{"key":"TEXT_VOICEMAN_02400_J00080_RAUBAHN","src":"0d4030a291f91c02","status":"draft","text":"Sebelum benda terkutuk itu digali pun, kurasa XIVth punya kekuatan untuk melibas pasukan kami yang lemah. Tapi mereka memilih bersembunyi di balik tembok. Kenapa?"}
+{"key":"TEXT_VOICEMAN_02400_J00090_ALPHINAUD","src":"b2044ecdc3d524d5","status":"draft","text":"Sang Black Wolf enggan membuat penduduk Eorzea putus asa, sebab primal lain bisa muncul dan menguras negeri ini. Namun, penemuan Ultima Weapon memberinya nyali untuk sungguh-sungguh melanjutkan perang penaklukannya."}
+{"key":"TEXT_VOICEMAN_02400_J00100_ILBERD","src":"70042f6a418560e6","status":"draft","text":"Tapi ada satu orang di Garlemald yang menganggap tindakan van Baelsar terlalu dini─seseorang yang lebih tinggi dalam rantai komando kekaisaran. Dia memerintahkan sang legatus berhenti, tapi ternyata Black Wolf sudah lepas dari rantainya, dan XIVth bergerak sendiri."}
+{"key":"TEXT_VOICEMAN_02400_J00110_ILBERD","src":"13b6ce88c5917c74","status":"draft","text":"Demi menjinakkan van Baelsar, dia memakai mata-mata yang ditanamnya di Ul'dah sebelum Calamity untuk merongrong usaha legiun itu."}
+{"key":"TEXT_VOICEMAN_02400_J00120_RAUBAHN","src":"1d0503745279df9b","status":"draft","text":"Pangkatnya di atas van Baelsar, tapi menentang keputusan mendiang kaisar untuk memusnahkan Eorzea... Pasti mantan high legatus Garlean Army, yang kini dikenal sebagai Kaisar Varis zos Galvus."}
+{"key":"TEXT_VOICEMAN_02400_J00130_RAUBAHN","src":"188e124a7c6f1d8f","status":"draft","text":"Jadi dialah tuan Roaille yang sebenarnya..."}
+{"key":"TEXT_VOICEMAN_02400_J00140_ILBERD","src":"5b5d1418eb4466e9","status":"draft","text":"Sebenarnya, dia hanya satu dari beberapa. Kami mengetahui bahwa selagi melayani Kekaisaran, Roaille juga menjual rahasia kekaisaran ke suatu kelompok di Eorzea."}
+{"key":"TEXT_VOICEMAN_02400_J00150_ILBERD","src":"773e811502fabf8d","status":"draft","text":"Dengan begitu, dia ikut menjaga keadaan tetap seperti semula dan memperpanjang perang. Mengingat siapa yang untung dari perang, tak sulit menebak siapa tuannya yang lain."}
+{"key":"TEXT_VOICEMAN_02400_J00160_RAUBAHN","src":"2d1241dad59a8bd3","status":"draft","text":"Tujuh neraka... Maksudmu dia agen ganda?"}
+{"key":"TEXT_VOICEMAN_02400_J00170_ILBERD","src":"f44e292213d1b097","status":"draft","text":"Rangkap tiga, kalau pengabdiannya kepada van Baelsar dan kaisar baru dihitung terpisah."}
+{"key":"TEXT_VOICEMAN_02400_J00180_ALPHINAUD","src":"7f3694f27d0f8815","status":"draft","text":"Serapi apa pun kepingan-kepingan ini terpasang, masih ada satu bagian yang gelap bagiku."}
+{"key":"TEXT_VOICEMAN_02400_J00190_ALPHINAUD","src":"0fee0fd1123dfbe8","status":"draft","text":"Atas kehendak siapa sang marshal memasok keterangan kepada kaum bidah? Bagaimanapun kupikirkan, membantu mereka tidak menguntungkan tuannya di kekaisaran maupun di kubu Monetarist."}
+{"key":"TEXT_VOICEMAN_02400_J00200_ALPHINAUD","src":"3b69c2859620db7a","status":"draft","text":"Mungkinkah ada tangan lain yang bermain di sini? Kalau begitu, Roaille harus dipaksa mengungkap tangan siapa."}
+{"key":"TEXT_VOICEMAN_02400_J00210_RAUBAHN","src":"5f8febb8cb953f8a","status":"draft","text":"Bukan saja aku kehilangan kawan tepercaya; kini aku harus menginterogasinya seperti orang asing."}
+{"key":"TEXT_VOICEMAN_02400_J00220_ILBERD","src":"6da322fba126e243","status":"draft","text":"Kuakui, bukan tugas yang menyenangkan, tapi perlu. Kalau Ivy tidak dicabut sampai ke akar, batang, dan tangkainya, dia akan tumbuh lagi."}
+{"key":"TEXT_VOICEMAN_02400_J00230_RAUBAHN","src":"e62aef9b1b9ed5cf","status":"draft","text":"Aku tahu benar. Orang-orang terdekat Roaille sudah ditahan, dan akan kutanyai bersamanya."}
+{"key":"TEXT_VOICEMAN_02400_J00240_ALPHINAUD","src":"b5c7d0dd746f9f86","status":"draft","text":"Jenderal. Ingatlah bahwa di antara mereka mungkin ada yang membantu tanpa menyadarinya."}
+{"key":"TEXT_VOICEMAN_02400_J00250_RAUBAHN","src":"a6285c0e6b664f82","status":"draft","text":"Semua akan diperlakukan adil─kupegang janjiku. Yang tak bersalah tak perlu takut."}
+{"key":"TEXT_VOICEMAN_02400_J00260_ALPHINAUD","src":"d7fb4bdf8017c2a7","status":"draft","text":"Anda selalu berpihak pada kebenaran, Jenderal. Semoga tugas pahit membersihkan kepalsuan ini tidak menahan Anda terlalu lama. Sekalipun demi Eorzea, mencurigai kawan sendiri adalah racun bagi jiwa."}
+{"key":"TEXT_VOICEMAN_02400_J00270_ALPHINAUD","src":"cbcb7e340903d72d","status":"draft","text":"...Dan dengan itu, aku mohon diri."}
+{"key":"TEXT_VOICEMAN_02400_J00280_RAUBAHN","src":"d314fb5a4cf480dc","status":"draft","text":"Bertahun-tahun aku dipaksa menari mengikuti irama mereka..."}
+{"key":"TEXT_VOICEMAN_02400_J00290_RAUBAHN","src":"48a13b3711c04e43","status":"draft","text":"Tega benar kau, Roaille. Bagaimana bisa kau memihak <italic(1)>mereka<italic(0)>...?"}
+{"key":"TEXT_VOICEMAN_02400_J00300_RAUBAHN","src":"12473f11f1b6d877","status":"draft","text":"...<italic(1)>Borok<italic(0)> yang menguras negeri ini tanpa pernah memberi─yang memakai kuasa untuk melucuti orang lain, dan menggemuk sementara rakyat kelaparan!"}
+{"key":"TEXT_VOICEMAN_02400_J00310_RAUBAHN","src":"2825f63af9b968c4","status":"draft","text":"Aku tahu kalian mendengarku, bajingan Monetarist! Kejahatan kalian takkan lolos dari hukuman!"}
+{"key":"TEXT_VOICEMAN_02400_J00320_RAUBAHN","src":"0166273dc1f1fd34","status":"draft","text":"Suatu hari, akan kubersihkan negeri ini dari penyakit kalian! Di hadapan the Twelve, aku bersumpah!"}
+{"key":"TEXT_VOICEMAN_02400_K00010_NANAMOULNAMO","src":"cc316e2ffe0ff0c6","status":"draft","text":"Hari ini aku tak membutuhkanmu lagi."}
+{"key":"TEXT_VOICEMAN_02400_K00020_LADYINWAITING2","src":"f0f5d97257d8ebe5","status":"draft","text":"(-Lady-In-Waiting-)Yang Mulia."}
+{"key":"TEXT_VOICEMAN_02400_K00030_NANAMOULNAMO","src":"55fdca148a4a0dd5","status":"draft","text":"Kurasa kamarku sendiri pun takkan lama lagi aman dari telinga orang."}
+{"key":"TEXT_VOICEMAN_02400_K00040_KANESENNA","src":"71a71af48aeceb4e","status":"draft","text":"Sudah segenting itukah keadaannya?"}
+{"key":"TEXT_VOICEMAN_02400_K00050_NANAMOULNAMO","src":"de0a5fbb90ce7381","status":"draft","text":"Sejak mengusulkan Carteneau Reclamation Bill, nama Teledji Adeledji makin melambung di atas punggung para pengungsi papa."}
+{"key":"TEXT_VOICEMAN_02400_K00060_NANAMOULNAMO","src":"b8091fd8ad53c884","status":"draft","text":"Kaum Monetarist selama ini bersatu mengejar laba, tapi ulah orang itu merobek barisan mereka. Mereka saling menggigit seperti anjing gila."}
+{"key":"TEXT_VOICEMAN_02400_K00070_NANAMOULNAMO","src":"2c3dbc8f4fc2f544","status":"draft","text":"Padahal sekarang bukan waktunya kami bertengkar sendiri."}
+{"key":"TEXT_VOICEMAN_02400_K00080_MERLWYB","src":"5de67b6a724c67dd","status":"draft","text":"Kalau pertengkaran ini mengancam ketertiban, bukankah kau punya alasan untuk membubarkan Syndicate?"}
+{"key":"TEXT_VOICEMAN_02400_K00090_NANAMOULNAMO","src":"e18d26977fb9206e","status":"draft","text":"Andai jalan keluarnya semudah itu, Laksamana. Sayang, langkah membubarkan Syndicate pasti menyulut amarah kaum saudagar yang berpengaruh, yang diwakili komplotan itu."}
+{"key":"TEXT_VOICEMAN_02400_K00100_NANAMOULNAMO","src":"3350eb8f8272cd18","status":"draft","text":"Kerusuhan sekarang akan makin parah, dan perdamaian kian jauh dari jangkauan."}
+{"key":"TEXT_VOICEMAN_02400_K00110_NANAMOULNAMO","src":"55965c4bb40217af","status":"draft","text":"Kaya atau miskin, pribumi atau pengungsi, semua yang tinggal di Ul'dah berhak mengejar kebahagiaan. Tugas penguasalah melindungi hak itu."}
+{"key":"TEXT_VOICEMAN_02400_K00120_NANAMOULNAMO","src":"d59eaeb90323afe3","status":"draft","text":"Kalau ingin menjalankan tugasku, aku harus melangkah hati-hati. Tak ada gunanya mencari musuh dengan gegabah."}
+{"key":"TEXT_VOICEMAN_02400_K00130_NANAMOULNAMO","src":"9f1f33414b498d57","status":"draft","text":"Andai Lord Lolorito ada di sini, dia pasti akan bilang kepalaku di awang-awang."}
+{"key":"TEXT_VOICEMAN_02400_K00140_KANESENNA","src":"e75cfd0bc269cfcb","status":"draft","text":"Seorang penguasa dituntut berpandangan luas. Sekeras apa pun kita berusaha memenuhi semua kebutuhan, pasti ada yang terlewat. Maka akan selalu ada rakyat yang merasa dirugikan. Itu tak terhindarkan."}
+{"key":"TEXT_VOICEMAN_02400_K00150_KANESENNA","src":"8abce7a5444759c9","status":"draft","text":"Namun, seperti yang Anda ceritakan, kaum Monetarist hanya memandang dari sudut mereka. Mereka lapar kuasa sementara rakyat kelaparan."}
+{"key":"TEXT_VOICEMAN_02400_K00160_KANESENNA","src":"750c9686ea97195c","status":"draft","text":"Tanpa tujuan bersama, rasanya tak seorang pun mampu mengutuhkan Ul'dah sendirian."}
+{"key":"TEXT_VOICEMAN_02400_K00170_MERLWYB","src":"877bd8068354e1cf","status":"draft","text":"Dan adanya mata-mata Garlean di Immortal Flames memperburuk keadaan."}
+{"key":"TEXT_VOICEMAN_02400_K00180_MERLWYB","src":"7ffeb1ebf818edd7","status":"draft","text":"Sekalipun Ul'dah sejak dulu bergantung pada tentara bayaran, kebobolan separah ini belum pernah terjadi. Aku khawatir kaum Monetarist akan memakainya sebagai tongkat untuk memukul Raubahn."}
+{"key":"TEXT_VOICEMAN_02400_K00190_KANESENNA","src":"9b94235539ffaed6","status":"draft","text":"Eorzea tak sanggup menanggung padamnya Immortal Flames sekarang. Tak lama lagi, orang Garlean akan mengarahkan mata laparnya ke tanah kita. Untuk melawan mereka, negeri-negeri kita harus berdiri bersama."}
+{"key":"TEXT_VOICEMAN_02400_K00200_KANESENNA","src":"98d907aa1ffeb807","status":"draft","text":"Namun, untuk itu negeri kita sendiri harus utuh. Tak adakah yang bisa dilakukan untuk memperbaiki keadaan di Ul'dah?"}
+{"key":"TEXT_VOICEMAN_02400_K00210_NANAMOULNAMO","src":"3e80b671e0e6c13b","status":"draft","text":"Kekayaan sejati Ul'dah terletak pada kesehatan, kebahagiaan, dan harapan warganya. Sayang, mereka takkan pernah mengenal semua itu selama hidupnya diatur ambisi segelintir orang."}
+{"key":"TEXT_VOICEMAN_02400_K00220_NANAMOULNAMO","src":"5699315db4ec4179","status":"draft","text":"Kaum Monetarist mengaku mewakili kepentingan rakyat, padahal mereka hanya ingin memperalat rakyat demi keuntungan sendiri."}
+{"key":"TEXT_VOICEMAN_02400_K00230_NANAMOULNAMO","src":"7cb8ec2201c3f610","status":"draft","text":"Agar pemerintahan mengabdi kepada rakyat, ia harus dibentuk dari rakyat."}
+{"key":"TEXT_VOICEMAN_02400_K00240_NANAMOULNAMO","src":"006459e6cdde1e17","status":"draft","text":"Agar Ul'dah bisa maju, bukan hanya Syndicate yang harus dibubarkan."}
+{"key":"TEXT_VOICEMAN_02400_K00250_MERLWYB","src":"d4e6d8090e12aaf7","status":"draft","text":"Tidak... Kau bercanda..."}
+{"key":"TEXT_VOICEMAN_02400_K00260_NANAMOULNAMO","src":"551b699fedf74590","status":"draft","text":"Kawan-kawan─hanya demi memberitahukan niatku inilah kalian kuminta hadir di sini."}
+{"key":"TEXT_VOICEMAN_02400_K00270_NANAMOULNAMO","src":"73de75cd47b5f743","status":"draft","text":"Saat kuumumkan kepada rakyat, kekacauan pasti pecah."}
+{"key":"TEXT_VOICEMAN_02400_K00280_NANAMOULNAMO","src":"85b847c74b0c22c2","status":"draft","text":"Sebagai penguasa terakhir dari garis Ul, inilah permintaanku kepada kalian."}
+{"key":"TEXT_VOICEMAN_02400_K00290_NANAMOULNAMO","src":"fa6cfe5d637da217","status":"draft","text":"Bantulah Raubahn menjaga ketertiban, dan lindungilah rakyat. Meninggalkan mereka berarti meninggalkan diri kalian sendiri, sebab Eorzea yang kuat akan selalu membutuhkan Ul'dah yang kuat."}
+{"key":"TEXT_VOICEMAN_02400_K00300_KANESENNA","src":"74cd4c2c89b85f54","status":"draft","text":"Yang Mulia... Apakah Anda yakin?"}
+{"key":"TEXT_VOICEMAN_02400_K00310_NANAMOULNAMO","src":"59c899a0f4f12e22","status":"draft","text":"Tak ada jalan lain."}
+{"key":"TEXT_VOICEMAN_02400_K00320_NANAMOULNAMO","src":"76d88b3b923059e4","status":"draft","text":"Bila waktunya tiba, negeri ini akan menjadi republik sejati. Royalist maupun Monetarist akan tiada."}
+{"key":"TEXT_VOICEMAN_02400_K00330_NANAMOULNAMO","src":"89996d30ce045bbe","status":"draft","text":"Ul'dah takkan lagi milik raja, ratu, ataupun saudagar, melainkan milik rakyatnya."}
+{"key":"TEXT_VOICEMAN_02400_K00340_NANAMOULNAMO","src":"b64192d058436ca9","status":"draft","text":"Raubahn... Maafkan aku yang membuang semua yang kauperjuangkan atas namaku..."}
+{"key":"TEXT_VOICEMAN_02400_K00350_NANAMOULNAMO","src":"96ae4fe28b13dee5","status":"draft","text":"Selain ini, aku tak berdaya menolong rakyatku."}

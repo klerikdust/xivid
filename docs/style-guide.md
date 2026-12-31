@@ -1,6 +1,6 @@
 # Style guide
 
-Draft for review, 29 December 2026.
+Draft for review, 31 December 2026.
 
 Narration is neutral. Characters speak in their own style. Names stay in English, whatever language the client runs in.
 
@@ -22,6 +22,56 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Raubahn | aku | kau | Blunt soldier, short sentences |
 | Merchants such as Swozblaet | saya | Tuan, Nona | Overdone sales talk |
 | Serpent Reavers and their allies | kami | kau | Cold, formal, threatening |
+| Momodi | aku | kamu | Sassy, chatty, warm barkeep: *nggak*, *sih*, *lho* |
+| Minfilia | aku | kamu | Warm and calm, a leader who cares, correct Indonesian |
+| Thancred | aku | kau | Charming rogue, light irony, well-spoken |
+| Papalymo | aku | kau | Learned and fussy, lectures and grumbles |
+| Yda | aku | kamu | Cheerful and impulsive: *nggak*, *kok*, *deh*, *dong* |
+| Urianger | aku | engkau | Old-fashioned poet: *nan*, *gerangan*, *kiranya*, *niscaya* |
+| Tataru | aku | kamu | Perky receptionist, polite but playful |
+| Alphinaud | aku | kau | Very young noble, eloquent and sure of himself, no slang |
+| Alisaie | aku | kau | Sharp and direct |
+| Moenbryda | aku | kau | Big-hearted, loud, blunt |
+| Cid | aku | kau | Hearty engineer, warm, practical. As Marques: *saya*, *Anda*, hesitant |
+| Biggs, Wedge | aku | kau | Biggs loud, Wedge timid and exact. "Chief" is *Bos* |
+| Nanamo | aku | kau | Young sultana, regal. "Your Grace" is *Yang Mulia* |
+| The Syndicate (Lolorito, Teledji) | saya | Anda | Silky, polite, cold |
+| Haurchefant | aku | kau, kawanku | Glowing, warm-hearted knight |
+| Aymeric, Lucia | saya | Anda | Noble, courteous, measured |
+| Other Ishgardian knights such as Drillemont | aku | kau | Proud, stiff, distrustful |
+| Estinien, Iceheart | aku | kau | Estinien harsh with few words, Iceheart solemn |
+| Ilberd, Riol, Hoary Boulder, Coultenet, Wilred | aku | kau | Comrades. Riol a sly sailor, Wilred hot-headed |
+| Yugiri and the adults of Doma | saya | Anda | Humble and formal |
+| F'lhaminn | aku | kamu | Gentle, melancholic, refined |
+| Buscarron, Slafborn, Wheiskaet, Trachtoum | aku | kau | Gruff veterans, straight talk |
+| Papashan | saya | Anda | Kindly, courteous old gentleman |
+| City officials, receptionists, guards on duty, Grand Company staff, priests | saya | Anda | Polite and official |
+| Children | aku | Kak | Childlike |
+| Garleans: Gaius, Livia, Nero | aku | kau | Gaius grand, Livia cold, Nero mocking and vain |
+| Ascians | aku | kau | Theatrical and contemptuous, Elidibus calm and courteous |
+| Primals | aku | kau, kalian | Godlike, old-fashioned. Ramuh says *engkau*. "Mortal" is *makhluk fana* |
+| Midgardsormr and other dragons | aku | engkau | Ancient, majestic |
+| Hydaelyn | aku | engkau | Tender and solemn |
+| Moogles | aku | kamu | Cute and excitable, every *kupo* stays |
+| Sylphs | yang ini | si pejalan | Speak of themselves in the third person, childlike |
+| Gerolt, Rowena's smith | aku | kau | Drunk, foul-mouthed and sure that he is a genius |
+| Hildibrand, Gilgamesh | aku | kau | Grand, theatrical, never in doubt |
+| Nashu | aku | kamu | Bubbly, does not notice danger |
+| Ellie, Godbert, the Mandervilles' butler | saya | Anda | Polite whatever happens. Godbert says *kau* to his son |
+| Briardien | aku | kau | Tired, sharp detective |
+| Wandering minstrel | aku | kau | Poet with grand words. His title stays English: it is the name above his head |
+| G'raha Tia, Rammbroes, Unei, Doga | aku | kau | Learned, G'raha playful and proud |
+| Jalzahn | saya | Anda | Calm researcher |
+| Gruff guild masters and teachers: Beatin, Severian, Brithael, H'naanza, Wawalago, Lyngsath, Jacke, Curious Gorge, Aldis, Hamon, Luciane, Ywain, Jehantel, Alberic, Thubyrgeim | aku | kau | Rough or strict, each with their own humour |
+| Warm guild masters and helpers: Geva, Fufucha, Redolent Rose, Serendipity, Adalberta, Sylphie | aku | kamu | Friendly and patient, Geva with a dangerous smile |
+| E-Sumi-Yan, Raya-O-Senna, Oboro, Jenlyns | saya | Anda | Gentle or formal |
+| Event hosts: Jihli Aliapoh, Nonotta, Amh Garanjy, Mayaru Moyaru, P'obyano, the Songbirds | aku | kamu | Cheerful, full of the festival |
+| Haermaga | aku | kau | Loud and jolly: *nggak*, *'kan* |
+| Astrid, Ollier, Maisenta | saya | Anda | Polite hosts |
+| Impresario of the Continental Circus | saya | Anda | Showman. Says *aku* and *kau* to his imps |
+| Naoki Yoshida | saya | Anda | Warm and grateful |
+| Ixal | aku | kau | Turn their sentences around |
+| Kobolds, Sahagin, goblins | aku | kau | Kobolds repeat words, Sahagin hiss, goblins keep their breath sounds |
 
 A character not listed gets the style of their group. When a new recurring character appears, add a row here first.
 
@@ -54,6 +104,39 @@ These are real lines from the first pack. Each one was encoded with the same lib
 6. **Gender.** Use *dia* for he and she. Older characters say *Nak* where the English has lass or lad. Keep the condition only when the address itself changes: `<if(gnum4,Nona,Tuan)>`.
 7. **Length.** Aim for no more than 20% longer than the English. Shorten the sentence before shortening the character.
 8. **Quest titles** are translated and have their own switch.
+
+## Words in quests
+
+| English | Indonesian |
+|---|---|
+| envoy, refugee, poacher | utusan, pengungsi, pemburu liar |
+| heretic, knight, inquisitor | bidah, kesatria, inkuisitor |
+| airship, magitek armor, crystal | kapal udara, zirah magitek, kristal |
+| Light, Darkness (as powers) | Cahaya, Kegelapan |
+| bell, sun, sennight, moon, summer | jam, hari, pekan, bulan, tahun |
+| nameday | hari lahir |
+| attune | menyelaraskan diri |
+| my lord, my lady | Tuanku, Nona or Tuan Putri |
+| Father, Mother, Brother, Sister (church) | Bapa, Ibu, Bruder, Suster |
+| Speak with, Report to, Rendezvous with | Bicara dengan, Lapor kepada, Temui |
+| Deliver, Present, Show, Give | Antarkan, Serahkan, Tunjukkan, Berikan |
+| Defeat, Slay, Search for, Investigate, Survey | Kalahkan, Bunuh, Cari, Selidiki, Amati |
+| Calamity, Echo, Ascian, primal, aether, Lifestream, beast tribe, elemental, linkpearl, voidsent, wyrm | unchanged |
+| malm, yalm, fulm, ilm, onze, ponze, gil | unchanged |
+| hunting log, challenge log, crafting log, gathering log, fishing log | log perburuan, log tantangan, log crafting, log gathering, log memancing |
+| mineral deposit, rocky outcrop, mature tree, lush vegetation | unchanged: these names float above the spot in the game |
+| action (of a class, on the hotbar) | skill |
+| deputy postmoogle | wakil postmoogle |
+| titles of primals, such as Lord of the Inferno | unchanged |
+
+Some lines need more than a word list:
+
+- **Names in objectives.** Enemies, items in the bag, places and people keep the exact English name, because the player looks for that name in the game. Ordinary things that only exist for the quest are translated: "letter" is *surat*, "wooden box" is *kotak kayu*.
+- **Emotes.** An objective that asks for an emote keeps the command and says in Indonesian what it is for: *Tenangkan dia dengan /soothe*. A coloured word in dialogue that hints at one is translated like any other word.
+- **Words to type.** Where the player must say a phrase in chat, the phrase stays in English everywhere. The game compares it with what the player types.
+- **Swearing.** Keep it as strong as the English and let it fit the speaker: *sialan*, *keparat*, *demi tujuh neraka*. Drunks, goblins, Sylphs and others with an odd way of speaking get an odd way of speaking in Indonesian too.
+- **Puns and titles.** Make a new joke that fits the scene. A dull but exact title is worse than a free one.
+- **Lines that are not for players.** A few lines are developers' notes, such as "cut". They stay as they are.
 
 ## Skill and trait descriptions
 
@@ -200,6 +283,13 @@ A tab has room for 172 pixels in the game's large font, about 16 letters. The na
 | crest, furnishing, fixture, storeroom | lambang, perabot, komponen, gudang |
 | company chest, saddlebag, treasure coffer | peti company, tas pelana, peti harta |
 | waymark, strategy board, share code | penanda lokasi, papan strategi, kode berbagi |
+| minimap, treasure map | peta mini, peta harta |
+| relic (the weapons) | relik; in the name of an item it stays |
+| squadron chemistry, mission affinity | kekompakan, kecocokan misi |
+| entrust duplicates, item request, gil transfer | titipkan duplikat, permintaan item, kirim gil |
+| tactical points, tactical rating | poin taktis |
+| outfit, facewear | setelan, aksesori wajah |
+| gender | gender on screens, jenis kelamin in talk |
 | portrait, frame, accent | potret, bingkai, aksen |
 | unconscious, incapacitated | KO |
 | Adventurer Plate, and "plate" in its editor (Base Plate = Dasar Plate) | unchanged |
@@ -258,6 +348,64 @@ A command is a verb without "me-", as on a button.
 | Limited Leveling Roulette | Tugas Harian Leveling Terbatas |
 | adventurer in need | Role Dibutuhkan |
 | casual, ranked, custom match | pertandingan santai, ranked, kustom |
+
+## Talk outside quests, cutscenes and shouts
+
+- A character sounds the same everywhere. The table at the top holds here too, and a person who has a quest speaks as in that quest.
+- **Cutscenes.** Subtitles pass with the voice, so a line is no longer than the English.
+- **NPCs without a story.** Clerks and guards say *saya* and *Anda*, shopkeepers *saya* with *Tuan* and *Nona*, sailors and miners *aku* and *kau*, children *aku* and *Kakak*.
+- **Menus.** In a list of questions to an NPC it is the player who speaks, and says *kamu*.
+- **Shouts and speech balloons.** They are gone in a second: a few words, never much longer than the English.
+- **Texts inside duties** are read in the middle of a fight, so the instruction comes first.
+- The beast tribes keep the way of speaking they have in their quests. "Spoken one", as Sylphs call people, is *si penutur*.
+
+| English | Indonesian |
+|---|---|
+| estate, estate hall, private chambers, plot | estate, estate hall, kamar pribadi, plot tanah |
+| race chocobo, covering, pedigree | chocobo balap, pengawinan, silsilah |
+| company crest, company action | lambang company, skill company |
+| treasure map, treasure hunt | peta harta, perburuan harta |
+| party leader, party member | ketua party, anggota party |
+| Earth time, Eorzea time | waktu Bumi, waktu Eorzea |
+| elite mark, tomestone, seals, MGP, GATE, FATE, Player Commendation | unchanged |
+| Doman mahjong: tile, hand (the tiles), hand (one deal), round, call a winning hand | ubin, susunan, babak, putaran, mengumumkan kemenangan |
+| Doman mahjong: East, South, West, North | Timur, Selatan, Barat, Utara |
+| Doman mahjong: riichi, tsumo, ron, pon, chi, kan, dora, yaku, han | unchanged |
+
+## FATEs, levequests and achievements
+
+- **FATE names stay English**, as the names of duties do: players call them out in chat, and the map and guides use them. The description, the objective and the word beside the counter are translated.
+- **Names of levequests are translated** like quest titles: short, catchy, often a pun.
+- The letter of a levequest is written in the voice of the client. The line that names the client begins with *Klien:*. An ordinary trade is translated, a name is not.
+- **Names of achievements and the titles they give stay English.** The condition is a short order without *kamu*: Selesaikan, Kalahkan, Dapatkan, Kumpulkan, Capai level 40 sebagai fisher. The same kind of condition reads the same every time.
+- **Sightseeing log.** The first text is a traveller's quotation and may be literary. The second describes the place and is neutral.
+
+## Items
+
+- Names of items, minions, mounts and cards stay English, also inside a text. Materials, food and trades are ordinary words: *perunggu*, *sutra*, *kayu maple*.
+- A description is a noun phrase, not a sentence with "Ini adalah".
+- Sentences that return in many items are the same each time. Stories about fish, minions and mounts keep their wit.
+- An orchestrion roll says where it comes from: *Bisa dibeli di X*, *Bisa ditukar di X*, *Didapat di X*, *Bahan pembuatannya didapat di X*. The names of places and duties lose "the".
+
+| English | Indonesian |
+|---|---|
+| EXP Bonus, Duration | Bonus EXP, Durasi |
+| 30m, 15s, 24 hours (in a description) | 30 menit, 15 detik, 24 jam |
+| cured hide, log, plank | kulit yang sudah disamak, gelondongan, papan |
+| in the riviera, glade, oasis style | bergaya riviera, glade, oasis |
+| live bait, processed bait, artificial lure | umpan hidup, umpan olahan, umpan tiruan |
+| Fits: All | Cocok untuk: Semua |
+| action party (minions of Lord of Verminion) | party aksi |
+| ATK, DEF, SPD | unchanged |
+| obsolete | usang |
+
+## Shops, tutorials, commands and the battle log
+
+- A shop's menu names what it sells: *Beli X*, *Penukaran X*. Weapons, tools, gear, accessories are *Senjata*, *Alat*, *Perlengkapan*, *Aksesori*. (DoW), (DoM), (DoL), (DoH), Lv. and IL stay.
+- A tutorial calls a window by the name it has on screen.
+- **Text commands.** What the player types never changes: the command, its subcommands, placeholders such as `\<t>`, *on* and *off*. Only what stands for the player's own words is translated: *[pesan]*. The headings are PENGGUNAAN, ALIAS, Subcommand, Contoh.
+- **Battle log.** The game puts in names or "kamu" itself, so each line works with both: `<if(…,Kamu,…)>`. "damage", "Critical!" and "Direct hit!" stay English.
+- **Emotes in the log** are one lively sentence each. "Your" and "his" become *-mu* and *-nya*, chosen by the same condition as in the English.
 
 ## Names and terms
 

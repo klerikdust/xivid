@@ -1,0 +1,107 @@
+{"key":"TITLE","src":"77435c1a1d570f0c","status":"draft","text":"Sebutir Tak Seberapa"}
+{"key":"TEXT_FESEST702_04090_SEQ_00","src":"a0e50cba6126e0e3","status":"draft","text":"Nonotta membutuhkan kehebatanmu yang telurbukti dalam mengumpulkan telur.<br>※Quest ini hanya tersedia untuk waktu terbatas."}
+{"key":"TEXT_FESEST702_04090_SEQ_01","src":"3cf4d920969f8bf7","status":"draft","text":"Kamu menyatakan siap menerobos kepungan paruh-paruh galak, dan Nonotta menyuruhmu menemui Pawlin di Dreamer's Run.<br><br>※Quest ini tidak bisa diselesaikan setelah event musiman berakhir. Untuk rinciannya, kunjungi Lodestone."}
+{"key":"TEXT_FESEST702_04090_SEQ_02","src":"78fbfe613ae88d44","status":"draft","text":"Kamu berbicara dengan Pawlin, dan dia membukakan pintu rumah sementara para jelita kecilnya. Masuklah ke Dreamer's Run dan selamatkan Hatching<-->tide dengan mengumpulkan telur dalam FATE “An Eggsistential Threat.”<br><br>※FATE “An Eggsistential Threat” hanya bisa diselesaikan sebagai Disciple of War atau Magic."}
+{"key":"TEXT_FESEST702_04090_SEQ_03","src":"8c6ef68186e6318a","status":"draft","text":"Kamu telah memasuki Dreamer's Run dan merebut harta karunnya yang berisi kuning telur. Laporkan keberhasilanmu kepada Nonotta."}
+{"key":"TEXT_FESEST702_04090_SEQ_04","src":"04afd15fd3130061","status":"draft","text":"Kagum akan keahlianmu yang tiada banding dalam mengumpulkan telur, Nonotta menghujanimu dengan pujian dan terima kasih. Kini saatnya mengantarkan muatan berharga itu kepada Jihli, yang menunggu dengan cemas di Mih Khetto's Amphitheatre."}
+{"key":"TEXT_FESEST702_04090_SEQ_05","src":"63c83a90908ff452","status":"draft","text":"Jihli menerima telur hasil jerih payahmu dengan gembira, lalu beralih ke tugas penting berikutnya: memanggang dan melukis. Sementara itu, Nonotta memintamu ikut ke depan amphitheatre untuk membagikan hadiah terima kasih kepada banyak orang yang telah membantu Hatching<-->tide."}
+{"key":"TEXT_FESEST702_04090_SEQ_06","src":"59e69a90bec43e0e","status":"draft","text":"Selagi Nonotta sibuk membersihkan kotoran ayam dari kostumnya, kamu membagikan hadiah kepada para penghias perayaan yang beraneka rupa, dan mereka semua terkejut senang. Tugasmu sudah selesai. Lapor kepada Jihli untuk petunjuk selanjutnya."}
+{"key":"TEXT_FESEST702_04090_SEQ_07","src":"5f237620ac6ecb2a","status":"draft","text":"Jihli sekali lagi berterima kasih atas bantuanmu, lalu menyinggung banyaknya moogle dan sylph yang datang, lebih dari biasanya. Perayaan ini rupanya sukses besar. Petunjuk terakhir Jihli untukmu sederhana: berbaurlah dengan para kelinci dan ayam, dan nikmati keseruannya!"}
+{"key":"TEXT_FESEST702_04090_TODO_00","src":"94e3d2ad540e597d","status":"draft","text":"Bicara dengan Pawlin."}
+{"key":"TEXT_FESEST702_04090_TODO_01","src":"0f5b0ec904cda25b","status":"draft","text":"Selesaikan FATE “An Eggsistential Threat” di Dreamer's Run."}
+{"key":"TEXT_FESEST702_04090_TODO_02","src":"5cc2e2f2fedbd1cd","status":"draft","text":"Bicara dengan Nonotta."}
+{"key":"TEXT_FESEST702_04090_TODO_03","src":"a9f3c5575e4824fe","status":"draft","text":"Bicara dengan Jihli Aliapoh."}
+{"key":"TEXT_FESEST702_04090_TODO_04","src":"5cc2e2f2fedbd1cd","status":"draft","text":"Bicara dengan Nonotta."}
+{"key":"TEXT_FESEST702_04090_TODO_05","src":"a9f3c5575e4824fe","status":"draft","text":"Bicara dengan Jihli Aliapoh."}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_001","src":"589aaa3a7e1efe5c","status":"draft","text":"Siap menerobos kepungan ayam? Kamu pasti punya pakaian bertualang favorit, tapi kalau tidak keberatan...menurutku sebaiknya kamu bekerja pakai kostum!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_002","src":"59a1d151d36735d3","status":"draft","text":"Kalau begitu, mari mulai! Pintu kandang ayamnya terkunci rapat─beri isyarat saja kepada Tuan Pawlin, dan dia akan membukakannya. Kami mengandalkanmu, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_003","src":"79db008a06dab156","status":"draft","text":"Di mana aku gagal, di situ kamu harus menang. Tanpa telur, bukan Hatching-tide namanya!"}
+{"key":"TEXT_FESEST702_04090_PAWLIN_100_003","src":"890d38186a5d46ba","status":"draft","text":"Aku yakin kamu akan baik-baik saja!"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_100_004","src":"159d3fa97d3644a3","status":"draft","text":"Nonotta sudah ketemu? Mungkin dia terpikat petak-petak bunga Growery yang indah..."}
+{"key":"TEXT_FESEST702_04090_PAWLIN_000_004","src":"149d9f86c88ae050","status":"draft","text":"Siap? Kalau begitu, masuklah ke kandang ayam!"}
+{"key":"TEXT_FESEST702_04090_SYSTEM_200_004","src":"8eb49ff47a18ed95","status":"draft","text":"FATE “An Eggsistential Threat” hanya bisa diselesaikan sebagai Disciple of War atau Magic."}
+{"key":"TEXT_FESEST702_04090_Q1_000_000","src":"81e0b86fcd51ed3d","status":"draft","text":"Masuk ke Dreamer's Run?"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_005","src":"173f5a72108d7445","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Keahlianmu mengumpulkan telur sungguh tiada banding! Aku tak tahu bagaimana harus berterima kasih!"}
+{"key":"TEXT_FESEST702_04090_PAWLIN_000_006","src":"5bf3a4cd8a43c240","status":"draft","text":"Sungguh, penampilan kelas ahli!"}
+{"key":"TEXT_FESEST702_04090_PAWLIN_100_006","src":"19c9a11f09f43c26","status":"draft","text":"Hanya saja, aku agak khawatir jelita-jelitaku yang galak ini melukai diri sendiri saking hebohnya. Kalau kamu tidak keberatan mengantarkan telurnya, aku mau tetap di sini mengawasi kandang."}
+{"key":"TEXT_FESEST702_04090_NONOTTA_100_008","src":"e64714ef180c48ee","status":"draft","text":"Tentu saja!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_008","src":"eeb8f233202a3652","status":"draft","text":"Kasihan Jihli, dia pasti sudah gelisah. Ayo segera kita bawa muatan berharga ini ke amphitheatre!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_009","src":"dccc58179be56932","status":"draft","text":"Kalau aku harus memakai kostum ini sepanjang perayaan, sepertinya perlu dicuci kilat dulu..."}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_015","src":"704c102098720d64","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>! Kudengar mengumpulkan telur ternyata tidak sesederhana yang kita kira."}
+{"key":"TEXT_FESEST702_04090_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_FESEST702_04090_A2_000_001","src":"eab19881f9a7eaf3","status":"draft","text":"Yang jelas, pengalaman telurbiasa!"}
+{"key":"TEXT_FESEST702_04090_A2_000_002","src":"046251abfa8abe03","status":"draft","text":"Aku sudah melihat neraka ketujuh, dan isinya ayam semua."}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_016","src":"e9f6a052325a0ba9","status":"draft","text":"Kamu teladan bagi kita semua! Aku dan Nonotta sungguh beruntung mendapat bantuanmu!"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_017","src":"5f269e7531ccc486","status":"draft","text":"Neraka unggas, katamu? Tapi kamu tetap pantang menyerah! Aku dan Nonotta sungguh beruntung mendapat bantuanmu!"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_018","src":"5e99a2e7579d7755","status":"draft","text":"Dengan hasil jerih payahmu ini, kita bisa lanjut ke tugas penting berikutnya: memanggang kue dan melukis telur untuk anak-anak."}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_019","src":"be01ccedeecf9101","status":"draft","text":"Ehm, aku sungkan merepotkanmu lagi, apalagi kamu baru melewati cobaan mengerikan, tapi bolehkah aku minta satu bantuan lagi?"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_020","src":"34e53617436a0191","status":"draft","text":"Singkatnya, aku butuh kamu membagikan tanda terima kasih kepada para pembantu kita yang tak kenal lelah. Sebentar lagi mereka selesai memasang semua hiasan Hatching<-->tide."}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_021","src":"30cb7bafab5ed296","status":"draft","text":"Seharusnya itu tugasku, tentu saja, tapi kostum kotor ini perlu digosok habis-habisan sekarang juga..."}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_022","src":"a9d87a231c36175c","status":"draft","text":"Bagus sekali! Datanglah ke depan amphitheatre, dan sebentar lagi hadiahnya kusiapkan untukmu."}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_100_022","src":"fcc4a15513f8d07e","status":"draft","text":"Sampaikan salamku kepada para pembantu kita yang sangat berharga!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_010","src":"5928f68ebe851e9d","status":"draft","text":"Ini hadiah yang kubilang tadi. Aku menyusun tiga paket berbeda, tapi bagikan saja mana yang menurutmu cocok."}
+{"key":"TEXT_FESEST702_04090_NONOTTA_100_010","src":"8ec291d8407d7ff1","status":"draft","text":"Sekali lagi terima kasih. Aku yakin pilihanmu pasti pas!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_011","src":"11fd8029f1a2877a","status":"draft","text":"Sementara itu, aku akan membersihkan kostumku dari segala kotoran ini. Setelah hadiahnya habis dibagikan, kamu bisa langsung lapor kepada Jihli!"}
+{"key":"TEXT_FESEST702_04090_Q3_000_000","src":"6b8e82c73d25bb95","status":"draft","text":"Mulai membagikan hadiah?"}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_020","src":"9d1719b1a279132d","status":"draft","text":"Salam. Kami datang melaporkan bahwa bagian kami dalam menghias kota telah selesai."}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_021","src":"284975b75dc6b8ae","status":"draft","text":"Membantu memasang hiasan Hatching<-->tide adalah tugas yang menggembirakan, sebab seluruh penduduk Gridania dapat menikmati perayaan ini. Saya harap Anda pun menyempatkan diri ikut bersukaria. Kesempatan seperti ini jarang datang."}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_022","src":"667cdf6428ec68dc","status":"draft","text":"...Anda bertugas memberi hadiah kepada para pembantu perayaan? Jasa saya tak sebesar itu sampai layak diberi hadiah, tetapi demi semangat hari ini, saya terima pemberian Anda dengan rendah hati."}
+{"key":"TEXT_FESEST702_04090_Q4_000_000","src":"fa876e0c3c13aa1e","status":"draft","text":"Paket hadiah mana yang akan kamu pilih?"}
+{"key":"TEXT_FESEST702_04090_A4_000_001","src":"97cafa614a9e2fef","status":"draft","text":"Boneka kelinci dan ayam."}
+{"key":"TEXT_FESEST702_04090_A4_000_002","src":"012e2ee618d318ab","status":"draft","text":"Telur lukis berisi kudapan."}
+{"key":"TEXT_FESEST702_04090_A4_000_003","src":"811157d5d6181308","status":"draft","text":"Telur Archon yang mewah."}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_023","src":"e420a069d1ec1fe3","status":"draft","text":"Aduh, mainan kecil yang menawan."}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_024","src":"aced36890b89d02e","status":"draft","text":"Kalau kelincinya untukmu, biar saya yang memiliki ayam mungil ini."}
+{"key":"TEXT_FESEST702_04090_BODYGUARD01623_000_025","src":"b3ecd52eba9a6c33","status":"draft","text":"H-Hadiah dari Anda...? Akan saya simpan selamanya!"}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_026","src":"e7613152f48269b8","status":"draft","text":"Aduh, indah sekali warnanya... Dan dari harumnya, ada kue tersembunyi di dalamnya. Teman yang sempurna untuk teh pagi saya."}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_027","src":"d3649414230f9fe3","status":"draft","text":"Sungguh elok... Akan saya pajang di atas perapian sebagai kenang-kenangan dari perayaan yang bahagia ini."}
+{"key":"TEXT_FESEST702_04090_KANESENNA_000_028","src":"8d49e22cacf27d29","status":"draft","text":"Kejutan yang begitu menyenangkan! Sekarang, izinkan kami undur diri..."}
+{"key":"TEXT_FESEST702_04090_MIOUNNE_000_030","src":"faff28dadff45fb7","status":"draft","text":"Hah, kenapa aku tidak heran melihatmu di sini? Sebenarnya kami ada rapat guild, tapi kamu tahu sendiri petualang─mana tahan kalau tidak ikut memeriahkan perayaan."}
+{"key":"TEXT_FESEST702_04090_MOMODI_000_031","src":"5105cc7c909aa1e0","status":"draft","text":"Lagian para Dreamer selalu menghias Ul'dah dengan cantik, jadi kupikir ini waktu yang pas buat membalas budi."}
+{"key":"TEXT_FESEST702_04090_BADERON_000_032","src":"cf50b48ecc4b883e","status":"draft","text":"Eh? Bagi-bagi hadiah buat kami para kuli, nih? Pantang bagiku menolak pemberian yang ikhlas!"}
+{"key":"TEXT_FESEST702_04090_Q5_000_000","src":"fa876e0c3c13aa1e","status":"draft","text":"Paket hadiah mana yang akan kamu pilih?"}
+{"key":"TEXT_FESEST702_04090_A5_000_001","src":"97cafa614a9e2fef","status":"draft","text":"Boneka kelinci dan ayam."}
+{"key":"TEXT_FESEST702_04090_A5_000_002","src":"012e2ee618d318ab","status":"draft","text":"Telur lukis berisi kudapan."}
+{"key":"TEXT_FESEST702_04090_A5_000_003","src":"811157d5d6181308","status":"draft","text":"Telur Archon yang mewah."}
+{"key":"TEXT_FESEST702_04090_MOMODI_000_033","src":"924ebc93716d9e4b","status":"draft","text":"Ooh, imut banget, sih! Cuma agak nggak cocok sama hiasan Quicksand, jadi mungkin kusimpan di kamarku saja, ya..."}
+{"key":"TEXT_FESEST702_04090_MIOUNNE_000_034","src":"709b327b025d7649","status":"draft","text":"Ah, ini telur yang diisi kue-kue lezat itu! Tak ada yang lebih nikmat daripada camilan manis setelah seharian bekerja keras."}
+{"key":"TEXT_FESEST702_04090_BADERON_000_035","src":"f4abc91f1e704d3f","status":"draft","text":"Hoi, jangan ditimbun sendiri. Aku masih sempat makan sedikit dan minum secangkir teh Ibu Miounne yang paling enak sebelum pulang ke Limsa Lominsa."}
+{"key":"TEXT_FESEST702_04090_MOMODI_000_036","src":"1d140a1133fc38b3","status":"draft","text":"Ide bagus, tuh. Aku ikut!"}
+{"key":"TEXT_FESEST702_04090_BADERON_000_037","src":"aa67e9341c3acd54","status":"draft","text":"Walah, cantik dan rapuh, nih! Tapi di mana tempat amannya? Di Wench nggak bakal selamat dua hari, mengingat langgananku kalau jalan suka sempoyongan..."}
+{"key":"TEXT_FESEST702_04090_MIOUNNE_000_038","src":"3eed16e0997dc2d3","status":"draft","text":"Kalau begitu, sebaiknya kami pergi dan tidak mengganggu pekerjaanmu. Mampirlah ke Canopy kalau tugasmu sudah longgar!"}
+{"key":"TEXT_FESEST702_04090_KURENAI_000_040","src":"7efd375969d4eacd","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Kau juga ikut serta dalam perayaan yang unik ini? Kuakui, sungguh ganjil rasanya berbincang denganmu di luar batas Ruby Sea."}
+{"key":"TEXT_FESEST702_04090_SANANA_000_041","src":"029ec0abaa351f2a","status":"draft","text":"Waktu kubilang mau ke sini untuk meninjau harga pasar, aku diberi tahu─bukan ditanya, ya─bahwa Tuan Putri ini akan ikut dalam “upaya lebih memahami dunia luar.” Tolong, jangan sampai Shiosai tahu, ya?"}
+{"key":"TEXT_FESEST702_04090_KURENAI_000_042","src":"1ad09fea8b8eb461","status":"draft","text":"Kami akan diberi hadiah, katamu? Kukira diajak ikut dalam ritual melukis telur ayam saja sudah merupakan hadiah, dan kini kau memberi kami bingkisan. Aku terharu oleh kemurahan hatimu!"}
+{"key":"TEXT_FESEST702_04090_Q6_000_000","src":"fa876e0c3c13aa1e","status":"draft","text":"Paket hadiah mana yang akan kamu pilih?"}
+{"key":"TEXT_FESEST702_04090_A6_000_001","src":"97cafa614a9e2fef","status":"draft","text":"Boneka kelinci dan ayam."}
+{"key":"TEXT_FESEST702_04090_A6_000_002","src":"012e2ee618d318ab","status":"draft","text":"Telur lukis berisi kudapan."}
+{"key":"TEXT_FESEST702_04090_A6_000_003","src":"811157d5d6181308","status":"draft","text":"Telur Archon yang mewah."}
+{"key":"TEXT_FESEST702_04090_KURENAI_000_043","src":"deed9407292cdc04","status":"draft","text":"Oh, apakah ini...boneka hewan mungil? Dan lembut sekali saat disentuh!"}
+{"key":"TEXT_FESEST702_04090_SANANA_000_044","src":"cb2746baabcf9102","status":"draft","text":"Oho, aku langsung tahu kalau melihat telur berisi kudapan. Menarik, ya, kemasannya bikin isinya terasa jauh lebih istimewa... Malah, kurasa ini bisa kujual dengan untung, kalau saja tidak kamu bagikan gratis."}
+{"key":"TEXT_FESEST702_04090_KURENAI_000_045","src":"987e7cc9e3300d0f","status":"draft","text":"Karya yang begitu halus dan memukau. Dan kau menyebutnya telur “Ar-kon”? Tidak, harta ini terlalu berharga untuk kuterima."}
+{"key":"TEXT_FESEST702_04090_SANANA_000_046","src":"a9ebebcae0133771","status":"draft","text":"Bukankah kamu ikut denganku untuk mengenal “dunia luar”? Menerima telur saat Hatching<-->tide itu sudah adatnya, jadi ambil saja hadiahnya."}
+{"key":"TEXT_FESEST702_04090_KURENAI_000_047","src":"43efcf3db4dd9f89","status":"draft","text":"Ya, kurasa kau benar. Lagi pula, ini akan menjadi oleh-oleh yang sempurna untuk Hisui!"}
+{"key":"TEXT_FESEST702_04090_KURENAI_000_048","src":"ae981b3c059d9831","status":"draft","text":"\\<menghela napas> Aku akan berkeliling kota sekali lagi, lalu kurasa sudah waktunya aku pulang. Kuharap kita segera berjumpa lagi di Tamamizu!"}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_050","src":"7e44df114a00782e","status":"draft","text":"Entah apakah selera menghiasku cukup menarik, tapi rupanya aku mendapat teman berbulu. Dia pasti dari kawanan milik Tuan Pawlin."}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_051","src":"803dc228e4d2e6a7","status":"draft","text":"Setelah menonton keributan tadi dari jauh, kusimpulkan ayam itu makhluk yang merepotkan, tapi yang satu ini cukup jinak. Sejauh ini dia senang saja mengikutiku selagi aku merampungkan hiasanku. Apa karena kostumku, ya...?"}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_052","src":"db18bc3868a5bf34","status":"draft","text":"Hadiah? Untukku? Agak malu rasanya menerima imbalan untuk kegiatan yang begitu kunikmati...tapi kalau kamu memaksa!"}
+{"key":"TEXT_FESEST702_04090_Q7_000_000","src":"fa876e0c3c13aa1e","status":"draft","text":"Paket hadiah mana yang akan kamu pilih?"}
+{"key":"TEXT_FESEST702_04090_A7_000_001","src":"97cafa614a9e2fef","status":"draft","text":"Boneka kelinci dan ayam."}
+{"key":"TEXT_FESEST702_04090_A7_000_002","src":"012e2ee618d318ab","status":"draft","text":"Telur lukis berisi kudapan."}
+{"key":"TEXT_FESEST702_04090_A7_000_003","src":"811157d5d6181308","status":"draft","text":"Telur Archon yang mewah."}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_053","src":"0be603922f59fde7","status":"draft","text":"Boneka ini memang lembut dan enak dipeluk, tapi aku jadi penasaran serat tanaman apa yang dipakai membuatnya. Maklum, kutukan botanist profesional."}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_054","src":"b092502781ea5980","status":"draft","text":"Ini telur yang diisi kudapan itu, ya? Pantas aromanya lezat. Pas sekali setelah seharian bekerja keras di ladang."}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_055","src":"c7743c76c15c771c","status":"draft","text":"Telur Archon ini elok sekali, ya? Sebagai penyedia bahan baku bagi para perajin, aku senang sekali melihat sumbanganku yang tak seberapa menjelma jadi karya seni seperti ini."}
+{"key":"TEXT_FESEST702_04090_2021ESTCHICKEN_000_056","src":"43e462005f9d88a7","status":"draft","text":"Pok-pok PETOOOK!"}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_057","src":"63d19e070b398a89","status":"draft","text":"Kamu juga suka, ya? Kalau begitu, akan kupajang di tempat terhormat, sebagai kenang-kenangan dari persahabatan kita yang singkat dan ganjil."}
+{"key":"TEXT_FESEST702_04090_FUFUCHA_000_058","src":"a4812293743dd6d5","status":"draft","text":"Nah, sudah waktunya si ayam kelayapan ini kuantar pulang ke pemiliknya. Sampai jumpa!"}
+{"key":"TEXT_FESEST702_04090_NONOTTA_000_059","src":"900f31904e9f8a1e","status":"draft","text":"Terima kasih sudah membereskan tugas kecil itu─akhirnya aku sempat menyikat kostumku. Oh, dan tolong beri tahu Jihli bahwa para pembantu kita sudah menerima hadiahnya!"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_101","src":"543f539342d35020","status":"draft","text":"<split(<string(gstr1)>, ,1)>, terima kasih atas bantuanmu! Mereka senang dengan bingkisan kecil kita, kan?"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_102","src":"f65bc0180fa5ae38","status":"draft","text":"Syukurlah!"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_103","src":"b179b5ac968daaf9","status":"draft","text":"Begitu tugasku sendiri selesai, tahu-tahu aku sudah dikepung sylph dan moogle! Hiruk pikuk perayaan ini pasti menggelitik rasa ingin tahu mereka."}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_104","src":"b50f46abcc6735d1","status":"draft","text":"Para moogle tampaknya bertekad merayuku supaya memberi kue, lagi dan lagi... Kita harus minta telur lagi kepada Tuan Pawlin supaya aku bisa memanggang lebih banyak."}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_105","src":"c0c73289d711f29b","status":"draft","text":"Tapi lupakan dulu kerepotan dan hambatan kecil itu. Para kelinci dan ayam kita sudah menghias Hatching<-->tide dengan luar biasa─acara ini sukses besar!"}
+{"key":"TEXT_FESEST702_04090_JIHLIALIAPOH_000_106","src":"3049ab300df41621","status":"draft","text":"Dan setelah semua yang kamu sumbangkan, sudah sepantasnya kamu ikut bersenang-senang di luar sana!"}
+{"key":"TEXT_FESEST702_04090_SYSTEM_100_106","src":"26c23894d73422f5","status":"draft","text":"Bicara dengan Nonotta kalau kamu ingin memainkan lagi tugas membagikan hadiah dari quest “Sebutir Tak Seberapa.”"}
+{"key":"TEXT_FESEST702_04090_SYSTEM_000_107","src":"959d1f14b2eed3c9","status":"draft","text":"Kamu juga bisa mengulang FATE “An Eggsistential Threat” dengan berbicara kepada Pawlin di Greatloam Growery."}
+{"key":"TEXT_FESEST702_04090_SYSTEM_100_107","src":"ebcd45342f8097df","status":"draft","text":"Kamu telah membuka mini-game Egg Hunter Riggy. Untuk memainkan mini-game, buka peti mainan di kamar penginapan mana pun."}

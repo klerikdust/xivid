@@ -1,0 +1,235 @@
+{"key":"TITLE","src":"dbe4101ea1dcced5","status":"draft","text":"Kabur dari Castrum Centri"}
+{"key":"TEXT_MANFST407_00521_SEQ_00","src":"877cbb2fc7520b94","status":"draft","text":"Cid menunggu kepastian bahwa kamu siap menjalankan misi penyelamatan."}
+{"key":"TEXT_MANFST407_00521_SEQ_01","src":"61bdacef2c996e6e","status":"draft","text":"Setelah persiapan yang panjang dan melelahkan, akhirnya tiba saatnya menyusup ke Castrum Centri dan menyelamatkan rekan-rekan Scion-mu. Kenakan imperial pot helm dan short robe, lalu pergilah ke titik temu di sebelah timur benteng."}
+{"key":"TEXT_MANFST407_00521_SEQ_02","src":"f169d2c1b05d7e4d","status":"draft","text":"Kamu berhasil memasuki castrum tanpa ketahuan. Selanjutnya, cari tahu di mana rekan-rekanmu ditahan. Dekati tiga tentara kekaisaran dan luluhkan kecurigaan mereka dengan /imperialsalute."}
+{"key":"TEXT_MANFST407_00521_SEQ_03","src":"2aef614266829187","status":"draft","text":"Dari keterangan yang kamu kumpulkan, Minfilia dan yang lain ditahan di menara gudang. Untuk memasukinya, kamu butuh kunci identifikasi khusus dari centurion kekaisaran. Dekati perwira yang menyeramkan itu dan rebut hatinya dengan /imperialsalute yang sempurna."}
+{"key":"TEXT_MANFST407_00521_SEQ_04","src":"44c6dc270de38e15","status":"draft","text":"Berkat kata sakti yang tepat, kamu berhasil membujuk centurion itu meminjamkan kunci identifikasinya. Biggs pasti tahu cara memakainya."}
+{"key":"TEXT_MANFST407_00521_SEQ_05","src":"fdb4ffdbb498dc04","status":"draft","text":"Dengan kunci identifikasi itu, kamu bisa masuk ke sektor tempat menara gudang berdiri. Masuki menara lewat gerbang baja dan bebaskan kawan-kawanmu."}
+{"key":"TEXT_MANFST407_00521_SEQ_06","src":"dbbbac9a251947fb","status":"draft","text":"Misi penyelamatan berhasil, tetapi kenyataan bahwa Thancred dirasuki Lahabrea menjadi pukulan berat bagi para Scion. Sesakit apa pun, kamu tak punya pilihan selain menegakkan kepala dan terus maju demi Eorzea."}
+{"key":"TEXT_MANFST407_00521_SEQ_07","src":"cca6037d26feef55","status":"draft","text":"Kamu telah tiba di Ul'dah dengan selamat. Bicara dengan Minfilia untuk mengetahui pikirannya."}
+{"key":"TEXT_MANFST407_00521_SEQ_08","src":"e915c4fb9b4959d2","status":"draft","text":"Tak ada yang tahu bagaimana para pemimpin Aliansi akan menyikapi ancaman Ultima Weapon, tetapi Minfilia yakin akan satu hal: selama senjata itu ada, Eorzea tak akan pernah mengenal damai."}
+{"key":"TEXT_MANFST407_00521_TODO_00","src":"c999f01555b1f641","status":"draft","text":"Bicara dengan Cid sambil menyamar sebagai tentara kekaisaran."}
+{"key":"TEXT_MANFST407_00521_TODO_01","src":"7b637ac419076b5a","status":"draft","text":"Lakukan /imperialsalute kepada tentara kekaisaran."}
+{"key":"TEXT_MANFST407_00521_TODO_02","src":"8debb2ffa6db63bc","status":"draft","text":"Lakukan /imperialsalute kepada centurion."}
+{"key":"TEXT_MANFST407_00521_TODO_03","src":"c99e89cf7da415a4","status":"draft","text":"Berikan kunci identifikasi kekaisaran kepada Biggs."}
+{"key":"TEXT_MANFST407_00521_TODO_04","src":"84a7db80647f1f37","status":"draft","text":"Periksa pintu baja."}
+{"key":"TEXT_MANFST407_00521_TODO_05","src":"84a7db80647f1f37","status":"draft","text":"Periksa pintu baja."}
+{"key":"TEXT_MANFST407_00521_TODO_06","src":"5a10260a5065a101","status":"draft","text":"Bicara dengan Minfilia."}
+{"key":"TEXT_MANFST407_00521_CID_000_000","src":"fa5bff48eaa27034","status":"draft","text":"Bagaimana persiapanmu, <split(<string(gstr1)>, ,1)>? Kita berangkat begitu kau siap."}
+{"key":"TEXT_MANFST407_00521_CID_000_001","src":"efa92d0b1f60230a","status":"draft","text":"Glaumunt! Kau datang!"}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_002","src":"9e64d3f6fd943645","status":"draft","text":"Iya─kupikir kalian harus dilepas dengan meriah. Cuma itu yang bisa kulakukan buat orang-orang hebat yang bakal mewujudkan impian seumur hidupku."}
+{"key":"TEXT_MANFST407_00521_CID_000_003","src":"508fa56173dec6d4","status":"draft","text":"Kami akan berusaha sebaik mungkin! Hmmm... Kalau dipikir-pikir, bantuanmu begitu banyak, tapi kami nyaris tak tahu apa-apa tentangmu. Apa yang diperbuat Kekaisaran sampai kau semarah ini? ...Ah, maaf, rasa ingin tahuku mendahului tenggang rasa. Aku mengerti kalau kau tak mau mengingatnya lagi."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_004","src":"c652c85299e1be29","status":"draft","text":"Nggak, nggak, nggak apa-apa, sungguh. Terus terang, sebagian diriku malah sudah gatal pengin cerita. Tapi ya, kisahku nggak ada istimewanya─aku bukan orang pertama yang sengsara di tangan Kekaisaran."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_005","src":"6d22e025656c84e4","status":"draft","text":"Seperti kebanyakan orang, dulu aku punya ibu. Orangnya manis, penyayang, selalu saja tersenyum. Aku juga punya saudari. Cantik anaknya─lembut kayak anak domba, tapi kuat kayak baja. Kami orang miskin yang hidup sederhana, tapi kami tetap bahagia."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_006","src":"d8bfe0a9a0ff4534","status":"draft","text":"Terus tentara kekaisaran datang dan merampas semuanya. Waktu Ala Mhigo jatuh, keluargaku dimasukkan ke kamp. Karena aku anak laki-laki, aku disuruh kerja paksa, sedangkan ibu dan saudariku dipaksa melakukan yang jauh lebih buruk... Mereka berusaha menyembunyikan penderitaan mereka dariku, tapi aku <italic(1)>tahu<italic(0)>, dan membayangkannya saja bikin aku gila. Kami harus kabur. Jadi kususun rencana buat keluar dari kota."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_007","src":"544c392a88b2170d","status":"draft","text":"Waktu kami lagi menyusuri jurang nggak jauh dari tembok kota, mereka menyusul kami... Daripada ditangkap lagi, ibu dan saudariku melompat ke jurang, tepat di depan mataku. Hatiku hancur. Waktu tentara itu merantaiku dan menyeretku balik, aku bahkan nggak melawan."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_008","src":"6521dcd4c31d9106","status":"draft","text":"Beberapa tahun kemudian aku kabur lagi, dan kali itu aku lolos. Aku bersumpah bakal membalas dendam ke Kekaisaran, lalu jadi petualang buat mengasah kemampuan dan cari duit. Tapi sudah hampir dua puluh tahun lewat, dan apa hasilku? Nol besar, itu hasilku."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_009","src":"5b25ba7574bdbf71","status":"draft","text":"Beda sama kalian. Belum sepuluh menit di sini, hasil kalian sudah lebih banyak daripada hasilku selama sepuluh <italic(1)>tahun<italic(0)>, sialan."}
+{"key":"TEXT_MANFST407_00521_CID_000_010","src":"f935947ca06f7327","status":"draft","text":"Kau terlalu memuji, Glaumunt. Kami cuma ingin menyelamatkan kawan-kawan kami."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_011","src":"79cc198199df0016","status":"draft","text":"Lha, memangnya ada yang lebih penting dari itu? Lagi pula, setelah kawan-kawan kalian kembali, kalian bakal mengincar Kekaisaran, 'kan? Nggak usah pura-pura."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_012","src":"3781f9a5084d2b10","status":"draft","text":"Selama ini aku sudah membantu beberapa orang melawan Kekaisaran, dan tiap kali itu juga, lapar dendamku agak terobati. Tapi melihat semua rencana kalian, firasatku bilang aku nggak bakal kelaparan lagi buat waktu yang lama."}
+{"key":"TEXT_MANFST407_00521_CID_000_013","src":"e3c751563b25db8f","status":"draft","text":"Dan kau yakin itu cukup buatmu? Kalau kau ingin membalas Kekaisaran dengan tanganmu sendiri, bilang saja. Kami akan senang sekali kalau kau ikut."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_014","src":"210aa38e1005843f","status":"draft","text":"Tawaranmu menggoda, tapi maaf, aku harus menolak."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_015","src":"b59919a59bb5ed2e","status":"draft","text":"Aku memang bersumpah bakal membalas dendam ke Kekaisaran. Tapi aku sudah lama sadar, garis depan bukan tempatnya orang macam aku."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_016","src":"09ca3ca32bac1de4","status":"draft","text":"Yah, ada saja yang bakal menyebutku pengecut, tapi aku lebih suka menyebut diriku realistis. Bakatku itu bersiasat, bukan main pedang. Dengan membantu orang-orang seperti kalianlah aku paling berguna."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_017","src":"30d87b25142a5634","status":"draft","text":"...Tapi sudah cukup dongengnya buat hari ini. Jangan bikin kawan-kawanmu menunggu lebih lama. Kudoakan kalian selamat dan berhasil. Semoga Rhalgr memberimu kekuatan!"}
+{"key":"TEXT_MANFST407_00521_CID_000_018","src":"16c4be5a5afcc021","status":"draft","text":"Ke mana pun Kekaisaran melangkah, kesengsaraan selalu membuntuti."}
+{"key":"TEXT_MANFST407_00521_CID_000_019","src":"182531b75311924e","status":"draft","text":"Demi semua orang yang menganggap Eorzea rumahnya, ambisi Gaius harus kita akhiri."}
+{"key":"TEXT_MANFST407_00521_CID_000_020","src":"6fdc3f1cbdf0b4a8","status":"draft","text":"Tapi pertama-tama, ada kawan yang harus diselamatkan."}
+{"key":"TEXT_MANFST407_00521_CID_000_021","src":"f160acaada641752","status":"draft","text":"Biggs, Wedge, dan aku akan bersembunyi di timur Castrum Centri, tepat di luar garis patroli benteng."}
+{"key":"TEXT_MANFST407_00521_CID_000_022","src":"a9346dcf49f8073a","status":"draft","text":"Susul kami kalau kau sudah siap.<br>Oh, dan jangan lupa memakai penyamaranmu, atau ini bakal jadi misi penyelamatan tersingkat dalam sejarah."}
+{"key":"TEXT_MANFST407_00521_SLAFBORN_000_030","src":"fa45a39f707f6bb4","status":"draft","text":"Mau masuk? Kau pasti sudah tahu, tapi jangan sampai ada yang lihat."}
+{"key":"TEXT_MANFST407_00521_EVENTAREA_WARP_YESNO_TITLE","src":"9f5444360318d8c9","status":"draft","text":"Menuju bengkel Cid?"}
+{"key":"TEXT_MANFST407_00521_EVENTAREA_WARP_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST407_00521_EVENTAREA_WARP_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST407_00521_CID_000_040","src":"7902801b9cb81524","status":"draft","text":"Nah, ini dia. Sebentar lagi ada patroli yang kembali ke castrum, jadi demi para dewa, pakai penyamaranmu."}
+{"key":"TEXT_MANFST407_00521_CID_000_041","src":"fc886bac93766281","status":"draft","text":"Kalau penyamaranmu hilang, cepat kembali ke Revenant's Toll. Kata Glaumunt, dia sudah menyiapkan helm dan jubah cadangan untuk berjaga-jaga. Tapi apa pun yang kaulakukan, lakukan dengan <italic(1)>cepat<italic(0)>. Rencana ini cuma berhasil kalau kau ada di sini dan berseragam kekaisaran."}
+{"key":"TEXT_MANFST407_00521_GLAUMUNT_000_042","src":"95d3954aa728c9fc","status":"draft","text":"...Hah? Penyamaranmu hilang? Dasar pikun! Untung aku kepikiran cari cadangan... Kalau kau lupa, barang ini nggak gampang didapat. Kali ini dijaga yang benar."}
+{"key":"TEXT_MANFST407_00521_CID_000_050","src":"6be3c3770d699748","status":"draft","text":"Ini saatnya, <split(<string(gstr1)>, ,1)>. Mari kita selamatkan kawan-kawan kita."}
+{"key":"TEXT_MANFST407_00521_Q1_000_051","src":"4d2445a32237e385","status":"draft","text":"Menyusup ke Castrum Centri?"}
+{"key":"TEXT_MANFST407_00521_A1_000_052","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST407_00521_A2_000_053","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST407_00521_CID_000_100","src":"8c42a574212cd949","status":"draft","text":"Maaf kalau lancang, tapi kau kelihatan <if(gnum4,anggun,gagah)> juga dalam hitam dan merah kekaisaran!<if(gnum4, Itu <italic(1)>benar-benar<italic(0)> warnamu!,)> Ahhh, tapi sekarang bukan waktunya bercanda."}
+{"key":"TEXT_MANFST407_00521_CID_000_101","src":"05ecd9ee6a1856b3","status":"draft","text":"Mari kita ulas lagi rencananya. Castrum Centri ada tepat di depan sana."}
+{"key":"TEXT_MANFST407_00521_CID_000_102","src":"db1a2f77e97871e1","status":"draft","text":"Belum lama ini, satu patroli kekaisaran berangkat berkeliling."}
+{"key":"TEXT_MANFST407_00521_CID_000_103","src":"6ed59262d5912c09","status":"draft","text":"Alphinaud dan aku akan membuat keributan di luar sini dan menahan mereka selama mungkin. Sementara itu, kalian bertiga masuk ke benteng, berlagak sebagai patroli yang pulang bertugas."}
+{"key":"TEXT_MANFST407_00521_CID_000_104","src":"56785e208220e7a8","status":"draft","text":"Kalau ternyata Alphinaud dan aku kurang menarik perhatian, kau akan kuhubungi lewat linkpearl. Bersiaplah kabur secepatnya."}
+{"key":"TEXT_MANFST407_00521_CID_000_105","src":"66832ca7876ea237","status":"draft","text":"Wedge akan memimpin di depan dengan reaper-nya. Jangan jauh-jauh darinya."}
+{"key":"TEXT_MANFST407_00521_CID_000_106","src":"9291498ad7eb4b85","status":"draft","text":"Dan mestinya ini tak perlu kubilang, tapi jangan bertingkah mencurigakan!"}
+{"key":"TEXT_MANFST407_00521_CID_000_107","src":"2cf61a2bb294426c","status":"draft","text":"Oh, kalau kau bertanya-tanya, Yda dan Y'shtola sudah pergi tak lama sebelum kau tiba. Tadinya mereka akan berjaga di sekitar sini untuk melindungi jalan mundur kita, siapa tahu Alphinaud dan aku terlalu menarik perhatian─tapi ada kendaraan kekaisaran mendekat, jadi rencananya kami ubah di tempat."}
+{"key":"TEXT_MANFST407_00521_CID_000_108","src":"9146fc822e455e73","status":"draft","text":"Jangan terlalu kecewa─setidaknya mereka menitipkan pesan untukmu. Kalau tak salah, bunyinya kira-kira “jangan berbuat nekat”. Nasihat yang bijak."}
+{"key":"TEXT_MANFST407_00521_CID_000_109","src":"d4f6fd141103b75b","status":"draft","text":"Baiklah, patrolinya bakal kembali sebentar lagi. Sebaiknya kalian berangkat."}
+{"key":"TEXT_MANFST407_00521_CID_000_110","src":"5c163b8ec85d24fd","status":"draft","text":"Semoga berhasil, <split(<string(gstr1)>, ,1)>! Semoga the Twelve melindungimu!"}
+{"key":"TEXT_MANFST407_00521_000010_LIVIA","src":"ed3b6a7a43c588c7","status":"draft","text":"Kau punya nyali, itu kuakui. Tetapi perlawananmu tak menguntungkan siapa-siapa, apalagi dirimu sendiri."}
+{"key":"TEXT_MANFST407_00521_000030_LIVIA","src":"13c4a68f436a4a3b","status":"draft","text":"“Echo” milikmu ini menarik perhatian kami. Kami hanya ingin memahaminya. Dan untuk itu, kami butuh bantuanmu."}
+{"key":"TEXT_MANFST407_00521_000040_LIVIA","src":"dddb7bb68a64f412","status":"draft","text":"Bukankah kau ingin menyingkirkan para eikon?"}
+{"key":"TEXT_MANFST407_00521_000050_LIVIA","src":"0b06126589f1011f","status":"draft","text":"Andai sejak awal kau terima uluran tangan kami, kau tak perlu tersiksa sampai begini."}
+{"key":"TEXT_MANFST407_00521_000070_LIVIA","src":"85af473565f3bf1d","status":"draft","text":"Ceritakan semuanya, dan akan kuakhiri dengan cepat. Tolak, dan sekalipun kau memohon mati, kematian tak akan kuberikan."}
+{"key":"TEXT_MANFST407_00521_000080_LIVIA","src":"15b8812a0459d85e","status":"draft","text":"Jadi, pilih mana?"}
+{"key":"TEXT_MANFST407_00521_000100_LIVIA","src":"1728d5d55298b284","status":"draft","text":"Terserah kau saja, Minfilia sayang."}
+{"key":"TEXT_MANFST407_00521_000110_LIVIA","src":"5c0d5a18accc3f19","status":"draft","text":"Ini tak akan menyenangkan bagi siapa pun, tetapi kau memaksa kami memakai metode penelitian yang lebih...ketat."}
+{"key":"TEXT_MANFST407_00521_000120_LIVIA","src":"79e03b3503c326f2","status":"draft","text":"Tolong antarkan para tahanan ke Castrum Meridianum."}
+{"key":"TEXT_MANFST407_00521_000130_IMPERIALSOLDIER","src":"a5506f8c8b482909","status":"draft","text":"Siap, Nona!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_050","src":"297621c2ed2c93b8","status":"draft","text":"Kau kru pemeliharaan dari Occidens, ya? Entah apa yang diajarkan di sana, tapi jadi teknisi <italic(1)>bukan<italic(0)> berarti kau bebas dari kewajiban memberi hormat kepada atasan!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_051","src":"447d2a1252df7f60","status":"draft","text":"Kenapa kau tidak berseragam!? Dengan pakaian begitu, kau bisa disangka petualang!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_052","src":"476a78bc628538f6","status":"draft","text":"Kru pemeliharaan dari Occidens, katamu? Entah apa yang diajarkan di sana, tapi jadi teknisi <italic(1)>bukan<italic(0)> berarti kau bebas dari kewajiban memberi hormat kepada atasan!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_053","src":"939076e403fe5b3a","status":"draft","text":"Hm, hormat yang bagus. Kau kru pemeliharaan dari Occidens, ya? Selamat datang di Castrum Centri, teknisi."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_054","src":"b2241837167de4af","status":"draft","text":"Hm, hormat yang bagus...tapi kenapa kau tidak berseragam? Dengan pakaian begitu, kau bisa disangka petualang!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_055","src":"d059a96afc933bed","status":"draft","text":"Apa? Tahanan? Ah, jadi kau sudah dengar kabarnya. Ya, mereka ditahan di menara gudang─tapi aku <italic(1)>sangat<italic(0)> menyarankan kau tak usah menggubris mereka."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_056","src":"8ed6df07be5ebf9f","status":"draft","text":"Kau dipanggil ke sini untuk bekerja, bukan untuk menonton pahlawan Eorzea yang sudah kalah. Sekarang tunjukkan sedikit semangat, atau kulaporkan kau."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_A_000_057","src":"b1586966a66a00f3","status":"draft","text":"Apa-apaan itu tadi? Hormat? Asal kau tahu, jadi teknisi <italic(1)>bukan<italic(0)> alasan untuk asal-asalan! Ulangi sampai benar!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_B_000_060","src":"1a624771d86dbd64","status":"draft","text":"Hah? Atasanmu tidak berkomentar soal pakaianmu? Bukannya aku keberatan─aku malah senang kalau ada sedikit variasi. Saking terbiasanya melihat seragam ini, aku pernah kepergok memberi hormat ke cermin."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_B_000_061","src":"4574ded60ecccd43","status":"draft","text":"Aku harus kembali bertugas. Perbekalan ini tak bisa pindah sendiri─para tahanan juga tidak, kalau dipikir-pikir."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_B_000_062","src":"34823d4b62ab6b9a","status":"draft","text":"Oh, maaf! Aku terlalu tenggelam dalam pekerjaan sampai tak melihatmu. Kau juga bakal begitu kalau disuruh tribunus sendiri mengatur pemindahan tahanan."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_B_000_063","src":"561ad56580e9de8d","status":"draft","text":"Ah, hormatmu yang bersemangat mengingatkanku: berseragam atau tidak, kita semua prajurit Garlean Empire yang bangga. Semua yang kita kerjakan adalah demi kejayaan Garlemald, entah itu menyikat lantai jamban atau mengatur pemindahan tahanan."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_B_000_064","src":"c4d1e632f8004b28","status":"draft","text":"Tahanan yang mana? ...Jadi kau belum dengar? Siapa lagi kalau bukan “Scions of the Seventh Dawn” yang tersohor itu, ditangkap oleh tribunus sendiri! Kalau tak percaya, tengok saja menara gudang kalau kau lewat sana."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_B_000_065","src":"b7520911e796f8db","status":"draft","text":"Para perwira selalu bilang hormatku yang paling asal-asalan di seluruh negeri barat, tapi rupanya akhirnya aku ketemu tandingannya. Bagaimana kalau kita berlatih bersama?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_C_000_070","src":"752acdfc1c9ed204","status":"draft","text":"Waduh... Seragammu mana!? Kalau sampai ketahuan petinggi, kau bakal didamprat habis-habisan!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_C_000_071","src":"e62cb2b570c6155d","status":"draft","text":"Hm? Bukannya aku harus berjaga? \\<menghela napas> Mungkin, tapi hal begitu rasanya sudah tak penting lagi. Aku...aku jatuh cinta pada salah satu tahanan. Belakangan ini cuma dia yang kupikirkan. Apa aku...apa aku menyimpang kalau ingin dia memberi hormat kepadaku?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_C_000_072","src":"75f9522f13148b26","status":"draft","text":"Salam, kawan. Maaf mau tanya, kau belum lama ini ke menara gudang, tidak? Soalnya ada barangku yang jatuh di sana, dan...um... Ah, siapa yang mau kubohongi!? Aku jatuh cinta pada salah satu tahanan, puas!? Kau pasti tahu yang mana. ...Hah? Si pirang yang semampai? Astaga, bukan!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_C_000_073","src":"7eaf11b3862ce4bb","status":"draft","text":"Aku tergila-gila pada si gadis Lalafell! Menggemaskannya sampai bikin sakit! Rasanya ingin kugendong dan kupeluk erat-erat sampai lenganku pegal!<br>Menurutmu, bagaimana caranya supaya centurion mau meminjamiku kunci biar aku bisa menemuinya?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_C_000_074","src":"7220a16cdfef99db","status":"draft","text":"Bukan, bukan, bukan begitu! Salah semua! Kalau tak bisa memberi hormat ala kekaisaran yang benar, kau tak akan jadi siapa-siapa di pasukan ini. Lihat saja centurion: hormatnya selalu sama persis. Pantas dia dipercaya memikul tanggung jawab sebesar itu. Mungkin itu juga sebabnya kunci menara gudang dititipkan kepadanya."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_D_000_080","src":"2fc4a516ab6ed15c","status":"draft","text":"Kenapa kau tidak di posmu? Kalau ada keperluan, beri hormat dulu sebelum membuka mulut."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_D_000_081","src":"8edd49856fc7dbc7","status":"draft","text":"Kalau kau tak bisa menjelaskan kenapa kau tidak berseragam, di tengah penjagaan ketat pula, bersiaplah mendekam di sel gelap."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_D_000_082","src":"2aa11df7767baa5e","status":"draft","text":"Apa? Kau perlu masuk ke menara gudang? Ada urusan apa kau di sana?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_D_000_083","src":"2aa11df7767baa5e","status":"draft","text":"Apa? Kau perlu masuk ke menara gudang? Ada urusan apa kau di sana?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_D_000_084","src":"500e97c7c0024bc2","status":"draft","text":"...Atas perintah tribunus, katamu? Ini sangat tidak lazim, tapi jangan sampai beliau murka. Ambil kunci identifikasiku. Pastikan kau mengembalikannya setelah urusanmu selesai."}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_D_000_085","src":"f54ac89b0e356aab","status":"draft","text":"Lelucon macam apa ini? Kau baru saja mendapat dua pekan di sel gelap. Melapor ke ruang tahanan begitu giliran jagamu selesai."}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_100","src":"94f327604399075f","status":"draft","text":"Penjagaannya ketat, seperti dugaan kita. Kita butuh kunci khusus kalau mau melewati pintu sekat ini."}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_700","src":"4dcb71f5bfeb57f6","status":"draft","text":"Tidak!"}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_701","src":"1eebc34e4a3fef3d","status":"draft","text":"Minfilia...dan yang lain! Syukurlah mereka selamat!"}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_702","src":"15b716e8666299e1","status":"draft","text":"Akulah yang kalian inginkan! Lepaskan yang lain!"}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_703","src":"7290e7e37bb1986b","status":"draft","text":"Sakiti teman-temanku, dan aku <italic(1)>bersumpah<italic(0)> akan mengakhiri hidupku─lalu silakan kalian jelaskan itu kepada tribunus kalian!"}
+{"key":"TEXT_MANFST407_00521_WEDGE_000_704","src":"1f7aca66ad9508ef","status":"draft","text":"\\<terkesiap> T-Tataru! Kita harus berbuat sesuatu!"}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_705","src":"43cf6cc77ca7a44e","status":"draft","text":"Bisa-bisa seluruh castrum tahu kita ada di sini."}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_706","src":"6cfac64979e0483a","status":"draft","text":"Ya...kau benar. Belum tentu ada kesempatan yang lebih baik."}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_707","src":"1f51aa249da0728a","status":"draft","text":"Regu tiga di sini. Ada apa?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_708","src":"b7a5b6db88bf9eb1","status":"draft","text":"...Reaper? Direbut <italic(1)>kapan<italic(0)>?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_709","src":"db2990d8fece9ab4","status":"draft","text":"...Dan baru ketahuan SEKARANG!?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_710","src":"4b8421cdc9bb436d","status":"draft","text":"Pelakunya pasti meninggalkan jejak. Bawa orang sebanyak yang kauperlukan dan sisir daerah ini! Reaper itu harus ketemu!"}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_711","src":"be8d99321c8f3378","status":"draft","text":"Sekarang saatnya!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_712","src":"ebb01a36e5fb30e9","status":"draft","text":"Apa-apaan─!? Batalkan yang tadi!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_713","src":"10e4e9675db9fd00","status":"draft","text":"Habisi para penyusup!"}
+{"key":"TEXT_MANFST407_00521_TATARU_000_740","src":"c193025a55221151","status":"draft","text":"\\<merintih> <split(<string(gstr1)>, ,1)>! Aku takut sekali!"}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_741","src":"27917cd6dc6ca7b1","status":"draft","text":"Kalian nekat sekali datang ke sini. Kalian bisa saja terbunuh!"}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_742","src":"2e428d012428e29f","status":"draft","text":"Tapi...terima kasih. Aku ngeri membayangkan apa yang akan terjadi andai kalian tidak datang tepat waktu."}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_000_743","src":"8ec3c677dbc51082","status":"draft","text":"Hei, apa kalian tidak melihat Thancred? Aku mulai mencemaskan orang itu..."}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_000_744","src":"fa229cee5cd6910d","status":"draft","text":"Berlama-lama di sini tak akan memberi kita jawaban. Mari pergi, sebelum jalan menuju kebebasan kita tertutup."}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_745","src":"b2b61c8c834314f5","status":"draft","text":"...Apa katamu? <italic(1)>Kabur<italic(0)>?"}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_746","src":"699bd00433c48ee0","status":"draft","text":"Kalau begitu, <italic(1)>tangkap lagi<italic(0)>! Gagal, dan kepalamu jadi gantinya."}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_747","src":"479b1554dac53aa1","status":"draft","text":"...Nah, siapa ini?"}
+{"key":"TEXT_MANFST407_00521_YSHTOLA_000_748","src":"4ebb4872b148e57e","status":"draft","text":"...Sang tribunus sendiri, persis seperti katamu. Matamu setajam mata ahriman, Yda."}
+{"key":"TEXT_MANFST407_00521_YDA_000_749","src":"954160f5f692d5d4","status":"draft","text":"Yah...habisnya, zirahnya mencolok begitu, mana mungkin nggak kelihatan."}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_750","src":"c90942b7dc1e8f68","status":"draft","text":"Scion terkutuk... Bagaimana kalian menembus penjagaan kami?"}
+{"key":"TEXT_MANFST407_00521_YSHTOLA_000_751","src":"409667909c6da0f4","status":"draft","text":"Ternyata mudah sekali, terus terang saja. Kebetulan ada keributan di luar tembok castrum, sehingga kami sempat menikmati segala kenyamanan kendaraanmu."}
+{"key":"TEXT_MANFST407_00521_YDA_000_752","src":"83294e608f349bfb","status":"draft","text":"Itu Y'shtola cuma sopan. Aku belum <italic(1)>pernah<italic(0)> menyelinap di kendaraan senggak nyaman itu. Pantas saja namanya <italic(1)>Phantom Train<italic(0)>─penumpangnya pasti sudah mati duluan sebelum sampai!"}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_753","src":"3ec5fdd65add3f33","status":"draft","text":"Jadi kalian merayap di sela-sela muatan, seperti hama. Penangkap tikus kami harus kuajak bicara. Kelalaian semacam ini tak termaafkan."}
+{"key":"TEXT_MANFST407_00521_YSHTOLA_000_754","src":"04bd6dda8eea81e9","status":"draft","text":"Itu sama sekali bukan urusanmu yang paling mendesak. Pertama-tama, kau harus mempertanggungjawabkan kejahatanmu <italic(1)>sendiri<italic(0)>, Livia sas Junius."}
+{"key":"TEXT_MANFST407_00521_YSHTOLA_000_755","src":"df9406524758cc1a","status":"draft","text":"Kaulah yang memimpin penyerbuan ke Waking Sands─kaulah yang membantai orang-orang tak bersenjata, hanya karena mereka kauanggap tak layak ditawan."}
+{"key":"TEXT_MANFST407_00521_YDA_000_756","src":"575e1290dbefb822","status":"draft","text":"Kamu membunuh teman-teman kami! Kami nggak akan pernah memaafkanmu!"}
+{"key":"TEXT_MANFST407_00521_YSHTOLA_000_757","src":"6f6b2943ea7ee7cb","status":"draft","text":"Dan kami tak akan membiarkanmu merongrong Eorzea sehari pun lebih lama. Bersiaplah."}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_758","src":"5dd32412d08a5d63","status":"draft","text":"Ada penyusup lagi! Lindungi tribunus!"}
+{"key":"TEXT_MANFST407_00521_YSHTOLA_000_759","src":"2f3ba4c5f9af09bb","status":"draft","text":"Sial! Yda, ikut aku!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_760","src":"fe1d0b4377ac5c28","status":"draft","text":"Kejar mereka!"}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_761","src":"1b10bfe3f9d6f860","status":"draft","text":"Di mana Yang Mulia?"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_762","src":"9d7a92ea0a377b4f","status":"draft","text":"Di hanggar, Nona─sedang berbicara dengan tamu kita!"}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_763","src":"a9efdd1bacae8c21","status":"draft","text":"Beri tahu beliau sekarang juga!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_764","src":"e5f085bb7e8578f1","status":"draft","text":"Siap, Nona!"}
+{"key":"TEXT_MANFST407_00521_LIVIA_000_765","src":"bc654e70ba6f58c9","status":"draft","text":"Tidak! Tidak, tidak, TIDAK!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_000_766","src":"5dc5cc066c521a94","status":"draft","text":"Itu mereka! Menyebar dan kepung!"}
+{"key":"TEXT_MANFST407_00521_WEDGE_000_767","src":"2b52bee1b00b8bb1","status":"draft","text":"Harus...melindungi...Tataru! Biggs─aku masuk! Bawa semuanya ke tempat aman!"}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_768","src":"00cdd488ceb88aaf","status":"draft","text":"Jangan! Wedge─jangan nekat!"}
+{"key":"TEXT_MANFST407_00521_BIGGS_000_769","src":"aa9e8a5b0622f845","status":"draft","text":"Aduh, gawat... <split(<string(gstr1)>, ,1)>─tahan mereka! Biar aku yang jaga Minfilia dan Tataru!"}
+{"key":"TEXT_MANFST407_00521_300150_IMPERIALSOLDIER","src":"9e2ca5dd7f254851","status":"draft","text":"Tangkap pemimpinnya! Bunuh sisanya!"}
+{"key":"TEXT_MANFST407_00521_300160_IMPERIALSOLDIER","src":"8be3cec606dc12f2","status":"draft","text":"Apa-apaan─!?"}
+{"key":"TEXT_MANFST407_00521_300180_YSHTOLA","src":"6e02b46a1417e1a7","status":"draft","text":"Maafkan keterlambatan kami!"}
+{"key":"TEXT_MANFST407_00521_300210_PAPALYMO","src":"cf7feed98c486147","status":"draft","text":"Kenapa kalian lama sekali!?"}
+{"key":"TEXT_MANFST407_00521_300220_YDA","src":"53b19f388b171ef6","status":"draft","text":"Yah, senang ketemu kamu juga!"}
+{"key":"TEXT_MANFST407_00521_300230_YSHTOLA","src":"97c72956925e196d","status":"draft","text":"Lepas rindunya nanti saja!"}
+{"key":"TEXT_MANFST407_00521_300240_YDA","src":"d58fc3a39d9c9aab","status":"draft","text":"Benar! Satu-satu dulu!"}
+{"key":"TEXT_MANFST407_00521_300250_PAPALYMO","src":"61647faf45c19b37","status":"draft","text":"Ya, mari kita lanjutkan saja acara dikeroyok ini..."}
+{"key":"TEXT_MANFST407_00521_300270_BIGGS","src":"13d35d3f7ad7df76","status":"draft","text":"Zirah magiteknya kautinggal!? Dasar Lalafell bodoh!"}
+{"key":"TEXT_MANFST407_00521_300280_WEDGE","src":"451974e3b9237233","status":"draft","text":"Ya <italic(1)>maaf<italic(0)>! Silakan saja ambil kalau kau merasa lebih jago!"}
+{"key":"TEXT_MANFST407_00521_300300_IMPERIALSOLDIER","src":"a461517e918a3e9a","status":"draft","text":"Tapi tak ada orang di dalamnya!"}
+{"key":"TEXT_MANFST407_00521_300310_CID","src":"75c5ab249fc846aa","status":"draft","text":"Ini Cid! Kalian dengar aku!?"}
+{"key":"TEXT_MANFST407_00521_300320_CID","src":"b5b8d360f199a1be","status":"draft","text":"Hitung sampai lima, lalu lompat! Paham!?"}
+{"key":"TEXT_MANFST407_00521_300330_YSHTOLA","src":"fdc0cb99cf0cad4d","status":"draft","text":"Satu..."}
+{"key":"TEXT_MANFST407_00521_300340_YDA","src":"6593dc3e80206f11","status":"draft","text":"Dua!"}
+{"key":"TEXT_MANFST407_00521_300350_PAPALYMO","src":"41c751d5c3ef44df","status":"draft","text":"Tiga!"}
+{"key":"TEXT_MANFST407_00521_300360_MINFILIA","src":"33035c37a9377b53","status":"draft","text":"Empat!"}
+{"key":"TEXT_MANFST407_00521_400370_GAIUS","src":"440384c92e0c2902","status":"draft","text":"Entah mana yang lebih menyedihkan: para penipu yang memerintah Eorzea..."}
+{"key":"TEXT_MANFST407_00521_400380_GAIUS","src":"f07e3d92ccc9eaed","status":"draft","text":"...atau rakyat jelata yang merengek meminta obat mujarab mereka yang mustahil."}
+{"key":"TEXT_MANFST407_00521_400390_GAIUS","src":"6dab8811d5f24ec9","status":"draft","text":"Aku melihat apa yang tak mampu mereka lihat. Negeri ini karam karena tak punya penguasa dengan kekuatan sejati─kekuatan untuk menumbangkan eikon."}
+{"key":"TEXT_MANFST407_00521_400400_GAIUS","src":"9cad19f508c3b153","status":"draft","text":"Kalau kau terus menyangkal kebenaran ini, rakyatlah yang akan menderita. Pakailah akal sehatmu."}
+{"key":"TEXT_MANFST407_00521_400420_CID","src":"c1ead6dea7e077ed","status":"draft","text":"Demi tujuh neraka, apa itu─!?"}
+{"key":"TEXT_MANFST407_00521_400430_ALPHINAUD","src":"bd02ceffe828f96e","status":"draft","text":"Celaka... Benda itu di sini!"}
+{"key":"TEXT_MANFST407_00521_400440_MINFILIA","src":"a19e79648b8d3eb6","status":"draft","text":"The Twelve, lindungilah kami... Mereka sudah menyelesaikannya. Ultima Weapon..."}
+{"key":"TEXT_MANFST407_00521_400450_ALPHINAUD","src":"ce3a8eb539d813d0","status":"draft","text":"Jadi, benda itu punya nama..."}
+{"key":"TEXT_MANFST407_00521_400460_MINFILIA","src":"a9cccc4c443d7cc2","status":"draft","text":"Itu peninggalan Allag kuno, digali dari tempat peristirahatannya jauh di bawah Ala Mhigo."}
+{"key":"TEXT_MANFST407_00521_400470_MINFILIA","src":"9080e9c71c0d467b","status":"draft","text":"Bangsa Allag memakainya untuk melumat primal maupun musuh mereka...dan sekarang orang Garlean hendak berbuat sama!"}
+{"key":"TEXT_MANFST407_00521_400480_CID","src":"5949797cc3c2da01","status":"draft","text":"Terkutuk kau, Gaius!"}
+{"key":"TEXT_MANFST407_00521_400490_ALPHINAUD","src":"1a717b004eeccb1a","status":"draft","text":"Lihat! Di sana, di samping Black Wolf!"}
+{"key":"TEXT_MANFST407_00521_400500_ALPHINAUD","src":"ca7e98bea473d866","status":"draft","text":"Seorang Ascian!"}
+{"key":"TEXT_MANFST407_00521_400510_ALPHINAUD","src":"48188aee4bdcc04a","status":"draft","text":"Bahkan seorang petinggi. Itu terlihat dari jubahnya."}
+{"key":"TEXT_MANFST407_00521_400520_MINFILIA","src":"4740232593b269fd","status":"draft","text":"Lahabrea! Tak mungkin orang lain!"}
+{"key":"TEXT_MANFST407_00521_400540_MINFILIA","src":"b628be7047218476","status":"draft","text":"Jadi <italic(1)>dia<italic(0)> Lahabrea...? Tidak... Tidak, ini tidak mungkin!"}
+{"key":"TEXT_MANFST407_00521_400550_CID","src":"e047e48f9be62b5f","status":"draft","text":"Kita harus pergi sekarang! Pegangan!"}
+{"key":"TEXT_MANFST407_00521_400560_MINFILIA","src":"eabe2d8b6f6210ec","status":"draft","text":"Thancred! TIDAAAAAK!"}
+{"key":"TEXT_MANFST407_00521_500580_ALPHINAUD","src":"6826f8e2d6b5d553","status":"draft","text":"Selama ini musuh ada di sampingku, dan aku tak pernah curiga sedikit pun."}
+{"key":"TEXT_MANFST407_00521_500590_ALPHINAUD","src":"6b7db13766e90e4b","status":"draft","text":"Apalagi akulah yang mengusulkan agar Thancred menyelidiki para Ascian! Mengapa aku bisa sebuta ini!?"}
+{"key":"TEXT_MANFST407_00521_500600_ALPHINAUD","src":"15dd3e11e4b9ac9f","status":"draft","text":"Pantas musuh mengetahui setiap langkah kita─<italic(1)>dan<italic(0)> di mana harus mencari kita! Sialan!"}
+{"key":"TEXT_MANFST407_00521_500610_ALPHINAUD","src":"2e28950000b79a98","status":"draft","text":"Tidak... Tidak, ini bukan saatnya meragukan diri. Para pemimpin Aliansi menggantungkan harapan mereka pada para Scion, tetapi kini mereka mengira kita semua tewas atau hilang."}
+{"key":"TEXT_MANFST407_00521_500620_ALPHINAUD","src":"d77b15eacf42f506","status":"draft","text":"Begitu mereka mendengar tentang senjata baru Kekaisaran, tak ada yang tahu apa yang akan mereka perbuat."}
+{"key":"TEXT_MANFST407_00521_500630_ALPHINAUD","src":"136d50f5eac0f7ec","status":"draft","text":"Kita harus menemui mereka dan meyakinkan mereka sebisa kita bahwa kekalahan bukanlah suatu kepastian!"}
+{"key":"TEXT_MANFST407_00521_500640_MINFILIA","src":"72f74b608e7a419e","status":"draft","text":"Krile? Ini Minfilia. Aku sedang terburu-buru, jadi maaf kalau aku terdengar ketus. Barang yang kuminta─apa sudah siap? Bagus sekali! Maaf mendesak, tapi kami sangat membutuhkannya. Seberapa cepat bisa dikirim?<br>...Aku berutang budi kepadamu, Kawan."}
+{"key":"TEXT_MANFST407_00521_500650_ALPHINAUD","src":"c76b2ad8665215d3","status":"draft","text":"Keadaan mungkin telah memburuk..."}
+{"key":"TEXT_MANFST407_00521_500660_ALPHINAUD","src":"5be08dd0e5697b62","status":"draft","text":"Tetapi pertempuran ini masih jauh dari selesai. Dan selama kita berdiri bersama, harapan untuk menang akan selalu ada."}
+{"key":"TEXT_MANFST407_00521_500670_ALPHINAUD","src":"5292da6df2d6dcfd","status":"draft","text":"Rakyat Eorzea goyah karena kehilangan harapan itu. Biarlah <italic(1)>kita<italic(0)> yang memberikannya. Mari kita bawakan kabar bahwa Scions of the Seventh Dawn telah kembali!"}
+{"key":"TEXT_MANFST407_00521_500680_ALPHINAUD","src":"a6fb91cb45251884","status":"draft","text":"Segalanya sedang menuju puncak. Kuharap kami bisa mengandalkanmu."}
+{"key":"TEXT_MANFST407_00521_500690_MINFILIA","src":"914f34898d624921","status":"draft","text":"...Sampaikan salamku kepada Kakek."}
+{"key":"TEXT_MANFST407_00521_500700_MINFILIA","src":"15942a11ca584868","status":"draft","text":"Aku siap. Mari kita datangi sidang para pemimpin Aliansi."}
+{"key":"TEXT_MANFST407_00521_RAUBAHN_000_800","src":"339a68a9644c39e3","status":"draft","text":"Persetan dengan Black Wolf dan mainan barunya..."}
+{"key":"TEXT_MANFST407_00521_MERLWYB_000_801","src":"ca6ad81fece0356d","status":"draft","text":"Himpun semua pasukan yang ada. Aku ingin mereka siap bergerak begitu kuperintahkan."}
+{"key":"TEXT_MANFST407_00521_MERLWYB_000_802","src":"25fdea72d1180ed7","status":"draft","text":"Dan sampaikan perintah berlayar kepada Slafyrsyn. Sekian."}
+{"key":"TEXT_MANFST407_00521_MERLWYB_000_803","src":"9942d2b0a2077713","status":"draft","text":"Maelstrom siap. Bagaimana dengan Flames?"}
+{"key":"TEXT_MANFST407_00521_RAUBAHN_000_804","src":"f03f4a0fb2327ad5","status":"draft","text":"Sesiap yang kami bisa. Tinggal kuberi perintah kepada Roaille."}
+{"key":"TEXT_MANFST407_00521_KANESENNA_000_805","src":"d53cd57f43f9a52e","status":"draft","text":"Apakah belum ada kabar dari Ishgard?"}
+{"key":"TEXT_MANFST407_00521_RAUBAHN_000_806","src":"e06b33b04ea84230","status":"draft","text":"Tidak ada. Naga sudah menelan lidah mereka."}
+{"key":"TEXT_MANFST407_00521_KANESENNA_000_807","src":"1c8fd53676958da9","status":"draft","text":"Bungkam sampai akhir. Tidak bijak saya mengharapkan yang lebih baik."}
+{"key":"TEXT_MANFST407_00521_MERLWYB_000_808","src":"d9ea7705a5b3cb7a","status":"draft","text":"Kalau bukan perkara ini, apa lagi yang bisa membuat uskup agung membuka mulut sucinya!? Dan dia mengaku menyembah the Fury... Lelucon yang buruk!"}
+{"key":"TEXT_MANFST407_00521_NANAMOULNAMO_000_809","src":"67a4d80601fdaf59","status":"draft","text":"Holy See telah menentukan pilihannya. Kita akan melangkah tanpa kerja samanya."}
+{"key":"TEXT_MANFST407_00521_NANAMOULNAMO_000_810","src":"003f7cb8356ca9d2","status":"draft","text":"Kurasa kita semua sudah mengetahui isi ultimatum Black Wolf."}
+{"key":"TEXT_MANFST407_00521_NANAMOULNAMO_000_811","src":"9a78c0d58a18367f","status":"draft","text":"Kita harus menyepakati langkah yang akan diambil. Nasib seluruh Eorzea bergantung pada keputusan sidang ini."}
+{"key":"TEXT_MANFST407_00521_RAUBAHN_000_812","src":"d9d0b006222f1264","status":"draft","text":"Van Baelsar mengaku punya kekuatan untuk menumpas primal."}
+{"key":"TEXT_MANFST407_00521_KANESENNA_000_813","src":"cb72c570fc0bb858","status":"draft","text":"Kalau kita tunduk, dia berjanji akan membersihkan negeri ini dari dewa-dewa palsunya. Tetapi kalau kita melawan, dia bersumpah kita akan bernasib sama dengan para primal."}
+{"key":"TEXT_MANFST407_00521_MERLWYB_000_814","src":"d57df3bab43ba223","status":"draft","text":"Maaf kalau aku terus terang, tetapi kedua pilihan itu tak kusukai."}
+{"key":"TEXT_MANFST407_00521_NANAMOULNAMO_000_815","src":"6e5810019f6aae4e","status":"draft","text":"Keputusan ini terlalu besar untuk diambil satu negara seorang diri."}
+{"key":"TEXT_MANFST407_00521_NANAMOULNAMO_000_816","src":"e3bc127e3b5feb1f","status":"draft","text":"Menyerah atau melawan, jawaban kita harus satu. Sebab kalau satu saja menyerah, yang lain pasti ikut tumbang. Mari kita mohon kebijaksanaan agar bisa berbuat benar bagi <italic(1)>seluruh<italic(0)> rakyat kita."}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_900","src":"710d30fde583cac8","status":"draft","text":"Nasib Thancred membebani kita semua, tapi tak ada yang boleh menghalangi kita dari tujuan kita."}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_901","src":"d620b1add46a8b21","status":"draft","text":"Selama Ultima Weapon masih ada, Eorzea tak akan pernah mengenal damai."}
+{"key":"TEXT_MANFST407_00521_MINFILIA_000_902","src":"f92e74001fedabb0","status":"draft","text":"Mari temui para pemimpin Aliansi, <split(<string(gstr1)>, ,1)>, dan bantu mereka mengambil keputusan yang benar."}
+{"key":"TEXT_MANFST407_00521_ELYENORA_000_940","src":"48decf027d876f33","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)>. Apakah Anda ingin menuju kapal Anda?"}
+{"key":"TEXT_MANFST407_00521_Q2_000_950","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju landasan?"}
+{"key":"TEXT_MANFST407_00521_A2_000_951","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST407_00521_A2_000_952","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST407_00521_QIB_TODO003","src":"ffe1aebf8b5ed34e","status":"draft","text":"Lepaskan ikatan Papalymo dan Urianger!"}
+{"key":"TEXT_MANFST407_00521_QIB_TODO001","src":"4bde6a95f588a095","status":"draft","text":"Kalahkan musuh dan selamatkan para Scion!"}
+{"key":"TEXT_MANFST407_00521_QIB_TODO002","src":"bd9c0ff3223966f3","status":"draft","text":"Kalahkan musuh dan kaburlah dari Castrum Centri!"}
+{"key":"TEXT_MANFST407_00521_MINFILIA_BATTLETALK_01","src":"53176a45c72fea52","status":"draft","text":"Kamu datang!"}
+{"key":"TEXT_MANFST407_00521_URIANGER_BATTLETALK_03","src":"35c4f081ac6e8b9f","status":"draft","text":"Lepaskan kami, <split(<string(gstr1)>, ,1)>. Bersama, niscaya kita masih dapat lolos."}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_BATTLETALK_02","src":"64b0f4517bb0e781","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Lepaskan belenggu ini, cepat!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_MANFST407_A_BATTLETALK_04","src":"df20dab49ecabad6","status":"draft","text":"Tangkap mereka, berapa pun harganya!"}
+{"key":"TEXT_MANFST407_00521_IMPERIALSOLDIER_MANFST407_B_BATTLETALK_05","src":"6919f87fb6f5cc8e","status":"draft","text":"Semua unit, siaga darurat! Jangan <italic(1)>sampai<italic(0)> tahanan lolos!"}
+{"key":"TEXT_MANFST407_00521_URIANGER_BATTLETALK_06","src":"090e9a1fc9b23fbf","status":"draft","text":"Ciptaan laknat ini diselubungi tenaga yang bukan miliknya sendiri."}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_BATTLETALK_07","src":"8df955b2e62b4c12","status":"draft","text":"Apa pun yang menghasilkan perisainya pasti ada di dekat sini! Temukan, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_BATTLETALK_08","src":"a1e367180555684e","status":"draft","text":"Aduh! Mereka tak ada habisnya!"}
+{"key":"TEXT_MANFST407_00521_URIANGER_BATTLETALK_09","src":"5958423d12a7ab61","status":"draft","text":"Sia-sialah jerih payah kita! Selama perisai sang monster belum lucut, takkan ada pukulan yang mengena."}
+{"key":"TEXT_MANFST407_00521_IMPERIALGUARD_MANFST407_C_BATTLETALK_10","src":"402d915d7a2f4c32","status":"draft","text":"Kalian tak akan lolos! Keluarkan colossus!"}
+{"key":"TEXT_MANFST407_00521_BIGGS_BATTLETALK_11","src":"2b42648ff7ade23e","status":"draft","text":"Demi neraka, apa itu...? Model baru!"}
+{"key":"TEXT_MANFST407_00521_MINFILIA_BATTLETALK_12","src":"5988d07932bb3332","status":"draft","text":"Hati-hati!"}
+{"key":"TEXT_MANFST407_00521_URIANGER_BATTLETALK_13","src":"2fbccb64a949c053","status":"draft","text":"Waspadalah terhadap musuh nan asing ini."}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_BATTLETALK_14","src":"8c3c09197419ccd7","status":"draft","text":"Jadi itu yang namanya colossus!? Kolosal apanya─kolosal pemborosan besinya!"}
+{"key":"TEXT_MANFST407_00521_PAPALYMO_BATTLETALK_DEAD","src":"c921d9a85606bf0b","status":"draft","text":"Ungh... Sialan..."}
+{"key":"TEXT_MANFST407_00521_URIANGER_BATTLETALK_DEAD","src":"09a645454619c8c3","status":"draft","text":"Pandanganku...meredup..."}
+{"key":"TEXT_MANFST407_00521_WEDGE_BATTLETALK_DEAD","src":"fe9d78bfa8702617","status":"draft","text":"Tataru... Maafkan aku..."}
+{"key":"TEXT_MANFST407_00521_BIGGS_BATTLETALK_DEAD","src":"77d9e3f599873943","status":"draft","text":"Aku...aku tak bisa... Ungh..."}

@@ -1,0 +1,175 @@
+{"key":"TEXT_MANFST209_00343_SEQ_00","src":"01870013f70704f5","status":"draft","text":"Minfilia ingin kamu membantu Immortal Flames."}
+{"key":"TEXT_MANFST209_00343_SEQ_01","src":"c57901e14cdac06e","status":"draft","text":"Untuk mengetahui keberadaan orang-orang yang diculik, Immortal Flames merancang rencana menangkap kaum Amalj'aa, dengan pendeta palsu Ungust sebagai umpan. Minfilia memintamu ikut dalam operasi ini sebagai wakil para Scion. Pergilah ke Camp Drybone dan bergabunglah dengan Immortal Flames."}
+{"key":"TEXT_MANFST209_00343_SEQ_02","src":"6dd74fec74a07934","status":"draft","text":"Kamu telah mendapat penjelasan tentang operasi ini. Immortal Flames memperkirakan kaum Amalj'aa akan melawan dengan sengit, jadi bersiaplah sebaik mungkin. Kalau sudah siap, pergilah ke Invisible City, dan bersembunyilah di tempat yang ditentukan."}
+{"key":"TEXT_MANFST209_00343_SEQ_03","src":"4d26d18f239ff168","status":"draft","text":"Baru saja musuh terkepung, ternyata ada pengkhianat di barisan kalian, dan kamu pun dilumpuhkan. Entah berapa lama kemudian, kamu terbangun dan mendapati dirimu terkurung di benteng Amalj'aa, bersama para prajurit Immortal Flames. Bicaralah dengan mereka untuk memahami keadaan."}
+{"key":"TEXT_MANFST209_00343_SEQ_04","src":"8b6ebea333531e8a","status":"draft","text":"Rupanya kaum Amalj'aa hendak mempersembahkanmu dan rekan-rekanmu kepada primal mereka, Ifrit. Kalau memang harus berakhir, biarlah berakhir dengan senjata di tangan. Tunggu saat yang tepat, lalu serang balik para manusia hewan itu.<br><br>※Tantang Bowl of Embers bersama pemain lain lewat Pencari Duty, atau bersama party NPC lewat Dukungan Duty. Keduanya bisa dibuka dari menu utama maupun di pintu masuk trial."}
+{"key":"TEXT_MANFST209_00343_SEQ_05","src":"461acad951f17656","status":"draft","text":"Rupanya Ifrit mampu menundukkan manusia pada kehendaknya, tetapi entah mengapa kamu kebal terhadap pengaruhnya. Karena gagal menjadikanmu abdinya, Ifrit memilih memusnahkanmu, tetapi justru dia yang kalah. Dari mana kamu mendapat kekuatan untuk melawan makhluk serupa dewa itu, biarlah menjadi pertanyaan untuk lain waktu. Sekarang, kembalilah ke Camp Drybone, dan bicaralah dengan Thancred."}
+{"key":"TEXT_MANFST209_00343_SEQ_06","src":"79d56534384abb4b","status":"draft","text":"Setelah menghujanimu dengan pujian, Thancred berpamitan untuk kembali ke Waking Sands. Minfilia pasti ingin mendengar kabar darimu juga. Laporlah kepadanya secepat mungkin."}
+{"key":"TEXT_MANFST209_00343_SEQ_07","src":"895088615537113d","status":"draft","text":"Di Waking Sands, Minfilia dan Thancred bergantian menjelaskan bagaimana perampokan kristal dan penculikan itu menguntungkan Ifrit. Thancred lalu mengungkap kenyataan yang mengusik: agar kekuatan sang primal tidak bertambah, korbannya yang sudah tempered harus dihukum mati. Meski kenyataan itu menaungi kemenanganmu dengan bayangan kelam, tekadmu menjalankan peran sebagai seorang Scion justru makin kuat."}
+{"key":"TEXT_MANFST209_00343_TODO_00","src":"e6c0f0efaa9838d6","status":"draft","text":"Lapor kepada sersan flame di Camp Drybone."}
+{"key":"TEXT_MANFST209_00343_TODO_01","src":"04deb7aa15f14083","status":"draft","text":"Bersembunyi di Invisible City."}
+{"key":"TEXT_MANFST209_00343_TODO_02","src":"0c450cdea019ab17","status":"draft","text":"Bicara dengan sersan flame."}
+{"key":"TEXT_MANFST209_00343_TODO_03","src":"b5ebc5e896db9b19","status":"draft","text":"Hadapi Ifrit di Bowl of Embers."}
+{"key":"TEXT_MANFST209_00343_TODO_04","src":"24f21e5373e5104e","status":"draft","text":"Bicara dengan Thancred di Camp Drybone."}
+{"key":"TEXT_MANFST209_00343_TODO_05","src":"d0d0833d5ee334af","status":"draft","text":"Lapor kepada anggota Scions of the Seventh Dawn di Waking Sands."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_00","src":"3f065dfeab9fc557","status":"draft","text":"Ada kabar dari Thancred tentang penyelidikan kita."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_01","src":"c3a7f0274db4c331","status":"draft","text":"Rupanya dia berhasil mengorek keterangan dari kawan kita Ungust, si pendeta palsu."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_02","src":"0a0606c0951455ad","status":"draft","text":"Ungust mengaku akan bertemu dengan kaum Amalj'aa untuk membicarakan urusan mereka."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_03","src":"576a3eb1203722f7","status":"draft","text":"Menurut Immortal Flames, pertemuan itu kesempatan emas untuk menyergap dan menangkap para Amalj'aa yang bertanggung jawab atas penculikan. Karena itu, Ungust akan tetap disuruh datang sesuai rencana."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_04","src":"f22d13e435a0e0fe","status":"draft","text":"Karena kaum Amalj'aa diperkirakan akan melawan dengan sengit, Immortal Flames meminta dukungan kita."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_05","src":"93248a61fe187255","status":"draft","text":"Aku ingin kamu yang membantu mereka, <split(<string(gstr1)>, ,1)>. Thancred sedang mengurus hal lain, tapi dia akan menyusul secepatnya. Sampai saat itu tiba, kamulah satu-satunya wakil para Scion di lapangan."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_06","src":"6ed215604787c3a0","status":"draft","text":"Sebelum berangkat, dia menitip pesan agar kamu “menyisakan beberapa untuknya”. Sebesar itulah kepercayaannya padamu─dan aku pun begitu."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_07","src":"779a7948a6f25c4e","status":"draft","text":"Kalau sudah siap, pergilah ke Camp Drybone dan lapor kepada sersan flame yang memimpin misi ini. Semoga langkahmu selalu diterangi cahaya Crystal."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_10","src":"547348ceebd39bb8","status":"draft","text":"Ah, Anda <string(gstr1)> dari pihak Scion? Terima kasih sudah datang, Kawan. Bantuan Anda membuat kami lebih kuat."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_11","src":"f16102d5a73e5f42","status":"draft","text":"Izinkan saya menjelaskan misi kita. Tujuannya menangkap Amalj'aa hidup-hidup dan memaksa mereka mengatakan di mana orang-orang yang diculik itu."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_12","src":"13c1c6a6ede116c5","status":"draft","text":"Para manusia kadal itu belum tahu bahwa kaki tangan mereka, Ungust, sudah terbongkar. Begitu mereka datang ke titik pertemuan untuk menemui si pengkhianat, kita sergap."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_13","src":"1d1f32f9c2b183e1","status":"draft","text":"Karena misi ini rahasia, kami hanya bisa mengerahkan pasukan kecil. Setiap orang harus bisa diandalkan, maka kami meminta bantuan para Scion."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_14","src":"f7706b25077ebd0b","status":"draft","text":"Pertemuannya berlangsung di Invisible City. Silakan pergi ke sana dan bersembunyi."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_15","src":"19913acb4cf32864","status":"draft","text":"Kalau misi ini berhasil, kita akan tahu jauh lebih banyak tentang rencana Amalj'aa, <split(<string(gstr1)>, ,1)>. Mari kita pastikan itu terjadi."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_20","src":"19913acb4cf32864","status":"draft","text":"Kalau misi ini berhasil, kita akan tahu jauh lebih banyak tentang rencana Amalj'aa, <split(<string(gstr1)>, ,1)>. Mari kita pastikan itu terjadi."}
+{"key":"TEXT_MANFST209_00343_Q1_000_1","src":"0f34f34933d94167","status":"draft","text":"Tugas memanggil. Apakah kamu ingin melanjutkan ke<br>“Lord of the Inferno”?"}
+{"key":"TEXT_MANFST209_00343_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST209_00343_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_40","src":"c271549196155951","status":"draft","text":"Umpannya sudah di tempat?"}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_41","src":"8af479115730fcfa","status":"draft","text":"Orang kita sudah di posisi, Pak."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_42","src":"ca0325695d0c0ecc","status":"draft","text":"Bagus. Kita bergerak begitu Amalj'aa muncul."}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_43","src":"7e69d6282965e4f8","status":"draft","text":"Siap, Pak!"}
+{"key":"TEXT_MANFST209_00343_AMALJAA_000_45","src":"3a3824e155036cf7","status":"draft","text":"Apa artinya ini!?"}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_46","src":"770ffb4a4a81cbb5","status":"draft","text":"Tunggu. Ada yang tidak beres..."}
+{"key":"TEXT_MANFST209_00343_TRAFFICKER_000_47","src":"26805601bcbeee78","status":"draft","text":"(-Ungust-)Hi hi hi..."}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_49","src":"6e9aa31d49d4709c","status":"draft","text":"Sayang sekali, penyergapan kecil kalian tamat di sini!"}
+{"key":"TEXT_MANFST209_00343_TRAFFICKER_000_50","src":"d5b100f249cc53d2","status":"draft","text":"(-Ungust-)<italic(1)>Berbulan-bulan<italic(0)> aku lolos dari cengkeraman Immortal Flames sebelum akhirnya tertangkap. Apa kalian tak heran bagaimana aku bisa begitu?"}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_51","src":"05cb55e7891fcf7b","status":"draft","text":"Hampir seperti ada orang dalam yang membocorkan kabar buat dia, ya! Gahahaha!"}
+{"key":"TEXT_MANFST209_00343_TRAFFICKER_000_52","src":"2f357e108c446804","status":"draft","text":"(-Ungust-)Benar, setiap gerakan kalian sudah kuketahui lebih dulu! Hi hi hi!"}
+{"key":"TEXT_MANFST209_00343_TRAFFICKER_000_53","src":"3cbdbda2d9a1ae5c","status":"draft","text":"(-Ungust-)Nah, aku ingin sekali mengobrol lebih lama, tapi aku ada janji."}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_54","src":"d680cb86f0638fac","status":"draft","text":"Silakan, mereka semua buat kalian!"}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_60","src":"695b39f6d7f92f66","status":"draft","text":"Letakkan senjatamu, atau temanmu ini mati!"}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_61","src":"e727942d796f3151","status":"draft","text":"Di belakangmu!"}
+{"key":"TEXT_MANFST209_00343_TRAFFICKER_000_62","src":"ca1391ad77f08a8a","status":"draft","text":"(-Ungust-)Bawa dia."}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_63","src":"d473b38e552442af","status":"draft","text":"Yang lain, jalan!"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_64","src":"552ef14b2bb6ef0b","status":"draft","text":"Pengkhianat busuk..."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_67","src":"de090bfcb971df72","status":"draft","text":"Saya khawatir kaum Amalj'aa hendak mempersembahkan kita kepada dewa mereka. Kalau memang harus mati, biarlah saya mati sebagai prajurit─dengan pedang di tangan!"}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_70","src":"5840cc0a82413f07","status":"draft","text":"Manusia kadal itu menggiring kita ke benteng mereka."}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_71","src":"34810802f6529c02","status":"draft","text":"Mereka sedang menyiapkan sesuatu...dan aku sih <italic(1)>nggak<italic(0)> mau ada di sini waktu mereka selesai."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_72","src":"01dfc83180d3d3be","status":"draft","text":"Sialan... Ada pengkhianat di Immortal Flames! Mau jadi apa kita ini...?"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_73","src":"9f34b97f8faf564e","status":"draft","text":"Maaf Anda sampai terseret. Seandainya saya lebih pandai menilai orang, kita takkan terjebak begini..."}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE2_000_74","src":"fc7905367ea2eef8","status":"draft","text":"Mereka mau membunuh kita, kan!? Demi para dewa, aku nggak mau mati! Aku mau pulang! \\<terisak>"}
+{"key":"TEXT_MANFST209_00343_AMALJA_000_75","src":"b07f222df202e2fd","status":"draft","text":"Bersukacitalah, kaum kafir, sebab nyawa kalian yang tak berharga akan segera memiliki makna!"}
+{"key":"TEXT_MANFST209_00343_ADALA_000_085","src":"ecd5bfbd32eeccc3","status":"draft","text":"\\<terkesiap> Anda mau pergi menyelamatkan rekan-rekan kami!?"}
+{"key":"TEXT_MANFST209_00343_Q3_000_086","src":"f425ab36221859c7","status":"draft","text":"Selamatkan rekan-rekannya?"}
+{"key":"TEXT_MANFST209_00343_A3_000_087","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST209_00343_A3_000_088","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST209_00343_SYSTEM_000_80","src":"34f244b7f0d01e4b","status":"draft","text":"Kamu akan dipindahkan ke area pertempuran untuk quest “Lord of the Inferno”. Ini langkah sementara untuk uji beta fase 3.\\\\Khusus Beta 3"}
+{"key":"TEXT_MANFST209_00343_Q2_000_1","src":"7b57104b233ccae4","status":"draft","text":"Menuju area pertempuran?\\\\Khusus Beta 3"}
+{"key":"TEXT_MANFST209_00343_A2_000_1","src":"f846a3bab1422326","status":"draft","text":"Ya\\\\Khusus Beta 3"}
+{"key":"TEXT_MANFST209_00343_A2_000_2","src":"a81ff28a58e49e73","status":"draft","text":"Tidak\\\\Khusus Beta 3"}
+{"key":"TEXT_MANFST209_00343_AMALJAA_000_90","src":"8a21bcf7b5c5cab4","status":"draft","text":"(-Amalj'aa Zealots-)Lord of the Inferno, dengarkanlah permohonan kami!<br>Lord of the Inferno, bebaskanlah kami dari derita!"}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_91","src":"85cb8db6d3dc491a","status":"draft","text":"Wahai Ifrit yang perkasa, Lord of the Inferno!"}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_92","src":"aa9b5dd5dd375aa9","status":"draft","text":"Hamba-hamba-Mu yang hina memohon kepada-Mu! Anugerahilah kami kehadiran-Mu yang suci!"}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_93","src":"6423a928b8e9ac72","status":"draft","text":"Wahai Ifrit yang perkasa! Kami bawa ke hadapan-Mu makhluk-makhluk biadab yang tak mengenal keilahian-Mu!"}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_94","src":"1976f568739e8eae","status":"draft","text":"Kalau Kau berkenan, Tuanku, hanguskanlah jiwa kafir mereka dengan api-Mu yang menyucikan, dan tandailah mereka sebagai milik-Mu!"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_95","src":"84e8c6b90f32f01d","status":"draft","text":"D-Demi neraka jahanam..."}
+{"key":"TEXT_MANFST209_00343_AMALJAA_000_96","src":"9fc19d20980f6344","status":"draft","text":"Bawa dua orang itu juga!"}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_98","src":"2f2aa7119b959977","status":"draft","text":"A-Apa-apaan ini!? K-Kesepakatannya nggak begini!"}
+{"key":"TEXT_MANFST209_00343_AMALJAA_000_99","src":"71791e9a121a2924","status":"draft","text":"Hanya abdi Ifrit yang boleh menyaksikan ritual pemanggilan. Jiwa orang yang tak beriman harus dirampas!"}
+{"key":"TEXT_MANFST209_00343_TRAFFICKER_000_100","src":"2585c961258312a3","status":"draft","text":"(-Ungust-)Tidaaak! Ampuni aku, kumohon!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_000_101","src":"b19f5255f3334fb7","status":"draft","text":"Anak-anak manusia yang malang! Dengan napasku, kalian kujadikan milikku!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_000_102","src":"cbd3131ff728cf66","status":"draft","text":"Bangkitlah kembali sebagai abdi setiaku! Santaplah apiku dengan iman kalian, dan semua yang menentang kita akan terbakar!"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_000_103","src":"54ec5d3311052844","status":"draft","text":"Wahai Ifrit yang perkasa..."}
+{"key":"TEXT_MANFST209_00343_FLAMEPRIVATE_000_104","src":"c7568d1bb11d1265","status":"draft","text":"Satu-satunya dewa sejatiku..."}
+{"key":"TEXT_MANFST209_00343_FLAMETRAITOR_000_105","src":"7d1cabc27795aede","status":"draft","text":"Sabda-Mu adalah santapanku..."}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_106","src":"1d9febc3929ead21","status":"draft","text":"Mustahil! Dengan sihir apa kau melawan kehendak tuanku!?"}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_107","src":"33e9cbc67004ec24","status":"draft","text":"Mungkinkah...?"}
+{"key":"TEXT_MANFST209_00343_TEMUGGZOH_000_108","src":"7d299746656ab791","status":"draft","text":"Jiwamu sudah dimiliki dewa lain!? Ya, tak ada penjelasan selain itu!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_000_109","src":"23cd6498371a5f0b","status":"draft","text":"Sungguh, raga fana yang rapuh hanya sanggup menampung berkah dari satu dewa."}
+{"key":"TEXT_MANFST209_00343_IFRIT_000_110","src":"5ee42c64fe7baea5","status":"draft","text":"Namun, tak kucium noda dewa lain pada dirimu..."}
+{"key":"TEXT_MANFST209_00343_IFRIT_000_111","src":"9dcb4e14e79099e9","status":"draft","text":"Kini jelaslah kepada siapa kau mengabdi─kau termasuk kaum terberkati yang tak bertuhan."}
+{"key":"TEXT_MANFST209_00343_IFRIT_000_112","src":"f271cbc3730d6b7d","status":"draft","text":"Para Paragon telah memperingatkanku akan kaummu yang nista. Keberadaanmu tak boleh dibiarkan."}
+{"key":"TEXT_MANFST209_00343_IFRIT_BATTLETALK_20","src":"5ea8082414181452","status":"draft","text":"Apiku akan melalap daging dan jiwamu sekaligus!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_BATTLETALK_21","src":"ac02b87594429925","status":"draft","text":"Tunduklah pada Api Neraka!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_BATTLETALK_22","src":"1f6ef1834157909a","status":"draft","text":"Serahkan dirimu kepada api penghakiman!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_BATTLETALK_23","src":"6918109a09418625","status":"draft","text":"Jiwamu akan terbakar untuk selama-lamanya!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_BATTLETALK_24","src":"508a99325f918339","status":"draft","text":"Kau kuat, makhluk fana!"}
+{"key":"TEXT_MANFST209_00343_IFRIT_BATTLETALK_25","src":"a43f78ee2df84e94","status":"draft","text":"Sudah sebanyak ini tenaga kukerahkan...tetapi berkah Cahaya <italic(1)>masih<italic(0)> juga melindungimu..."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_120","src":"ea599418a48e760a","status":"draft","text":"Maafkan keterlambatanku!"}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_121","src":"fb871f7cc67ff685","status":"draft","text":"Aku tertahan jemaat Amalj'aa yang fanatik. Sumpah, makin ke belakang makin bersemangat saja khotbahnya."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_122","src":"90197689d52c6733","status":"draft","text":"Hmph! Gigih juga mereka!"}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_123","src":"effad40793fa6e59","status":"draft","text":"Fiuh..."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_124","src":"828769f5079d84f5","status":"draft","text":"Rupanya Bloodsworn langsung bergerak mengeluarkan para tawanan. Memang begitulah seharusnya orang-orang pilihan Flame General."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_125","src":"0f797aa3cb8c25eb","status":"draft","text":"Sedangkan mereka berdua itu...bisa dibilang penderitaan mereka baru dimulai. <italic(1)>Banyak<italic(0)> yang harus mereka pertanggungjawabkan."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_126","src":"35e671e819c5de73","status":"draft","text":"Rasanya aku berutang maaf padamu, <split(<string(gstr1)>, ,1)>. Seandainya aku tahu misi ini akan seberbahaya itu, takkan kubiarkan kau menghadapinya sendirian. Kau benar-benar ditempa dalam api."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_127","src":"9ed6b2f247e37dfc","status":"draft","text":"Tapi mari kita lanjutkan obrolan ini di tempat yang lebih nyaman. Camp Drybone, bagaimana?"}
+{"key":"TEXT_MANFST209_00343_FLAMESOLDIER_000_128","src":"b14de50b7a3f7417","status":"draft","text":"Lewat sini, Pak!"}
+{"key":"TEXT_MANFST209_00343_NERO_000_129","src":"7dd49272e50cbd9c","status":"draft","text":"Jadi, <italic(1)>itulah<italic(0)> Ifrit yang perkasa..."}
+{"key":"TEXT_MANFST209_00343_NERO_000_130","src":"0f276aa196e95acc","status":"draft","text":"Dan sungguh mengecewakan. Angkanya jauh di bawah perkiraanku, sekalipun campur tangan Ul'dah ikut dihitung."}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_131","src":"bbcb0d0ea7864c6b","status":"draft","text":"(-???-)Kau seharusnya tahu, jangan bergantung pada data lima tahun lalu peninggalan VIIth Legion."}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_132","src":"a0d7c9cfff71f41d","status":"draft","text":"(-???-)Jangan harap pula ada bantuan dari tanah air, dengan segala kisruh di istana. Kita hanya bisa mengandalkan diri sendiri."}
+{"key":"TEXT_MANFST209_00343_NERO_000_133","src":"442263caabbdde93","status":"draft","text":"Pesimis seperti biasa, Livia sayang. Berjanjilah kau takkan pernah berubah."}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_134","src":"a22d9ce8903a896a","status":"draft","text":"Sudah cukup waktu kita terbuang di sini. Alat ukurmu itu terlalu tua untuk memberi angka yang berguna."}
+{"key":"TEXT_MANFST209_00343_NERO_000_135","src":"d23efc09a4c58f7a","status":"draft","text":"Lagi pula, memang tak ada yang berguna untuk diukur...tapi aku paham maksudmu. Kurasa kita harus puas karena tujuan utama kita sudah tercapai."}
+{"key":"TEXT_MANFST209_00343_NERO_000_136","src":"247945de8f2fe2b6","status":"draft","text":"Tapi kekuatan petualang itu, yang tak kusangka-sangka, mengusik pikiranku. Mungkinkah lawan seperti itu menghambat rencana kita?"}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_137","src":"3203f37c06b190ba","status":"draft","text":"Mungkin─tapi itu urusan lain waktu."}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_138","src":"1f169e68c078a293","status":"draft","text":"Kau sudah diberi tugas. <italic(1)>Itulah<italic(0)> prioritasmu. Kusarankan kau memperlakukannya begitu."}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_140","src":"0af60013a60802a3","status":"draft","text":"Kalau kau gagal menjalankan perintah Tuanku..."}
+{"key":"TEXT_MANFST209_00343_LIVIA_000_141","src":"a6913c337caedfda","status":"draft","text":"...Akan kuhukum kau sendiri, supaya beliau tak perlu repot."}
+{"key":"TEXT_MANFST209_00343_NERO_000_142","src":"007016b5ff6c0480","status":"draft","text":"Dengan sekutu macam itu..."}
+{"key":"TEXT_MANFST209_00343_NERO_000_143","src":"f32a65f02a8b43ff","status":"draft","text":"Waspadalah terhadap wanita yang jatuh cinta. Aku harus menjaga kelakuanku baik-baik."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_150","src":"60a561c750c51486","status":"draft","text":"Ah, itu dia, <split(<string(gstr1)>, ,1)>. Kemari, beristirahatlah sejenak─takkan ada kesempatan yang lebih baik. Setelah menyaksikan dewa mereka kalah memalukan, kaum Amalj'aa takkan berani memancing amarah kita─setidaknya untuk sementara."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_151","src":"c9b689490f7fba3d","status":"draft","text":"Nah, sampai di mana kita tadi? Ah ya, aku sedang meminta maaf. Kuharap kau bisa memaafkanku. Aku datang terlambat, tak sempat berguna bagi siapa pun...baik bagimu <italic(1)>maupun<italic(0)> bagi mereka yang diculik."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_152","src":"a177c84b05d68fc8","status":"draft","text":"Raga mereka mungkin utuh, tapi tidak demikian dengan pikirannya. Sebab begitu seseorang menjadi tempered..."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_153","src":"8842eb81375852d8","status":"draft","text":"Ah, tak cocok bagiku berlama-lama meratapi yang buruk. Di tengah semua kemalangan ini, masih ada alasan untuk bergembira. Ifrit sudah tumbang, dan di <italic(1)>tanganmu<italic(0)> pula!"}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_154","src":"f2ba8254181624d9","status":"draft","text":"Itu bukan perbuatan orang biasa, <split(<string(gstr1)>, ,1)>. Bukan berarti aku pernah menganggapmu biasa. Justru sudah lama aku menduga kau mampu menentukan nasib negeri ini. Mau bagaimana lagi? Mataku memang masih jeli mengenali bakat."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_155","src":"01347121557af297","status":"draft","text":"Minfilia akan bangga tak terkira kalau mendengar perbuatanmu. Kau tentu tak keberatan kalau aku yang membawakan kabarnya. Dengan begitu, aku bisa mengaku ikut menyumbang <italic(1)>sesuatu<italic(0)> dalam misi ini."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_156","src":"24de56add353c3a1","status":"draft","text":"Kau sendiri sudah pantas beristirahat. Bersantailah dulu, dan kembalilah ke Waking Sands kalau kau sudah benar-benar siap. Nanti kita bahas semuanya lebih rinci. Hanya saja, jangan <italic(1)>terlalu lama<italic(0)>, ya? Masalah negeri ini takkan selesai dengan sendirinya."}
+{"key":"TEXT_MANFST209_00343_GUIDE_000_160","src":"a3747f01bfb24c32","status":"draft","text":"Ah, sang pahlawan pulang membawa kemenangan!"}
+{"key":"TEXT_MANFST209_00343_GUIDE_000_161","src":"b12d3df1b9185d11","status":"draft","text":"Thancred sudah menyampaikan kabarnya begitu tiba. Dia sekarang di ruang pribadi Lady Minfilia, memberikan laporan lengkap."}
+{"key":"TEXT_MANFST209_00343_GUIDE_000_162","src":"6f1b0885882a68a9","status":"draft","text":"Segeralah bergabung dengan mereka. Lady Minfilia sudah tak sabar ingin bertemu Anda."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_170","src":"14e9c8013cddbaa3","status":"draft","text":"...Keterlambatanku nyaris merenggut nyawa <split(<string(gstr1)>, ,1)>. Aku tak ada di sana waktu kaum Amalj'aa menawannya..."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_171","src":"4bd6f5ccef4c2e88","status":"draft","text":"Dan aku tak ada di sana waktu mereka menyodorkannya kepada Ifrit..."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_172","src":"78f98a9a193de0a2","status":"draft","text":"Ya, berkat suatu keajaiban, dia selamat─tapi itu tak mengubah kenyataan bahwa bahaya sebesar itu <italic(1)>tak pernah<italic(0)> pantas dia hadapi sendirian. Aku benar-benar gagal menjaganya."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_173","src":"22e8ac19ca6c93ae","status":"draft","text":"Sama seperti aku gagal menjaga kalian semua..."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_174","src":"876a401308f2f40d","status":"draft","text":"Yang sudah biarlah sudah, Thancred. Kamu tak bisa menyalahkan dirimu atas setiap─"}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_175","src":"db237b5e8503ab94","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Senang sekali bisa melihatmu lagi!"}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_176","src":"b6b1de68affb7661","status":"draft","text":"Tepat pada waktunya, Kawan. Aku baru saja selesai menghibur Minfilia dengan kisah kepahlawananmu."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_177","src":"ba611be3ec6e47fd","status":"draft","text":"Thancred sudah menceritakan semuanya. Syukurlah kamu kembali kepada kami dengan selamat."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_178","src":"f16f7f68495171d5","status":"draft","text":"Bahaya yang kauhadapi memang luar biasa, tapi sebagian diriku percaya bahwa aku sebenarnya tak perlu khawatir. Dan kini penyelidikan panjang kita bisa ditutup."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_179","src":"2806b20d639471cb","status":"draft","text":"Seperti dugaan kita, kaum Amalj'aa melakukan perampokan dan penculikan itu untuk memanggil primal mereka, Ifrit."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_180","src":"826827c633d1119c","status":"draft","text":"Dan kisah ini bukan hanya terjadi di Ul'dah. Belakangan ini kejadian serupa juga marak di Limsa Lominsa dan Gridania."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_181","src":"688122c9c8fd56d1","status":"draft","text":"Kau pasti penasaran apa kaitan kejahatan ini dengan primal. Izinkan aku menjelaskan."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_182","src":"40f6699c598d00fb","status":"draft","text":"Setelah mewujud di dunia nyata, primal harus menyantap aether agar bisa bertahan di sini. Dan makin kuat mereka, makin banyak aether yang dibutuhkan."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_183","src":"d95634679118100a","status":"draft","text":"Nah, aether ada di seluruh alam. Ia mengalir dalam semua yang hidup, dan meresap dalam udara yang kita hirup."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_184","src":"57da2276d33991c0","status":"draft","text":"Sayangnya, itu saja tak cukup untuk menopang makhluk seperti Ifrit. Tidak, dia dan kaumnya butuh sumber aether yang lebih pekat─kristal."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_185","src":"c98fc5f6e9d84223","status":"draft","text":"Karena itulah kejadian yang menyangkut kristal sering kali berujung pada primal."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_186","src":"00e434957df820fe","status":"draft","text":"Tinggal satu pertanyaan: mengapa ada penculikan? Untuk memahaminya, kau harus tahu dulu bagaimana primal dilahirkan."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_187","src":"f3d4ff44937f4c9c","status":"draft","text":"Selama dunia baik-baik saja, primal tidak punya wujud fisik. Intisari mereka tersebar di sungai besar aether."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_188","src":"7df138870abdd26b","status":"draft","text":"Namun, ketika dunia terjerumus ke dalam kekacauan, para pemuja primal berseru kepada dewa mereka agar dibebaskan dari penderitaan."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_189","src":"63b4fc83d802bd92","status":"draft","text":"Seruan itu menjadi suar yang menarik intisari primal tanpa bisa ditolak. Penyatuan inilah─atau “penggumpalan aether”─yang memberi mereka wujud fisik."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_190","src":"1ce094c43bae4de5","status":"draft","text":"Setelah lahir, primal mendapat kekuatan dari pemujaan pengikutnya. Makin banyak dan makin taat mereka, makin perkasa dewanya."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_191","src":"8412c9656d0d293e","status":"draft","text":"Tapi primal jarang puas dengan pemujaan yang diberikan pengikutnya secara sukarela. Demi kekuatan yang lebih besar, mereka tak segan-segan <italic(1)>menciptakan<italic(0)> pengikut. Caranya dengan menjadikan manusia “tempered”─proses yang juga dicoba terhadap dirimu."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_192","src":"629a575c760a9d21","status":"draft","text":"Namun, saat Ifrit memperbudak rekan-rekanmu, hanya kamu yang tidak terpengaruh. Itu berkat kekuatan yang kamu miliki─Echo."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_193","src":"122c82480c1964a7","status":"draft","text":"Kami tak tahu sebabnya, tapi mereka yang diberkahi Echo kebal terhadap pengaruh primal."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_194","src":"c728d2ec45825f03","status":"draft","text":"Seolah ada kekuatan yang lebih besar yang melindungi kita..."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_195","src":"24d839ab48313d9b","status":"draft","text":"Waktu kamu pertama kali datang, kukatakan bahwa Echo akan sangat menentukan dalam menghadapi ancaman primal. Kurasa sekarang kamu mulai mengerti mengapa."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_196","src":"e135f77e07991eb4","status":"draft","text":"Semua kejadian belakangan ini punya satu kesamaan: perencanaan yang teliti. Rancangan serumit itu hal baru, dan firasat buruk yang ditimbulkannya tak bisa kuusir."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_197","src":"fd84baf021e8219f","status":"draft","text":"Aku pun cemas sepertimu, tapi yang paling kurasakan saat ini adalah lega karena kamu kembali dengan selamat."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_198","src":"f35d48a3d010b0d1","status":"draft","text":"Ah, Immortal Flames sudah meyakinkanku bahwa mereka akan membereskan sisanya, jadi kamu tak perlu memikirkannya. Kita bisa bernapas lega untuk sementara."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_199","src":"eee2c6aeb2463b79","status":"draft","text":"Kusarankan kamu memanfaatkan masa tenang ini sebaik-baiknya, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANFST209_00343_MINFILIA_000_200","src":"8540d854380b7fb3","status":"draft","text":"Masa itu pasti takkan lama. Begitu orang tahu siapa pahlawan yang menumbangkan Ifrit, aku khawatir kamu takkan punya waktu sejenak pun untuk diri sendiri!"}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_201","src":"a1b08fd9f2ca5810","status":"draft","text":"Entah disengaja atau tidak, ada yang tidak disampaikan Minfilia kepadamu─sesuatu yang menurutku sebaiknya kaudengar dari salah satu dari kami."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_202","src":"30b73b36987ca23f","status":"draft","text":"Ini tentang korban penculikan yang diselamatkan, yang sudah tempered... Dengan berat hati kusampaikan, mereka semua akan dihukum mati, termasuk para prajurit Immortal Flames yang ditawan bersamamu. Tentu saja, kabar ini tak boleh sampai ke telinga umum."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_203","src":"1e5b9fa683349acd","status":"draft","text":"Aku bersumpah kami takkan melakukannya kalau ada jalan lain─tapi sekali seseorang tempered, dia tempered seumur hidup. Keberadaannya saja sudah memberi kekuatan kepada primal yang mau tak mau harus dia puja."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_204","src":"6f3351e0b998cbe8","status":"draft","text":"Karena itulah kami para Scion terus berjuang, agar tak ada lagi orang tak berdosa yang harus dikorbankan. Kuharap kau akan terus berdiri bersama kami, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_205","src":"90732b55721ec944","status":"draft","text":"Tapi aku harus pergi. Aku harus meminta maaf kepada Flame General atas gugurnya orang-orangnya. Sampai jumpa lagi!"}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_206","src":"7b8e5e7c13ff9dd1","status":"draft","text":"Ampuni aku, para dewa... Berapa nyawa lagi...? Louisoix <italic(1)>takkan pernah<italic(0)> membiarkan ini terjadi."}
+{"key":"TEXT_MANFST209_00343_THANCRED_000_207","src":"6cfd2479876608c6","status":"draft","text":"Aku harus lebih baik... Aku harus <italic(1)>lebih kuat<italic(0)>..."}
+{"key":"TEXT_MANFST209_00343_QIB_TODO_001","src":"822f1b13e8e58848","status":"draft","text":"Kalahkan kaum Amalj'aa!"}
+{"key":"TEXT_MANFST209_00343_QIB_UNGUST_BATTLETALK_START","src":"53beadf0a954ea41","status":"draft","text":"Hi hi! Kawan-kawan Amalj'aa kami akan menemani kalian!"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_BATTLETALK","src":"5dfdd16e54527701","status":"draft","text":"Pengkhianat busuk! Kalau kalian sampai kutangkap..."}
+{"key":"TEXT_MANFST209_00343_QIB_UNGUST_BATTLETALK_002","src":"efee0b36e320762d","status":"draft","text":"Hi hi! Berapa lama kalian sanggup bertahan, ya!?"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_BATTLETALK_002","src":"47129c9e9165c707","status":"draft","text":"Gelombang berikutnya! Tetap waspada, semuanya!"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_BATTLETALK_003","src":"30b602119a602154","status":"draft","text":"Sialan, apa mereka tak ada habisnya!?"}
+{"key":"TEXT_MANFST209_00343_QIB_UNGUST_BATTLETALK_003","src":"a1001930af70d13f","status":"draft","text":"Hi hi! Pertunjukannya baru saja dimulai!"}
+{"key":"TEXT_MANFST209_00343_THM_DEAD","src":"89dbadcc62b1ac80","status":"draft","text":"J-Jangan di sini...jangan seperti ini..."}
+{"key":"TEXT_MANFST209_00343_GLA_DEAD","src":"ee49fba0a1f6f5ae","status":"draft","text":"Bilang ke putriku...aku menyayanginya..."}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_BATTLETALK_HP50","src":"937072d4dd4dc975","status":"draft","text":"Kita tak boleh menyerah!"}
+{"key":"TEXT_MANFST209_00343_FLAMESGT_BATTLETALK_DEAD","src":"1b62bc39abb82530","status":"draft","text":"Ya para dewa, kasihanilah kami..."}

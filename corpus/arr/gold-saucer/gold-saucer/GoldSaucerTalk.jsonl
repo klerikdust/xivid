@@ -1,0 +1,573 @@
+{"key":"16.0","src":"454168904b816209","status":"draft","text":"Tiket ini seharga <num(lnum1)> MGP.<br>MGP milikmu saat ini: <kilo(lnum2,\\,)>. Lanjutkan?"}
+{"key":"16.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"16.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"17.0","src":"8504ed70be2d6410","status":"draft","text":"Maaf, poin Anda tidak cukup untuk bermain. Bagaimana kalau menambah modal dulu pada petugas di belakang saya?"}
+{"key":"18.0","src":"863cb7887d1a5655","status":"draft","text":"Terima kasih sudah bermain, tetapi tiket Mini Cactpot hanya bisa dibeli tiga lembar sehari. Mungkin hiburan kami yang lain bisa mengisi waktu sampai undian berikutnya?"}
+{"key":"19.0","src":"73a9583de662314e","status":"draft","text":"Mari, mari, semuanya─undian Mini Cactpot nomor <num(lnum3)> sudah dibuka! Mau mencoba peruntungan dengan selembar tiket, <if(gnum4,Nona,Tuan)>?"}
+{"key":"20.0","src":"6759653169b5b513","status":"draft","text":"Lihat! Seekor anak chocobo yang malang dan tak berdaya memanjat tebing Mt. Corel, dan sekarang terjebak di puncaknya. Saya mau saja menyelamatkannya sendiri, sungguh, tetapi saya bukan pemanjat tebing, dan sebagai Lalafell, saya takut sekali pada ketinggian."}
+{"key":"21.0","src":"2419c7c48ea5d8dc","status":"draft","text":"Lagi pula, sepertinya ada gerombolan goblin bandel yang melempari setiap penolong dengan grenado. Tidak adakah yang bisa Anda lakukan, pelanggan kay...eh...petualang yang baik hati!?"}
+{"key":"22.0","src":"15e6b921d0e64af8","status":"draft","text":"Wah, jatuhnya luar biasa! Gaya Anda tanpa cela! Padahal katanya cuma coeurl yang bisa mendarat dengan kakinya! Namun, meski Anda menang telak melawan gravitasi, anak chocobo itu masih terjebak di atas..."}
+{"key":"23.0","src":"0cbdd140d46c00eb","status":"draft","text":"Coba memanjat sekali lagi?"}
+{"key":"23.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"23.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"24.0","src":"4b4f40160838a4dc","status":"draft","text":"Anda menyelamatkannya! Saya rasa si kecil ini mendapat pelajaran berharga hari ini. Sekarang kita bisa melepasnya dengan tenang, karena ia takkan pernah lagi membahayakan diri."}
+{"key":"25.0","src":"f5b4ff9831ad5ca6","status":"draft","text":"Nah, bayaranku dari Jolly Raptor tak cukup untuk melawan perampok ganas, jadi aku mencari orang cerdik yang bisa menyelinap melewati ular-ular ini dan mengantarkan keramiknya kepada para petugas yang menunggu. Pokoknya jangan sampai kau terlihat!"}
+{"key":"26.0","src":"f5b4ff9831ad5ca6","status":"draft","text":"Nah, bayaranku dari Jolly Raptor tak cukup untuk melawan perampok ganas, jadi aku mencari orang cerdik yang bisa menyelinap melewati ular-ular ini dan mengantarkan keramiknya kepada para petugas yang menunggu. Pokoknya jangan sampai kau terlihat!"}
+{"key":"27.0","src":"825f3f78e91d5e0b","status":"draft","text":"B-B-Baby B-B-Bootkins-ku! T-T-Tolong celamatkan B-B-Baby Bootkins dali hobgoblin j-j-jahat itu!"}
+{"key":"28.0","src":"7da10c26471b9af2","status":"draft","text":"K-K-Kata Mama aku nggak boleh dekat-dekat patung becal itu, t-t-tapi B-B-Bootkins ada di puncaknya, dan kalau aku...kalau aku...kalau aku nggak m-m-menyelamatkan dia, ciapa lagi!?"}
+{"key":"29.0","src":"d116589c59a025b6","status":"draft","text":"Kakak petualang nggak apa-apa? Cekalang aku tahu kenapa Mama melalang aku dekat-dekat patung itu... T-T-Tapi cekalang ciapa yang m-m-menyelamatkan B-B-Bootkins!?"}
+{"key":"30.0","src":"4ec30060f670db82","status":"draft","text":"Coba lagi menyelamatkan anak chocobo itu?"}
+{"key":"30.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"30.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"31.0","src":"1227702075f225de","status":"draft","text":"Makasih! Makasih! Kakak menyelamatkan Baby Bootkins! Mulai sekarang, kami cuma main di sekitar Mt. Corel!"}
+{"key":"32.0","src":"cbe3682f449970f1","status":"draft","text":"Oh, sepertinya tempat Anda tidak cukup, <if(gnum4,Nona,Tuan)>. Dengan senang hati saya serahkan hadiahnya setelah Anda mengosongkan sedikit ruang di tas."}
+{"key":"33.0","src":"f2a576a90d1af64b","status":"draft","text":"Tiket Jumbo Cactpot ini tampaknya sah. Nah, mari kita lihat apa yang Anda menangkan..."}
+{"key":"34.0","src":"bd859754072acc8b","status":"draft","text":"Dari caramu mengayunkan pinggul saat melenggang melintasi aula, aku tahu para dewa menciptakanmu untuk satu tujuan, dan satu tujuan saja─menari!"}
+{"key":"35.0","src":"8c0d0c2d2ccbf498","status":"draft","text":"Maukah kau bergabung dengan rombonganku di panggung dan memamerkan bakatmu kepada dunia? Tirukan saja gerakan Lords and Ladies of the Dance, dan akan kujadikan kau bintang!"}
+{"key":"36.0","src":"a522721d7cd2c45d","status":"draft","text":"Menuju panggung utama?"}
+{"key":"36.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"36.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"37.0","src":"5acfd9b4d578de5c","status":"draft","text":"Lords and Ladies of the Dance akan memperagakan empat emote berturut-turut. Hafalkan urutannya, lalu jalankan emote yang tepat saat aba-aba diberikan. Emote yang dipakai akan otomatis ditambahkan ke hotbar Anda."}
+{"key":"38.0","src":"cb3dd9433d46f05f","status":"draft","text":"Singkatnya, makin banyak peserta, makin besar hadiah Jumbo Cactpot. Ajak semua teman Anda ikut bersenang-senang, dan MGP pasti mengalir deras!"}
+{"key":"39.0","src":"5a4dff9c5f32fcb1","status":"draft","text":"Bonus peserta pada Jumbo Cactpot menaikkan semua hadiah MGP berdasarkan jumlah tiket yang terjual."}
+{"key":"40.0","src":"5be81be07ddbfc0c","status":"draft","text":"Bonus peserta terdiri dari beberapa level. Makin tinggi levelnya, makin besar bonusnya."}
+{"key":"41.0","src":"89722a2c6ec49b07","status":"draft","text":"Nomor pemenang Jumbo Cactpot diundi setiap hari <if([gnum83!=0],<switch(gnum83,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(4,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(18,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,,,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)>,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)> (waktu Bumi)."}
+{"key":"42.0","src":"e97dc70c8e80c2c7","status":"draft","text":"Setelah pengundian, Anda bisa mengambil hadiah sampai hari <if([gnum83!=0],<switch(gnum83,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(4,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(18,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,,,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)>,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)> (waktu Bumi) berikutnya."}
+{"key":"43.0","src":"89722a2c6ec49b07","status":"draft","text":"Nomor pemenang Jumbo Cactpot diundi setiap hari <if([gnum83!=0],<switch(gnum83,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(4,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(18,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,,,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)>,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)> (waktu Bumi)."}
+{"key":"44.0","src":"46986542b4efc7a4","status":"draft","text":"Tiket Mini Cactpot seharga <kilo(lnum1,\\,)> MGP."}
+{"key":"45.0","src":"a40d17a342fef3f7","status":"draft","text":"Jatah pembelian tiket Mini Cactpot diperbarui setiap hari pukul <setresettime(0)><if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"46.0","src":"bc8dba38ccc2549b","status":"draft","text":"<if([lnum1==5],Sayang sekali\\, tetapi terimalah hadiah hiburan ini,Selamat! Anda memenangkan hadiah ke-<num(lnum1)>)>, <if(gnum4,Nona,Tuan)>─ditambah poin ekstra dari Bonus Early Bird."}
+{"key":"47.0","src":"9ddf3a2de2de4d55","status":"draft","text":"Demi para dewa─Anda memenangkan Cactpot! Suatu kehormatan bagi saya untuk menyerahkan hadiah pertama, <ennoun(Item,3,lnum1,1,1)> yang mewah, <italic(1)>dan<italic(0)> bonus MGP karena Anda datang lebih awal!"}
+{"key":"48.0","src":"efa504eb7cc2c311","status":"draft","text":"Mohon maaf sebesar-besarnya, <if(gnum4,Nona,Tuan)>, tetapi hadiah untuk tiket itu sudah tidak bisa diambil. Biar saya simpan tiketnya, dan saya turut berduka atas rezeki yang terlewat."}
+{"key":"50.0","src":"6b9e1c00ed8c342d","status":"draft","text":"Entah kau sudah dengar atau belum, ada imp yang berkeliaran di sini, mencuri rupa orang dan mempermalukan mereka. Dan sekarang giliran rupaku! Bisa bantu aku menangkap iblis itu?"}
+{"key":"51.0","src":"9cd36855de84f8bb","status":"draft","text":"Ia bisa dikenali dari penyamarannya yang sempurna, sampai ke hal terkecil. Perhatikan baik-baik pakaianku, cari orang yang berpakaian sama, lalu guyur dia dengan brightash ini!"}
+{"key":"53.0","src":"7275ff2c724fcffc","status":"draft","text":"Syukurlah, kau berhasil! Sekarang aku bisa tenang...walau imp itu masih bebas berbuat onar, ya?"}
+{"key":"54.0","src":"2e083dc3ec1fc799","status":"draft","text":"Kau gagal!? Tidaaak! Sekarang semua orang bakal mengira <italic(1)>akulah<italic(0)> yang menari di atas meja dengan pakaian dalam sambil merayu setiap Sea Wolf yang lewat..."}
+{"key":"55.0","src":"db7b114b855bf63c","status":"draft","text":"Bah! Kok bisa kau tahu itu aku, sialan!? Yah, aku ketahuan─nih, ambil sedikit hadiah dan enyahlah."}
+{"key":"56.0","src":"db0ddf73a956346b","status":"draft","text":"Aku nggak bakal menipu orang lagi, janji! Kalau aku bohong, biar para dewa mengubahku jadi makhluk terbang ceking bermata belo."}
+{"key":"57.0","src":"b665bb0c17834bd4","status":"draft","text":"Aduh! Yang lebih parah dari dipelototi ternyata diguyur entah-apa-ini!"}
+{"key":"58.0","src":"2a47d54da6e0af6b","status":"draft","text":"Aduh, mataku! Demi dewa, perih sekali..."}
+{"key":"59.0","src":"26bf205cc8d2b518","status":"draft","text":"Demi biji Thal, panas!<br>Kenapa sih kau mengganggu kesenanganku!?"}
+{"key":"60.0","src":"6ef68e3e52586a8c","status":"draft","text":"Apa-apaan─\\<batuk>\\<batuk> ini!? Berapa kali lagi aku harus menanggung perlakuan kurang ajar begini!?"}
+{"key":"61.0","src":"da2565a382badda4","status":"draft","text":"Oh, sakitnya! Padahal kata tabib, mataku tak boleh kena brightash lagi setidaknya seminggu!"}
+{"key":"62.0","src":"7b023e8f3d959a52","status":"draft","text":"<italic(1)>Bukan<italic(0)> hukuman begini yang kubayangkan, terima kasih banyak!"}
+{"key":"63.0","src":"1f3dcc49a892a5c9","status":"draft","text":"Apa...!? Kenapa kau lakukan itu!?"}
+{"key":"64.0","src":"a3e97b9e1b93103b","status":"draft","text":"\\<batuk> A-Apa-apaan kau ini!? Nggak enak banget, tahu!"}
+{"key":"65.0","src":"f9864bee6de677e1","status":"draft","text":"Aaahhh! Mataku! \\<batuk> \\<terengah>Apa sih maumu!?"}
+{"key":"66.0","src":"550be3895d011cf7","status":"draft","text":"Bajuku! Rusak semua! Pengelola Gold Saucer harus tahu soal ini!"}
+{"key":"67.0","src":"75a257571d45ddfd","status":"draft","text":"S-Sandiwara apa ini!? Kau pemain teater? Aku tak mau ikut-ikutan!"}
+{"key":"68.0","src":"26d526ffee24ca16","status":"draft","text":"H-Hei! Kalau aku sudah terlalu lama di sini, kau 'kan tinggal menyuruhku pergi!"}
+{"key":"69.0","src":"40c482514acd7fec","status":"draft","text":"Tolong! Tolong! Aku buta!"}
+{"key":"70.0","src":"61ee788d0bcffc49","status":"draft","text":"Apa-apaan─ \\<batuk> Beginikah cara mereka...\\<batuk>...menyambut tamu di Gold Saucer?"}
+{"key":"71.0","src":"c6820cb57faac0b1","status":"draft","text":"Aku membawa kiriman khusus untuk Godbert Manderville. Rupanya ia gemar sekali tembikar dari Thorne Dynasty dan memborong semua yang bisa ditemukannya. Tapi kegemaran itu menarik perhatian orang-orang tak beres."}
+{"key":"72.0","src":"c04694e4d5b75575","status":"draft","text":"Nah, bayaranku dari Jolly Raptor tak cukup untuk melawan perampok ganas, jadi aku mencari orang cerdik yang bisa menyelinap melewati bajingan-bajingan ini dan mengantarkan keramiknya kepada petugas yang menunggu. Pokoknya jangan sampai kau terlihat!"}
+{"key":"73.0","src":"9fb27df457bdeea8","status":"draft","text":"Lihai sekali kau menyelinap! Kurasa ular pun bisa belajar satu-dua hal dari orang selicin dirimu."}
+{"key":"74.0","src":"ec19f014e825395c","status":"draft","text":"Pokoknya <italic(1)>jangan<italic(0)> sampai para maling itu melihatmu membawa vas! Kalau ketahuan? Jatuhkan paketnya dan lari. Pecah pun tak apa, asal tidak jatuh ke tangan mereka. Klienku paling tak mau membeli lagi barang yang sudah jadi miliknya."}
+{"key":"75.0","src":"79a95f0f3110e90e","status":"draft","text":"Dasar maling licik! Padahal kau sudah hampir sampai! Untungnya, Lord Manderville paham benar risiko mengirim barang incaran begini, dan Jolly Raptor bebas dari segala ganti rugi kalau barang dicuri atau rusak. Nah, <italic(1)>kebetulan<italic(0)> masih ada beberapa paket di sini, kalau kau mau menebus kegagalanmu?"}
+{"key":"76.0","src":"b245bd4aeb48ad4c","status":"draft","text":"Pakai lagi topi pengantar?"}
+{"key":"76.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"76.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"77.0","src":"3040a7b8507721a5","status":"draft","text":"Ah, Lord Manderville pasti senang dengan tambahan indah untuk koleksinya ini. Terima kasih atas bantuan Anda."}
+{"key":"78.0","src":"ac5cf380a80da31b","status":"draft","text":"Vas lagi? Saya rasa Lord Manderville membeli semua ini cuma karena beliau <italic(1)>mampu<italic(0)>. Pecah satu pun mungkin beliau tak keberatan, karena berarti orang lain juga tak bisa memilikinya. Pokoknya, Anda sudah sangat berjasa bagi Gold Saucer. Saya siapkan hadiahnya supaya Anda bisa melanjutkan perjalanan."}
+{"key":"79.0","src":"cd5b0a7473dae576","status":"draft","text":"Ah, Lord Manderville sudah lama menantikan kiriman ini. Beliau pasti gembira barangnya tiba tanpa cacat. Terima kasih."}
+{"key":"80.0","src":"3313c9be4d1eb31f","status":"draft","text":"Pakai topi pengantar?"}
+{"key":"80.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"80.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"81.0","src":"25fc28822ed7e5a0","status":"draft","text":"Tidak akan rugi, karena ada bonus tambahan bagi pemenang yang cepat mengambil hadiahnya!"}
+{"key":"82.0","src":"c4adf0391a04ef42","status":"draft","text":"Semua bonus hebat lainnya juga akan kami umumkan saat pengundian. Jangan sampai ketinggalan serunya acara di Papan Cactpot ini!"}
+{"key":"83.0","src":"1a996a842d1b5dd3","status":"draft","text":"Selain hadiah lainnya, Anda akan menerima Bonus Early Bird bila mengambil hadiah dalam <if(lnum3,<if([lnum3<=10],<switch(lnum3,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum3)>)>,<num(lnum3)>)> jam (waktu Bumi) setelah pengundian Jumbo Cactpot."}
+{"key":"89.0","src":"d5ce1438dbfbf9b3","status":"draft","text":"Kalau hidung Master Typhon sudah menyembur, ke mana ingusnya akan meluncur...tak ada yang tahu! Bisakah Anda membaca geraknya dan mencari tempat aman dari badai yang datang?"}
+{"key":"90.0","src":"d1e3e42e9883aed5","status":"draft","text":"Kalau Anda yakin bisa jadi yang terakhir berdiri, silakan naik! Dan kalau Anda <italic(1)>memang<italic(0)> tersapu badai ingus─hei, paling-paling yang hilang cuma harga diri."}
+{"key":"91.0","src":"7ad2b4a94ab5f4f1","status":"draft","text":"Kalau Anda berani menghadapi Master Typhon sekali lagi, panggung sudah menanti. Ingat: Anda belum kalah sampai Anda mengaku kalah."}
+{"key":"92.0","src":"a522721d7cd2c45d","status":"draft","text":"Menuju panggung utama?"}
+{"key":"92.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"92.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"93.0","src":"564d100364298819","status":"draft","text":"Datang untuk melihat Master Typhon dalam segala keagungannya yang kenyal? Silakan menonton, tetapi serunya tak sampai separuh dari yang di atas panggung. Lain kali kalau ada kesempatan, kenapa tidak dicoba?"}
+{"key":"94.0","src":"099a7a6699c7da80","status":"draft","text":"Jangan berkecil hati, kawan─orang-orang terhebat pun pernah dibegitukan Master Typhon. Berdirilah tegak, dan kenakan ingus itu sebagai tanda kehormatan!"}
+{"key":"95.0","src":"ae7562b912789e8b","status":"draft","text":"Sedang apa Anda di bawah sini!? Pertunjukan sebentar lagi dimulai!"}
+{"key":"97.0","src":"645a820abc2054f4","status":"draft","text":"Hebat! Sudah kutandai di petamu lokasi tiga petugas Gold Saucer yang bisa menerima paket ini. Salah satu saja sudah cukup. Semoga berhasil, dan semoga para dewa menyertaimu!"}
+{"key":"98.0","src":"2ac3a61f259009e3","status":"draft","text":"<sound(1,2)>Kita punya pemenang! Terimalah ucapan selamat dari saya─dan hadiah Anda sebesar <kilo(lnum1,\\,)> MGP! Ingat: besok selalu ada lagi yang bisa dimenangkan!"}
+{"key":"99.0","src":"58d79619b3085974","status":"draft","text":"Terima kasih banyak sudah bermain, <if(gnum4,Nona,Tuan)>.<br>Semoga kita berjumpa lagi besok!"}
+{"key":"100.0","src":"b5ae74c680791b20","status":"draft","text":"Kamu mendapat MGP ekstra karena memenuhi syarat Bonus Early Bird."}
+{"key":"101.0","src":"984b0a001e583fd4","status":"draft","text":"Selamat datang di undian Jumbo Cactpot nomor <num(lnum1)>! Berminat membeli tiket menuju kekayaan dan ketenaran?"}
+{"key":"102.0","src":"2d2d0cecbcdd4f08","status":"draft","text":"Pengundiannya belum mulai, <if(gnum4,Nona,Tuan)>. Ada yang bisa saya bantu selagi menunggu?"}
+{"key":"103.0","src":"55c3e4f7dbd42e7c","status":"draft","text":"Wah, nomor pemenang untuk tiket Anda sudah diundi, <if(gnum4,Nona,Tuan)>. Silakan ambil hadiahnya di kasir sebelah sana."}
+{"key":"104.0","src":"940ece0e25de2ad5","status":"draft","text":"Dengan berat hati saya sampaikan, tiket itu sudah tidak bisa ditukar dengan hadiah, <if(gnum4,Nona,Tuan)>. \\<menghela napas> Sayang sekali. Yah, semoga lain kali lebih beruntung, dan ingat─hadiah tidak menunggu selamanya."}
+{"key":"105.0","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"105.1","src":"89f65400e32b6801","status":"draft","text":"Beli tiket Jumbo Cactpot."}
+{"key":"105.2","src":"fb91ff161aa43486","status":"draft","text":"Lihat daftar hadiah."}
+{"key":"105.3","src":"f2c3f09d140f9dce","status":"draft","text":"Lihat hasil sebelumnya."}
+{"key":"105.4","src":"31dd543ae19d1551","status":"draft","text":"Pelajari Jumbo Cactpot."}
+{"key":"105.5","src":"db4f85b0a8595a9b","status":"draft","text":"Pelajari bonus peserta."}
+{"key":"105.6","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"108.0","src":"b69996d6d7ecc25a","status":"draft","text":"Jumbo Cactpot adalah lotre nomor satu di Eorzea, <if(gnum4,Nona,Tuan)>. Cara mainnya: beli tiket, mulai dari <kilo(lnum1,\\,)> MGP yang sangat, sangat murah, lalu pilih nomor Anda─empat angka dari nol sampai sembilan."}
+{"key":"110.0","src":"4247df93117bac56","status":"draft","text":"Wah, sepertinya belum ada yang memenangkan Cactpot. Siapa tahu─mungkin Andalah orang pertama di negeri ini yang meraih hadiah pertama!"}
+{"key":"111.0","src":"f7ea18f99ff50367","status":"draft","text":"Mana tiket Jumbo Cactpot Anda, <if(gnum4,Nona,Tuan)>? Kalau belum membeli, silakan temui penjual tiket─dia bisa membantu segalanya."}
+{"key":"112.0","src":"40ac7caabea9297a","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, nomor pemenang minggu ini belum diumumkan."}
+{"key":"113.0","src":"f2a576a90d1af64b","status":"draft","text":"Tiket Jumbo Cactpot ini tampaknya sah. Nah, mari kita lihat apa yang Anda menangkan..."}
+{"key":"114.0","src":"75de1e5bc6ed0587","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>, dan selamat datang di Chocobo Square! Anda datang untuk mengikuti balapan?"}
+{"key":"115.0","src":"1ffbb8c9b077ab84","status":"draft","text":"Hm? Anda sudah bicara dengan Katering di Moogle's Gift Mounts, bukan? Yakin tidak ada lagi yang ingin dia sampaikan?"}
+{"key":"116.0","src":"3eb13d06f5455edc","status":"draft","text":"Batalkan pendaftaran balapan?"}
+{"key":"116.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"116.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"117.0","src":"277152066dbc7920","status":"draft","text":"Kamu membatalkan pendaftaran balapan."}
+{"key":"118.0","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih opsi."}
+{"key":"118.1","src":"7c05978560107c2d","status":"draft","text":"Ikut balapan."}
+{"key":"118.2","src":"8a427d142943c5f7","status":"draft","text":"Pelajari balap chocobo."}
+{"key":"118.3","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"119.0","src":"8e6274f364d6624e","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"119.1","src":"b5323ef61d804ee0","status":"draft","text":"Ceritakan tentang balap chocobo."}
+{"key":"119.2","src":"cb96a60e1c1414e9","status":"draft","text":"Ceritakan tentang chocobo balap."}
+{"key":"119.3","src":"483d09d944fdfa25","status":"draft","text":"Bagaimana cara ikut balapan?"}
+{"key":"119.4","src":"1c269201a9b7941f","status":"draft","text":"Ceritakan tentang rating dan kelas."}
+{"key":"119.5","src":"2cddcca854526730","status":"draft","text":"Apa itu item balap?"}
+{"key":"119.6","src":"ce5b860014c1281f","status":"draft","text":"Item balap apa saja yang ada?"}
+{"key":"119.7","src":"a1caec5ca63392c1","status":"draft","text":"Apa itu ability balap?"}
+{"key":"119.8","src":"25cc0ed7041715e8","status":"draft","text":"Bagaimana cuaca memengaruhi balapan?"}
+{"key":"119.9","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"120.0","src":"e1d9fdcdba191898","status":"draft","text":"Pria dan wanita yang gigih, menyatu dengan rekan berbulu mereka, menderu menuju garis finis demi harta dan ketenaran─itulah, kawan, balap chocobo!"}
+{"key":"121.0","src":"47becf0f6aa1cd17","status":"draft","text":"Sesuai peraturan Gold Saucer, hanya chocobo yang telah menjalani pelatihan yang boleh mengikuti balap chocobo resmi."}
+{"key":"122.0","src":"e5b3d5856a0f256f","status":"draft","text":"Balapan kami dibagi ke dalam beberapa kelas, yang menunjukkan seberapa tangguh lawan yang akan Anda hadapi."}
+{"key":"123.0","src":"bd0aeecbe935913d","status":"draft","text":"Ah, bodohnya saya. Anda tentu tidak bisa bertanding tanpa chocobo balap yang terdaftar. Silakan kembali setelah menyerahkan surat-surat yang diperlukan kepada pelatih kami."}
+{"key":"124.0","src":"e2f4f495a5d840ab","status":"draft","text":"Maaf, kalau Anda dan rekan-rekan ingin ikut balapan bersama, saya perlu bicara dengan ketua party Anda."}
+{"key":"125.0","src":"194b2a21f20be08c","status":"draft","text":"Pilih balapan."}
+{"key":"125.1","src":"49010be600a93a5d","status":"draft","text":"Lintasan Kelas."}
+{"key":"125.2","src":"b45ece2f58e9bc12","status":"draft","text":"Tantangan Chocobo."}
+{"key":"125.3","src":"980d60087f783abe","status":"draft","text":"Lintasan Latihan."}
+{"key":"125.4","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"126.0","src":"b0e22adf531ca70c","status":"draft","text":"Pilih lintasan."}
+{"key":"126.1","src":"206b404c0c43b402","status":"draft","text":"Acak."}
+{"key":"126.2","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"127.0","src":"5edcf294af977463","status":"draft","text":"Pendaftaran Anda untuk balapan <sheet(GoldSaucerTextData,lnum1,0)> <sheet(GoldSaucerTextData,lnum2,0)> sudah diterima! Mohon tetap berada di Chocobo Square sampai Anda dipanggil ke lintasan."}
+{"key":"128.0","src":"1308c3f8f8f72053","status":"draft","text":"Setelah nomor pemenang diundi, cocokkan dengan nomor di tiket Anda. Dihitung dari angka terakhir ke angka pertama, makin banyak yang cocok, makin besar hadiahnya."}
+{"key":"129.0","src":"b5b4059e3f93bd27","status":"draft","text":"Oh ya, nomor pemenangnya diumumkan langsung oleh Dewi Keberuntungan sendiri. Bagaimana kalau Anda datang menonton?"}
+{"key":"130.0","src":"1c4125148072607b","status":"draft","text":"Dan jangan lupa menemui kasir Cactpot yang cantik untuk mengambil hadiah Anda. Kalau Anda meraih hadiah pertama yang didambakan itu, dia juga akan menyerahkan kado yang luar biasa mewah!"}
+{"key":"131.0","src":"134c28dcf50ae973","status":"draft","text":"Anda bisa membeli hingga tiga tiket Jumbo Cactpot per minggu. Nomor pemenang diundi setiap hari <if([gnum83!=0],<switch(gnum83,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(4,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(18,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,,,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)>,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)> (waktu Bumi)."}
+{"key":"132.0","src":"e97dc70c8e80c2c7","status":"draft","text":"Setelah pengundian, Anda bisa mengambil hadiah sampai hari <if([gnum83!=0],<switch(gnum83,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(4,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,<setresettime(18,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>,,,<setresettime(11,0)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)>,<setresettime(21,6)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)>)> (waktu Bumi) berikutnya."}
+{"key":"133.0","src":"936a60b36c2de5f4","status":"draft","text":"Setelah masa satu minggu ini berakhir, MGP dan hadiah tidak bisa diambil lagi, jadi mohon diperhatikan."}
+{"key":"135.0","src":"dbdeee672ad65c97","status":"draft","text":"<if([lnum1==5],Sayang sekali\\, tetapi terimalah hadiah hiburan ini,Selamat! Anda memenangkan hadiah ke-<num(lnum1)>)>, <if(gnum4,Nona,Tuan)>."}
+{"key":"136.0","src":"2190ca788b0010f3","status":"draft","text":"Demi para dewa─Anda memenangkan Cactpot! Suatu kehormatan bagi saya untuk menyerahkan hadiah pertama, beserta <ennoun(Item,3,lnum1,1,1)> yang mewah!"}
+{"key":"137.0","src":"b903fbae9282b798","status":"draft","text":"Nah, sekarang Anda tinggal menunggu nomor pemenang diumumkan. Bagaimana kalau ikut menyaksikan pengundiannya di Papan Cactpot ini?"}
+{"key":"138.0","src":"484bf8fe0a9a28d5","status":"draft","text":"Gunakan brightash pada petualang yang mencurigakan?"}
+{"key":"138.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"138.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"139.0","src":"c6820cb57faac0b1","status":"draft","text":"Aku membawa kiriman khusus untuk Godbert Manderville. Rupanya ia gemar sekali tembikar dari Thorne Dynasty dan memborong semua yang bisa ditemukannya. Tapi kegemaran itu menarik perhatian orang-orang tak beres."}
+{"key":"140.0","src":"3313c9be4d1eb31f","status":"draft","text":"Pakai topi pengantar?"}
+{"key":"140.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"140.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"141.0","src":"38f3c2904c3f76fb","status":"draft","text":"Hebat! Sudah kutandai di petamu lokasi tiga petugas Gold Saucer yang bisa menerima paket-paket ini. Dua dari tiga sudah cukup. Semoga berhasil, dan semoga para dewa menyertaimu!"}
+{"key":"142.0","src":"c6820cb57faac0b1","status":"draft","text":"Aku membawa kiriman khusus untuk Godbert Manderville. Rupanya ia gemar sekali tembikar dari Thorne Dynasty dan memborong semua yang bisa ditemukannya. Tapi kegemaran itu menarik perhatian orang-orang tak beres."}
+{"key":"143.0","src":"3313c9be4d1eb31f","status":"draft","text":"Pakai topi pengantar?"}
+{"key":"143.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"143.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"144.0","src":"42a78e1872102574","status":"draft","text":"Hebat! Sudah kutandai di petamu lokasi tiga petugas Gold Saucer yang harus menerima paket-paket ini. Pastikan masing-masing mendapat satu. Semoga berhasil, dan semoga para dewa menyertaimu!"}
+{"key":"145.0","src":"6514115f335d491e","status":"draft","text":"Kau harus rileks. Goyanganmu terlalu gemetaran."}
+{"key":"146.0","src":"c995f12fae5810c7","status":"draft","text":"Kenapa keningmu berkerut? Cuma ada empat gerakan yang perlu dihafal."}
+{"key":"147.0","src":"0c2f93a4fe8c407f","status":"draft","text":"Langkah pertama menuju sukses adalah konsentrasi. Langkah pertama menuju konsentrasi adalah berkonsentrasi!"}
+{"key":"148.0","src":"8caebbc79df6778e","status":"draft","text":"Bakatmu sungguh langka...dan aku mengatakannya bukan semata-mata karena dibayar oleh majikanku yang murah hati, Manderville & Manderville."}
+{"key":"149.0","src":"e98789ed7f2c93df","status":"draft","text":"Kau tahu apa yang membedakan penari bagus dari penari hebat? Keanggunan. Tanpa keanggunan, kita tak ubahnya opo-opo yang melempar tahi dari pohon."}
+{"key":"150.0","src":"17981605d2de8d23","status":"draft","text":"<italic(1)>Menjelaskan<italic(0)> cara menari itu sama mustahilnya dengan <italic(1)>menjelaskan<italic(0)> cara mencintai. Tidak, kau harus merasakannya dengan matamu, dengan hatimu."}
+{"key":"151.0","src":"a5dd8dbcc3fe62cd","status":"draft","text":"Langkah-langkahnya sama sekali tidak asal. Sang koreografer menghabiskan berbulan-bulan menyempurnakan urutannya demi menuturkan kisahnya."}
+{"key":"152.0","src":"f89b45eaf51d4a82","status":"draft","text":"Kau mungkin terampil menari, tapi kurasakan kau belum punya gairah untuk menjadi bintang sejati."}
+{"key":"153.0","src":"ee174e62d563d1bb","status":"draft","text":"Pejamkan mata dan rasakan irama berdenyut menembus jiwamu...... Hm? Mana bisa menghafal gerakan dengan mata terpejam? Benar juga, sih."}
+{"key":"154.0","src":"419a31689b1d57e1","status":"draft","text":"Kaki kanan maju ke depan... Kaki kanan mundur ke be─ Hei! Tak lihatkah kau aku sedang berkonsentrasi!?"}
+{"key":"155.0","src":"9d16400eb73a7c98","status":"draft","text":"Jadi, kaupikir kau bisa menari? Coba yang ini!"}
+{"key":"156.0","src":"2a1f78dbf1aa052f","status":"draft","text":"Patah semangat? Aku mengerti. Tapi jangan percaya kalau ada yang bilang menari itu cuma soal gerakan yang benar......gerakannya harus SEMPURNA! Satu! Dua! Tiga! Empat!"}
+{"key":"157.0","src":"696af8001abbd05e","status":"draft","text":"Biaya masuk balapan ini <kilo(lnum1,\\,)> MGP.<br>MGP milikmu saat ini: <kilo(lnum2,\\,)>. Lanjutkan?"}
+{"key":"157.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"157.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"158.0","src":"a44281dd9ba8779b","status":"draft","text":"Selamatkan anak chocobo?"}
+{"key":"158.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"158.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"159.0","src":"a44281dd9ba8779b","status":"draft","text":"Selamatkan anak chocobo?"}
+{"key":"159.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"159.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"160.0","src":"635360c61c8bfc7c","status":"draft","text":"Manderville Lounge menyediakan aneka minuman istimewa: anggur, air, anggur campur air, dan racikan asli Gold Saucer─air campur anggur."}
+{"key":"161.0","src":"587184736b9cebb7","status":"draft","text":"Kadang kupikir pemilik menempatkanku di sini hanya supaya aku terpaksa terus-menerus memandangi pergulatan tonjolan di balik celana dalam patung berkilau itu."}
+{"key":"162.0","src":"aa3326c5b556b182","status":"draft","text":"Di mata orang awam, aku mungkin tampak bersembunyi di sini demi menghindari setumpuk tugasku sebagai petugas Gold Saucer. Jadi, sebelum kau berpikir aku merugikan tempat terhormat ini, silakan segera berlalu, dan kembalilah hanya setelah matamu tidak awam lagi."}
+{"key":"163.0","src":"6d4d163767fa6ca7","status":"draft","text":"Bantu petualang itu?"}
+{"key":"163.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"163.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"164.0","src":"e04f0385b275db7a","status":"draft","text":"Bisa kamu percaya? Ada imp berwatak meragukan dan berwujud lentur menyusup ke Gold Saucer, dan sekarang ia di sekitar sini, berpura-pura jadi <italic(1)>aku<italic(0)>."}
+{"key":"165.0","src":"00977b743e233278","status":"draft","text":"Maukah kamu melacak penipu lancang itu dan melempar brightash ini ke mukanya? Penyamarannya akan langsung luntur...asalkan orangnya benar."}
+{"key":"166.0","src":"33a8f62964dde057","status":"draft","text":"Eh...bisa bantu? Ada imp yang <italic(1)>meniru<italic(0)> aku. Bukan cuma tingkahku, ya─semuanya disalin, dari kepala sampai bokong sampai...yah, kau pahamlah."}
+{"key":"167.0","src":"67120d76d37f18ca","status":"draft","text":"Aku nggak rela anu...eh, penampilanku dijadikan bahan tertawaan voidsent! Kalau kau mau, cari bajingan itu dan lempar dia dengan brightash. Biar kelihatan ukuran aslinya!"}
+{"key":"168.0","src":"b8deeabef5a07350","status":"draft","text":"Boleh minta waktumu sebentar? Aku ditugasi mencari imp yang keluyuran di sini, tapi bajingan sialan itu menyamar jadi <italic(1)>aku<italic(0)> dan lari ke tengah kerumunan."}
+{"key":"169.0","src":"51e521987d5e20ef","status":"draft","text":"Brightash ini cukup untuk melunturkan penyamarannya, tapi aku khawatir tugas ini terlalu berat untuk satu orang. Bagaimana? Kalau kau mau membantu, kuperingatkan: buruan kita <italic(1)>persis<italic(0)> seperti aku. Periksalah para pengunjung Gold Saucer dengan sangat hati-hati."}
+{"key":"170.0","src":"a61c1305db52a65e","status":"draft","text":"Cepat! Kamu lihat aku? Bukan aku yang <italic(1)>aku<italic(0)>, tapi aku yang <italic(1)>satunya<italic(0)>─<italic(1)>aku<italic(0)> yang pura-pura jadi aku, paham? Imp! Kita harus menemukan dia─aku─sebelum aku─dia─berbuat sesuatu yang mengerikan, misalnya...misalnya membeli tiket Mini Cactpot-ku!"}
+{"key":"171.0","src":"ce19f6ad85fa6ddf","status":"draft","text":"Kalau kebetulan kamu melihatku─melihatnya─berkeliaran di Gold Saucer, pakai brightash yang kebetulan ada di kantongku─bukan, kantongnya─bukan, kantongku. Jangan tanya aku, atau dia, dari mana asalnya atau bagaimana cara kerjanya, lakukan saja!"}
+{"key":"172.0","src":"1735604b2fac8ec1","status":"draft","text":"Permisi, <if(gnum4,Nona,Tuan)>, saya sangat membutuhkan bantuan. Ada imp yang <italic(1)>teramat<italic(0)> mahir menyamar, mengambil wujud saya, dan bertingkah sungguh tidak pantas. Ini tidak bisa dibiarkan."}
+{"key":"173.0","src":"95fcf15679db038d","status":"draft","text":"Untungnya, brightash ini bisa meluruskan keadaan. Lemparkan ke wajah peniru saya, dan kebenaran akan terungkap bagi semua orang!"}
+{"key":"174.0","src":"f231967888d562d8","status":"draft","text":"Sudah dengar!? Katanya ada imp yang menyusup ke Gold Saucer dan meniru para pengunjung. Saya kira itu cuma bualan, sampai saya melihat wanita yang serupa dengan saya─sampai ke hal terkecil!"}
+{"key":"175.0","src":"954aa306065ab324","status":"draft","text":"Staf di sini berbaik hati memberi saya abu khusus yang konon bisa melunturkan penyamarannya, tapi setan-setan kecil itu membuat saya merinding... Bisakah Anda mencarinya untuk saya? Ingat: makhluk itu <italic(1)>persis<italic(0)> seperti saya!"}
+{"key":"176.0","src":"9f046fb348b81c57","status":"draft","text":"Permisi, Sayang, kamu lihat gadis yang mirip banget sama aku? Ada imp maling berkeliaran, dan wajahku yang dicurinya!"}
+{"key":"177.0","src":"e3df27a0801b04da","status":"draft","text":"Bantu aku mencarinya, ya? Cukup pakai sedikit brightash ini, kulit kasarnya pasti langsung kelihatan!"}
+{"key":"178.0","src":"e304647b9018d54b","status":"draft","text":"P-Permisi, <if(gnum4,Nona,Tuan)>? Saya tahu ini terdengar aneh, tapi...saya butuh bantuan untuk menemukan diri saya."}
+{"key":"179.0","src":"157e92ac5ba4d213","status":"draft","text":"Bukan, bukan soal mencari jati diri. Ada imp hina yang mengambil wujud saya dan berbuat onar di Gold Saucer! Brightash ini mestinya bisa membongkarnya, tapi mohon hati-hati memilih sasaran. Saya khawatir abunya tidak cukup untuk dua kali."}
+{"key":"180.0","src":"88bc8d9c0021702d","status":"draft","text":"Konon di dalam kata impostor ada i-m-p. Entahlah, aku tak bisa baca. I-m-p itu bacanya apa, ya? Imp!? Dari mana kau tahu ada imp yang menyihir dirinya jadi persis aku dan mengacau di seluruh Gold Saucer?"}
+{"key":"181.0","src":"a93a7009f7f887ff","status":"draft","text":"Tak apa. Kalau kau sudah tahu, mungkin kau bisa membantu. Bawa brightash ini dan lempar ke mata wanita tercantik <italic(1)>kedua<italic(0)> di sini─dialah penipu yang mencuri wajahku!"}
+{"key":"182.0","src":"b96b61b6dc35b7db","status":"draft","text":"Mungkin ini terdengar aneh, tapi pernahkah kamu bertemu aku? Bukan “aku” yang ini, maksudku, tapi orang yang mirip aku. Dan “orang” yang kumaksud itu imp yang pura-pura jadi aku. Kalau belum, mau bantu aku mencarinya?"}
+{"key":"183.0","src":"032c3d0209599978","status":"draft","text":"Kalau kamu merasa sudah menemukannya, pakai brightash ini untuk memaksanya menunjukkan wujud asli. Kamu mau bantu, kan? Tolong bilang mau..."}
+{"key":"184.0","src":"28107c6bc47c7bb4","status":"draft","text":"Argh, di mana makhluk sialan itu!? Hm? Oh, ada imp yang merasa lucu kalau menyamar jadi orang Hyur dan merusak nama baiknya. Ya, orang itu aku."}
+{"key":"185.0","src":"71f4c7f9173f2100","status":"draft","text":"Entah bagaimana ia bisa masuk, tapi aku punya kejutan untuk memancingnya keluar. Ini, carilah dan pakai brightash ini pada si peniru. Tapi hati-hati: kulihat ada beberapa pemuda di sini yang, um, seleranya sama denganku soal pakaian."}
+{"key":"186.0","src":"a257335b0195f6d3","status":"draft","text":"Terkutuklah voidsent keji itu! \\<menghela napas> Maafkan saya, <if(gnum4,Nona,Tuan)>. Tadi saya mengejar seekor imp, lalu ia berubah menjadi saya dan lenyap di tengah keramaian."}
+{"key":"187.0","src":"0d3f0810a0c492f9","status":"draft","text":"Saya khawatir buruan saya sudah lolos. Sayang sekali. Padahal hanya perlu sepasang mata tajam dan sejumput brightash untuk menyingkap wujud aslinya. Sudikah Anda membantu saya, kawan?"}
+{"key":"188.0","src":"495200e690001188","status":"draft","text":"Ke mana perginya imp terkutuk itu─ Oh, halo, kawan. Mau membantu? Monster kecil itu hampir kutangkap, tapi tahu-tahu aku terpikat oleh mata yang berbinar dan bibir yang mengundang. Tak perlu ditanya, ia pun lolos."}
+{"key":"189.0","src":"5f144feb7c03e770","status":"draft","text":"Ia mirip sekali denganku, tapi brightash ini cukup untuk melunturkan penyamarannya. Waktu kita sempit, <if(gnum4,Nona manis,Tuan yang baik)>. Ketampananku seorang saja sudah membuat negeri ini penuh sesak. Dua dari aku rasanya sungguh berlebihan."}
+{"key":"190.0","src":"14abae1f2f7fcc38","status":"draft","text":"Terkutuklah imp busuk itu sampai ke neraka ketujuh! Keparat itu sudah di genggamanku, eh, tahu-tahu dia nyolong rupaku macam melorotin celana dalam perempuan sundal!"}
+{"key":"191.0","src":"b6724ea449da7e2a","status":"draft","text":"Orang-orang Gold Saucer ini kasih aku sesuatu buat membongkar samarannya, tapi tiap kali kudekati, dia ngacir ke pojok lain labirin sialan ini. Ah, tapi kalau kau, dia mungkin nggak sadar. Bantu aku, ya?"}
+{"key":"192.0","src":"f0807109a50a4ca9","status":"draft","text":"Hei, dengar! Sebaiknya kau hati-hati. Ada imp yang menyamar jadi pengunjung. Aku tahu betul─belum lima menit lalu kulihat <italic(1)>diriku sendiri<italic(0)> di tengah kerumunan!"}
+{"key":"193.0","src":"01c6f2e14f7c545d","status":"draft","text":"Entah apa yang akan diperbuatnya kalau tidak kita hentikan. Tapi aku punya senjata ampuh: sekantong brightash. Mau bantu aku mencarinya?"}
+{"key":"194.0","src":"1f926397202e3e5c","status":"draft","text":"Permisi, <if(gnum4,Nona,Tuan)>? Pernah lihat aku? Maksudku, lihat orang yang <italic(1)>persis sepertiku<italic(0)>? Ada imp di sekitar sini, dan ia memakai wajah<italic(1)>ku<italic(0)> serta baju<italic(1)>ku<italic(0)>!"}
+{"key":"195.0","src":"92270dde3815c89e","status":"draft","text":"Tolong bawa brightash ini dan lemparkan ke...ke...maling mode itu! Tapi kuperingatkan, mungkin ada beberapa orang tak bersalah di sini yang cuma mencoba─dan gagal─meniru gaya khasku."}
+{"key":"196.0","src":"3cec9e433d19a091","status":"draft","text":"Di mana? Di mana imp kecil <italic(1)>jahat<italic(0)> itu!? Akan kucabik-cabik karena berani menyamar jadi aku!"}
+{"key":"197.0","src":"33e74f7df3cb8551","status":"draft","text":"Biasanya, lalat pun tak tega kusakiti. Tapi bagaimana kalau aku yang disalahkan atas ulahnya? Aku tak sanggup nama baikku ternoda! Tolong, pakai brightash ini untuk membongkar peniru itu─sebelum aku jadi penjahat gara-gara dia!"}
+{"key":"198.0","src":"3aa56b66356d9def","status":"draft","text":"Kakak lihat, nggak? Lihat, nggak? Aku mengejar imp nakal itu, dan hampir dapat, sungguh. Aku dibuatnya berputar-putar keliling Gold Saucer, terus, pas mau kutangkap, dia menyamar jadi aku dan masuk ke kerumunan."}
+{"key":"199.0","src":"1e459ee0c8a9eb33","status":"draft","text":"Kakak mau bantu aku mencarinya, ya, ya? Kalau pakai brightash ini, dia bakal berubah lagi, jadi gampang ditangkap! Imp itu persis seperti aku, jadi lihat aku <italic(1)>baik-baik<italic(0)> dulu sebelum pergi, hihihi."}
+{"key":"200.0","src":"a7f4ab0d78d209d0","status":"draft","text":"Bukan! Bukan aku yang merapal Blizzard ke dudukan jamban, dan <italic(1)>bukan<italic(0)> aku yang menaruh telur ninki nanka di tong anggur gratis! Itu ulah imp terkutuk itu! Dia menyamar jadi persis sepertiku!"}
+{"key":"201.0","src":"a88db87ca0a37778","status":"draft","text":"Sekantong brightash kubeli dengan MGP terakhirku demi membongkar samaran imp itu, tapi sampai sekarang si keparat belum juga ketemu, dan abuku tinggal sejumput. Mungkin aku cuma mabuk gemerlap lampu Gold Saucer, tapi firasatku bilang semuanya harus kupertaruhkan padamu."}
+{"key":"202.0","src":"66bd6baad377c3e7","status":"draft","text":"Sudah kucari imp itu <italic(1)>ke mana-mana<italic(0)>, tapi ia selalu selangkah di depan! Kamu tahu siapa yang kumaksud, kan? Si bandel yang berjingkrak-jingkrak di Gold Saucer dengan rupaku, siapa lagi!"}
+{"key":"203.0","src":"b269a37d8c809ff0","status":"draft","text":"Jadilah anak baik dan bantu aku, ya? Berdiri saja aku hampir tak kuat, apalagi mencari. Temukan aku─aku yang <italic(1)>satunya<italic(0)>─dan lempar brightash ini ke wajahnya. Tamatlah permainannya."}
+{"key":"204.0","src":"5a79416f87324419","status":"draft","text":"Ada imp lepas di Gold Saucer! Makhluk itu sudah kusudutkan, tapi lalu ia berubah menjadi wanita Elezen yang luar biasa jelita. Wah, rasanya seperti menatap cermin!"}
+{"key":"205.0","src":"1bf41f61ed01214b","status":"draft","text":"Aku sungguh tak tega melempar abu sihir ke parasku sendiri yang sempurna...jadi kaulah yang harus melakukannya. Gelar “yang tercantik di antara semuanya” cukup untuk satu orang."}
+{"key":"206.0","src":"2209e76cceddf4e0","status":"draft","text":"Kawan, dengarkanlah aku sejenak. Aku datang memburu imp yang telah meniru rupaku dengan sempurna, hingga ilm terakhir."}
+{"key":"207.0","src":"17f622c3e2f77cf6","status":"draft","text":"Kuminta kau mencari iblis ini dan melunturkan samaran kejinya dengan menaburkan brightash padanya!"}
+{"key":"208.0","src":"cdb4d89660fa21bd","status":"draft","text":"Kau tidak melihat aku di tempat lain di sekitar sini, kan? Ada imp sialan yang mengambil wujudku, dan hanya the Twelve yang tahu keonaran apa yang diperbuatnya. Bisa bantu aku melacaknya?"}
+{"key":"209.0","src":"3a6fc36ffdf36e87","status":"draft","text":"Brightash ini cukup untuk melunturkan samarannya, tapi pakai hanya pada orang yang <italic(1)>persis<italic(0)> sepertiku. \\<menghela napas> Aku baru lega kalau kekonyolan ini sudah beres."}
+{"key":"210.0","src":"a4ed8ece1f49ca37","status":"draft","text":"Aku tak punya waktu maupun kesabaran untuk berbasa-basi dengan petualang jelata...kecuali kau bisa membantuku memburu imp licik yang mencuri identitasku dan memakainya untuk merusak kreditku di Gold Saucer."}
+{"key":"211.0","src":"f9436e5ff26f136a","status":"draft","text":"Temukan tiruan tanpa cela ini dan singkap tabir dustanya dengan melempar segenggam brightash ke kakinya. Selebihnya urusan penjaga Gold Saucer."}
+{"key":"212.0","src":"1246df55569294f6","status":"draft","text":"Sialan imp itu, dia mencuri jiwaku! Dan sekarang katanya dia petentengan di Gold Saucer, berbuat sesukanya!"}
+{"key":"213.0","src":"d599d36e0c8d3aad","status":"draft","text":"Tapi dia bakal kena batunya, sudah kuatur! Aku dapat brightash─carikan dia untukku, terus gosokkan ke mukanya! Gimana!?"}
+{"key":"214.0","src":"d80c64eb812bae68","status":"draft","text":"Aku lagi ngejar hama dari void yang bikin rusuh di sini, eh, si kecil itu mendadak membesar jadi Roegadyn raksasa sialan."}
+{"key":"215.0","src":"09c1f1960c4cd75a","status":"draft","text":"Si keparat lolos waktu aku bengong melihat muka jelekku sendiri menyeringai balik. Mending kau yang bawa brightash ini dan bereskan imp itu. Aku nggak perlu diingatkan betapa jeleknya aku..."}
+{"key":"216.0","src":"765d4f65948d6e47","status":"draft","text":"Kau dengar ada imp pengubah wujud berkeliaran? Tadinya nggak kupikirkan, soalnya tempat ini penuh orang yang mirip aku. Sampai aku ketemu kembaranku sendiri. Sialan, saking kagetnya aku nggak sempat menangkapnya!"}
+{"key":"217.0","src":"0199bbb1d5e1e3ef","status":"draft","text":"Nah, aku punya brightash buat bikin voidsent itu ketahuan belangnya. Aku butuh kawan buat melemparnya─setelah menemukan si bajingan di lautan orang ini. Jadi, gimana? Mau melemparnya untukku?"}
+{"key":"218.0","src":"b686581ac41002d7","status":"draft","text":"Apa kau kebetulan lihat imp berlarian? Kurasa tidak, soalnya si brengsek itu menyamar jadi aku. Aku berterima kasih kalau kau mau bantu mencarinya. Seharian sudah kucari, tapi aku belum berhasil menemukan diriku di kerumunan."}
+{"key":"219.0","src":"90321eb3d187d302","status":"draft","text":"Dia tak bisa sembunyi lagi setelah kau pakai brightash ini, tapi hati-hati memilih sasaran. Kurasa tak ada orang yang senang mukanya ditaburi benda itu."}
+{"key":"220.0","src":"2d961ff7f4656ba9","status":"draft","text":"Pernah lihat imp? Aku pernah. Matanya besar dan bulat macam mata Sea Wolf. Bibirnya abu-abu dan monyong macam bibir Sea Wolf. Bahunya berotot dan lebar...macam bahu Sea Wolf. Singkatnya, dia itu kembaran sialan orang yang lagi bicara ini."}
+{"key":"221.0","src":"e87eaf5f3ec1f1ec","status":"draft","text":"Nah, mana bisa orang tidur nyenyak kalau kembarannya keluyuran bikin segala macam rusuh? Makanya kuminta tolong semua tuan dan nona yang kutemui. Pakai brightash ini buat menguliti imp itu dari rupaku, biar aku bisa tidur tenang lagi."}
+{"key":"222.0","src":"48d94c6c6364df16","status":"draft","text":"Hei kau, petualang! Kau lihat Hellsguard lain yang persis seperti aku? Ada imp terkutuk yang hobi menyamar jadi orang, dan akulah korban terbarunya!"}
+{"key":"223.0","src":"ab112cb6df8a6187","status":"draft","text":"Samaran bajingan kecil itu sempurna sampai ke detailnya─tapi justru <italic(1)>itulah<italic(0)> yang akan mencelakakannya. Kalau ketemu, pakai brightash ini untuk melunturkannya. Tapi hati-hati─abuku cuma cukup untuk sekali lempar!"}
+{"key":"224.0","src":"1d3d19d582e0e332","status":"draft","text":"Hei, kau! Aku butuh bantuan! Ada imp yang mengambil wujudku, dan sekarang ini mungkin ia sedang menumpuk utang besar atas namaku."}
+{"key":"225.0","src":"ee4bd34b00291ee9","status":"draft","text":"Dompetku sudah cukup menderita! Cepat, bawa brightash ini dan bongkar kedok setan itu sebelum ia membuatku bangkrut!"}
+{"key":"226.0","src":"3a7659a413a41620","status":"draft","text":"Coba lagi, <if(gnum4,perempuan setan,anak sundal)> keparat, dan kucungkil matamu lalu kujejalkan ke pantatmu dalam-dalam, sampai kau bisa lihat belati yang kutancapkan di perutmu."}
+{"key":"227.0","src":"379951415b0c8794","status":"draft","text":"Ini... Ini asap!? \\<terkesiap> Dramatis sekali! Sungguh, mereka tidak tanggung-tanggung!"}
+{"key":"228.0","src":"d3e205692474ec13","status":"draft","text":"Kukira aku sudah tahu semua permainan di Gold Saucer... \\<batuk>"}
+{"key":"229.0","src":"278c5ae3d5b1e3f9","status":"draft","text":"O-Omong kosong apa ini!? Astaga, kau─kaulah imp itu!<br>Terkutuk kau, terkutuk! Biar kupanggil penjaga supaya ulahmu berhenti!"}
+{"key":"230.0","src":"8d3605e29a5d3716","status":"draft","text":"\\<batuk> \\<terengah> Tahu tidak, ada...\\<batuk>...cara yang lebih baik untuk menarik perhatian wanita... \\<terengah>"}
+{"key":"231.0","src":"fc7979a2faa8d0b5","status":"draft","text":"Kau orang ketujuh belas yang melakukannya hari ini! Apa sih salahku sampai begini!?"}
+{"key":"232.0","src":"8aa0f402efa3701c","status":"draft","text":"\\<batuk> \\<batuk> Wah...meriah sekali! Tapi lain kali tolong beri tahu dulu, ya."}
+{"key":"233.0","src":"ca059149b8d3e365","status":"draft","text":"\\<batuk> \\<batuk><br>...Sudah puas sekarang? Ada saja cara aneh orang menunjukkan rasa iri..."}
+{"key":"234.0","src":"47857dbed6ee0592","status":"draft","text":"Apa...apa aku pernah berbuat salah padamu, kawan? Kenapa kau lakukan ini?"}
+{"key":"235.0","src":"71100716dbeea3f4","status":"draft","text":"Aaahhh! Aku tahu Gold Saucer tempat bersenang-senang, tapi ini...ini keterlaluan!"}
+{"key":"236.0","src":"87f29d90112836ed","status":"draft","text":"Kurang ajar!"}
+{"key":"237.0","src":"29c8d814795e41cb","status":"draft","text":"Apa-apaan─ Oh, aku paham! Ini untuk keberuntungan, ya? Terima kasih, <if(gnum4,Nona,Tuan)>! Boleh minta lagi?"}
+{"key":"238.0","src":"ee96e51fc9430745","status":"draft","text":"...Ini bagian dari pertunjukan atau gimana? Di sini memang nggak pernah ketebak apa yang muncul berikutnya..."}
+{"key":"239.0","src":"bcaf66c3da54d658","status":"draft","text":"S-Sialan, kau pikir kau lagi main apa, hah!?"}
+{"key":"240.0","src":"11900be5d9471f78","status":"draft","text":"Wah, tunggu dulu, <if(gnum4,Nona,Nak)>. Apa ini? Kalau mau main-main, cari teman lain saja."}
+{"key":"241.0","src":"3384b4b55750bbb5","status":"draft","text":"Itu brightash? Ibuku tersayang, semoga the Twelve memberkati jiwanya yang penuh sifilis, dulu suka mengoleskannya ke pantat kami kalau lecet kena popok. Baunya nggak bakal kulupa─macam daun bawang gosong direndam cuka."}
+{"key":"242.0","src":"a412acded4ea6c0f","status":"draft","text":"\\<batuk> \\<batuk> Dari semua keajaiban yang dijanjikan Gold Saucer, brightash di mata bukan salah satunya..."}
+{"key":"243.0","src":"29e31accc0247f78","status":"draft","text":"Sudah kurasa ada mata yang mengawasiku. Jadi kau mengincarku untuk...lelucon ini, ya?"}
+{"key":"244.0","src":"b86d010b5ab9a02a","status":"draft","text":"Aku paling benci rasanya ditatap terus..."}
+{"key":"245.0","src":"6e067ddb53a26f7b","status":"draft","text":"Kenapa banyak sekali orang menatapku hari ini? Memangnya kepalaku tumbuh satu lagi...?"}
+{"key":"246.0","src":"ac1b6ab4fb32075f","status":"draft","text":"Nggak ada yang bikin orang merasa hebat macam berjudi! Eh...kenapa kau melototiku?"}
+{"key":"247.0","src":"efaf774831e693b0","status":"draft","text":"Enak juga sesekali rehat dari hiruk pikuk bertualang. Tapi kalau kabarnya benar, ada imp yang menyusup ke Gold Saucer. Cuma kabar burung...kan?"}
+{"key":"248.0","src":"0e6c155376540886","status":"draft","text":"Kenapa aku selalu merasa ada yang mengawasiku...dan aku tak punya privasi? Oh, oh, oh...malangnya aku."}
+{"key":"249.0","src":"702e29499e2acf1e","status":"draft","text":"Kalau tampil rupawan itu kejahatan, aku mengaku─akulah pelakunya. Dengan rendah hati kuterima hukuman apa pun darimu."}
+{"key":"250.0","src":"92a1acaa2ac0f77a","status":"draft","text":"Apa yang kulakukan sampai menarik perhatian sebanyak ini...?"}
+{"key":"251.0","src":"b41072a37344a1c9","status":"draft","text":"Di sini gampang banget lupa waktu! Kamu juga merasa begitu, Sayang?"}
+{"key":"252.0","src":"02e6feada37945fe","status":"draft","text":"Ada imp bersembunyi di Gold Saucer? Ngeri sekali!"}
+{"key":"253.0","src":"1173ac69b07b65fb","status":"draft","text":"Pengagum lain yang datang menikmati pesonaku? Jangan menatap terlalu lama, nanti kau terbakar!"}
+{"key":"254.0","src":"f6c8708965789130","status":"draft","text":"Rasanya aku bisa menghabiskan seharian di sini. Begitu banyak yang bisa kulihat, kulakukan, dan dilakukan padaku..."}
+{"key":"255.0","src":"f8caef0eec03803a","status":"draft","text":"Apa aku melanggar aturan berpakaian? Sudah kuduga, mestinya kupakai celana kulit coeurl itu..."}
+{"key":"256.0","src":"1f51afc1f53d80b0","status":"draft","text":"Ada kehadiran aneh yang membuat bulu kudukku berdiri..."}
+{"key":"257.0","src":"9d951fbdcb7d7a5b","status":"draft","text":"Kudengar belakangan ini ada yang mengacau di Gold Saucer. Bisa kamu percaya? Padahal banyak hiburan di sini, mestinya mereka punya kesibukan yang lebih baik."}
+{"key":"258.0","src":"bca656fbb97db694","status":"draft","text":"Beberapa jam di Manderville Lounge, menenggak ale macam air─nah, itu baru yang kubutuhkan."}
+{"key":"259.0","src":"6056a43c72643d6b","status":"draft","text":"Di sini seru sekali! Oh, tapi habis ini ke mana, ya?"}
+{"key":"260.0","src":"dec1841da8a41a85","status":"draft","text":"Aku bisa bermain di tempat ini seharian penuh. Hiburan apa lagi yang akan kucoba...?"}
+{"key":"261.0","src":"fe2df9342730881c","status":"draft","text":"Percaya, tidak, kabar soal imp itu? Bikin kesenanganku berkurang saja."}
+{"key":"262.0","src":"a40f87aa84cb10b7","status":"draft","text":"Pernahkah kau merasa seperti sedang diawasi?"}
+{"key":"263.0","src":"2fce989c55457b7a","status":"draft","text":"Aku kenal sorot mata itu. Kau sama saja seperti yang lain, kan!?"}
+{"key":"264.0","src":"117efbe9a523b6b9","status":"draft","text":"Semuanya begitu...begitu ramai! Lampunya, musiknya, bahkan─ \\<tersedu> \\<tersedu> ─ya, baunya pun pesta bagi pancaindra!"}
+{"key":"265.0","src":"7e727c5012d91218","status":"draft","text":"Tak ada yang seberat tatapan pengagum yang menggebu-gebu..."}
+{"key":"266.0","src":"c70925784d04c962","status":"draft","text":"Kurasakan mata-mata tertuju padaku, entah kenapa... Apa aku menarik perhatian?"}
+{"key":"267.0","src":"0cf12e4c27504b8e","status":"draft","text":"Ada yang bisa kubantu? Sungguh, semua orang menatapku aneh hari ini... Ada sesuatu di wajahku? Atau jangan-jangan ada yang salah dengan bajuku?"}
+{"key":"268.0","src":"17c678ceceafc3c6","status":"draft","text":"Berlama-lama lagi di sini, kupanggil penjaga."}
+{"key":"269.0","src":"359e759cb55e0352","status":"draft","text":"Gwahahaha! Sialan, tempat ini gila betul!"}
+{"key":"270.0","src":"ce6b54c53a541de8","status":"draft","text":"Kenapa rasanya aku lagi dipelototi, ya...?"}
+{"key":"271.0","src":"0ae4c4f42b947163","status":"draft","text":"Eh? Har har, sudah kuduga, cepat atau lambat orang bakal mengenaliku. Kau mau tanda tanganku, ya?"}
+{"key":"272.0","src":"288a869b59363215","status":"draft","text":"Ada yang aneh sama tempat ini. Tapi apa, ya, susah kujelaskan..."}
+{"key":"273.0","src":"5c6bfb366c1f6285","status":"draft","text":"Lagi cari imp sialan itu, ya? Kabari aku kalau ketemu, ya? Biar kuremukkan jidat kecilnya macam kenari Gridania."}
+{"key":"274.0","src":"546e20a81f36747a","status":"draft","text":"Jadi inilah Manderville Gold Saucer yang tersohor. “Manderville” dan “gold” aku paham, tapi kenapa “saucer”?"}
+{"key":"275.0","src":"197de3f5d3219924","status":"draft","text":"Bisa kurasakan mata serakah mereka tertuju padaku! Aku memang kaya mendadak di Gold Saucer, tapi kemenanganku takkan kubagi!"}
+{"key":"276.0","src":"e912bc76bf9ecbd3","status":"draft","text":"Ikuti acara?"}
+{"key":"276.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"276.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"277.0","src":"e912bc76bf9ecbd3","status":"draft","text":"Ikuti acara?"}
+{"key":"277.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"277.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"278.0","src":"dc3eb222ba35e552","status":"draft","text":"\\<bergidik> Orang...kenapa harus orang..."}
+{"key":"279.0","src":"fb2428c6c18fbd7b","status":"draft","text":"Imp? Di Gold Saucer? Omong kosong. Mana mungkin penjaga membiarkan makhluk kotor begitu masuk."}
+{"key":"280.0","src":"e6537bccb712bd25","status":"draft","text":"Sudikah Anda menyingkir sedikit? Saya sedang melakukan eksperimen penting tentang sifat-sifat void."}
+{"key":"281.0","src":"80bcd1795a17b427","status":"draft","text":"Sederhananya: kalau rating chocobo Anda naik, ia boleh ikut balapan di kelas yang lebih tinggi. Namun, kalau Anda ingin tahu lebih banyak..."}
+{"key":"282.0","src":"410ee8d8afd7bf12","status":"draft","text":"Kemenangan tidak selalu milik yang tercepat, oh tidak! Sering kali, yang menang adalah joki yang cermat memakai item yang didapatnya selama balapan."}
+{"key":"283.0","src":"4a997c29413ee960","status":"draft","text":"Ingin membekali diri dengan sedikit pengetahuan? Bagus! “Mengetahui adalah separuh kemenangan,” kata orang."}
+{"key":"284.0","src":"835f92a52248e336","status":"draft","text":"Seperti item balap, ability balap bisa memberi keuntungan besar bila dipakai dengan cakap."}
+{"key":"285.0","src":"3b7710061b1de000","status":"draft","text":"Balap chocobo resmi diadakan di alam terbuka, jadi bergantung pada kehendak cuaca. Namun, chocobo tertentu justru bisa memanfaatkannya."}
+{"key":"286.0","src":"7e58ebc2ac3a8281","status":"draft","text":"Dengan biaya kecil, Anda pun bisa merasakan serunya bertanding─dan barangkali nikmatnya kemenangan!"}
+{"key":"287.0","src":"19af856b614577e9","status":"draft","text":"Selain itu, setiap joki hanya bisa mendaftarkan satu chocobo balap."}
+{"key":"288.0","src":"8c3e096b4989ea35","status":"draft","text":"Karena itu, kalau Anda ingin memacu chocobo lain di balapan, pensiunkan dulu chocobo yang sekarang sebelum mendaftarkan yang baru."}
+{"key":"289.0","src":"492cb45f63d08f92","status":"draft","text":"Kalau Anda ingin ikut balapan, saya akan menyodorkan pilihan yang sesuai dengan rating Anda. Setelah menentukan kelas dan lintasan, tinggal bayar biayanya dan tunggu."}
+{"key":"290.0","src":"57f028a0bb5e716f","status":"draft","text":"Seiring bertambahnya pengalaman, chocobo Anda akan makin kuat dan rank-nya naik. Dengan begitu, rating-nya juga naik, yaitu ukuran yang lebih menyeluruh atas kemampuan chocobo Anda."}
+{"key":"291.0","src":"a6a09f043141c470","status":"draft","text":"Rating yang lebih tinggi membuka jalan ke balapan bergengsi di kelas yang lebih tinggi. Namun, sebaliknya juga berlaku─chocobo dengan rating tinggi tidak boleh ikut di kelas bawah."}
+{"key":"292.0","src":"f0853e96a566f9c6","status":"draft","text":"Untuk melihat rating chocobo balap Anda, pilih <colortype(500)><edgecolortype(501)>Karakter<edgecolortype(0)><colortype(0)> dari menu utama, lalu <colortype(500)><edgecolortype(501)>Gold Saucer<edgecolortype(0)><colortype(0)>, kemudian pilih <colortype(500)><edgecolortype(501)>Chocobo<edgecolortype(0)><colortype(0)> di dalam jendelanya."}
+{"key":"293.0","src":"1e7ed1d4fd7807b2","status":"draft","text":"Kalau Anda mempertimbangkan pergantian itu, pedagang chocobo di Moogle's Gift Mounts bisa menunjukkan beberapa anak chocobo."}
+{"key":"294.0","src":"75d4fe4d39a153d1","status":"draft","text":"Item balap ini tersebar di setiap lintasan. Buka mata lebar-lebar dan ambil kalau bisa!"}
+{"key":"295.0","src":"32a541d15a1b1b56","status":"draft","text":"Item balap otomatis masuk ke hotbar Anda, dan bisa dipakai untuk membantu diri sendiri atau menghambat lawan."}
+{"key":"296.0","src":"0c249bd108850cbb","status":"draft","text":"<colortype(500)><edgecolortype(501)>Choco Potion<edgecolortype(0)><colortype(0)><br>Seketika memulihkan stamina sebesar 10%."}
+{"key":"297.0","src":"824c123776ff7da7","status":"draft","text":"<colortype(500)><edgecolortype(501)>Stamina Tablet<edgecolortype(0)><colortype(0)><br>Mencegah stamina berkurang selama 10 detik. Bila stamina nol, sedikit stamina dipulihkan."}
+{"key":"298.0","src":"c57a5c6f42cd8f07","status":"draft","text":"<colortype(500)><edgecolortype(501)>Sprint Shoes<edgecolortype(0)><colortype(0)><br>Memberi lonjakan kecepatan sesaat."}
+{"key":"299.0","src":"d2c50881df8c6072","status":"draft","text":"<colortype(500)><edgecolortype(501)>Choco Aether<edgecolortype(0)><colortype(0)><br>Membuat ability balap yang sudah dipakai bisa dijalankan lagi."}
+{"key":"300.0","src":"d6cab30f301752a7","status":"draft","text":"<colortype(500)><edgecolortype(501)>Graviball<edgecolortype(0)><colortype(0)><br>Membuat chocobo di depan terkena Heavy."}
+{"key":"301.0","src":"30639952710bbb8e","status":"draft","text":"<colortype(500)><edgecolortype(501)>Bacchus's Water<edgecolortype(0)><colortype(0)><br>Membuat chocobo di depan terkena status Frenzied."}
+{"key":"302.0","src":"c719ff6e563acf10","status":"draft","text":"<colortype(500)><edgecolortype(501)>Briar Caltrop<edgecolortype(0)><colortype(0)><br>Mengelilingi chocobo Anda dengan lingkaran duri yang menguras stamina chocobo mana pun yang memasukinya."}
+{"key":"303.0","src":"29e84cd0655ad91f","status":"draft","text":"<colortype(500)><edgecolortype(501)>Hero Tonic<edgecolortype(0)><colortype(0)><br>Menyegarkan chocobo Anda selama 15 detik, meningkatkan seluruh kemampuannya sekaligus meniadakan semua efek pelemah."}
+{"key":"304.0","src":"82626f16d3a59628","status":"draft","text":"<colortype(500)><edgecolortype(501)>Choco Meteor<edgecolortype(0)><colortype(0)><br>Memanggil meteor dari langit untuk memorakporandakan semua chocobo lain."}
+{"key":"305.0","src":"b16edaa1575cd6e1","status":"draft","text":"Tentu saja, makin berpengalaman, makin hafal. Saya yakin pada waktunya Anda takkan kesulitan mengingat ciri setiap item."}
+{"key":"306.0","src":"fd0213ad205ab4f0","status":"draft","text":"Banyak ability ini memberi manfaat pasif sepanjang balapan, sedangkan yang lain hanya bisa dipakai untuk waktu terbatas."}
+{"key":"307.0","src":"b07497550163a4e7","status":"draft","text":"Ability dengan manfaat terbatas hanya bisa dipakai sekali per balapan, jadi jangan sampai terbuang percuma!"}
+{"key":"308.0","src":"5064fc598d84905f","status":"draft","text":"Ada chocobo yang menyukai langit cerah tanpa awan, ada pula yang justru perkasa di tengah badai."}
+{"key":"309.0","src":"e822ca6eaa6b294e","status":"draft","text":"Sayangnya, kalau chocobo bertanding dalam cuaca yang tidak disukainya, hampir pasti kemampuannya menurun..."}
+{"key":"310.0","src":"284b00e1dc250325","status":"draft","text":"Bagus sekali! Setelah memahami dasar-dasarnya, Anda bisa mulai bertanding di balapan resmi!"}
+{"key":"316.0","src":"41f7820c3333d21f","status":"draft","text":"Seiring chocobo Anda bertambah pengalaman dan kuat, rating-nya akan naik, dan Anda boleh mengikuti balapan di kelas yang lebih tinggi."}
+{"key":"317.0","src":"f0853e96a566f9c6","status":"draft","text":"Untuk melihat rating chocobo balap Anda, pilih <colortype(500)><edgecolortype(501)>Karakter<edgecolortype(0)><colortype(0)> dari menu utama, lalu <colortype(500)><edgecolortype(501)>Gold Saucer<edgecolortype(0)><colortype(0)>, kemudian pilih <colortype(500)><edgecolortype(501)>Chocobo<edgecolortype(0)><colortype(0)> di dalam jendelanya."}
+{"key":"318.0","src":"7e8bff9ec0c574e6","status":"draft","text":"Ugh...orangnya kebanyakan. Tapi imp itu harus ditangkap─ia memakai wujudku.  \\<menghela napas> Dengan brightash saja, makhluk celaka itu pasti memperlihatkan sayap aslinya."}
+{"key":"319.0","src":"2f07c26478bf8eed","status":"draft","text":"Maukah kau melakukannya untukku? Pandangi aku baik-baik dulu─kalau tidak, kau bakal didamprat orang yang salah sasaran."}
+{"key":"320.0","src":"e5016daf389118ca","status":"draft","text":"Mau bantu aku melacak imp? Ia menyamar supaya berbaur dengan keramaian. Sudah jatuh tertimpa tangga, <italic(1)>aku<italic(0)> pula yang dipilihnya jadi kostum."}
+{"key":"321.0","src":"f3eec667e55a3f32","status":"draft","text":"Kamu mau membantuku, kan? Brightash ini cukup untuk membongkar jati dirinya, tapi lebih cepat lebih baik."}
+{"key":"322.0","src":"3060eb59c69493d6","status":"draft","text":"<if(gnum4,Nona,Tuan)> yang budiman, bolehkah saya mengajukan permohonan sederhana? Saya ini, menurut pengakuan saya sendiri, ahli void yang datang ke tempat tak terduga ini demi mencari makhluk dari luar alam kita. Singkat cerita, spesimennya saya temukan, tetapi ia keburu mencuri wajah saya dan kabur ke tengah keriuhan. Kini saya mencari orang baik yang mau membongkar imp itu agar bisa ditangkap dan dibawa ke laboratorium saya."}
+{"key":"323.0","src":"0e54e27880882994","status":"draft","text":"Sihir penyamarannya jauh lebih kuat daripada apa pun yang pernah saya lihat. Bukan hanya wujud saya yang berhasil ditirunya, pakaiannya pun salinan persis dari yang Anda lihat ini. Diperlukan mata yang tajam─dan brightash langka ini─untuk menembus tabir tipu daya imp itu, yang dirajut begitu rapat."}
+{"key":"324.0","src":"8d57f3bbba49b9a5","status":"draft","text":"\\<batuk> Demi dewa, kenapa!?<br>Apa...apa ini yang kalian lakukan di sini?"}
+{"key":"325.0","src":"e5b933df95907908","status":"draft","text":"Ack! \\<batuk> \\<batuk><br>Tunggu sampai pengelola mendengar soal ini!"}
+{"key":"326.0","src":"5ec29dbddf23fa8f","status":"draft","text":"Ah, brightash! Saya kenal betul benda busuk itu. Sisa will-o'-the-wisp atau -wykes yang sudah padam, biasa dipakai untuk melunturkan samaran im─ Oh, jangan-jangan Anda mengira saya ini─ Wah, sungguh menggelikan!"}
+{"key":"327.0","src":"d2411186ccb2d56d","status":"draft","text":"Berarti kau...salah orang. Bagus. Tak sabar rasanya dituduh melakukan segala macam kejahatan..."}
+{"key":"328.0","src":"466ba4e91b01ff1f","status":"draft","text":"Lolos, ya? Yah, memang nggak gampang ditangkap, kayaknya."}
+{"key":"329.0","src":"0a13545a59ef54ff","status":"draft","text":"Waduh. Jadi kau juga dikelabuinya? Mungkin mestinya pakaianku kauperiksa lebih teliti. Ya sudahlah. Nanti hama itu pasti kutangkap."}
+{"key":"330.0","src":"08c0c2589024d86a","status":"draft","text":"Jadi maksudmu <italic(1)>aku<italic(0)> yang kamu temukan ternyata bukan <italic(1)>aku<italic(0)>, atau <italic(1)>dia<italic(0)>? \\<menghela napas> Memang, kalau mau beres, harus kukerjakan sendiri...sekalipun pekerjaannya mencari <italic(1)>diriku<italic(0)> sendiri."}
+{"key":"331.0","src":"c2f7a58a77b9757f","status":"draft","text":"Jadi imp itu masih berkeliaran mencemari nama baik saya!? Demi para dewa, membayangkannya saja saya ingin menangis!"}
+{"key":"332.0","src":"2ea624f6bec1758f","status":"draft","text":"Oh. Aduh. Kalau begitu, sebaiknya saya minta maaf kepada gadis malang itu. Setidaknya, terima kasih sudah mencoba!"}
+{"key":"333.0","src":"28e00e4a4852d871","status":"draft","text":"Imp-nya nggak dapat? Sialan! Kukira gampang mengenali gadis secantik aku."}
+{"key":"334.0","src":"ef95fcb425b7a23d","status":"draft","text":"Ada berapa orang yang berpakaian seperti saya? Tapi...katanya ini rancangan asli Ruby Road... \\<menghela napas> Pencarian pun berlanjut."}
+{"key":"335.0","src":"541efdb90c25275e","status":"draft","text":"Biar kutebak─brightash-ku kau hamburkan pada wanita tercantik <italic(1)>ketiga<italic(0)>, atau mungkin <italic(1)>keempat<italic(0)> di Gold Saucer? Yah, sudahlah. Gagal itu cuma kata dengan empat huruf. Atau lima, ya?"}
+{"key":"336.0","src":"bfe84f55d0aa8200","status":"draft","text":"Dia tidak ketemu, ya? \\<menghela napas> Sudah kuduga, mestinya kucari sendiri. Tapi aku menghargai usahamu."}
+{"key":"337.0","src":"60e1d7ef380d465c","status":"draft","text":"Brightash-nya kau sia-siakan!? Ugh, sudah <italic(1)>kubilang<italic(0)> hati-hati! Yah, rupanya aku tak seistimewa kata Ibu..."}
+{"key":"338.0","src":"a9aba5cf305e48cb","status":"draft","text":"\\<menghela napas> Yah, Anda sudah berusaha sebaik mungkin, dan saya berterima kasih. Namun, pencarian harus berlanjut..."}
+{"key":"339.0","src":"9bd4de06d3d64d8e","status":"draft","text":"Ia lolos darimu? Jangan sampai! Bayangkan pria dan wanita tak terhitung yang pingsan melihat wajah curianku. Siapa lagi yang tersisa untuk menikmati Gold Saucer?"}
+{"key":"340.0","src":"812961068f03f90a","status":"draft","text":"Penyelinap keparat itu nggak ketemu, ya? Yah, aku bukan orang yang menyalahkan siapa pun karena mencoba."}
+{"key":"341.0","src":"57b54329b22f7e42","status":"draft","text":"Aduh, brightash itu tidak kau lempar ke muka orang tak bersalah, kan? Yah, kalau ada yang tanya, kau tidak dapat abunya dariku."}
+{"key":"342.0","src":"0fd6b6e7a21d656c","status":"draft","text":"Salah pilih, ya? Jangan salahkan dirimu, Sayang─peniruku banyak, dan <italic(1)>kebanyakan<italic(0)> bukan makhluk mengerikan dari void."}
+{"key":"343.0","src":"c2528025c9934ab8","status":"draft","text":"Kamu...kamu gagal!? A-Astaga, kalau begitu aku harus mencari brightash lagi supaya iblis ini tak mendekat!"}
+{"key":"344.0","src":"ab616d3311481c0f","status":"draft","text":"Yaaah, dia lolos? Ternyata dia lebih pintar dari dugaanku, tapi pasti kutangkap! Lihat saja nanti!"}
+{"key":"345.0","src":"85405a9873e31f94","status":"draft","text":"Jangan. Jangan bilang. Jangan bilang imp itu tidak kautemukan. Pergi saja, dan biarkan aku percaya bahwa hariku yang sudah buruk ini takkan jadi lebih buruk."}
+{"key":"346.0","src":"ae8a67e42de16fd8","status":"draft","text":"Kamu juga tidak menemukannya, ya? Ia lebih cerdik dari imp biasa─jangan sampai kita meremehkannya."}
+{"key":"347.0","src":"af2b196d7b26cc11","status":"draft","text":"Hm? Apa maksudmu ada <italic(1)>satu lagi<italic(0)> yang secantik aku? Apa kau buta terhadap halusnya kesempurnaan?"}
+{"key":"348.0","src":"6540bb2320ccfc21","status":"draft","text":"Oh... Yah, jangan putus asa, kawan. Rupanya sosokku tak begitu istimewa. Barangkali sudah waktunya kugunting rambutku..."}
+{"key":"349.0","src":"a030cfed17b20162","status":"draft","text":"Jadi kau juga dikalahkannya? Yah, begitulah jadinya kalau kita meremehkan buruan. Semoga lain kali lebih beruntung."}
+{"key":"350.0","src":"7f667cd11b9a6997","status":"draft","text":"Kulihat kau gagal. Sudah bisa kuduga."}
+{"key":"351.0","src":"463b1b98cac54394","status":"draft","text":"Apa maksudmu kau mengacaukannya!? Memangnya brightash-ku nggak ada habisnya!"}
+{"key":"352.0","src":"3c95c60cd951501d","status":"draft","text":"Salah orang, ya? Heh, tahu ada orang lain yang mukanya sekasar aku malah bikin aku agak terhibur..."}
+{"key":"353.0","src":"5f2c30aa91251e2f","status":"draft","text":"Bajingannya nggak dapat, ya? Bah. Pasti gara-gara gayaku─terlalu pasaran buat menonjol."}
+{"key":"354.0","src":"629a318945a96fa4","status":"draft","text":"Kau kira orang lain itu imp-nya, ya? Bajingan kecil yang licik. Nasib baiknya takkan bertahan selamanya, percayalah!"}
+{"key":"355.0","src":"713a2e1e3613d344","status":"draft","text":"Nggak mujur, ya? Padahal kata Gold Saucer, ini tempat paling mujur di seluruh negeri. Tapi kurasa imp pencuri rupa memang nggak ada dalam rencana si Manderville itu."}
+{"key":"356.0","src":"fbe9ee6c8f3c063f","status":"draft","text":"Tidak ketemu? Sialan betul! Ah, tapi kau tak kusalahkan. Kau sudah berusaha. Imp terkutuk itulah yang harus membayar kejahatannya!"}
+{"key":"357.0","src":"7008345ba5a8d7be","status":"draft","text":"Tamatlah aku. Dari sekian banyak sasaran, kenapa imp itu harus memilih aku...?"}
+{"key":"358.0","src":"19d6cc61aa4c1b1e","status":"draft","text":"Jadi semuanya sia-sia... M-Maaf. Mestinya aku tak membebanimu dengan urusan ini."}
+{"key":"359.0","src":"b4697f2b752050ec","status":"draft","text":"Nggak berhasil, ya? \\<menghela napas> Merepotkan. Kalau begini terus, kapan aku bisa main?"}
+{"key":"360.0","src":"ebeb401547dbc10a","status":"draft","text":"Melihat raut wajah Anda, bolehkah saya simpulkan bahwa upaya ini tidak berhasil? Yah, setidaknya terbukti bahwa memercayakan nasib kepada petualang sama ilmiahnya dengan berdoa kepada the Twelve."}
+{"key":"361.0","src":"dbc923b841259f50","status":"draft","text":"Jadi imp penipu itu kamu temukan!? Hebat! Aku sudah takut harus menanggung segala ulah bejatnya... Terima kasih banyak!"}
+{"key":"362.0","src":"1ca9fa322441c35b","status":"draft","text":"Makasih, makasih! Heh, sekarang aku nggak perlu khawatir orang meragukan keaslian dan ukuran...eh, usahaku."}
+{"key":"363.0","src":"d06bc8c5be10bcda","status":"draft","text":"Kau menangkapnya? Kerja bagus! Setelah dia lenyap, tak ada lagi yang menghalangi kita menikmati Gold Saucer. Nah, di mana tadi Moogle's Paw?"}
+{"key":"364.0","src":"66bd1b60cdcfb5c2","status":"draft","text":"Kamu menemukan dia─aku! Dan sebelum tiket Cactpot itu dibelinya! Aku berterima kasih, kawan."}
+{"key":"365.0","src":"57aa93323b71d9f2","status":"draft","text":"Pahlawan saya! Saya yakin Anda memberi imp itu pelajaran yang takkan pernah dilupakannya!"}
+{"key":"366.0","src":"f05dba4a595a8589","status":"draft","text":"Oh, terima kasih! Terima kasih! Membayangkan imp jahat itu memakai wajah saya saja sudah cukup membuat saya bermimpi buruk..."}
+{"key":"367.0","src":"cc26a1e94901944d","status":"draft","text":"Kamu hajar si brengsek itu, ya? Puji the Twelve!"}
+{"key":"368.0","src":"0b186a5402a700cf","status":"draft","text":"Anda menemukannya? Sungguh? Oh, syukurlah! Mungkin sekarang saya akhirnya bisa fokus bermain Monster Toss."}
+{"key":"369.0","src":"241523ed8ee1a6a0","status":"draft","text":"Wah, kau berhasil mencabut <italic(1)>imp<italic(0)> dari <italic(1)>imp<italic(0)>ostor! Terima kasih, petualang!"}
+{"key":"370.0","src":"8a7e759fff521f75","status":"draft","text":"Kamu...kamu benar-benar menemukannya!? Puji the Twelve, aku selamat!"}
+{"key":"371.0","src":"4da7347364c0cc58","status":"draft","text":"Kerja bagus! Sudah kuduga matamu jeli!"}
+{"key":"372.0","src":"c19d1fd1b45ac12f","status":"draft","text":"Terima kasih sedalam-dalamnya, kawan! Untuk menemukan kembaran saya di tengah kerumunan ini, mata Anda pasti lebih tajam dari pedang."}
+{"key":"373.0","src":"59c138df5cd8d684","status":"draft","text":"Bagus sekali! Para pengunjung Gold Saucer kini bebas menikmati pesonaku lagi. Tapi jangan menatap terlalu lama, yang indah pun tak baik kalau <italic(1)>berlebihan<italic(0)>."}
+{"key":"374.0","src":"dfd45ae98d863948","status":"draft","text":"Sambar geledek! Kau telanjangi juga bangsat itu! Semoga dia mikir dua kali sebelum cari gara-gara sama aku...eh, sama kita lagi!"}
+{"key":"375.0","src":"bfa21058606d51ec","status":"draft","text":"Kau menangkapnya? Puji the Twelve, aku sempat ragu kau bisa! Semoga ulahnya berakhir sampai di sini."}
+{"key":"376.0","src":"08beabcfc3b413de","status":"draft","text":"Mengesankan. Aku heran kamu bisa memilah imp itu dari gerombolan peniru yang memujaku!"}
+{"key":"377.0","src":"3c43a28f6fa04946","status":"draft","text":"Hore! Semoga imp itu kamu semprot habis-habisan, <if(gnum4,Nona,Tuan)>─dan kamu hajar juga sekalian!"}
+{"key":"378.0","src":"c08180f94da6a23c","status":"draft","text":"Hore! Kakak berhasil! Semoga imp nakal itu nggak mengganggu orang lain lagi."}
+{"key":"379.0","src":"89a83214a7556d99","status":"draft","text":"Entah bagaimana aku harus berterima kasih, petualang yang baik. Sekarang tinggal membersihkan namaku dari segudang kebusukan yang diperbuat bedebah itu selagi ia memakai rupaku bagai gaun."}
+{"key":"380.0","src":"1238a2e7cc1573a3","status":"draft","text":"Hebat sekali, <if(gnum4,Nona,Tuan)>! Bisa menembus samaran sekuat itu, daya pengamatanmu pasti luar biasa!"}
+{"key":"381.0","src":"38285d739564cd7f","status":"draft","text":"Bagus sekali! Kecantikan sepertiku mestinya bagai bunga yang langka dan sulit diraih─bukan gulma pekarangan."}
+{"key":"382.0","src":"d197f4e6c5d45387","status":"draft","text":"Kawan, harus kuakui aku terkesan. Kuharap kelak aku pun bisa menangkap imp dengan tanganku sendiri."}
+{"key":"383.0","src":"853e094544d9e1e8","status":"draft","text":"Bagus sekali, kawan. Aku pasti sudah putus asa kalau kau tidak datang. Semoga sang Spinner tersenyum padamu."}
+{"key":"384.0","src":"244ec4ede1df0108","status":"draft","text":"Rupanya aku keliru meragukanmu. Hm? Tentu saja aku meragukanmu. Aku meragukan semua orang."}
+{"key":"385.0","src":"ca4319e7a7435bab","status":"draft","text":"Gwahahaha! Coba aku ada di sana melihat bajingan kecil itu menggeliat!"}
+{"key":"386.0","src":"553b13c635324775","status":"draft","text":"Dapat si brengsek itu, ya? Baguslah─dunia nggak butuh lebih dari satu aku buat memperjelek suasana."}
+{"key":"387.0","src":"5dc7b914804905bb","status":"draft","text":"Berhasil! Har har, dari dulu aku tahu, aku ini orang yang menonjol macam tuna di antara sarden!"}
+{"key":"388.0","src":"000ff24353f6cf69","status":"draft","text":"Dia sudah lenyap? Puji the Twelve! Gold Saucer jadi lebih baik berkat kau."}
+{"key":"389.0","src":"684d5aa4546a86cf","status":"draft","text":"Mungkin sekarang aku akhirnya bisa istirahat, iblisnya sudah kabur. Makasih banyak, dan banyak lagi!"}
+{"key":"390.0","src":"14f97530ef8b8f4e","status":"draft","text":"Semoga dewa memberkatimu, petualang, kau berhasil! Nama baikku selamat!"}
+{"key":"391.0","src":"5dee2db6c68fe021","status":"draft","text":"Kau membongkar imp itu!? Terima kasih! Dompetku yang sekarat juga berterima kasih!"}
+{"key":"392.0","src":"107b9c15fb1db0e0","status":"draft","text":"Terima kasih! Kawan, kau memberiku semangat─aku takkan takut keramaian lagi."}
+{"key":"393.0","src":"898ed48559b2b039","status":"draft","text":"Tepat sekali aku meminta bantuanmu. Siapa bilang kita tak bisa mengandalkan kebaikan orang asing?"}
+{"key":"394.0","src":"7096fbe4923f112a","status":"draft","text":"Menarik. Jadi makhluk itu fasih berbicara selama menyamar, lalu kembali ke bahasa imp yang patah-patah begitu sihirnya lenyap? Sihir itu jauh lebih hebat dari yang saya kira, kalau pengaruhnya tidak berhenti pada rupa, tetapi merambah ke tutur kata yang rumit dan kebiasaan pribadi. Terima kasih, petualang."}
+{"key":"395.0","src":"39dc64f4d3d2f057","status":"draft","text":"Akhirnya, tiba saatnya Anda dan chocobo balap Anda turun ke lintasan─untuk latihan, tentu saja!"}
+{"key":"396.0","src":"22ce497793dc16b7","status":"draft","text":"Seperti yang akan Anda lihat, balapan dibagi ke dalam beberapa kelas. Kelas mana yang boleh Anda ikuti ditentukan oleh rating chocobo Anda saat ini─yaitu <num(lnum1)>, kalau-kalau Anda belum tahu."}
+{"key":"397.0","src":"5ced599f97c4f314","status":"draft","text":"Kelas <colortype(500)><edgecolortype(501)>Maiden<edgecolortype(0)><colortype(0)> hanya terbuka bagi peserta yang paling hijau. Jadi, Anda dan chocobo Anda akan cepat melampauinya."}
+{"key":"398.0","src":"0aa99018ae504536","status":"draft","text":"Seiring naiknya rating chocobo Anda, Anda akan menghadapi joki yang jauh lebih berpengalaman dalam balapan dengan aturan yang lebih ketat lagi."}
+{"key":"399.0","src":"8eea92809bd2163b","status":"draft","text":"Namun, hadiahnya lebih dari sepadan dengan tingkat kesulitannya. Latihlah chocobo Anda baik-baik, dan semoga tarikan benang sang Spinner selalu berpihak pada Anda."}
+{"key":"400.0","src":"d770e83dd720e94a","status":"draft","text":"Anda bisa mendaftar balap chocobo kapan saja lewat petugas pendaftaran chocobo balap atau Pencari Duty."}
+{"key":"401.0","src":"aa62a0fce4c41666","status":"draft","text":"Balapan kami diadakan di berbagai tempat, dari hutan Gridania sampai pesisir Vylbrand, belum lagi Sagolii Desert di Thanalan sendiri."}
+{"key":"402.0","src":"4d42f1b87743c0b0","status":"draft","text":"Panjang lintasannya beragam, dan masing-masing punya ciri khas wilayahnya."}
+{"key":"403.0","src":"7109f154dda56944","status":"draft","text":"Untuk bersaing di tingkat tertinggi, Anda harus hafal setiap yalm di setiap lintasan. Tetapi itu urusan nanti; hari ini, nikmati saja!"}
+{"key":"404.0","src":"9b54d26147ab4de1","status":"draft","text":"Pilih <colortype(500)><edgecolortype(501)>Ikut balapan<edgecolortype(0)><colortype(0)> lalu <colortype(500)><edgecolortype(501)>Lintasan Latihan<edgecolortype(0)><colortype(0)> untuk mempelajari dasar-dasar balap chocobo."}
+{"key":"405.0","src":"1b7f134eedfbf088","status":"draft","text":"Apa...apa saya tidak salah dengar bahwa sebelum mencoba lintasan latihan pun, Anda memilih untuk... Tidak, tidak, tentu tidak. Tak ada orang yang berbuat begitu. Tidak masuk akal. Saya kira Anda hanya belum mendaftarkan anak chocobo Anda...atau entah bagaimana menghilangkan surat pendaftarannya.<br>...Tentu saja, kalau Anda <italic(1)>memang<italic(0)> sebodoh itu sampai melepas anak chocobo Anda, Anda perlu mencari yang baru lewat pedagang chocobo di Moogle's Gift Mounts, Bentbranch Meadows."}
+{"key":"406.0","src":"f12ca09d6813b062","status":"draft","text":"Pergi sana. Tak lihatkah kau aku sedang <italic(1)>menari<italic(0)>?"}
+{"key":"407.0","src":"8ab8458e69b2c77d","status":"draft","text":"Aku datang jauh-jauh dari ujung timur Othard untuk menari di kasino paling bergengsi nomor dua di Eorzea selatan. Itulah yang kukatakan pada diriku setiap pagi."}
+{"key":"408.0","src":"8119ac61c5f423cb","status":"draft","text":"<sound(1,2)>Selamat!<br>Ini hadiah Anda sebesar <kilo(lnum1,\\,)> MGP. Mau membeli tiket lagi?"}
+{"key":"409.0","src":"edbb1b63769e1c75","status":"draft","text":"Terima kasih sudah bermain. Mau bermain lagi?"}
+{"key":"410.0","src":"01fcf982e91c6d5e","status":"draft","text":"Kamu harus memiliki setidaknya tiga minion untuk bermain Lord of Verminion."}
+{"key":"411.2","src":"caa30902648eb8d5","status":"draft","text":"Pertarungan"}
+{"key":"411.3","src":"ffb1b8a185d87f6d","status":"draft","text":"Turnamen"}
+{"key":"411.4","src":"9bef68b17cfada12","status":"draft","text":"Panduan Bermain"}
+{"key":"411.5","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"412.1","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"413.0","src":"caa30902648eb8d5","status":"draft","text":"Pertarungan"}
+{"key":"413.1","src":"483031811cd51c3f","status":"draft","text":"Lawan Pemain (Non-RP)"}
+{"key":"413.2","src":"af56db180ac35b79","status":"draft","text":"Lawan Pemain (RP)"}
+{"key":"413.3","src":"c6dc08408c919e49","status":"draft","text":"Lawan Master"}
+{"key":"413.4","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"414.0","src":"ffb1b8a185d87f6d","status":"draft","text":"Turnamen"}
+{"key":"414.1","src":"2649e082d9a2ba37","status":"draft","text":"Pendaftaran"}
+{"key":"414.2","src":"1cb0ba125f84c982","status":"draft","text":"Informasi"}
+{"key":"414.3","src":"ca9233ef9e99bc30","status":"draft","text":"Peringkat"}
+{"key":"414.4","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"415.0","src":"c6dc08408c919e49","status":"draft","text":"Lawan Master"}
+{"key":"415.4","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"416.0","src":"9bef68b17cfada12","status":"draft","text":"Panduan Bermain"}
+{"key":"416.1","src":"0356d28176d42652","status":"draft","text":"Edit Hotbar"}
+{"key":"416.2","src":"4228aeb07c410ffc","status":"draft","text":"Aturan"}
+{"key":"416.3","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"418.0","src":"555f6c19eeb66e1e","status":"draft","text":"<colortype(506)><edgecolortype(507)>Lord of Verminion<edgecolortype(0)><colortype(0)><br>Pimpin minion-mu dan taklukkan musuh-musuhmu!<br><br>Apakah kamu siap bertempur?"}
+{"key":"418.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"418.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"419.0","src":"f0a32b2cf21e64eb","status":"draft","text":"Turnamen Lord of Verminion <ordinal(lnum1)><br><br>Periode Pertandingan (Waktu Bumi):<br><settime(lnum2)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>) sampai<br> <settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>)<br>Syarat Pendaftaran: <sheet(MinionRules,lnum4,1)><br>Aturan Turnamen: <sheet(MinionRules,lnum4,0)><br><br>"}
+{"key":"420.0","src":"c460c42a08374860","status":"draft","text":"Saat ini tidak ada turnamen yang berlangsung.<br><br>Jadwal turnamen berikutnya adalah sebagai berikut.<br>Periode Pertandingan (Waktu Bumi):<br><settime(lnum2)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>) sampai<br><settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>)<br>Syarat Pendaftaran: <sheet(MinionRules,lnum4,1)><br>Aturan Turnamen: <sheet(MinionRules,lnum4,0)><br><br>"}
+{"key":"421.0","src":"3a4a7d6f58bfdc8a","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>! Saya siap melayani segala urusan turnamen Lord of Verminion Anda! Apa yang bisa saya bantu?"}
+{"key":"422.0","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"422.1","src":"539f60d9b7f9dfcc","status":"draft","text":"Tanya soal turnamen berikutnya."}
+{"key":"422.2","src":"0effd7a88fcacb71","status":"draft","text":"Tanyakan soal turnamen Lord of Verminion."}
+{"key":"422.3","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"424.0","src":"5cb53cc452b9ec07","status":"draft","text":"Aturan dan syarat Turnamen Lord of Verminion <ordinal(lnum1)> adalah sebagai berikut:<br>Syarat Pendaftaran: <sheet(MinionRules,lnum4,1)><br>Aturan Turnamen: <sheet(MinionRules,lnum4,0)>"}
+{"key":"424.1","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"425.0","src":"cbe31effa5d3c5fa","status":"draft","text":"Di Manderville Gold Saucer ini, turnamen Lord of Verminion diadakan seteratur detak jam!"}
+{"key":"426.0","src":"c414f5eae586c167","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>! Turnamen Lord of Verminion <ordinal(lnum1)> sedang berlangsung!"}
+{"key":"427.0","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"427.1","src":"c81edefd90877b27","status":"draft","text":"Ikuti turnamen saat ini."}
+{"key":"427.2","src":"b478c409a5970a77","status":"draft","text":"Tanyakan turnamen saat ini."}
+{"key":"427.3","src":"0effd7a88fcacb71","status":"draft","text":"Tanyakan soal turnamen Lord of Verminion."}
+{"key":"427.4","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"428.0","src":"5b3fb9375059119d","status":"draft","text":"Ikuti turnamen saat ini?"}
+{"key":"428.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"428.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"429.0","src":"5cb53cc452b9ec07","status":"draft","text":"Aturan dan syarat Turnamen Lord of Verminion <ordinal(lnum1)> adalah sebagai berikut:<br>Syarat Pendaftaran: <sheet(MinionRules,lnum4,1)><br>Aturan Turnamen: <sheet(MinionRules,lnum4,0)>"}
+{"key":"429.1","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"430.0","src":"cbe31effa5d3c5fa","status":"draft","text":"Di Manderville Gold Saucer ini, turnamen Lord of Verminion diadakan seteratur detak jam!"}
+{"key":"431.0","src":"ef36e6a1543453d3","status":"draft","text":"Dengan mengikuti turnamen, Anda bisa bertanding melawan sesama petualang demi merebut peringkat teratas."}
+{"key":"432.0","src":"660e8a7892971f84","status":"draft","text":"Setelah mendaftar, pilih opsi “Turnamen” di salah satu meja permainan. Setiap kemenangan di pertandingan turnamen menambah poin ke skor akhir Anda."}
+{"key":"433.0","src":"6c79a6e532f82ebb","status":"draft","text":"Jumlah pertandingan per turnamen terbatas─mencari dan mengalahkan lawan yang peringkatnya lebih tinggi memberi lebih banyak poin, jadi pilihlah lawan dengan cermat!"}
+{"key":"434.0","src":"a7e5f1922f85d590","status":"draft","text":"Nah, sudah, <string(gstr1)>! Anda resmi terdaftar di Turnamen Lord of Verminion <ordinal(lnum1)>. Semoga berhasil!"}
+{"key":"435.0","src":"7ecc4499e55a10cf","status":"draft","text":"...Oh. Sepertinya Anda sudah terdaftar di turnamen ini."}
+{"key":"436.0","src":"3ebc9a1d1a855bd9","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, saya tidak bisa menerima pendaftaran Anda saat ini."}
+{"key":"437.0","src":"8327b20aada0b8b6","status":"draft","text":"Menurut catatan saya, Anda harus memenuhi syarat berikut untuk mengikuti turnamen ini. Ehem. “<sheet(MinionRules,lnum2,1)>.”<br>Sayangnya, Anda belum memenuhinya..."}
+{"key":"438.0","src":"2d2c6ce0b7daf450","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, saya tidak bisa mendaftarkan Anda ke turnamen sebelum Anda menyelesaikan tahap dua Verminion Challenge..."}
+{"key":"439.0","src":"b9b1f86b95ad11cd","status":"draft","text":"Aduh... Sepertinya masa pengambilan hadiah turnamen itu sudah lewat. Ingatlah untuk mengambil hadiah sebelum turnamen berikutnya dimulai!"}
+{"key":"440.0","src":"d8e6f8dbf6dc9112","status":"draft","text":"Turnamen Lord of Verminion <ordinal(lnum1)> telah berakhir! Mari kita lihat peringkat akhirnya!"}
+{"key":"441.0","src":"171a654a32d637e5","status":"draft","text":"Selamat, <string(gstr1)>! Anda finis di peringkat <ordinal(lnum1)>! Ditambah bonus <kilo(lnum2,\\,)> poin, total kemenangan Anda adalah <kilo(lnum3,\\,)>MGP!"}
+{"key":"442.0","src":"e4901c03639f0cad","status":"draft","text":"...Ah, sayang sekali, kali ini Anda belum meraih peringkat pemenang. Namun, Anda berhak atas hadiah partisipasi sebesar <kilo(lnum3,\\,)> MGP."}
+{"key":"443.0","src":"6df215ad4ae3bc4b","status":"draft","text":"Sayangnya, Anda tidak memenuhi syarat untuk hadiah apa pun. Tapi berarti ada sasaran yang bisa dikejar, 'kan, <split(<string(gstr1)>, ,1)>?"}
+{"key":"444.0","src":"935856ebc606de54","status":"draft","text":"Terima hadiahmu?"}
+{"key":"444.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"444.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"445.0","src":"fe33a7424005787b","status":"draft","text":"Terima kasih sudah ikut serta, <if(gnum4,Nona,Tuan)>. Saya harap Anda kembali di turnamen Lord of Verminion berikutnya!"}
+{"key":"446.0","src":"f507c7457d18976c","status":"draft","text":"Kamu telah mendaftar pertandingan. Tetaplah berada di Chocobo Square sampai pertandingan dimulai."}
+{"key":"447.0","src":"5d9e0d660f8354c8","status":"draft","text":"Skor dikunci begitu turnamen berakhir, dan angka itulah yang menentukan peringkat akhir Anda."}
+{"key":"448.0","src":"57c4e34db6327e2b","status":"draft","text":"Makin tinggi peringkat, makin besar hadiahnya, jadi raihlah posisi setinggi mungkin! Peringkat turnamen saat ini bisa dilihat kapan saja di papan dekat konter ini, atau di papan dekat pintu masuk Minion Square."}
+{"key":"449.0","src":"0a4970235bfb36e0","status":"draft","text":"Oke, sekarang dengarkan baik-baik, karena ini penting: hadiah HARUS diambil SEBELUM turnamen berikutnya dimulai, atau hasil jerih payah Anda akan HANGUS. Fiuh!"}
+{"key":"450.0","src":"5e4553c9303fa888","status":"draft","text":"Perlu Anda ketahui juga, setiap turnamen punya aturan khusus yang berlaku di pertandingannya. Dengan senang hati saya jelaskan aturan dan batasannya kalau diminta, jadi jangan sungkan bertanya!"}
+{"key":"451.0","src":"9658292088533027","status":"draft","text":"Anda tidak bisa menerima hadiah saat ini. Para dewa permainan bersabda bahwa sudah waktunya Anda beristirahat."}
+{"key":"452.0","src":"3409c93e9d7a7130","status":"draft","text":"Kamu sudah terdaftar di sebuah pertandingan.<br>Batalkan pendaftaran?"}
+{"key":"452.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"452.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"454.0","src":"70fafd559f8ca517","status":"draft","text":"Pertandingan turnamen berikutnya akan berlangsung dari <settime(lnum2)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>) sampai <settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>)."}
+{"key":"455.0","src":"ef36e6a1543453d3","status":"draft","text":"Dengan mengikuti turnamen, Anda bisa bertanding melawan sesama petualang demi merebut peringkat teratas."}
+{"key":"456.0","src":"fab2b824911b19bc","status":"draft","text":"Setelah mendaftar, pilih opsi “Turnamen” di salah satu meja permainan. Setiap kemenangan di pertandingan turnamen menambah poin ke skor akhir Anda."}
+{"key":"457.0","src":"6c79a6e532f82ebb","status":"draft","text":"Jumlah pertandingan per turnamen terbatas─mencari dan mengalahkan lawan yang peringkatnya lebih tinggi memberi lebih banyak poin, jadi pilihlah lawan dengan cermat!"}
+{"key":"458.0","src":"5d9e0d660f8354c8","status":"draft","text":"Skor dikunci begitu turnamen berakhir, dan angka itulah yang menentukan peringkat akhir Anda."}
+{"key":"459.0","src":"57c4e34db6327e2b","status":"draft","text":"Makin tinggi peringkat, makin besar hadiahnya, jadi raihlah posisi setinggi mungkin! Peringkat turnamen saat ini bisa dilihat kapan saja di papan dekat konter ini, atau di papan dekat pintu masuk Minion Square."}
+{"key":"460.0","src":"d0c78a704ff77eb6","status":"draft","text":"Oke, sekarang dengarkan baik-baik, karena ini penting: hadiah HARUS diambil SEBELUM turnamen berikutnya dimulai, atau hasil jerih payah Anda akan HANGUS. Fiuh!"}
+{"key":"461.0","src":"5e4553c9303fa888","status":"draft","text":"Perlu Anda ketahui juga, setiap turnamen punya aturan khusus yang berlaku di pertandingannya. Dengan senang hati saya jelaskan aturan dan batasannya kalau diminta, jadi jangan sungkan bertanya!"}
+{"key":"462.0","src":"784097b53ca1b55a","status":"draft","text":"Turnamen saat ini berlangsung sampai <settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> - <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:00 <if([t_hour>=12],p.m.,a.m.)> (<switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)>). Pertandingan turnamen hanya bisa dimainkan hingga lima belas menit sebelum periode turnamen berakhir."}
+{"key":"463.0","src":"85346afcdbc89349","status":"draft","text":"Saat ini tidak ada turnamen yang berlangsung. Pilih “Informasi” untuk rincian pendaftaran turnamen berikutnya."}
+{"key":"464.0","src":"6be8229bdd5ffa17","status":"draft","text":"Kamu belum terdaftar di turnamen saat ini. Bicaralah dengan pencatat turnamen untuk mendaftar."}
+{"key":"465.0","src":"ad5679fef9c8e82a","status":"draft","text":"Kamu sudah memainkan jumlah maksimum pertandingan turnamen."}
+{"key":"467.0","src":"e0bdc4a1da698e30","status":"draft","text":"Namun, sebelum bisa mendaftar turnamen, Anda harus membuktikan bahwa Anda cukup memahami permainannya. Tepatnya, Anda harus sudah menyelesaikan tahap dua Verminion Challenge."}
+{"key":"468.0","src":"e0bdc4a1da698e30","status":"draft","text":"Namun, sebelum bisa mendaftar turnamen, Anda harus membuktikan bahwa Anda cukup memahami permainannya. Tepatnya, Anda harus sudah menyelesaikan tahap dua Verminion Challenge."}
+{"key":"469.0","src":"7224bc9097af5041","status":"draft","text":"Ah, penantang baru! Supaya tidak ada kejutan, saya bacakan dulu aturan turnamen saat ini. Ehem!<br>“<sheet(MinionRules,lnum2,0)>.” <br>Bagaimana, saya daftarkan?"}
+{"key":"470.0","src":"914ad2678af3bb9f","status":"draft","text":"Mohon maaf sekali, <if(gnum4,Nona,Tuan)>, pendaftaran turnamen ini sudah ditutup. Tapi jangan khawatir! Sebentar lagi ada kompetisi berikutnya!"}
+{"key":"471.0","src":"43507f5dd469f113","status":"draft","text":"Saat bermain Lord of Verminion, hotbar biasa Anda diganti dengan hotbar khusus minion."}
+{"key":"472.0","src":"2048e145eef3c2ed","status":"draft","text":"Hotbar minion ini bisa diedit kapan saja, supaya minion pilihan Anda mudah dipanggil ke pertempuran (semua minion tersedia selama pertandingan lewat Daftar Pertarungan)."}
+{"key":"473.0","src":"e4e2e0f14838df4e","status":"draft","text":"Untuk mengedit hotbar, pertama pilih Karakter dari menu utama, lalu Gold Saucer. Setelah itu, pilih Verminion, kemudian pilih Edit Hotbar dari opsi yang tampil."}
+{"key":"474.0","src":"5596b74d0f1e288e","status":"draft","text":"Cobalah edit hotbar sekarang, dan siapkan pasukan minion Anda yang tak terbendung!"}
+{"key":"477.0","src":"4c1b1df5468fa904","status":"draft","text":"Bila dua pemain atau lebih memiliki skor yang sama di akhir turnamen, peringkat lebih tinggi diberikan kepada peserta yang hasilnya lebih dulu tercatat di papan peringkat."}
+{"key":"478.0","src":"4c1b1df5468fa904","status":"draft","text":"Bila dua pemain atau lebih memiliki skor yang sama di akhir turnamen, peringkat lebih tinggi diberikan kepada peserta yang hasilnya lebih dulu tercatat di papan peringkat."}
+{"key":"480.0","src":"c7f9eb825e7f6d6d","status":"draft","text":"Pilih balapan tantangan."}
+{"key":"480.1","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"481.0","src":"5da0067eef08357b","status":"draft","text":"<colortype(500)><edgecolortype(501)>Spiderweb<edgecolortype(0)><colortype(0)><br>Membuat chocobo tepat di belakang Anda tidak bisa memakai item."}
+{"key":"482.0","src":"62b8a7f01f7e526d","status":"draft","text":"<colortype(500)><edgecolortype(501)>Stamina Swapper<edgecolortype(0)><colortype(0)><br>Menukar stamina chocobo Anda dengan stamina chocobo di depan. Pertukaran hanya terjadi bila stamina chocobo di depan lebih banyak."}
+{"key":"483.0","src":"bc907a20078298c8","status":"draft","text":"Latihan chocobo Anda tampaknya berjalan mulus. Mungkin sudah waktunya ia diikutkan dalam balapan tantangan."}
+{"key":"484.0","src":"5b037c60f23d01d3","status":"draft","text":"Tidak bisa mengikuti balapan tantangan saat berada dalam party."}
+{"key":"485.0","src":"572cf92e29cae079","status":"draft","text":"Balapan tantangan mengadu chocobo Anda dengan lawan khusus berkemampuan luar biasa."}
+{"key":"486.0","src":"f8e36bb3129a7ed4","status":"draft","text":"Menangkan balapan ini dan hadiah besar jadi milik Anda...dengan hadiah istimewa bagi yang baru pertama kali."}
+{"key":"487.0","src":"b3e643b1dd150eba","status":"draft","text":"Balapan itu tidak tersedia. Rating chocobo-mu terlalu rendah."}
+{"key":"488.0","src":"b6b339ba2abce906","status":"draft","text":"Anda telah mendaftar <sheet(GoldSaucerTextData,lnum1,0)> <sheet(ChocoboRaceChallenge,lnum3,0)>. Mohon tunggu di Chocobo Square sampai dipanggil."}
+{"key":"489.0","src":"d4e70316c27e33e1","status":"draft","text":"Selamat datang di undian Jumbo Cactpot nomor <num(lnum1)>! Anda masih bisa membeli hingga <num(lnum2)> tiket lagi."}
+{"key":"490.0","src":"e53111e0252014a4","status":"draft","text":"Beli tiket lagi?<br>Harganya <num(lnum3)> MGP."}
+{"key":"490.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"490.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"491.0","src":"d6c9f263d890f92e","status":"draft","text":"Ambil hadiah lagi?"}
+{"key":"491.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"491.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"492.0","src":"7561d24f517540f0","status":"draft","text":"Anda bisa mendaftar balapan tantangan kapan saja lewat petugas pendaftaran chocobo balap."}
+{"key":"493.0","src":"b13cfc209b02f0bf","status":"draft","text":"Yakin bisa melompat, meloncat, dan melambung menuju kemenangan? Mari maju dan coba peruntungan Anda di Leap of Faith!"}
+{"key":"494.0","src":"96a7de5ffcbad999","status":"draft","text":"Dan kalau Anda merasa sangat bernyali, ada beberapa piala tersebar di sepanjang lintasan. Raih sebelum melewati garis finis, dan hadiah Anda akan makin besar."}
+{"key":"495.0","src":"17b7182c9830085e","status":"draft","text":"Ambil lompatan?"}
+{"key":"495.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"495.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"496.0","src":"1dadf6d7bc97cb19","status":"draft","text":"Ah, Anda kembali, dan masih utuh pula! Kalau kaki Anda sudah pulih, mungkin mau mencoba sekali lagi?"}
+{"key":"497.0","src":"35d0599162a7a6a3","status":"draft","text":"Bila ikut serta sebagai party, pastikan semua anggota party sudah berada di Gold Saucer sebelum berbicara dengan sabotender guia."}
+{"key":"498.0","src":"21bbe07ffa35ce32","status":"draft","text":"Mata Anda kelihatannya jeli. Mau menguji kemampuan menembak di atas Air Force?"}
+{"key":"499.0","src":"c04ebb73043f2482","status":"draft","text":"Setelah sabuk terpasang, tinggal hancurkan sasaran untuk mengumpulkan poin sebanyak-banyaknya. Tapi hindari Ruby Bomb. Jangan sampai peluang skor tinggi Anda ikut meledak."}
+{"key":"500.0","src":"daa216d33ea5c81d","status":"draft","text":"Naiki Air Force?"}
+{"key":"500.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"500.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"501.0","src":"8c8629b063311516","status":"draft","text":"Nah, itu baru wajah orang yang sudah puas bersenang-senang. Kalau Anda ingin sekali lagi, Air Force selalu siap menunggu."}
+{"key":"502.0","src":"1009283ffb5322d2","status":"draft","text":"Kamu tidak bisa mendaftar saat berada dalam party dengan orang lain."}
+{"key":"503.0","src":"f3233d4e1e36d47e","status":"draft","text":"Dari ujung terjauh Far East, inilah dia, satu-satunya, Yooojimboooooo!"}
+{"key":"504.0","src":"86429a5d9086c9c6","status":"draft","text":"Hanya yang paling berani dari yang berani akan menghadapi pendekar pedang misterius ini dalam ujian ketangkasan tertinggi: The Slice Is Right! Ikuti sekarang dan menangkan hadiah melimpah! Kalau sudah siap, silakan turun!"}
+{"key":"505.0","src":"fa6d1c44622b00ab","status":"draft","text":"Terima tantangan Yojimbo?"}
+{"key":"505.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"505.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"506.0","src":"b3e1a6005f7c043f","status":"draft","text":"Membayangkan pedang perkasa Yojimbo membuat Anda lari terbirit-birit? Atau cuma terpeleset? Tenang, masih ada waktu untuk kembali ke panggung, kalau Anda masih berani?"}
+{"key":"507.0","src":"9db41b39ee7660a3","status":"draft","text":"Kembali ke panggung?"}
+{"key":"507.1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"507.2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"508.0","src":"032aa919c1970701","status":"draft","text":"Datang untuk menyaksikan sendiri tebasan secepat kilat Yojimbo, ya? Atau ingin mencoba peruntungan? Kalau begitu, datanglah lagi nanti dan jadilah salah satu pemenang kami yang bahagia!"}
+{"key":"509.0","src":"fc54791fa629088f","status":"draft","text":"Oh, tidak! Saya kira kemenangan sudah di tangan! Setidaknya, syukurlah kepala Anda masih menempel, kurang lebih. Tentu saja, masih ada lain kali, karena semua orang berhak atas kesempatan kedua! Dan ketiga, kalau perlu."}

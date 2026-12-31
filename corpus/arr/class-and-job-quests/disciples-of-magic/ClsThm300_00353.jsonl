@@ -1,0 +1,100 @@
+{"key":"TITLE","src":"26ad964135379824","status":"draft","text":"Menghadapi Iblismu"}
+{"key":"TEXT_CLSTHM300_00353_SEQ_00","src":"61dbc2e689dd048a","status":"draft","text":"Ketua guild Cocobuki ingin meminta bantuanmu melacak Cocobusi."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_01","src":"65f59302b7dbc86e","status":"draft","text":"Cocobusi terlihat di sekitar Vesper Bay. Bawalah catatan ciri-ciri Lalafell yang dirasuki voidsent itu, tulisan Cocobuki, dan bagikan kepada beberapa warga Vesper Bay."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_02","src":"ca96b42687e3506b","status":"draft","text":"Dari penyelidikanmu, diketahui bahwa Cocobusi ditemani seorang marauder dan seorang thaumaturge. Kamu juga mendengar bahwa succubus itu terlihat keluar dari kedai minum bersama beberapa gadis yang mabuk kepayang. Laporkan temuanmu kepada Cocobuki, yang menunggu di tengah Vesper Bay."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_03","src":"39a8e1ff7c4218df","status":"draft","text":"Setelah menjelaskan tujuan kejam Mormo terhadap perempuan yang dia goda, Cocobuki memintamu mencari petualang asal Limsa Lominsa yang kabarnya menemani voidsent licik itu. Mulailah mencari di utara Vesper Bay."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_04","src":"29f10389f96d1fe7","status":"draft","text":"Kamu menemukan salah satu petualang yang hilang, dan mengalahkan imp yang mencoba menyergap. Bicara dengan marauder yang terluka untuk mengetahui ke mana Cocobusi pergi."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_05","src":"5b3982d25dcbb293","status":"draft","text":"Dari marauder itu kamu tahu bahwa rekannya si thaumaturge diseret lebih jauh ke utara, ke gua-gua Moondrip. Temui Cocobuki tepat di luar gua, dan bicaralah dengannya kalau kamu siap mengakhiri kekejaman voidsent itu."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_06","src":"9d5517b463fd9c00","status":"draft","text":"Dengan bantuan empat bersaudara yang ketakutan tapi bertekad bulat, kamu berhasil mengalahkan Mormo yang mengerikan. Kembalilah ke Thaumaturges' Guild dan bicara dengan Cocobuki."}
+{"key":"TEXT_CLSTHM300_00353_SEQ_07","src":"c6daef3d2351ef3d","status":"draft","text":"Cocobuki mengatakan bahwa keluarganya kini memandang ilmu sihir mereka dengan cara baru berkat sihirmu yang gagah berani dan mumpuni. Ketua guild yang kini lebih berani itu tak sabar menanti kisah-kisah thaumaturgy-mu selanjutnya."}
+{"key":"TEXT_CLSTHM300_00353_TODO_00","src":"1307717e7b28983a","status":"draft","text":"Bagikan catatan ciri-ciri Cocobusi kepada warga Vesper Bay."}
+{"key":"TEXT_CLSTHM300_00353_TODO_01","src":"91ab355bca47a80f","status":"draft","text":"Bicara dengan Cocobuki."}
+{"key":"TEXT_CLSTHM300_00353_TODO_02","src":"e12de7591557237f","status":"draft","text":"Lacak petualang yang hilang."}
+{"key":"TEXT_CLSTHM300_00353_TODO_03","src":"cf8b20dcffbfb81e","status":"draft","text":"Bicara dengan marauder yang terluka parah."}
+{"key":"TEXT_CLSTHM300_00353_TODO_04","src":"f52a7ac5ca5b6e96","status":"draft","text":"Bicara dengan Cocobuki di luar Moondrip."}
+{"key":"TEXT_CLSTHM300_00353_TODO_05","src":"eef92648117ffd4f","status":"draft","text":"Bicara dengan Cocobuki di Thaumaturges' Guild."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_1","src":"ffc8c544dfd84552","status":"draft","text":"Hm hm hm... Nasib baik berpihak kepada kita, <split(<string(gstr1)>, ,1)>: Cocobusi terlihat di Vesper Bay."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_3","src":"7e1b77b4de57e667","status":"draft","text":"Kesempatan ini tak boleh kita lewatkan! Pergilah ke sana secepatnya. Dan bawalah catatan tentang rupa adikku dan tingkah laku Mormo ini. Sampaikan kepada beberapa warga setempat dan lihat apa yang bisa kautemukan."}
+{"key":"TEXT_CLSTHM300_00353_MOBA_000_30","src":"b50231253f2e4863","status":"draft","text":"Hm? Ada yang bisa kubantu, orang asing?"}
+{"key":"TEXT_CLSTHM300_00353_MOBA_000_31","src":"0152159ebfe8d681","status":"draft","text":"Kalau dipikir-pikir, aku <italic(1)>memang<italic(0)> lihat Lalafell yang cocok dengan ciri-ciri ini. Dia mengamati feri yang datang, dan kelihatannya bukan sekadar iseng. Mau menyewa petualang atau semacamnya, kukira."}
+{"key":"TEXT_CLSTHM300_00353_MOBB_000_35","src":"6fefe8c5b8d5a4cf","status":"draft","text":"Selamat datang di Pissed Peiste, Sayang! Mau pesan apa?"}
+{"key":"TEXT_CLSTHM300_00353_MOBB_000_36","src":"f4fdab026cc52403","status":"draft","text":"Ah, cari kabar, ya? Iya, si kecil itu tadi di sini, bikin pipi semua gadis muda merah merona. Badannya boleh pendek, tapi nyalinya jangan ditanya! Pulangnya saja menggandeng lebih dari satu gadis."}
+{"key":"TEXT_CLSTHM300_00353_MOBC_000_40","src":"aef41952bd9afb72","status":"draft","text":"Apa, <if(gnum4,Nona,Nak)>? Katamu kau mencari seseorang?"}
+{"key":"TEXT_CLSTHM300_00353_MOBC_000_41","src":"e39d6c96076c4877","status":"draft","text":"Hmmm. Rasanya aku melihat Lalafell-mu bersama beberapa petualang dari Limsa Lominsa─seorang marauder dan seorang thaumaturge, kalau boleh menebak. Sepertinya mereka bicara soal melihat-lihat daerah di utara sini..."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_201","src":"be7f10064aac19f2","status":"draft","text":"Aku sudah meminta saudara-saudaraku ikut menanyai warga, tapi kurasa mereka tak cocok untuk tugas sehalus ini. Rencana kita bertumpu pada <italic(1)>usahamu<italic(0)>, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_50","src":"fe7d98f80f320332","status":"draft","text":"Hm hm hm... Jadi Mormo memilih tempat ini sebagai lahan berburunya yang baru."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_51","src":"bd7590348983d58a","status":"draft","text":"Gadis-gadis yang digoda succubus itu akan dijadikan wadah untuk menampung kekuatannya yang pulih sepenuhnya; aku khawatir mereka sudah dibunuh. Soal kedua petualang itu, yah, kurasa kau bisa membayangkan apa yang disiapkan Mormo untuk si thaumaturge."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_53","src":"2b99a7954724ea38","status":"draft","text":"Kita harus menemukan dan memperingatkan kedua orang Limsa Lominsa yang tak tahu apa-apa itu sebelum si voidsent menyerang lagi. Katanya mereka mungkin pergi ke utara, ya? Sebaiknya kau pun ke sana."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_300","src":"b6d580910ab5f43d","status":"draft","text":"Jangan menungguku, <split(<string(gstr1)>, ,1)>. Aku harus mengumpulkan saudara-saudaraku lebih dulu. Bergegaslah ke utara dan peringatkan orang-orang Limsa Lominsa itu akan bahayanya."}
+{"key":"TEXT_CLSTHM300_00353_POP_MESSAGE","src":"a1d5bdce906d9b51","status":"draft","text":"Kamu merasakan kehadiran musuh!"}
+{"key":"TEXT_CLSTHM300_00353_ADV_000_70","src":"fee9d5e5546746a6","status":"draft","text":"\\<mengerang> Masih di sini... Dia masih di sini...di dekat sini..."}
+{"key":"TEXT_CLSTHM300_00353_ADV_000_80","src":"dd7121aff4223b34","status":"draft","text":"Makasih, <if(gnum4,Nona,Bung)>. Ugh, kepalaku... Bajingan kecil itu bilang mau mengajak kami tur mewah keliling Ul'dah."}
+{"key":"TEXT_CLSTHM300_00353_ADV_000_83","src":"4dfdcaa20e8f23d1","status":"draft","text":"\\<batuk> Iya, mewah sekali memang. Tolong... Dia bawa kawanku lebih jauh ke utara. Kayaknya dia bergumam soal Moondrip."}
+{"key":"TEXT_CLSTHM300_00353_COCOBANI_000_84","src":"c5c091b1d020a753","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Apa yang terjadi!?"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_85","src":"227bd74d79a88747","status":"draft","text":"Kurasakan kehadiran voidsent tadi, tapi rupanya kau sudah membereskannya."}
+{"key":"TEXT_CLSTHM300_00353_COCOBYGO_000_86","src":"360599f80d9c005c","status":"draft","text":"\\<bergidik> Mormo ada di Moondrip...? Tempat yang pas untuk pertempuran nanti."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_87","src":"bf36ad280ae59bf0","status":"draft","text":"Sudah waktunya kita akhiri ini, saudara-saudaraku─Cocobusi takkan lagi menjadi budak iblis itu."}
+{"key":"TEXT_CLSTHM300_00353_SCENE00020_INSTANCE_BATTLE_YESNO_TITLE","src":"0c51e5218e4e6a66","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Perjamuan Aether”?"}
+{"key":"TEXT_CLSTHM300_00353_SCENE00020_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSTHM300_00353_SCENE00020_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_95","src":"8f2bcbecb85d1d6c","status":"draft","text":"Seperti yang sudah kita bahas, aku akan mendekati Mormo lebih dulu. Kalau tawar-menawarnya lancar, dan voidsent itu menyantap mana yang kutawarkan, tak lama lagi dia akan muncul dalam wujud iblisnya."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_96","src":"a6c880ef5779f85d","status":"draft","text":"Begitu Mormo hadir sepenuhnya di dunia ini, saat itulah kalian lepaskan kekuatan jurang yang menggelegak!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_98","src":"8e9fc8ee3a4b1e16","status":"draft","text":"...Tapi setelah sekian lama aku berceramah bahwa thaumaturge harus menghindari ancaman semacam ini, aku masih ragu apakah pertarungan langsung adalah jalan yang benar."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_99","src":"108d479f7eea6a1b","status":"draft","text":"<split(<string(gstr1)>, ,1)>, menurut pengalamanmu, apa kekuatan terbesar seorang thaumaturge?"}
+{"key":"TEXT_CLSTHM300_00353_Q_000_1","src":"f27c79c5643f6326","status":"draft","text":"Apa kekuatan terbesar seorang thaumaturge?"}
+{"key":"TEXT_CLSTHM300_00353_A_000_2","src":"0fe6f38aab01fdb0","status":"draft","text":"Daya hancur yang luar biasa!"}
+{"key":"TEXT_CLSTHM300_00353_A_000_3","src":"ad1f85d860f06aed","status":"draft","text":"...Mawas diri."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_101","src":"f57da8dc1ea3eebb","status":"draft","text":"Ya, tak ada yang menandingi bakat kita dalam menebar kehancuran berapi. Kita tak perlu lari dari bahaya, melainkan memakai kekuatan tiada tara ini untuk membakar habis siapa saja yang hendak mencelakai kita."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_102","src":"6c5e79b6a910edbc","status":"draft","text":"Hm hm hm... Ya, benar, barangkali hanya dengan menengok ke dalam diri kita bisa menemukan jawaban yang kita cari."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_104","src":"058ae1e7f3ca4cb7","status":"draft","text":"Tekadku sudah bulat. Takdirku menanti. Apa pun yang terjadi padaku, aku percaya kalian akan berhasil membinasakan Mormo dan mengakhiri ancamannya bagi negeri ini."}
+{"key":"TEXT_CLSTHM300_00353_COCOBYGO_000_300","src":"32edfb494469a2e2","status":"draft","text":"\\<berkedut> Akhirnya pertempuran besar, ya? Ini benar-benar mendebarkan! ...Sungguh!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBANI_000_305","src":"58ebc04cfcca8015","status":"draft","text":"Kau siap? Kau tampak siap. <italic(1)>Aku berdiri siap<italic(0)>! Yah...berdiri, setidaknya. \\<mengerang> Sepertinya aku kebanyakan minum ether sebelum berangkat..."}
+{"key":"TEXT_CLSTHM300_00353_COCOBEZI_000_310","src":"f56dab4429047c68","status":"draft","text":"A-Aku? Baik-baik saja! K-Kokoh bak adamantoise!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBOHA_000_315","src":"4035ec67d71e9226","status":"draft","text":"Bwaha...ha... \\<menghela napas> Wajarkah waswas sebegini?"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_110","src":"80b3199ae5e67169","status":"draft","text":"Cukup, Mormo!"}
+{"key":"TEXT_CLSTHM300_00353_SUCCUBUS_000_111","src":"747934778e3a0a7e","status":"draft","text":"Wah, wah. Ternyata si sulung dari thaumaturge bersaudara yang PENGECUT. Kukira kamu sedang sibuk merengek di kolong ranjang, berharap aku LENYAP begitu saja."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_112","src":"c80251cf80dc2a67","status":"draft","text":"Aku datang menawarkan kesepakatan. Aku tahu kau mencari energi aether untuk mewujudkan sosok aslimu...tapi berapa lama lagi kau mau membuang waktu memangsa mage-mage kecil ini?"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_114","src":"dd8bbf16490161f1","status":"draft","text":"Dibanding penyihir bau kencur dengan nyala api yang gemetar itu, kekuatanku laksana matahari yang berkobar. Tidakkah kau lebih suka mengambil apa yang bisa kuberikan?"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_115","src":"d7dfbad11142880b","status":"draft","text":"Kuraslah kekuatanku, dan kenakan kembali rupamu yang sejati. Kau pasti menganggapku pengecut, tapi itu tak penting. Aku hanya ingin Cocobusi dikembalikan kepada kami tanpa terluka."}
+{"key":"TEXT_CLSTHM300_00353_SUCCUBUS_000_117","src":"08a06cf0de4cce59","status":"draft","text":"Hihihi! BIJAK sekali kamu mau menyerah, mage!"}
+{"key":"TEXT_CLSTHM300_00353_SUCCUBUS_000_118","src":"02e6555fba3a4bec","status":"draft","text":"Hihihi! AKHIRNYA! Akhirnya, setelah sekian lama, tubuh asliku─KEKUATAN asliku─kembali jadi milikku! Kurasa otot-otot sihir yang kaku ini perlu diregangkan..."}
+{"key":"TEXT_CLSTHM300_00353_COCOBYGO_000_120","src":"8d0d8c64e38f8206","status":"draft","text":"Oh! Oh, tidak bisa, v-voidsent!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBOHA_000_121","src":"f3f2637ee66c2ca2","status":"draft","text":"Takkan kau tinggalkan tempat ini hidup-hidup!"}
+{"key":"TEXT_CLSTHM300_00353_SUCCUBUS_000_122","src":"7a00aea67789d06f","status":"draft","text":"Hihihi! Jadi kalian mempertaruhkan NYAWA dalam upaya penyelamatan yang gagah berani? Jangan bertaruh kalau tidak siap KALAH! Akan kurenggut aether kalian sampai ke SUMSUM!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBYGO_000_130","src":"72caf20de4a181cc","status":"draft","text":"...Kita menang?"}
+{"key":"TEXT_CLSTHM300_00353_COCOBANI_000_131","src":"4481974160b69789","status":"draft","text":"Kita menang! Kemenangan milik kita! Cocobusi! Cocobuki! Mormo sudah mati!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUSI_000_132","src":"86ab60ecfdd4342f","status":"draft","text":"\\<mengerang> Apa...? Di mana aku?"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUBEZI_000_133","src":"8eb2158e7b490e27","status":"draft","text":"Syukurlah, demi Thal, kau sadar. Cocobuki! Cocobusi sudah kembali kepada kita!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBOHA_000_134","src":"d69086c31e79f2c0","status":"draft","text":"Sau...saudara kita belum juga sadar dari semaput senyapnya."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUSI_000_136","src":"05b2b7fb70866c8e","status":"draft","text":"Saluran aether-nya menyempit─nyaris tak cukup untuk mengalirkan daya hidupnya. Kalau kapasitas aether-nya tidak segera kita perbesar, nyawanya akan terkuras habis."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUSI_000_138","src":"34ccbe133ef3a414","status":"draft","text":"...Ramuan penguat mana buatanku. Khasiatnya terbatas, tapi mungkin itu cukup!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_140","src":"2dd2ba14a1262729","status":"draft","text":"Rupanya pertempuran berakhir...seperti dugaanku..."}
+{"key":"TEXT_CLSTHM300_00353_COCOBYGO_000_141","src":"899dfd0ec0ed8452","status":"draft","text":"K-Kau berhasil, Cocobusi! Alkimiamu menyelamatkannya!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBYGO_000_142","src":"b421862b773c227f","status":"draft","text":"Dan kami takkan menang tanpamu, <split(<string(gstr1)>, ,1)>! Kami akan membawa saudara kami pulang ke Ossuary─temui kami di sana supaya kami bisa berterima kasih dengan selayaknya!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_150","src":"6bf10513f9e2ced5","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>. Terlalu lama aku berlindung dalam bayang-bayang jurang yang nyaman, sampai lupa akan kejayaan membara yang sanggup dicapai thaumaturgy."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_153","src":"88f86471edfba8bb","status":"draft","text":"Kekuatan dan keberanian sihirmu telah membebaskan aku dan saudara-saudaraku dari kepengecutan yang kami buat sendiri."}
+{"key":"TEXT_CLSTHM300_00353_COCOBOHA_000_155","src":"4447c69c502c6a15","status":"draft","text":"Kukira tangan Thal Sendiri sudah mencekik tenggorokanku... Tapi sensasi supremasi hasil susah payah ini sungguh sedap!"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_156","src":"74a2c4b5e3bdfbf6","status":"draft","text":"Dan kau, Cocobusi: kau saudara kami, dan rekan yang kami hormati. Kuharap kau tak pernah lagi meremehkan kekuatan berharga yang kaumiliki."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_157","src":"637af9f5357d9113","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kau melampaui semua harapanku. Sebagai penghargaan atas kemajuanmu yang luar biasa sebagai thaumaturge, akan kuwariskan kepadamu salah satu teknik guild yang paling dirahasiakan:"}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_158","src":"f9435ad8ba4abe9d","status":"draft","text":"Manaward. Jalinan energi pertahanan yang menumpulkan daya setiap serangan terhadapmu."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_159","src":"86c9c4a8d5364727","status":"draft","text":"Hm hm hm... Kau pasti mengerti kenapa rahasia ini tidak kami ajarkan kepada setiap dukun kampung yang kebetulan bergabung dengan kami."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_160","src":"abaf932221f12281","status":"draft","text":"Sekarang kau sudah mengalami ancaman yang paling mematikan─dan nikmatnya memusnahkan ancaman itu─jadi kau tentu tak sabar menjelajahi sedalam apa kau bisa turun ke jurang thaumaturgy."}
+{"key":"TEXT_CLSTHM300_00353_COCOBUKI_000_161","src":"656ca6fd19da0fbe","status":"draft","text":"Semoga perjuanganmu membuahkan kebijaksanaan, dan kebijaksanaanmu membuahkan keberanian. Aku sendiri menantikan kabar tentang sepak terjang thaumaturgy-mu kelak. Hm hm hm..."}
+{"key":"TEXT_CLSTHM300_00353_QIB_TODO_001","src":"7ffc1c87125ce731","status":"draft","text":"Kalahkan Mormo!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_SUCCUBUS_01","src":"d250369022febd27","status":"draft","text":"Mwahahaha! Jeritan kalian adalah SANTAPANKU!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBYGO_01","src":"d53b34ad642a877f","status":"draft","text":"\\<gemetar> B-Biar aku yang memancing Mormo!<br>Mundur jauh-jauh!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBANI_01","src":"585fc0b70e8a09d3","status":"draft","text":"A-Aku akan mendukung Cocobygo!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBEZI_01","src":"12fe1bf4af176c59","status":"draft","text":"T-Thaumaturgy-ku akan mengoyak udara!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBOHA_01","src":"26daf393ee7f61e4","status":"draft","text":"T-Takut? Hah! Bakar biang iblis bikin bahagia!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_SUCCUBUS_02","src":"f682c2ce1aa6dcb0","status":"draft","text":"Hihi! Aku mulai ingat semuanya.<br>Ayo sini, MENDEKATLAH sedikit!?"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBANI_02","src":"f44bed9b133c57c2","status":"draft","text":"Demi para dewa, apa itu tadi!?"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBEZI_02","src":"18d06a0f20566495","status":"draft","text":"Kedekatan!<br>Dia menjalin ancaman kita jadi spell!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBOHA_02","src":"dd9019d199bc868d","status":"draft","text":"Sihirku disenyapkan...<br>Tapi kita harus segera serang!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBYGO_02","src":"427e7f88d60680db","status":"draft","text":"T-Tenang, semuanya, tenang!<br>Dia mau mengepung dan membingungkan kita!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_SUCCUBUS_03","src":"6f5d2f91810c2cb6","status":"draft","text":"Dasar PENGGANGGU kecil yang bandel!<br>Batu-batu ini akan minum DARAH kalian!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBYGO_03","src":"7d06c780ad228d57","status":"draft","text":"Dia memanggil antek dari void!"}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBYGO_DEAD","src":"07f55faef2fd0de6","status":"draft","text":"Sihirnya...terlalu mengerikan..."}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBANI_DEAD","src":"4370bcd42619538f","status":"draft","text":"Kebanyakan ether...kekurangan potion..."}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBEZI_DEAD","src":"59d58a157dd9c5dc","status":"draft","text":"Aku kalah kuat...dan kalah sihir..."}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_COCOBOHA_DEAD","src":"380bc8580d10c56c","status":"draft","text":"Bwa...haha... \\<batuk><br>Kekalahan ini kecut, kecut sekali..."}
+{"key":"TEXT_CLSTHM300_00353_BATTLETALK_SUCCUBUS_DEAD","src":"acc1f1ba1f91e8e3","status":"draft","text":"Tidak! BERABAD-ABAD aku bermimpi bebas!<br>Aku takkan...dihalangi..."}

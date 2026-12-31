@@ -1,0 +1,26 @@
+{"key":"TITLE","src":"c39ae3027e5fd31b","status":"draft","text":"Petualang Pemegang Semua Kartu"}
+{"key":"TEXT_SUBGSC109_04081_SEQ_00","src":"f42d262814d2f70b","status":"draft","text":"Mata pegawai Gold Saucer berbinar begitu melihatmu."}
+{"key":"TEXT_SUBGSC109_04081_SEQ_01","src":"41eb2e1ed5fe17cc","status":"draft","text":"Menurut pegawai Gold Saucer, pemilik taman hiburan ini ingin berbicara denganmu, dan kamu diminta menunggunya di dekat pintu masuk Card Square."}
+{"key":"TEXT_SUBGSC109_04081_SEQ_02","src":"2cd644cd52ec1da7","status":"draft","text":"Sebagai penghargaan atas cintamu pada Triple Triad, yang tampak dari koleksi kartumu yang luar biasa, Godbert Manderville memberimu hadiah istimewa: kartu sihir. Dengan imbalan atas jerih payahmu ini, kamu menantikan lebih banyak lagi serunya adu kartu."}
+{"key":"TEXT_SUBGSC109_04081_TODO_00","src":"851933c663ba2fb7","status":"draft","text":"Tunggu di dekat pintu masuk Card Square."}
+{"key":"TEXT_SUBGSC109_04081_INFORMATION04081_000_000","src":"9e6039f358b6ed77","status":"draft","text":"Ah, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>! Pemilik kami sudah lama ingin berbicara dengan Anda!"}
+{"key":"TEXT_SUBGSC109_04081_INFORMATION04081_000_001","src":"3fdb07cff09afa8b","status":"draft","text":"Beliau akan segera saya panggilkan. Mohon tunggu di dekat pintu masuk Card Square."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_010","src":"08657f5fbdb85e4a","status":"draft","text":"(-???-)Ah, ini dia orangnya─sang empunya jemari yang kuat namun lembut! Selalu menyejukkan mata─dan melemaskan otot yang tegang─kawanku."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_011","src":"bb88ee5759b9a36a","status":"draft","text":"Anda tentu bertanya-tanya kenapa saya ingin berbicara dengan Anda. Begini, kabar burung sampai ke telinga saya, bahwa Anda memiliki koleksi kartu Triple Triad yang luar biasa."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_012","src":"c5fffd788eced737","status":"draft","text":"Karena ingin melihatnya dengan mata kepala sendiri, saya meminta staf saya memberi tahu kalau Anda datang lagi─dan inilah Anda. Nah, sudikah Anda menunjukkan kartu-kartu Anda kepada saya?"}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_013","src":"3de5a9a5b5b1ec55","status":"draft","text":"Heh heh, sudah lama saya menantikan ini..."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_014","src":"6f7154c3f5d69a03","status":"draft","text":"Oho, kartu yang sangat langka! Hebat sekali Anda bisa mendapatkannya."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_015","src":"81d92315934b4c5c","status":"draft","text":"...Hm? Saya selalu berusaha mengenal semua kartu, tetapi yang ini─yang ini tidak saya kenal. Ada sesuatu yang anehnya terasa <italic(1)>bukan dari dunia ini<italic(0)>..."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_016","src":"0b9b57537b4f856a","status":"draft","text":"Bagaimanapun, desas-desus itu tidak berlebihan. Sulit mencari orang yang deknya lebih perkasa. Siapa pun yang menghadapi Anda akan menemui perlawanan yang keras. Ya, sungguh sangat keras!"}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_017","src":"0763ef392210a994","status":"draft","text":"Saya hanya bisa membayangkan perjuangan Anda mengumpulkan koleksi semenakjubkan ini."}
+{"key":"TEXT_SUBGSC109_04081_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_SUBGSC109_04081_A1_000_001","src":"01df8edc13429aa5","status":"draft","text":"Yah, cukup sekali saja, deh..."}
+{"key":"TEXT_SUBGSC109_04081_A1_000_002","src":"12c6d70642ce2ffa","status":"draft","text":"Itu sih gampang!"}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_018","src":"a5d08c4c1bf9cf1b","status":"draft","text":"Ho ho ho, ternyata Anda pun mengaku kesulitan. Namun, tak ada pencapaian yang semanis pencapaian yang menguji batas kita."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_019","src":"fc6e3b69751b0132","status":"draft","text":"Ho ho ho, kalau ada orang yang bisa membuatnya tampak mudah, tentu saja Andalah orangnya."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_020","src":"932236a9ee9991b5","status":"draft","text":"Nah, setelah mengagumi kartu-kartu Anda, mau tak mau saya merenungkan betapa jauh permainan kecil ini telah melangkah."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_021","src":"96851df6e322adf9","status":"draft","text":"Melintasi perbatasan, ia menyebar ke segala penjuru dunia dan membawa kegembiraan bagi semua orang, tanpa memandang ras maupun keyakinan."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_022","src":"70cf2e55e5aa098c","status":"draft","text":"Dan membayangkan perjalanan akbar yang Anda tempuh karenanya─segala perjumpaan mendebarkan yang pasti Anda alami─membuat saya gembira lebih dari yang bisa diungkapkan kata-kata!"}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_023","src":"e3208f447a71e323","status":"draft","text":"Sebagai penghargaan atas prestasi besar Anda dan cinta Anda pada permainan ini, kami ingin memberi Anda hadiah istimewa."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_024","src":"1fca1b18f115ce74","status":"draft","text":"Anggaplah ini tanda kecil dari besarnya rasa hormat kami kepada Anda."}
+{"key":"TEXT_SUBGSC109_04081_GODBERT_000_025","src":"7383652057e0e67b","status":"draft","text":"Sambil menunggangi wujudnya yang akrab dan menyenangkan, semoga Anda terus mengejar cakrawala baru di dunia Triple Triad!"}

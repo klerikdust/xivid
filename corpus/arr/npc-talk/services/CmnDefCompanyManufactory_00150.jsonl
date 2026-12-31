@@ -1,0 +1,15 @@
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_TITLE","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_CC_NOTE","src":"8370921c5e294c90","status":"draft","text":"Lihat log crafting company."}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_CC_SUPPLY","src":"9c7dabd657919fdc","status":"draft","text":"Sumbangkan bahan. (Kualitas: <num(lnum1)>/100)"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_CC_BREAK","src":"86d1ef94f789d96e","status":"draft","text":"Hentikan proyek."}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_CC_GET_ITEM","src":"ec7dbe4ef4473141","status":"draft","text":"Ambil produk jadi."}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_CC_PROGRESS","src":"4f53f07cded75e1f","status":"draft","text":"Lanjut ke tahap produksi berikutnya. (Kualitas: <num(lnum1)>/100)"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_CC_LAST_PROGRESS","src":"15db0d09e4c34295","status":"draft","text":"Selesaikan pembuatan <ennoun(Item,3,lnum1,1,1)>. (Kualitas: <num(lnum2)>/100)"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_MENU_EXIT","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_SUBMENU_CC_BREAK_ALL_CONF","src":"4b3ca69e2fc6f739","status":"draft","text":"Apakah kamu yakin mau menghentikan pembuatan <ennoun(Item,3,lnum1,1,1)>?<br><colortype(500)><edgecolortype(501)>Perhatikan bahwa semua kemajuan akan hilang, dan bahan yang sudah disumbangkan tidak akan dikembalikan.<edgecolortype(0)><colortype(0)>"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_SUBMENU_CC_BREAK_ALL_CHECK","src":"86d1ef94f789d96e","status":"draft","text":"Hentikan proyek."}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_SUBMENU_CC_BREAK_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_SUBMENU_CC_BREAK_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_FINISH_CONF","src":"87614bc59a8848b7","status":"draft","text":"Ambil <ennoun(Item,3,lnum1,1,1)> dari company workshop?"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_FINISH_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFCOMPANYMANUFACTORY_00150_FINISH_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

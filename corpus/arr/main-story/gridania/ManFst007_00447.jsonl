@@ -1,0 +1,142 @@
+{"key":"TITLE","src":"3ed04e7684f1f310","status":"draft","text":"Menjaga Sang Penjaga"}
+{"key":"TEXT_MANFST007_00447_SEQ_00","src":"9a878dfdb4e354c6","status":"draft","text":"Miounne hendak menugaskan misi yang sangat penting kepadamu."}
+{"key":"TEXT_MANFST007_00447_SEQ_01","src":"a82634d84d94ffe5","status":"draft","text":"Miounne memberitahumu bahwa Guardian Tree, pohon yang disucikan warga Gridania, mungkin akan diserang kaum Ixal. Dia memberimu sepucuk surat dan memintamu mengantarkannya kepada Bowlord Lewin di Seat of the First Bow."}
+{"key":"TEXT_MANFST007_00447_SEQ_02","src":"9bc40b5fcf9996ba","status":"draft","text":"Pasukan Ixal dalam jumlah besar berkumpul di Guardian Tree. Bergegaslah ke Everschade, dan bantu mempertahankan pohon agung itu."}
+{"key":"TEXT_MANFST007_00447_SEQ_03","src":"a264f7a680eb5037","status":"draft","text":"Kamu berhasil memukul mundur kaum Ixal. Bukti menunjukkan bahwa mereka bertindak atas perintah mage bertopeng yang misterius."}
+{"key":"TEXT_MANFST007_00447_SEQ_04","src":"4e9e7f720146433a","status":"draft","text":"Apa makna kristal hitam yang tertinggal di tempat kejadian, dan siapa sebenarnya kedua cendekiawan dari Sharlayan itu? Untuk sementara, simpan dulu pertanyaanmu, dan kembalilah ke Seat of the First Bow, tempat Bowlord Lewin menunggu."}
+{"key":"TEXT_MANFST007_00447_SEQ_05","src":"f88092312174a433","status":"draft","text":"Di Seat of the First Bow, kamu disambut dengan ramah oleh Elder Seedseer Kan<-->E<-->Senna. Sebagai tanda terima kasih, dia mengundangmu menjadi Emissary dalam upacara Greenbliss yang akan datang. Undangan itu menyentuh hatimu, dan semangatmu untuk berjuang demi Gridania kembali menyala."}
+{"key":"TEXT_MANFST007_00447_TODO_00","src":"8198da0a995dedf8","status":"draft","text":"Antarkan surat Miounne kepada Bowlord Lewin."}
+{"key":"TEXT_MANFST007_00447_TODO_01","src":"6114c73fc1f3903c","status":"draft","text":"Bergegas ke Guardian Tree."}
+{"key":"TEXT_MANFST007_00447_TODO_02","src":"4161e02e139d99df","status":"draft","text":"Kembali ke Seat of the First Bow dan bicara dengan Lewin."}
+{"key":"TEXT_MANFST007_00447_TODO_03","src":"b99796c6e9d8dcc2","status":"draft","text":"Bicara dengan Lewin."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_1","src":"fdb3e26df941d7b0","status":"draft","text":"Waktu kita sempit, jadi aku akan bicara apa adanya."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_2","src":"c69460d5f67c7b81","status":"draft","text":"Dari pengamatan Luquelot, kaum Ixal mengincar Guardian Tree, dan mereka akan segera bertindak."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_3","src":"95cec319cb788bda","status":"draft","text":"Pohon itu makhluk hidup tertua di hutan purba ini, dan disucikan setiap orang Gridania yang lahir di hutan."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_4","src":"95f8436029b3fbb6","status":"draft","text":"Kalau pohon itu sampai terluka, para elemental akan murka tanpa bisa diredakan. Aku ngeri membayangkan kekacauan yang akan terjadi."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_5","src":"65111acd793d51b6","status":"draft","text":"Waktu kita tidak banyak. Kita harus bertindak cepat."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_6","src":"d5ade037887b8ee1","status":"draft","text":"<split(<string(gstr1)>, ,1)>, tolong sampaikan surat ini langsung ke tangan Bowlord Lewin, di Seat of the First Bow di Quiver's Hold. Kalau diperlukan, bantulah dia sepenuhnya. Aku yakin dia akan membutuhkan semua orang yang sanggup bertempur."}
+{"key":"TEXT_MANFST007_00447_MIOUNNE_000_7","src":"4b0dddb6c04444f9","status":"draft","text":"Nasib Gridania sedang di ujung tanduk. Cepatlah pergi, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANFST007_00447_DOORMANSINYU_000_10","src":"a69729d84d4e0725","status":"draft","text":"Pesan mendesak dari Ibu Miounne? Baiklah, silakan masuk."}
+{"key":"TEXT_MANFST007_00447_Q1_000_1","src":"d1e8d2154ae65895","status":"draft","text":"Menuju Seat of the First Bow?"}
+{"key":"TEXT_MANFST007_00447_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST007_00447_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST007_00447_DOORMANSINYU_000_11","src":"5c4d244afa6f10d9","status":"draft","text":"Jangan-jangan si pembawa pesan lupa pesannya? Kalau Anda sudah ingat lagi, saya ada di sini."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_20","src":"6d739601de11e840","status":"draft","text":"Jadi Andalah <string(gstr1)>, petualang yang sudah banyak saya dengar itu. Kabarnya Anda ingin bicara dengan saya."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_21","src":"37f51005e6183ef0","status":"draft","text":"Miounne punya informasi tentang kaum Ixal? Bicaralah dengan leluasa─saya pasang telinga."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_22","src":"2430838854e5fb96","status":"draft","text":"...Matron, lindungilah kami! Mereka hendak menodai <italic(1)>Guardian Tree<italic(0)>?"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_23","src":"ae9ca9b42e5e2e44","status":"draft","text":"Demi Nophica, saya bersumpah manusia burung kotor itu takkan menyentuhnya─tidak, sehelai daun pun tidak!"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_24","src":"8e1639dfc0445ca3","status":"draft","text":"Demi the Twelve! Bagaimana mungkin Wood Wailers maupun Gods' Quiver tidak mengendus rencana ini?"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_25","src":"9074044a8d7092a4","status":"draft","text":"Menurut saya, rencana ini jelas ulah iblis bertopeng yang sudah begitu lama lolos dari kejaran kami. Kita harus waspada─serangan ini mungkin lebih dari yang terlihat."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_26","src":"edd0180485b847cb","status":"draft","text":"Ah, seandainya Warriors of Light masih bersama kita...<br>Tapi ini bukan waktunya melamun. Terima kasih sudah mengantarkan pesan ini. Sampaikan kepada Miounne bahwa saya akan mengirim satu regu terbaik saya untuk menyeli─"}
+{"key":"TEXT_MANFST007_00447_SINYUSOLA_000_28","src":"5dc9779b3aece92e","status":"draft","text":"Tuanku!"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_29","src":"7a9e8b4e439321af","status":"draft","text":"Ada apa!?"}
+{"key":"TEXT_MANFST007_00447_SINYUSOLA_000_30","src":"dff70554569b9fff","status":"draft","text":"Kaum Ixal, Tuan! Kaum Ixal sudah berkumpul di Guardian Tree!"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_31","src":"c4bbaaac5fe67e2d","status":"draft","text":"Secepat ini!? Sialan..."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_32","src":"f4d721a21f7158f4","status":"draft","text":"<split(<string(gstr1)>, ,1)>─Miounne percaya pada kemampuan Anda, dan tak ada penilai yang lebih baik daripada beliau. Pinjamkan kekuatan Anda hari ini─bantulah kami mempertahankan Guardian Tree!"}
+{"key":"TEXT_MANFST007_00447_SINYUCOMMAND_000_35","src":"ea9df169bcb6753b","status":"draft","text":"Bowlord yang mengutus Anda, ya? Senang Anda bergabung dengan kami!"}
+{"key":"TEXT_MANFST007_00447_SINYUCOMMAND_000_36","src":"1d43f6065e06ff56","status":"draft","text":"Manusia burung itu sudah mengepung seluruh Guardian Tree, dan pekikan mereka makin menjadi-jadi."}
+{"key":"TEXT_MANFST007_00447_SINYUCOMMAND_000_37","src":"9feda21fd5644e9e","status":"draft","text":"Apa pun niat mereka, jangan sampai terlaksana. Mereka harus dihentikan, apa pun taruhannya!"}
+{"key":"TEXT_MANFST007_00447_Q2_000_1","src":"061767651b1d9ad8","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Menjaga Sang Penjaga”?"}
+{"key":"TEXT_MANFST007_00447_A2_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST007_00447_A2_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST007_00447_IXALPRIESTS_050_40","src":"ecd7c7a55b0b65b0","status":"draft","text":"(-Ixali Occultists-)<colortype(547)>Wahai suara ciptaan yang pilu!<br>Wahai suara waktu yang pilu!<colortype(0)>"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_40","src":"bb8c110376f35585","status":"draft","text":"Kwaaak! Dengarkan aku, kalian semua!"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_41","src":"15b802614032a2c2","status":"draft","text":"Milik kitalah hutan ini, Tinolqa!"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_42","src":"919eb4d621e9fd81","status":"draft","text":"Kebijaksanaan Paragons, di tangan kita! Kepada kejayaan silam, kita akan dikembalikannya!"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_43","src":"445a80e0249570bd","status":"draft","text":"Dari pohon ini, kristal besar kita ambil! Kepada Garuda, persembahan kita haturkan!"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_44","src":"a5451f68e957d687","status":"draft","text":"Kaum tak berbulu dan elemental, kita usir! Tanah leluhur kita, kita rebut kembali! Kwaaak!"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_45","src":"b1cb85895a23cfdc","status":"draft","text":"Regu pertama, sayap kiri. Regu kedua dan ketiga, sayap kanan."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_46","src":"1ca81021f5f4c2a2","status":"draft","text":"Sisanya, bentuk pasukan utama bersamaku. Sudah waktunya kita ingatkan tamu Ixal kita kenapa Gods' Quiver harus ditakuti!"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_47","src":"cc43c0fbc6f3ce63","status":"draft","text":"Posisi ini milik Anda, petualang. Semoga para elemental melindungi Anda!"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_48","src":"f326921e0c7a8887","status":"draft","text":"Kwak!?"}
+{"key":"TEXT_MANFST007_00447_IXALGURU_000_49","src":"d10fe21c99153e3b","status":"draft","text":"Mengganggu kami, beraninya kau!? Dalam darahmu sendiri, kau akan bermandi!"}
+{"key":"TEXT_MANFST007_00447_SYSTEM_000_50","src":"b137ab74dcdf3b5d","status":"draft","text":"Kalahkan kaum Ixal!"}
+{"key":"TEXT_MANFST007_00447_SINYUSOLB_000_60","src":"d12fc13f670bafd7","status":"draft","text":"Kerja yang mengesankan, petualang."}
+{"key":"TEXT_MANFST007_00447_SINYUSOLB_000_61","src":"05bc2dafb1a98b96","status":"draft","text":"Bowlord meminta Anda mempertahankan posisi ini. Musuh mungkin masih mengintai di dekat sini, jadi tetaplah waspada."}
+{"key":"TEXT_MANFST007_00447_SINYUSOLB_000_62","src":"189f921d51a73ec9","status":"draft","text":"Kami akan memperkuat sayap kiri. Di sana pertempuran masih berkecamuk."}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGUS_000_63","src":"c0555ac659d35dae","status":"draft","text":"Sumber kekuatannya mulai terlihat jelas..."}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGUS_000_64","src":"971418a5378d915e","status":"draft","text":"Golem itu boleh saja kaukalahkan, tapi hari ini nasibmu takkan sebaik itu."}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGUS_000_65","src":"59f116e0dbd34a0b","status":"draft","text":"<colortype(547)>Wahai suara ciptaan yang pilu! Kirimkanlah kepadaku makhluk dari jurang kelam, budak yang tunduk pada perintahku, agar kuhancurkan musuh-musuhku!<colortype(0)>"}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGUS_000_66","src":"9857d59c14330772","status":"draft","text":"Keberadaanmu saja sudah mengancam rencana kami. Kau tak boleh dibiarkan hidup."}
+{"key":"TEXT_MANFST007_00447_SYSTEM_000_70","src":"000ebe5ea9da7bef","status":"draft","text":"Kalahkan mage bertopeng!"}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGUS_000_80","src":"629489d2de527579","status":"draft","text":"Unnngh... Kebijaksanaan Paragons...tumbang...di tangan makhluk fana..."}
+{"key":"TEXT_MANFST007_00447_YDA_101_80","src":"8c3fe61e4d92810d","status":"draft","text":"Aku juga dengar begitu."}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_102_80","src":"0dc424d65fcb9f83","status":"draft","text":"Para Pembawa Kekacauan...atau <italic(1)>Ascian<italic(0)>, kalau mau menyebut nama aslinya."}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_103_80","src":"d278af5eabf2d793","status":"draft","text":"Rupanya kecurigaan kita benar─merekalah yang selama ini memperalat para beast tribe."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_81","src":"2e415bdc1866e63d","status":"draft","text":"<split(<string(gstr1)>, ,1)>, Anda tidak terluka!? Kalau saya tahu makhluk ini ada di dekat sini, saya pasti <italic(1)>mengirim<italic(0)> pasukan, bukan malah menariknya!"}
+{"key":"TEXT_MANFST007_00447_SINYUSOLB_000_82","src":"bf797b1daa8b40f0","status":"draft","text":"Tidak salah lagi, Tuan─dialah yang mengusik kaum Ixal dari sarangnya. Informasi kita bisa dipercaya."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_83","src":"150e291b9ebf0101","status":"draft","text":"Jadi, <italic(1)>inilah<italic(0)> orang yang begitu lama lolos dari kita?"}
+{"key":"TEXT_MANFST007_00447_YDA_000_84","src":"8d045265fe04b17d","status":"draft","text":"Betul! Akhirnya kena juga!"}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_000_85","src":"3a8e5269928b6936","status":"draft","text":"Kami merasakan kehadiran yang mengancam, dan datang secepat kaki kami bisa berlari."}
+{"key":"TEXT_MANFST007_00447_YDA_000_92","src":"29ea310e2b3de7a2","status":"draft","text":"Yah, setidaknya sekarang kita tahu siapa lawan kita."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_93","src":"dcf03bc744d2c23d","status":"draft","text":"Terima kasih seperti biasa, kawan-kawan."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_94","src":"48c04d18a5832071","status":"draft","text":"Gods' Quiver! Bergerak!"}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_95","src":"d70e268c3e66c22d","status":"draft","text":"Mengatakan Anda berperan penting dalam keberhasilan misi ini rasanya masih kurang adil bagi perjuangan Anda hari ini, petualang. Sekembalinya ke Gridania, temuilah saya di Quiver's Hold. Akan saya pastikan Anda menerima penghargaan yang pantas."}
+{"key":"TEXT_MANFST007_00447_YDA_000_96","src":"c4bbfb83c5758b50","status":"draft","text":"Hmmm...kamu pasti heran kenapa kami <italic(1)>selalu<italic(0)> muncul tiap ada masalah, kan?"}
+{"key":"TEXT_MANFST007_00447_YDA_000_97","src":"dc45b9bd9a12d161","status":"draft","text":"Percaya deh, itu hampir nggak pernah salah kami. Biar kelihatannya begitu, aku dan Papalymo sebenarnya <italic(1)>membantu<italic(0)> orang Gridania, lho. Sudah bertahun-tahun, malah. Oh! Aku sudah bilang belum kalau kami bukan orang sini?"}
+{"key":"TEXT_MANFST007_00447_YDA_000_98","src":"2f50be527df7e696","status":"draft","text":"Hm? Eh, iya, kami <italic(1)>memang<italic(0)> orang Sharlayan! Kok kamu bisa tahu?"}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_000_99","src":"52a36c900a5a63ef","status":"draft","text":"Jadi aku <italic(1)>tidak<italic(0)> salah..."}
+{"key":"TEXT_MANFST007_00447_YDA_000_100","src":"c6fa22550f3a4142","status":"draft","text":"Salah? Salah apa?"}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_000_101","src":"387a76bfbed4bd6f","status":"draft","text":"Bukan apa-apa. Lupakan saja."}
+{"key":"TEXT_MANFST007_00447_YDA_000_102","src":"1ddcc86658f605d5","status":"draft","text":"Aaah! Kamu <italic(1)>selalu<italic(0)> begitu! Menggumam sesuatu yang penuh makna, eh, begitu ditanya malah disimpan sendiri! Nggak adil! Dan <italic(1)>lebih<italic(0)> nggak adil lagi kalau yang tanya itu aku!"}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_000_103","src":"cb4eec338d00229f","status":"draft","text":"Aduh, tenanglah! Nanti kuceritakan."}
+{"key":"TEXT_MANFST007_00447_YDA_000_104","src":"f5d7e6cde3eb551f","status":"draft","text":"Hmph! Pasti nggak bakal. Ya sudahlah, yang penting semuanya berakhir baik."}
+{"key":"TEXT_MANFST007_00447_PAPALYMO_000_105","src":"d92151ddc96715eb","status":"draft","text":"...Benar juga. Sebaiknya kita berangkat."}
+{"key":"TEXT_MANFST007_00447_YDA_000_106","src":"47c1d6734534aed4","status":"draft","text":"Sampai ketemu lagi!"}
+{"key":"TEXT_MANFST007_00447_DOORMANSINYU_000_110","src":"adda2474f96df406","status":"draft","text":"Selamat datang kembali, petualang. Kiprah Anda di Guardian Tree pantas dijadikan lagu. Bowlord menunggu Anda di dalam."}
+{"key":"TEXT_MANFST007_00447_Q3_000_1","src":"d1e8d2154ae65895","status":"draft","text":"Menuju Seat of the First Bow?"}
+{"key":"TEXT_MANFST007_00447_A3_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST007_00447_A3_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST007_00447_DOORMANSINYU_000_111","src":"f3823a64c093fbef","status":"draft","text":"Beri tahu saya kalau Anda sudah siap, dan Anda akan saya persilakan masuk."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_120","src":"bbb25f5fa252d376","status":"draft","text":"Saya sudah menanti kedatangan Anda, <split(<string(gstr1)>, ,1)>. Izinkan saya sekali lagi berterima kasih atas bantuan Anda mempertahankan Guardian Tree."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_121","src":"5bd96ead0e64ec01","status":"draft","text":"Anda bukan hanya membuat kaum Ixal kocar-kacir─Anda menghadapi mage bertopeng beserta makhluk kejinya, dan keluar sebagai pemenang."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_122","src":"ea81a15eb946be83","status":"draft","text":"Anak buah saya orang-orang hebat, dan tak satu pun pernah membuat saya mengeluh─tapi Anda, <split(<string(gstr1)>, ,1)>, berada di tingkat yang berbeda."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_123","src":"4351065c82508169","status":"draft","text":"Kekuatan Anda, tekad Anda, hati Anda..."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_124","src":"eb5812074262115d","status":"draft","text":"Anda punya segalanya untuk menjadi petualang besar. Penilaian Miounne jarang meleset, dan kali ini jelas tidak meleset."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_125","src":"465d77ea1f349035","status":"draft","text":"Gridania menjadi lebih kuat dengan kehadiran Anda. Elder Seedseer tentu senang mendengar petualang secakap Anda datang kepada kami."}
+{"key":"TEXT_MANFST007_00447_LEWIN_000_126","src":"4a447c917ec619e4","status":"draft","text":"Sekali lagi, terima kasih. Berkat keberanian Anda, malapetaka terhindarkan."}
+{"key":"TEXT_MANFST007_00447_400020_SINYUSOL","src":"f7ff0ab90d837b9c","status":"draft","text":"Tuan Putri!"}
+{"key":"TEXT_MANFST007_00447_400030_KANESENNA","src":"9dc9053503a8f506","status":"draft","text":"Saya datang untuk berterima kasih atas perjuangan Anda yang gagah berani di hadapan Guardian Tree."}
+{"key":"TEXT_MANFST007_00447_400040_KANESENNA","src":"c69077b309b846b3","status":"draft","text":"Saya mendengar bahwa seorang petualang berbakat luar biasa kini ada di tengah kita. Andakah orangnya?"}
+{"key":"TEXT_MANFST007_00447_400050_KANESENNA","src":"9d51f6e0c0fd9b97","status":"draft","text":"Hm? Anda terasa...tak asing bagi saya. Kita...pernah bertemu?"}
+{"key":"TEXT_MANFST007_00447_400060_KANESENNA","src":"d289b6f8bfeb1844","status":"draft","text":"Tidak...saya rasa belum."}
+{"key":"TEXT_MANFST007_00447_400070_KANESENNA","src":"4507d40383433cff","status":"draft","text":"Maafkan saya. Barangkali Anda hanya sama persis dengan bayangan saya ketika para elemental bercerita tentang perbuatan Anda."}
+{"key":"TEXT_MANFST007_00447_400080_KANESENNA","src":"ab03584847710825","status":"draft","text":"Nama saya Kan-E-Senna, dan tugas suci saya adalah menjaga semua yang menyebut Gridania rumahnya."}
+{"key":"TEXT_MANFST007_00447_400090_KANESENNA","src":"153d65525205ea7b","status":"draft","text":"Salam jumpa, dan selamat datang di negeri kami yang indah."}
+{"key":"TEXT_MANFST007_00447_400100_KANESENNA","src":"6c80cf09314f2fd8","status":"draft","text":"Saya percaya, keberanian Andalah yang membawa kemenangan hari itu. Atas nama seluruh warga Gridania, terimalah ucapan terima kasih saya yang tulus."}
+{"key":"TEXT_MANFST007_00447_400110_KANESENNA","src":"ac6b1427dcd6d72e","status":"draft","text":"Hadiah ini saya persembahkan sebagai tanda kecil rasa terima kasih saya. Semoga Anda selalu menjadi sahabat Gridania."}
+{"key":"TEXT_MANFST007_00447_400120_KANESENNA","src":"cca9ccef7681e3e2","status":"draft","text":"Greenbliss akan segera tiba. Itu upacara kuno untuk memperbarui ikatan antara manusia dan elemental."}
+{"key":"TEXT_MANFST007_00447_400130_KANESENNA","src":"819ab15c8518972d","status":"draft","text":"Selama berabad-abad, upacara itu tumbuh menjadi festival penuh sukacita yang merangkul warga Gridania dari segala kalangan."}
+{"key":"TEXT_MANFST007_00447_400140_KANESENNA","src":"397d1bdb3d4508df","status":"draft","text":"Saya akan sangat bahagia bila Anda berkenan mengikuti upacara itu sebagai Emissary."}
+{"key":"TEXT_MANFST007_00447_400160_SINYUSOL","src":"44b985a6716ae997","status":"draft","text":"Kehormatan yang luar biasa!"}
+{"key":"TEXT_MANFST007_00447_400170_KANESENNA","src":"843fb90939ba0a37","status":"draft","text":"Saya menantikan perjumpaan kita di hari penuh sukacita itu."}
+{"key":"TEXT_MANFST007_00447_400180_KANESENNA","src":"ee2b14177bc70b84","status":"draft","text":"Sampai saat itu tiba, selamat jalan. Semoga Anda melangkah dalam terang sang Kristal."}
+{"key":"TEXT_MANFST007_00447_WOODWAILERLANCE_BATTLETALK_01","src":"0d44963daac3c064","status":"draft","text":"Lindungi Guardian Tree dengan nyawa kalian! Demi Gridania!"}
+{"key":"TEXT_MANFST007_00447_ARCHER_BATTLETALK_04","src":"d074248b248139c4","status":"draft","text":"Jangan lengah! Gelombang berikutnya datang!"}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGE_BATTLETALK_03","src":"5530bb09cb37a97d","status":"draft","text":"Kau akan binasa di sini!"}
+{"key":"TEXT_MANFST007_00447_MASKEDMAGE_BATTLETALK_02","src":"fb4e54918cc8c0d4","status":"draft","text":"Dari mana...? Dari mana kekuatan sebesar itu!?"}
+{"key":"TEXT_MANFST007_00447_IDA_ENTRY_01","src":"a2ebc2f3843088c8","status":"draft","text":"Pas banget waktunya!"}
+{"key":"TEXT_MANFST007_00447_IDA_ENTRY_02","src":"8d9d4e5049605643","status":"draft","text":"Kayaknya kamu butuh bantuan, nih!"}
+{"key":"TEXT_MANFST007_00447_IDA_PAPARIMO_ENTRY_01","src":"041f56831c60797a","status":"draft","text":"Cepetan, Papalymo!"}
+{"key":"TEXT_MANFST007_00447_PAPARIMO_ENTRY_01","src":"aa7ca81f29c48276","status":"draft","text":"Kau pasti tidak keberatan kami bantu!"}
+{"key":"TEXT_MANFST007_00447_QIB_GALFRID_BATTLETALK_01","src":"18ac212081606031","status":"draft","text":"Kepala suku musuh bagian saya!"}
+{"key":"TEXT_MANFST007_00447_QIB_MIRAUDONT_BATTLETALK_01","src":"a015b29553893e93","status":"draft","text":"Kami hadapi kawanan utamanya!"}
+{"key":"TEXT_MANFST007_00447_QIB_GALFRID_BATTLETALK_AFTER_SUMMON","src":"d69fbe13b955f389","status":"draft","text":"Voidsent!? I-Ini pertanda buruk!"}
+{"key":"TEXT_MANFST007_00447_QIB_GALFRID_BATTLETALK_02","src":"0aadcd775d45f294","status":"draft","text":"Gelombang lagi!? Dari mana datangnya mereka!?"}
+{"key":"TEXT_MANFST007_00447_QIB_IXALGURU_BATTLETALK_01","src":"3455ff8d22cd2c49","status":"draft","text":"Kebijaksanaan Paragons, mahakuasa ia!<br>Kaum tak berbulu, binasalah!"}
+{"key":"TEXT_MANFST007_00447_QIB_IXALGURU_BATTLETALK_02","src":"5cf7b8f4a2fa4035","status":"draft","text":"Makhluk dari jurang kelam! Musuh-musuhku, hancurkan!"}
+{"key":"TEXT_MANFST007_00447_QIB_GALFRID_BATTLETALK_DEAD","src":"26a3eae751554955","status":"draft","text":"Ugh... Inikah...akhirnya?"}
+{"key":"TEXT_MANFST007_00447_QIB_MIRAUDONT_BATTLETALK_BOSS_HP25_REACT","src":"9b9d66244dfe6018","status":"draft","text":"Bertahan! Dia hampir tumbang!"}
+{"key":"TEXT_MANFST007_00447_QIB_MIRAUDONT_BATTLETALK_HP50","src":"79c34e76d1edb341","status":"draft","text":"Bajingan keras kepala..."}
+{"key":"TEXT_MANFST007_00447_QIB_MIRAUDONT_BATTLETALK_DEAD","src":"4f3825dd809eac23","status":"draft","text":"Kalian tidak boleh...gagal..."}
+{"key":"TEXT_MANFST007_00447_QIB_SINYUSOL_BATTLETALK_DEAD","src":"0c331ce3d1c87251","status":"draft","text":"Saya...lengah..."}
+{"key":"TEXT_MANFST007_00447_QIB_WOODWAILER_BATTLETALK_DEAD","src":"648310855f9c21bd","status":"draft","text":"Tamatlah saya..."}
+{"key":"TEXT_MANFST007_00447_QIB_MASKEDMAGUS_BATTLETALK_001","src":"794fe1f327dfdd27","status":"draft","text":"Sebentar lagi, bakat terkutukmu itu akan kaubawa ke liang kubur!"}
+{"key":"TEXT_MANFST007_00447_QIB_MASKEDMAGUS_BATTLETALK_POISON","src":"54bee731504b36e4","status":"draft","text":"Mwahahaha! Menggeliatlah!<br>Menggeliatlah selagi racun itu menggerogoti nadimu!"}
+{"key":"TEXT_MANFST007_00447_QIB_MASKEDMAGUS_BATTLETALK_01","src":"1d67ef571462f304","status":"draft","text":"Tamu tak diundang... Tak masalah, semuanya akan tumbang di hadapanku!"}
+{"key":"TEXT_MANFST007_00447_QIB_MASKEDMAGUS_BATTLETALK_HP60","src":"cb8094fb4bb71b21","status":"draft","text":"Bagaimana mungkin...?"}
+{"key":"TEXT_MANFST007_00447_QIB_PAPARIMO_ENTER","src":"aa7ca81f29c48276","status":"draft","text":"Kau pasti tidak keberatan kami bantu!"}
+{"key":"TEXT_MANFST007_00447_QIB_IDA_ENTER","src":"8d9d4e5049605643","status":"draft","text":"Kayaknya kamu butuh bantuan, nih!"}
+{"key":"TEXT_MANFST007_00447_QIB_MASKEDMAGUS_BATTLETALK_HP40","src":"f0381d2a12a2e02c","status":"draft","text":"Dari mana datangnya kekuatanmu!?"}
+{"key":"TEXT_MANFST007_00447_QIB_PAPARIMO_MASKEDMAGUS_BATTLETALK_HP20","src":"27efafebe87b0ed1","status":"draft","text":"Sudah waktunya kita akhiri ini!"}
+{"key":"TEXT_MANFST007_00447_QIB_IDA_MASKEDMAGUS_BATTLETALK_HP20","src":"6d6117f0223f22db","status":"draft","text":"Ayo! Sedikit lagi!"}

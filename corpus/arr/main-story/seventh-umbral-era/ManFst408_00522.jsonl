@@ -1,0 +1,126 @@
+{"key":"TITLE","src":"cc0eb91cb10b97eb","status":"draft","text":"Ultimatum Black Wolf"}
+{"key":"TEXT_MANFST408_00522_SEQ_00","src":"a1f99b8e37b0fb02","status":"draft","text":"Minfilia sangat cemas akan perkembangan terakhir dalam sidang para pemimpin Aliansi."}
+{"key":"TEXT_MANFST408_00522_SEQ_01","src":"fc8dca65d8a23ac0","status":"draft","text":"Dengan nada mendesak, Minfilia mengungkapkan bahwa Gaius van Baelsar telah mengirim ultimatum kepada para pemimpin Aliansi. Saat ini pun mereka sedang merundingkan jawabannya. Minfilia harus diberi kesempatan berbicara, agar mereka tidak salah mengambil keputusan karena kurang tahu dan tanpa sengaja memastikan kehancuran Eorzea. Bergegaslah ke Royal Promenade dan minta Bartholomew mengizinkanmu masuk ke Fragrant Chamber."}
+{"key":"TEXT_MANFST408_00522_SEQ_02","src":"23e16c467c56aa62","status":"draft","text":"Berkat kedatanganmu yang tepat waktu, para pemimpin Eorzea bertekad melawan Kekaisaran sampai akhir. Kembalilah ke Waking Sands di Vesper Bay dan bicara dengan Minfilia."}
+{"key":"TEXT_MANFST408_00522_SEQ_03","src":"3baa15f5adbd8a1c","status":"draft","text":"Jalan di depan kini sudah jelas─tinggal ditempuh. Bersama rekan-rekan Scion-mu, bersiaplah menghadapi pertempuran yang akan menentukan masa depan negeri ini."}
+{"key":"TEXT_MANFST408_00522_TODO_00","src":"ada8f8d99f39f5f3","status":"draft","text":"Bicara dengan Bartholomew di Royal Promenade."}
+{"key":"TEXT_MANFST408_00522_TODO_01","src":"c0bc32b73870b0fe","status":"draft","text":"Bicara dengan Minfilia di Waking Sands."}
+{"key":"TEXT_MANFST408_00522_MINFILIA_000_000","src":"9884cfcdef8eb40d","status":"draft","text":"Kabar buruk, <split(<string(gstr1)>, ,1)>. Rupanya berita tentang Ultima Weapon sudah sampai ke telinga para pemimpin Aliansi...dalam bentuk ultimatum. Mereka berkumpul di Fragrant Chamber, dan saat ini juga sedang merundingkan jawabannya."}
+{"key":"TEXT_MANFST408_00522_MINFILIA_000_001","src":"315911cac95e8f45","status":"draft","text":"Dalam keadaan terjepit begini, aku khawatir mereka akan memilih meletakkan senjata, karena mengira penyerahan diri akan menghindarkan rakyat mereka dari penderitaan. Padahal kenyataannya justru sebaliknya."}
+{"key":"TEXT_MANFST408_00522_MINFILIA_000_002","src":"20fc0a685325b40f","status":"draft","text":"Tawaran Black Wolf akan menghancurkan Eorzea, bukan menyelamatkannya, dan para pemimpin harus tahu itu. Mari kita bergegas menemui mereka, <split(<string(gstr1)>, ,1)>, dan memastikan mereka tidak bertindak tanpa memahami akibatnya."}
+{"key":"TEXT_MANFST408_00522_BARTHOLOMEW_000_010","src":"767082bdeb54f910","status":"draft","text":"Sidang para pemimpin Aliansi sedang berlangsung di Fragrant Chamber. Saya mohon Anda menjauh dari pintu, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_MANFST408_00522_BARTHOLOMEW_000_011","src":"8e1beed405ac2b77","status":"draft","text":"...Maaf? Anda datang mewakili <italic(1)>Scions of the Seventh Dawn<italic(0)>!? Beribu ampun, <if(gnum4,Nona,Tuanku)>! Tentu saja Anda boleh masuk!"}
+{"key":"TEXT_MANFST408_00522_000010_RAUBAHN","src":"eee02d2c23a470d5","status":"draft","text":"Bah! Dari tadi kita hanya berputar-putar."}
+{"key":"TEXT_MANFST408_00522_000020_MERLWYB","src":"294d8ac0ecaedefa","status":"draft","text":"Tuntutan Van Baelsar sudah jelas..."}
+{"key":"TEXT_MANFST408_00522_000030_KANESENNA","src":"47ca1dae9b86c9f1","status":"draft","text":"Sayangnya, pikiran kita tidak."}
+{"key":"TEXT_MANFST408_00522_000040_RAUBAHN","src":"4760e9c923e33c62","status":"draft","text":"Aku tak pernah lari dari pertarungan. Tapi kalau senjata mereka memang sehebat yang mereka katakan..."}
+{"key":"TEXT_MANFST408_00522_000050_KANESENNA","src":"53975fc866f60101","status":"draft","text":"Sudah lima tahun berlalu sejak Calamity, dan rakyat kita baru saja mulai menata kembali hidupnya."}
+{"key":"TEXT_MANFST408_00522_000060_KANESENNA","src":"b13829a71530b52c","status":"draft","text":"Sampaikah hati kita meminta mereka mempertaruhkan sedikit yang masih tersisa? Saya ingin menghindarkan mereka dari pedihnya pertikaian lagi."}
+{"key":"TEXT_MANFST408_00522_000070_KANESENNA","src":"985bf1ee39af64e5","status":"draft","text":"Saya katakan pertikaian, walau kata itu mengandaikan dua kekuatan yang berhadapan. Kalau gabungan tiga primal saja tak mampu menahan teror baru Garlemald..."}
+{"key":"TEXT_MANFST408_00522_000090_KANESENNA","src":"1d3e23d2d81b1432","status":"draft","text":"Perlawanan apa yang bisa kita berikan? Kita, yang memadamkan musuh di dalam perbatasan sendiri saja sudah kewalahan..."}
+{"key":"TEXT_MANFST408_00522_000100_MERLWYB","src":"82a454b09e5a11b7","status":"draft","text":"Sudah lama kita memerangi para primal, tetapi untuk apa? Kita menumbangkan mereka dengan harga yang tak murah, lalu mereka bangkit lagi, dan lagi."}
+{"key":"TEXT_MANFST408_00522_000110_MERLWYB","src":"337bd016f1493e6c","status":"draft","text":"Apa permainan sia-sia ini harus kita mainkan sampai akhir zaman? Aku sendiri sudah muak."}
+{"key":"TEXT_MANFST408_00522_000120_MERLWYB","src":"be91704f247ae52e","status":"draft","text":"Jangan salah paham, aku tidak mengusulkan menukar satu tirani dengan tirani lain."}
+{"key":"TEXT_MANFST408_00522_000130_MERLWYB","src":"06e3196153f918a5","status":"draft","text":"Aku cinta kebebasan. Tetapi berdamai tak mesti berarti ditindas."}
+{"key":"TEXT_MANFST408_00522_000140_RAUBAHN","src":"72955c1d70d43d0f","status":"draft","text":"Demi the Twelve... Tak satu pun dari kalian berseru “menyerah”, tapi setiap kata kalian menuju ke sana."}
+{"key":"TEXT_MANFST408_00522_000150_RAUBAHN","src":"dc1f6937657978d7","status":"draft","text":"Bukannya kubantah ada benarnya ucapan kalian. Aku juga tak bisa bilang Ul'dah siap berperang."}
+{"key":"TEXT_MANFST408_00522_000160_RAUBAHN","src":"95a788eee748a590","status":"draft","text":"Pengungsi membanjiri gerbang kami, manusia hewan merajalela di tanah kami, sementara para pembesar berpangku tangan. Flames-ku kewalahan menanggung semuanya."}
+{"key":"TEXT_MANFST408_00522_000170_RAUBAHN","src":"85a0b0eb5354bc85","status":"draft","text":"Aku berlagak gagah di upacara peringatan, mengumbar segala macam janji muluk... Tak satu pun yang kutepati, sialan."}
+{"key":"TEXT_MANFST408_00522_000180_NANAMOULNAMO","src":"fd237db921b31b92","status":"draft","text":"Jangan menyalahkan dirimu, Raubahn. Kau hanya mengatakan apa yang perlu didengar rakyat. Semua yang hadir di sini pun berbuat sama."}
+{"key":"TEXT_MANFST408_00522_000190_NANAMOULNAMO","src":"734fa240da2b4410","status":"draft","text":"Rakyat kita telah kehilangan harapan. Kalau kata-kata kita mampu menyalakannya kembali, lebih baik kita bicara daripada diam."}
+{"key":"TEXT_MANFST408_00522_000200_NANAMOULNAMO","src":"ffc9b5c890510611","status":"draft","text":"Musuh mengecam kita telah mengecewakan rakyat, padahal apa pedulinya dia pada kesejahteraan mereka?"}
+{"key":"TEXT_MANFST408_00522_000210_NANAMOULNAMO","src":"d895de35f25bc868","status":"draft","text":"Sementara kita bersusah payah membangun kembali hidup mereka, Black Wolf membangun alat pembunuh untuk <italic(1)>mengakhirinya<italic(0)>."}
+{"key":"TEXT_MANFST408_00522_000220_KANESENNA","src":"7c37145ae942e79f","status":"draft","text":"Yang Mulia benar. Dengan segala kekurangan kita, kesejahteraan rakyat selalu menjadi yang utama bagi kita."}
+{"key":"TEXT_MANFST408_00522_000230_KANESENNA","src":"835f95f3760ccda7","status":"draft","text":"Tak seorang pun dari kita ragu bahwa suatu hari Kekaisaran akan melanjutkan perangnya, tetapi untuk mengatasi masalah yang ada saja kita nyaris tak mampu."}
+{"key":"TEXT_MANFST408_00522_000240_MERLWYB","src":"c3ce6ed478fa8863","status":"draft","text":"Ya, karena itulah kita mengandalkan pihak lain untuk menjaga masa depan kita─"}
+{"key":"TEXT_MANFST408_00522_000250_MERLWYB","src":"730c4c624738de41","status":"draft","text":"Scions of the Seventh Dawn. Sayangnya mereka telah tiada, dan Black Wolf sudah di depan pintu."}
+{"key":"TEXT_MANFST408_00522_000260_ALPHINAUD","src":"657885c0754445f2","status":"draft","text":"Laksamana, kurasa kau keliru!"}
+{"key":"TEXT_MANFST408_00522_000270_MERLWYB","src":"8d95f7323ecefec0","status":"draft","text":"Alphinaud? Minfilia? Dan─demi tujuh neraka─TUAN GARLOND!"}
+{"key":"TEXT_MANFST408_00522_000280_KANESENNA","src":"880cb24cbb0d8cb1","status":"draft","text":"Dan Anda, sahabat tercinta..."}
+{"key":"TEXT_MANFST408_00522_000290_RAUBAHN","src":"2753326ddf840da7","status":"draft","text":"Demi Rhalgr... Kalian hidup! <italic(1)>Semuanya<italic(0)>!"}
+{"key":"TEXT_MANFST408_00522_000300_ALPHINAUD","src":"b8bd3e23a1b4227f","status":"draft","text":"Saat kami mendekat, aku berani bersumpah mendengar orang bicara soal menyerah, tetapi aku tahu itu mustahil! Itu bukan watak orang Eorzea!"}
+{"key":"TEXT_MANFST408_00522_000310_MINFILIA","src":"7f160b8e610445fd","status":"draft","text":"Dengarkan aku, teman-teman! Menerima tawaran orang Garlean untuk menumpas primal adalah kebodohan."}
+{"key":"TEXT_MANFST408_00522_000320_MINFILIA","src":"4a604c66339a22fc","status":"draft","text":"Kukatakan kebodohan, karena kekuatan bukanlah jawaban atas ancaman primal. Justru semakin Kekaisaran mengerahkan kekuatannya, semakin buruk keadaannya."}
+{"key":"TEXT_MANFST408_00522_000330_MINFILIA","src":"95889c9794e12451","status":"draft","text":"Primal memasuki dunia ini ketika makhluk fana memanggilnya, dan makhluk fana memohon kepada kekuatan yang lebih tinggi ketika mereka putus asa."}
+{"key":"TEXT_MANFST408_00522_000340_MINFILIA","src":"fa738217fa3f6df0","status":"draft","text":"Tak ada yang lebih pasti menyuburkan keputusasaan di tengah beast tribe selain jalan keluar yang ditawarkan orang Garlean."}
+{"key":"TEXT_MANFST408_00522_000350_ALPHINAUD","src":"3c256918810f61da","status":"draft","text":"Jawaban sejatinya adalah perdamaian yang langgeng, tetapi orang Garlean hanya mengenal perang dan penaklukan. Kalau Eorzea jatuh ke tangan mereka, akan ada penderitaan yang tak terbayangkan siapa pun."}
+{"key":"TEXT_MANFST408_00522_000360_MINFILIA","src":"725303b23470f460","status":"draft","text":"Kami tidak menutup mata terhadap banyaknya kesulitan yang dihadapi negara kalian masing-masing. Tapi kalian tidak boleh menyerah."}
+{"key":"TEXT_MANFST408_00522_000370_ALPHINAUD","src":"26ed0fc2a932b294","status":"draft","text":"Benar! Ingatlah lima tahun lalu, ketika kalian mempertaruhkan segalanya demi negeri ini! Ingatlah apa yang kalian perjuangkan, apa yang membuat kalian rela mati!"}
+{"key":"TEXT_MANFST408_00522_000380_ALPHINAUD","src":"a6f5862e22ae721c","status":"draft","text":"Biarlah kenangan itu mengobarkan kembali api di hati kalian, sebab Eorzea membutuhkannya lagi!"}
+{"key":"TEXT_MANFST408_00522_000390_MINFILIA","src":"d5864a5b39d2f16c","status":"draft","text":"Apa pun yang terjadi, kami para Scion tak akan pernah berhenti berjuang."}
+{"key":"TEXT_MANFST408_00522_000400_MINFILIA","src":"dfc377c3d9932b8e","status":"draft","text":"Karena itu, berdirilah bersama kami, dan bersama-sama kita akan menjaga masa depan negeri ini!"}
+{"key":"TEXT_MANFST408_00522_000410_CID","src":"56f4761e7704fc92","status":"draft","text":"Seorang tokoh besar pernah berkata, saudagar cerdik tak mengejar untung sesaat, tapi menanam modal untuk masa depan. Kata-kata bijak...ya, Raubahn?"}
+{"key":"TEXT_MANFST408_00522_000420_RAUBAHN","src":"7267986c054aebc0","status":"draft","text":"Cid... Aku..."}
+{"key":"TEXT_MANFST408_00522_000430_KANESENNA","src":"3691577fecb7a230","status":"draft","text":"Kata-kata kalian menggugah saya...sekaligus membuat saya malu. Bagaimana mungkin saya sempat berpikir untuk menyerah...?"}
+{"key":"TEXT_MANFST408_00522_000440_KANESENNA","src":"8cbe42de6a9e0495","status":"draft","text":"Saya tahu betul, semua yang kita miliki berkat pengorbanan mereka yang mendahului kita. Tetapi keadaan yang seolah tanpa harapan ini telah mengaburkan mata batin saya."}
+{"key":"TEXT_MANFST408_00522_000450_KANESENNA","src":"91b4f91682c0a83e","status":"draft","text":"Kami orang Gridania tidak mencintai perang..."}
+{"key":"TEXT_MANFST408_00522_000460_KANESENNA","src":"f3e3a91f2d2cb8ea","status":"draft","text":"Tetapi kami lebih tidak mencintai mereka yang mengancam tanah air kami. Sejak dulu kami berjuang melindungi apa yang kami sayangi, dan itu tak akan pernah berubah."}
+{"key":"TEXT_MANFST408_00522_000470_KANESENNA","src":"773798a8a643abb3","status":"draft","text":"Gridania akan berperang. Kami akan melawan Kekaisaran, demi negeri ini dan semua yang tinggal di dalamnya!"}
+{"key":"TEXT_MANFST408_00522_000490_NANAMOULNAMO","src":"bb43767888109157","status":"draft","text":"Hahaha! Setuju, setuju!"}
+{"key":"TEXT_MANFST408_00522_000520_NANAMOULNAMO","src":"f82cda04a354f804","status":"draft","text":"Akhirnya kudengar juga kata-kata yang layak bagi seorang pendiri Aliansi!"}
+{"key":"TEXT_MANFST408_00522_000530_NANAMOULNAMO","src":"00e2538b837c5900","status":"draft","text":"Raubahn! Masakan kita mau kalah!?"}
+{"key":"TEXT_MANFST408_00522_000540_RAUBAHN","src":"5dc532e651d21696","status":"draft","text":"Aku sudah kehilangan satu tanah air. Bayangan akan kehilangan satu lagi menumpulkan tekadku."}
+{"key":"TEXT_MANFST408_00522_000550_RAUBAHN","src":"188d8e1f002dec30","status":"draft","text":"Tapi tak ada yang lebih tahu daripada aku: kalau kau menginginkan sesuatu, kau harus siap mati untuknya."}
+{"key":"TEXT_MANFST408_00522_000560_RAUBAHN","src":"7f530011be8d42ed","status":"draft","text":"Di balik bahaya besar ada peluang meraih kejayaan besar, juga untung besar─kami orang Ul'dah, yang mengubah pasir menjadi emas, paham betul soal itu."}
+{"key":"TEXT_MANFST408_00522_000570_RAUBAHN","src":"eab3e89ba273bc52","status":"draft","text":"Sudah berapa kali kami jatuh ke jurang keputusasaan, lalu kalian menarik kami keluar? Aku sampai tak bisa menghitungnya."}
+{"key":"TEXT_MANFST408_00522_000580_MERLWYB","src":"5a08eae222d07328","status":"draft","text":"Nekat, kalian semua─macam bajak laut saja! Yah, aku tak akan buang-buang napas membujuk kalian berubah pikiran..."}
+{"key":"TEXT_MANFST408_00522_000590_MERLWYB","src":"769803e98f2b9120","status":"draft","text":"...Sebab aku sendiri bajak laut. Dan bajak laut yang gentar pada tantangan bukanlah bajak laut!"}
+{"key":"TEXT_MANFST408_00522_000600_MERLWYB","src":"440b5fcf7c89a60f","status":"draft","text":"Siapa pun yang mencari gara-gara dengan kita harus memilih: mundur, atau karam bersama seluruh awaknya."}
+{"key":"TEXT_MANFST408_00522_000610_MERLWYB","src":"cc2d176a6f90a189","status":"draft","text":"Biar orang Garlean datang. Kekuatan Limsa Lominsa yang bersatu akan menyambut mereka!"}
+{"key":"TEXT_MANFST408_00522_000620_NANAMOULNAMO","src":"bac22a45919d0147","status":"draft","text":"Kalau negeri kita hendak bebas dari selubung kegelapan ini, biarlah itu terjadi dengan tangan kita sendiri!"}
+{"key":"TEXT_MANFST408_00522_000630_LEADERS","src":"ab35d779a72b5bb3","status":"draft","text":"(-Leaders-)Demi Eorzea!"}
+{"key":"TEXT_MANFST408_00522_000640_KANESENNA","src":"e6144d26d3af3ec8","status":"draft","text":"Kita perlu memikirkan bagaimana senjata itu mungkin dikerahkan terhadap kita."}
+{"key":"TEXT_MANFST408_00522_000650_MERLWYB","src":"eb2a8da804e01710","status":"draft","text":"Maelstrom akan mengamankan titik-titik strategis di sepanjang pesisir."}
+{"key":"TEXT_MANFST408_00522_000660_RAUBAHN","src":"15ba3ad3bbb6cbf0","status":"draft","text":"Sementara itu, Flames akan ditempatkan di..."}
+{"key":"TEXT_MANFST408_00522_000670_NANAMOULNAMO","src":"ecb36747879cce14","status":"draft","text":"Tenanglah, sahabat-sahabatku. Kalian telah mengusir keraguan kami."}
+{"key":"TEXT_MANFST408_00522_000680_NANAMOULNAMO","src":"a066752532ecb8c4","status":"draft","text":"Serahkanlah urusan militer kepada kami, dan beristirahatlah di Waking Sands. Kami akan segera mengirim kabar."}
+{"key":"TEXT_MANFST408_00522_100690_MINFILIA","src":"b4945ae103ca624a","status":"draft","text":"Tak bisa kulukiskan betapa leganya aku. Bayangkan, Aliansi nyaris saja menyerah..."}
+{"key":"TEXT_MANFST408_00522_100700_CID","src":"c2a069e130e27c9b","status":"draft","text":"Tapi api di hati mereka sudah menyala lagi, dan mereka akan berjuang sampai titik darah penghabisan."}
+{"key":"TEXT_MANFST408_00522_100710_ALPHINAUD","src":"63683fc8cc7491bd","status":"draft","text":"Kehangatan di dada ini... Apa kau juga pernah merasakannya, Kakek?"}
+{"key":"TEXT_MANFST408_00522_100720_ALPHINAUD","src":"5cc7c352bd85d06d","status":"draft","text":"Ada yang ingin kuketahui─yang tadi itu, apakah kekuatanmu yang bekerja?"}
+{"key":"TEXT_MANFST408_00522_100730_MINFILIA","src":"cbbb9aab7b0812d0","status":"draft","text":"Sama sekali bukan. Para pemimpin Eorzea kehilangan arah─aku hanya membantu mereka menemukannya kembali."}
+{"key":"TEXT_MANFST408_00522_100740_MINFILIA","src":"b2d53024a0c03460","status":"draft","text":"Oh, halo!<br>...Ya, rombongan kami baru saja kembali. Sudah sampai di mana?"}
+{"key":"TEXT_MANFST408_00522_100750_MINFILIA","src":"cc42e8c11b5f6319","status":"draft","text":"Tidak apa-apa, Cid."}
+{"key":"TEXT_MANFST408_00522_100760_ALPHINAUD","src":"5b68eb9502b83faa","status":"draft","text":"Kita harus merencanakan langkah berikutnya. Tolong teruslah menjalin hubungan dengan negara kalian masing-masing. Cid, maukah kau menjadi orang kami di Ul'dah?"}
+{"key":"TEXT_MANFST408_00522_100770_CID","src":"eb2681ed6fcfe833","status":"draft","text":"Aku siap jadi apa saja, di mana saja kalian butuh!"}
+{"key":"TEXT_MANFST408_00522_100780_YSHTOLA","src":"12f96aee47912e51","status":"draft","text":"Tak ada waktu yang boleh kita sia-siakan."}
+{"key":"TEXT_MANFST408_00522_100790_YDA","src":"94028560852c9d01","status":"draft","text":"Oke! Ayo kita kerjakan!"}
+{"key":"TEXT_MANFST408_00522_100800_MINFILIA","src":"82cc176315def82b","status":"draft","text":"Nasib Thancred sungguh membebani pikiranku. Aku tak sanggup membayangkan dia diperbudak seorang Ascian."}
+{"key":"TEXT_MANFST408_00522_100810_MINFILIA","src":"c45e203f746ace62","status":"draft","text":"Mungkin kamu sudah tahu, para Ascian adalah makhluk abadi tanpa wujud fisik. Sejak zaman purba, mereka mengipasi api kekacauan dari balik bayang-bayang."}
+{"key":"TEXT_MANFST408_00522_100820_MINFILIA","src":"e01404d2fb5ce825","status":"draft","text":"Agar bisa bekerja tanpa terlihat, mereka menjerat dan merasuki manusia fana dengan benda-benda jahat yang disebut Crystal of Darkness."}
+{"key":"TEXT_MANFST408_00522_100830_MINFILIA","src":"e47a701b761b1bcb","status":"draft","text":"Salah satu Crystal itu mungkin kunci untuk menyelamatkan Thancred."}
+{"key":"TEXT_MANFST408_00522_100840_ALPHINAUD","src":"d465b5f29ec1d7f5","status":"draft","text":"Ini Crystal of Darkness?"}
+{"key":"TEXT_MANFST408_00522_100850_YSHTOLA","src":"dfc4801b92475207","status":"draft","text":"Hanya tiruan, dibuat dari data berbagai kristal janggal yang ditemukan di seluruh Eorzea."}
+{"key":"TEXT_MANFST408_00522_100860_MINFILIA","src":"10cf260d91c043b2","status":"draft","text":"Kita mendapatkannya berkat kebaikan Students of Baldesion, sekutu kita yang jauh."}
+{"key":"TEXT_MANFST408_00522_100870_MINFILIA","src":"cd058de8e8d8d0c4","status":"draft","text":"Bahkan di antara para Archon, bakat Thancred luar biasa. Kami semua percaya sepenuhnya kepadanya."}
+{"key":"TEXT_MANFST408_00522_100880_MINFILIA","src":"6f801f8a07232bd3","status":"draft","text":"Karena itulah tak seorang pun dari kami melihat bahayanya mengutus dia menyelidiki para Ascian seorang diri."}
+{"key":"TEXT_MANFST408_00522_100890_PAPALYMO","src":"6d83da2b40f27279","status":"draft","text":"Thancred berusaha keras mengisi kekosongan yang ditinggalkan Louisoix. Padahal jelas sekali dia memaksakan diri."}
+{"key":"TEXT_MANFST408_00522_100900_YDA","src":"ea61d2b81d16fbbf","status":"draft","text":"Iya... Dia selalu mengajukan diri untuk apa saja, terus kerja sampai kepalanya pusing."}
+{"key":"TEXT_MANFST408_00522_100910_ALPHINAUD","src":"5a874015daa0ebc7","status":"draft","text":"Dan karena terkuras begitu, dia menjadi rentan terhadap pengaruh Ascian..."}
+{"key":"TEXT_MANFST408_00522_100920_MINFILIA","src":"f4b16f7656852ced","status":"draft","text":"Crystal yang membelenggu Thancred pasti ada di tubuhnya. Kalau saja kita bisa menghancurkannya, Ascian yang merasukinya akan terpaksa melepaskan kendali atas dirinya."}
+{"key":"TEXT_MANFST408_00522_100930_MINFILIA","src":"62421b69a1241427","status":"draft","text":"Kamu sudah terbukti sebagai sekutu yang paling teguh, berdiri bersama kami dalam suka dan duka."}
+{"key":"TEXT_MANFST408_00522_100940_MINFILIA","src":"18706f13bdd57daa","status":"draft","text":"Tapi perjuangan yang paling berbahaya masih menanti. Demi negeri ini─dan demi Thancred─aku memintamu meminjamkan kekuatanmu sekali lagi."}
+{"key":"TEXT_MANFST408_00522_Q1_000_1","src":"0c3a94c38603725b","status":"draft","text":"Maukah kamu meminjamkan kekuatanmu?"}
+{"key":"TEXT_MANFST408_00522_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST408_00522_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST408_00522_100950_MINFILIA","src":"06b4c57f9fb78e08","status":"draft","text":"Terima kasih. Dari lubuk hatiku yang terdalam."}
+{"key":"TEXT_MANFST408_00522_100960_MINFILIA","src":"97ef310de47d0519","status":"draft","text":"Kamu tentu tahu, lima tahun lalu negeri ini diselamatkan dari kehancuran oleh para pahlawan yang dikenal sebagai Warriors of Light."}
+{"key":"TEXT_MANFST408_00522_100970_MINFILIA","src":"7c082ff9fc0adea5","status":"draft","text":"Yang mungkin <italic(1)>belum<italic(0)> kamu tahu, berkat sekian banyak jasamu bagi para Scion, orang-orang mulai membuat...perbandingan tertentu."}
+{"key":"TEXT_MANFST408_00522_100980_MINFILIA","src":"9a660def71fd0936","status":"draft","text":"Harus kuakui, kamu memang mengingatkanku pada mereka."}
+{"key":"TEXT_MANFST408_00522_100990_MINFILIA","src":"e0e9821005c228d9","status":"draft","text":"Aku hanya bisa takjub akan ketajaman batin orang-orang itu. Mungkin setiap orang menyimpan sedikit Echo di dalam dirinya."}
+{"key":"TEXT_MANFST408_00522_101000_MINFILIA","src":"6c6ea70114a947c8","status":"draft","text":"Tapi ingatlah ini: segemilang apa pun masa lalu, sudah nasib pahlawan untuk dinilai dari perbuatannya di masa kini."}
+{"key":"TEXT_MANFST408_00522_101010_MINFILIA","src":"9f614048d6b4fd11","status":"draft","text":"Kegelapan baru mengancam negeri ini, dan rakyat memanggil-manggil seorang penyelamat."}
+{"key":"TEXT_MANFST408_00522_101020_MINFILIA","src":"754dbad23f60747a","status":"draft","text":"Aku percaya <italic(1)>kamulah<italic(0)> orangnya─Warrior of Light masa kini, yang dituntun kehendak Crystal."}
+{"key":"TEXT_MANFST408_00522_101030_MINFILIA","src":"25af3bca66819307","status":"draft","text":"Mari, teman-teman! Kita berjuang demi masa depan Eorzea tercinta!"}
+{"key":"TEXT_MANFST408_00522_MINFILIA_000_030","src":"d9b0a4e7f4cfb03c","status":"draft","text":"Ada yang ingin kutanyakan. Apa kamu sudah punya chocobo sendiri? Rasanya aku lalai kalau sampai mengirimmu ke pertempuran sebesar ini tanpa tunggangan."}
+{"key":"TEXT_MANFST408_00522_MINFILIA_000_031","src":"3d9e489e802a4d1f","status":"draft","text":"Kalau belum, kusarankan kamu segera memintanya dari Grand Company-mu. Kujamin, punya tunggangan sendiri akan sangat berguna bagimu."}
+{"key":"TEXT_MANFST408_00522_SISTEM_000_032","src":"46eeef4e09972870","status":"draft","text":"Untuk menjalani quest skenario utama berikutnya, kamu harus menyelesaikan dulu quest “My Little Chocobo (<if([gnum52>0],Maelstrom,)><if([gnum53>0],Twin Adder,)><if([gnum54>0],Immortal Flames,)>)”."}
+{"key":"TEXT_MANFST408_00522_SISTEM_000_040","src":"fcff721974c0d982","status":"draft","text":"Quest “My Little Chocobo (<if([gnum52>0],Maelstrom,)><if([gnum53>0],Twin Adder,)><if([gnum54>0],Immortal Flames,)>)” bisa diterima dengan berbicara kepada <if([gnum52>0],R'ashaht Rhiki di Maelstrom Command,)><if([gnum53>0],Vorsaile Heuloix di Adders' Nest,)><if([gnum54>0],Commander Swift di Hall of Flames,)>."}
+{"key":"TEXT_MANFST408_00522_SYSTEM_000_041","src":"1ea2ee65060aa16e","status":"draft","text":"Selain itu, agar lebih siap menghadapi perjuangan melawan Kekaisaran, sebaiknya kamu membuka satu job dulu untuk mendapatkan skill yang lebih kuat."}
+{"key":"TEXT_MANFST408_00522_SYSTEM_000_042","src":"96ba16f90fe21d6a","status":"draft","text":"Caranya, selesaikan quest level 30 dari class terkait, lalu jalani quest job-nya dengan berbicara kepada NPC di dekatnya."}
+{"key":"TEXT_MANFST408_00522_SYSTEM_000_043","src":"b358c6363b46e809","status":"draft","text":"Agar lebih siap menghadapi perjuangan melawan Kekaisaran, sebaiknya kamu membuka satu job dulu untuk mendapatkan skill yang lebih kuat."}
+{"key":"TEXT_MANFST408_00522_SYSTEM_000_044","src":"96ba16f90fe21d6a","status":"draft","text":"Caranya, selesaikan quest level 30 dari class terkait, lalu jalani quest job-nya dengan berbicara kepada NPC di dekatnya."}
+{"key":"TEXT_MANFST408_00522_ELYENORA_050_100","src":"48decf027d876f33","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)>. Apakah Anda ingin menuju kapal Anda?"}
+{"key":"TEXT_MANFST408_00522_Q2_000_100","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju landasan?"}
+{"key":"TEXT_MANFST408_00522_A2_000_101","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST408_00522_A2_000_102","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

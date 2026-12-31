@@ -1,0 +1,76 @@
+{"key":"TITLE","src":"c9c684b9068ef427","status":"draft","text":"Merobohkan Sang Gunung"}
+{"key":"TEXT_CLSEXC300_00319_SEQ_00","src":"cbadaf94722cb998","status":"draft","text":"Axemaster Wyrnzoen tampaknya punya kabar mendesak untukmu."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_01","src":"f34b46ba5e4178bf","status":"draft","text":"Wyrnzoen mengabarkan bahwa Kujata terlihat di Lower La Noscea. Sebelum menghadapi binatang yang mengamuk itu, sang axemaster memintamu lebih dulu menjenguk Sighard di Red Rooster Stead."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_02","src":"2b8b0981cec355c3","status":"draft","text":"Sekali lagi Sighard memohon agar kamu membunuh binatang yang merenggut nyawa orang tuanya. Namun, tampaknya kamu tidak akan sendirian. Bicaralah dengan Solkwyb dan Broenbhar sebelum meninggalkan Stead, dan mintalah bantuan mereka untuk pertempuran nanti."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_03","src":"be9df5483f704dfa","status":"draft","text":"Solkwyb dan Broenbhar sama-sama bersemangat mendampingimu merobohkan sang Gunung Mengamuk. Ikuti saran Broenbhar, dan lacak Kujata lewat jejak kehancuran yang ditinggalkannya."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_04","src":"d8d33e1169c02075","status":"draft","text":"Kamu menemukan pecahan sebuah kendi, tetapi Kujata tak terlihat di mana pun. Terus ikuti jejaknya dan kawanan pemulungnya yang rakus."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_05","src":"e04a0af5a98a8dd7","status":"draft","text":"Kamu menemukan serpihan sebuah tong di tepi jalan, tetapi Kujata belum juga terlihat. Terus ikuti jejak kehancuran yang ditinggalkan monster itu dan kawanannya."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_06","src":"6d3a87001f203429","status":"draft","text":"Kamu menemukan sisa-sisa peti yang hancur, tetapi Kujata tampaknya sudah pergi dari sini. Lanjutkan pencarianmu terhadap binatang keji itu dan makhluk-makhluk rakus yang mengikutinya."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_07","src":"dd8b5f630cee558a","status":"draft","text":"Akhirnya kamu berhasil mengejar Kujata dan mengakhiri amukan mengerikan aurochs pembunuh itu. Wyrnzoen muncul membawa Sighard dan Neddard, tepat waktu untuk merayakan kemenanganmu. Sighard diliputi rasa syukur. Setelah kamu membebaskannya dari beban dendam, bocah itu bertekad menempuh jalan seorang pahlawan. Kini tinggal berbicara dengan rekan-rekanmu yang menunggu."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_08","src":"cee5e4366fd8610b","status":"draft","text":"Wyrnzoen, Solkwyb, dan Broenbhar memuji perbuatan besarmu. Kembalilah ke Limsa Lominsa, dan bicaralah sekali lagi dengan sang axemaster di guild."}
+{"key":"TEXT_CLSEXC300_00319_SEQ_09","src":"d576288ac11e35a2","status":"draft","text":"Setelah mewariskan seluruh ilmu kapak yang dimilikinya, Wyrnzoen memintamu melangkah melampaui ajaran guild. Dia berharap, setelah mencapai puncak baru kesempurnaan marauder, kamu akan kembali dan membagikan penemuanmu. Dunia─dengan segala tantangannya yang menakjubkan dan mematikan─terbuka untuk kamu jelajahi."}
+{"key":"TEXT_CLSEXC300_00319_TODO_00","src":"d42fe081953c8463","status":"draft","text":"Bicara dengan Sighard di Red Rooster Stead."}
+{"key":"TEXT_CLSEXC300_00319_TODO_01","src":"f3bba9f1a9c10c13","status":"draft","text":"Bicara dengan Solkwyb."}
+{"key":"TEXT_CLSEXC300_00319_TODO_02","src":"1e46c2ba56b873aa","status":"draft","text":"Bicara dengan Broenbhar."}
+{"key":"TEXT_CLSEXC300_00319_TODO_03","src":"6e5ddcca56548263","status":"draft","text":"Periksa jejak kehancuran."}
+{"key":"TEXT_CLSEXC300_00319_TODO_04","src":"6e5ddcca56548263","status":"draft","text":"Periksa jejak kehancuran."}
+{"key":"TEXT_CLSEXC300_00319_TODO_05","src":"6e5ddcca56548263","status":"draft","text":"Periksa jejak kehancuran."}
+{"key":"TEXT_CLSEXC300_00319_TODO_06","src":"6e5ddcca56548263","status":"draft","text":"Periksa jejak kehancuran."}
+{"key":"TEXT_CLSEXC300_00319_TODO_07","src":"45a39ad96298d243","status":"draft","text":"Bicara dengan Wyrnzoen."}
+{"key":"TEXT_CLSEXC300_00319_TODO_08","src":"f3bba9f1a9c10c13","status":"draft","text":"Bicara dengan Solkwyb."}
+{"key":"TEXT_CLSEXC300_00319_TODO_09","src":"1e46c2ba56b873aa","status":"draft","text":"Bicara dengan Broenbhar."}
+{"key":"TEXT_CLSEXC300_00319_TODO_10","src":"25b25bf798cb0c8e","status":"draft","text":"Bicara dengan Wyrnzoen di Marauders' Guild."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_0","src":"58330d7e21073033","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Pertarunganmu dengan binatang itu sudah di depan mata─Kujata telah menampakkan diri."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_1","src":"e1f424eecd8fd5a5","status":"draft","text":"Menurut laporan, dia ada di timur laut Red Rooster Stead, di sekitar Grey Fleet."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_2","src":"72a9a5a4eadfc25b","status":"draft","text":"Tak banyak lagi yang perlu kukatakan selain ini: himpun semua kekuatan yang kautempa dengan keringat dan darah, lalu lepaskan seluruh amarahmu kepada Kujata dan gerombolan pemulungnya."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_4","src":"f081f2c27aea1bfc","status":"draft","text":"Sighard masih terbaring di ranjang. Dia percaya pada kekuatanmu dan berdoa untuk kemenanganmu."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_5","src":"acf33f2eed1e07de","status":"draft","text":"Kuminta kau menjenguknya sebelum bertempur, dan katakan bahwa kau akan pergi menumbangkan sasaran dendamnya. Kabar itu pasti menghibur hatinya yang sakit."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_6","src":"684c374bf8048278","status":"draft","text":"Saatnya telah tiba, <string(gstr1)>! Semoga kapakmu menghunjam dalam dan tepat!"}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_10","src":"1ce8b3f93bd0c51b","status":"draft","text":"<split(<string(gstr1)>, ,1)>... Maaf, aku sudah bikin susah."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_12","src":"cdd827fc884609dd","status":"draft","text":"Nggak, ini memang salahku. Aku sendiri yang nggak percaya sama Kakak..."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_14","src":"9259a75d7d6bb6e6","status":"draft","text":"T-Tapi Kakak tetap datang lagi! Dan sekarang kepala Kujata mau dihantam pakai kapak itu, kan!?"}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_15","src":"c23191c4c1f3b768","status":"draft","text":"Aku tahu Kakak bisa mengalahkan si keparat itu! Harus bisa!"}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_17","src":"54d74c43d5483e86","status":"draft","text":"Tolong, <split(<string(gstr1)>, ,1)>! Dia harus dibalas!"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_000_40","src":"501a434b34029892","status":"draft","text":"Kudengar Kujata menampakkan muka jeleknya lagi, dan kukira kau pasti tak jauh di belakangnya."}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_000_41","src":"0ff20800c5acf737","status":"draft","text":"Semoga kau tak keberatan kubantu sebisaku. Sudah banyak yang kita lalui bersama, dan aku ingin melihat akhir kisah ini."}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_000_42","src":"765a82f785f702c8","status":"draft","text":"Broenbhar juga merasa begitu. Jadi, inilah kami─kawanan berdua untuk menandingi binatang-binatang rakus yang membuntuti Kujata."}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_000_80","src":"b006c90e2c4a91eb","status":"draft","text":"Mungkin aku ikut campur urusan orang, tapi aku nggak tahan membayangkan kau menghadapi monster itu sendirian. Kujata <italic(1)>saja<italic(0)> punya teman, jadi baru adil kalau kau juga punya."}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_000_82","src":"d991b53283cb0ab8","status":"draft","text":"Dan apa gunanya teman kalau bukan buat meringankan bebanmu? Aku sudah cari-cari petunjuk duluan. Kelihatannya seorang petani dan gerobaknya jadi korban kawanan si jahanam itu."}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_000_83","src":"4f25473fc02d14a2","status":"draft","text":"Kalau kita ikuti jejak kehancurannya, bisa jadi kita sampai ke si besar keparat itu sendiri."}
+{"key":"TEXT_CLSEXC300_00319_SYSTEM_000_50","src":"492c339214030561","status":"draft","text":"Kamu menemukan kendi yang tampaknya terseret dari gerobak petani."}
+{"key":"TEXT_CLSEXC300_00319_POP_MESSAGE","src":"a1d5bdce906d9b51","status":"draft","text":"Kamu merasakan kehadiran musuh!"}
+{"key":"TEXT_CLSEXC300_00319_SYSTEM_000_51","src":"883e289df2dde9a7","status":"draft","text":"Kamu menemukan tong yang tampaknya terseret dari gerobak petani."}
+{"key":"TEXT_CLSEXC300_00319_SYSTEM_000_52","src":"5eba3d59f6aab32f","status":"draft","text":"Kamu menemukan peti yang tampaknya terseret dari gerobak petani."}
+{"key":"TEXT_CLSEXC300_00319_INSTANCE_BATTLE_YESNO_TITLE","src":"1313493bedb1a75b","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Merobohkan Sang Gunung”?"}
+{"key":"TEXT_CLSEXC300_00319_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSEXC300_00319_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_21","src":"cf8c28ad4bef9519","status":"draft","text":"Rupanya kami datang di saat yang tepat."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_22","src":"d7281ad19ff4cd1e","status":"draft","text":"Sang axemaster menggendongku ke sini supaya aku bisa lihat..."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_23","src":"da79a7cf188fc0f9","status":"draft","text":"Kakak berhasil. Kakak benar-benar berhasil..."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_24","src":"846fc873ad8da5bd","status":"draft","text":"\\<tersedu> Ibu? Ayah? Kalian lihat, kan? <split(<string(gstr1)>, ,1)> membunuh si keparat itu! Akhirnya dia mati!"}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_25","src":"dea0ceb067d8539d","status":"draft","text":"Makasih, Kak. Makasih, semuanya."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_26","src":"deda2198f9dcb7b7","status":"draft","text":"<split(<string(gstr1)>, ,1)>? Kira-kira aku bisa belajar mengayun kapak seperti itu, nggak?"}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_27","src":"cc96fa3a635c61f0","status":"draft","text":"Kalau aku sudah besar, maksudku. Aku juga mau melindungi orang. Biar mereka aman dari...yah, monster dan semacamnya."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_28","src":"f24f9afdfe1627d9","status":"draft","text":"Kalau kau berlatih keras, tak ada yang mustahil bagimu, anak muda."}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_29","src":"d105ac26b636d1d1","status":"draft","text":"Kalau begitu, aku akan latihan! Setiap hari, nggak pernah bolos!"}
+{"key":"TEXT_CLSEXC300_00319_SIGHARD_000_30","src":"2cabdbdb266d41c1","status":"draft","text":"Lihat saja nanti! Aku bakal jadi pahlawan paling kuat sepanjang masa!"}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_60","src":"cc33ed35addfbafa","status":"draft","text":"Selesai sudah, <split(<string(gstr1)>, ,1)>. Kau telah menjawab doa bocah itu, dan menjunjung harga diri guild."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_61","src":"65af1d2a1b9223d0","status":"draft","text":"Tegakkan kepalamu, marauder! Kutunggu kepulanganmu yang gemilang di Limsa Lominsa!"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_000_90","src":"1aa725b87f9c1e32","status":"draft","text":"Kerja bagus, <split(<string(gstr1)>, ,1)>! Sejak pertama kita bertemu, aku sudah tahu kau akan sanggup menjawab tantangan apa pun!"}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_000_100","src":"d296d46a261881d6","status":"draft","text":"Aku lihat dengan mata kepala sendiri, tapi masih susah percaya. Kau merobohkan sang Gunung..."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_70","src":"3cccaebf5433845d","status":"draft","text":"Itu sungguh pencapaian besar, <split(<string(gstr1)>, ,1)>. Belum pernah kulihat marauder yang begitu gigih mengejar puncak ilmunya."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_71","src":"0cf64f3e61e244a8","status":"draft","text":"Sebagai penghargaan atas pencapaianmu, aku, Axemaster Wyrnzoen, mewariskan kepadamu teknik terakhir guild kita: Thrill of Battle."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_72","src":"42485e29610e33b8","status":"draft","text":"Teknik ini mengajarimu merangkul rasa takut dan bahaya pertempuran, sehingga kau mampu melampaui batas wajar ketahanan tubuhmu."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_73","src":"0d1d372432abfcff","status":"draft","text":"Meski membuatku senang sekaligus sedih, tak ada lagi yang bisa kuajarkan kepadamu. Semoga kenanganmu di guild ini menguatkanmu saat kau mengejar puncak kesempurnaan yang lebih tinggi."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_74","src":"4bd7f17d7d3cf7f6","status":"draft","text":"Mulai kini, pengalamanlah gurumu. Akan selalu ada musuh yang lebih besar dan tantangan yang lebih mematikan untuk menguji kapakmu─itu aku yakin."}
+{"key":"TEXT_CLSEXC300_00319_WYRNZOEN_000_75","src":"56abdd6fc477a0e2","status":"draft","text":"Kau memasuki wilayah seni kita yang bahkan belum pernah kuinjak. Aku hanya berharap, setelah kau mencapai batas terjauh seni ini, kau kembali dan membagikan kejayaanmu kepada kami. Sampai saat itu, <split(<string(gstr1)>, ,1)>, semoga ayunan kapakmu tak pernah meleset!"}
+{"key":"TEXT_CLSEXC300_00319_QIB_TODO001","src":"8e731a3b38e12acd","status":"draft","text":"Kalahkan Kujata!"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_BATTLETALK_02","src":"7911408fda25340e","status":"draft","text":"Inilah saatnya, <split(<string(gstr1)>, ,1)>.<br>Kirim binatang itu ke jurang maut!"}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_BATTLETALK_01","src":"beb6be65bddc22fc","status":"draft","text":"Fokus saja lawan Kujata!<br>Hyena-hyena ini bagianku!"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_BATTLETALK_11","src":"04d36390f4fda03f","status":"draft","text":"Waspada!<br>Dia merencanakan sesuatu!"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_BATTLETALK_03","src":"c0c7f74416801d47","status":"draft","text":"Lukamu hampir tak bisa kututup!<br>Dia apakan kau!?"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_BATTLETALK_04","src":"f1ed7d4998a217d6","status":"draft","text":"Ugh, pantas saja korbannya<br>begitu sulit disembuhkan!"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_BATTLETALK_05","src":"c70ed33eb5b52feb","status":"draft","text":"Bertahanlah, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_BATTLETALK_02","src":"29483134915b852b","status":"draft","text":"Hyena sialan lagi!<br>Cepat─habisi si keparat itu!"}
+{"key":"TEXT_CLSEXC300_00319_BROENBHAR_BATTLETALK_DEAD","src":"7f9da4ea61ccf56f","status":"draft","text":"Sejak kapan kapakku...jadi seberat ini...?"}
+{"key":"TEXT_CLSEXC300_00319_SOLKWYB_BATTLETALK_DEAD","src":"09cc2dac8aea34c9","status":"draft","text":"Dan di sinilah kisahku berakhir..."}

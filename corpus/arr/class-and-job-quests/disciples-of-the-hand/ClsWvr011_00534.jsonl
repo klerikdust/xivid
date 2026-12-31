@@ -1,0 +1,27 @@
+{"key":"TITLE","src":"aea60c9d66054d6e","status":"draft","text":"Jalan Sang Weaver"}
+{"key":"TEXT_CLSWVR011_00534_SEQ_00","src":"132f1124553250cb","status":"draft","text":"Maronne ingin kamu menegaskan kembali niatmu bergabung dengan Weavers' Guild."}
+{"key":"TEXT_CLSWVR011_00534_SEQ_01","src":"a969d79b3016361a","status":"draft","text":"Maronne memintamu menghadap orang yang memimpin kegiatan guild, seorang Roegadyn jangkung bernama Redolent Rose."}
+{"key":"TEXT_CLSWVR011_00534_SEQ_02","src":"3f215ee1492258b9","status":"draft","text":"Redolent Rose mengizinkanmu belajar menenun. Setelah memberimu jarum jahit, dia menyuruhmu memegangnya seolah-olah hendak menjahit, lalu menghadap untuk diperiksa."}
+{"key":"TEXT_CLSWVR011_00534_TODO_00","src":"1d31d53e609ac6ef","status":"draft","text":"Bicara dengan Redolent Rose."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_000","src":"f06c7984e4a2b693","status":"draft","text":"Apakah Anda siap bertemu ketua guild? Kesan pertama adalah segalanya, dan Anda <italic(1)>tidak<italic(0)> ingin tampil buruk."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_010","src":"2b75267f4bb9b1ca","status":"draft","text":"Sudah saya duga Anda butuh waktu lagi. Baiklah─saya tidak akan memburu-buru Anda."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_011","src":"412d46d1b0db1e19","status":"draft","text":"Silakan kembali kalau Anda sudah cukup bersiap. Kami selalu ada di sini."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_020","src":"2ba78ab429af64cb","status":"draft","text":"Bagus sekali! Meski saya agak ragu apakah pakaian Anda pantas untuk kesempatan ini..."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_021","src":"a9bcdf0ea6152f8e","status":"draft","text":"Redolent Rose yang terhormat ada di sebelah sana, sedang mengawasi kegiatan guild."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_022","src":"ef582019185c00e0","status":"draft","text":"Beliau itu... Bagaimana mengatakannya, ya? Beliau itu...tak kenal ampun dalam mengejar kesempurnaan."}
+{"key":"TEXT_CLSWVR011_00534_MARONNE_023","src":"aff53192fad77e7c","status":"draft","text":"Selama Anda menunjukkan tekad yang sama, beliau akan memperlakukan Anda dengan adil dan hormat."}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_000","src":"8398fcdb35fb3423","status":"draft","text":"Ada apa ini? Petualang lagi, mencari sensasi dan kesenangan?"}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_001","src":"1612c6813c3137fc","status":"draft","text":"Haruskah aku menari riang untukmu? Tidak? Yah, kalau di sini tak ada yang menyenangkanmu, lebih baik kamu pergi saja─mungkin para perempuan di Ruby Road Exchange lebih cocok dengan seleramu."}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_002","src":"e25ee2f252cf5a3e","status":"draft","text":"...Oh, jadi kamu ingin menjadi weaver? Kalau begitu, ternyata ada yang bisa kita bicarakan."}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_003","src":"6b6f46379421bb16","status":"draft","text":"Aku terus terang saja─menenun itu seni, dan seperti semua seniman sejati, kita harus berkorban dan menderita demi karya. Jadi katakan, petualang: siapkah kamu <italic(1)>menderita<italic(0)>?"}
+{"key":"TEXT_CLSWVR011_00534_SYSTEM_Q0","src":"38c4fbe9c6b71b78","status":"draft","text":"Siapkah kamu menderita?"}
+{"key":"TEXT_CLSWVR011_00534_SYSTEM_A0","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSWVR011_00534_SYSTEM_A1","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_010","src":"fc9fe0d8bd564289","status":"draft","text":"Lalu untuk apa kamu kemari? Kamu tidak tahu apa yang kamu mau? Atau kamu tidak suka harga yang harus dibayar untuk itu? Yang mana pun, aku tidak mau kamu."}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_020","src":"7778144e4c5bfc9a","status":"draft","text":"Katamu begitu, tapi hanya waktu yang bisa membuktikan."}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_021","src":"73aedbd2caa7c9ae","status":"draft","text":"Pokoknya, kamu butuh peralatan untuk mulai. Untuk sekarang, jarum ini cukup."}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_022","src":"a62a99623e0e4fbb","status":"draft","text":"Aku tidak perlu menjelaskan apa itu jarum, kan?"}
+{"key":"TEXT_CLSWVR011_00534_REDOLENTROSE_023","src":"e356012d82a3b7e1","status":"draft","text":"Bagus. Kalau begitu, peganglah seperti saat menjahit, dan tunjukkan kepadaku bahwa kamu siap mulai."}
+{"key":"TEXT_CLSWVR011_00534_SYSTEM_030","src":"bf545a908535944f","status":"draft","text":"Class baru terbuka! Kamu bisa beralih ke class ini kapan saja dengan memakai peralatan yang didapat dari quest ini."}
+{"key":"TEXT_CLSWVR011_00534_SYSTEM_031","src":"1814089b1a704aef","status":"draft","text":"Saat berganti class, <colortype(500)><edgecolortype(501)>gear set<edgecolortype(0)><colortype(0)> memungkinkanmu mendaftarkan dan menyimpan perlengkapan. Dengan begitu, kamu bisa langsung berganti class tanpa harus memasang senjata dan perlengkapan satu per satu."}
+{"key":"TEXT_CLSWVR011_00534_SYSTEM_032","src":"c4e8a4bd90c399f0","status":"draft","text":"Tombol untuk membuka Gear Set ada di bagian atas jendela <colortype(500)><edgecolortype(501)>Karakter<edgecolortype(0)><colortype(0)>."}

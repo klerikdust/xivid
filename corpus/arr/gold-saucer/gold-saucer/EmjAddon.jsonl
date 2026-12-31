@@ -1,0 +1,179 @@
+{"key":"3","src":"4e2cd851cfdab8b5","status":"draft","text":"Timur"}
+{"key":"4","src":"0dd2dae4dd83ae30","status":"draft","text":"Selatan"}
+{"key":"5","src":"41a6741e9a0faee3","status":"draft","text":"Barat"}
+{"key":"6","src":"43f853bbb5928600","status":"draft","text":"Utara"}
+{"key":"7","src":"685585ee77983302","status":"draft","text":"Ganti Tampilan Skor"}
+{"key":"8","src":"d8156971ef56342d","status":"draft","text":"Panggilan Aktif"}
+{"key":"9","src":"161dd7f8c4081a3b","status":"draft","text":"Panggilan Nonaktif"}
+{"key":"22","src":"ebdf8cc00bc4d9ce","status":"draft","text":"Lewati"}
+{"key":"23","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"24","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"25","src":"e9fb545c305562d2","status":"draft","text":"Mendapat Sembilan Ubin Ujung atau Kehormatan"}
+{"key":"26","src":"8341f481635cf19d","status":"draft","text":"Empat Pemain Riichi"}
+{"key":"27","src":"5bf98070126b8720","status":"draft","text":"Ron Bertiga"}
+{"key":"28","src":"807b662f5aca10de","status":"draft","text":"Empat Kan Terbentuk"}
+{"key":"29","src":"ec3dc1056e02b551","status":"draft","text":"Angin yang Sama Dibuang Empat Pemain"}
+{"key":"30","src":"a9dcff45c3ef7710","status":"draft","text":"Kebuntuan Empat Pemain"}
+{"key":"31","src":"61517c08b3bf84b4","status":"draft","text":"Seri"}
+{"key":"32","src":"43da3414c430e473","status":"draft","text":"Hentikan babak ini?"}
+{"key":"33","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"34","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"35","src":"4930834523665cf8","status":"draft","text":"Babak dihentikan."}
+{"key":"36","src":"abe0597da9c1a468","status":"draft","text":"Mundur dari pertandingan?"}
+{"key":"37","src":"b246cb3b0612f322","status":"draft","text":"Mundur dari pertandingan ranked ini?<br>Kamu akan dianggap finis di peringkat keempat."}
+{"key":"38","src":"c784f76cf9982acd","status":"draft","text":"Kamu telah mencapai rank tertinggi."}
+{"key":"39","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
+{"key":"40","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
+{"key":"41","src":"072a408a056e4fb9","status":"draft","text":"Menang Tsumo"}
+{"key":"42","src":"f16cf0cafbbf2130","status":"draft","text":"Menang Ron"}
+{"key":"43","src":"6b31cfa5d3a86b51","status":"draft","text":"Angin Timur"}
+{"key":"44","src":"f0a924d1db004247","status":"draft","text":"Angin Selatan"}
+{"key":"45","src":"97a4ae3bab778f46","status":"draft","text":"Angin Barat"}
+{"key":"46","src":"c83a74bd6adc0d6f","status":"draft","text":"Angin Utara"}
+{"key":"51","src":"1ff57a29d7c9d11b","status":"draft","text":"Lanjut"}
+{"key":"58","src":"24f33e589dd54ed0","status":"draft","text":"Yakuman Ganda"}
+{"key":"59","src":"9a541dec60cf6d81","status":"draft","text":"Yakuman Tripel"}
+{"key":"60","src":"a462592887f80a5a","status":"draft","text":"Waktu hingga babak berikutnya: <num(lnum1)>:<sec(lnum2)>"}
+{"key":"61","src":"053dece20371d531","status":"draft","text":"Waktu hingga hasil akhir: <num(lnum1)>:<sec(lnum2)>"}
+{"key":"62","src":"573a162176fd7350","status":"draft","text":"Hasil Pertandingan"}
+{"key":"63","src":"b3a1fdab1c2085f7","status":"draft","text":"Menunggu pemain lain"}
+{"key":"64","src":"3c8fc715d336e562","status":"draft","text":"Akhiri Pertandingan"}
+{"key":"87","src":"628d80993727de5b","status":"draft","text":"<icon(11)> Fitur Bantuan"}
+{"key":"88","src":"ebdf8cc00bc4d9ce","status":"draft","text":"Lewati"}
+{"key":"89","src":"eb1a70e39274bb76","status":"draft","text":"Buang"}
+{"key":"90","src":"eb1a70e39274bb76","status":"draft","text":"Buang"}
+{"key":"91","src":"eb1a70e39274bb76","status":"draft","text":"Buang"}
+{"key":"98","src":"8e3314d9ad975cbd","status":"draft","text":"Mendapat sembilan ubin ujung atau kehormatan"}
+{"key":"153","src":"38e5a46cbc5ad328","status":"draft","text":"Skor"}
+{"key":"155","src":"83aafb89291f8b04","status":"draft","text":"Sisa waktu: <num(lnum1)>:<sec(lnum2)>"}
+{"key":"156","src":"d93bd2ac30db7645","status":"draft","text":"Timur 1"}
+{"key":"157","src":"2be9fb2a0c47c9c5","status":"draft","text":"Timur 2"}
+{"key":"158","src":"3ab1057d0f6f54b4","status":"draft","text":"Timur 3"}
+{"key":"159","src":"0194a9c2a4438df1","status":"draft","text":"Timur 4"}
+{"key":"160","src":"00cb33ff979edda2","status":"draft","text":"Selatan 1"}
+{"key":"161","src":"31eddb1a2c0af7a9","status":"draft","text":"Selatan 2"}
+{"key":"162","src":"397829d9a2448203","status":"draft","text":"Selatan 3"}
+{"key":"163","src":"6679f6cd2adad34d","status":"draft","text":"Selatan 4"}
+{"key":"172","src":"b132b88c374dec56","status":"draft","text":"Satu pemain memegang sembilan jenis atau lebih ubin ujung dan ubin kehormatan."}
+{"key":"173","src":"ff50773d51149990","status":"draft","text":"Empat pemain melakukan riichi."}
+{"key":"174","src":"f63bdfd188d4724b","status":"draft","text":"Tiga pemain mengumumkan kemenangan pada saat yang sama."}
+{"key":"175","src":"747a3e9f757eb1d0","status":"draft","text":"Empat kan telah terbentuk."}
+{"key":"176","src":"1d432ebfbc66d159","status":"draft","text":"Setiap pemain membuang ubin angin yang sama di giliran pertama."}
+{"key":"177","src":"53025ea18d29c3d0","status":"draft","text":"Poin Didapat"}
+{"key":"178","src":"24c8cd8ccf1a3190","status":"draft","text":"Jika seri, <colortype(500)><edgecolortype(501)>pemain yang susunannya belum tenpai<edgecolortype(0)><colortype(0)> harus membayar poin kepada <colortype(506)><edgecolortype(507)>pemain yang sudah tenpai<edgecolortype(0)><colortype(0)>."}
+{"key":"181","src":"ef6ddb8112823d90","status":"draft","text":"Total Poin Rank"}
+{"key":"183","src":"d0f463a3915c7232","status":"draft","text":"Rank Saat Ini"}
+{"key":"184","src":"0c7ebd776d2ed052","status":"draft","text":"Menuju Rank Berikutnya:"}
+{"key":"185","src":"77deabe238de2f6d","status":"draft","text":"Poin"}
+{"key":"187","src":"da4ab64fe7592702","status":"draft","text":"Masing-masing <num(lnum1)>"}
+{"key":"190","src":"e966064c20466d44","status":"draft","text":"Tunggu pemain lain menyelesaikan giliran mereka."}
+{"key":"197","src":"338e38a09ac9c58f","status":"draft","text":"Dora (Tradisional)"}
+{"key":"199","src":"8fb054193bc4cb22","status":"draft","text":"<if([gnum80==0],<if([gnum78==3],control,Ctrl)>,<icon2(15)>)>:  Tampilkan Selisih Poin"}
+{"key":"201","src":"eb88b57f0f302019","status":"draft","text":"Sisa waktu hingga babak baru: <num(lnum1)> menit"}
+{"key":"202","src":"299a93982d36bb11","status":"draft","text":"Sisa waktu hingga babak baru: Kurang dari satu menit"}
+{"key":"203","src":"c8d9e611265b529a","status":"draft","text":"Tersisa satu babak"}
+{"key":"204","src":"caa4c4aa2f23c562","status":"draft","text":"Babak terakhir"}
+{"key":"205","src":"de0f95d328858454","status":"draft","text":"<if([gnum80==0],<if([gnum78==3],control,Ctrl)>,<icon2(15)>)>: Lihat Ubin Buangan"}
+{"key":"206","src":"3be08fca98567612","status":"draft","text":"Yakuman Kuadrupel"}
+{"key":"207","src":"9b6d3c5c8412c3bd","status":"draft","text":"Sisa waktu:"}
+{"key":"208","src":"964143179e8602e6","status":"draft","text":"Furiten: Kamu tidak bisa memanggil ron karena salah satu ubin buanganmu sebenarnya bisa<br>melengkapi susunanmu, atau karena kamu melewatkan kesempatan menang.<br>Furiten juga bisa berlaku jika kamu tenpai dengan susunan terbuka tanpa yaku yang pasti."}
+{"key":"209","src":"2a34183a2645a5ad","status":"draft","text":"Umumkan kemenangan otomatis: ON"}
+{"key":"210","src":"183baaf69f19113a","status":"draft","text":"Umumkan kemenangan otomatis: OFF"}
+{"key":"211","src":"e6a0a80cf9ad79a2","status":"draft","text":"Daftar Lawan"}
+{"key":"215","src":"e5b75401db285ac4","status":"draft","text":"Lihat Daftar Lawan"}
+{"key":"256","src":"91e60259ae0dd48a","status":"draft","text":"Menang dengan ubin yang diambil sendiri, tanpa memanggil pon atau chi."}
+{"key":"257","src":"99620f69ca9745de","status":"draft","text":"Menang setelah mengumumkan riichi."}
+{"key":"258","src":"957f3305c13ab0e7","status":"draft","text":"Menang dalam satu putaran setelah mengumumkan riichi."}
+{"key":"259","src":"0808f78d0a229120","status":"draft","text":"Menang dengan ubin pengganti setelah membentuk kan."}
+{"key":"260","src":"16075bf9fb3dd677","status":"draft","text":"Menang dengan ubin yang dipakai lawan untuk membentuk kan."}
+{"key":"261","src":"0064d97fd55b32ad","status":"draft","text":"Menang dengan mengambil ubin terakhir di babak ini."}
+{"key":"262","src":"58868bb23b38909e","status":"draft","text":"Menang dengan ubin buangan terakhir di babak ini."}
+{"key":"263","src":"5d22f4da93d311a1","status":"draft","text":"Menang dengan susunan berisi urutan dan satu pasangan yang bukan ubin yaku, dan bisa dilengkapi dengan dua jenis ubin atau lebih."}
+{"key":"264","src":"5ecc0df12437486f","status":"draft","text":"Menang hanya dengan ubin angka tanpa ubin ujung."}
+{"key":"265","src":"5ecc0df12437486f","status":"draft","text":"Menang hanya dengan ubin angka tanpa ubin ujung."}
+{"key":"266","src":"f3e264b1fbce99f2","status":"draft","text":"Menang dengan dua urutan kembar berangka sama dari jenis yang sama."}
+{"key":"267","src":"acbe8efda023ef1e","status":"draft","text":"Menang dengan ubin yaku."}
+{"key":"268","src":"214ffa782629b19a","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku angin timur."}
+{"key":"269","src":"fb0787fc9f271d52","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku angin selatan."}
+{"key":"270","src":"3c8a300aa42d4580","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku angin barat."}
+{"key":"271","src":"0dd1d7ee9cecd245","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku angin utara."}
+{"key":"272","src":"bccacc4e388de16c","status":"draft","text":"Menang dengan ubin timur saat putaran dan kursimu timur."}
+{"key":"273","src":"9b2bc6fcc62da113","status":"draft","text":"Menang dengan ubin selatan saat putaran dan kursimu selatan."}
+{"key":"274","src":"a2ef06be5cd60d63","status":"draft","text":"Menang dengan ubin barat saat putaran dan kursimu barat."}
+{"key":"275","src":"c14cac7fc66df290","status":"draft","text":"Menang dengan ubin utara saat putaran dan kursimu utara."}
+{"key":"276","src":"dd3d0cc3d121ac58","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku naga putih."}
+{"key":"277","src":"dbdef2852a5f26da","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku naga hijau."}
+{"key":"278","src":"baac416ecde0f360","status":"draft","text":"Menang dengan triplet (atau kan) ubin yaku naga merah."}
+{"key":"279","src":"bb1a8b4048323483","status":"draft","text":"Memberi bonus han, tetapi tidak dihitung sebagai yaku."}
+{"key":"280","src":"9de4b82f4cd848bb","status":"draft","text":"Mengumumkan riichi di giliran pertama, lalu menang dalam satu putaran."}
+{"key":"281","src":"19eb41e76172cb04","status":"draft","text":"Menang dengan urutan yang sama di setiap jenis."}
+{"key":"282","src":"3ff2bb2052ee168d","status":"draft","text":"Menang dengan tiga urutan dari jenis yang sama: 1, 2, 3, lalu 4, 5, 6, lalu 7, 8, 9."}
+{"key":"283","src":"98a1cac39e4c4e1d","status":"draft","text":"Menang dengan semua kelompok mengandung ubin ujung atau ubin kehormatan."}
+{"key":"284","src":"56556dd7771878e1","status":"draft","text":"Menang dengan empat triplet (atau kan) dan satu pasangan."}
+{"key":"285","src":"d75135270f3fe691","status":"draft","text":"Menang dengan tiga triplet berangka sama, satu di setiap jenis."}
+{"key":"286","src":"5054de5fc00408dd","status":"draft","text":"Menang dengan empat triplet (atau kan) dan satu pasangan yang semuanya ubin ujung atau ubin kehormatan."}
+{"key":"287","src":"c8cdf0cc8854d771","status":"draft","text":"Menang dengan tiga triplet (atau kan) tanpa memanggil pon. "}
+{"key":"288","src":"56278065fb3e4e34","status":"draft","text":"Menang dengan tiga kan."}
+{"key":"289","src":"d5a373fd73e6335e","status":"draft","text":"Menang dengan dua triplet dan satu pasangan ubin naga."}
+{"key":"290","src":"a24a2fcad7e18197","status":"draft","text":"Menang dengan tujuh pasangan."}
+{"key":"291","src":"7066224f26b1e27b","status":"draft","text":"Menang dengan ubin ujung di setiap kelompok."}
+{"key":"292","src":"849c6ff326e8d2e0","status":"draft","text":"Menang dengan dua set berisi dua urutan kembar."}
+{"key":"293","src":"626d5e5d4fa35e05","status":"draft","text":"Menang hanya dengan ubin angka dari satu jenis dan ubin kehormatan."}
+{"key":"294","src":"88841a3d99b91cf6","status":"draft","text":"Menang hanya dengan ubin angka dari satu jenis."}
+{"key":"295","src":"6bafc4c10bc0de54","status":"draft","text":"Setelah semua ubin terambil, menang karena hanya membuang ubin ujung dan ubin kehormatan."}
+{"key":"296","src":"dd29aa4bbde36630","status":"draft","text":"(Yakuman) Dealer menang dengan ubin pertama yang diambil."}
+{"key":"297","src":"295fd35c9e6f764b","status":"draft","text":"(Yakuman) Pemain selain dealer menang dengan ubin pertama yang diambil."}
+{"key":"298","src":"64c008ad4cf767db","status":"draft","text":"(Yakuman) Bentuk susunan hanya dari ubin angka satu jenis, yang memungkinkan menang dengan angka mana pun."}
+{"key":"299","src":"9136ed41a14aef0c","status":"draft","text":"(Yakuman) Bentuk susunan hanya dari ubin angka satu jenis, dan menang saat menunggu angka mana pun."}
+{"key":"300","src":"83ec30f2567d8477","status":"draft","text":"(Yakuman) Menang dengan tiga triplet ubin naga."}
+{"key":"301","src":"59e15a9fd9acef35","status":"draft","text":"(Yakuman) Menang dengan empat triplet ubin angin."}
+{"key":"302","src":"ae46913e251ed6ea","status":"draft","text":"(Yakuman) Menang dengan tiga triplet dan satu pasangan ubin angin."}
+{"key":"303","src":"4fa7b27b2d8d2fdd","status":"draft","text":"(Yakuman) Menang dengan empat triplet (atau kan) tanpa memanggil pon."}
+{"key":"304","src":"898ead35564fa583","status":"draft","text":"(Yakuman) Menang dengan empat triplet (atau kan) tanpa memanggil pon, dengan ubin terakhir melengkapi pasangan."}
+{"key":"305","src":"3a2ddafa9a82a118","status":"draft","text":"(Yakuman) Menang dengan empat kan."}
+{"key":"306","src":"9884dd543c809268","status":"draft","text":"(Yakuman) Menang hanya dengan ubin kehormatan."}
+{"key":"307","src":"18d929afdcdec393","status":"draft","text":"(Yakuman) Menang dengan empat triplet (atau kan) yang hanya berisi ubin ujung."}
+{"key":"308","src":"b80ed30fa95a303f","status":"draft","text":"(Yakuman) Menang hanya dengan ubin hijau."}
+{"key":"309","src":"9ea418e889a6d4e3","status":"draft","text":"(Yakuman) Menang dengan semua ubin ujung dan setiap jenis ubin kehormatan."}
+{"key":"310","src":"7dd0e9f36bd241aa","status":"draft","text":"(Yakuman) Menang dengan semua ubin ujung dan setiap jenis ubin kehormatan, dengan ubin terakhir melengkapi pasangan."}
+{"key":"311","src":"bb1a8b4048323483","status":"draft","text":"Memberi bonus han, tetapi tidak dihitung sebagai yaku."}
+{"key":"312","src":"bb1a8b4048323483","status":"draft","text":"Memberi bonus han, tetapi tidak dihitung sebagai yaku."}
+{"key":"313","src":"38f8886079c85ea2","status":"draft","text":"(Yakuman) Menang dengan tiga triplet ubin naga. Jika triplet ketiga dipanggil dari buangan pemain lain, pemain itu harus membayar penalti."}
+{"key":"314","src":"a7c734ac3436fefa","status":"draft","text":"(Yakuman) Menang dengan empat triplet ubin angin. Jika triplet keempat dipanggil dari buangan pemain lain, pemain itu harus membayar penalti."}
+{"key":"331","src":"01bcf79e7b0c58e7","status":"draft","text":"Karakter (1)"}
+{"key":"332","src":"87a446b063895673","status":"draft","text":"Karakter (2)"}
+{"key":"333","src":"195f967fa321f11f","status":"draft","text":"Karakter (3)"}
+{"key":"334","src":"3babba5fd1341d46","status":"draft","text":"Karakter (4)"}
+{"key":"335","src":"2b84afa08c01e034","status":"draft","text":"Karakter (5)"}
+{"key":"336","src":"b5c63dfda4cdae49","status":"draft","text":"Karakter (6)"}
+{"key":"337","src":"74c63217f81d2c53","status":"draft","text":"Karakter (7)"}
+{"key":"338","src":"998d90953c15f5c6","status":"draft","text":"Karakter (8)"}
+{"key":"339","src":"b2817ade8830295b","status":"draft","text":"Karakter (9)"}
+{"key":"340","src":"7dd2c849b44b3f24","status":"draft","text":"Bulatan (1)"}
+{"key":"341","src":"89393c06522c0d0e","status":"draft","text":"Bulatan (2)"}
+{"key":"342","src":"283e71243bfdd4ca","status":"draft","text":"Bulatan (3)"}
+{"key":"343","src":"0b648c69d1edbdc8","status":"draft","text":"Bulatan (4)"}
+{"key":"344","src":"22c10ebe1638d88c","status":"draft","text":"Bulatan (5)"}
+{"key":"345","src":"684c0cf0e02447a0","status":"draft","text":"Bulatan (6)"}
+{"key":"346","src":"2ea6a1d1e1b970da","status":"draft","text":"Bulatan (7)"}
+{"key":"347","src":"fa4a32eafce8bca1","status":"draft","text":"Bulatan (8)"}
+{"key":"348","src":"b17f790e12616ed5","status":"draft","text":"Bulatan (9)"}
+{"key":"349","src":"4dc47fe58a5f1fb5","status":"draft","text":"Bambu (1)"}
+{"key":"350","src":"ce01ae42991b0432","status":"draft","text":"Bambu (2)"}
+{"key":"351","src":"2ea336ba82c3063d","status":"draft","text":"Bambu (3)"}
+{"key":"352","src":"c22a1a8ae8689c1b","status":"draft","text":"Bambu (4)"}
+{"key":"353","src":"46a61be9370a9d22","status":"draft","text":"Bambu (5)"}
+{"key":"354","src":"115e701ff074134e","status":"draft","text":"Bambu (6)"}
+{"key":"355","src":"819f131d124cec0c","status":"draft","text":"Bambu (7)"}
+{"key":"356","src":"586567d32804f5d4","status":"draft","text":"Bambu (8)"}
+{"key":"357","src":"963f572b9f58a9ce","status":"draft","text":"Bambu (9)"}
+{"key":"358","src":"6b31cfa5d3a86b51","status":"draft","text":"Angin Timur"}
+{"key":"359","src":"f0a924d1db004247","status":"draft","text":"Angin Selatan"}
+{"key":"360","src":"97a4ae3bab778f46","status":"draft","text":"Angin Barat"}
+{"key":"361","src":"c83a74bd6adc0d6f","status":"draft","text":"Angin Utara"}
+{"key":"362","src":"f7ff36bad37c833d","status":"draft","text":"Naga Putih"}
+{"key":"363","src":"d966b883a8f64283","status":"draft","text":"Naga Hijau"}
+{"key":"364","src":"2d3ddb2c99c5c804","status":"draft","text":"Naga Merah"}
+{"key":"365","src":"2b84afa08c01e034","status":"draft","text":"Karakter (5)"}
+{"key":"366","src":"22c10ebe1638d88c","status":"draft","text":"Bulatan (5)"}
+{"key":"367","src":"46a61be9370a9d22","status":"draft","text":"Bambu (5)"}

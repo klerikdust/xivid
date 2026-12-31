@@ -1,0 +1,104 @@
+{"key":"TITLE","src":"ea50b06115f94358","status":"draft","text":"Menggondol Kemenangan"}
+{"key":"TEXT_CLSROG301_00155_SEQ_00","src":"41e8d540066111a4","status":"draft","text":"Jacke membutuhkanmu bersama para rogue untuk merebut kembali Black Sarcophagus."}
+{"key":"TEXT_CLSROG301_00155_SEQ_01","src":"cac2827f43e99592","status":"draft","text":"Jacke memutuskan bahwa menebar jaring rogue ke seluruh kota adalah satu-satunya cara menangkap Reformists sebelum rencana pembunuhan mereka terlaksana. Ambil posisi di Aftcastle, dan waspadai tanda-tanda Aisibhir dan krunya."}
+{"key":"TEXT_CLSROG301_00155_SEQ_02","src":"e822df1b0b3858c9","status":"draft","text":"Reformists lolos dari pengawasan rogue maupun Yellowjackets, lalu mencapai Mizzenmast dan menyiapkan Black Sarcophagus untuk meledak. Namun, sesaat sebelum meledak, ranjau itu berhasil kamu lumpuhkan, dan kota pun selamat dari kehancuran. Aisibhir dan krunya kalah, dan prototipe senjata itu kembali aman di tangan Yellowjackets.<br><br>Soal tantangan Milala, telinga tajam dan jari lincah Jacke membuat sang ketua guild yang lancang bisa mengambil Silver Sorrows dari sang kapten yang terluka tanpa disadarinya. Dengan dua dari tiga harta di tangan, para rogue memenangkan pertandingan. Kembalilah ke Dutiful Sisters dan bicara dengan Jacke."}
+{"key":"TEXT_CLSROG301_00155_SEQ_03","src":"1beabd671f4da4c6","status":"draft","text":"Tampak senang tugas yang sulit dan panjang ini berakhir, Jacke memuji kesetiaanmu yang pantang surut pada aturan main. Namun, seandainya kamu memilih meninggalkan bayangan dunia bawah, dia menyarankan agar kamu memegang aturan mainmu sendiri dan menjaganya dengan kemampuan barumu yang mematikan. Meski matamu akan terbiasa lagi dengan cahaya siang, pelajaran dari Dutiful Sisters takkan pernah meninggalkanmu."}
+{"key":"TEXT_CLSROG301_00155_TODO_00","src":"e04716c896f57068","status":"draft","text":"Berjaga di posisimu di Aftcastle."}
+{"key":"TEXT_CLSROG301_00155_TODO_01","src":"84728d5e00e0ea07","status":"draft","text":"Bicara dengan Jacke di Rogues' Guild."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_000","src":"0deadfd690f9793e","status":"draft","text":"Kalau pemimpin Reformists─si “Kapten Aisibhir” ini─mau menghabisi Laksamana dengan ledakan, tebakanku dia bakal menghancurkan seluruh ruang komando."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_001","src":"6117ac5868af1735","status":"draft","text":"Kau tahu Mizzenmast, 'kan? Menara tempat Drowning Wench dan Bulwark Hall? Admiral's Bridge─dan ruang komandonya─ada tepat di puncaknya."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_002","src":"73e0b4163af87d69","status":"draft","text":"Lalu ada kawasan di sekeliling Mizzenmast─itu jantung kota yang selalu sibuk. Biar ada ancaman serangan pun, tempat itu nggak bisa ditutup dalam sekejap lalu dianggap beres. Coba jelaskan bahayanya kepada orang-orang di sana, dan kita malah dapat kerumunan panik yang saling injak."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_003","src":"eceb0854aa34cc2a","status":"draft","text":"Nggak, <if(gnum4,Nona,Bung)>, pilihan kita cuma satu: mengintai setiap jalan menuju menara itu. Aku akan mengabari orang kita sebanyak mungkin, dan menyebar mereka ke jalan-jalan."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_004","src":"366afe0f5806b2a9","status":"draft","text":"Kerjaanmu menjaga Aftcastle. Tunggu saja, <split(<string(gstr1)>, ,1)>─kita bakal dapat si Aisibhir ini...sekalian bom kecilnya!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_010","src":"18d16da2369e01de","status":"draft","text":"Cari tempat mengintai di Aftcastle. Salah satu dari kita pasti melihat Aisibhir, dan dia bakal tahu akibat menginjak aturan main!"}
+{"key":"TEXT_CLSROG301_00155_BOCHARD_000_011","src":"a02a79801c730947","status":"draft","text":"Kau baik-baik saja, <if(gnum4,Nona,Bung)>? Kayaknya kau tegang betul. Tapi justru di saat begini kau harus menenangkan pikiran, dan pasang mata buat hal-hal kecil."}
+{"key":"TEXT_CLSROG301_00155_ITOLWANN_000_013","src":"7c30d4e36f0a78a6","status":"draft","text":"Reformists berencana meledakkan ruang komando!? Saya akan mengawasi kalau ada tamu yang tidak biasa di Wench ini. ...Yah, lebih tidak biasa dari biasanya."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_050","src":"775a2fe06d5f3e8d","status":"draft","text":"Ugh, kabutnya pilih malam yang pas betul buat turun setebal ini. Bakal seru, nih..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_051","src":"50da32c2235224ac","status":"draft","text":"Penjagaan kita di jalanan terlalu tipis! Mana bala bantuan yang kuminta!?"}
+{"key":"TEXT_CLSROG301_00155_YELLOWJACKET00155_000_052","src":"ec236c066f654e5f","status":"draft","text":"Maaf, Kapten. Sudah tidak ada prajurit yang bisa disisihkan. Sebagian besar pasukan sudah ditugaskan menjaga Laksamana, juga sejumlah pejabat tinggi lainnya."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_053","src":"31c358469ef908d4","status":"draft","text":"Tak bisa diterima! Apa yang dipikirkan Komodor Reyner? Saat ini juga ada penjahat berbahaya berkeliaran di kota!"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_054","src":"fd528d3b528ec448","status":"draft","text":"Kalau perlu, panggil regu dari pos-pos luar, tapi aku mau keamanan diperketat dan rakyat terlindungi dengan layak!"}
+{"key":"TEXT_CLSROG301_00155_YELLOWJACKET00155_000_055","src":"070e4c0b13b6dc61","status":"draft","text":"Tapi, Kapten... Kita tidak bisa memastikan rencana bajak laut itu belum berubah. Kalau mereka beralih ke sasaran di luar tembok, melemahkan pertahanan di sana sungguh gegabah..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_056","src":"77f66e7824da298c","status":"draft","text":"Hmph! Aku paham maksudmu, Sersan. Kembali ke posmu!"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_057","src":"a4b86412b9151716","status":"draft","text":"Kalau semuanya sudah hilang, terlambatlah untuk bertanya apa yang seharusnya dilakukan..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_058","src":"2f4bef3e4693eb45","status":"draft","text":"Anda tampak gelisah, Tuan. Barangkali bisa saya ban─"}
+{"key":"TEXT_CLSROG301_00155_AISIBHIRSCREW00155_000_060","src":"ed4a5167f8085cb3","status":"draft","text":"(-Smirking Lalafell-)Sudah lama aku ingin ketemu kau, Nona. Ingin lihat sendiri si Perut Kuning nekat yang bikin kru kami rugi besar duit Ul'dah."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_061","src":"bafeb1f7ba26ef7f","status":"draft","text":"Kau... Kau orang Executioners! Anak buah Aisibhir!"}
+{"key":"TEXT_CLSROG301_00155_AISIBHIRSCREW00155_000_062","src":"73b8082d75657540","status":"draft","text":"Kau kesasar terlalu jauh ke dunia yang nggak kaupahami, Nona. Matamu terpaku pada cahaya keadilan, sampai nggak melihat jurang yang menganga di kakimu..."}
+{"key":"TEXT_CLSROG301_00155_AISIBHIRSCREW00155_000_063","src":"5a8d89122fd539d8","status":"draft","text":"Setidaknya orang bakal bilang kau mati di medan tugas."}
+{"key":"TEXT_CLSROG301_00155_AISIBHIRSCREW00155_000_064","src":"e27d1f614c486cc7","status":"draft","text":"Si Perut Kuning nggak bakal mengganggu kita lagi, Kapten. Soal ranjaunya, anak-anak bakal menyiapkannya di depan Wench sebelum Kapten sampai."}
+{"key":"TEXT_CLSROG301_00155_AISIBHIR_000_065","src":"96eea1ac10ca0394","status":"draft","text":"Bagus. Sebentar lagi kita seret si jalang Laksamana itu, menara cantiknya, dan semua anjing penjilatnya ke dasar laut..."}
+{"key":"TEXT_CLSROG301_00155_AISIBHIR_000_066","src":"21710be932c9ed70","status":"draft","text":"Lalu kukibarkan bendera kita di atas puing Mizzenmast, dan kupimpin saudara-saudara kita kembali ke cara lama, darah dan jarahan!"}
+{"key":"TEXT_CLSROG301_00155_DRUNK00155_000_067","src":"7ee953d49b6de857","status":"draft","text":"Meshtinya botol terakhir itu nggak ushah... \\<cegukan> ...Botol-botol, ding. Ishtriku bakal... \\<cegukan> ...membunuhku..."}
+{"key":"TEXT_CLSROG301_00155_DRUNK00155_000_068","src":"193058f6bedce112","status":"draft","text":"...Hah? Apaan tuh?"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_069","src":"9b8e0ef50d9eec5b","status":"draft","text":"...Bukan...ruang komando...sasarannya...<br>Mereka mau meruntuhkan...seluruh...menara..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_070","src":"bf6cf1ee3cbe4612","status":"draft","text":"Kalau Mizzenmast runtuh... \\<terkesiap> Jembatan-jembatannya...ikut runtuh... Separuh kota akan..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_071","src":"0586fe9eb288c78f","status":"draft","text":"T-Tolong... Kau harus menolongku...<br>Bahayanya... Jauh lebih besar dari yang kita..."}
+{"key":"TEXT_CLSROG301_00155_DRUNK00155_000_072","src":"e92da430d671172c","status":"draft","text":"Buset! Mashih hidup! Nggak, nggak, nggak, aku nggak lihat apa-apa! Nggak. Lihat. <italic(1)>Apa-apa<italic(0)>!"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_073","src":"c73eef5ab4bf2e09","status":"draft","text":"Tolong! Kau harus...sampaikan pesan..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_074","src":"5d992d4da971c712","status":"draft","text":"Harus ada...yang diberi tahu..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_075","src":"6a6675926bc0e4a6","status":"draft","text":"Kau... Bagaimana kau bisa...?"}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_076","src":"cbee6dae1d751753","status":"draft","text":"Senjatamu yang “gagah berani dan lurus hati” itu─satu tembakan pistolnya kedengaran sampai bermalm-malm. Nggak susah menebak apa yang terjadi."}
+{"key":"TEXT_CLSROG301_00155_PERIMUHAURIMU_000_077","src":"06b472c1fa092b9a","status":"draft","text":"Tadi aku sudah mencolek Yellowjackets di jalan. Sebentar lagi penyembuhnya datang."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_078","src":"514a5e27db4deb82","status":"draft","text":"Mantap. Berarti tinggal satu hal lagi yang harus kita lakukan."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_079","src":"f054ed1575afd812","status":"draft","text":"Kita tak pernah...menjadi sekutu... Tapi kumohon..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_080","src":"e5e78916cc676e8d","status":"draft","text":"Kalian harus... Kalian harus menghentikan mereka! ...Selamatkan kota ini!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_081","src":"366a3aea6c68d291","status":"draft","text":"Ah, Nona, kau 'kan tahu nggak perlu meminta. Menumbangkan orang gila dan merebut balik yang diembat memang kerjaan kami."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_082","src":"dfadba6783fc8b14","status":"draft","text":"Semua siap?"}
+{"key":"TEXT_CLSROG301_00155_VKEBBE_000_083","src":"3f0b7567ad040711","status":"draft","text":"Siap, Jacke."}
+{"key":"TEXT_CLSROG301_00155_PERIMUHAURIMU_000_084","src":"acfa5fe8113082ff","status":"draft","text":"Selalu!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_085","src":"b1d573c0e9731468","status":"draft","text":"Kalau begitu, ayo kita embat sarkofagus itu─dan carikan Aisibhir peti mati baru!"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_100","src":"99d776850d413a70","status":"draft","text":"Laporan keadaan?"}
+{"key":"TEXT_CLSROG301_00155_YELLOWJACKET00155_000_101","src":"cf59fc53f99b5d19","status":"draft","text":"Ranjaunya sudah dilumpuhkan, dan sebentar lagi para teknisi akan menyingkirkannya dengan aman."}
+{"key":"TEXT_CLSROG301_00155_YELLOWJACKET00155_000_102","src":"8fffcc75d58b24c0","status":"draft","text":"Beberapa prajurit kita terluka dalam pertempuran melawan Reformists, tapi tidak ada yang gugur. ...Laksamana juga menyampaikan terima kasih yang sedalam-dalamnya."}
+{"key":"TEXT_CLSROG301_00155_CITIZENB00155_000_104","src":"bdeea2402b11d0c4","status":"draft","text":"Lihat, itu dia! Itu Kapten Milala! Pahlawan Limsa Lominsa!"}
+{"key":"TEXT_CLSROG301_00155_CITIZENA00155_000_105","src":"df059b7e15ff50fe","status":"draft","text":"Lukanya sudah sembuh, Kapten!?"}
+{"key":"TEXT_CLSROG301_00155_CITIZENB00155_000_106","src":"d7741d88d03d511e","status":"draft","text":"Kami dengar Kapten nyaris gugur waktu menghentikan segerombolan bajak laut yang mau meledakkan Mizzenmast!"}
+{"key":"TEXT_CLSROG301_00155_CITIZENC00155_000_107","src":"d6ae74f261ef1118","status":"draft","text":"Hidup Yellowjackets! Tanpa kalian, tamatlah kota ini!"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_108","src":"a701f1ac1b947e63","status":"draft","text":"Tapi, tunggu... Kejadiannya bukan..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_109","src":"47c8443188418aa0","status":"draft","text":"Sersan! Bagaimana dengan para rogue? Apakah mereka selamat?"}
+{"key":"TEXT_CLSROG301_00155_YELLOWJACKET00155_000_110","src":"3bccee4d2850d86c","status":"draft","text":"Saya kurang tahu, Kapten... Di dekat sarkofagus cuma ada orang-orang Reformists─kalau tidak mati, ya bergelantungan di balok atap."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_111","src":"67e43af94183d107","status":"draft","text":"...Berarti mereka hidup. Rupanya kita berutang besar kepada mereka."}
+{"key":"TEXT_CLSROG301_00155_YELLOWJACKET00155_000_112","src":"102713a46b179881","status":"draft","text":"...Ah, Kapten? Boleh saya terima Silver Sorrows sekarang? Kita diperintahkan menyerahkannya kepada Komodor, bersama Black Sarcophagus."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_113","src":"c8df1a5257924913","status":"draft","text":"Oh, tentu saja, ada di si─"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_114","src":"719be6ce16386630","status":"draft","text":"...Antingnya! Aku yakin tadi masih kupak..."}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_115","src":"ffee662b6840f1f3","status":"draft","text":"\\<terkesiap> ...Tak mungkin! Dia <italic(1)>mencurinya<italic(0)> dariku selagi aku sekarat!?"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_116","src":"c868cc7dbaa3a6b6","status":"draft","text":"Dasar...dasar bajingan! Sudah <italic(1)>kuduga<italic(0)> dia tak bisa dipercaya!"}
+{"key":"TEXT_CLSROG301_00155_MILALA_000_117","src":"90522803ec79fd0a","status":"draft","text":"“Jangan lupa awasi antingnya”, katanya. Seharusnya aku tahu..."}
+{"key":"TEXT_CLSROG301_00155_PERIMUHAURIMU_000_118","src":"f98ae9b90a543348","status":"draft","text":"Kau yakin soal ini, Jacke? Mestinya sarkofagusnya kita embat juga."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_119","src":"2c3027c1bd86b2e9","status":"draft","text":"...Ah, kurasa dia pantas mendapatkannya, 'kan? Kalau kau keberatan, anggap saja barter."}
+{"key":"TEXT_CLSROG301_00155_VKEBBE_000_120","src":"272f716c05d6d225","status":"draft","text":"\\<terkikik> Kalau tanya pendapatku, kau kelihatan agak konyol pakai itu."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_121","src":"941dce4633975fbc","status":"draft","text":"Yah, aku nggak tanya!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_122","src":"490eea74a6208f14","status":"draft","text":"Jadi, 'Jackets dapat ranjaunya, kita dapat berlian dan antingnya. Artinya... Kemenangan milik Rogues' Guild!"}
+{"key":"TEXT_CLSROG301_00155_PERIMUHAURIMU_000_123","src":"8548ffb74548a35e","status":"draft","text":"Menurutmu Milala bakal berhenti sampai di situ? Firasatku, urusan kita dengannya belum selesai."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_124","src":"68df71065721fbc5","status":"draft","text":"Kalau tantangannya sih sudah selesai, tapi siapa tahu nanti kita berpapasan lagi. Kita lihat saja apa yang dimuntahkan perut Limsa berikutnya."}
+{"key":"TEXT_CLSROG301_00155_PERIMUHAURIMU_000_125","src":"735e480326c0bdfd","status":"draft","text":"Yap. Kota ini nggak pernah tenang lama-lama..."}
+{"key":"TEXT_CLSROG301_00155_PERIMUHAURIMU_000_126","src":"62276efa7983fc67","status":"draft","text":"Nah, senang bekerja denganmu, <split(<string(gstr1)>, ,1)>! Kalau nanti aku butuh sepasang si runcing yang bisa dipercaya di sampingku, aku tahu harus mencari siapa!"}
+{"key":"TEXT_CLSROG301_00155_VKEBBE_000_127","src":"a3a69c24186ce6df","status":"draft","text":"Aku juga pamit. Lapar setengah mati, nih... Jangan lupa embat makanan kalau sempat ya, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_128","src":"2dfd1f021c18f68e","status":"draft","text":"Kita juga sebaiknya balik ke Sisters, sebelum si cerewet berubah pikiran dan mau melihat kita di tiang gantungan."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_129","src":"b78157dca58707f5","status":"draft","text":"Kerja mantap, <split(<string(gstr1)>, ,1)>. Sampai ketemu lagi."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_140","src":"29347f7fae40c214","status":"draft","text":"Hei, <split(<string(gstr1)>, ,1)>. Enak ya, akhirnya bisa istirahat sebentar? Kerjaan memang nggak ada habisnya, tapi jagoan macam aku pun perlu tarik napas sesekali."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_141","src":"3d4c8ba7d25d51d0","status":"draft","text":"Dan kawan-kawan petualangmu pasti bertanya-tanya kau ke mana! Tugasnya memang panjang betul, tapi aku senang kau mau menuntaskannya."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_142","src":"467958e6b65ebb2b","status":"draft","text":"Kau sudah membuktikan diri sebagai penjaga aturan main yang tangguh...meski ini sebenarnya bukan duniamu. Kalau nanti kau balik ke dunia yang terang, kau harus menemukan aturan mainmu sendiri buat dijaga."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_143","src":"4534bccc6ff661ff","status":"draft","text":"Dan kalau sudah ketemu, kemampuan yang kaupelajari di balik bayangan bakal membantumu membelanya."}
+{"key":"TEXT_CLSROG301_00155_JACKE_000_144","src":"bec0b96c39f0c7a5","status":"draft","text":"Nah, cukup sudah aku cuap-cuap. Perjalananmu mungkin bakal jauh ke mana-mana, <split(<string(gstr1)>, ,1)>, tapi ingat, pintu Sisters selalu terbuka untukmu!"}
+{"key":"TEXT_CLSROG301_00155_QIB_TODO001","src":"af03f7dff10f922c","status":"draft","text":"Kalahkan Reformists, dan cegah ledakan!"}
+{"key":"TEXT_CLSROG301_00155_QIB_TODO002","src":"e82c31427ca4a251","status":"draft","text":"Hancurkan detonator"}
+{"key":"TEXT_CLSROG301_00155_QIB_TODO003","src":"91fda10b68ed86e3","status":"draft","text":"Temukan dan hancurkan semua detonator sebelum waktu habis!"}
+{"key":"TEXT_CLSROG301_00155_QIB_TODO004","src":"567729f6627c65b0","status":"draft","text":"Kalahkan Reformists!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_BATTLETALK_01","src":"a2f8f182bf10ecbe","status":"draft","text":"Ke Mizzenmast, cari Aisibhir!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_BATTLETALK_02","src":"f818fc6ead81d161","status":"draft","text":"<split(<string(gstr1)>, ,1)>, hajar semua detonatornya!<br>Orang-orang ini biar kami yang urus!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_BATTLETALK_03","src":"f5dcf7ad2273f2ac","status":"draft","text":"Bomnya! Kita terlambat..."}
+{"key":"TEXT_CLSROG301_00155_JACKE_BATTLETALK_04","src":"3eceba7be6b47097","status":"draft","text":"Nah, bomnya sudah beres.<br>Sekarang kita urus keparat-keparat ini!"}
+{"key":"TEXT_CLSROG301_00155_JACKE_BATTLETALK_05","src":"c6c58354c907f227","status":"draft","text":"Kerjaannya... Padahal hampir selesai..."}
+{"key":"TEXT_CLSROG301_00155_JACKE_BATTLETALK_06","src":"1c04f197b5aea509","status":"draft","text":"Mantap!<br>Kau tahu aku malas mengejar yang ketinggalan!"}
+{"key":"TEXT_CLSROG301_00155_PERIMU_BATTLETALK_01","src":"7f52d837e73bba65","status":"draft","text":"Banyak sekali mereka...<br>Kayaknya seluruh krunya ada di sini!"}
+{"key":"TEXT_CLSROG301_00155_PERIMU_BATTLETALK_02","src":"d3ed0dd5a00c1936","status":"draft","text":"Cari dan hancurkan detonatornya!<br>Periksa jalan yang naik, juga yang turun!"}
+{"key":"TEXT_CLSROG301_00155_PERIMU_BATTLETALK_03","src":"55c34aab4fde2c7d","status":"draft","text":"Lampu di ranjaunya padam!"}
+{"key":"TEXT_CLSROG301_00155_PERIMU_BATTLETALK_04","src":"b8309563ffcfd43c","status":"draft","text":"Jangan sampai tersandung...bangkaiku..."}
+{"key":"TEXT_CLSROG301_00155_VKEBBE_BATTLETALK_01","src":"e806a1e60ecdba0d","status":"draft","text":"Hah!? Sudah, begitu saja!?"}
+{"key":"TEXT_CLSROG301_00155_VKEBBE_BATTLETALK_02","src":"8e37c48a14aff2c8","status":"draft","text":"<split(<string(gstr1)>, ,1)> melumpuhkan sarkofagusnya!"}
+{"key":"TEXT_CLSROG301_00155_VKEBBE_BATTLETALK_03","src":"10b885bcae77adfe","status":"draft","text":"Rupanya aku memang...jadi lembek..."}
+{"key":"TEXT_CLSROG301_00155_BOSS_BATTLETALK_01","src":"a26656483b123be3","status":"draft","text":"Kalian sudah terlambat, keparat!<br>Tiga menit lagi pertunjukan dimulai!"}
+{"key":"TEXT_CLSROG301_00155_BOSS_BATTLETALK_02","src":"f4b14db6ff76752c","status":"draft","text":"Terkutuklah kalian dan aturan main keparat itu!<br>Akan kupenggal kepala kalian!"}
+{"key":"TEXT_CLSROG301_00155_BOSS_BATTLETALK_DEAD","src":"725859e6a7b61e32","status":"draft","text":"Ini bukan...bagian dari rencanaku...<br>Mestinya aku jadi raja bajak laut..."}

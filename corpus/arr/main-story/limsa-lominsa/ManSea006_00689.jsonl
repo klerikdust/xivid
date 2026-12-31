@@ -1,0 +1,22 @@
+{"key":"TITLE","src":"5a6780769033b611","status":"draft","text":"Orang-Orang Bertato Biru"}
+{"key":"TEXT_MANSEA006_00689_SEQ_00","src":"8dda52eda0538af4","status":"draft","text":"Ghimthota ingin memercayakan tugas penting kepadamu."}
+{"key":"TEXT_MANSEA006_00689_SEQ_01","src":"1efe47c6a48a9744","status":"draft","text":"Di antara barang milik Ahtzapfyn, bajak laut di balik rencana sabotase <italic(1)>Victory<italic(0)>, ditemukan surat yang ditulis dengan semacam sandi. Karena tidak ada yang bisa memecahkan tulisan aneh itu, Ghimthota ingin meminta bantuan Baderon dan kenalan-kenalannya yang beraneka ragam. Antarkan surat itu kepada pemilik Drowning Wench tersebut."}
+{"key":"TEXT_MANSEA006_00689_SEQ_02","src":"4be5d9110f51b442","status":"draft","text":"Setelah membaca isi surat itu, Baderon yang tampak cemas memintamu bersiap menghadapi kemungkinan terburuk. Kumpulkan keberanianmu, lalu bicara lagi dengannya."}
+{"key":"TEXT_MANSEA006_00689_TODO_00","src":"e02602b19a15959c","status":"draft","text":"Antarkan surat misterius kepada Baderon di Limsa Lominsa."}
+{"key":"TEXT_MANSEA006_00689_GHIMTHOTA_000_1","src":"e22d2cd35b2cee4c","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Mengingat peran Anda dalam kejadian belakangan ini, tidak banyak orang lain yang bisa saya percayai untuk tugas ini."}
+{"key":"TEXT_MANSEA006_00689_GHIMTHOTA_000_2","src":"8d23be8ae8a593a6","status":"draft","text":"Sejak terakhir kita bicara, ditemukan surat aneh di antara barang pribadi Ahtzapfyn, bajak laut di balik rencana sabotase <italic(1)>Victory<italic(0)>."}
+{"key":"TEXT_MANSEA006_00689_GHIMTHOTA_000_3","src":"7e8668d0ba83200f","status":"draft","text":"Surat ini ditulis dengan aksara yang sangat tidak lazim─aksara yang kami duga semacam sandi."}
+{"key":"TEXT_MANSEA006_00689_GHIMTHOTA_000_4","src":"df242ae10c80883c","status":"draft","text":"Sudah tentu, apa pun yang dianggap perlu disandikan oleh musuh Limsa Lominsa pasti sangat menarik bagi Maelstrom. Sayangnya, tidak seorang pun dari kami yang memahami isinya."}
+{"key":"TEXT_MANSEA006_00689_GHIMTHOTA_000_5","src":"a73868b677f20457","status":"draft","text":"Dalam kasus seperti ini, kabarnya Yellowjackets biasa meminta bantuan Baderon dan...kenalan-kenalannya yang berguna."}
+{"key":"TEXT_MANSEA006_00689_GHIMTHOTA_000_6","src":"ef649aec7c8cc8c1","status":"draft","text":"Karena itu, saya ingin Anda mengantarkan surat ini kepada pemilik Drowning Wench. Ke tangannya sendiri, bukan ke tangan orang lain. Anda mengerti?"}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_20","src":"32b86a17db77d312","status":"draft","text":"Hoi, <split(<string(gstr1)>, ,1)>! Aku sudah dengar soal aksimu di Drydocks!"}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_21","src":"6d2874e2726c27f4","status":"draft","text":"Ahtbyrm menceritakan semuanya padaku. Kasihan, dia masih terguncang gara-gara ulah bapaknya, tapi setidaknya <italic(1)>Victory<italic(0)> nggak jadi karam sebelum sempat berlayar."}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_22","src":"ee528b83e8b956ee","status":"draft","text":"Dan untuk itu, terima kasih!"}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_23","src":"1740c9d15b60df78","status":"draft","text":"Namamu benar-benar sudah harum di Limsa sini, <if(gnum4,Nona,Bung)>. Orang tahu, kalau ada yang perlu dibereskan─"}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_24","src":"3be26b3b25548353","status":"draft","text":"Eh? <italic(1)>Kau<italic(0)> yang butuh bantuan? Apa itu?"}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_30","src":"fa0c8c878788e882","status":"draft","text":"...Kau mau ada yang membacakan surat dengan huruf aneh? Dan kata Ghimthota, mungkin aku kenal orang yang bisa? Nah, coba kulihat!"}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_31","src":"cc66b9eb5f1ea00b","status":"draft","text":"Hmm..."}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_32","src":"16c78cfaac81ce2e","status":"draft","text":"...Rasanya aku kenal orang cerdik yang bisa membaca beginian. Orangnya jelek, namanya Baderon."}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_33","src":"1b235c361cfdfe4a","status":"draft","text":"Kau tahu, kau ini sudah seperti langgananku sendiri, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_34","src":"a1679e432d6da507","status":"draft","text":"Kau belum pernah mengecewakanku, dan demi sang Navigator, rasanya kau memang bisa kupercaya."}
+{"key":"TEXT_MANSEA006_00689_BADERON_000_35","src":"c12ca4c39e9f6344","status":"draft","text":"Ghimthota benar mau surat ini dipecahkan... Bakal ada masalah besar, nih, nggak salah lagi. Siap-siap bertindak, nanti kujelaskan."}

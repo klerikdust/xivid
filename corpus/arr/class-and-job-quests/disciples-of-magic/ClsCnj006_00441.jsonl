@@ -1,0 +1,84 @@
+{"key":"TITLE","src":"cedb865366946bfe","status":"draft","text":"Dalam Dekapan Alam"}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_00","src":"a8c1fa2a6371287c","status":"draft","text":"Bruder E<-->Sumi<-->Yan ingin kamu menyelidiki pencemaran yang merayap dan mengancam Twelveswood."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_01","src":"803f2ff874657f7a","status":"draft","text":"Bruder E<-->Sumi<-->Yan menugaskanmu dan Sylphie mencari tahu sifat pencemaran yang menyebar di Twelveswood. Pergilah ke Quarrymill di South Shroud, dan cari gangguan elemental di sekitarnya."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_02","src":"e597203f4459565c","status":"draft","text":"Kamu telah menemukan dan memurnikan sepetak tanah tercemar. Bicaralah dengan Sylphie dan tentukan langkah selanjutnya."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_03","src":"b6379925a78f1f7a","status":"draft","text":"Sylphie merasakan jejak pencemaran lain. Ikuti petunjuknya, dan cari gangguan berikutnya."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_04","src":"297e40961c3bd149","status":"draft","text":"Kamu telah memurnikan petak tanah tercemar kedua. Bicaralah lagi dengan Sylphie."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_05","src":"6708c2391ff4e1f8","status":"draft","text":"Meski kamu sudah berusaha keras, Sylphie yakin hutan masih menyimpan pencemaran tersembunyi. Percayalah pada indranya, dan cari gangguan elemental berikutnya."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_06","src":"b895d2bb18d2c6ca","status":"draft","text":"Kamu telah memurnikan petak tanah tercemar ketiga. Tanyakan kepada Sylphie apakah tugasmu di hutan sudah selesai."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_07","src":"869ef1c1c09e988c","status":"draft","text":"Yang mencemaskan, Sylphie bersikeras masih ada sumber pencemaran yang lebih besar... Ikuti si conjurer cilik ke tenggara."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_08","src":"ebf45a492eb424bb","status":"draft","text":"Kamu telah mengalahkan Akoman. Kembalilah ke Stillglade Fane dan lapor kepada Bruder E<-->Sumi<-->Yan."}
+{"key":"TEXT_CLSCNJ006_00441_SEQ_09","src":"e99091bd4d994176","status":"draft","text":"Akhirnya Sylphie merasakan dekapan alam dan siap menempuh jalan conjury sendiri. Karena melihat pengalamanmu bersama si conjurer cilik turut memperdalam pemahamanmu, Bruder E<-->Sumi menghadiahimu spell penyembuh yang ampuh, Cure II. Bimbingan sang ketua guild memang telah berakhir, tetapi perjalananmu sebagai conjurer terus berlanjut."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_00","src":"1c0ab5609cb43c38","status":"draft","text":"Selidiki pencemaran di South Shroud."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_01","src":"c289aafb56ef1bc8","status":"draft","text":"Bicara dengan Sylphie."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_02","src":"f924294f160d0304","status":"draft","text":"Selidiki keributan itu."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_03","src":"c289aafb56ef1bc8","status":"draft","text":"Bicara dengan Sylphie."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_04","src":"f924294f160d0304","status":"draft","text":"Selidiki keributan itu."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_05","src":"c289aafb56ef1bc8","status":"draft","text":"Bicara dengan Sylphie."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_06","src":"c289aafb56ef1bc8","status":"draft","text":"Bicara dengan Sylphie."}
+{"key":"TEXT_CLSCNJ006_00441_TODO_07","src":"7cb7a893bb73c240","status":"draft","text":"Lapor kepada Bruder E<-->Sumi<-->Yan di Stillglade Fane."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_BATTLETALK_01","src":"94983f532aa9826a","status":"draft","text":"Makhluk ini voidsent!<br>Aku pernah dengar dari Bruder E<-->Sumi!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_BATTLETALK_02","src":"a621163467b34f44","status":"draft","text":"Hati-hati, <split(<string(gstr1)>, ,1)>!<br>Kamu bakal lumpuh kalau bertatapan dengannya!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_BATTLETALK_03","src":"fc62f8f4b401f8ae","status":"draft","text":"Dia menyerap kekuatan dari pencemaran!<br>Kita harus memurnikan gangguannya dulu!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_BATTLETALK_04","src":"77a6473a296ff57a","status":"draft","text":"Pencemaran ini mengundang monster paling jahat!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_BATTLETALK_05","src":"88dd607c270fd639","status":"draft","text":"Kekuatan alam luar biasa sekali!<br>Rasanya aku bisa melakukan apa saja!"}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_1","src":"304ce57ed19552ed","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>─kedatangan Anda sungguh dinanti. Ada tugas lain yang cocok untuk keahlian Anda yang kian matang. Simak baik-baik."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_2","src":"41dfa697aa5842ae","status":"draft","text":"Luka-luka lebar yang mengalirkan pencemaran bermunculan di seluruh hutan. Setelah memeriksa sisa gangguan besar yang Anda murnikan tempo hari, saya hanya bisa menyimpulkan bahwa semua ini ulah sesuatu yang jahat."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_3","src":"b87a786452adf4fd","status":"draft","text":"Pelakunya harus segera ditemukan sebelum pencemaran meluas, dan saya ingin Anda membantu penyeli─"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_4","src":"3cc23aab881f366e","status":"draft","text":"Ketua Guild! Aku harus ikut membantu!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_6","src":"9f60b6fcf7b25284","status":"draft","text":"Sejak pulang dari South Shroud, seluruh waktuku kupakai untuk mempelajari kekuatan alam! Aku bahkan tahan mendengar ceramah Hearer Nolanel sampai habis!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_7","src":"f119e0ed9787d2e6","status":"draft","text":"Twelveswood menjerit kesakitan. Keahlianku memang masih agak...kurang...di beberapa bidang, tapi aku mau berbuat apa saja yang kubisa untuk hutan."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_8","src":"0e62994e7eede54f","status":"draft","text":"Kurang? Sylphie, satu spell serangan pun belum kamu kuasai. Tanpa kemampuan membela diri, terlalu berbahaya mengirimmu sendirian ke hutan."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_9","src":"80e3818aff3aa1f8","status":"draft","text":"...Jadi, aku harus tinggal di sini?"}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_10","src":"17bb7374b5a79d58","status":"draft","text":"Belum tentu..."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_11","src":"68b83eb2d5f06b68","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kalau Anda bersedia, saya ingin Sylphie menemani Anda sekali lagi."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_12","src":"fffb64e227c70e6e","status":"draft","text":"Usul ini bukan semata-mata demi keselamatannya. Mengingat sifat penyelidikan ini, bakat pendengaran Sylphie mungkin sama bergunanya bagi Anda seperti conjury Anda baginya. Banyak yang bisa kalian capai bersama."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_13","src":"0f440ae5a23afcec","status":"draft","text":"Sylphie─jangan dekati sumber pencemaran apa pun tanpa <split(<string(gstr1)>, ,1)> di sisimu. Kamu paham?"}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_14","src":"cd8436d23742996b","status":"draft","text":"Dan kalau kalian kebetulan menemukan asal gangguan ini, <italic(1)>jangan<italic(0)> memulai pertarungan. Kamu terlalu sering membiarkan rasa ingin tahu mengalahkan akal sehat. Nah, berangkatlah, dan semoga para elemental menjaga kalian."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_15","src":"8b79b79002fbaa4f","status":"draft","text":"Aku... Baik, Ketua Guild."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_16","src":"4f1c56eaeb3c2761","status":"draft","text":"Firasatku, kita harus mulai dari Quarrymill di South Shroud. Temui aku di sana secepatnya, <split(<string(gstr1)>, ,1)>. Dan cepat─pencemarannya menyebar!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_21","src":"27d8ac338cb9c75a","status":"draft","text":"Itu tanah tercemarnya, <split(<string(gstr1)>, ,1)>. Tolong lakukan apa yang kamu bisa."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_22","src":"0ec2cb429e32d4b5","status":"draft","text":"Hebat sekali, <split(<string(gstr1)>, ,1)>! Tapi itu baru permulaan. Hutan masih mengerang kesakitan─aku bisa mendengarnya."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_23","src":"da7ed2cffec8752c","status":"draft","text":"Kurasa asalnya dari...utara─bukan, timur laut. Ayo kita lihat."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_31","src":"53d6c2cecacc23da","status":"draft","text":"Tanah tercemar lagi. Giliranmu."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_32","src":"266c184ad2b7b14e","status":"draft","text":"Kamu hebat, <split(<string(gstr1)>, ,1)>...tapi kurasa masih ada satu lagi. Dan, yah...panggilannya lebih mendesak daripada yang tadi."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_33","src":"b48ac14dbe09489b","status":"draft","text":"Di timur, kurasa. Ya, di timur."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_41","src":"d9dc8512f9b8479e","status":"draft","text":"Itu dia, <split(<string(gstr1)>, ,1)>. Pencemaran ada di mana-mana..."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_42","src":"c66744613aca500d","status":"draft","text":"Kerja bagus, tanah di sini terasa sudah sembuh. Tapi..."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_43","src":"8f81b98440f53ff8","status":"draft","text":"Ada gangguan lain. Dan besar. Besar <italic(1)>sekali<italic(0)>. Susah menggambarkannya, tapi rasanya...agak...<italic(1)>lebih salah<italic(0)> dari yang tadi. Kurasa... Kurasa itulah penyebab semua ini."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_44","src":"40c30e245c708303","status":"draft","text":"Aku tahu Bruder E<-->Sumi melarang kita melawannya, tapi kita nggak bisa membiarkannya mencemari sisa hutan. Dan sekuat apa pun dia, nggak mungkin lebih kuat darimu. Kamu 'kan...yah...kamu 'kan <italic(1)>luar biasa<italic(0)>. M-Maksudku, aku rela dimarahi asal kamu juga rela!"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_45","src":"1c0fa840ac8493c1","status":"draft","text":"Nggak jauh dari sini─di sebelah tenggara, kurasa. Kita intip sedikit saja, yuk?"}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_61","src":"d9f11dcb18f98a0e","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>, Sylphie."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_62","src":"3780665c1d015eb5","status":"draft","text":"Misi kami berhasil, Ketua Guild."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_63","src":"6d1d7cf8a4fba818","status":"draft","text":"Memang. Dan kalian berdua bersekongkol melanggar perintah saya, bukan?"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_64","src":"558f8fb51e18e91c","status":"draft","text":"H-Habis...hutannya menderita! Kami nggak bisa pergi begitu saja..."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_65","src":"febdd0a445b49177","status":"draft","text":"Ini bukan salah <split(<string(gstr1)>, ,1)>! Ini salahku. Semuanya ideku. Aku yang bertanggung jawab!"}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_66","src":"a617b91a941f0376","status":"draft","text":"Tenanglah, Nak."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_67","src":"04e68b5a13f9573e","status":"draft","text":"Tak satu pun perbuatanmu di luar dugaan saya. Saya tidak berniat menceramahimu."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_68","src":"1a89f6c59e98a7d9","status":"draft","text":"Malah, Gridania berutang budi atas kepahlawanan kalian. Pencemaran yang lahir dari Akoman sudah berakar di tanah yang dilemahkan Calamity─entah sejauh apa penyebarannya kalau makhluk itu tidak kalian kalahkan."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_69","src":"1493003492f7170e","status":"draft","text":"Dan kalau saya tidak salah, Sylphie, kamu berhasil menimba tenaga alam selama pertarungan itu."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_70","src":"c2073015e07d923c","status":"draft","text":"Kok bisa tah─? Iya. Iya, benar. Aku nggak begitu paham bagaimana terjadinya. Yang kuingat, aku ingin sekali menolong <split(<string(gstr1)>, ,1)>, lalu tiba-tiba kekuatan itu mengalir deras di tubuhku."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_71","src":"fc50bf5af237d8eb","status":"draft","text":"Memang begitulah seharusnya. Orang tidak bisa sekadar <italic(1)>memilih<italic(0)> meminjam kekuatan alam. Pikiran hanya bisa memerintah sejauh hati mengizinkan. Dalam keinginan kuatmu menolong temanmu, kamu membuka hatimu kepada alam, dan alam menjawab kebutuhanmu."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_72","src":"6cc6d5c9de1764d5","status":"draft","text":"Ah, tapi kita tak boleh melupakan jasa Anda, <split(<string(gstr1)>, ,1)>. Jelas bagi saya bahwa perjalanan bersama Sylphie telah membawa Anda makin dekat ke puncak seni kita."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_73","src":"e27f3b5109eb289f","status":"draft","text":"Saya yakin Anda siap menerima ajaran terakhir saya. Dengan senang hati saya wariskan satu lagi sihir guild kami─bentuk spell Cure yang lebih ampuh kini menjadi milik Anda."}
+{"key":"TEXT_CLSCNJ006_00441_ESUMIYAN_000_74","src":"5d62a3ae8350d345","status":"draft","text":"Saya tak ragu spell itu akan sangat berguna dalam perjuangan Anda selanjutnya. Ke mana pun Anda pergi, alam akan menyertai Anda, kawan. Semoga bumi senantiasa menyambut langkah Anda, dan angin menuntun jalan Anda."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_0001","src":"231cc821eea65002","status":"draft","text":"Kurasa nggak perlu bisa mendengar suara hutan untuk merasakan yang <italic(1)>itu<italic(0)>, ya, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_0002","src":"6f69ac80844a7b41","status":"draft","text":"Pencemarannya pasti berasal dari sekitar sini."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_0003","src":"43a8bc6f5cccbdc8","status":"draft","text":"Hmmm...aneh. Begitu kita sampai, rasa ganjil tadi mendadak jadi kurang...yah...pokoknya <italic(1)>berkurang<italic(0)>."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_0004","src":"32c4166e55b83de2","status":"draft","text":"Seolah-olah dia menahan napas. Atau bersembunyi."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_0005","src":"eea949bcc3a7c5dc","status":"draft","text":"Kamu lihat itu? Di satu titik itu, di sana─udaranya kelihatan...salah."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1002","src":"8572a6ea3ed2b6dd","status":"draft","text":"Menakjubkan, ya, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_100_1002","src":"012e1a4b9072ede5","status":"draft","text":"Apa angin sepoi memang selalu senyaman ini?"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_101_1002","src":"32967b76e665294c","status":"draft","text":"Apa tanah memang selalu sehangat ini?"}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1003","src":"91b89bbf5a9af25b","status":"draft","text":"Aku senang sekali akhirnya mengerti."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_100_1003","src":"62dc83bf28eef988","status":"draft","text":"Seandainya saja aku bisa cerita ke Ibu betapa luar biasanya alam ini terasa."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1004","src":"6744cbb89b4c8032","status":"draft","text":"Oh, kamu terluka. Sini."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1005","src":"9aae3080f74e057f","status":"draft","text":"Jangan khawatir─sekarang menyembuhkan nggak menguras tenagaku lagi."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1006","src":"fde657b5ed0669a4","status":"draft","text":"Sejak aku belajar meminjam dari alam."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1007","src":"242545063bc99cc1","status":"draft","text":"Dan itu semua berkat kamu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSCNJ006_00441_SYLPHIE_000_1008","src":"be14b6f32f055608","status":"draft","text":"Ayo kembali ke guild. Kita harus menjelaskan semuanya kepada Bruder E<-->Sumi."}
+{"key":"TEXT_CLSCNJ006_00441_QIB_TODO_001","src":"17da4e295f31bd52","status":"draft","text":"Kalahkan Akoman!"}
+{"key":"TEXT_CLSCNJ006_00441_POP_MESSAGE","src":"a1d5bdce906d9b51","status":"draft","text":"Kamu merasakan kehadiran musuh!"}
+{"key":"TEXT_CLSCNJ006_00441_INSTANCE_BATTLE_YESNO_TITLE","src":"3c94acac75f2a396","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Dalam Dekapan Alam”?"}
+{"key":"TEXT_CLSCNJ006_00441_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSCNJ006_00441_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

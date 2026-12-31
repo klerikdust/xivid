@@ -1,0 +1,68 @@
+{"key":"TITLE","src":"c46ad8c48f3d28d1","status":"draft","text":"Spriggan Kocar-Kacir"}
+{"key":"TEXT_FESEST204_02131_SEQ_00","src":"f439267508d16a2e","status":"draft","text":"Motte menatapmu dengan mata berbinar. <br>※Quest ini hanya tersedia untuk waktu terbatas."}
+{"key":"TEXT_FESEST204_02131_SEQ_01","src":"9c20e1a525693037","status":"draft","text":"Motte mengajakmu bermain Spriggan Kocar-Kacir, salah satu kegiatan Hatching-tide. Ini permainan menghitung dalam tiga babak dengan tingkat kesulitan berbeda. Jika semuanya kamu lewati, kamu akan mendapat hadiah. Datangi penguji telur tingkat pemula untuk memulai permainan.<br><br>※Quest ini tidak bisa diselesaikan setelah event musiman berakhir. Untuk rinciannya, kunjungi Lodestone."}
+{"key":"TEXT_FESEST204_02131_SEQ_02","src":"0c21f16ac44d30bc","status":"draft","text":"Penguji telur tingkat pemula menjelaskan permainannya, lalu melepas beberapa spriggan yang berlarian di antara papan penyekat. Kamu menghitung telur mereka dengan mudah dan yakin. Datangi penguji telur tingkat menengah untuk tantangan yang lebih pantas."}
+{"key":"TEXT_FESEST204_02131_SEQ_03","src":"918d33d54884e256","status":"draft","text":"Penguji telur tingkat menengah menambah satu corak telur dan beberapa spriggan lagi, tetapi sekali lagi ingatanmu yang tajam berjaya. Datangi penguji telur tingkat mahir untuk babak terakhir."}
+{"key":"TEXT_FESEST204_02131_SEQ_04","src":"d684252bc153abbb","status":"draft","text":"Konsentrasimu sempat goyah menghadapi sikap galak penguji telur tingkat mahir, tetapi kamu menguatkan diri dan berhasil menghitung setiap telur. Kembalilah kepada Motte dan kabarkan bahwa ketiga babak telah kamu selesaikan."}
+{"key":"TEXT_FESEST204_02131_SEQ_05","src":"1f225770b8fa53bd","status":"draft","text":"Motte takjub akan kemampuanmu menghitung telur, dan mengaku dia sendiri tak sanggup melewati babak mahir. Bicaralah lagi dengannya jika kamu mendadak ingin menghitung telur sebelum menetas."}
+{"key":"TEXT_FESEST204_02131_TODO_00","src":"a6d67b5b6378a490","status":"draft","text":"Bicara dengan penguji telur tingkat pemula."}
+{"key":"TEXT_FESEST204_02131_TODO_01","src":"4602d1b18982f745","status":"draft","text":"Bicara dengan penguji telur tingkat menengah."}
+{"key":"TEXT_FESEST204_02131_TODO_02","src":"07ebdcbf202290d0","status":"draft","text":"Bicara dengan penguji telur tingkat mahir."}
+{"key":"TEXT_FESEST204_02131_TODO_03","src":"2f8b9c349d77cc04","status":"draft","text":"Lapor kepada Motte."}
+{"key":"TEXT_FESEST204_02131_MOTTE_000_000","src":"a4727807eeb3e5e6","status":"draft","text":"Halo, <split(<string(gstr1)>, ,1)>. Kamu lihat papan warna-warni di depan amfiteater itu? Aku sendiri yang mengecatnya untuk Spriggan Kocar-Kacir! Kamu mau main, kan? Demi aku, ya?"}
+{"key":"TEXT_FESEST204_02131_MOTTE_000_001","src":"5f150c615eae00b1","status":"draft","text":"Ini permainan menghitung. Pakai matamu yang jeli untuk menghitung berapa telur yang dibawa segerombolan spriggan yang berlarian."}
+{"key":"TEXT_FESEST204_02131_MOTTE_000_002","src":"de854e3b24ff05b6","status":"draft","text":"Ada tiga tingkat kesulitan─pemula, menengah, dan mahir. Setelah satu babak selesai, lanjut ke babak berikutnya sampai ketiganya kamu taklukkan. Kalau sudah, kembalilah kepadaku dan akan kuberi hadiah. Semoga berhasil!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_003","src":"8efed20445fe6713","status":"draft","text":"Melihat cepatnya Anda melibas babak pemula, saya rasa Anda sudah siap menemui pemuda tampan di ujung jalan sana."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_004","src":"eb96d9f5d8d82571","status":"draft","text":"Babak ini sudah selesai, jadi bicaralah dengan penguji telur di seberang amfiteater. Tapi kuperingatkan, rekan Dreamer-ku itu serius sekali soal menghitung telur."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_005","src":"742c4a52e1e492b4","status":"draft","text":"Aku meremehkan kemampuanmu mengamati spriggan, petualang. Pernah terpikir jadi Dreamer? Hari demi hari berlatih dan mengejar si buntalan debu mungil keliling padang rumput. Bayangkan betapa indahnya."}
+{"key":"TEXT_FESEST204_02131_MOTTE_000_006","src":"3fe13ce2d3533f15","status":"draft","text":"Aku akan menontonmu dari sini, <split(<string(gstr1)>, ,1)>! Semoga berhasil!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_010","src":"e9cb48f833529775","status":"draft","text":"Ah, seorang penantang telah datang! Salam kenal, <if(gnum4,Nona,Tuan)>."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_011","src":"79cceb9c01837dc7","status":"draft","text":"Motte sudah menjelaskan permainannya? Di antara papan-papan ini akan lewat lima spriggan. Masing-masing membawa sebutir telur yang dihias dengan apik. Di babak ini, telurnya hanya punya dua corak."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_012","src":"44eb8b97dacfdd7c","status":"draft","text":"Perhatikan baik-baik! Setelah para spriggan selesai berlarian, saya akan bertanya berapa banyak tiap jenis yang Anda lihat. Kalau jawabannya benar, Anda boleh lanjut ke babak berikutnya."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_100_012","src":"77f4a5e53586e0b5","status":"draft","text":"Tapi sebelumnya, saya harus memastikan Anda mengenal coraknya."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_110_012","src":"776cbaaa381378d7","status":"draft","text":"Telur putih bersih bentuknya begini..."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_120_012","src":"5e409dcdec35e278","status":"draft","text":"...dan telur biru cerah bentuknya begini!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_130_012","src":"c90342a976f0497d","status":"draft","text":"Baiklah. Anda siap? Lepaskan spriggan-nya!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_013","src":"664425042866dc4e","status":"draft","text":"Adakah yang luput dari mata Anda? Hanya ada satu cara untuk tahu."}
+{"key":"TEXT_FESEST204_02131_Q1_000_000","src":"6b09514e3ee86f6c","status":"draft","text":"Berapa telur putih bersih yang kamu lihat?"}
+{"key":"TEXT_FESEST204_02131_Q1_000_001","src":"ca8f30fd0372d737","status":"draft","text":"Berapa telur biru cerah yang kamu lihat?"}
+{"key":"TEXT_FESEST204_02131_Q1_000_002","src":"d3550a697b0c4a01","status":"draft","text":"Berapa telur kuning cemerlang yang kamu lihat?"}
+{"key":"TEXT_FESEST204_02131_Q1_000_003","src":"9554c7d6584e8c1c","status":"draft","text":"Berapa telur hitam pekat yang kamu lihat?"}
+{"key":"TEXT_FESEST204_02131_A1_000_000","src":"70277bfc409b5021","status":"draft","text":"Satu."}
+{"key":"TEXT_FESEST204_02131_A1_000_001","src":"1eb32d1ee4458814","status":"draft","text":"Dua."}
+{"key":"TEXT_FESEST204_02131_A1_000_002","src":"43c4d94ea2cd4fbe","status":"draft","text":"Tiga."}
+{"key":"TEXT_FESEST204_02131_A1_000_003","src":"2f7820a5325de015","status":"draft","text":"Empat."}
+{"key":"TEXT_FESEST204_02131_A1_000_004","src":"a62a3699a6ab74ba","status":"draft","text":"Lima."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_014","src":"43d5e40a07fa83c5","status":"draft","text":"Hmmm... Anda melihat <switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh)> putih bersih dan <switch(lnum2,satu,dua,tiga,empat,lima,enam,tujuh)> biru cerah?"}
+{"key":"TEXT_FESEST204_02131_Q2_000_000","src":"28b61fba15bedfda","status":"draft","text":"Itu jawaban terakhirmu?"}
+{"key":"TEXT_FESEST204_02131_A2_000_000","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_FESEST204_02131_A2_000_001","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_015","src":"f44279f58fa46024","status":"draft","text":"Baiklah, mari kita lihat apakah Anda benar..."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_016","src":"550cdde009d500dc","status":"draft","text":"<italic(1)>Tentu saja<italic(0)> benar! Saya sudah menduganya."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_017","src":"f791fb41e6d12445","status":"draft","text":"Anda menang kali ini, petualang. Silakan lanjut ke babak menengah!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFC02131_000_018","src":"3f9fb7c9489d424e","status":"draft","text":"Nyaris sekali! Sayangnya, jawaban itu salah. Spriggan memang gesit, jadi jangan lepaskan mata dari bawaan mereka. Silakan mencoba lagi kapan saja."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_020","src":"c9942a38e214635f","status":"draft","text":"Sudah lolos babak pemula, ya? Yah, kita sama-sama tahu itu bukan prestasi besar. Bagaimana kalau kita naikkan sedikit tantangannya, eh?"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_021","src":"9a05e748b1f0b422","status":"draft","text":"Di babak ini, enam spriggan lincah akan membawa telur dengan tiga corak berbeda."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_022","src":"9835b2da65a9f477","status":"draft","text":"Kalau pemanasanmu sudah cukup, mari kita mulai berhitung."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_200_022","src":"f33afeae2d50f5c4","status":"draft","text":"Oh ya, hampir lupa. Sebelum mulai, kuperkenalkan dulu corak telur yang baru."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_210_022","src":"4bb1ba4c02894436","status":"draft","text":"Selain yang sudah kaulihat di babak pemula, telur kuning cemerlang ini juga akan tampil perdana."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_220_022","src":"a1bd3b8f43621fb2","status":"draft","text":"Pintunya akan kuangkat, jadi bersiaplah. Siap...sedia...mulai!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_100_022","src":"2827522836f029b8","status":"draft","text":"Bagaimana? Terhitung semua?"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_023","src":"e49eef370bdaeab4","status":"draft","text":"Biar kupastikan dulu. Katamu ada <switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh)> putih bersih, <switch(lnum2,satu,dua,tiga,empat,lima,enam,tujuh)> biru cerah, dan <switch(lnum3,satu,dua,tiga,empat,lima,enam,tujuh)> kuning cemerlang?"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_100_023","src":"7eaef69b720a8b99","status":"draft","text":"Wah, harus kuakui..."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_024","src":"828e6e781e0736d3","status":"draft","text":"Kau benar! Tajam juga ingatanmu, petualang! Tapi kau harus lebih hebat lagi kalau mau lolos babak mahir."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_025","src":"1cbbe436c13887d4","status":"draft","text":"Kalau sudah siap, temui penguji telur tingkat mahir di depan amfiteater untuk tantangan terakhir."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFD02131_000_026","src":"497973edf06307db","status":"draft","text":"Hampir saja, tapi ada satu dua yang lolos darimu. Sayang sekali. Kabar baiknya, kau selalu bisa mencoba lagi. Kutunggu."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_030","src":"93675ec691be21c3","status":"draft","text":"Dari tampangmu yang puas diri, rupanya kau sudah lolos babak menengah. Yah, menghitung pakai jari takkan menyelamatkanmu kali ini, petualang."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_031","src":"7f07b394e4a29372","status":"draft","text":"Tak ada ampun di babak ini. Pagarnya lebih sempit, spriggan-nya delapan dan melompat-lompat, dan telurnya bukan satu, bukan dua, bukan tiga, tapi <italic(1)>empat<italic(0)> macam!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_032","src":"3dba941c672ab075","status":"draft","text":"Merasa sanggup? Ayo, kalau begitu. Kita buktikan."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_200_032","src":"631ad497796c05f9","status":"draft","text":"Sebelum mulai, kutunjukkan dulu telur yang baru. Lihat baik-baik."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_210_032","src":"ba290b07ea3917ea","status":"draft","text":"Selain tiga telur yang sudah kaulihat, telur hitam pekat ini juga akan muncul."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_220_032","src":"e2a7bfef494f4757","status":"draft","text":"Kau kelihatan yakin, jadi bocah-bocah nakal ini kulepas sekaligus. Jangan berkedip."}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_100_032","src":"6d6d06d4de8c33de","status":"draft","text":"Jawab. Ada berapa?"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_033","src":"573b57bddd9fa772","status":"draft","text":"Jadi, menurutmu jumlahnya begini: <switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh)> putih bersih, <switch(lnum2,satu,dua,tiga,empat,lima,enam,tujuh)> biru cerah, <switch(lnum3,satu,dua,tiga,empat,lima,enam,tujuh)> kuning cemerlang, dan <switch(lnum4,satu,dua,tiga,empat,lima,enam,tujuh)> hitam pekat, ya?"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_100_033","src":"2bae1870621678d6","status":"draft","text":"Kau yakiiin?"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_034","src":"0e91c71e91c868cb","status":"draft","text":"Soalnya kau benar sekali! Tak ada yang luput dari matamu, rupanya. Ketiga babak sudah kautaklukkan, jadi kembalilah kepada Motte dan ambil hadiahmu!"}
+{"key":"TEXT_FESEST204_02131_EGGHUNTINGSTAFFF02131_000_035","src":"2ca1cdf9f7704216","status":"draft","text":"Soalnya kau salah! Maaf, ya! Supaya kau tak malu, kita anggap saja ini babak latihan. Bilang kalau sudah siap untuk tantangan sungguhan."}
+{"key":"TEXT_FESEST204_02131_MOTTE_000_030","src":"3a4ac862e5163b21","status":"draft","text":"Wah, kamu lolos babak terakhir? Aku saja tidak bisa!"}
+{"key":"TEXT_FESEST204_02131_MOTTE_000_031","src":"22626deeef31dec0","status":"draft","text":"Terimalah fortune egg ini sebagai hadiahmu, dan bilang saja kalau mau main lagi!"}

@@ -1,0 +1,848 @@
+{"key":"1","src":"62e0df134d7e80ab","status":"draft","text":"Mulai Permainan"}
+{"key":"2","src":"b332c3492d5eb10a","status":"draft","text":"Konfigurasi"}
+{"key":"3","src":"b3274058593bdc79","status":"draft","text":"Film Pembuka"}
+{"key":"6","src":"28708f6f25496cb6","status":"draft","text":"Kalibrasi kontroler?<br>※Pengaturan bisa diubah kapan saja lewat menu Konfigurasi Sistem."}
+{"key":"7","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"8","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"11","src":"c403edfa97f59abe","status":"draft","text":"Pilih akun layanan."}
+{"key":"12","src":"9650ccae01d64c13","status":"draft","text":"Versi: <string(lstr1)>(<string(lstr2)>)<if([lnum3>0], - ex<num(lnum3)> : <string(lstr4)>,)>"}
+{"key":"13","src":"9fedfc71e6ced493","status":"draft","text":"<colortype(500)><edgecolortype(501)>Peringatan!<edgecolortype(0)><colortype(0)> Resolusi layar diatur ke Rendah (480p/i 576p/i)<br>Pengaturan yang disarankan adalah Tinggi (720p)."}
+{"key":"16","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"17","src":"165f82f0f09de1bb","status":"draft","text":"Pilih ciri yang ingin kamu ubah dari daftar di kanan. Yang bertanda ??? belum ditentukan."}
+{"key":"18","src":"8a8c14a8073424b4","status":"draft","text":"Pilih ciri yang ingin kamu ubah dari daftar di kanan, lalu tekan OK untuk menerapkan perubahan."}
+{"key":"19","src":"165f82f0f09de1bb","status":"draft","text":"Pilih ciri yang ingin kamu ubah dari daftar di kanan. Yang bertanda ??? belum ditentukan."}
+{"key":"20","src":"ee2425cbbb3fa7e1","status":"draft","text":"Hapus Karakter"}
+{"key":"21","src":"b047f9692f9120d5","status":"draft","text":"Hapus <string(lstr1)>?<br>Perhatikan: jika karakter ini dihapus, semua item, gil, dan retainer miliknya akan hilang.<br>Jika karakter ini adalah ketua free company tanpa penerus yang memenuhi syarat, free company itu otomatis dibubarkan, sehingga estate company dan semua item di peti company ikut terhapus."}
+{"key":"22","src":"e47d103638cf35d4","status":"draft","text":"Saya mengerti dan ingin menghapus karakter ini."}
+{"key":"23","src":"1301998acd8c646c","status":"draft","text":"Ubah Nama"}
+{"key":"24","src":"671ad97e2eb53f12","status":"draft","text":"Ubah Nama Retainer"}
+{"key":"25","src":"4a8795ee780629ba","status":"draft","text":"Login dengan <string(lstr1)>?"}
+{"key":"26","src":"2d6dd1732e4d4f6d","status":"draft","text":"Nama karakter ini harus diubah sebelum bisa login."}
+{"key":"27","src":"500b39afe05b2ca0","status":"draft","text":"<if([lnum1>0],Ubah nama karaktermu setelah mengambil data karakter.,Nama karakter ini harus diubah sebelum bisa login.)>"}
+{"key":"28","src":"5d4e012ee97e8223","status":"draft","text":"Ubah nama karakter ini menjadi <string(lstr1)>?"}
+{"key":"29","src":"400c7ceb2344f2c2","status":"draft","text":"Ubah nama retainer ini menjadi <string(lstr1)>?"}
+{"key":"30","src":"5216ca939b296cc0","status":"draft","text":"Karakter Baru"}
+{"key":"31","src":"4c11c7a282ced5f7","status":"draft","text":"Keluar dari pembuatan karakter? Semua progres akan hilang."}
+{"key":"32","src":"827a1d498cb16fc7","status":"draft","text":"Mulai permainan baru dengan karakter ini?"}
+{"key":"33","src":"b7bbc530ce4ff6ac","status":"draft","text":"Buat karakter baru?"}
+{"key":"36","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
+{"key":"37","src":"9a4b8f92e956715c","status":"draft","text":"Hari ke-<switch(lnum2,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32)>, <switch(lnum1,1st Astral,1st Umbral,2nd Astral,2nd Umbral,3rd Astral,3rd Umbral,4th Astral,4th Umbral,5th Astral,5th Umbral,6th Astral,6th Umbral)> Moon"}
+{"key":"57","src":"32ab066f77a26abf","status":"draft","text":"Mengambil daftar World..."}
+{"key":"58","src":"ff2cb7c94443799a","status":"draft","text":"Tidak bisa mengambil daftar World."}
+{"key":"59","src":"7df153db5e14b2b3","status":"draft","text":"Ambil informasi World terbaru. Fitur ini hanya bisa digunakan sekali setiap <if(lnum1,<if([lnum1<=10],<switch(lnum1,1,2,3,4,5,6,7,8,9,10)>,<num(lnum1)>)>,<num(lnum1)>)> menit."}
+{"key":"60","src":"3c1e4410615937d7","status":"draft","text":"Slot karakter di akun ini sudah penuh. Untuk membuat karakter baru, hapus dulu karakter yang ada dengan memilih “Hapus” di menu subperintah."}
+{"key":"61","src":"5972061b3bae1d64","status":"draft","text":"Kamu tidak bisa membuat karakter lagi. Untuk membuat karakter baru, hapus dulu karakter yang ada. Caranya, pilih “Hapus” di menu subperintah."}
+{"key":"62","src":"bf812137c2adadb4","status":"draft","text":"Kamu tidak bisa membuat karakter lagi di World ini. Pilih World lain."}
+{"key":"63","src":"2114b60b4a3c7442","status":"draft","text":"World ini sedang tidak menerima karakter baru. Tunggu sampai pembatasan dicabut, atau pilih World lain."}
+{"key":"64","src":"ee3d7f986d74d2e7","status":"draft","text":"Kamu tidak bisa memilih karakter ini dengan akunmu saat ini."}
+{"key":"65","src":"0e88447601e85a76","status":"draft","text":"Kamu mendapat satu kesempatan untuk mengedit ras, klan, gender, penampilan, dan nama karaktermu."}
+{"key":"66","src":"92ff136130fbac58","status":"draft","text":"<if([lnum1>0],Ubah nama retainer-mu setelah mengambil data karaktermu.,Untuk login dengan karakter ini\\, kamu harus mengubah nama retainer-mu dulu.)>"}
+{"key":"67","src":"8ba300b8a0a3f904","status":"draft","text":"Jika mau, kamu bisa mengedit ras, gender, dan penampilan karaktermu. <if([lnum1>0],\\(sisa <num(lnum1)> menit\\),)>"}
+{"key":"68","src":"39ec677827f020bf","status":"draft","text":"Untuk login dengan karakter ini, kamu harus memasang <sheet(ExVersion,lnum1,0)> dulu."}
+{"key":"69","src":"41699abc4defff00","status":"draft","text":"Untuk mengedit ras, gender, atau penampilan karakter ini, kamu harus memasang <sheet(ExVersion,lnum1,0)> dulu."}
+{"key":"70","src":"1deb02a0ecf2c313","status":"draft","text":"Untuk login dengan karakter dari versi 1.0 ini, tentukan dulu class Disciple of War atau Disciple of Magic yang akan kamu pakai di awal game."}
+{"key":"72","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"73","src":"92290f10957dd2c0","status":"draft","text":"Kamu memilih memulai FINAL FANTASY XIV: A Realm Reborn sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>. Petualangan barumu akan dimulai di <sheet(Town,lnum2,0)>."}
+{"key":"75","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"76","src":"65d444ca786b6ece","status":"draft","text":"Untuk login dengan karakter dari versi 1.0 ini, tentukan dulu class Disciple of War atau Disciple of Magic yang akan kamu pakai di awal game. Kamu juga mendapat satu kesempatan untuk mengedit ras, klan, gender, penampilan, dan nama karaktermu."}
+{"key":"77","src":"47ba0190fde93036","status":"draft","text":"Edit sekarang."}
+{"key":"78","src":"17d14a298bd08e3b","status":"draft","text":"Edit nanti."}
+{"key":"79","src":"f8292bdfc6539f08","status":"draft","text":"Edit Ulang Karakter"}
+{"key":"80","src":"ea08a15649b07bc5","status":"draft","text":"Buat karakter baru dengan data penampilan tersimpan."}
+{"key":"81","src":"e60f60fb36e3a387","status":"draft","text":"Simpan Data Penampilan"}
+{"key":"82","src":"bf7d85fe89359ec2","status":"draft","text":"Muat Data Penampilan"}
+{"key":"83","src":"dc649d88a6223cbf","status":"draft","text":"Agar proses login lebih lancar, tampilan informasi karakter disederhanakan.<br>Gunakan subperintah Ambil Data Karakter jika kamu mengedit ulang penampilan karaktermu atau jika namanya harus diubah."}
+{"key":"84","src":"83e45a24c1020dc8","status":"draft","text":"Selamat datang di Eorzea!<br>Sebelum petualanganmu dimulai, buatlah karakter dulu."}
+{"key":"85","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
+{"key":"86","src":"b5caf134186da84a","status":"draft","text":"Selamat datang di Eorzea!<br>Mulai petualanganmu dengan memilih karakter yang ada atau membuat yang baru.<br>Saat ini kamu punya <if(lnum2,<if([lnum2<=10],<switch(lnum2,1,2,3,4,5,6,7,8,9,10)>,<num(lnum2)>)>,<num(lnum2)>)> karakter di <string(lstr1)>. Untuk memilih World lain, tekan tombol World di kanan atas layar."}
+{"key":"87","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
+{"key":"88","src":"5eb1eaa1c403d2a6","status":"draft","text":"Pilih World."}
+{"key":"95","src":"da0612c00e05de5e","status":"draft","text":"Login dengan <string(lstr1)>.<br><br><colortype(506)><edgecolortype(507)>Karaktermu sedang berada di server World yang berbeda dari Home World-mu. Untuk kembali, kunjungi aetheryte di Limsa Lominsa, Gridania, atau Ul'dah.<edgecolortype(0)><colortype(0)>"}
+{"key":"96","src":"c012bc4d52c654f0","status":"draft","text":"Login dengan <string(lstr1)>.<br><br><colortype(506)><edgecolortype(507)>Karaktermu sedang berada di data center yang berbeda dari data center Home World-mu. Untuk kembali, pilih “Kembali ke Home World” di menu subperintah karakter sebelum login.<edgecolortype(0)><colortype(0)>"}
+{"key":"99","src":"c166a7f029869523","status":"draft","text":"<br><br>Atribut Awal: STR <num(lnum1)>/DEX <num(lnum3)>/VIT <num(lnum2)>/INT <num(lnum4)>/MND <num(lnum5)>"}
+{"key":"101","src":"62abce4d129f7ca4","status":"draft","text":"Ras & Jenis Kelamin"}
+{"key":"102","src":"bda5ce1bf8f0a0bf","status":"draft","text":"Klan"}
+{"key":"104","src":"3907fa7f80722a6f","status":"draft","text":"Penampilan"}
+{"key":"105","src":"6152d8f06eb03a18","status":"draft","text":"Hari Lahir"}
+{"key":"106","src":"1d228f258f494c8a","status":"draft","text":"Dewa Pelindung"}
+{"key":"109","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"110.2","src":"872b09eebac1c1c3","status":"draft","text":"Konon bangsa Hyur mula-mula datang ke Eorzea dari benua dan kepulauan\ndi sekitarnya. Setelah tiga gelombang besar perpindahan, kini mereka\nmenjadi yang terbanyak di antara semua ras beradab. Tinggi dan\nperawakan mereka tergolong sedang, dan mereka dikenal lewat telinganya\nyang pendek membulat. Hyur mampu berjalan kaki menempuh jarak jauh,\ndan sifat ini dianggap sebagai sebab mereka cepat menyebar.\n\nBeragam bahasa dan tradisi yang mereka anut\nadalah warisan leluhur yang beraneka－begitu\npula ketiadaan jati diri budaya yang seragam."}
+{"key":"112.2","src":"0fa1bac4d14a4308","status":"draft","text":"Dahulu kala, Elezen adalah satu-satunya penghuni Eorzea\ndan menguasai seluruh negeri. Bangsa pengembara yang\njangkung dan ramping ini percaya bahwa negeri ini milik\nmereka atas kehendak dewa. Sayangnya, keyakinan itu\nmembuat kedatangan Hyur dalam jumlah besar terasa seperti\npenyerbuan, dan pecahlah sejarah panjang pertikaian.\n\nPada akhirnya Elezen terbagi menjadi dua klan yang ada hingga kini.\nElezen Wildwood masuk ke hutan untuk melindungi tanah air mereka,\nsedangkan Elezen Duskwight menyingkir ke gua dan ruang bawah tanah,\ndan memilih menghindari siapa pun selain kaumnya sendiri."}
+{"key":"114.2","src":"e453117e6981efb9","status":"draft","text":"Lalafell adalah bangsa kecil bertubuh pendek dan bulat yang di mata\nkebanyakan orang tampak seperti anak-anak. Banyak dari makhluk\nmungil nan gesit ini berasal dari kepulauan di laut selatan, tempat\nmereka hidup sederhana dengan bertani. Baru setelah jalur dagang\nlaut dibuka, Lalafell berangsur-angsur pindah ke Eorzea.\n\nKini mereka termasuk ras yang paling mapan di negeri\nini dan banyak dijumpai di hampir setiap kota.\nBudaya Lalafell sangat menjunjung ikatan darah,\ntetapi mereka dikenal mudah akrab dengan semua ras."}
+{"key":"116.2","src":"cfdbce2c906e0068","status":"draft","text":"Leluhur Miqo'te sampai di Eorzea pada Age of Endless\nFrost, menyeberangi laut beku demi mengejar satwa liar\nyang menjadi sumber hidup mereka. Kehidupan berburu\nmembentuk mereka dengan penciuman tajam, kaki yang\nkuat, dan ekor yang memberi keseimbangan luar biasa.\n\nMiqo'te dikenal sangat menjaga wilayahnya, dan banyak\nyang cenderung hidup menyendiri, terutama kaum prianya."}
+{"key":"118.2","src":"7c1a2e98e4530be4","status":"draft","text":"Dikenal lewat tubuh kekar dan tatapan tajamnya, Roegadyn adalah\nras terbesar dan terkuat di Eorzea. Sebagian besar Roegadyn di\nnegeri ini berasal dari klan Sea Wolf, bangsa bahari yang\nmencari nafkah di laut maupun di pesisir, entah sebagai pelaut,\nnelayan, atau bajak laut. Yang jumlahnya lebih sedikit adalah\nHellsguard, yang dikenal lebih bersungguh-sungguh dan sering\nbekerja sebagai pengawal dan pandai besi."}
+{"key":"120.2","src":"d92d1b3ef4edce6e","status":"draft","text":"Klan Midlander mencakup lebih dari separuh seluruh penduduk\nHyur di Eorzea. Mereka menetap di setiap kota di negeri ini\ndan menjalani hidup yang seberagam asal-usulnya.\n\nKarena diajari baca tulis sejak kecil, Midlander umumnya\nlebih terpelajar daripada banyak ras dan klan lain.\nMeski kaum prianya cenderung sedikit lebih tinggi, tidak\nada perbedaan berarti antara pria dan wanita."}
+{"key":"122.2","src":"27a61797b77275fe","status":"draft","text":"Highlander adalah Hyur pertama yang mencapai Eorzea.\nNamanya berasal dari tradisi panjang mereka membangun\nbenteng di pegunungan. Dibandingkan saudara\nMidlander-nya, perawakan Highlander jelas lebih besar.\n\nBelakangan ini, Highlander makin jarang terlihat di\nEorzea. Hampir semuanya adalah orang yang mengungsi\nsetelah Ala Mhigo jatuh, dan kini mencari nafkah di\nnegara-kota gurun Ul'dah sebagai tentara bayaran."}
+{"key":"124.2","src":"f629fbd80098c98e","status":"draft","text":"Selama ratusan tahun, Elezen Wildwood hidup cukup aman di\nhutan-hutan lebat Eorzea. Namun ketika pemerintahan di\nEorzea terbentuk, banyak yang meninggalkan hutan, terpikat\noleh kehidupan kota Gridania yang semarak dan beragam.\nHanya ada sedikit perbedaan antara pria dan wanita, meski\nkaum prianya umumnya dianggap lebih lembut dan lebih\nkesatria. Saudara mereka, kaum Duskwight, menjuluki Elezen\nWildwood sebagai Greens karena kecintaan mereka pada hutan."}
+{"key":"126.2","src":"6d496e14fa0ef6e4","status":"draft","text":"Berabad-abad silam, sejumlah Elezen mencari hidup\ndamai dan terpencil di kedalaman gua-gua Eorzea.\nKini mereka disebut Duskwight, meski kerabat\nWildwood mereka hanya mengenal mereka sebagai Greys,\nkarena kesukaan mereka pada kegelapan dan batu.\n\nCara hidup di dalam gua itu masih bertahan.\nSebagian Duskwight beralih merampok dan menjarah\ndemi bertahan hidup, sehingga dicemooh oleh kerabat\nmereka di hutan. Tidak banyak perbedaan antara pria\ndan wanita, tetapi wanita Duskwight sering dianggap\nlebih bergelora dan lebih pantang menyerah."}
+{"key":"128.2","src":"52421595660ec00e","status":"draft","text":"Nama klan Lalafell ini berasal dari dataran luas di kepulauan\nasal Plainsfolk. Warna rambut mereka yang khas－beraneka rona\ntanah dan rerumputan－membantu mereka berbaur dengan alam\nsekitar dan menjadi samaran ampuh terhadap calon penyerang.\nKemiripan padang rumput La Noscea dengan kampung halaman\nmerekalah yang memikat para pemukim pertama ke pulau\nVylbrand, tempat Limsa Lominsa kini berdiri.\n\nMereka cerdik, pandai melihat peluang, dan lihai\nbersilat lidah. Di mata banyak orang, Plainsfolk adalah\nkaum yang riang dan gemar mengobrol tanpa henti."}
+{"key":"130.2","src":"dddd56f2be66c911","status":"draft","text":"Ciri paling unik kaum Dunesfolk mungkin adalah matanya yang\nbercahaya─berkat lapisan pelindung mengilap yang menutupi pupil,\nhasil penyesuaian terhadap terik matahari di tanah asalnya.\nBanyak yang memakai batu permata kecil tradisional di dahi,\nlambang rasi bintangnya. Mereka sangat menjunjung ilmu dan\nmendahulukan kemajuan pengetahuan di atas segalanya. Ras lain\ncenderung menganggap pria Dunesfolk penyendiri yang lebih peduli\npada buku, bisnis, dan kemakmuran Ul'dah─negara-kota yang lahir\ndari kecerdikan Dunesfolk─daripada urusan negeri selebihnya."}
+{"key":"132.2","src":"c60d783098992e04","status":"draft","text":"Mereka yang menyebut diri Seekers of the Sun adalah klan\nsiang dari ras Miqo'te. Kecintaan mereka pada hangatnya\ncahaya siang meresap ke seluruh budaya mereka, seperti\ntampak dari pemujaan khusyuk kepada Azeyma, sang Warden,\npenjaga matahari dan dewi penyelidikan.\n\nMereka paling dikenal lewat matanya yang memikat－berkat\npupil yang tegak dan iris yang berwarna pucat. Tidak\njarang pula kedua mata mereka berbeda warna sejak lahir,\nsifat yang dianggap pertanda baik di kalangan mereka.\n\nSuku-suku Seeker tersebar di seluruh Eorzea, terutama\ndi sekitar Limsa Lominsa dan Sagolii Desert."}
+{"key":"134.2","src":"094b35ab5eda4870","status":"draft","text":"Miqo'te yang hidup di malam hari menamai diri mereka\nKeepers of the Moon. Mereka menghindari cahaya siang\nyang menyilaukan dan bersukaria dalam selubung malam.\nKebanyakan memuja Menphina, sang Lover, dewi bulan.\n\nMereka berbeda dari kerabat siangnya lewat bulu yang lebih\ngelap, telinga lebih besar, mata lebih bulat, taring lebih\nmenonjol, serta ekor yang lebih panjang dan kurus. Ritual\nmengecat wajah dengan corak perang masih lazim dilakukan,\nkarena warna-warna cerahnya dipercaya memberi kekuatan bulan.\n\nSetelah bertahun-tahun bertikai dengan\nwarga Gridania, Keepers akhirnya berdamai\ndengan penduduk negara-kota hutan itu,\nbahkan ada yang memilih menetap di sana."}
+{"key":"136.2","src":"e9d6c165d2c31830","status":"draft","text":"Dahulu, tak ada kapal atau desa pesisir yang\naman dari amukan Sea Wolves dan kekejaman\nmereka di laut. Mendengar nama klan ini saja\nsudah cukup membuat siapa pun yang hidup dari\nlaut gemetar ketakutan. Sea Wolves berasal\ndari kepulauan di laut utara yang jauh,\ntempat mereka masih hidup sebagai nelayan.\n\nBaru setelah Limsa Lominsa mengerahkan\narmadanya besar-besaran, nafsu membajak kaum\nSea Wolves mereda. Kini mereka biasa dijumpai\nbekerja sebagai pelaut atau tentara laut\nbayaran di segala jenis kapal. Namun mereka tak\npernah melupakan adat tanah asalnya, dan masih\nmemakai bahasa kuno Roegadyn untuk nama mereka."}
+{"key":"138.2","src":"707b2a870b8a2b38","status":"draft","text":"Hellsguard adalah klan Roegadyn yang raga dan\njiwanya ditempa panas kejam wilayah gunung berapi\nyang mereka huni. Karena percaya gunung-gunung\napi itu gerbang menuju alam baka, garis keturunan\nmereka sudah berabad-abad berjaga agar arwah\ntidak kembali ke dunia orang hidup.\n\nKarena tanah asal mereka yang keras hampir tidak\nmemberi makanan, anak kedua dan ketiga sering\ndikirim meninggalkan desa di gunung, dan makin\nbanyak yang pergi ke kota-kota besar. Di sana,\ntubuh besar dan sikap teguh membuat mereka laris\nsebagai prajurit dan tentara bayaran, sehingga\nanak bungsu dari keluarga terbesar pun bisa\nlebih makmur daripada kakak-kakaknya."}
+{"key":"140.2","src":"e58de389f9fd9ddf","status":"draft","text":"Tanduk melengkung dan sisik berpola indah yang menjadi ciri\nAu Ra sering memunculkan dugaan bahwa ras mirip Hyur dari\nbenua Othard di Far East ini sebenarnya keturunan naga.\nNamun dugaan itu sudah lama dibantah. Para cendekiawan\nmenunjuk sejumlah perbedaan jelas sebagai bukti bahwa\nasal-usul keduanya sama sekali berlainan─pertama dan\nterutama, tonjolan di kepala Au Ra mempertajam pendengaran\ndan pengenalan ruang (yang tidak dimiliki tanduk naga), dan\nkedua, ukuran tubuh pria dan wanita Au Ra sangat jauh\nberbeda (yang juga jarang terlihat pada naga)."}
+{"key":"142.2","src":"92e7eb8c80998c11","status":"draft","text":"Mitos penciptaan Au Ra berkisah tentang Dawn\nFather dan Dusk Mother, leluhur seluruh Au Ra.\nKaum Raen percaya darah Dawn Father mengalir\nderas di nadi mereka─sisik putih cemerlang dan\ntekad baja adalah bukti garis keturunan suci itu.\n\nBerbeda dari klan saudaranya, Xaela, yang\nmembasahi bumi dengan darah dalam perang suku\ntanpa akhir, kaum Raen memilih hidup tenang\ndan menyendiri. Mereka sudah lama meninggalkan\ngaya hidup mengembara leluhurnya untuk menetap\ndi lembah-lembah dalam di pegunungan timur\nOthard. Hanya sesekali ada yang keluar dari\nkabut lembah untuk bertualang ke negeri jauh."}
+{"key":"144.2","src":"476725ceac578529","status":"draft","text":"Mitos penciptaan Au Ra berkisah tentang Dawn Father\ndan Dusk Mother, leluhur seluruh Au Ra. Kaum Xaela\npercaya darah Dusk Mother mengalir deras di nadi\nmereka─sisik hitam berkilau dan tekad membara\nadalah bukti garis keturunan suci itu.\n\nBerbeda dari klan saudaranya, Raen, yang hidup\nmenyendiri di balik puncak-puncak ganas di ujung\ntimur Othard, kaum Xaela berjiwa bebas. Mereka\nmengembara di padang rumput luas di barat dalam\nsuku-suku yang erat, berburu, meramu, dan berperang\nseperti leluhur mereka sejak tak terhitung generasi."}
+{"key":"152","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"155","src":"562d0abf86a823ad","status":"draft","text":"Sang Fury"}
+{"key":"157","src":"73e49ab14490b72c","status":"draft","text":"Sang Lover"}
+{"key":"159","src":"cf50fe78957a9ad5","status":"draft","text":"Sang Scholar"}
+{"key":"161","src":"c872fcb0cd836148","status":"draft","text":"Sang Spinner"}
+{"key":"163","src":"fce52c651cf52a80","status":"draft","text":"Sang Navigator"}
+{"key":"165","src":"07b980461fcd0c91","status":"draft","text":"Sang Wanderer"}
+{"key":"167","src":"bf142c14da9004cd","status":"draft","text":"Sang Builder"}
+{"key":"169","src":"9b9395437dd8c45b","status":"draft","text":"Sang Destroyer"}
+{"key":"171","src":"56425806c28e4158","status":"draft","text":"Sang Warden"}
+{"key":"173","src":"5dbb659e7810ad91","status":"draft","text":"Sang Traders"}
+{"key":"175","src":"0d55251fb87ba0b1","status":"draft","text":"Sang Matron"}
+{"key":"177","src":"4214e75440117025","status":"draft","text":"Sang Keeper"}
+{"key":"178.2","src":"5d8668f557c2e986","status":"draft","text":"Gladiator ahli memakai segala macam senjata bilah satu tangan, dari\nbelati hingga pedang panjang, baik bermata satu maupun dua, lurus\nmaupun melengkung. Ciri khas seni ini adalah penekanannya pada\nberagam taktik tempur, sehingga penggunanya dilatih menerapkan ilmu\nbela dirinya dalam segala keadaan. Karena itu, ada yang memadukan\npedang dengan perisai demi melindungi rekan-rekannya. Ada pula yang\nmembiarkan satu tangannya kosong dan memusatkan segalanya pada\ntangan pedangnya. Apa pun pilihannya, seni pedang yang setua zaman\nini menjadikan gladiator lawan tangguh dalam setiap pertempuran.\n\nJob Terkait: Paladin"}
+{"key":"180.2","src":"142a26d19b3e5194","status":"draft","text":"Jalan pugilist adalah latihan tanpa henti demi menguasai teknik\ntradisional pertarungan tangan kosong. Meski tanpa senjata pun\nmereka sudah sangat kuat, mereka biasa memakai senjata dari\nlogam, kulit, dan tulang untuk memaksimalkan daya hancurnya.\n\nKarena suka bertarung dari dekat, mengatur jarak menjadi kemampuan\nyang mutlak. Itulah sebabnya banyak pugilist cepat menyadari bahwa\nperlengkapan ringan yang memberi kelincahan penuh lebih menjamin\nkemenangan daripada zirah pelat atau zirah rantai yang berat.\n\nJob Terkait: Monk"}
+{"key":"182.2","src":"8f288b6401a390ac","status":"draft","text":"Marauder adalah spesialis tempur yang mengandalkan kapak\nbesar－senjata mengerikan yang menjadi lambang bajak laut\nEorzea. Mereka bertarung dengan tenaga kasar, mengandalkan otot\ndan baja untuk meremukkan musuh dan menghancurkan senjata.\nKeganasan dan sosoknya yang menggentarkan membuat mereka banyak\ndicari, dan mereka sering disewa untuk memburu monster yang\nmengganggu negeri atau membalikkan keadaan perang antarbangsa.\n\nJob Terkait: Warrior"}
+{"key":"184.2","src":"3b332afd53961eef","status":"draft","text":"Strategi para lancer adalah menjaga jarak dan mengacaukan\nlawan dengan tombak panjang dua tangan, menghujaninya\ndengan rentetan tusukan. Mereka dilatih memakai beberapa\njenis senjata, sehingga serangannya beragam dan mereka\nmenjadi petarung yang sangat serbabisa.\n\nDahulu, tombak panjang paling banyak dipakai,\nterutama berkat pengaruh legiun tombak kebanggaan Ala\nMhigo. Sejak itu, guild memperkaya gudang senjatanya\ndengan beragam senjata, seperti halberd dan trisula.\n\nJob Terkait: Dragoon"}
+{"key":"186.2","src":"c933e41ae4daf49d","status":"draft","text":"Busur tetap digemari sepanjang zaman berkat rancangannya yang\nanggun, tetapi senjata sederhana ini takkan berarti banyak\ntanpa keahlian luar biasa para penguasanya－archer. Teknik\nseperti tembakan melambung memungkinkan mereka menyerang\nmusuh dengan ketepatan mematikan, bahkan dari jarak jauh.\n\nDengan terus membaca medan tempur, mereka cermat\nmenentukan tempat terbaik untuk melepas anak panah,\njuga jenis panah yang paling cocok untuk musuhnya.\nPenjaga berbusur panjang dari militer Elezen dan\npemburu berbusur pendek dari kaum Miqo'te secara\nluas diakui sebagai pemanah terbaik.\n\nJob Terkait: Bard"}
+{"key":"188.2","src":"166dcf57a548aa17","status":"draft","text":"Conjury memanggil kekuatan elemen di alam dan memusatkannya\nhingga cukup kuat untuk dirajut menjadi mantra. Lewat\nmeditasi terlatih tentang intisari penciptaan, conjurer\nmenarik dan menyerap aether dari sekelilingnya. Tongkat\ndari kayu tanpa olahan lalu dipakai memusatkan aether itu\nhingga mewujud sebagai mantra yang diinginkan. Conjurers'\nGuild berpusat di Stillglade Fane di Gridania, tempat suara\npara elemental Eorzea konon terdengar paling kuat.\n\nJob Terkait: White Mage"}
+{"key":"190.2","src":"9051750bc68c66df","status":"draft","text":"Di tangan yang terlatih, thaumaturgy bisa menjadi kekuatan\npenghancur yang mengerikan. Inti aliran sihir ini adalah\nkemampuan memanggil dan mengendalikan aether yang terpendam di\ndalam diri lewat perenungan mendalam. Untuk membentuk aether\nitu menjadi sihir, thaumaturge memakai tongkat yang menyimpan\nsebuah perantara－batu alam yang mengandung kekuatan sihir.\n\nJob Terkait: Black Mage"}
+{"key":"192.2","src":"f375206787a707e0","status":"draft","text":"Penekun seni arcanum memperoleh kekuatannya dari simbol\nkekuatan yang lahir dari teknik geometri asal seberang laut\nselatan. Tersimpan dalam kitab rahasia, simbol ini memberi\nbentuk pada aether sang arcanist, sehingga dia bisa menciptakan\nberagam mantra dahsyat. Dengan simbol yang sama, arcanist\nmembangkitkan kekuatan terpendam batu permata untuk memanggil\nfamiliar bernama Carbuncle yang akan menuruti perintahnya.\n\nJob Terkait: Summoner, Scholar"}
+{"key":"200","src":"954f93fe1c66ae44","status":"draft","text":"Preset"}
+{"key":"201","src":"bfe2eca401797325","status":"draft","text":"Tinggi"}
+{"key":"202","src":"81fe096753c92f2b","status":"draft","text":"Warna Kulit"}
+{"key":"203","src":"87bf2bc08589f0bd","status":"draft","text":"Suara Karakter"}
+{"key":"204","src":"2a5e1dc62119c447","status":"draft","text":"Kekekaran Otot"}
+{"key":"207","src":"2a5e1dc62119c447","status":"draft","text":"Kekekaran Otot"}
+{"key":"209","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"210","src":"3ece1b37ccdce278","status":"draft","text":"Ukuran Telinga"}
+{"key":"211","src":"2b2610e769fa91a8","status":"draft","text":"Bentuk Telinga"}
+{"key":"213","src":"3ece1b37ccdce278","status":"draft","text":"Ukuran Telinga"}
+{"key":"214","src":"2b2610e769fa91a8","status":"draft","text":"Bentuk Telinga"}
+{"key":"215","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"216","src":"3ece1b37ccdce278","status":"draft","text":"Ukuran Telinga"}
+{"key":"217","src":"2b2610e769fa91a8","status":"draft","text":"Bentuk Telinga"}
+{"key":"219","src":"3ece1b37ccdce278","status":"draft","text":"Ukuran Telinga"}
+{"key":"220","src":"2b2610e769fa91a8","status":"draft","text":"Bentuk Telinga"}
+{"key":"221","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"222","src":"7e9c57e678de0910","status":"draft","text":"Panjang Ekor"}
+{"key":"223","src":"6a269ccacd59c9fc","status":"draft","text":"Bentuk Ekor"}
+{"key":"225","src":"7e9c57e678de0910","status":"draft","text":"Panjang Ekor"}
+{"key":"226","src":"6a269ccacd59c9fc","status":"draft","text":"Bentuk Ekor"}
+{"key":"227","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"228","src":"2a5e1dc62119c447","status":"draft","text":"Kekekaran Otot"}
+{"key":"231","src":"2a5e1dc62119c447","status":"draft","text":"Kekekaran Otot"}
+{"key":"233","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"234","src":"58f99e4157783058","status":"draft","text":"Gaya Rambut"}
+{"key":"235","src":"996de86856584d51","status":"draft","text":"Ciri Rambut"}
+{"key":"236","src":"1367986aa8ccd6eb","status":"draft","text":"Warna Rambut"}
+{"key":"237","src":"6e517828c3d88ea3","status":"draft","text":"Highlight"}
+{"key":"238","src":"304afc32b7ff2e23","status":"draft","text":"Wajah"}
+{"key":"239","src":"3386184d81f566f9","status":"draft","text":"Ciri Wajah"}
+{"key":"240","src":"18a234c8eb823e8d","status":"draft","text":"Warna Ciri Wajah"}
+{"key":"241","src":"b27dd4913c29bde2","status":"draft","text":"Rahang"}
+{"key":"242","src":"502921674d1bbbe3","status":"draft","text":"Alis"}
+{"key":"243","src":"d3babc111b717dc6","status":"draft","text":"Bentuk Mata"}
+{"key":"244","src":"2ad0bac7d3dd5969","status":"draft","text":"Ukuran Iris"}
+{"key":"245","src":"61520202f278a95a","status":"draft","text":"Warna Mata"}
+{"key":"246","src":"05c5d4dbaa8a545a","status":"draft","text":"Hidung"}
+{"key":"247","src":"169541e5585e2059","status":"draft","text":"Mulut"}
+{"key":"248","src":"4e61fe004abdee1f","status":"draft","text":"Warna Bibir"}
+{"key":"249","src":"f326cb13412bfa44","status":"draft","text":"Lukisan Wajah"}
+{"key":"250","src":"4edb4d1edebb7761","status":"draft","text":"Warna Lukisan Wajah"}
+{"key":"252","src":"304afc32b7ff2e23","status":"draft","text":"Wajah"}
+{"key":"253","src":"7e9c57e678de0910","status":"draft","text":"Panjang Ekor"}
+{"key":"254","src":"6a269ccacd59c9fc","status":"draft","text":"Bentuk Ekor"}
+{"key":"256","src":"7e9c57e678de0910","status":"draft","text":"Panjang Ekor"}
+{"key":"257","src":"6a269ccacd59c9fc","status":"draft","text":"Bentuk Ekor"}
+{"key":"258","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"265","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"266","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"267","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"268","src":"0eeb7800d4d0ed63","status":"draft","text":"Tinggi"}
+{"key":"269","src":"0eeb7800d4d0ed63","status":"draft","text":"Tinggi"}
+{"key":"270","src":"931f0fcca6511693","status":"draft","text":"Sekitar <num(lnum1)>.<num(lnum2)> <if([lnum3>0],inci,cm)>"}
+{"key":"275","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"276","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"277","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"278","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"279","src":"24b33eacf73c1aff","status":"draft","text":"Tipe 5"}
+{"key":"280","src":"832b14805b86f2c5","status":"draft","text":"Tipe 6"}
+{"key":"281","src":"623f3c5d81d841bd","status":"draft","text":"Tipe 7"}
+{"key":"282","src":"cab5903d8f6574a7","status":"draft","text":"Tipe 8"}
+{"key":"283","src":"a470697fe10979b9","status":"draft","text":"Tipe 9"}
+{"key":"284","src":"24d85013db962006","status":"draft","text":"Tipe 10"}
+{"key":"285","src":"6b53bd0c2ebb8004","status":"draft","text":"Tipe 11"}
+{"key":"286","src":"bb7b5b6d5c278c19","status":"draft","text":"Tipe 12"}
+{"key":"290","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"291","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"292","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"293","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"294","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"305","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"306","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"307","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"308","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"309","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"315","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"316","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"317","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"318","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"319","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"320","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"321","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"322","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"323","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"324","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"325","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"326","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"327","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"328","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"335","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"336","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"337","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"338","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"339","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"340","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"341","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"342","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"343","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"345","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"346","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"347","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"348","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"349","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"350","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"351","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"352","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"353","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"354","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"355","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"356","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"357","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"358","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"365","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"366","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"367","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"368","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"369","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"370","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"371","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"372","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"373","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"375","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"376","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"377","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"378","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"379","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"380","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"381","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"382","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"383","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"384","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"385","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"386","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"387","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"388","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"395","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"396","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"397","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"398","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"399","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"400","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"401","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"402","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"403","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"405","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"406","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"407","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"408","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"409","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"410","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"411","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"412","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"413","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"414","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"425","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"426","src":"da51938777726566","status":"draft","text":"Halus"}
+{"key":"427","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"428","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"429","src":"0d89f03717b2b8a1","status":"draft","text":"Kekar"}
+{"key":"435","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"436","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"437","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"438","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"439","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"445","src":"b220e4d955e789c3","status":"draft","text":"Disciple of War"}
+{"key":"447","src":"cfc5c8f2f2f80227","status":"draft","text":"Disciple of Magic"}
+{"key":"458.2","src":"876216ccf5a2b80f","status":"draft","text":"Berasal dari pesisir jauh Ilsabard, Hrothgar adalah\nbangsa bertubuh kekar yang mirip singa─setidaknya\nkaum prianya. Kaum wanitanya luar biasa sedikit,\nsehingga ras lain hampir tidak pernah melihat mereka.\n\nWajah Hrothgar yang menggentarkan─apalagi dengan cakar\ntajam dan taring yang lebih tajam lagi─membuat warga\nEorzea panik saat mereka tiba. Karena tidak bisa saling\nmemahami, perjumpaan awal dengan rakyat biasa sering\nberujung bentrokan. Baru setelah Hrothgar menguasai\nbahasa umum, ketakutan itu mereda, dan lambat laun mereka\nditerima sebagai tetangga di seluruh penjuru negeri."}
+{"key":"460.2","src":"af1f9b6d79da4a30","status":"draft","text":"Dengan tubuh jangkung dan ramping, sosok Viera sangat\nmirip Hyur dan Elezen, kecuali telinga panjangnya yang\nkhas. Mereka memegang teguh aturan ketat bernama Green\nWord yang melarang hubungan dengan dunia luar dengan\nancaman pengasingan. Masyarakatnya sepenuhnya dipimpin\nperempuan, dan pria dewasa hampir tak pernah terlihat di\ndalam desa. Kaum pria menjaga hutan dari balik bayangan,\nagar kejahatan takkan pernah menjamah tanah suci mereka."}
+{"key":"462.2","src":"e220091bd3e6566b","status":"draft","text":"Kaum Helion sejak dahulu puas tinggal di Ilsabard selatan bersama\nsuku masing-masing sebagai abdi setia ratu mereka─sehingga baru\nbelakangan ini kehadirannya terasa di bagian lain ketiga benua.\nKelompok Hrothgar ini mulanya tidak punya sebutan untuk diri\nmereka sendiri. Para cendekiawan lalu menamai mereka “Helion”\nsetelah melihat betapa hidup mereka berputar mengitari kebutuhan\nsang ratu, seperti planet mengitari matahari."}
+{"key":"464.2","src":"16e1f3cbcc0ea9ce","status":"draft","text":"Tidak seperti saudara Helion-nya, kaum Lost tidak terikat pada\nkehendak ratu mana pun, sebab sudah lama mereka kehilangan\npancaran hangat ratunya. Kebanyakan merasa hidup mengembara\npaling cocok bagi mereka, dan mereka menekuni beragam\npekerjaan yang sejalan dengan kegemaran bepergian─buruh\nmusiman, tentara bayaran, dan pedagang keliling di antaranya."}
+{"key":"466.2","src":"495d09372948ded7","status":"draft","text":"Viera dari klan Rava terutama tinggal di Golmore Jungle,\ndan kulit cokelat tuanya membuat mereka mudah berbaur\ndengan sekelilingnya. Meski kaum prianya menjadi penjaga\nhutan, kaum wanitanya pun pemburu dan pelindung ulung\nyang gigih menjaga rumah dan anak-anaknya. Walau Dalmasca\npernah berusaha menaklukkannya, mereka selalu memerintah\ndiri sendiri. Kebanyakan setia pada tradisi hutan, tetapi\nada segelintir yang memilih menjelajahi dunia luar."}
+{"key":"468.2","src":"f076665f0b0f8dd0","status":"draft","text":"Dengan kulit seputih gunung bersalju yang menjulang di\natasnya, klan Veena tinggal di hutan-hutan di kaki barat daya\nSkatay Range. Seperti klan saudaranya, kaum Veena hidup dari\nberburu dan meramu, dan bekerja bukan hanya untuk melindungi\nhutan, tetapi juga merawatnya. Ketika badai perang menyeret\nsejumlah orang yang meninggalkan rumah di gunung, banyak\npemburu tangguh itu memilih berangkat ke pesisir jauh Eorzea."}
+{"key":"471","src":"2a71395c3d5d1c80","status":"draft","text":"Halone, penggerak gletser dan dewi perang, adalah<br>dewi pelindung Ishgard. Dia menguasai elemen es<br>dan dikaitkan dengan bulan pertama dalam kalender<br>Eorzea. Halone adalah putri Rhalgr dan saingan<br>berat Nophica. Dia paling sering digambarkan<br>sebagai pejuang wanita tak kenal lelah bersenjata<br>perisai besar perunggu. Lambangnya tiga tombak."}
+{"key":"472","src":"0e907fd87afd6e62","status":"draft","text":"Menphina adalah penjaga bulan dan dewi cinta.<br>Dia menguasai elemen es dan dikaitkan dengan<br>bulan kedua dalam kalender Eorzea. Menphina<br>adalah adik Azeyma dan kekasih suci Oschon. Dia<br>paling sering digambarkan sebagai pelayan yang<br>membawa wajan bundar. Lambangnya bulan purnama."}
+{"key":"473","src":"e622261d42c70ca5","status":"draft","text":"Thaliak, penguasa sungai dan kebijaksanaan serta dewa<br>pengetahuan, adalah dewa pelindung Sharlayan. Dia menguasai<br>elemen air dan dikaitkan dengan bulan ketiga dalam kalender<br>Eorzea. Thaliak adalah ayah Llymlaen dan guru Byregot. Dia<br>paling sering digambarkan sebagai cendekiawan pendiam yang<br>memegang tongkat kayu ash. Lambangnya gulungan naskah."}
+{"key":"474","src":"4989db677ed75b97","status":"draft","text":"Nymeia adalah pengamat benda langit dan dewi<br>takdir. Dia menguasai elemen air dan dikaitkan<br>dengan bulan keempat dalam kalender Eorzea. Nymeia<br>adalah adik Althyk dan majikan Rhalgr. Dia paling<br>sering digambarkan sebagai penenun berkerudung<br>sutra putih. Lambangnya roda pemintal."}
+{"key":"475","src":"872a1763bf50cb51","status":"draft","text":"Llymlaen, pengawas lautan dan dewi pelayaran,<br>adalah dewi pelindung Limsa Lominsa. Dia menguasai<br>elemen angin dan dikaitkan dengan bulan kelima<br>dalam kalender Eorzea. Llymlaen adalah putri<br>Thaliak dan kakak Nophica. Dia paling sering<br>digambarkan sebagai nelayan wanita perkasa yang<br>memegang harpun bermata panjang. Lambangnya ombak."}
+{"key":"476","src":"455ae7b146639ac5","status":"draft","text":"Oschon adalah penguasa pegunungan dan dewa para<br>musafir dan pengembara. Dia menguasai elemen<br>angin dan dikaitkan dengan bulan keenam dalam<br>kalender Eorzea. Oschon adalah saudara Nald'thal<br>dan sahabat karib Halone. Dia paling sering<br>digambarkan sebagai pengelana riang yang memegang<br>busur kayu yew. Lambangnya tongkat jalan."}
+{"key":"477","src":"16156b2de1a99cfd","status":"draft","text":"Byregot adalah penganugerah arsitektur dan<br>industri serta dewa seni. Dia menguasai elemen<br>petir dan dikaitkan dengan bulan ketujuh dalam<br>kalender Eorzea. Byregot adalah kakak Halone<br>dan murid Thaliak. Dia paling sering<br>digambarkan sebagai pandai besi penuh semangat<br>dengan palu berkepala ganda. Lambangnya tangan."}
+{"key":"478","src":"947e1ebd49a78945","status":"draft","text":"Rhalgr, penghancur dunia, adalah dewa kehancuran<br>dan dewa pelindung Ala Mhigo, negeri yang kini<br>telah jatuh. Dia menguasai elemen petir dan<br>dikaitkan dengan bulan kedelapan dalam kalender<br>Eorzea. Rhalgr adalah ayah Byregot dan Halone,<br>serta mengabdi sebagai pelayan Nymeia. Dia paling<br>sering digambarkan sebagai magus yang membawa<br>tongkat perunggu. Lambangnya meteor yang melesat."}
+{"key":"479","src":"e8e69dbbdb7ef571","status":"draft","text":"Azeyma adalah penjaga matahari dan dewi penyelidikan.<br>Dia menguasai elemen api dan dikaitkan dengan bulan<br>kesembilan dalam kalender Eorzea. Azeyma adalah putri<br>Althyk dan kakak Menphina. Dia paling sering<br>digambarkan sebagai wanita bangsawan yang memegang<br>kipas emas. Lambangnya matahari yang bersinar."}
+{"key":"480","src":"d3108c9294e65e3d","status":"draft","text":"Nald'thal, pengawas alam baka dan dewa<br>perniagaan, adalah dewa pelindung Ul'dah. Dia<br>menguasai elemen api dan dikaitkan dengan bulan<br>kesepuluh dalam kalender Eorzea. Nald'thal adalah<br>perwujudan tunggal si kembar suci Nald dan Thal.<br>Dia paling sering digambarkan sebagai saudagar<br>jeli yang memegang timbangan. Lambangnya cowry,<br>kulit kerang yang dahulu dipakai sebagai uang."}
+{"key":"481","src":"79da6f30614a8615","status":"draft","text":"Nophica, perawat tanah dan panen serta dewi<br>kelimpahan, adalah dewi pelindung Gridania.<br>Dia menguasai elemen tanah dan dikaitkan<br>dengan bulan kesebelas dalam kalender<br>Eorzea. Nophica adalah putri Azeyma dan adik<br>Llymlaen. Dia paling sering digambarkan<br>sebagai petani gembira yang memegang sabit<br>baja. Lambangnya daun musim semi."}
+{"key":"482","src":"2ad6c0932efb94e2","status":"draft","text":"Althyk adalah pengamat perubahan dan ruang<br>serta dewa waktu. Dia menguasai elemen<br>tanah dan dikaitkan dengan bulan kedua<br>belas dalam kalender Eorzea. Althyk adalah<br>ayah Azeyma dan Menphina, serta kakak<br>Nymeia. Dia paling sering digambarkan<br>sebagai kaisar tegas yang memegang kapak<br>besar mythril. Lambangnya jam pasir."}
+{"key":"500","src":"b7d7c41a3cea84bb","status":"draft","text":"Pembuatan Karakter"}
+{"key":"504","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
+{"key":"505","src":"fd8c3b1965fdb4d2","status":"draft","text":"Buat Karakter"}
+{"key":"506","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"507","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"510","src":"a544ce9ba2a6c539","status":"draft","text":"Siap Pakai (Midlander ♂)"}
+{"key":"511","src":"deabdc82a2d28fc7","status":"draft","text":"Slot Simpan <num(lnum1)>: <switch(lnum3,<sheet(Tribe,lnum2,0)>♂,<sheet(Tribe,lnum2,1)>♀)>"}
+{"key":"512","src":"69c5b67a7b1ab97c","status":"draft","text":"Karakter ini dirancang khusus untuk benchmark, dan perlengkapannya tidak bisa diubah."}
+{"key":"513","src":"5deb1b1d2882a6bf","status":"draft","text":"Tidak ada komentar."}
+{"key":"514","src":"ed9ba8805b4b3283","status":"draft","text":"Lihat karaktermu dengan perlengkapan khusus job sesuai class yang dipilih. (Class tidak bisa dipilih di benchmark.)"}
+{"key":"540","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"541","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"542","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"543","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"544","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"545","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"546","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"547","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"548","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"555","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"556","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"557","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"558","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"559","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"560","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"561","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"562","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"563","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"565","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"566","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"567","src":"b38ae2c5b84529e8","status":"draft","text":"Sedang"}
+{"key":"568","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"569","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"600","src":"b309c41522e8055e","status":"draft","text":"<icon2(23)> Putar Kamera <icon2(20)> Putar Latar <icon2(12)>+<icon2(24)> Zoom <icon(19)> Balik Kamera"}
+{"key":"602","src":"5328cb9b3515210c","status":"draft","text":"<icon2(23)> Putar Kamera <icon2(20)> Putar Latar <icon2(12)>+<icon2(24)> Zoom <icon2(12)>+<icon2(21)> Miringkan Kamera <icon(19)> Balik Kamera"}
+{"key":"611","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"612","src":"5f8ebaebebd4b05c","status":"draft","text":"Putar Kamera Putar Latar Zoom"}
+{"key":"613","src":"faa0243df6bcd408","status":"draft","text":"Putar Kamera Putar Latar Zoom Miringkan Kamera"}
+{"key":"615","src":"d9aa615857f79495","status":"draft","text":"Sisa Hari Bermain: <num(lnum1)>"}
+{"key":"616","src":"910e660fbf3e722d","status":"draft","text":"Rank Veteran Reward: <if([lnum1>0],<num(lnum1)>,Tidak Ada)>"}
+{"key":"617","src":"6e928e7c9a3089c1","status":"draft","text":"Total Hari Berlangganan: <kilo(lnum1,\\,)><if([lnum2==0],,<br>Hari Menuju Rank Berikutnya: <kilo(lnum2,\\,)>)>"}
+{"key":"618","src":"576f42c67235b03a","status":"draft","text":"Sisa waktu bermainmu <num(lnum1)> hari. Kunjungi Mog Station (https://sqex.to/Msp) untuk memperpanjang."}
+{"key":"619","src":"7696f0f8cb745113","status":"draft","text":"Sisa free trial-mu <num(lnum1)> hari. Kunjungi <if([gnum75==0],Square Enix Online Store \\(https://sqex.to/Msp\\),<switchplatform(421)>)> untuk membeli versi penuh FINAL FANTASY XIV dan membuka semua fitur game ini."}
+{"key":"621","src":"68055f899b480942","status":"draft","text":"Tetapkan penampilan retainer-mu?"}
+{"key":"622","src":"a65af153fd451e51","status":"draft","text":"Batalkan penyesuaian retainer."}
+{"key":"623","src":"962af93193f914a4","status":"draft","text":"Batalkan penyesuaian retainer?"}
+{"key":"625","src":"a15548490349098e","status":"draft","text":"Batalkan penyesuaian karakter dan buang perubahan?"}
+{"key":"626","src":"927cfc5e8f211009","status":"draft","text":"Tetapkan penampilan karaktermu?"}
+{"key":"627","src":"39af960ca2ee5714","status":"draft","text":"Kembali ke penampilan karaktermu saat ini?"}
+{"key":"629","src":"43db8e3a20969844","status":"draft","text":"Login dengan <string(lstr1)>?<br><colortype(506)><edgecolortype(507)>※Batalkan dan buka menu subperintah untuk mengedit ulang karaktermu.<edgecolortype(0)><colortype(0)>"}
+{"key":"630","src":"5d2c886273e41f23","status":"draft","text":"Kamu mendapat satu kesempatan untuk mengedit ras, klan, gender, dan penampilan karaktermu."}
+{"key":"631","src":"3995a00be549a478","status":"draft","text":"Yakin ingin mengubah penampilan karaktermu?<br><colortype(506)><edgecolortype(507)>※Gaya rambut dan motif lukisan wajah khusus aesthetician tidak akan tersedia.<br>※Bergantung pada ras yang dipilih, gaya rambut dan helm tertentu tidak akan tersedia. <br>※Kamu bisa login dengan karakter ini tanpa mengubahnya.<edgecolortype(0)><colortype(0)>"}
+{"key":"632","src":"a32ad93836e42a5f","status":"draft","text":"Untuk mengedit ulang penampilan karaktermu, login dulu dan lepas semua perlengkapan, aksesori, dan aksesori wajah lewat menu Karakter. Setelah siap, kembalilah ke layar login."}
+{"key":"633","src":"c1dae89461e83e20","status":"draft","text":"Puas dengan perubahannya?<br><colortype(506)><edgecolortype(507)>※Bergantung pada ras yang dipilih, gaya rambut tertentu mungkin tidak tersedia. <edgecolortype(0)><colortype(0)>"}
+{"key":"634","src":"e3a5ad548943d95d","status":"draft","text":"Batalkan penyesuaian penampilan?"}
+{"key":"636","src":"c038e73720ab7451","status":"draft","text":" Sematkan Gaya Rambut"}
+{"key":"637","src":"7b2647c42b7a52c3","status":"draft","text":"<icon2(13)> Sematkan Gaya Rambut"}
+{"key":"638","src":"0d3ccb73023bcffd","status":"draft","text":"Tampilkan Hanya Gaya Rambut Tersemat"}
+{"key":"639","src":"4a406525400f1ab4","status":"draft","text":"Perlu <ennoun(Item,3,lnum1,1,1)> untuk membuka gaya rambut ini di aesthetician."}
+{"key":"640","src":"cdf7a0563f16a668","status":"draft","text":"Perlu <ennoun(Item,3,lnum1,1,1)> atau menyelesaikan quest musiman “Demi Kemenangan Winsome” untuk membuka gaya rambut ini di aesthetician."}
+{"key":"641","src":"c938dbb729ae1788","status":"draft","text":"Gaya rambut tersedia untuk persiapan Ceremony of Eternal Bonding."}
+{"key":"642","src":"557813a828be50de","status":"draft","text":"Perlu <ennoun(Item,3,lnum1,1,1)> atau menyelesaikan quest musiman All Saints' Wake dari “Ngeri-Ngeri Sedap” sampai “Bersama Kita Mantra” untuk membuka lukisan wajah ini di aesthetician."}
+{"key":"643","src":"97d3d0f364d16433","status":"draft","text":"Perlu <ennoun(Item,3,lnum1,1,1)> untuk membuka lukisan wajah ini di aesthetician."}
+{"key":"645","src":"ddef473af4524d82","status":"draft","text":"Karakter log out atau terputus di tengah duty. Karakter tidak bisa diedit ulang.<br>Kamu harus login dan keluar dari duty sebelum mencoba lagi."}
+{"key":"646","src":"eed9e997b8b47bac","status":"draft","text":"Karakter sedang terikat duty. Ras, gender, dan penampilan tidak bisa diubah."}
+{"key":"647","src":"c25a4d1699a7bb84","status":"draft","text":"Karakter sedang dipenjara di Mordion Gaol. Penampilan tidak bisa disesuaikan."}
+{"key":"648","src":"2300ee48d232ccd1","status":"draft","text":"Saat ini ras, gender, dan penampilan karakter tidak bisa diubah."}
+{"key":"650","src":"e4c51b8137ea7d6e","status":"draft","text":"Putuskan sambungan dari data center <string(lstr1)> dan sambungkan ke data center <string(lstr2)>?"}
+{"key":"651","src":"2886240f337ce3f9","status":"draft","text":"Data tersimpan untuk pengaturan tata letak dan ukuran HUD/jendela, termasuk pengaturan khusus jendela tertentu."}
+{"key":"651.1","src":"fda890cca34597b2","status":"draft","text":"Tata Letak HUD"}
+{"key":"652","src":"ae985e14e6287c22","status":"draft","text":"Data tersimpan untuk pengaturan isi slot hotbar/cross hotbar semua class dan job."}
+{"key":"652.1","src":"aa0055e7276639e8","status":"draft","text":"Hotbar"}
+{"key":"653","src":"ee7afba0dae6b5b0","status":"draft","text":"Data tersimpan untuk gear set."}
+{"key":"653.1","src":"a569c06aed23653b","status":"draft","text":"Gear Set"}
+{"key":"654","src":"32830f7eb8718d98","status":"draft","text":"Data tersimpan untuk pengaturan karakter dan skema kontrol, termasuk pengaturan tombol dan filter log."}
+{"key":"654.1","src":"a3bd486c25ba34a8","status":"draft","text":"Konfigurasi Karakter"}
+{"key":"655","src":"32691bc9c96a61f2","status":"draft","text":"Data tersimpan untuk makro individu tiap karakter."}
+{"key":"655.1","src":"b4d60a7bc2c11769","status":"draft","text":"Makro Individu"}
+{"key":"656","src":"eb3252b1259e5f55","status":"draft","text":"Data tersimpan untuk pengaturan perubahan skill, pengaturan favorit di panduan mount dan daftar lain, pengaturan potret, dan sebagainya."}
+{"key":"656.1","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"660","src":"8e18b08dc484e076","status":"draft","text":"Pilih Satu per Satu Pilih Semua"}
+{"key":"661","src":"1da5aeda4249484b","status":"draft","text":"<icon2(8)>Pilih Satu per Satu <icon2(10)>Pilih Semua"}
+{"key":"680","src":"f7b44e573b7eae0d","status":"draft","text":"Perlengkapan Khusus Job (Level 100)"}
+{"key":"681","src":"7aaf8037257929c0","status":"draft","text":"Perlengkapan Khusus Ras"}
+{"key":"683","src":"5dec01896fbde9aa","status":"draft","text":"Perlengkapan Ironworks"}
+{"key":"791","src":"7fbe0aa0fe13c315","status":"draft","text":"Data Center Jepang"}
+{"key":"792","src":"9edc3f67bfff2cc3","status":"draft","text":"Data Center Amerika Utara"}
+{"key":"793","src":"e9dca6af99bf1184","status":"draft","text":"Data Center Eropa"}
+{"key":"794","src":"6b411faaf4849dda","status":"draft","text":"Data Center Oseania"}
+{"key":"800","src":"6fe44e2fa52ff156","status":"draft","text":"Pilih Data Center"}
+{"key":"803","src":"1cb0ba125f84c982","status":"draft","text":"Informasi"}
+{"key":"806","src":"0676aac2f65ccb0b","status":"draft","text":"Untuk bermain FINAL FANTASY XIV, kamu harus tersambung ke salah satu dari beberapa data center. Makin dekat lokasimu dengan data center, makin lancar permainannya.<br><br><if([lnum1>0],Data center yang kamu pilih disarankan untuk penduduk <switch(lnum1,Jepang,Amerika Utara,Eropa,Oseania,,,Amerika Utara)>. Pilih data center ini jika kamu ingin membuat karakter dan bermain di salah satu World yang tercantum.<br><if([lnum1==7],<colortype(567)><edgecolortype(568)>Data center ini khusus untuk uji beban cloud. Tidak bisa tersambung di luar masa pengujian.<edgecolortype(0)><colortype(0)><br>,)><br>Setiap data center berisi beberapa World \\(server\\) tersendiri. Jika kamu sudah menentukan World tempat bermain\\, pilihlah data center yang sesuai.,Pilih wilayahmu dulu\\, lalu pilih data center. Semua data center di wilayah yang sama menawarkan kualitas permainan yang sama.)>"}
+{"key":"808","src":"7c79267ce3170cb0","status":"draft","text":"Menyambung ke data center <string(lstr1)>."}
+{"key":"809","src":"2c04046cb68c9264","status":"draft","text":"Mengambil daftar karakter."}
+{"key":"810","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
+{"key":"811","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"812","src":"7dc67cc3aafeb959","status":"draft","text":"Data Center Jepang"}
+{"key":"813","src":"8791d26e96eb1985","status":"draft","text":"Data Center Amerika Utara"}
+{"key":"814","src":"1bbae02fac270889","status":"draft","text":"Data Center Eropa"}
+{"key":"815","src":"6b411faaf4849dda","status":"draft","text":"Data Center Oseania"}
+{"key":"820","src":"915fd6a7864b09d3","status":"draft","text":"“World” adalah sebutan lain untuk server tempat karaktermu tinggal.<br>Setelah kamu memilih Home World, kesempatan untuk pindah terbatas,<br>jadi jika kamu berencana bermain FINAL FANTASY XIV bersama teman,<br>pastikan kalian semua memilih World yang sama.<br><br>World dibagi ke beberapa data center menurut lokasi servernya.<br>Agar gangguan latensi sesedikit mungkin, sebaiknya (meski tidak wajib)<br>pilih data center yang secara geografis lebih dekat denganmu.<br>Jika World yang kamu inginkan tidak ditampilkan, hentikan dulu<br>pembuatan karakter dan pilih data center lain lewat layar Pilih Karakter<br>atau menu Data Center di layar judul. World Legacy (server yang ada<br>sejak peluncuran pertama) ditandai dengan tanda kurung.<br><br><if([lnum3==7],<colortype(567)><edgecolortype(568)>Data center ini khusus untuk uji beban cloud. Tidak bisa tersambung di luar masa pengujian.<br><edgecolortype(0)><colortype(0)>,)><if([lnum2==1],<br><br><icon(99)><colortype(506)><edgecolortype(507)>Bonus EXP sedang diberikan kepada semua pemain baru<br>yang dibuat di World ini.<edgecolortype(0)><colortype(0)>,)><if([lnum2==2],<br><br><colortype(510)><edgecolortype(511)>Pembuatan karakter di World ini sedang dibatasi. Tunggu sampai<br>pembatasan dicabut\\, atau buat karakter di World lain. Jika kamu<br>membuat karakter di World lain\\, kamu bisa memakai sistem<br>Kunjungan World untuk bermain di World ini.<edgecolortype(0)><colortype(0)>,)>"}
+{"key":"823","src":"defba2d0d680af27","status":"draft","text":"Muat data pembuatan karakter <switch(lnum4,<sheet(Tribe,lnum3,0)> laki-laki,<sheet(Tribe,lnum3,1)> perempuan)> yang disimpan di slot <num(lnum2)> pada <settime(lnum1)><num(t_hour)>:<sec(t_min)> tanggal <if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)>?"}
+{"key":"824","src":"e14ae42b43224b60","status":"draft","text":"Data penampilan tersimpan ditemukan di folder FINAL FANTASY XIV. Pilih data untuk dimuat dan lanjut ke langkah terakhir."}
+{"key":"832","src":"cc846b84259318f0","status":"draft","text":"Muat data pembuatan karakter tersimpan?"}
+{"key":"836","src":"ba894dd66a19dd3a","status":"draft","text":"Fitur ini belum tersedia di PlayStation®4."}
+{"key":"837","src":"cb64d02a25cf37b5","status":"draft","text":"<br>(Sumber)"}
+{"key":"838","src":"3ab871b18cdc20fb","status":"draft","text":"<br>(Tujuan)"}
+{"key":"839","src":"98e8023844d5d84b","status":"draft","text":"<icon2(5)> Gulir"}
+{"key":"840","src":"15b3f0f28396d6c8","status":"draft","text":"Cadangkan Pengaturan Client"}
+{"key":"841","src":"2b0c99ce0c0e477a","status":"draft","text":"Cadangkan Pengaturan Karakter"}
+{"key":"842","src":"2b0c99ce0c0e477a","status":"draft","text":"Cadangkan Pengaturan Karakter"}
+{"key":"843","src":"7d45ead980d2ef36","status":"draft","text":"Cadangan Pengaturan Client"}
+{"key":"844","src":"1cfa43d367106a02","status":"draft","text":"Cadangan Pengaturan Karakter"}
+{"key":"845","src":"0d3c4d23b0f8b66f","status":"draft","text":"Data Pengaturan Client"}
+{"key":"846","src":"05f0cea7490a186e","status":"draft","text":"Data Pengaturan Karakter"}
+{"key":"847","src":"d6eafe8235910042","status":"draft","text":"Unduh"}
+{"key":"848","src":"865e89de78d94c74","status":"draft","text":"Unggah"}
+{"key":"851","src":"38a2540754512a3e","status":"draft","text":"Simpan cadangan pengaturan sistem lokal seperti UI, suara, makro, dan lainnya ke server.<br>※Resolusi layar, kualitas grafis, perangkat input, dan pengaturan lain yang bergantung pada lingkungan bermain saat ini tidak akan disimpan."}
+{"key":"852","src":"71ca84e6d6234a3c","status":"draft","text":"Simpan cadangan pengaturan karakter lokal, tata letak HUD, hotbar, gear set, dan lainnya ke server.<br>※Pengaturan urutan item dan data lokasi inventaris tidak akan disimpan.<if([gnum78==99],<br>※Untuk remote play\\, hanya ukuran dan tata letak HUD yang disimpan.,)>"}
+{"key":"855","src":"a227b6ad9390a15c","status":"draft","text":"Fitur ini tidak tersedia di free trial."}
+{"key":"856","src":"37795c19a4d8cbbc","status":"draft","text":"Server sedang sangat padat. Coba lagi nanti."}
+{"key":"857","src":"d6eafe8235910042","status":"draft","text":"Unduh"}
+{"key":"858","src":"865e89de78d94c74","status":"draft","text":"Unggah"}
+{"key":"859","src":"08f2c0819286bb3c","status":"draft","text":"Cadangan Server"}
+{"key":"860","src":"e9524ccc44a652c7","status":"draft","text":"Data Client"}
+{"key":"861","src":"6903ac01660a2525","status":"draft","text":"Simpan <colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)> ke server.<br>※Data server hanya akan ditimpa jika sudah lewat 23 jam sejak unggahan terakhir."}
+{"key":"862","src":"35abf6264ac9790c","status":"draft","text":"Simpan <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)> yang dipilih ke server.<br>※Data server hanya akan ditimpa jika sudah lewat 23 jam sejak unggahan terakhir."}
+{"key":"863","src":"e6a3ed428243e0c3","status":"draft","text":"Unduh <colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)> yang tersimpan di server dan terapkan pada lingkungan bermain saat ini."}
+{"key":"864","src":"c9ef70aa1378e13a","status":"draft","text":"Unduh <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)> yang tersimpan di server dan terapkan pada karakter yang dipilih."}
+{"key":"865","src":"9ea8258764afff70","status":"draft","text":"Pilih data dari karakter lain."}
+{"key":"866","src":"af1b19a34d79259a","status":"draft","text":"Karakter Terpilih"}
+{"key":"867","src":"d78a4e8fcb1917c0","status":"draft","text":"Karakter yang Baru Dicadangkan (Hanya DC yang Sama)"}
+{"key":"868","src":"af75117dfbb0edb7","status":"draft","text":"Tidak Ada Data"}
+{"key":"869","src":"91828710cd1c26c5","status":"draft","text":"Tanggal Cadangan: <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> <num(t_hour)>:<sec(t_min)>"}
+{"key":"871","src":"a775676d4e3cdbad","status":"draft","text":"Siap membuat cadangan."}
+{"key":"872","src":"7b332525900af19a","status":"draft","text":"Siap mengunduh."}
+{"key":"873","src":"35b6650cf23ac3e2","status":"draft","text":"Terapkan <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)> dari karakter lain."}
+{"key":"874","src":"5d64f2057e255df8","status":"draft","text":"Data ini sudah diunggah."}
+{"key":"875","src":"069f5b55e2d68d52","status":"draft","text":"Kamu baru saja mengunggah data cadangan.<br>Kamu tidak bisa mengunggah lagi sampai <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> (<num(t_hour)>:<sec(t_min)>)"}
+{"key":"876","src":"50f73cf89fe915d8","status":"draft","text":"Tidak ada data cadangan untuk <colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)>."}
+{"key":"877","src":"22d4e35ad97310c0","status":"draft","text":"Tidak ada data cadangan untuk karakter yang dipilih."}
+{"key":"878","src":"64f9b631551d0a53","status":"draft","text":"Data hanya berisi pengaturan bawaan."}
+{"key":"879","src":"40fbba14b9894687","status":"draft","text":"Data cadangan tidak bisa diunggah saat ini."}
+{"key":"880","src":"bb0a6b3ec45d7a07","status":"draft","text":"Fitur pencadangan sedang tidak tersedia."}
+{"key":"885","src":"38b61dccc4182968","status":"draft","text":"Menyiapkan data..."}
+{"key":"886","src":"436a4599b642ea66","status":"draft","text":"Mengunduh data cadangan..."}
+{"key":"887","src":"c0920e194aa03c12","status":"draft","text":"Mengunggah data cadangan..."}
+{"key":"888","src":"ddbf00dbb1acc4eb","status":"draft","text":"<colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)> berhasil diterapkan.<br>※Beberapa perubahan baru berlaku setelah client dijalankan ulang."}
+{"key":"889","src":"7bd769bc19b468f0","status":"draft","text":"Data <colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)> disimpan ke server."}
+{"key":"890","src":"4628e3af59d59c9a","status":"draft","text":"Pengaturan Karakter berhasil diterapkan pada <string(lstr1)><icon(88)><string(lstr2)>."}
+{"key":"891","src":"8b9b4c66f419fccb","status":"draft","text":"Pengaturan Karakter milik <string(lstr1)><icon(88)><string(lstr2)> berhasil diunggah ke server."}
+{"key":"892","src":"df226eb223f421c5","status":"draft","text":"Data pengaturan tidak cukup. Cadangan tidak bisa dibuat.<br>Login dengan karakter ini dan coba lagi.<br>(<num(lnum1)>)"}
+{"key":"893","src":"46efd1194cde5f84","status":"draft","text":"Data pengaturan rusak. Cadangan tidak bisa dibuat.<br>Login dengan karakter ini dan coba lagi.<br>(<num(lnum1)>)"}
+{"key":"894","src":"8fa534eeaa94d2ac","status":"draft","text":"Tidak bisa membuat data cadangan.<br>Login dengan karakter ini, lalu coba lagi.<br>(<num(lnum1)>)"}
+{"key":"895","src":"1c0406fbaab94ddd","status":"draft","text":"Tidak bisa mengunggah data cadangan.<br>Login untuk memastikan data karakter tidak rusak, lalu coba unggah lagi nanti.<br>(<num(lnum1)>)"}
+{"key":"896","src":"1c0406fbaab94ddd","status":"draft","text":"Tidak bisa mengunggah data cadangan.<br>Login untuk memastikan data karakter tidak rusak, lalu coba unggah lagi nanti.<br>(<num(lnum1)>)"}
+{"key":"897","src":"ec862733c9be9c57","status":"draft","text":"Tidak bisa menerapkan data cadangan.<br>Ruang disk tidak cukup.<br>(<num(lnum1)>)"}
+{"key":"898","src":"86a51916a6ed189d","status":"draft","text":"Terjadi kesalahan.<br>Coba lagi nanti.<br>(<num(lnum1)>)"}
+{"key":"899","src":"95d34478cacbacfa","status":"draft","text":"Unduhan dibatalkan. Data yang ada sama dengan data cadangan."}
+{"key":"900","src":"fa5759e5386f8ccb","status":"draft","text":"Menyimpan ukuran UI, batas frame rate, dan pengaturan tampilan lainnya.<br>※Resolusi dan pengaturan grafis lain yang bergantung pada lingkungan bermain saat ini tidak akan disimpan."}
+{"key":"900.1","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"901","src":"e995f037b9186439","status":"draft","text":"Menyimpan volume, bisu, dan pengaturan suara lainnya."}
+{"key":"901.1","src":"46124e023603420f","status":"draft","text":"Suara"}
+{"key":"902","src":"99d5c65cdf489bff","status":"draft","text":"Menyimpan pengaturan <lower(<switchplatform(21)>)> dan mouse.<br>※Informasi perangkat input tidak akan disimpan."}
+{"key":"902.1","src":"967438abb32e13c2","status":"draft","text":"Perangkat Input"}
+{"key":"903","src":"da9c6676b06618ec","status":"draft","text":"Menyimpan skema warna pilihanmu."}
+{"key":"903.1","src":"192bef7810fb5f7e","status":"draft","text":"Pengaturan Tema"}
+{"key":"904","src":"b5aa2d0374567127","status":"draft","text":"Menyimpan pengaturan suara karakter untuk film/cutscene.<br>※Pengaturan yang bergantung pada lingkungan bermain saat ini tidak akan disimpan."}
+{"key":"904.1","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"905","src":"da39e700f90539ea","status":"draft","text":"Menyimpan pengaturan peringatan visual dan filter warna."}
+{"key":"905.1","src":"d3368cbffe23c98d","status":"draft","text":"Aksesibilitas"}
+{"key":"906","src":"827809d44ec21942","status":"draft","text":"Menyimpan makro bersama.<br>※Makro individu disimpan dengan mencadangkan <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)>."}
+{"key":"906.1","src":"c0a71d5720647e1e","status":"draft","text":"Makro Bersama"}
+{"key":"920","src":"a3dafc656234f0a2","status":"draft","text":"Menyimpan pengaturan mode <lower(<if([gnum75>0],<switchplatform(1)> dan mouse,<switchplatform(1)> dan mouse)>)>."}
+{"key":"920.1","src":"a3bd486c25ba34a8","status":"draft","text":"Konfigurasi Karakter"}
+{"key":"921","src":"dfee152e4941bb0a","status":"draft","text":"Menyimpan pengaturan tata letak dan ukuran HUD."}
+{"key":"921.1","src":"fda890cca34597b2","status":"draft","text":"Tata Letak HUD"}
+{"key":"922","src":"66011f8016c6bfa4","status":"draft","text":"Menyimpan pengaturan hotbar/cross hotbar semua class dan job."}
+{"key":"922.1","src":"aa0055e7276639e8","status":"draft","text":"Hotbar"}
+{"key":"923","src":"a935933936fdf790","status":"draft","text":"Menyimpan gear set."}
+{"key":"923.1","src":"a569c06aed23653b","status":"draft","text":"Gear Set"}
+{"key":"924","src":"1d200886ad926c21","status":"draft","text":"Menyimpan pengaturan tombol pintasan."}
+{"key":"924.1","src":"2ac8dd6ee848686c","status":"draft","text":"Pengaturan Tombol"}
+{"key":"925","src":"415f94f9d7c00e8c","status":"draft","text":"Menyimpan pengaturan filter log chat."}
+{"key":"925.1","src":"c664f14eaf4ed46c","status":"draft","text":"Filter Log"}
+{"key":"926","src":"2e5ff1d6e472f81b","status":"draft","text":"Menyimpan makro individu tiap karakter.<br>※Makro bersama disimpan dengan mencadangkan <colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)>."}
+{"key":"926.1","src":"b4d60a7bc2c11769","status":"draft","text":"Makro Individu"}
+{"key":"927","src":"ea76ce4c30f1b7a2","status":"draft","text":"Menyimpan pengaturan Triple Triad dan Lord of Verminion."}
+{"key":"927.1","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"928","src":"ec2d2a60c72a5e0a","status":"draft","text":"Menyimpan nama grup daftar teman dan daftar kontak."}
+{"key":"928.1","src":"f1b7505afa5c9e2b","status":"draft","text":"Sosial"}
+{"key":"940","src":"a76e13b9839270eb","status":"draft","text":"Pulihkan"}
+{"key":"941","src":"0143b34a032603ca","status":"draft","text":"Pulihkan <if([gnum75==0],Makro,Pengaturan)>"}
+{"key":"942","src":"36c6605f8b011a7a","status":"draft","text":"Pulihkan Pengaturan"}
+{"key":"943","src":"6a427bc2324cfbc8","status":"draft","text":"Pulihkan <if([gnum75==0],Makro Bersama,Pengaturan Client)>"}
+{"key":"945","src":"db0ca2e04f2efe0d","status":"draft","text":"<if([gnum75==0],Hingga 100 makro bersama bisa dipulihkan.,)>"}
+{"key":"946","src":"88dc3af6304924f6","status":"draft","text":"Jika terjadi masalah saat menerapkan <colortype(567)><edgecolortype(568)>Pengaturan Client<edgecolortype(0)><colortype(0)>, gunakan fitur ini untuk memulihkan pengaturan<if([gnum75==0], makro bersama,)> ke kondisi yang direkam otomatis pada tanggal sebelumnya."}
+{"key":"947","src":"04791f236b50217b","status":"draft","text":"Pengaturan disimpan otomatis setiap kali kamu mengunduh dan menerapkan data baru (hingga 10 kali).<br>Saat ini belum ada data."}
+{"key":"948","src":"c03e1c41163b1d9d","status":"draft","text":"Cadangan Otomatis: <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> <num(t_hour)>:<sec(t_min)>"}
+{"key":"949","src":"1ee41bcd2aeef980","status":"draft","text":"Pulihkan Pengaturan Karakter"}
+{"key":"952","src":"e4f1728068be525a","status":"draft","text":"Jika terjadi masalah saat menerapkan <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)>, gunakan fitur ini untuk memulihkan pengaturan ke kondisi yang direkam otomatis pada tanggal sebelumnya."}
+{"key":"953","src":"04791f236b50217b","status":"draft","text":"Pengaturan disimpan otomatis setiap kali kamu mengunduh dan menerapkan data baru (hingga 10 kali).<br>Saat ini belum ada data."}
+{"key":"954","src":"44c92e1decb07982","status":"draft","text":"Pulihkan <if([gnum75==0],data makro bersama,Pengaturan Client)> per <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> <num(t_hour)>:<sec(t_min)>?"}
+{"key":"955","src":"e025ddd9772b23b6","status":"draft","text":"Pulihkan <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)> per <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> <num(t_hour)>:<sec(t_min)>?"}
+{"key":"956","src":"31bf63ce3dd94fe4","status":"draft","text":"<if([gnum75==0],Makro bersama,Pengaturan Client)> berhasil dipulihkan."}
+{"key":"957","src":"4c1694a702e26f0f","status":"draft","text":"Tidak bisa memulihkan <if([gnum75==0],makro bersama,Pengaturan Client)>."}
+{"key":"958","src":"a55b44dfb603d569","status":"draft","text":"<colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)> berhasil dipulihkan."}
+{"key":"959","src":"ce8795d2e358d056","status":"draft","text":"Tidak bisa memulihkan <colortype(569)><edgecolortype(570)>Pengaturan Karakter<edgecolortype(0)><colortype(0)>."}
+{"key":"960","src":"299fe776f0070657","status":"draft","text":"Data tidak bisa diunduh. File cadangan mungkin hilang atau rusak."}
+{"key":"961","src":"f020e0a7485a88e8","status":"draft","text":"Rusak"}
+{"key":"962","src":"fa8e23d485aa460b","status":"draft","text":"Fitur ini memungkinkanmu menyimpan cadangan Pengaturan Client dan Karakter di server FINAL FANTASY XIV, serta mengimpor cadangan itu ke <if([gnum75==0],perangkatmu,<switchplatform(481)>)>, sehingga pengaturanmu mudah dibawa ke lingkungan bermain lain.<br><br>Sebelum mencoba mencadangkan atau mengunduh, sangat disarankan untuk menyimpan datamu secara lokal dulu.<if([gnum75==0], Selain mencadangkan data secara manual\\, pilih opsi Config di launcher dan gunakan Backup Tool.,)>"}
+{"key":"966","src":"f81267e645c8960f","status":"draft","text":"Tidak bisa mengambil daftar file."}
+{"key":"967","src":"f81267e645c8960f","status":"draft","text":"Tidak bisa mengambil daftar file."}
+{"key":"968","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
+{"key":"969","src":"10cd9b1ac28f7b16","status":"draft","text":"Pengaturan tidak bisa dipulihkan dengan data yang ditentukan."}
+{"key":"970","src":"22dc8aaf5181a9fe","status":"draft","text":"Tidak bisa menyiapkan data untuk pemulihan."}
+{"key":"971","src":"a6bdddbf60d6a6a2","status":"draft","text":"Tidak bisa memulihkan data."}
+{"key":"973","src":"7de1ba9649d68cac","status":"draft","text":"Mencari data..."}
+{"key":"974","src":"757726036c1c068c","status":"draft","text":"Menyiapkan unduhan..."}
+{"key":"975","src":"67fd4c09fa6ca5dc","status":"draft","text":"Impor Pengaturan Karakter"}
+{"key":"979","src":"0d3c4d23b0f8b66f","status":"draft","text":"Data Pengaturan Client"}
+{"key":"980","src":"1f56fe424dc1730e","status":"draft","text":"Cadangan Konfigurasi Sistem"}
+{"key":"981","src":"7f0271eac301ecc1","status":"draft","text":"Saya mengerti."}
+{"key":"982","src":"9158c85a996898da","status":"draft","text":"Cadangan terakhir untuk <if([lnum2==2],,data client <if([lnum2==1],,dan )>)><if([lnum2==1],,data karakter terakhir yang kamu pakai login di lingkungan bermain ini )>dibuat <if([lnum1>=1],<num(lnum1)> hari,kurang dari 1 hari)> lalu.<br>Sebaiknya buat cadangan secara rutin."}
+{"key":"983","src":"34d5e1f1d6237e5f","status":"draft","text":"Beri tahu setelah waktu tertentu sejak pencadangan terakhir."}
+{"key":"984","src":"7b42207940320879","status":"draft","text":"※Pengaturan bisa diubah lewat Konfigurasi Sistem."}
+{"key":"987","src":"2de333f89189fe7d","status":"draft","text":"Data karakter yang dipilih akan disalin.<br>※Sebaiknya buat dulu cadangan pengaturan karakter."}
+{"key":"991","src":"6a8ad305f4024692","status":"draft","text":"Manual Game"}
+{"key":"993","src":"3589d5341c252bc2","status":"draft","text":"Salin Pengaturan Karakter"}
+{"key":"994","src":"65c0cd4c6dd079bb","status":"draft","text":"Pilih data yang ingin kamu salin dari karakter terpilih."}
+{"key":"995","src":"f217f7229036c075","status":"draft","text":"Pilih karakter yang tata letak HUD, konfigurasi hotbar, dan pengaturan lainnya ingin kamu salin.<br>※Hingga 8 karakter yang terakhir login akan ditampilkan."}
+{"key":"996","src":"f6fa767d92b2b92a","status":"draft","text":"Mencari data karakter lain..."}
+{"key":"997","src":"b313b9d7e4b4736a","status":"draft","text":"Data karakter yang sesuai tidak ditemukan."}
+{"key":"998","src":"b3f77aa54d89d8f6","status":"draft","text":"Pengaturan karakter disalin.<br>Pengaturan akan diterapkan saat kamu login lagi dengan karakter ini."}
+{"key":"1000","src":"7e9c57e678de0910","status":"draft","text":"Panjang Ekor"}
+{"key":"1001","src":"6a269ccacd59c9fc","status":"draft","text":"Bentuk Ekor"}
+{"key":"1003","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"1007","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"1013","src":"7bf24561004e042e","status":"draft","text":"Corak Bulu"}
+{"key":"1014","src":"76a6a09a0363ee99","status":"draft","text":"Warna Bulu"}
+{"key":"1015","src":"8ab1557ebae92044","status":"draft","text":"Panjang Telinga"}
+{"key":"1016","src":"2b2610e769fa91a8","status":"draft","text":"Bentuk Telinga"}
+{"key":"1017","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"1018","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"1022","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"1023","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1024","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1025","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1026","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1028","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"1032","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"1033","src":"2b2610e769fa91a8","status":"draft","text":"Bentuk Telinga"}
+{"key":"1034","src":"8ab1557ebae92044","status":"draft","text":"Panjang Telinga"}
+{"key":"1035","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"1036","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"1037","src":"fffbbd5d3eb9fb80","status":"draft","text":"Ukuran Dada"}
+{"key":"1038","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"1039","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"1040","src":"6a269ccacd59c9fc","status":"draft","text":"Bentuk Ekor"}
+{"key":"1041","src":"7e9c57e678de0910","status":"draft","text":"Panjang Ekor"}
+{"key":"1042","src":"f5d61ead3eefbf5c","status":"draft","text":"Pendek"}
+{"key":"1043","src":"d1d87c4717d527df","status":"draft","text":"Panjang"}
+{"key":"1044","src":"9088d1e4185907e5","status":"draft","text":"Panjang Taring"}
+{"key":"1045","src":"104975033d074c49","status":"draft","text":"Tato"}
+{"key":"1046","src":"0c2b58a64b5325ef","status":"draft","text":"Warna Tato"}
+{"key":"1047","src":"ab80e6328e5c6a58","status":"draft","text":"Ciri Lain"}
+{"key":"1050","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1051","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1052","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1053","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1055","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1056","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1057","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1058","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1059","src":"24b33eacf73c1aff","status":"draft","text":"Tipe 5"}
+{"key":"1060","src":"832b14805b86f2c5","status":"draft","text":"Tipe 6"}
+{"key":"1065","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1066","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1067","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1068","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1069","src":"24b33eacf73c1aff","status":"draft","text":"Tipe 5"}
+{"key":"1070","src":"832b14805b86f2c5","status":"draft","text":"Tipe 6"}
+{"key":"1075","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"1076","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"1080","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1081","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1082","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1083","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1084","src":"24b33eacf73c1aff","status":"draft","text":"Tipe 5"}
+{"key":"1085","src":"832b14805b86f2c5","status":"draft","text":"Tipe 6"}
+{"key":"1090","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1091","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1092","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1093","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1100","src":"0a43b41f989e4bc3","status":"draft","text":"Kunjungi Server World Lain"}
+{"key":"1101","src":"85866f5d4b19e30a","status":"draft","text":"Untuk menghindari server yang padat, kamu bisa memindahkan karaktermu sementara ke World yang lebih lengang.<br><colortype(567)><edgecolortype(568)>• World tujuan dipilih otomatis.<br>• Saat login, karaktermu akan berada di aetheryte negeri awalnya.<edgecolortype(0)><colortype(0)><br>Jika belum mengenal sistem Kunjungan World dan batasannya, baca penjelasan di bawah."}
+{"key":"1102","src":"5201ac27dbb47014","status":"draft","text":"Cara Memakai Sistem Kunjungan World"}
+{"key":"1103","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"1104","src":"0a43b41f989e4bc3","status":"draft","text":"Kunjungi Server World Lain"}
+{"key":"1105","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1106","src":"ac1fd44d91c83e6d","status":"draft","text":"Permintaan Kunjungan World diterima. Tunggu sampai perpindahan selesai."}
+{"key":"1107","src":"1808e3b7f26ce7b1","status":"draft","text":"Permintaan Kunjungan World tidak bisa dikirim saat ini."}
+{"key":"1108","src":"07a34feac6f716c7","status":"draft","text":"Saat ini tidak bisa mengunjungi World lain. Tunggu dulu sebelum mencoba pindah lagi."}
+{"key":"1109","src":"0c2f169387da6a7f","status":"draft","text":"Untuk mengunjungi World lain dengan karakter ini, pilih dulu nama lain dengan subperintah Ubah Nama."}
+{"key":"1110","src":"dc77501bc52198da","status":"draft","text":"Untuk mengunjungi World lain dengan karakter ini, pilih dulu nama retainer lain dengan subperintah Ubah Nama Retainer."}
+{"key":"1111","src":"6a546353145ed723","status":"draft","text":"Karakter log out atau terputus di tengah duty. Permintaan <if([lnum1>0],Kembali ke Home World,Kunjungan World)> tidak bisa diproses.<br>Kamu harus login dulu sebelum permintaan baru bisa diproses."}
+{"key":"1112","src":"d0384ead2b614a45","status":"draft","text":"Karakter belum menyelesaikan event pembuka game. Permintaan Kunjungan World tidak bisa dikirim."}
+{"key":"1113","src":"002a66fd2770b5d6","status":"draft","text":"Karakter sedang dipenjara di Mordion Gaol. Permintaan <if([lnum1>0],Kembali ke Home World,Kunjungan World)> ditolak."}
+{"key":"1114","src":"349348417c128df8","status":"draft","text":"Sistem Kunjungan World sedang tidak tersedia untuk sementara."}
+{"key":"1115","src":"a44b7cf70d649af0","status":"draft","text":"Perpindahan Kunjungan World gagal. Tunggu dulu sebelum mengirim permintaan lagi lewat subperintah."}
+{"key":"1116","src":"361549fd34886538","status":"draft","text":"Perpindahan Kunjungan World berhasil. Kamu kini bisa login ke <string(lstr1)>."}
+{"key":"1117","src":"a306ae9959e5a0e9","status":"draft","text":"Kembali ke Home World"}
+{"key":"1118","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"1150","src":"0547e2d164e1b400","status":"draft","text":"Kunjungi Data Center Lain"}
+{"key":"1151","src":"3726d84fb5511ffb","status":"draft","text":"Kembali ke Home Data Center"}
+{"key":"1155","src":"4d179eb5c7f2ce7e","status":"draft","text":"Sistem Perjalanan Data Center memungkinkan karaktermu mengunjungi World di data center lain. Di sana kamu bisa membuat party dengan teman, bertukar item, menantang duty, dan banyak lagi.<br><br>※Beberapa fitur tidak tersedia saat mengunjungi data center lain, termasuk channel chat linkshell dan free company dari Home Data Center-mu."}
+{"key":"1156","src":"b7c83b7ddc4497c1","status":"draft","text":"Cara Memakai Sistem Perjalanan Data Center"}
+{"key":"1158","src":"27a3d1b9d4f5dd82","status":"draft","text":"Pilih World"}
+{"key":"1159","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1161","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"1162","src":"dfdd85f03b7fcc62","status":"draft","text":"Pilih data center dan World yang ingin kamu kunjungi.<br>Perkiraan Waktu Perjalanan: <if([lnum1<60],Kurang dari 1 menit,<if([lnum1<120],Kurang dari 2 menit,<if([lnum1<180],Kurang dari 3 menit,<if([lnum1<300],Kurang dari 5 menit,<if([lnum1<600],Kurang dari 10 menit,<if([lnum1<1200],Kurang dari 20 menit,Tidak diketahui. Server sedang padat.)>)>)>)>)>)>"}
+{"key":"1163","src":"b592048bc19a5c3e","status":"draft","text":"Kembali ke Home Data Center dan Home World.<br>Perkiraan Waktu Perjalanan: <if([lnum1<60],Kurang dari 1 menit,<if([lnum1<120],Kurang dari 2 menit,<if([lnum1<180],Kurang dari 3 menit,<if([lnum1<300],Kurang dari 5 menit,<if([lnum1<600],Kurang dari 10 menit,<if([lnum1<1200],Kurang dari 20 menit,Tidak diketahui. Server sedang padat.)>)>)>)>)>)>"}
+{"key":"1166","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"1167","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1169","src":"b6c828992d4a770a","status":"draft","text":"Mengambil data World..."}
+{"key":"1170","src":"c18d635f619e83f5","status":"draft","text":"<string(lstr1)><icon(88)><string(lstr2)> akan dipindahkan ke <string(lstr4)> di data center <string(lstr3)>.<br>Perkiraan Waktu Perjalanan: <if([lnum1<60],Kurang dari 1 menit,<if([lnum1<120],Kurang dari 2 menit,<if([lnum1<180],Kurang dari 3 menit,<if([lnum1<300],Kurang dari 5 menit,<if([lnum1<600],Kurang dari 10 menit,<if([lnum1<1200],Kurang dari 20 menit,Tidak diketahui. Server sedang padat.)>)>)>)>)>)><br><br><colortype(567)><edgecolortype(568)>Harap perhatikan hal berikut:<br>・Proses ini bisa memakan waktu beberapa menit.<br>・Proses ini tidak bisa dibatalkan selama berlangsung.<br>・Kamu tidak bisa login dengan karakter lain sampai proses ini selesai.<br><br>※Perjalanan bisa lebih lama saat server padat.<edgecolortype(0)><colortype(0)>"}
+{"key":"1171","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
+{"key":"1172","src":"f1fe8694fccd3947","status":"draft","text":"Langkah Sebelumnya"}
+{"key":"1173","src":"b742be9a4ab0c3aa","status":"draft","text":"Karaktermu sedang berpindah antar-data center. Tunggu sampai tiba di tujuan.<br>Perkiraan Waktu Perjalanan: <if([lnum1<60],Kurang dari 1 menit,<if([lnum1<120],Kurang dari 2 menit,<if([lnum1<180],Kurang dari 3 menit,<if([lnum1<300],Kurang dari 5 menit,<if([lnum1<600],Kurang dari 10 menit,<if([lnum1<1200],Kurang dari 20 menit,Tidak diketahui. Server sedang padat.)>)>)>)>)>)>"}
+{"key":"1174","src":"ce91deb1f855e86e","status":"draft","text":"<string(lstr1)><icon(88)><string(lstr2)> telah tiba dengan selamat di <string(lstr4)>, data center <string(lstr3)>!"}
+{"key":"1175","src":"830d0401f935378c","status":"draft","text":"Karakter ini sedang mengunjungi data center <string(lstr1)>."}
+{"key":"1176","src":"73aab33e99271046","status":"draft","text":"Nama karakter ini harus diubah sebelum bisa login. Kembalilah ke Home World-mu untuk mengubah namamu."}
+{"key":"1177","src":"e77f6d9170b5e3e5","status":"draft","text":"Nama retainer-mu harus diubah sebelum bisa login dengan karakter ini. Kembalilah ke Home World-mu untuk mengubah nama retainer-mu."}
+{"key":"1178","src":"7e4744760f69ca0d","status":"draft","text":"Kamu bisa mengubah nama yang perlu diubah dengan kembali ke Home World-mu.<br>Setelah nama diubah, karaktermu akan berada di aetheryte negeri awalnya saat login."}
+{"key":"1179","src":"5fb05473bc9f2469","status":"draft","text":"Permintaan Kembali ke Home World diterima. Tunggu sampai perpindahan selesai."}
+{"key":"1180","src":"cbf420a8487e336b","status":"draft","text":"Permintaan Kembali ke Home World tidak bisa dikirim saat ini."}
+{"key":"1181","src":"f0ea3f109f1456cf","status":"draft","text":"Saat ini tidak bisa kembali ke Home World. Tunggu dulu sebelum mencoba kembali lagi."}
+{"key":"1182","src":"99a7660f720ff97c","status":"draft","text":"Gagal kembali ke Home World. Tunggu dulu sebelum mengirim permintaan Kembali ke Home World lagi lewat subperintah."}
+{"key":"1183","src":"62de52997ec1dd3a","status":"draft","text":"Berhasil kembali ke Home World."}
+{"key":"1184","src":"73aab33e99271046","status":"draft","text":"Nama karakter ini harus diubah sebelum bisa login. Kembalilah ke Home World-mu untuk mengubah namamu."}
+{"key":"1185","src":"e77f6d9170b5e3e5","status":"draft","text":"Nama retainer-mu harus diubah sebelum bisa login dengan karakter ini. Kembalilah ke Home World-mu untuk mengubah nama retainer-mu."}
+{"key":"1186","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
+{"key":"1187","src":"7e87e8cddf5bcde1","status":"draft","text":"Waktu Berlalu:"}
+{"key":"1188","src":"454803d50276d2b9","status":"draft","text":"Pilih Data Center"}
+{"key":"1189","src":"27a3d1b9d4f5dd82","status":"draft","text":"Pilih World"}
+{"key":"1190","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
+{"key":"1191","src":"fc02d3b6b7aa82d2","status":"draft","text":"<string(lstr1)><icon(88)><string(lstr2)> akan dikembalikan ke Home World <string(lstr4)> di data center <string(lstr3)>.<br>Perkiraan Waktu Perjalanan: <if([lnum1<60],Kurang dari 1 menit,<if([lnum1<120],Kurang dari 2 menit,<if([lnum1<180],Kurang dari 3 menit,<if([lnum1<300],Kurang dari 5 menit,<if([lnum1<600],Kurang dari 10 menit,<if([lnum1<1200],Kurang dari 20 menit,Tidak diketahui. Server sedang padat.)>)>)>)>)>)><br><br><colortype(567)><edgecolortype(568)>Harap perhatikan hal berikut:<br>・Proses ini bisa memakan waktu beberapa menit.<br>・Proses ini tidak bisa dibatalkan selama berlangsung.<br>・Kamu tidak bisa login dengan karakter lain sampai proses ini selesai.<edgecolortype(0)><colortype(0)>"}
+{"key":"1192","src":"cfe6bb8bfb63b4b7","status":"draft","text":"Saat mengunjungi data center lain, tampilan informasi karakter disederhanakan."}
+{"key":"1193","src":"fe1bc4898126e83f","status":"draft","text":"<colortype(567)><edgecolortype(568)>※Kamu bisa mengunjungi World di data center lain yang sewilayah dengan Home World-mu lewat aetheryte di Limsa Lominsa, Gridania, atau Ul'dah.<edgecolortype(0)><colortype(0)>"}
+{"key":"1200","src":"969578d5f2cdf60b","status":"draft","text":"Permintaan <if([lnum2>0],Kembali ke Home World,Kunjungan Data Center)> tidak bisa dikirim saat ini. <if([lnum1>0],<br>\\[<num(lnum1)>\\],)>"}
+{"key":"1201","src":"c4882e7d270b8302","status":"draft","text":"Tidak bisa mengunjungi data center lain. Saat ini tidak ada data center lain di wilayah pilihanmu."}
+{"key":"1202","src":"39d08edc4b3b49e1","status":"draft","text":"Saat ini tidak bisa <if([lnum1>0],kembali ke Home World,mengunjungi data center lain)>. Tunggu dulu sebelum mencoba lagi."}
+{"key":"1203","src":"caef1c1df26111cc","status":"draft","text":"Untuk mengunjungi data center lain dengan karakter ini, pilih dulu nama lain dengan subperintah Ubah Nama."}
+{"key":"1204","src":"848718534dd72484","status":"draft","text":"Untuk mengunjungi data center lain dengan karakter ini, pilih dulu nama retainer lain dengan subperintah Ubah Nama Retainer."}
+{"key":"1205","src":"16e3d68f8bc8aecc","status":"draft","text":"Karakter sedang dipenjara di Mordion Gaol. Permintaan <if([lnum1>0],Kembali ke Home World,Kunjungan Data Center)> ditolak."}
+{"key":"1206","src":"50ab3def0e2f1ad3","status":"draft","text":"Karakter belum menyelesaikan event pembuka game. Permintaan Kunjungan Data Center tidak bisa dikirim."}
+{"key":"1207","src":"b235437964ac2355","status":"draft","text":"Karaktermu harus berada di Home World-nya untuk mengirim permintaan Kunjungan Data Center."}
+{"key":"1208","src":"e81f9de0e18cd1f9","status":"draft","text":"Tidak bisa <if([lnum2>0],kembali ke Home World,mengunjungi data center lain)>. Tunggu dulu sebelum mengirim permintaan lagi lewat menu subperintah. <if([lnum1>0],<br>\\[<num(lnum1)>\\],)>"}
+{"key":"1209","src":"60545dd38f85bd91","status":"draft","text":"Sistem <if([lnum2>0],Kembali ke Home World,Kunjungan Data Center)> sedang tidak tersedia untuk sementara. <if([lnum1>0],<br>\\[<num(lnum1)>\\],)>"}
+{"key":"1210","src":"0ba9dbab74a9787f","status":"draft","text":"Tidak bisa <if([lnum2>0],kembali ke Home World,mengunjungi data center lain)>. <if([lnum1>0],<br>\\[<num(lnum1)>\\],)>"}
+{"key":"1211","src":"152bb0d3214e2b16","status":"draft","text":"Karakter log out atau terputus di tengah duty. Permintaan <if([lnum1>0],Kembali ke Home World,Kunjungan Data Center)> tidak bisa diproses.<br>Kamu harus login dulu sebelum permintaan baru bisa diproses."}
+{"key":"1212","src":"dae9357999c95321","status":"draft","text":"Kunjungan Data Center tidak bisa dilanjutkan. Kamu tidak bisa punya karakter lagi di <string(lstr1)>."}
+{"key":"1213","src":"a0f7b43c6f26c53e","status":"draft","text":"Permintaan Kunjungan Data Center tidak bisa dikirim saat kamu berada di luar Home Data Center-mu."}
+{"key":"1214","src":"3241a63e5af797ba","status":"draft","text":"World yang kamu pilih untuk permintaan Kembali ke Home World bukan Home World karakter ini."}
+{"key":"1215","src":"06da784350fbc786","status":"draft","text":"<string(lstr1)> termasuk dalam data center-mu saat ini. Gunakan sistem Kunjungan World untuk pergi ke sana."}
+{"key":"1216","src":"3372a69daaa90ac8","status":"draft","text":"Tidak bisa mengunjungi <string(lstr1)>. World ini termasuk dalam data center di luar wilayahmu."}
+{"key":"1217","src":"a58159ac7e8277eb","status":"draft","text":"Kamu sudah berada di <string(lstr1)>. Permintaan Kunjungan Data Center dibatalkan."}
+{"key":"1218","src":"21a697d449436406","status":"draft","text":"Saat ini <string(lstr1)> tidak bisa dipilih sebagai tujuan permintaan <if([lnum2>0],Kembali ke Home World,Kunjungan Data Center)>."}
+{"key":"1219","src":"4c6fb6b4508cadcd","status":"draft","text":"Terjadi kesalahan data dan permintaan <if([lnum1>0],Kembali ke Home World,Kunjungan Data Center)> tidak bisa diproses. Hubungi Pusat Bantuan. <if([lnum2>0],<br>\\[<num(lnum2)>\\],)>"}
+{"key":"1220","src":"1cdf1b1db7601626","status":"draft","text":"Terjadi kesalahan saat menghubungi server. <if([lnum1>0],<br>\\[<num(lnum1)>\\],)>"}
+{"key":"1221","src":"307b3f95102701e2","status":"draft","text":"Tidak bisa <if([lnum1>0],kembali ke Home World,mengunjungi data center lain)> saat berada dalam party."}
+{"key":"1222","src":"2ba81fd751c5cccb","status":"draft","text":"Subperintah Lain"}
+{"key":"1223","src":"b0108f19a8673ee4","status":"draft","text":"Ambil Data Karakter"}
+{"key":"1224","src":"ee67eec4b0e8f32c","status":"draft","text":"Jika tampilan informasi karakter disederhanakan agar login lebih lancar, perintah ini akan mengambil data yang diperlukan untuk mengubah nama dan mengedit karakter setelah memakai Fantasia."}
+{"key":"1225","src":"45c502846083983a","status":"draft","text":"Data karakter yang dipilih akan diambil dari server dan tampilan informasi karakter akan dipulihkan.<br>Lanjutkan?"}
+{"key":"1226","src":"cdf352ef4c77046e","status":"draft","text":"Mengambil data karakter..."}
+{"key":"1227","src":"d1278d6f98c395be","status":"draft","text":"Ambil data karakter dulu sebelum mengubah nama karaktermu."}
+{"key":"1228","src":"b237eef2426dfc8e","status":"draft","text":"Ambil data karakter dulu sebelum mengubah nama retainer-mu."}
+{"key":"1229","src":"35ec926e39282d35","status":"draft","text":"Nama karakter ini harus diubah sebelum bisa login. Ambil data karakter dulu sebelum mengubah nama karaktermu."}
+{"key":"1230","src":"f3e110204b6ded82","status":"draft","text":"Untuk login dengan karakter ini, kamu harus mengubah nama retainer-mu dulu. Ambil data karakter dulu sebelum mengubah nama retainer-mu."}
+{"key":"1231","src":"c09efbf7ccf5459c","status":"draft","text":"Kamu akan kembali ke Home World-mu.<br>Saat login, karaktermu akan berada di aetheryte negeri awalnya."}
+{"key":"1232","src":"f59285ece60ca653","status":"draft","text":"Untuk mengunjungi World lain dengan karakter ini, kembalilah dulu ke Home World-mu dan ubah nama karaktermu."}
+{"key":"1233","src":"f73b5969a00d6834","status":"draft","text":"Untuk mengunjungi World lain dengan karakter ini, kembalilah dulu ke Home World-mu dan ubah nama retainer-mu."}
+{"key":"1234","src":"2175a5fd137d7ead","status":"draft","text":"Permintaan perjalanan data center-mu tidak bisa diproses karena kamu belum pernah tersambung ke World di wilayah yang dipilih.<br>Dari layar Pilih Data Center, pilih World mana saja di wilayah tujuanmu dan lanjut ke layar Pilih Karakter. Setelah itu, kamu bisa memakai sistem Perjalanan Data Center di wilayah tersebut."}
+{"key":"1235","src":"3827cdc012eee3a6","status":"draft","text":"Jumlah karakter di akun layanan ini sudah mencapai batas maksimum untuk wilayah yang dipilih.<br>Sistem Perjalanan Data Center memerlukan setidaknya satu slot karakter kosong di wilayah tujuanmu."}
+{"key":"1236","src":"983a123d745b6c19","status":"draft","text":"Karakter yang dipilih belum log out dari sesi bermain sebelumnya. Tunggu sebentar, lalu coba buka menu subperintah lagi."}
+{"key":"1237","src":"78be772f901879ba","status":"draft","text":"Karakter yang terakhir log out di lingkungan bermain ini tidak ditemukan di data center saat ini.<br>Sambungkan ke data center lain dari layar Pilih Data Center."}
+{"key":"1238","src":"72eb45dd659592c6","status":"draft","text":"<colortype(506)><edgecolortype(507)>World ini sedang padat. Karakter yang berkunjung tidak bisa login saat ini, dan kamu tidak akan bisa kembali ke duty yang sedang berlangsung.<edgecolortype(0)><colortype(0)><br>Dengan meninggalkan duty, kamu bisa kembali ke Home World-mu.<br>Tinggalkan duty?"}
+{"key":"1239","src":"2fcae8f4a3ea2bf2","status":"draft","text":"Bersiap meninggalkan duty.<br>Tunggu sampai permintaan diproses."}
+{"key":"1240","src":"e3144a6efd63f03e","status":"draft","text":"Meninggalkan duty.<br><colortype(506)><edgecolortype(507)>Permintaan ini bisa memakan waktu hingga 5 menit.<edgecolortype(0)><colortype(0)><br>Tunggu dulu sebelum pergi ke World lain."}
+{"key":"1241","src":"e07ef92f9cc402d5","status":"draft","text":"Duty belum ditinggalkan.<br>Tunggu sebentar, lalu coba lagi."}
+{"key":"1242","src":"7f0271eac301ecc1","status":"draft","text":"Saya mengerti."}
+{"key":"1243","src":"99c2ad91d4cb8967","status":"draft","text":"Data akunmu harus diperbarui sebelum pergi ke World di <string(lstr2)>.<br>Setelah kembali ke layar judul, pilih <string(lstr2)> dari menu Data Center dan buka layar Pilih Karakter. Setelah itu, kamu bisa memakai sistem Perjalanan Data Center untuk mengunjungi World di data center regional ini."}
+{"key":"1250","src":"90358e65884a5831","status":"draft","text":"Perhatikan bahwa World di Cloud Data Center akan ditutup setelah uji beban Cloud Data Center selesai. Semua data karakter dan retainer di World tersebut akan dihapus."}
+{"key":"1702","src":"8506bc83f84b8c6d","status":"draft","text":"Versi Program: <string(lstr1)>"}
+{"key":"1740","src":"3386184d81f566f9","status":"draft","text":"Ciri Wajah"}
+{"key":"1741","src":"3386184d81f566f9","status":"draft","text":"Ciri Wajah"}
+{"key":"1742","src":"104975033d074c49","status":"draft","text":"Tato"}
+{"key":"1743","src":"7ff35209a07d8add","status":"draft","text":"Anting Jepit"}
+{"key":"1744","src":"0c2b58a64b5325ef","status":"draft","text":"Warna Tato"}
+{"key":"1745","src":"cffb6dc4deb327a5","status":"draft","text":"Warna Anting Jepit"}
+{"key":"1746","src":"6f4546122826f16f","status":"draft","text":"Lingkar Iris"}
+{"key":"1747","src":"ab80e6328e5c6a58","status":"draft","text":"Ciri Lain"}
+{"key":"1748","src":"ef28605e47711c9d","status":"draft","text":"Warna Lingkar Iris"}
+{"key":"1749","src":"104975033d074c49","status":"draft","text":"Tato"}
+{"key":"1750","src":"0c2b58a64b5325ef","status":"draft","text":"Warna Tato"}
+{"key":"1751","src":"3386184d81f566f9","status":"draft","text":"Ciri Wajah"}
+{"key":"1753","src":"9088d1e4185907e5","status":"draft","text":"Panjang Taring"}
+{"key":"1755","src":"104975033d074c49","status":"draft","text":"Tato"}
+{"key":"1756","src":"0c2b58a64b5325ef","status":"draft","text":"Warna Tato"}
+{"key":"1800","src":"36ef60b33e4f52a1","status":"draft","text":"Yakin ingin keluar dari antrean?"}
+{"key":"1801","src":"8b742c40cfb6e1c3","status":"draft","text":"Kamu otomatis log out karena terlalu lama tidak aktif."}
+{"key":"1802","src":"dd907823650f7d5f","status":"draft","text":"<colortype(510)><edgecolortype(511)>Untuk memilih ras ini, diperlukan lisensi terdaftar <sheet(ExVersion,lnum1,0)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"1804.2","src":"b94a0b5b165b72e8","status":"draft","text":"Jadilah benteng di hadapan bahaya.\nDengan kemampuan bertahan yang unggul, tank melindungi rekannya\ndengan memancing perhatian musuh dan menahan gempuran.\n\nMulai perjalananmu sebagai gladiator atau marauder, lalu kuasai\njob paladin, warrior, dark knight, dan gunbreaker."}
+{"key":"1805.2","src":"e64bf810e51ffa48","status":"draft","text":"Beri pertolongan kepada yang membutuhkan.\nMeski kemampuan serangnya terbatas, healer memulihkan HP\ndan melindungi rekannya dengan beragam skill penyembuh.\n\nMulai perjalananmu sebagai conjurer, lalu kuasai job\nwhite mage, scholar, astrologian, dan sage.\n※Perhatikan bahwa job scholar dibuka lewat\nclass DPS arcanist."}
+{"key":"1806.2","src":"15b8b899372111d5","status":"draft","text":"Binasakan musuh-musuhmu.\nDengan bakat menyerang yang luar biasa, DPS adalah role yang\nhanya bertujuan menumpas musuh dengan beragam serangan dahsyat.\n\nMulai perjalananmu sebagai pugilist, lancer, archer, thaumaturge,\natau arcanist. Lalu kuasai job monk, dragoon, ninja, samurai,\nreaper, viper, bard, machinist, dancer, black mage, summoner,\nred mage, pictomancer, dan blue mage.\n\nRole DPS terbagi menjadi tiga kategori. DPS melee ahli\nbertarung dari dekat, DPS physical ranged memakai senjata\nseperti senapan dan busur, dan DPS magical ranged memakai\nkekuatan sihir untuk menguasai medan tempur."}
+{"key":"1950","src":"19658c219b81da38","status":"draft","text":"Pilih ras dan gender karaktermu."}
+{"key":"1951","src":"375c7fb8bd868bc0","status":"draft","text":"Pilih klan karaktermu."}
+{"key":"1952","src":"b9bc3879fc78a2a3","status":"draft","text":"Pilih gender karaktermu."}
+{"key":"1953","src":"9e2abcfc02d0a750","status":"draft","text":"Sesuaikan penampilan karaktermu."}
+{"key":"1954","src":"98d103dfc33af0b6","status":"draft","text":"Tentukan tanggal lahir karaktermu.<br><br><colortype(1)><edgecolortype(36)>Pilihan ini tidak memengaruhi permainan.<edgecolortype(0)><colortype(0)>"}
+{"key":"1955","src":"e7d0fa71007d0402","status":"draft","text":"Pilih dewa pelindung karaktermu.<br><br><colortype(1)><edgecolortype(36)>Pilihan ini tidak memengaruhi permainan.<edgecolortype(0)><colortype(0)>"}
+{"key":"1956","src":"7ee610954c3739d1","status":"draft","text":"Pilih class dan negara-kota awalmu."}
+{"key":"1957","src":"affab1523a358d87","status":"draft","text":"Pilih server World tempatmu bermain."}
+{"key":"1958","src":"06dd3943942adf10","status":"draft","text":"Tentukan nama depan dan nama belakang karaktermu."}
+{"key":"1959","src":"4dbd36299ae228ac","status":"draft","text":"Pilih nama baru untuk karaktermu."}
+{"key":"1960","src":"b08a20e3993aba08","status":"draft","text":"Lihat retainer-mu dengan seragam yang akan dipakainya saat bekerja."}
+{"key":"1961","src":"d98e3e1e04d85fd1","status":"draft","text":"Lihat karaktermu dengan perlengkapan khusus ras yang akan dipakainya di awal game."}
+{"key":"1962","src":"53554ce67faab72e","status":"draft","text":"Lihat karaktermu dengan perlengkapan khusus job sesuai class yang dipilih. Tersedia setelah memilih class."}
+{"key":"1963","src":"bcd1fa5d51de7c8e","status":"draft","text":"Lihat karaktermu dengan pakaian dalam yang akan dipakainya di awal game."}
+{"key":"1964","src":"2eb45bb6b728083f","status":"draft","text":"Lihat karaktermu dalam pose berdiri."}
+{"key":"1965","src":"ae18b32405e357b0","status":"draft","text":"Lihat karaktermu melakukan beragam gerakan seperti emote."}
+{"key":"1967","src":"98548f659d0cd844","status":"draft","text":"Lihat karaktermu dengan latar aether."}
+{"key":"1968","src":"a543ca16934fc9e6","status":"draft","text":"Lihat karaktermu di hutan Black Shroud."}
+{"key":"1969","src":"00f8eefab3d1e489","status":"draft","text":"Lihat karaktermu di rumah warga Gridania."}
+{"key":"1970","src":"ba43546f04313a27","status":"draft","text":"Keluar dari pembuatan karakter dan kembali ke layar Pilih Karakter. Semua progres saat ini akan hilang."}
+{"key":"1971","src":"005f121351af238c","status":"draft","text":"Lihat karaktermu di pesisir La Noscea yang cerah."}
+{"key":"1972","src":"0d13b8f5b266cda7","status":"draft","text":"Lihat karaktermu di gurun gersang Thanalan."}
+{"key":"1973","src":"f0df042c2a7e308b","status":"draft","text":"Kalender Eorzea"}
+{"key":"1973.2","src":"75356f153b7acbaf","status":"draft","text":"Satu tahun di Eorzea adalah masa ketika Menphina, sang\nbulan, mengitari dua kutub Hydaelyn, astral dan umbral,\nsambil berganti-ganti di antara keenam elemen. Karena\nitu, setahun bisa dikatakan sepanjang dua belas bulan."}
+{"key":"1976","src":"b9d5d99d8db7a030","status":"draft","text":"Atur pengaturan sistem."}
+{"key":"1977","src":"2da074d85f08e1fb","status":"draft","text":"Atur pencahayaan dan waktu."}
+{"key":"1978","src":"cbae52f70a422e77","status":"draft","text":"Atur cuaca."}
+{"key":"1979","src":"c12e9a70817896dd","status":"draft","text":"Atur opsi kamera."}
+{"key":"1980.2","src":"68ae58d72a914d15","status":"draft","text":"Di pesisir selatan pulau Vylbrand, di bawah bayang tebing purba\nyang terkikis gempuran tanpa henti Rhotano Sea, berdirilah\nnegara bahari Limsa Lominsa. Ekonominya terutama digerakkan\noleh pelayaran, tetapi pembuatan kapal, perikanan, dan pandai\nbesinya juga menguntungkan. Untuk menjaga keamanan jalur\nlautnya, kota ini mengerahkan angkatan laut tangguh bernama\nKnights of the Barracuda. Meski begitu, gerombolan bajak laut\ntetap merajalela di perairan sekitar, menjarah dan merampok."}
+{"key":"1981.2","src":"d66d1f2e1bfdea93","status":"draft","text":"Di ujung timur daratan Aldenard, tempat hutan lebat nan\nluas dan sungai-sungai deras, terletak negeri hutan\nGridania. Kotanya adalah mosaik jalur air yang berliku dan\nbangunan kayu megah yang dibuat begitu anggun hingga seakan\nmenyatu dengan alam sekitarnya. Dewi yang paling dipuja\nwarganya adalah Nophica, sang Matron, tetapi mereka juga\nsangat percaya pada kebijaksanaan Seedseer－peramal muda\nyang menuntun negeri menurut kehendak para elemental hutan."}
+{"key":"1982.2","src":"791b7edd134d93b7","status":"draft","text":"Pusat niaga Ul'dah yang ramai berdiri di tengah gurun tandus di\nselatan Aldenard. Budaya Ul'dah terkenal dengan kemewahannya,\ndan kekayaan negeri ini sebagian besar berasal dari sumber\nmineral yang melimpah serta industri kainnya. Meski sang sultana\nyang bertakhta, kekuasaan sesungguhnya dipegang Syndicate, dewan\nyang diisi enam orang paling elite dan berpengaruh di Ul'dah.\nNald'thal adalah dewa pelindung negeri ini, dan dua balairung\nagung bagi kedua wujud-Nya berdiri di timur dan barat kota."}
+{"key":"1984","src":"c7ab68ca0668ba8e","status":"draft","text":"Nama depan dan nama belakang masing-masing harus 2 sampai 15 karakter dan gabungannya tidak lebih dari 20 karakter. Hanya huruf, tanda hubung, dan apostrof yang bisa dipakai. Karakter pertama tiap nama harus huruf. Tanda hubung tidak boleh dipakai berurutan atau tepat sebelum atau sesudah apostrof.<if([gnum75==7],<br>※Saat Input Chat Dipilih: <icon2(11)> Aktifkan <switchplatform(41)>,)>"}
+{"key":"1985","src":"784f74012685ac3d","status":"draft","text":"Nama panggilan harus 3 sampai 20 karakter. Hanya huruf, tanda hubung, dan apostrof yang bisa dipakai. Karakter pertama harus huruf. Tanda hubung tidak boleh dipakai berurutan atau tepat sebelum atau sesudah apostrof.<if([gnum75==7],<br>※Saat Input Chat Dipilih: <icon2(11)> Aktifkan <switchplatform(41)>,)>"}
+{"key":"1990","src":"965eedd20f55751b","status":"draft","text":"Lihat karaktermu dengan perlengkapan yang sedang dipakainya. Wajah dan rambut mungkin tertutup, bergantung pada perlengkapannya."}
+{"key":"1991","src":"98548f659d0cd844","status":"draft","text":"Lihat karaktermu dengan latar aether."}
+{"key":"1992","src":"a543ca16934fc9e6","status":"draft","text":"Lihat karaktermu di hutan Black Shroud."}
+{"key":"1993","src":"00f8eefab3d1e489","status":"draft","text":"Lihat karaktermu di rumah warga Gridania."}
+{"key":"1994","src":"a499bf12192fb7d3","status":"draft","text":"Batalkan penyesuaian karakter dan buang perubahan."}
+{"key":"1995","src":"005f121351af238c","status":"draft","text":"Lihat karaktermu di pesisir La Noscea yang cerah."}
+{"key":"1996","src":"0d13b8f5b266cda7","status":"draft","text":"Lihat karaktermu di gurun gersang Thanalan."}
+{"key":"2001","src":"39f17ec6ebcf3cec","status":"draft","text":"MULAI"}
+{"key":"2003","src":"600eaefa428d9f3c","status":"draft","text":"KONFIGURASI SISTEM"}
+{"key":"2008","src":"3fe3f2b2cd040ccb","status":"draft","text":"Demo dan Judul A Realm Reborn"}
+{"key":"2010","src":"71f2829caa00489e","status":"draft","text":"Pilih Karakter"}
+{"key":"2011","src":"4424386808d8734b","status":"draft","text":"FILM & JUDUL"}
+{"key":"2012","src":"c6af67ac8f7e0443","status":"draft","text":"Demo dan Judul Heavensward"}
+{"key":"2013","src":"7d67fdbcad0b40f8","status":"draft","text":"Demo dan Judul Stormblood"}
+{"key":"2014","src":"20519fa9c4d155b8","status":"draft","text":"Demo dan Judul Shadowbringers"}
+{"key":"2015","src":"c51fb9b52aac0ff0","status":"draft","text":"RAS"}
+{"key":"2016","src":"68cf9218d6057b3d","status":"draft","text":"KLAN"}
+{"key":"2017","src":"bb22b38ee3afc8bf","status":"draft","text":"HARI LAHIR"}
+{"key":"2022","src":"cfbd1b37dc3f55ca","status":"draft","text":"Demo dan Judul Endwalker"}
+{"key":"2023","src":"0914673986213ad3","status":"draft","text":"Demo dan Judul Dawntrail"}
+{"key":"2027","src":"5216ca939b296cc0","status":"draft","text":"Karakter Baru"}
+{"key":"2028","src":"cb6b19a9434c1195","status":"draft","text":"Karakter Tersimpan"}
+{"key":"2030","src":"aa752dd0263e7e67","status":"draft","text":"Pilih World"}
+{"key":"2035","src":"dea25b0d5e40e575","status":"draft","text":"Nama Depan"}
+{"key":"2036","src":"f762da05f4d47af5","status":"draft","text":"Nama Belakang"}
+{"key":"2037","src":"c0bf75bd78bf9572","status":"draft","text":"Ubah"}
+{"key":"2038","src":"0be57f3e2869a9e5","status":"draft","text":"Nama Karakter"}
+{"key":"2039","src":"22ee4a9bc2fdc0f1","status":"draft","text":"Pilih nama lain."}
+{"key":"2040","src":"99f8e10e3ae4c31d","status":"draft","text":"Nama Retainer"}
+{"key":"2041","src":"22ee4a9bc2fdc0f1","status":"draft","text":"Pilih nama lain."}
+{"key":"2043","src":"0149cef809ccd736","status":"draft","text":"Membuat nama depan dan nama belakang acak menurut kebiasaan penamaan di dunia game. Hasilnya masih bisa kamu ubah sesukamu."}
+{"key":"2044","src":"5fdd09ecbb340e3c","status":"draft","text":"Muat data penampilan yang tersimpan?"}
+{"key":"2045","src":"122c63ccba70cc39","status":"draft","text":"Kamu memilih <string(lstr1)> sebagai World awalmu. Lanjutkan?"}
+{"key":"2046","src":"82354e5940ded4ca","status":"draft","text":"Pilih Lain"}
+{"key":"2047","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"2050","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2051","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2052","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"2053","src":"c1c1009d3f37ec05","status":"draft","text":"Perbarui"}
+{"key":"2056","src":"7e19da36c52492e6","status":"draft","text":"PENYESUAIAN KARAKTER"}
+{"key":"2059","src":"9ae93dcdc8fa87a7","status":"draft","text":"RINCIAN PEMASANGAN"}
+{"key":"2063","src":"67bc484430fe87ba","status":"draft","text":"Acak"}
+{"key":"2070","src":"9e471951a1b4106e","status":"draft","text":"Lingkungan"}
+{"key":"2071","src":"0dfd8feb99c09519","status":"draft","text":"Fajar"}
+{"key":"2072","src":"66c33cf7da992961","status":"draft","text":"Siang"}
+{"key":"2073","src":"abd7160c1f46a064","status":"draft","text":"Senja"}
+{"key":"2074","src":"458c1fed57435404","status":"draft","text":"Malam"}
+{"key":"2075","src":"66c33cf7da992961","status":"draft","text":"Siang"}
+{"key":"2076","src":"458c1fed57435404","status":"draft","text":"Malam"}
+{"key":"2077","src":"053629ac44f9d35e","status":"draft","text":"Tanpa Aksesori Kepala/Wajah"}
+{"key":"2078","src":"cd41eb4729368d5e","status":"draft","text":"Lihat karaktermu tanpa perlengkapan di kepala, wajah, atau leher."}
+{"key":"2095","src":"49a97f3a1dfaadb9","status":"draft","text":"Pencahayaan 1"}
+{"key":"2096","src":"6ec4afa1269283b3","status":"draft","text":"Pencahayaan 2"}
+{"key":"2101","src":"dea25b0d5e40e575","status":"draft","text":"Nama Depan"}
+{"key":"2102","src":"f762da05f4d47af5","status":"draft","text":"Nama Belakang"}
+{"key":"2104","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2105","src":"860d7e0c6f945b1d","status":"draft","text":"Nama depan dan nama belakang masing-masing harus 2 sampai 15 karakter dan gabungannya tidak lebih dari 20 karakter. Hanya huruf dan apostrof yang bisa dipakai. Nama lengkap yang sudah ada tidak diperbolehkan."}
+{"key":"2106","src":"1f27a646dd5ccf02","status":"draft","text":"Membuat nama depan dan nama belakang acak menurut kebiasaan penamaan di dalam game. Hasilnya masih bisa kamu ubah sesukamu."}
+{"key":"2120","src":"a57b08a480b822a0","status":"draft","text":"Sebelumnya"}
+{"key":"2121","src":"e0d1b68224bf0b31","status":"draft","text":"Saat Ini"}
+{"key":"2122","src":"60acc53f13a5d1bf","status":"draft","text":"Gelap"}
+{"key":"2123","src":"dbcd5e7bb7a0f538","status":"draft","text":"Ringan"}
+{"key":"2124","src":"61520202f278a95a","status":"draft","text":"Warna Mata"}
+{"key":"2125","src":"dbcc93af91632a6d","status":"draft","text":"Mata Belang"}
+{"key":"2126","src":"4e975ac00d8c21e1","status":"draft","text":"Acak Penampilan"}
+{"key":"2127","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"2128","src":"1367986aa8ccd6eb","status":"draft","text":"Warna Rambut"}
+{"key":"2129","src":"6e517828c3d88ea3","status":"draft","text":"Highlight"}
+{"key":"2130","src":"2b3a97bc903eff81","status":"draft","text":"Status Ping"}
+{"key":"2133","src":"1600c960c50b4e0a","status":"draft","text":"Kembali ke Penampilan Saat Ini"}
+{"key":"2134","src":"4288ade73ff9d328","status":"draft","text":"Corak"}
+{"key":"2135","src":"fae1c6f105d6fca1","status":"draft","text":"Balik"}
+{"key":"2140","src":"1dce5d4494d54db0","status":"draft","text":"Impor Data Karakter"}
+{"key":"2141","src":"b9e6be26eccd3e6d","status":"draft","text":"Data karakter ditemukan. Pilih data yang ingin kamu impor."}
+{"key":"2144","src":"ae39b0c5df73db3a","status":"draft","text":"Klan/Jenis Kelamin"}
+{"key":"2146","src":"56a157b0776c38e3","status":"draft","text":"Data penampilan tidak ditemukan."}
+{"key":"2147","src":"735f9eea4a892b92","status":"draft","text":"Untuk memuat data penampilan <switch(lnum4,<sheet(Tribe,lnum3,0)> laki-laki,<sheet(Tribe,lnum3,1)> perempuan)> yang disimpan di slot <num(lnum2)> pada <settime(lnum1)><num(t_hour)>:<sec(t_min)> tanggal <if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)>, kamu harus memasang <sheet(ExVersion,lnum5,0)> dulu."}
+{"key":"2150","src":"742f0fa91c754a50","status":"draft","text":"Ekspor Data Karakter"}
+{"key":"2151","src":"917f394bb6c8730e","status":"draft","text":"Pilih slot simpan."}
+{"key":"2154","src":"ae39b0c5df73db3a","status":"draft","text":"Klan/Jenis Kelamin"}
+{"key":"2160","src":"04146de7a407ffc1","status":"draft","text":"Simpan data penampilan <switch(lnum2,<sheet(Tribe,lnum1,0)> laki-laki,<sheet(Tribe,lnum1,1)> perempuan)> ke slot <num(lnum3)>?"}
+{"key":"2161","src":"44f5e3fbec57be75","status":"draft","text":"Komentar"}
+{"key":"2162","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"2163","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"2164","src":"3f1a0253941876fe","status":"draft","text":"Muat data penampilan <switch(lnum4,<sheet(Tribe,lnum3,0)> laki-laki,<sheet(Tribe,lnum3,1)> perempuan)> yang disimpan di slot <num(lnum2)> pada <settime(lnum1)><num(t_hour)>:<sec(t_min)> tanggal <if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)>?"}
+{"key":"2165","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"2166","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"2167","src":"c1e96b20ae603a62","status":"draft","text":"Muat data penampilan <switch(lnum4,<sheet(Tribe,lnum3,0)> laki-laki,<sheet(Tribe,lnum3,1)> perempuan)> <string(lstr2)> yang berasal dari World Versi 1.0, <string(lstr1)>?"}
+{"key":"2168","src":"64bd7321c61447c4","status":"draft","text":"Muat data penampilan <switch(lnum4,<sheet(Tribe,lnum3,0)> laki-laki,<sheet(Tribe,lnum3,1)> perempuan)> yang disimpan di slot <num(lnum2)> Versi 1.0?"}
+{"key":"2169","src":"4f9b1f9f283a18c5","status":"draft","text":"Timpa data penampilan <switch(lnum4,<sheet(Tribe,lnum3,0)> laki-laki,<sheet(Tribe,lnum3,1)> perempuan)> yang disimpan di slot <num(lnum2)> pada <settime(lnum1)><num(t_hour)>:<sec(t_min)> tanggal <if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)>?"}
+{"key":"2170","src":"f293c65a8972a1e8","status":"draft","text":"(Versi 1.0)"}
+{"key":"2171","src":"e6444f1afb3428d9","status":"draft","text":"(Versi β)"}
+{"key":"2174","src":"3b239c1b9f50790c","status":"draft","text":"Slot Simpanan <num(lnum1)>"}
+{"key":"2176","src":"0b25a1c418f59efb","status":"draft","text":"Simpan data penampilan?<br><br>Setelah disimpan, data penampilan bisa dipakai lagi saat membuat karakter lain."}
+{"key":"2177","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"2178","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"2179","src":"03f306188240f488","status":"draft","text":"Data rusak atau formatnya berbeda.<br>Tidak bisa dimuat."}
+{"key":"2180","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"2181","src":"b39b62364f23d399","status":"draft","text":"Muat data penampilan? Progresmu saat ini akan hilang."}
+{"key":"2182","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"2183","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"2184","src":"4a8f8981150c911a","status":"draft","text":"Data disimpan."}
+{"key":"2185","src":"19b9455ce71a631f","status":"draft","text":"Gagal menyimpan."}
+{"key":"2187","src":"3e9d7509a7bf28c0","status":"draft","text":"Simpan data penampilan? Data ini bisa dipakai di benchmark maupun di game."}
+{"key":"2188","src":"661720e8e9479af5","status":"draft","text":"Data Tidak Kompatibel"}
+{"key":"2189","src":"60b2266de43daea6","status":"draft","text":"Data penampilan yang disimpan di slot <num(lnum2)> pada <settime(lnum1)><num(t_hour)>:<sec(t_min)> tanggal <if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> tidak kompatibel dengan versi benchmark saat ini. Apakah kamu ingin menimpanya?"}
+{"key":"2190","src":"c9a9639463c21952","status":"draft","text":"Video"}

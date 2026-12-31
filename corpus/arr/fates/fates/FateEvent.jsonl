@@ -1,0 +1,792 @@
+{"key":"7.0","src":"eadaf9ecbdb7e9fc","status":"draft","text":"Pemburu liar keparat! Mereka hendak menyembunyikan hasil buruannya, lalu kembali mengambilnya setelah kami pergi."}
+{"key":"7.1","src":"fa40627c5750ad5e","status":"draft","text":"Mereka harus dihentikan, apa pun taruhannya! Tolonglah, <if(gnum4,Nona,Tuan)>. Pinjamkan senjata Anda!"}
+{"key":"7.2","src":"f7b84a0348b28918","status":"draft","text":"Bantu merebut kembali kulit hasil buruan liar?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"7.4","src":"2ff5c94df63e85e2","status":"draft","text":"Semoga berhasil, dan semoga sang Matron memberkati Anda!"}
+{"key":"7.6","src":"8b5cf39f55f53eca","status":"draft","text":"Baiklah. Kami akan mengurusnya sendiri."}
+{"key":"8.0","src":"878adee280c9a75b","status":"draft","text":"Apakah ada kulit buruan yang berhasil Anda rebut kembali?"}
+{"key":"8.4","src":"170c504533d97ab4","status":"draft","text":"Terima kasih, petualang, tapi mungkin masih ada pemburu liar lain di daerah ini."}
+{"key":"8.6","src":"7d0a05af381e2cf7","status":"draft","text":"Daerah ini masih penuh pemburu liar. Coba temukan mereka sebelum sempat kabur!"}
+{"key":"9.0","src":"d6d96c68b8d0bce1","status":"draft","text":"Cepat, petualang! Kulit-kulit itu harus kita rebut sebelum disembunyikan para pemburu liar!"}
+{"key":"10.0","src":"c14dfad5a906c113","status":"draft","text":"Goblin-goblin busuk! Saya cuma berhenti untuk buang air di balik pohon, dan begitu kembali, dagangan saya sudah raib!"}
+{"key":"10.1","src":"b962a73d09e39be9","status":"draft","text":"Saya hanya pedagang sederhana, tak pandai bertarung. Bolehkah saya minta bantuan Anda merebut kembali sumber nafkah saya? Imbalannya pasti sepadan."}
+{"key":"10.2","src":"57b571c0965251e5","status":"draft","text":"Bantu merebut kembali barang dagangan yang dicuri?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"10.4","src":"230d5cca25fa7964","status":"draft","text":"Tunjukkan kepada mereka akibatnya berurusan dengan orang Ul'dah!"}
+{"key":"10.6","src":"3006f004134dce5a","status":"draft","text":"Kekejaman ini akan saya ingat, petualang!"}
+{"key":"11.0","src":"6c3df3ee1fdeeb64","status":"draft","text":"Apakah dagangan saya masih utuh?"}
+{"key":"11.4","src":"50a9aa5e2f61c95e","status":"draft","text":"Ya, tapi masih ada lagi... Masih banyak lagi. Saya mohon dengan sangat, kembalikan apa yang menjadi hak saya!"}
+{"key":"11.6","src":"e94bc34a98633d0e","status":"draft","text":"Lalu kenapa Anda malah mengobrol di sini!? Cari peti-peti saya!"}
+{"key":"12.0","src":"789c647cbcf9d5d5","status":"draft","text":"Cepatlah, sebelum goblin-goblin itu membawa kabur peti-peti saya!"}
+{"key":"13.0","src":"4bba2972380f93fd","status":"draft","text":"Batu gede yang kaubawa itu makan tempat banget di tasmu, ya. Gimana kalau kuambil saja, biar tasmu lega?"}
+{"key":"13.1","src":"215259b4e61ba97f","status":"draft","text":"Berikan pecahan golem kepada si pencari tambang?"}
+{"key":"13.4","src":"ebb6695dcf788b08","status":"draft","text":"Yap... Ini pas sekali. Kalau nemu lagi, aku nunggu di sini."}
+{"key":"13.6","src":"239486a6b1ae8acc","status":"draft","text":"Memangnya <italic(1)>kau<italic(0)> butuh batu tua begitu buat apa?"}
+{"key":"14.0","src":"638a44b4076c1c70","status":"draft","text":"Kau lihat 'kan, batu-batu golem itu saling tertarik macam gagak ke bangkai? Kurasa itu gara-gara ada logam di dalamnya."}
+{"key":"14.1","src":"929a50ec29d19f69","status":"draft","text":"Bawakan aku beberapa pecahan, nanti kubuktikan!"}
+{"key":"15.0","src":"c3fce83863ffdebc","status":"draft","text":"Ya, ini lebih dari cukup."}
+{"key":"16.0","src":"5d7a5ef7ac542e65","status":"draft","text":"Menurut para pengintai saya, sudah tidak ada pemburu liar di daerah ini. Untuk sekarang, ini sudah cukup. Terima kasih, petualang."}
+{"key":"17.0","src":"f0090ad6138d83ab","status":"draft","text":"Satu... Dua... Tiga... Perasaan bawaan saya lebih banyak dari ini... Ah, sudahlah. Tidak masalah. Harganya tinggal saya naikkan!"}
+{"key":"18.0","src":"8a7c54fcd7e9b08e","status":"draft","text":"Heh heh. Pecahan ini kubawa pulang ke gubukku dulu. Awas, jangan coba-coba ikuti aku!"}
+{"key":"19.0","src":"bd3d9be692a8641c","status":"draft","text":"S-saya...eh... Permisi..."}
+{"key":"19.1","src":"e93dea15c48df166","status":"draft","text":"Saya seharusnya ikut latihan kelompok untuk rekrutan Order of the Twin Adder...tapi party saya kurang...beberapa orang, dan..."}
+{"key":"19.2","src":"9e27b29980e47ea0","status":"draft","text":"Maukah Anda bergabung dengan saya? Cuma sebentar, kok."}
+{"key":"19.3","src":"7042343ad48ae477","status":"draft","text":"Temani rekrutan Twin Adder?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"19.6","src":"4af39f0c23a63ef8","status":"draft","text":"Seandainya ada cara mencari party yang mudah dan praktis..."}
+{"key":"20.0","src":"33eb9b9a438f70de","status":"draft","text":"Kalau bisa, seumur hidup aku tak mau lihat tree slug lagi!"}
+{"key":"20.1","src":"e5cfd55341e826ef","status":"draft","text":"Makhluk menjijikkan itu turun dari pohon-pohon tinggi, melahap semua bunga, lalu kabur lagi ke pucuk sebelum sempat kami tebas kepala berlendirnya."}
+{"key":"20.2","src":"66a839b057127145","status":"draft","text":"Peternak lebah bisa apa, coba? Tapi kau! Seekor slug (atau tiga puluh) jelas bukan tandingan orang setangguh dan secerdik <italic(1)>kau<italic(0)>. Bagaimana?"}
+{"key":"20.3","src":"8572a83cf63364e8","status":"draft","text":"Bantu para peternak lebah?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"20.4","src":"2fea5d56c9fbe923","status":"draft","text":"Oh, dan pas sekali waktunya! Lihat, mereka datang!"}
+{"key":"20.6","src":"2ec596630a38c121","status":"draft","text":"Tanpa bunga, bagaimana lebah kami bisa membuat madu...?"}
+{"key":"21.0","src":"21acad077a3c9c5d","status":"draft","text":"Tolong! Basmi slug-slug itu! Kasihanilah para lebah!"}
+{"key":"22.0","src":"7de0427ba09bdb9a","status":"draft","text":"Hei, kau! Lakukan sesuatu soal pemabuk kasar itu! Dia sudah tak terkendali!"}
+{"key":"22.1","src":"46e5ce894eaff846","status":"draft","text":"Bukan tanpa alasan dia dijuluki Spenser of the Bottomless Cup. Kurasa seumur hidup si tukang minum itu belum pernah sadar sehari pun."}
+{"key":"22.2","src":"c5c0da7172815b75","status":"draft","text":"Dan sekarang dia keranjingan menghajar muka siapa saja yang sekadar bernapas ke arahnya...termasuk aku. Kumohon, beri pelajaran pemabuk sialan itu!"}
+{"key":"22.3","src":"3c6db532e4517c53","status":"draft","text":"Hadapi Spenser?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"22.6","src":"447f4c02ab371f77","status":"draft","text":"Lalu siapa yang akan menyelamatkan kami!?"}
+{"key":"23.0","src":"818cdd695fdcc231","status":"draft","text":"Entah sampai kapan aku sanggup bertahan!"}
+{"key":"24.0","src":"0c917968f94c7c2d","status":"draft","text":"Masuk ke Redbelly Hive?"}
+{"key":"24.1","src":"2bbdbd99d95907f3","status":"draft","text":"Lewati gerbang?"}
+{"key":"25.0","src":"3174cf8185136858","status":"draft","text":"Pengintai kami melaporkan bahwa pedagang goblin bertemu dengan gerombolan pemburu liar di perkemahan dekat sini, untuk merundingkan jual beli kulit hasil buruan haram."}
+{"key":"25.1","src":"0f18dceaa74e1da6","status":"draft","text":"Tapi rupanya perundingan itu berjalan buruk, karena kedua pihak malah berkelahi. Ini kesempatan sempurna bagi kami untuk sekali tepuk dapat dua lalat."}
+{"key":"25.2","src":"89677ca4f5f0d835","status":"draft","text":"Petualang yang baik, maukah Anda membantu regu saya menyergap para penjahat itu?"}
+{"key":"25.3","src":"e46bd532c6614a5d","status":"draft","text":"Bantu Wood Wailers?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"25.4","src":"efed2d75bb5d2653","status":"draft","text":"Bagus sekali. Cepatlah ke perkemahan itu selagi mereka masih kacau-balau."}
+{"key":"25.6","src":"656b633efef1a9b7","status":"draft","text":"Jadi Anda mau berpangku tangan, membiarkan para penjahat itu menodai hutan? Sampai kapan pun saya takkan memahami petualang..."}
+{"key":"26.0","src":"fe39e2aa2198cc86","status":"draft","text":"Tunjukkan kepada para penjahat itu bahwa tak ada tempat bagi mereka di hutan kita!"}
+{"key":"31.0","src":"749204de9a948380","status":"draft","text":"Petualang! Oh, tak kusangka aku bakal sesenang ini melihat orang sepertimu!"}
+{"key":"31.1","src":"6314617f90147aec","status":"draft","text":"Imp-imp terkutuk itu! Bukan cuma mencuri madu dari semua sarang kami, mereka juga membunuhi lebah kami yang berharga."}
+{"key":"31.2","src":"230be2fc3fa0df3a","status":"draft","text":"Kumohon, pinjamkan senjatamu!"}
+{"key":"31.3","src":"d198d00dc57b8231","status":"draft","text":"Bantu para peternak lebah?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"31.6","src":"64901f561cbc7b54","status":"draft","text":"Bayangkan semua pemabuk liar yang bakal keluyuran ke hutan kalau tak kebagian mead! Tolong pikirkan lagi!"}
+{"key":"32.0","src":"99ea60be5894e56e","status":"draft","text":"Jeruknya sudah dipetik dan masuk peti semua. Sekarang tinggal menunggu karavan datang mengambilnya..."}
+{"key":"32.1","src":"5b6d1597f3b023fc","status":"draft","text":"Masalahnya, karavan itu belum kelihatan batang hidungnya, padahal sudah terdengar tikus-tikus mencakar keluar dari bawah batu. Sebentar lagi mereka pasti masuk ke peti."}
+{"key":"32.2","src":"8bc1683b5f6f1b04","status":"draft","text":"Saya mohon, <if(gnum4,Nona,Tuan)>! Maukah Anda membantu saya mengusir tikus-tikus dari jeruk saya sampai chocobo-chocobonya datang?"}
+{"key":"32.3","src":"f19e830120e3633c","status":"draft","text":"Bantu petani itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"32.6","src":"690d31cff2e01f75","status":"draft","text":"Berarti satu panen lagi melayang..."}
+{"key":"33.0","src":"d5f81933d07428d3","status":"draft","text":"Dengar baik-baik, petualang. Bandit Qiqirn menculik beberapa penduduk Highbridge dan berniat menjual mereka kepada kaum Amalj'aa untuk dijadikan tempered."}
+{"key":"33.1","src":"44742fc0e21a2811","status":"draft","text":"Begitu seseorang menjadi tempered, jiwanya hilang dan tubuhnya tinggal cangkang kosong yang hanya menuruti perintah primal Ifrit."}
+{"key":"33.2","src":"956a6c56ccebeb10","status":"draft","text":"Kita harus menghentikan jual beli keji ini dan menyelamatkan para penduduk sebelum mereka dibawa ke Bowl of Embers."}
+{"key":"33.3","src":"ce8503ff1e51ddb2","status":"draft","text":"Maukah kamu membantu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"33.6","src":"726321d18c753c1a","status":"draft","text":"Kalau begitu, Brass Blades akan bertarung sendiri."}
+{"key":"35.0","src":"922c2c349cf646f4","status":"draft","text":"Dengarkan! Kurang dari setengah jam lagi, Maelstrom akan memulai serangkaian latihan tempur."}
+{"key":"35.1","src":"a67bab7bb59407d8","status":"draft","text":"Sekelompok rekrutan baru akan mencoba mempertahankan pos ini dari serbuan kekaisaran gadungan, dan hasilnya hampir pasti menyedihkan."}
+{"key":"35.2","src":"3b96dc15a22a4235","status":"draft","text":"Kalau mau, silakan bergabung dengan mereka. Neraka, kalau kau yang di depan, siapa tahu anak-anak bawang itu belajar sedikit soal kerja sama."}
+{"key":"35.3","src":"49a637c06b164e8a","status":"draft","text":"Ikuti latihan?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"35.6","src":"15752771bdd3d81c","status":"draft","text":"Kalau begitu, menyingkirlah. Aku tak mau ada penonton yang mengganggu pasukanku."}
+{"key":"36.0","src":"166c38fa213e7367","status":"draft","text":"Demi the Twelve! Ini 'kan petualang betulan! Aku lagi butuh bantuan nih, kalau kau memang mau menolong."}
+{"key":"36.1","src":"6c47778dc59ea346","status":"draft","text":"Begini, tugasku menggemburkan tanah kebun, biar akar pohon-pohon ini bisa bernapas lega. Tapi tiap kali melangkah, kakiku pasti kejeblos lubang tikus mol sialan."}
+{"key":"36.2","src":"c97b5ace87dc5922","status":"draft","text":"Kaki kiriku sudah pincang, dan jangan sampai yang kanan menyusul. Jadi kupikir, bagusnya cari petualang tulen buat menggebuk tikus-tikus mol brengsek itu. Gimana?"}
+{"key":"36.3","src":"c6935b723e6292a9","status":"draft","text":"Gebuk mereka?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"36.4","src":"1a509bc18864b227","status":"draft","text":"Benar kata bapakku! Petualang memang selalu bisa diandalkan buat membereskan dunia. Sudah, cukup ocehanku, sana mulai menggebuk!"}
+{"key":"36.6","src":"3590bfff9018ddda","status":"draft","text":"Benar kata bapakku... Petualang itu cuma bisa dipercaya sejauh kita bisa menendangnya."}
+{"key":"37.0","src":"f0f6b12056bcf64b","status":"draft","text":"Kata bapakku, tempat terbaik buat menggebuk tikus mol itu tepat di batok kepalanya."}
+{"key":"38.0","src":"abfd4ba2d8e102d0","status":"draft","text":"Tolong, bantulah saya. Saya sedang diburu kaum Amalj'aa, dan kalau tertangkap, mereka <italic(1)>pasti<italic(0)> membunuh saya."}
+{"key":"38.1","src":"f074b20a63fe5669","status":"draft","text":"Saya ditugaskan menyusup ke Zanr'ak dan mencuri rencana tempur mereka, tapi saya tertangkap dan dibawa ke Bowl of Embers untuk dijadikan tempered. Untungnya, saya berhasil kabur saat kereta yang mengangkut saya dan budak-budak lain tergelincir dari jalan."}
+{"key":"38.2","src":"2e6adc5f3f63cb39","status":"draft","text":"Saya memang sempat unggul beberapa langkah, tapi battle drake mereka cepat sekali mengendus jejak saya, dan sekarang para pengejar tinggal beberapa malm lagi. Saya harus mencapai aetheryte di Little Ala Mhigo untuk melaporkan temuan saya kepada komandan Immortal Flames, tapi rasanya saya takkan sanggup sendirian."}
+{"key":"38.3","src":"5b076508b9bd16b4","status":"draft","text":"Kawal pengintai itu ke Little Ala Mhigo?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"38.6","src":"80768c6ef062df72","status":"draft","text":"Berarti Anda menghukum mati saya...atau lebih buruk lagi, menjadi tempered."}
+{"key":"39.0","src":"67c8b711d6598e45","status":"draft","text":"Bisa minta waktunya sebentar, <if(gnum4,Nona,Tuan)>?"}
+{"key":"39.1","src":"6636e854646d0d89","status":"draft","text":"Ladang kami dipenuhi ocean roseling─makhluk mengerikan yang mencekik tanaman dan melukai para penggarap. Kami masih bisa melawan, tapi tiap kali satu ditebas, tiga lagi muncul menggantikannya!"}
+{"key":"39.2","src":"33fd8f7fd1681d87","status":"draft","text":"Kami akan sangat berterima kasih kalau Anda mau meminjamkan pedang untuk membersihkan ladang ini."}
+{"key":"39.3","src":"1cdec8f29c2d73dd","status":"draft","text":"Bantu para penggarap?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"39.4","src":"8df29689fd025bef","status":"draft","text":"Baik sekali Anda, <if(gnum4,Nona,Tuan)>. Lihat, 'kan? Itu mereka datang!"}
+{"key":"39.6","src":"7300756552c690d6","status":"draft","text":"Maaf, <if(gnum4,Nona,Tuan)>. Saya kira Anda pasti punya urusan yang lebih penting."}
+{"key":"40.0","src":"9cf150ffc35165a6","status":"draft","text":"Benar 'kan kata saya? Mati satu tumbuh tiga. Andai saja tanaman saya tumbuh sesubur itu!"}
+{"key":"41.0","src":"a58d69397132e533","status":"draft","text":"Kenapa!? Kenapa, coba!?"}
+{"key":"41.1","src":"b5d523c7f14f651d","status":"draft","text":"Buat apa galago mengincar tepungku!? Mereka 'kan tidak bisa memanggangnya jadi roti atau kue lemon! Tidak bisa...'kan?"}
+{"key":"41.2","src":"b22cbf497bc61db6","status":"draft","text":"Tapi tetap saja mereka menjarah lumbungku siang malam. Kalau begini terus, tak ada lagi yang bisa kujual di pasar, dan para lintah darat akan mengambil putriku satu-satunya... Tolong! Kumohon! Bantu aku mengusir hewan-hewan itu!"}
+{"key":"41.3","src":"f4d7fb83bb593801","status":"draft","text":"Bantu si pemilik kincir?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"41.4","src":"6f0f44456de9ba38","status":"draft","text":"Seribu terima kasih! Seribu kali seribu terima kasih! Andai aku bisa menemukan kata-kata yang cuk─ Oh! Mereka datang!"}
+{"key":"41.6","src":"94e8eca43cb4b1b3","status":"draft","text":"Mungkin nanti ada orang lain yang lewat dan bisa membantu..."}
+{"key":"42.0","src":"f9afea21b38cdf0a","status":"draft","text":"Kodok tebu keparat! Orang-orang pintar di Mealvaan's Gate mengira kodok itu bakal memakan belalang yang tiap tahun menyerbu ladang gandum, jadi mereka izinkan satu peti makhluk berlendir itu dilepas di Lower La Noscea."}
+{"key":"42.1","src":"2d04856bf731574b","status":"draft","text":"Bukan cuma tak mau makan belalang, mereka malah beranak-pinak lebih cepat dari kelinci. Tahu-tahu seluruh daerah ini sudah penuh sesak oleh monster jelek itu."}
+{"key":"42.2","src":"065ec075592e16d4","status":"draft","text":"Sekarang tiap hari kerjaku menangkap dan mengeluarkan isi perut kodok, atas suruhan orang-orang pintar sialan yang memulai semua kekacauan ini. Kerjanya lumayan, cuma kadang sepi sekali. Hei, kau tak keberatan menemaniku, 'kan?"}
+{"key":"42.3","src":"34769b4307b67c07","status":"draft","text":"Nah, begitu dong, <if(gnum4,Nona,Bung)>. Sekarang sana berangkat. Aku jaga di sini, memastikan tak ada orang lewat yang mengganggu kita."}
+{"key":"42.4","src":"b48ed1a6aede7480","status":"draft","text":"Hah? Kaukira kita bakal membelah kodoknya sama-sama? Lucu sekali kau!"}
+{"key":"43.0","src":"f9afea21b38cdf0a","status":"draft","text":"Kodok tebu keparat! Orang-orang pintar di Mealvaan's Gate mengira kodok itu bakal memakan belalang yang tiap tahun menyerbu ladang gandum, jadi mereka izinkan satu peti makhluk berlendir itu dilepas di Lower La Noscea."}
+{"key":"43.1","src":"b91cdc02cfc834f9","status":"draft","text":"Sekarang tiap hari kerjaku menangkap dan mengeluarkan isi perut kodok, atas suruhan orang-orang pintar sialan yang memulai semua kekacauan ini. Kerjanya lumayan, cuma kadang sepi sekali. Hei, kau tak keberatan menemaniku, 'kan?"}
+{"key":"43.2","src":"5ed0bb86fa319504","status":"draft","text":"Habiskan hari menangkap dan membelah kodok?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"43.4","src":"4301f050bfc5df90","status":"draft","text":"Nah, begitu dong, <if(gnum4,Nona,Bung)>. Sekarang sana berangkat. Aku jaga di sini, memastikan tak ada orang lewat yang mengganggu kita. Hah? Kaukira kita bakal membelah kodoknya sama-sama? Lucu sekali kau!"}
+{"key":"43.6","src":"2a1d7ff30cb0b540","status":"draft","text":"Kalau begitu, jangan ganggu. Aku masih harus membelah kodok."}
+{"key":"45.0","src":"4accd90fe3fa0696","status":"draft","text":"Inti... Tiang tak bisa dipancang tanpa inti earth sprite..."}
+{"key":"45.1","src":"894576d4716a68f9","status":"draft","text":"Inti mengeraskan tanah... Membuat tiang kokoh... Kau punya inti?"}
+{"key":"45.2","src":"6f989f53068f30bc","status":"draft","text":"Kumpulkan inti untuk para pekerja palu pancang?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"45.4","src":"81c1b88f212d0e3d","status":"draft","text":"Inti...berserakan... Inti...beterbangan..."}
+{"key":"45.6","src":"5ca2b7a457ed5b25","status":"draft","text":"Inti..."}
+{"key":"46.0","src":"52eb0e4bea935f0b","status":"draft","text":"Hei, kau. Apa Consortium yang mengirimmu? Bukan? Yah, tak jadi soal. Kau sudah ada di sini, dan kau akan membantuku. Setuju?"}
+{"key":"46.1","src":"7992cdfc2a395359","status":"draft","text":"Para berandal yang menduduki rumah bobrok itu mencuri muatanku yang berharga, dan kau harus mengambilnya kembali. Tugas yang tak terlalu berat untuk orang berbakat sepertimu, bukan?"}
+{"key":"46.2","src":"ecab8ad5f8beb18a","status":"draft","text":"Bantu saudagar itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"46.4","src":"ec48f4395a07bce1","status":"draft","text":"Bagus, bagus sekali. Sekarang cepatlah. Sebentar lagi aku ada janji minum teh dengan seorang wanita bangsawan, dan tak pantas kalau aku terlambat."}
+{"key":"46.6","src":"faf08ec4f69500f5","status":"draft","text":"Barangkali kau salah mengira perintahku sebagai pilihan?"}
+{"key":"47.0","src":"2ac5d71a6f087d9e","status":"draft","text":"Demi biji Thal! Entah leher siapa yang mesti kugorok, goblin-goblin itu, atau orang yang menendang mereka dari Ul'dah sampai ke Hammerlea!"}
+{"key":"47.1","src":"e1b83de4ddc4c9ee","status":"draft","text":"Sekarang si kerdil terkutuk itu berkeliaran mengacak-acak perbekalanku buat palu pancang, dan aku nggak sanggup menghentikan mereka. Nah, seandainya aku punya petualang..."}
+{"key":"47.2","src":"4151d115043091c1","status":"draft","text":"Bantu pekerja itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"47.4","src":"0170af5b1ff8a81f","status":"draft","text":"Jangan kasih ampun bajingan-bajingan kecil itu. Biar kapok."}
+{"key":"47.6","src":"bb9dd6227a0dcd86","status":"draft","text":"Ah, aku lupa. Yang bisa bicara cuma duit, ya? Tenang, duitku lebih dari cukup buat orang yang menghabisi gobbie-gobbie itu."}
+{"key":"48.0","src":"560995bea54a9b8b","status":"draft","text":"Bapakku... Dia dimakan 'bon."}
+{"key":"48.1","src":"ad33380907be20c4","status":"draft","text":"Sekarang aku mau mereka mati semua. Yang matanya jadi silang, kayak di pertunjukan gambar. Dulu Bapak suka ajak aku nonton pertunjukan gambar...sebelum dia dimakan. Sama 'bon."}
+{"key":"48.2","src":"95746c00ad464990","status":"draft","text":"Bunuh beberapa 'bon?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"48.4","src":"3a55559830102ae4","status":"draft","text":"Awas, jangan sampai dimakan!"}
+{"key":"48.6","src":"5e35888a367e0628","status":"draft","text":"\\<merintih><br>Suatu hari nanti, kalau sudah besar, aku bakal bunuh 'bon sendiri! Lihat saja!"}
+{"key":"49.0","src":"74a30d77504b5ded","status":"draft","text":"Anda petualang, ya? Yah, apa boleh buat."}
+{"key":"49.1","src":"0781afa18878e4c2","status":"draft","text":"Anda lihat orang di sana itu? Yang besar. Kapten kapal niaga dari Radz<-->at<-->Han menemukannya menyelundup di bawah geladak. Waktu kapal itu berlabuh di Quay ini, si badan besar kami bawa ke darat untuk ditanyai..."}
+{"key":"49.2","src":"3637184084f7c541","status":"draft","text":"...eh, dia malah menghajar anak buah saya! Untuk orang yang dua pekan meringkuk di sudut gelap, tenaganya sungguh sulit dipercaya. Kami butuh bantuan untuk menenangkannya."}
+{"key":"49.3","src":"cad211bbe11fcf7f","status":"draft","text":"Bantu para penjaga Quay?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"49.6","src":"5a2c04811ca7a149","status":"draft","text":"Ya... Saya takkan menyalahkan keputusan Anda. Orang waras mana pun takkan mau berurusan dengan <italic(1)>makhluk<italic(0)> itu."}
+{"key":"50.0","src":"efa8a83be2135c1b","status":"draft","text":"Inti...?"}
+{"key":"50.4","src":"5ca2b7a457ed5b25","status":"draft","text":"Inti..."}
+{"key":"50.6","src":"360145ed5fe7357a","status":"draft","text":"Kau bawa inti...aku beri uang... Mudah..."}
+{"key":"51.0","src":"aee77868d97828b2","status":"draft","text":"Sudah kauambil peti-petiku? Aku ada janji, tahu. Dengan wanita bangsawan. Akan ada teh."}
+{"key":"51.4","src":"bd46f41ab50055f7","status":"draft","text":"Cuma ini? Aku yakin seharusnya lebih banyak. Jauh lebih banyak. Ya. Nah, kembalilah ke medan laga, <if(gnum4,Nona,Bung)>."}
+{"key":"51.6","src":"f0792acb09cc5648","status":"draft","text":"Tunggu apa lagi!? Tehnya! Tehnya makin dingin!"}
+{"key":"52.0","src":"5ca2b7a457ed5b25","status":"draft","text":"Inti..."}
+{"key":"53.0","src":"0685a56552e10fa8","status":"draft","text":"Aku tak punya waktu untuk ini. Teh dan wanita bangsawan sudah menunggu! Belum kusebutkan, ya?"}
+{"key":"54.0","src":"f26bd44f44007bd2","status":"draft","text":"Anda tampaknya petualang yang cakap. Saya harus menyeberangi gurun ke Forgotten Springs membawa relik yang digali di Strike ini, tapi sulit membela diri kalau kedua tangan saya penuh."}
+{"key":"54.1","src":"534c43617b521ba5","status":"draft","text":"Gurun ini kelihatannya tak bernyawa, padahal penuh makhluk yang bersembunyi di bawah pasir, menunggu mangsa masuk perangkap. Belum lagi kaum Amalj'aa..."}
+{"key":"54.2","src":"43a13437fc820745","status":"draft","text":"Jadi, bagaimana? Antarkan saya dengan selamat ke Forgotten Springs, dan Anda akan saya beri imbalan besar."}
+{"key":"54.3","src":"1930c25e2a1fc966","status":"draft","text":"Kawal anggota Stone Torches?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"54.6","src":"437b9c927a708e9b","status":"draft","text":"Baiklah. Rupanya para pelanggan saya harus menunggu."}
+{"key":"55.0","src":"ce7b089d1425fb23","status":"draft","text":"Sumpah, tiap angkatan rekrutan yang dikirim Barracudas lebih parah dari sebelumnya. Tiga orang sudah terpaksa kupulangkan karena <italic(1)>tak berhenti menangis<italic(0)>."}
+{"key":"55.1","src":"ec53feedc97e834d","status":"draft","text":"Andai saja aku punya lebih banyak orang sepertimu. Yang pedangnya tajam, dan otaknya sama tajamnya."}
+{"key":"55.2","src":"83a9f8a923a3b4c9","status":"draft","text":"Aku tahu. Bagaimana kalau kautunjukkan kepada anak-anak bawang penakut ini cara prajurit sejati bertarung? Imbalannya sepadan."}
+{"key":"55.3","src":"8107b12882fe50db","status":"draft","text":"Gembleng mereka?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"55.4","src":"69ad99374e018545","status":"draft","text":"Hah hah hah! Dengar itu, kecoak-kecoak? Bersiaplah, bokong kalian bakal disajikan di atas nampan perak! Sekarang, berbaris!"}
+{"key":"55.6","src":"026924fa4c47ac7b","status":"draft","text":"\\<menghela napas><br>Yah, mereka juga takkan jadi lawan yang berarti buatmu."}
+{"key":"56.0","src":"3832eab2d2553864","status":"draft","text":"Syukur kepada the Twelve kau datang di saat yang tepat!"}
+{"key":"56.1","src":"3b9d4be6f5f5a079","status":"draft","text":"Anselm dan Fiebras mau saling bunuh lagi! Semua gara-gara pelayan kedai itu. Dua-duanya naksir, dan tak satu pun mau mengalah...padahal sebenarnya gadis itu muak pada keduanya, dan cuma meladeni mereka karena itu pekerjaannya."}
+{"key":"56.2","src":"43d740ffcd1490dc","status":"draft","text":"Mereka berdua anak baik...kalau tak sedang mabuk, tapi aku takut birahi mereka pada gadis itu berakhir dengan salah satunya mati! Sudah kucoba menenangkan mereka dengan kata-kata, tapi percuma. Tinggal satu jalan keluar─baja."}
+{"key":"56.3","src":"ea358bff8deb903a","status":"draft","text":"Hajar mereka berdua sampai jinak?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"56.6","src":"f47e4d259a016b98","status":"draft","text":"Ini takkan berakhir baik... Hari ini kau telah menghukum mati seseorang. Semoga hati nuranimu tenang."}
+{"key":"57.0","src":"8f2dbaf6c41b5465","status":"draft","text":"Wanita itu bukan mengalahkanku. Aku cuma datang tanpa persiapan."}
+{"key":"57.1","src":"5b3d47f425e22866","status":"draft","text":"Waktu bangun tadi pagi, tak terpikir olehku bakal ditantang duel oleh wanita judes yang menyimpan dendam sebesar peiste. Tapi mana mungkin kutolak...apalagi semua orang menonton dan nama baikku dipertaruhkan. Aku ini boleh apa saja, asal bukan pengecut."}
+{"key":"57.2","src":"b4c19f94b1882d43","status":"draft","text":"Dan beginilah jadinya. Aku babak belur, sementara kucing neraka itu duduk di sana sambil menyeringai. Kelakuannya kelewatan, dan aku berniat memberinya pelajaran. Cuma, kali ini pakai sedikit bantuan. Bagaimana?"}
+{"key":"57.3","src":"c28b4aedac9ea156","status":"draft","text":"Tantang Grishild the Ungood?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"57.6","src":"81faf3c098516b8a","status":"draft","text":"Kau bukan pengecut, 'kan?"}
+{"key":"58.0","src":"d9a93c52c21f5c44","status":"draft","text":"Dengarlah, semuanya! Maelstrom mengadakan latihan tempur di De Nevelle Checkpoint. Semua petualang dipersilakan ikut."}
+{"key":"59.0","src":"88cad3016aa719bc","status":"draft","text":"Kelihatannya kau sudah kenyang pengalaman, <if(gnum4,Nona,Bung)>. Mau mengajari anak-anak bawang penakut ini satu dua hal soal bertempur?"}
+{"key":"60.0","src":"171ae71abd03420e","status":"draft","text":"Saya mohon, <if(gnum4,Nona,Tuan)>! Maukah Anda membantu saya menjauhkan tikus-tikus terkutuk ini dari jeruk saya sampai karavan chocobo datang?"}
+{"key":"61.0","src":"36836aa334782f68","status":"draft","text":"Galago! Galago! Bagaimana aku bisa mengantar gandumku ke pasar kalau Grey Fleet diserbu...diserbu...galago!?"}
+{"key":"62.0","src":"61817d6f372d6424","status":"draft","text":"Yarzon-yarzon itu takkan bisa merebut Hammers! Selama aku masih di sini!"}
+{"key":"63.0","src":"0b56377018e05e48","status":"draft","text":"Kalau goblin-goblin terkutuk itu berani menyentuh roda gigiku, aku bakal...bakal... Yah, nanti kupikirkan!"}
+{"key":"64.0","src":"4339b71b5c36da65","status":"draft","text":"Orobon-orobon itu berulah lagi! Jangan biarkan mereka memakan ikan muda lagi, atau musim depan tak ada yang tersisa untuk ditangkap!"}
+{"key":"65.0","src":"1bdf8678d9be5aec","status":"draft","text":"Bapakku... Dia dimakan 'bon. Sekarang aku mau ikan-ikan itu mati semua. Kakak bisa bikin mereka mati semua?"}
+{"key":"66.0","src":"5ec9bf306265ef2e","status":"draft","text":"Ah, petualang. Dan matanya pun menyala-nyala. Api seperti itulah yang kami butuhkan."}
+{"key":"66.1","src":"b51513003041f1ef","status":"draft","text":"Saya datang ke luar perkemahan Amalj'aa karena desas-desus tentang komandan baru mereka. Ternyata bukan cuma komandannya sudah tiba, kadal-kadal busuk itu juga sedang bersiap menyerbu Ul'dah!"}
+{"key":"66.2","src":"f5730227aa4ae504","status":"draft","text":"Permintaan bala bantuan sudah dikirim lewat linkshell, tapi mereka baru tiba beberapa jam lagi, dan saat itu semuanya sudah terlambat. Musuh harus dihentikan sebelum bergerak. Karena kami kalah jauh dalam jumlah, saya yakin satu-satunya jalan adalah meruntuhkan semangat mereka: hancurkan perbekalannya, dan tumbangkan pemimpinnya."}
+{"key":"66.3","src":"bdc6dbedbf18caee","status":"draft","text":"Bantu Immortal Flames?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"66.6","src":"1575ecee460d519f","status":"draft","text":"Kalau begitu, segeralah tinggalkan daerah ini, karena sebentar lagi di sini akan kacau-balau."}
+{"key":"67.0","src":"c7fd391ead0b7ef3","status":"draft","text":"Dugaanku benar! Berdirilah cukup lama di gurun, pasti ada petualang yang mampir. Jadi, bolehkah kuanggap kau sedang mencari pekerjaan? Aku peneliti alam yang mempelajari aura sihir dari Sunken Temple of Qarn, dan aku yakin aura itulah yang menggerakkan golem batu penjaga pintunya."}
+{"key":"67.1","src":"c591e33824574381","status":"draft","text":"Kalau aku tahu cara mengganggu aura itu, mungkin semua penjaganya bisa kulumpuhkan, sehingga reruntuhan itu terbuka bagi para cendekiawan sepertiku. Tapi untuk itu, aku butuh jantung para penjaga itu dulu, supaya bisa kupelajari cara kerjanya."}
+{"key":"67.2","src":"940091e7a0f63cee","status":"draft","text":"Kumpulkan soulstone untuk peneliti alam itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"67.4","src":"09d5271c19ef824f","status":"draft","text":"Oh, sudah kuduga rencanaku bakal berhasil!"}
+{"key":"67.6","src":"61b8951ba8d058fa","status":"draft","text":"Kau tega menelantarkan wanita yang butuh pertolongan? Apa kata orang-orang baik di Adventurers' Guild nanti!?"}
+{"key":"68.0","src":"71786f1905d451e9","status":"draft","text":"Di dalam setiap penjaga batu ada soulstone yang menghidupkan batu mati itu. Aku butuh batu-batu itu untuk mempelajari cara memadamkan api kehidupan di dalamnya."}
+{"key":"69.0","src":"e04a1b13f0f60de3","status":"draft","text":"Kau membawakan sesuatu untukku, bukan?"}
+{"key":"69.4","src":"34deabaea582fe85","status":"draft","text":"Ca... Cahaya ini... Menyala begitu terang, tapi tak panas sama sekali. Sihir gelap macam apa yang kusaksikan ini...? Oh, maaf. Ya, bagus sekali. Spesimen ini cocok, tapi aku takkan menolak kalau kau membawakan lebih banyak."}
+{"key":"69.6","src":"bcabd33bc9a1f90f","status":"draft","text":"Tapi kenapa!? Kau cuma petualang. Mana mungkin kau memahami misteri rumit di dalam soulstone! Serahkan semuanya kepadaku! Kepadaku!"}
+{"key":"70.0","src":"83f477b3ea16a7a0","status":"draft","text":"Tolong, Kak. Adik bayiku lapar, tapi Ibu terlalu lemah untuk menyusuinya. Ayah pergi sebelum aku berumur tiga tahun, dan Kakek meninggal pekan lalu di Copperbell Mines. Kakak perempuanku pindah ke rumah saudagar kaya dan tak pernah menjenguk lagi, sedangkan abangku seharian berbaring di pojok dengan pipa somnus-nya... Kalau Kakak bisa berbagi sedikit makanan..."}
+{"key":"70.1","src":"e6a26bab1fe24c8f","status":"draft","text":"Daun kaktus pun tak apa-apa..."}
+{"key":"70.2","src":"b9b61afad0f140bb","status":"draft","text":"Tolong gadis malang itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"70.4","src":"44223d15611f6ea2","status":"draft","text":"Semoga the Twelve memberkati Kakak!"}
+{"key":"70.6","src":"4d98d0ac8041d70e","status":"draft","text":"\\<terisak> Berarti harus kembali ke kedai lagi..."}
+{"key":"71.0","src":"994903ffde9376ad","status":"draft","text":"Tolong! Adik bayiku bakal mati kelaparan kalau tak dapat makanan! Apa saja boleh. Daun kaktus juga boleh!"}
+{"key":"72.0","src":"3067acb75cffbfc1","status":"draft","text":"Kakak menemukan daunnya?"}
+{"key":"72.4","src":"2fe14fd5d6cd6278","status":"draft","text":"Terima kasih! Tapi, Kak... Boleh aku minta lagi?"}
+{"key":"72.6","src":"ef327e56d2d6f55f","status":"draft","text":"Tapi adik bayiku!"}
+{"key":"73.0","src":"fa9e54bea00f4924","status":"draft","text":"Hei, kau. Kaukah pengawal yang dijanjikan Tuan Gegeruju?"}
+{"key":"73.1","src":"25bb5e51c87ef4e8","status":"draft","text":"...Ehm, klienku sudah menunggu di Hidden Falls, dan aku mulai lelah kepanasan begini."}
+{"key":"73.2","src":"a522476d8a5589e9","status":"draft","text":"Sepertinya ada pula yang membuntutiku─gangguan yang lumrah bagi orang dengan...ehm, pekerjaan sepertiku."}
+{"key":"73.3","src":"5f8db379dd6329f1","status":"draft","text":"Kawal wanita itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"73.6","src":"5eef49ee6f1fb127","status":"draft","text":"Kau <italic(1)>bukan<italic(0)> pengawalnya? Kalau begitu kau beruntung, waktu yang kita habiskan untuk mengobrol ini tidak kutagihkan."}
+{"key":"74.0","src":"ef161e7ac25e5253","status":"draft","text":"Tak sampai sepekan berlalu tanpa upaya konyol dari Qiqirn setempat untuk menyerbu Highbridge dan mencuri perbekalan yang rutin dikirim dengan kapal udara."}
+{"key":"74.1","src":"e1a157b16fa64d1d","status":"draft","text":"Itulah sebabnya kami, Brass Blades, berjaga tanpa henti. Tugas kami memastikan warga di sini bisa bekerja tanpa takut diserang."}
+{"key":"75.0","src":"1101beaf7bc90de4","status":"draft","text":"Highbridge memang berbahaya, apalagi Qiqirn dan Amalj'aa selalu mengincar jembatan ini..."}
+{"key":"75.1","src":"79e929a11ef44571","status":"draft","text":"Tapi kesusahan satu orang itu rezeki orang lain. Aku mau untung besar di sini, mumpung pedagang lain berdesakan di tempat aman macam Drybone dan Golden Bazaar."}
+{"key":"75.2","src":"c179740d2b152bef","status":"draft","text":"Dan selagi mereka duduk manis berbagi untung, petiku bakal penuh emas...selama Brass Blades bisa menjaga keamanan, tentunya."}
+{"key":"76.0","src":"c5543ebeafb900f3","status":"draft","text":"Tak seperti penjaja cerewet di sana itu, aku tak sebodoh itu untuk percaya segerombolan pedang bayaran bisa mencegah beast tribe menguasai jembatan ini."}
+{"key":"76.1","src":"f8ea7202820ff377","status":"draft","text":"Cuma soal waktu sampai mereka berhasil menculik beberapa anak kami lagi. Ya, kau tak salah dengar. Bukan cuma perbekalan yang diincar tikus-tikus sialan itu."}
+{"key":"77.0","src":"0711105a9d9ff4f7","status":"draft","text":"Satu kemenangan lagi di balik sabuk Kapten!"}
+{"key":"77.1","src":"57b424e7105fd9ae","status":"draft","text":"Dan di balik sana sudah ada banyak kemenangan. Saya tahu. Saya pernah melihatnya."}
+{"key":"78.0","src":"4fbb5ffb8e47abc6","status":"draft","text":"Regu saya tak ubahnya sebuah mesin."}
+{"key":"78.1","src":"76ed0f05cb653f45","status":"draft","text":"Tiap bagiannya saling mengunci, dan paling lancar kalau diminyaki dengan baik...kalau Anda paham maksud saya."}
+{"key":"78.2","src":"c5c5a3a9fd62e31f","status":"draft","text":"Kalau Anda ingin bergabung, sayang sekali, saya harus mengecewakan Anda. Saya tidak butuh satu tangan lagi di tuas saya."}
+{"key":"79.0","src":"4ec16e94cbcbafe8","status":"draft","text":"Kadang Kapten mengizinkan saya mengoperasikan tuasnya."}
+{"key":"79.1","src":"f7e412d595d8030d","status":"draft","text":"Katanya saya ini insinyur berbakat."}
+{"key":"80.0","src":"08f68000c8cd7ac5","status":"draft","text":"Bagi yang datang ke Thanalan dari Black Shroud, Highbridge adalah kota pertama yang disinggahi. Bagi yang meninggalkan Thanalan, Highbridge adalah kota terakhir yang terlihat sebelum masuk hutan gelap."}
+{"key":"80.1","src":"3028b27a709b92b9","status":"draft","text":"Tak banyak tempat yang bisa mengaku sebagai awal yang baru sekaligus akhir yang pahit."}
+{"key":"81.0","src":"fa454d7a34740cf3","status":"draft","text":"Selamat datang di Highbridge. Hanya segelintir kota yang punya landasan kapal udara sendiri, dan kota kami salah satunya."}
+{"key":"81.1","src":"1e347c40cdeac9e0","status":"draft","text":"Ngarai tempat Yugr'am River mengalir tampak seperti terkikis selama berabad-abad, padahal sebenarnya baru terbentuk lima tahun lalu saat Calamity. Jembatannya langsung dibangun setelah itu, untuk menyambung kembali Royal Allagan Sunway dengan Lumberline yang menuju Gridania."}
+{"key":"82.0","src":"484933fcce5676b0","status":"draft","text":"Maaf, kapal udara yang singgah di Highbridge khusus untuk mengangkut perbekalan, dan sesekali peneliti alam dari Arrzaneth Ossuary yang datang mempelajari reruntuhan Invisible City."}
+{"key":"82.1","src":"e058acfe2a1778a0","status":"draft","text":"Kalau Anda ingin naik kapal udara, bagaimana kalau ke landasan di Ul'dah atau Gridania?"}
+{"key":"83.0","src":"a9bbb58b1a588b43","status":"draft","text":"Dengar! Kau bisa mendengarnya? Jeritan yang naik dari dasar ngarai!"}
+{"key":"83.1","src":"5008c56427d9fbc6","status":"draft","text":"Orang-orang Brass Blades bilang itu cuma angin, tapi ratapan itu kudengar juga di malam-malam saat sehelai daun pun tak bergerak. Sebentar lagi mereka bakal percaya. Saat pasukan mayat hidup berbaris dari Invisible City dan merebut negeri kita!"}
+{"key":"84.0","src":"d4c463c28c48a1d5","status":"draft","text":"Lenyap... Semuanya dicuri tikus-tikus itu."}
+{"key":"84.1","src":"385196184346aaa5","status":"draft","text":"Bagaimana ini bisa terjadi... Kami takkan lengah lagi. Saya bersumpah demi kehormatan saya!"}
+{"key":"85.0","src":"cd8d1d75fbf80d98","status":"draft","text":"Tuas, tuas, tuas! Apa cuma itu isi kepalanya? Orang-orang direnggut dari keluarganya! Mata pencaharian hancur!"}
+{"key":"85.1","src":"804d8085b1b2d0a1","status":"draft","text":"Andai Kapten tidak setampan itu, detik ini juga dia saya tinggalkan!"}
+{"key":"86.0","src":"5d8e5bb417779a39","status":"draft","text":"Tampaknya mesin saya yang diminyaki dengan baik itu...macet."}
+{"key":"86.1","src":"0f73c7bbe9ae2c22","status":"draft","text":"Mungkin tuasnya perlu digoyang sedikit lagi. Dan minyak. Jauh lebih banyak minyak."}
+{"key":"87.0","src":"55c2caf99b0fc592","status":"draft","text":"Kita kalah, ya?"}
+{"key":"87.1","src":"e3c6f92b454e7488","status":"draft","text":"Yah, berarti malam ini dia pasti mau tuasnya disetel ulang."}
+{"key":"88.0","src":"61cf6aa291ddc63d","status":"draft","text":"Oh, aku harus bagaimana!? Mead ini harus sampai di Sanctum of the Twelve sebelum upacara, kalau tidak, Monsinyur bakal menendang pan─ Ah, memenggal kepalaku. Kepalaku!"}
+{"key":"88.1","src":"c02009d930331559","status":"draft","text":"Tapi dengan semua gnat yang mengerubung karena bau manis madunya, mana mungkin aku sampai di sana dengan tubuh utuh!"}
+{"key":"88.2","src":"714a53e417a81d6f","status":"draft","text":"Kalau tak merepotkan, maukah kau mengawalku? Kubayar dengan sebagian uang dari Monsinyur."}
+{"key":"88.3","src":"13bce5e37c1b0d16","status":"draft","text":"Kawal kurir itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"88.6","src":"5bb2fcb7d50f64ff","status":"draft","text":"Yah, sengatan gnat mungkin tak sesakit hukuman yang menantiku kalau mead ini terlambat sampai..."}
+{"key":"89.0","src":"312fd3ac8825a774","status":"draft","text":"Kami nggak pernah maksa siapa pun hidup begini. Yang nggak tahan sama panggilan laut dalam sudah lama meninggalkan kami orang darat ini, dan kudoakan mereka baik-baik saja."}
+{"key":"90.0","src":"ba626659a7d89dd6","status":"draft","text":"Kalau Laksamana mau percaya kami Salthounds sudah tobat dan kembali ke haluan lurus cuma gara-gara merebut kincir ini, biar saja si bodoh itu."}
+{"key":"91.0","src":"a1389c576ad361f4","status":"draft","text":"Nggak ada duit, nggak ada jarahan. Cuma kincir lapuk dan slug buat sarapan."}
+{"key":"91.1","src":"2579be8f9bf27293","status":"draft","text":"Mungkin bagusnya kujarah saja pos dagang para tikus di sebelah sana."}
+{"key":"92.0","src":"07f2ed5b191a5a12","status":"draft","text":"Kata Kapten, nggak ada rum sampai kincirnya jalan. Untung aku masih simpan sebotol, kuumpetin dekat air terjun."}
+{"key":"93.0","src":"07ac225faad864aa","status":"draft","text":"Terkutuklah Kapten sampai ke gerbang neraka ketujuh dan balik lagi! Kincir brengsek ini sudah nggak bisa dibetulkan. Mending dibongkar, kayunya buat bikin kapal!"}
+{"key":"94.0","src":"b665829e6ccbec93","status":"draft","text":"Kami Salthounds kehilangan kapal dan separuh kru waktu langit runtuh lima tahun lalu. Kalau bukan karena Kapten, kurasa kebanyakan dari kami masih membajak, tapi jadi kacung di kru orang."}
+{"key":"95.0","src":"2261552a259b160d","status":"draft","text":"Kau lihat Lala yang duduk sendirian di sana? Itu kapten andalan kami. Dialah yang kepikiran buat menghidupkan kincir ini."}
+{"key":"95.1","src":"557c765f753210cc","status":"draft","text":"Kenapa kincir? Selama jadi bajak laut, aku belajar satu hal yang pantang dilakukan: mempertanyakan Kapten."}
+{"key":"96.0","src":"c710a7d863a85b2b","status":"draft","text":"Waktu masih membajak, aku sudah puas main perempuan, makanya aku mau saja ikut Kapten ke lubang kencing terkutuk ini."}
+{"key":"96.1","src":"efe4f173d7f2bca5","status":"draft","text":"Tapi coba lihat, ada nggak satu saja gadis cantik di antara akar dan sulur ini? Aku ditipu, sialan."}
+{"key":"97.0","src":"dfffb67a4eb9fa8d","status":"draft","text":"Nggak ada setetes darah pun yang tumpah waktu kami merebut kincir ini. Begitu kami sampai, tempat ini sudah lama ditinggalkan. Tapi kalau belum, kurasa ceritanya bakal lain."}
+{"key":"98.0","src":"3fc14d82fb18981c","status":"draft","text":"Sebagian orang di sini masih suka mengenang aksi mereka di lima lautan. Aku? Aku benci laut dalam. Wanita macam aku nggak pernah bisa tidur, soalnya kapal terus berderit dan bergoyang."}
+{"key":"99.0","src":"fc7a4a42d9919b0c","status":"draft","text":"Pernah kugorok leher raja sebuah pulau, kuambil putri-putrinya, dan kubakar desanya. Jarahan hari itu bikin perutku penuh rum sebulan. Dan sekarang aku di sini, berjoget di semak-semak. Jadi kalau kaupikir aku kelihatan senang, kau lebih buta dari nenek bermata satu."}
+{"key":"100.0","src":"790fd4d03c633ccc","status":"draft","text":"Sudah hampir tiga tahun kru kami di sini, tapi hasilnya nyaris nol. Tiap kali maju satu ilm saja, ada makhluk baru merangkak dari hutan dan menendang bokong kami balik ke bawah."}
+{"key":"101.0","src":"31833744f35e3fd9","status":"draft","text":"Kapten bilang terus, hari kejayaan kami pasti datang. Aku juga nggak ada kerjaan lain, jadi ya kutunggu saja."}
+{"key":"102.0","src":"6fa4971c3b609159","status":"draft","text":"Menggorok leher itu gampang─yang susah itu mendekatinya. Mendekati pohon itu gampang. Nah, menebangnya..."}
+{"key":"103.0","src":"bf1934ef59ba719e","status":"draft","text":"Ini tanah Salthounds. Minggat sana, sebelum kaki tanganmu kami potong buat ganjal kaki kami."}
+{"key":"104.0","src":"25d88071de4307d6","status":"draft","text":"Pasti kau penasaran kenapa kubawa anjing-anjing lautku ke sini."}
+{"key":"104.1","src":"d20cfaade1ec7f54","status":"draft","text":"Ya penasaran saja terus, soalnya nggak bakal kuceritakan ke petualang yang suka ikut campur."}
+{"key":"105.0","src":"bada628153a801c5","status":"draft","text":"Kenapa Tuan Gegeruju selalu saja membuatku menunggu?"}
+{"key":"106.0","src":"064725262dd300f5","status":"draft","text":"Mawar dengan nama lain mungkin tetap harum, tapi harganya takkan semahal ini."}
+{"key":"107.0","src":"8c308880bc96fb19","status":"draft","text":"Sejak Laksamana dan Mealvaan's Gate memperketat aturan impor, bajak laut yang cerdik memakai goblin untuk menyebarkan barang selundupan kepada warga La Noscea, supaya mereka sendiri lolos dari jerat hukum."}
+{"key":"107.1","src":"9d7ffc64d658838b","status":"draft","text":"Salah satu gerombolan goblin itu ditemukan di Skull Valley ini, dan saya beserta anak buah saya diperintahkan menyita barangnya dan membunuh siapa pun yang tak mau bekerja sama."}
+{"key":"107.2","src":"3b3a856dd8eec00f","status":"draft","text":"Kami butuh bantuan petualang andal seperti Anda. Dan jangan khawatir. Jerih payah Anda <italic(1)>pasti<italic(0)> dibayar. Tapi soal keselamatan, saya tak bisa menjamin. Yah, pekerjaan mana pun begitu, bukan?"}
+{"key":"108.0","src":"1f6acbd0c421143b","status":"draft","text":"Jangan berisik! Jangan sampai Anda mengganggu misi kami menyita barang selundupan yang ditimbun gerombolan goblin itu..."}
+{"key":"108.1","src":"41ed43a68c499d17","status":"draft","text":"Kecuali, tentu saja, kalau Anda ingin bergabung."}
+{"key":"108.2","src":"21543e9b49fe2b72","status":"draft","text":"Kalau begitu, silakan menyusup ke perkemahan goblin dan ambil peti sebanyak yang sanggup Anda angkat. Untuk peti yang dibawa para goblin sendiri, mungkin perlu sedikit...paksaan."}
+{"key":"108.3","src":"2e87f4e3329312d5","status":"draft","text":"Bergabung dengan operasi ini?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"108.4","src":"f3800b6aec9a4a1f","status":"draft","text":"Terima kasih, petualang. Bawa peti yang terkumpul kepada saya, dan akan saya pastikan semuanya sampai di kantor pabean."}
+{"key":"108.6","src":"2edfdbeebfb21027","status":"draft","text":"Kalau begitu, saya minta Anda segera meninggalkan tempat ini."}
+{"key":"109.0","src":"3dd504bbb6764188","status":"draft","text":"Apakah ada peti yang berhasil Anda ambil?"}
+{"key":"109.4","src":"d482f96f42a1943c","status":"draft","text":"Ya, semua barang ini terlarang menurut dekret thalassocracy. Juru taksir utama pasti senang sekali."}
+{"key":"109.6","src":"ff18a6dd08620643","status":"draft","text":"Kalau begitu, kembalilah ke medan laga! Barang selundupan itu takkan menyita dirinya sendiri!"}
+{"key":"110.0","src":"76350ad6529bc3e7","status":"draft","text":"Saya punya permintaan mendesak, tapi hanya kalau Anda hendak ke Tidegate."}
+{"key":"110.1","src":"4eb6394954a25f71","status":"draft","text":"Saya harus mengantarkan perintah penting dari Laksamana sendiri kepada komandan Maelstrom di South Tidegate, tapi para prajurit yang ditugaskan mengawal saya belum juga datang. Jangan-jangan mereka terkapar mabuk di selokan. Atau terkapar <italic(1)>mati<italic(0)> di selokan."}
+{"key":"110.2","src":"d619504624978d9a","status":"draft","text":"Anda kelihatannya tidak mati ataupun mabuk, jadi bolehkah saya minta dikawal melewati Quarterstone? Saya rasa takkan ada banyak masalah, tapi perkiraan saya memang sudah sering sekali meleset."}
+{"key":"110.3","src":"4ab8fe0b623229e6","status":"draft","text":"Kawal pengintai itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"110.6","src":"1f8240332d81d635","status":"draft","text":"Begitu, ya. Baiklah.<br>Hingga laut menelan segalanya."}
+{"key":"111.0","src":"e1041ad57bac4d9b","status":"draft","text":"Lemon! Aku <italic(1)>benci<italic(0)> lemon! Aku <italic(1)>muak<italic(0)> sama lemon! Aku <italic(0)>jijik<italic(0)> sama lemon!"}
+{"key":"111.1","src":"a5078e13413ed900","status":"draft","text":"Lihat pergelangan kakiku! Bengkaknya sudah sebesar ogre pumpkin! Semua gara-gara aku terpeleset kulit lemon sialan itu!"}
+{"key":"111.2","src":"852a9c195a1d897b","status":"draft","text":"Dan sekarang, padahal Vesper Bay tujuanku tinggal beberapa malm lagi, aku terjebak di sisi Footfalls yang ini...gara-gara <italic(1)>LEMON<italic(0)>! Kau...kebetulan tak sedang menuju ke sana...'kan? Aku butuh bahu kokoh untuk bersandar."}
+{"key":"111.3","src":"bd196ff30b29a352","status":"draft","text":"Kawal saudagar itu ke Vesper Bay?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"111.6","src":"ddb768fbffcf6f32","status":"draft","text":"Pasti menurutmu ini semua lucu. Orang diserang kulit lemon yang ganas. Ayo. Tertawalah sepuasnya. Mana, aku mau dengar."}
+{"key":"112.0","src":"d0a3dc977974339c","status":"draft","text":"Inti sudah cukup... Tapi inti tak pernah benar-benar cukup..."}
+{"key":"113.0","src":"d28b304394539573","status":"draft","text":"Inti...? Inti tak pernah kebanyakan..."}
+{"key":"113.4","src":"afa5df9ade9bfe89","status":"draft","text":"Inti... Ini...bagus sekali..."}
+{"key":"113.6","src":"f56be1ff5499b25a","status":"draft","text":"Baiklah..."}
+{"key":"114.0","src":"d68a8072a146939e","status":"draft","text":"Terima kasih! Sekarang aku tak perlu kembali ke kedai dan menari untuk orang bau asam itu. \\<bergidik>"}
+{"key":"115.0","src":"6a2b7dbacc9e27e1","status":"draft","text":"Kakak... Kakak mau memberiku lagi?"}
+{"key":"115.4","src":"561ea027fbed1fed","status":"draft","text":"Oh, terima kasih! Adik bayiku pasti senang sekali...asal abangku tidak mengambil daunnya dan menjualnya demi somnus lagi..."}
+{"key":"115.6","src":"99e6b5ff048fa9d1","status":"draft","text":"Kakak punya adik bayi juga?"}
+{"key":"116.0","src":"9fe3582d170e18ca","status":"draft","text":"Ya, rasanya semuanya sudah lengkap. Ternyata aku jadi minum teh! Oh, sungguh hari yang indah!"}
+{"key":"117.0","src":"112dd69d76a12d3c","status":"draft","text":"Maksudmu, masih ada peti yang tertinggal di rumah itu?"}
+{"key":"117.4","src":"ac6e8670d756e4f7","status":"draft","text":"Astaga, kau benar! Pikiranku pasti sedang melayang. Ke Ul'dah. Menyesap teh, rupanya."}
+{"key":"117.6","src":"8731f274c1846e32","status":"draft","text":"Tentu saja tidak! Semua petiku ada di sini! Dasar petualang konyol."}
+{"key":"118.0","src":"dd25597d13c4ce13","status":"draft","text":"Soulstone sebanyak ini sudah lebih dari cukup. Wah, kamar tidurku bisa terang sampai berbu─ Maksudku, <italic(1)>segudang<italic(0)> rahasia bisa kuungkap! Ya."}
+{"key":"119.0","src":"6d7072af69fdc702","status":"draft","text":"Soulstone untuk penelitianku sudah lebih dari cukup, tapi aku takkan menolak orang yang mau membawakan lebih banyak."}
+{"key":"119.4","src":"6e221243407b621b","status":"draft","text":"Luar biasa! Rekan-rekanku takkan pernah mengejekku lagi!"}
+{"key":"119.6","src":"52454aa1310e469d","status":"draft","text":"Yah, kau tahu di mana bisa menemukanku! (Semoga para penjaga itu tidak.)"}
+{"key":"120.0","src":"40eca5761787998d","status":"draft","text":"Saya mohon, <if(gnum4,Nona,Tuan)>! Saya cuma pengumpul kerang miskin yang harus memberi makan keluarga."}
+{"key":"120.1","src":"101aab12c4f4e12d","status":"draft","text":"Tapi rainbowlip oyster yang biasa saya jual satu gil selusin kepada Lalafell baik hati di Costa del Sol habis dimakan colibri-colibri jahat itu."}
+{"key":"120.2","src":"30727051b3223cc7","status":"draft","text":"Setan-setan kecil yang licik itu membuntuti saya, menunggu saya menemukan kerang, lalu menukik dari belakang dan menyambarnya dari keranjang! Sudah saya coba merebutnya, tapi burung-burung itu terlalu gesit. Kalau ada yang mau menolong, seumur hidup saya berutang budi!"}
+{"key":"120.3","src":"0b7d99aa7a87f064","status":"draft","text":"Bantu mengumpulkan kerang?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"120.4","src":"6a5b3c978d3a341e","status":"draft","text":"Puji the Twelve! Saya tunggu di sini, ya."}
+{"key":"120.6","src":"54ea850633c250a4","status":"draft","text":"Anak-anak saya... Mereka tak bisa bertahan lama hanya dengan kutu pasir dan air laut."}
+{"key":"121.0","src":"258d342c5640e2f7","status":"draft","text":"Colibri-colibri itu menelan bulat-bulat semua kerang saya! Kalau tidak bisa saya ambil kembali, malam ini anak-anak saya kelaparan lagi!"}
+{"key":"122.0","src":"4c3052d4140cdec4","status":"draft","text":"Apakah yang Anda bawa itu rainbowlip oyster!?"}
+{"key":"122.4","src":"c95f53f3e3d94b03","status":"draft","text":"Oh, entah bagaimana saya harus berterima kasih! Kecuali kalau Anda membawakan lagi. Nanti saya berterima kasih lagi!"}
+{"key":"122.6","src":"58a446b0110eaf77","status":"draft","text":"Kalau terlalu lama di perut colibri, kerang itu kehilangan kilaunya, dan Lalafell baik hati di Costa del Sol takkan mau membelinya."}
+{"key":"123.0","src":"9f922fc3a5c47115","status":"draft","text":"Malam ini saya dan anak-anak akan menyantap paruh dodo dan kaki pelikan terbaik!"}
+{"key":"124.0","src":"54395941acac7419","status":"draft","text":"Bagaimana pencarian barang selundupannya?"}
+{"key":"124.4","src":"c95e864fdd791a48","status":"draft","text":"Luar biasa. Sulit dipercaya, ada orang terhormat di La Noscea yang mau membeli sampah ini... Akan saya awasi sendiri pemusnahannya di tungku kantor pabean."}
+{"key":"124.6","src":"b228e1ec1a3cfd01","status":"draft","text":"Waktu kita tidak banyak lagi. Kalau menemukan sesuatu yang mencurigakan, segera antarkan kepada saya."}
+{"key":"125.0","src":"678bb67f3d78c158","status":"draft","text":"Operasi ini hampir selesai."}
+{"key":"125.1","src":"8d7ef2bb7850bccf","status":"draft","text":"Masih ada sedikit waktu sebelum peti-peti ini kami kemas dan kirim ke kantor pabean untuk diperiksa dan dibakar. Kalau sampai saat itu Anda menemukan barang selundupan lagi, tolong beri tahu kami."}
+{"key":"125.4","src":"c7cede84a9f7c0f9","status":"draft","text":"Bagus sekali. Barang ini akan saya gabungkan dengan yang lain. Sumbangan Anda sudah saya catat."}
+{"key":"126.0","src":"79cd4ed869a8d9b2","status":"draft","text":"Qiqirn dilarang masuk. Tanpa kecuali. Kau bukan Qiqirn, 'kan?"}
+{"key":"126.1","src":"a9f8a3257cc6f0c1","status":"draft","text":"Bukan. Kalau iya, pasti sudah kecium baunya."}
+{"key":"126.2","src":"34de01bfa114fb4c","status":"draft","text":"Tapi mungkin kau bisa membantuku. Segerombolan tikus itu mau menyelinap masuk dan mencuri anggur kami. Kok aku tahu? Soalnya hampir tiap hari terkutuk mereka mencobanya."}
+{"key":"126.3","src":"5bae6717396138e8","status":"draft","text":"Bantu tukang pukul itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"126.6","src":"4f8d53d3dd2db5f3","status":"draft","text":"Ya sudah, lupakan saja."}
+{"key":"127.0","src":"eeee90ceaf196dee","status":"draft","text":"Hei, kau di sana! Ya, kau! Reguku meninggalkanku, dan di sinilah aku duduk, kedinginan dan berdarah. Bisakah kau meluangkan sedikit waktu untuk membasmi beberapa...ehm, hama <italic(1)>kecil<italic(0)> di sekitar Monument Tower?"}
+{"key":"127.1","src":"5ad55a09b475f7d6","status":"draft","text":"Kata “kecil” itu murni kiasan, karena hama yang kumaksud sebenarnya cukup <italic(1)>besar<italic(0)>─bahkan boleh dibilang “raksasa”. Jadi, bagaimana? Apa kau kebetulan merasa berbakat menjadi pembasmi raksasa?"}
+{"key":"127.2","src":"358d17dac3d9f4a5","status":"draft","text":"Merasa berbakat membasmi raksasa?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"127.4","src":"7c016e8775787581","status":"draft","text":"Itulah jawaban yang kuharapkan! Persetan dengan luka ini─semangatmu telah membangkitkan semangatku! Mari kita terjang medan laga bersama!"}
+{"key":"127.6","src":"0ab69d876424530f","status":"draft","text":"Kalau begitu, setidaknya sudikah kau menyuruh para pemalas di Camp Dragonhead itu mengangkat bokong mereka yang seberat timah dan mengirim bala bantuan ke menara? Seperti yang kaulihat, aku sangat kekurangan orang."}
+{"key":"128.0","src":"1e14f4fea9322892","status":"draft","text":"Oh, puji para santo! Anda <italic(1)>takkan<italic(0)> percaya betapa lama saya berdiri di sini menunggu orang seperti Anda lewat. Bolehkah saya minta tolong?"}
+{"key":"128.1","src":"79c43406ef2195cd","status":"draft","text":"Saya anggota kelompok peneliti, cendekiawan, dan ahli alam yang bersama-sama menamakan diri “Sons of Saint Coinach”. Saya baru pulang mencari perbekalan di dataran rendah Coerthas, tapi jalan kembali ke lokasi penelitian kami ternyata dipenuhi makhluk mengerikan yang tidak ada waktu saya berangkat."}
+{"key":"128.2","src":"f009b586090eb8d3","status":"draft","text":"Kalau Anda berkenan meminjamkan kemampuan untuk membersihkan jalan dan menjaga kepala saya tetap melekat di bahu, akan saya pastikan Anda mendapat imbalan yang pantas."}
+{"key":"128.3","src":"b71afa441268c9a2","status":"draft","text":"Kawal anggota Sons of Saint Coinach itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"128.6","src":"b5b21504276d88ab","status":"draft","text":"Mungkin memang permintaan saya berlebihan... Yah, saya takkan memandang rendah keputusan Anda. Setiap orang punya prioritas sendiri."}
+{"key":"129.0","src":"dc0b7d1f8f17451d","status":"draft","text":"Tolong, petualang yang baik. Waktuku tak banyak. <italic(1)>Mereka<italic(0)> sudah begitu dekat... Hanya soal waktu sampai mereka menemukanku."}
+{"key":"129.1","src":"ff45460175fd6ac0","status":"draft","text":"Siapa, katamu? Serigala, siapa lagi? Tak terdengarkah olehmu? Geramannya yang bergemuruh, derap kakinya yang tiada henti, dan lolongannya... Lolongan yang membekukan darah itu... Sekawanan serigala mengejarku sejak kakiku terluka terkena perangkap besi yang justru dipasang untuk mereka. Oh, sungguh ironis!"}
+{"key":"129.2","src":"86104903d7fc4174","status":"draft","text":"Dengan sisa tenaga yang ada aku sampai di sini, tapi lukaku mulai berdenyut, dan aku tak yakin bisa lari lebih jauh lagi. Kumohon dengan sangat. Halau serigala-serigala itu cukup lama, agar aku bisa mencapai Camp Dragonhead dan berlindung di balik temboknya."}
+{"key":"129.3","src":"0336569d9f5a15e6","status":"draft","text":"Kawal kesatria yang terluka itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"129.6","src":"3318629869da4db4","status":"draft","text":"Berarti kau telah menyerahkanku pada cengkeraman dingin sang maut..."}
+{"key":"130.0","src":"0576407812604110","status":"draft","text":"Petualang! Dan kelihatannya masih waras pula. Kami dari rombongan ekspedisi di Snowcloak dan butuh bantuan, karena kami menghadapi kesulitan yang tak pernah diajarkan kepada orang-orang kawalanku selama bertahun-tahun belajar di scholasticate."}
+{"key":"130.1","src":"b89d453f14d9941f","status":"draft","text":"Raksasa. Yang besar. Aku dan para peneliti alam mencoba bicara baik-baik dengan mereka seperti dengan manusia biasa, dan awalnya tampak ada kemajuan─mereka setuju memberi kami jalan asal kami bisa menjawab teka-teki mereka. Pertanyaannya luar biasa gampang, seperti yang bisa diduga dari makhluk tak terpelajar, tapi logika raksasa mereka membuatnya mustahil dijawab dengan benar."}
+{"key":"130.2","src":"0d7fb57a2e28de60","status":"draft","text":"Apa yang raksasa dan menginjak kepala manusia kecil? Raksasa, 'kan? Bukan. <italic(1)>Kaki<italic(0)> raksasa. Kaki raksasa! Pernahkah kau mendengar yang sekonyol itu? Jadi, ya, beginilah kami, maju kena mundur kena, dihadang gerombolan tolol berotak batu. Aku akan berutang budi kalau kau mau memberi pelajaran pada si dungu-dungu itu.<br>Imbalannya sepadan."}
+{"key":"130.3","src":"cb8bfc47560037cb","status":"draft","text":"Penuhi permintaan rombongan itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"130.6","src":"4705a967d0309724","status":"draft","text":"<italic(1)>Kaki<italic(0)> raksasa, bokongku... Mungkin kalau kutanya lagi, mereka akan memberi kami satu kesempatan...dan kali ini kami akan siap!"}
+{"key":"131.0","src":"8729a530cd60df68","status":"draft","text":"Salam, petualang pemberani. Kami kesatria House Durendaire yang ditugaskan menjaga Observatorium di timur."}
+{"key":"131.1","src":"a756c8fd040f8de9","status":"draft","text":"Kami sedang menuju ke sana karena ada laporan mendesak bahwa segerombolan raksasa turun dari Nail─kemungkinan besar mencari api atau makanan─dan langsung menuju perkemahan bertembok itu."}
+{"key":"131.2","src":"9956a93d9a559e26","status":"draft","text":"Kami terlatih menangkis serangan semacam ini, tapi tak sebodoh itu untuk menolak bantuan yang datang sendiri. Bagaimana? Maukah kau bergabung dan menambah satu bait lagi pada lagu kepahlawananmu yang kelak dinyanyikan para penyair?"}
+{"key":"132.0","src":"bc5908648600f091","status":"draft","text":"Maaf, <if(gnum4,Nona,Bung)>. Sepertinya aku menggigit lebih dari yang bisa kukunyah, dan butuh uluran tangan sesama petualang."}
+{"key":"132.1","src":"a450360d9d331992","status":"draft","text":"Aku mengambil levequest untuk mengumpulkan perbekalan yang ditinggalkan di reruntuhan Camp Revenant's Toll. Kukira tinggal masuk, ambil barang, lalu menyelinap keluar. Mana kutahu tempat itu penuh gigantoad kelaparan..."}
+{"key":"132.2","src":"ccb393f45de58c54","status":"draft","text":"Begini saja─kuberi kau separuh imbalan levequest-nya, asal kau membersihkan daerah itu dari para nix. Baiklah, lima puluh satu persen, <italic(1)>dan<italic(0)> aku yang mengumpulkan barangnya. Sepakat?"}
+{"key":"132.3","src":"c294b3a54109449c","status":"draft","text":"Kerjakan urusan kotor petualang itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"132.6","src":"4d0690836c1873a5","status":"draft","text":"Begitukah caramu memperlakukan sesama petualang? Bagaimana kalau keadaannya dibalik? Bagaimana kalau <italic(1)>kau<italic(0)> yang terjebak entah di mana, lengan babak belur sehabis melawan segudang monster, dan butuh orang untuk membantu mengumpulkan barang? Nah, jangan harap aku mau menolong!"}
+{"key":"133.0","src":"d0d7d2e6683bf16e","status":"draft","text":"Semuanya untukmu! Aku tunggu sampai aman, baru kukumpulkan barangnya. Aku, eh, tak mau mengganggumu."}
+{"key":"133.1","src":"b4a800609d985307","status":"draft","text":"Oh, dan tak usah khawatir soal nix di luar perkemahan. Kurasa mereka takkan merepotkan kita."}
+{"key":"134.0","src":"c148ff4ea4e63ec4","status":"draft","text":"Salam kenal! Kudengar ada mesin magitek yang terbakar di sekitar sini. Aku datang untuk melihat apa ada rongsokan yang bisa kubawa pulang ke guild untuk dipelajari."}
+{"key":"134.1","src":"c4cfe3a0974bd9e3","status":"draft","text":"Buat apa, katamu? Kalau tak salah, orang bijak pernah bilang, “Kenalilah musuhmu.” Atau...“kenalilah musuh kalian”, ya? Aku memang tak pernah pintar berbahasa. Teknik, nah, itu baru keahlianku, dan kupikir kalau kutelaah komponennya, siapa tahu aku bisa paham cara kerjanya."}
+{"key":"134.2","src":"c7ddfd145b597d83","status":"draft","text":"Dan kalau kita tahu cara mesin itu berjalan, kita selangkah lebih dekat untuk tahu cara menghancurkannya, kalau kau paham maksudku. Nah, andai saja ada orang baik hati yang mau membantuku. \\<mengedip> \\<mengedip>"}
+{"key":"134.3","src":"480797ae89006249","status":"draft","text":"Bantu juru gambar itu mengumpulkan komponen mesin?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"134.4","src":"37579c5deea99343","status":"draft","text":"Nah, itu baru semangat! Tahu tidak, kau sendiri berbakat jadi insinyur. Katanya pekerjaan ini sembilan puluh persen inspirasi dan sembilan puluh persen keringat. Kumpulkan komponennya, dan kau sudah setengah jalan!"}
+{"key":"134.6","src":"54e5d18480610549","status":"draft","text":"Tak tertarik, ya? <italic(1)>Aduh<italic(0)>, lalu harus kuapakan semua gil yang memberati celanaku ini? \\<mengedip> \\<mengedip>"}
+{"key":"135.0","src":"1dca5e2b6bb63f81","status":"draft","text":"Jadi kalau pasak bundar ini kumasukkan ke lubang persegi ini, begini... Oh! Kau bawa komponen lagi? Ayolah. Jangan malu-malu. Perlihatkan si cantik-cantik itu."}
+{"key":"135.4","src":"1796c79f7b6dee8a","status":"draft","text":"Ah, kepingan teka-teki lagi. Merakit semuanya pasti asyik sekali! Aku ada di sini kalau kau menemukan yang lain."}
+{"key":"135.6","src":"f41b1323836ebefa","status":"draft","text":"Tak ada, ya? Yah, kau cari terus. Aku akan terus mencoba memasukkan pasak terkutuk ini ke lubangnya."}
+{"key":"136.0","src":"14e6c9a4dd4a0a17","status":"draft","text":"Temukan mesin perang itu dan preteli sampai habis. Dengan senang hati kubayar setiap komponen yang kaubawa pulang."}
+{"key":"137.0","src":"beb3fc69d2d954f2","status":"draft","text":"Dengan komponen sebanyak ini, aku bahkan mungkin bisa merakit ulang satu mesin utuh! Asal aku tahu cara memasukkan pasak sialan itu ke lubang persegi ini..."}
+{"key":"137.1","src":"76ff81d077e14791","status":"draft","text":"Mungkin masih ada pasak persegi di luar sana...atau mungkin lubang bundar. Yang mana pun, rasanya masih ada waktu sebelum aku pulang ke guild. Kalau kau tak punya urusan lain yang mendesak... \\<mengedip> \\<mengedip>"}
+{"key":"137.4","src":"69d9547f746be691","status":"draft","text":"Luar biasa! Bukan pasak yang kuharapkan, tapi pasti ada lubang yang cocok untuknya."}
+{"key":"137.6","src":"f41b1323836ebefa","status":"draft","text":"Tak ada, ya? Yah, kau cari terus. Aku akan terus mencoba memasukkan pasak terkutuk ini ke lubangnya."}
+{"key":"138.0","src":"9728372d3ed1d149","status":"draft","text":"Sebenarnya bisa saja aku <italic(1)>membuat<italic(0)> pasak persegi, tapi di mana serunya?"}
+{"key":"139.0","src":"804ec1d96015c673","status":"draft","text":"Halo! Kamu petualang? Kata kakak-kakak seperguruanku di Fane, kalau aku sabar menunggu, sebentar lagi pasti ada petualang yang lewat. Kamu <italic(1)>memang<italic(0)> petualang, 'kan?"}
+{"key":"139.1","src":"1c103c63005f6cea","status":"draft","text":"Namaku...eh...tidak penting. Setidaknya itu yang selalu dikatakan kakak-kakakku di Fane. Sebelum membuktikan diri kepada guild, aku cuma sehelai daun di pohon, tanpa nama di antara sekian banyak daun. Tapi semuanya akan berubah kalau tugas ini selesai!"}
+{"key":"139.2","src":"508e24ce8075fb3a","status":"draft","text":"<italic(1)>Kalau<italic(0)> selesai, maksudku... Begini, aku harus mengumpulkan soulstone golem untuk dipelajari kakak-kakakku...tapi merapal Stone saja aku nyaris tak bisa, apalagi spell untuk menjinakkan makhluk terkutuk itu. Sedangkan kamu, kelihatannya sudah lebih banyak makan asam garam pertempuran. Maukah kamu membantu conjurer malang ini mendapatkan namanya?"}
+{"key":"139.3","src":"9a0a9c29a6efb955","status":"draft","text":"Kumpulkan soulstone untuk conjurer itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"139.4","src":"9dd2862ded49ffe9","status":"draft","text":"Terima kasih banyak! Aku tunggu di sini, ya."}
+{"key":"139.6","src":"0769f70486666c6a","status":"draft","text":"Kakak-kakakku di Fane bilang pasti ada yang menolak. Tapi aku takkan patah semangat! Namaku akan kudapatkan, biarpun harus berdiri di sini selamanya!"}
+{"key":"140.0","src":"e9fe8dc39465b87c","status":"draft","text":"Kamu bawa soulstone?"}
+{"key":"140.4","src":"06204d7019d2aed2","status":"draft","text":"Hah hah! Tunggu saja, kakak-kakakku! Beberapa batu lagi, dan namaku jadi milikku kembali!"}
+{"key":"140.6","src":"bb6094a110f801bc","status":"draft","text":"Kamu yakin? Tonjolan di kantongmu itu bentuk dan ukurannya persis soulstone golem... Atau mungkin aku yang salah lihat."}
+{"key":"141.0","src":"91714f8391b2ae51","status":"draft","text":"Tempat ini benar-benar penuh golem. Untuk apa orang menghidupkan makhluk sebanyak ini? Biar kurenungkan dulu, sementara kamu pergi mengumpulkan soulstone-nya."}
+{"key":"142.0","src":"482e6ceb530ba1f7","status":"draft","text":"Adelle! Kalian dengar itu, kakak-kakakku!? Namaku Adelle! Dengan dua L! Bukan, tiga saja! Adellle! Hah hah hah! Dan kalau petualang ini membawa soulstone lagi, sekalian saja kutambah satu D!"}
+{"key":"143.0","src":"482e6ceb530ba1f7","status":"draft","text":"Adelle! Kalian dengar itu, kakak-kakakku!? Namaku Adelle! Dengan dua L! Bukan, tiga saja! Adellle! Hah hah hah! Dan kalau petualang ini membawa soulstone lagi, sekalian saja kutambah satu D!"}
+{"key":"143.4","src":"2378a027480a876e","status":"draft","text":"Soulstone lagi? Oh, kamu kira tadi aku <italic(1)>serius<italic(0)>? Yah, tambah beberapa lagi juga tak ada ruginya. Tapi aku takkan menambah D lagi di namaku, ya."}
+{"key":"143.6","src":"7d8d3ee36c663675","status":"draft","text":"Addellle! Enak sekali diucapkan, 'kan?"}
+{"key":"144.0","src":"58f7f7c65ceb92a3","status":"draft","text":"Kau pernah dengar soal naga Svara? Pasti pernah. Tak ada orang hidup yang belum mendengar nama terkutuk itu. Nah, kabar dari Observatorium, makhluk keji itu sedang menuju Steel Vigil."}
+{"key":"144.1","src":"2fe275dd0765d2be","status":"draft","text":"Kami para insinyur harus kembali ke Vigil sebelum Svara tiba, supaya sempat menyiapkan Bertha─meriam penyembur api kebanggaan kami. Selain tinju Fury sendiri, cuma itu yang bisa menembus kulit batu sang naga."}
+{"key":"144.2","src":"060930f9605dfdd7","status":"draft","text":"Masalahnya cuma satu─kalau seperti semua pertempuran sebelumnya, Svara pasti membawa gerombolan prajuritnya sendiri, dan anak buahku tak terlatih ataupun dipersenjatai untuk menghadapi mereka semua. Maukah kau ikut berjalan bersama kami ke Vigil?"}
+{"key":"144.3","src":"d641ba18e8e6f343","status":"draft","text":"Lindungi insinyur itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"145.0","src":"4e50d5ac355cc46b","status":"draft","text":"Gigas! Mereka ada di mana-mana dan tak mau. Berhenti. Menghancurkan. Barang. Kami!"}
+{"key":"145.1","src":"ba87169bb79da9c3","status":"draft","text":"Kami sedang dalam perjalanan pulang ke Ishgard untuk menyampaikan hasil penelitian bulan ini kepada Holy See, waktu entah dari mana muncul segerombolan preman berotot setengah telanjang, mengayun-ayunkan senjata raksasa, lari ke sana kemari, dan meremukkan peti kiri kanan."}
+{"key":"145.2","src":"f48d66d7441aca2e","status":"draft","text":"Aku dan rekan-rekanku cuma sanggup menyelamatkan diri dengan barang yang sempat terbawa. Kami terlalu lelah untuk mencekik mereka sendiri, dan akan sangat berterima kasih kepada siapa pun yang mau membantu kami mengusir para gigas."}
+{"key":"145.3","src":"4957a97e504e4399","status":"draft","text":"Cekik para gigas?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"145.6","src":"cef20c679d8180a1","status":"draft","text":"\\<menghela napas> Hasil penelitian sebulan penuh... Lenyap... Rekan-rekan di Sons pasti terpukul..."}
+{"key":"146.0","src":"0910c789e15eb5d1","status":"draft","text":"Air dari Weeping Saint─atau Daniffen's Tears, begitu orang biasa menyebutnya─dipakai gereja dalam berbagai upacara suci."}
+{"key":"146.1","src":"5cab994240944a2c","status":"draft","text":"Pekerjaan saya membotolkan air itu dan mengantarkannya ke Holy See. Yah...selama mata airnya tidak dipenuhi water sprite yang mengamuk. Saya bisa memberi sedikit upah kepada siapa saja yang berani menerobos para sprite dan mengisi botol-botol ini dengan air mata."}
+{"key":"147.0","src":"d02e00994a7f9eaa","status":"draft","text":"Apakah ada air mata yang Anda kumpulkan?"}
+{"key":"147.4","src":"0a6a47bf1d8243a0","status":"draft","text":"Ya! Ini bagus sekali, tapi klien saya takkan puas kalau kurang dari yang dijanjikan. Kalau Anda bisa membawa lagi, akan saya beli seperti kiriman yang ini."}
+{"key":"147.6","src":"073130e19df47e54","status":"draft","text":"Apakah Anda juga datang demi air mata itu? Banyak peziarah menapaki perjalanan Saint Daniffen di Coerthas sampai ke sini─tempat dia menemui ajal di tangan sang Pengkhianat. Tapi kalau Anda sendiri memang peziarah, tentu Anda sudah tahu."}
+{"key":"148.0","src":"60592e0eac03882f","status":"draft","text":"Rasanya ini sudah lebih dari cukup untuk klien saya, tapi saya takkan memalingkan muka dari peluang yang ada di depan mata. Holy See itu luas. Saya yakin ada kardinal atau uskup yang membutuhkan jasa saya."}
+{"key":"149.0","src":"60592e0eac03882f","status":"draft","text":"Rasanya ini sudah lebih dari cukup untuk klien saya, tapi saya takkan memalingkan muka dari peluang yang ada di depan mata. Holy See itu luas. Saya yakin ada kardinal atau uskup yang membutuhkan jasa saya."}
+{"key":"149.4","src":"00e4b7e35494d063","status":"draft","text":"Ya, sepertinya saya sudah terpikir calon pembelinya. Terima kasih banyak, petualang. Semoga Fury memberi Anda kekuatan."}
+{"key":"149.6","src":"073130e19df47e54","status":"draft","text":"Apakah Anda juga datang demi air mata itu? Banyak peziarah menapaki perjalanan Saint Daniffen di Coerthas sampai ke sini─tempat dia menemui ajal di tangan sang Pengkhianat. Tapi kalau Anda sendiri memang peziarah, tentu Anda sudah tahu."}
+{"key":"150.0","src":"cf2e6a2b0fe6823b","status":"draft","text":"Bak kesatria berzirah kemilau dari zaman dahulu kala, engkau datang dari balik kabut biru di atas kuda gagahmu; hendak menolong lelaki malang yang lumpuh oleh ketidakmampuannya menolong diri sendiri!"}
+{"key":"150.1","src":"23bed7b78aa0ca8a","status":"draft","text":"Oh, maaf. Kata rekan-rekanku, aku cenderung jadi dramatis kalau minta tolong kepada orang. Aku cuma juru gambar sederhana, membanting tulang di tempat mengerikan ini demi sesuap nasi untukku dan istriku yang merana."}
+{"key":"150.2","src":"4da61dfa4d528fca","status":"draft","text":"Oh, mulai lagi. Baiklah, intinya begini─di pabrik pengolahan, kami butuh inti bumi untuk menjaga kestabilan ceruleum mentah yang dialirkan dari tambang. Karena kami cuma insinyur, kami harus mengandalkan petualang untuk mendapatkannya. Jadi, bagaimana?"}
+{"key":"150.3","src":"21e23f0e0d275088","status":"draft","text":"Bunuh earth sprite demi intinya?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"150.4","src":"c8099cebbf3cde55","status":"draft","text":"Hore! Terima kasihku abadi untukmu, kawan!"}
+{"key":"150.6","src":"c56d0a4d16890656","status":"draft","text":"Oh, malangnya pemuda yang hanya bisa berkubang dalam duka, menatap kesatrianya melenggang perlahan ke arah mentari terbenam!"}
+{"key":"151.0","src":"61bfcaa05f9bd2ba","status":"draft","text":"Inti bumi kadang tergeletak begitu saja di Bluefog─sisa terakhir sprite yang sudah lama mati. Tapi kalau kita menunggu cukup banyak sprite mati wajar, kita berdua keburu tua dan ubanan sebelum intinya memadai. Tidak, cara tercepat adalah mengambilnya dari sprite yang masih hidup."}
+{"key":"151.1","src":"b96dac3eb03618f3","status":"draft","text":"Inti yang kaukumpulkan akan dipakai memperkokoh fondasi pabrik dan meredam getaran dari pertempuran di dekat sini─getaran yang bisa menyulut ceruleum mentah yang tak stabil dan meruntuhkan seluruh gunung ini ke atas kepala kita."}
+{"key":"151.2","src":"15f5869cb4d85136","status":"draft","text":"Tapi cukup basa-basinya. Akan kutunggu kepulanganmu yang gemilang di sini."}
+{"key":"152.0","src":"d0208d2f33aab461","status":"draft","text":"Nah, sudah menemukan inti?"}
+{"key":"152.4","src":"d5315f2faa59e029","status":"draft","text":"Hore, hore! Takdirlah yang mempertemukan kita. Intilah yang mempererat ikatan kita! Dan inti yang <italic(1)>lebih banyak<italic(0)> akan <italic(1)>makin<italic(0)> mempererat ikatan kita!"}
+{"key":"152.6","src":"7575e0fcab53b6f3","status":"draft","text":"Kau tak berniat menyimpan inti itu untuk dirimu sendiri, 'kan? Apa gunanya inti bumi bagi petualang, selain untuk dijual dan mempertebal kantong?"}
+{"key":"153.0","src":"b15939fcc5780a13","status":"draft","text":"Permisi, apakah Anda hendak ke utara, ke arah Camp Dragonhead? Kalau ya, saya punya usul."}
+{"key":"153.1","src":"9c7767052a8ad778","status":"draft","text":"Saya astrologian yang bekerja di Observatorium. Hasil pengamatan ini harus segera saya serahkan kepada kurir di perkemahan, agar dia bisa mengantarkannya kepada archbishop."}
+{"key":"153.2","src":"a65ddbf4775c0913","status":"draft","text":"Biasanya ada kesatria House Durendaire yang menemani saya, tapi mereka yang bertugas di Observatorium harus pergi ke Nail untuk mencegat segerombolan raksasa gila yang turun gunung untuk menjarah dapur dan menculik wanita kami. Karena itu, saya terpaksa meminta Anda menemani saya."}
+{"key":"153.3","src":"287596419f6249c6","status":"draft","text":"Kawal astrologian itu ke Camp Dragonhead?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"153.6","src":"29c744c7e168d6c6","status":"draft","text":"Seharusnya sudah saya duga dari orang tak beriman. Bijak benar Holy See menutup gerbangnya bagi orang macam Anda."}
+{"key":"154.0","src":"941220656eb964ec","status":"draft","text":"Dari sekian banyak tempat di negeri yang luas ini, puji sang Wanderer karena telah menuntunmu berdiri di sini, di hadapanku!"}
+{"key":"154.1","src":"b37011c8ee6dbadc","status":"draft","text":"Anggap saja aku terlalu banyak meneguk anggur dari kantong kulitku, lalu...tercecer dari rombongan, dan sekarang aku terdampar di persimpangan antah-berantah dan entah-di-mana."}
+{"key":"154.2","src":"f016960658242f24","status":"draft","text":"Dan seolah nasib orang malang dengan kandung kemih sekecil kacang ini belum cukup bagus, sekarang aku dibuntuti sekawanan raptor pula. Berlebihankah kalau aku minta dikawal ke tempat yang lebih ramah?"}
+{"key":"154.3","src":"b70020193c6a95d0","status":"draft","text":"Kawal saudagar itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"154.4","src":"c6e5371148bf3f8e","status":"draft","text":"Kebaikanmu pasti terbalas, kawan. Aku orang berada, dan aku berniat membayarmu...begitu aku sudah aman bersama karavanku lagi, maksudnya."}
+{"key":"154.6","src":"c790e2cfe35f01ae","status":"draft","text":"O Nymeia, dewi takdir yang plinplan! Kenapa Engkau selalu merenggut apa yang sudah dengan murah hati Oschon dorong ke jalanku?"}
+{"key":"155.0","src":"fe0f86faa98b5876","status":"draft","text":"Jijiroon suka telur besar. Jijiroon suka telur kecil. Jijiroon suka telur bulat. Jijiroon suka telur kotak. Jijiroon belum pernah lihat telur kotak. Petualang pernah lihat telur kotak?"}
+{"key":"155.1","src":"ffc7f076d030679f","status":"draft","text":"Tidak? Petualang pernah lihat telur pelikan? Telur pelikan telur besar. Telur pelikan telur bulat. Telur besar bulat lezat itu telur pelikan."}
+{"key":"155.2","src":"086645d8a4061cf4","status":"draft","text":"Jijiroon suka telur pelikan. Qiqirn suka telur pelikan. Qiqirn tukar kilau-kilau dengan telur pelikan. Jijiroon tukar kilau-kilau dengan telur pelikan, lalu tukar telur pelikan dengan lebih banyak kilau-kilau!"}
+{"key":"155.3","src":"7d71510579c6a385","status":"draft","text":"Tukar telur pelikan dengan kilau-kilau dari Jijiroon?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"155.4","src":"d8103fd5e8261a77","status":"draft","text":"Jijiroon Qiqirn pintar! Qiqirn pintar, pintar!"}
+{"key":"155.6","src":"e970d3b15ceef5cc","status":"draft","text":"Tanpa telur, tanpa kilau-kilau... Tanpa kilau-kilau, tanpa telur... Tanpa telur, tanpa makan malam..."}
+{"key":"156.0","src":"44ac2389d40fdaec","status":"draft","text":"Petualang punya telur untuk Jijiroon?"}
+{"key":"156.4","src":"4b12a62ba735011c","status":"draft","text":"Oh ho! Jijiroon harus jauhkan cakar dari telur yang lezat, lezat sekali. Telur lezat berarti kilau-kilau berkilau. Jijiroon cinta kilau-kilau!"}
+{"key":"156.6","src":"dfd9843ced20b93e","status":"draft","text":"Petualang rakus timbun telur lezat untuk diri sendiri! Apa kilau-kilau Jijiroon kurang berkilau?"}
+{"key":"157.0","src":"91bb71a8b15ccb9f","status":"draft","text":"Tambah telur, tambah kilau-kilau! Tanpa telur, tanpa kilau-kilau!"}
+{"key":"158.0","src":"ce7869ba63366bdd","status":"draft","text":"Telur cukup, kilau-kilau cukup... Telur lebih, kilau-kilau <italic(1)>lebih<italic(0)>!"}
+{"key":"159.0","src":"93834cce22a16de2","status":"draft","text":"Petualang punya telur lagi untuk Jijiroon? Telur lagi berarti kilau-kilau lagi! Atau mungkin...Jijiroon makan telur lezat lagi!"}
+{"key":"159.4","src":"31d932344414f44f","status":"draft","text":"Oh ho! Jijiroon tak bisa jauhkan cakar dari telur yang lezat, lezat sekali. Telur lezat itu lezat, lezat sekali. Jijiroon punya cukup kilau-kilau. Jijiroon tak bisa makan kilau-kilau! Jijiroon <italic(1)>bisa<italic(0)> makan telur lezat!"}
+{"key":"159.6","src":"dfd9843ced20b93e","status":"draft","text":"Petualang rakus timbun telur lezat untuk diri sendiri! Apa kilau-kilau Jijiroon kurang berkilau?"}
+{"key":"160.0","src":"d323fcd5022ff13f","status":"draft","text":"Kenapa nasibku harus sesial ini? <italic(1)>Akhirnya<italic(0)> aku bertemu pria baik─tinggi, tampan, perhatian─lalu kuajak dia menikmati sore romantis di Hopeseed Pond, cuma berdua, melempar kail ke air yang tenang sambil mendengarkan bisikan hutan."}
+{"key":"160.1","src":"3694cfaaa5649e2d","status":"draft","text":"Tapi apa yang terjadi di jalan pulang? Yang <italic(1)>selalu<italic(0)> terjadi! Kami diserang kawanan lindwurm! Dan tentu saja, sebagai pria sejati, kekasihku mengorbankan diri kepada makhluk-makhluk itu supaya aku lolos tanpa luka. Jadi di sinilah aku, sudah dua puluh tahun, dan masih belum bersuami."}
+{"key":"160.2","src":"20766b3eaec33224","status":"draft","text":"Oh, hampir lupa. Para lindwurm sudah selesai melahap belahan jiwaku, dan sekarang mereka mengejarku. Mungkin sebaiknya aku duduk saja di sini dan membiarkan mereka mencabik-cabik tubuhku... Tak adakah yang mau datang menyelamatkanku?"}
+{"key":"160.3","src":"57bd2254bc80d884","status":"draft","text":"Tolong gadis yang malang itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"160.6","src":"768fe401422d817b","status":"draft","text":"Aku datang, Gerard...atau Gerald, ya? Bukan, Gerald itu pekan lalu...tapi dia pasti ada di sana juga."}
+{"key":"161.0","src":"b7851e8c02ed5b87","status":"draft","text":"Ah, ada yang berkunjung! Yang ini Phanaxio dari New Leaf. Yang ini mencari bantuan dari yang mau memberi bantuan."}
+{"key":"161.1","src":"0b41f7a60a7ca928","status":"draft","text":"Yang ini berdiri di tempat yang sedih, sedih sekali, basah oleh darah banyak teman. Teman-teman yang ini dibunuh yang tersentuh, karena tak mau tunduk pada niat gelap mereka."}
+{"key":"161.2","src":"5ac67ab8fa0eca9d","status":"draft","text":"Yang ini hanya mau mengumpulkan barang-barang milik yang gugur, supaya yang gugur bisa dipulangkan ke tempat yang lebih layak dari ini. Maukah si penutur yang berdiri di sini mendengar permohonan kecil yang ini?"}
+{"key":"161.3","src":"d0ec333f148fce68","status":"draft","text":"Kumpulkan peninggalan sylph yang gugur?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"161.4","src":"037986b9e97c4d61","status":"draft","text":"Yang ini senang mendengar jawaban si penutur. Yang ini akan menunggu barang-barangnya di sini."}
+{"key":"161.6","src":"b8f7c892ef141147","status":"draft","text":"Yang ini sedih mendengar jawaban si penutur, tapi mengerti, apa boleh buat. Yang ini akan bertahan..."}
+{"key":"162.0","src":"56b05a7c21cdfe18","status":"draft","text":"Apa si penutur menemukan peninggalan para pemberani yang gugur?"}
+{"key":"162.4","src":"22341171b967eeb3","status":"draft","text":"Yang ini tak sanggup mengucapkan perasaan yang meluap di hati yang ini. Tapi pencarian belum selesai. Masih ada barang yang harus ditemukan."}
+{"key":"162.6","src":"a4d28c8e19f2af8a","status":"draft","text":"Kalau begitu, yang ini akan menunggu."}
+{"key":"163.0","src":"80c6774a58b2a325","status":"draft","text":"Peninggalan teman-teman yang ini harus dikumpulkan, supaya kenangan mereka tetap hidup. Yang ini akan menunggu di sini sampai semuanya ditemukan."}
+{"key":"164.0","src":"207f4e5d86612ccb","status":"draft","text":"Yang ini penuh duka karena kehilangan teman-teman dekat, tapi kembalinya barang-barang ini membuat kenangan mereka hidup selamanya."}
+{"key":"165.0","src":"b427616450fd7c42","status":"draft","text":"Apa si penutur menemukan peninggalan lain dari para pemberani yang gugur?"}
+{"key":"165.4","src":"9466bc00a91812a7","status":"draft","text":"Si penutur lebih cakap dari yang pernah yang ini bayangkan. Yang ini harus berterima kasih lagi."}
+{"key":"165.6","src":"290950b8dbaeff61","status":"draft","text":"Kalau begitu, yang ini akan bersiap membawa barang-barang ini dalam satu perjalanan terakhir."}
+{"key":"166.0","src":"b10b5cd804b7a4bb","status":"draft","text":"Ada ribut-ribut apa, tanya Anda? Ya gara-gara...gara-gara...<italic(1)>makhluk<italic(0)> itu, apa lagi. Sudah dilarang masuk ke pemandian, dia tetap saja datang setiap hari mengganggu pelanggan kami yang lain."}
+{"key":"166.1","src":"32c00b42caa22496","status":"draft","text":"Oh, tapi jangan salah paham. Kami melarangnya bukan karena <italic(1)>siapa<italic(0)> dirinya, melainkan karena apa yang <italic(1)>dilakukannya<italic(0)>─yaitu memamerkan auratnya kepada beberapa tamu lain."}
+{"key":"166.2","src":"a342759b228ba3ff","status":"draft","text":"Sudah tugas saya mengantarnya keluar, tapi lihat saja badannya yang sebesar itu! Tanpa beberapa tangan tambahan, saya khawatir ini takkan berakhir baik bagi saya ataupun pemandian ini. Maukah Anda meminjamkan senjata Anda?"}
+{"key":"166.3","src":"b3bc7f68fe82bb17","status":"draft","text":"Usir si cabul dari pemandian?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"166.6","src":"321d2399f9bba5f0","status":"draft","text":"Kalau begitu, doakan sang Spinner memberi saya keberuntungan, karena saya pasti sangat membutuhkannya... Glek!"}
+{"key":"167.0","src":"4c7a2a5b21110de9","status":"draft","text":"Hei, waktu ke sini tadi, apa kau melihat sepasang ular pengkhianat? Tidak, kurasa tidak. Tapi itu sudah tak penting. Yang penting adalah peluang yang ada di depan kita berdua. Kecuali, tentunya, kau juga ular pengkhianat."}
+{"key":"167.1","src":"3b305c64ee2ee3db","status":"draft","text":"Lihat sekelilingmu. Apa yang kaulihat? Apa ini tempat yang cocok untuk saudagar tak bersenjata? Jelas tidak. Lalu sedang apa aku di sini, katamu? Aku juga ingin tahu! Tadinya aku mau membicarakan bisnis di Ceruleum Processing Plant, diapit dua Hellsguard kekar, dan tahu-tahu aku sudah sendirian."}
+{"key":"167.2","src":"a48e6b9001c706d6","status":"draft","text":"Ya, mungkin memang sempat kusebut soal memotong separuh upah mereka, karena sejak kepik di luar Stonesthrow itu mereka belum membunuh seekor hewan pun...tapi bukan itu intinya! Setidaknya tunggulah sampai kami tiba di pabrik dan separuhnya kubayar, baru tinggalkan aku. Dan sekarang beginilah aku, tanpa pengawal..."}
+{"key":"167.3","src":"40d3bf2b029c2e45","status":"draft","text":"Temani saudagar itu ke pabrik?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"167.6","src":"c1dbc048f24196ef","status":"draft","text":"Tapi kau akan kubayar dengan uang yang kujanjikan kepada dua orang itu! Apa itu masih kurang menarik!?"}
+{"key":"168.0","src":"811f38cfc9a51e88","status":"draft","text":"Seorang pengintai baru kembali membawa kabar buruk. Serombongan Amalj'aa dan budak tempered mereka memulai ritual pemanggilan di dekat sini. Kau tahu apa artinya itu, bodoh? Ifrit! Primal terkutuk itu bisa muncul kapan saja dan menyemburkan api ke tengkuk kita!"}
+{"key":"168.1","src":"7c360e2174cff1a6","status":"draft","text":"Aku tak ragu reguku akan bertarung dengan berani kalau harus melawan Lord of the Inferno, tapi aku khawatir kami bukan tandingannya, dan mereka akan mati sia-sia. Tapi Amalj'aa yang menjalankan ritualnya, nah, itu mungkin sanggup kami hadapi."}
+{"key":"168.2","src":"80abb99383e8d028","status":"draft","text":"Dengan sedikit bantuan...tentunya. Kalau kita bisa mengalihkan perhatian para kadal dan tempered itu cukup lama untuk menghancurkan cawan api menyala yang dipakai dalam ritual, mungkin rencana mereka bisa kita gagalkan dan mereka kita pukul mundur ke Zahar'ak. Maukah kau bergabung?"}
+{"key":"168.3","src":"5fe0916876f3de5f","status":"draft","text":"Bantu rekrutan itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"168.6","src":"2bf501be47632dc8","status":"draft","text":"Kalau begitu, kami akan melakukannya tanpamu. Itulah tugas kami, itulah takdir kami."}
+{"key":"169.0","src":"863014ffcd7df776","status":"draft","text":"Ritual pemanggilan itu harus dihentikan sekarang juga!"}
+{"key":"169.1","src":"e6b40b24b0c9762c","status":"draft","text":"Satu-satunya cara adalah menemukan cawan api menyala yang dipakai dalam upacara gelap itu, dan cara tercepat menemukannya adalah membantai para Amalj'aa yang hendak memakai benda terkutuk itu."}
+{"key":"169.2","src":"e785435fa2f0b159","status":"draft","text":"Tapi waspadai para tempered. Meski dari luar tampak biasa, mereka tak lagi seperti kita. Jiwa mereka sudah direnggut, dan mereka akan menubruk pedang tanpa ragu demi melindungi tuan mereka yang berapi. Hadapi mereka, tapi hanya kalau terpaksa."}
+{"key":"170.0","src":"e41fa1c8a0ca696e","status":"draft","text":"Petualang! Pas sekali waktunya! Bisa bantu aku?"}
+{"key":"170.1","src":"005697ca1496e8a8","status":"draft","text":"Gerobak yang mengangkut kiriman anggur merah asam hari ini terguling begitu keluar dari Wineport. Kalau cuma menumpuk ulang peti, aku tak bakal minta tolong orang luar. Tapi anakku, yang pergi duluan mengejar burung penariknya yang kabur, melihat segerombolan bajak laut menuju kemari."}
+{"key":"170.2","src":"08a5a6eac5f5c9ca","status":"draft","text":"Aku tak sanggup membela diri ataupun peti-petiku, dan milisi Wineport terlalu mabuk untuk membantu. Jadi nasib muatanku terpaksa kuserahkan ke tanganmu."}
+{"key":"170.3","src":"a74ae3997c9ef83e","status":"draft","text":"Lindungi anggur itu dari bajak laut?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"170.6","src":"99e0afefeda0f358","status":"draft","text":"Berarti aku terpaksa meninggalkan anggurku...dan mata pencaharianku... Maafkan Ayah, Nak..."}
+{"key":"171.0","src":"f8e822b9c3b8d12a","status":"draft","text":"Dewi keberuntungan memang plinplan, tapi hari ini dia memilih tersenyum pada seorang juru gambar yang kesepian, dan untuk itu aku berterima kasih kepadanya...dan <italic(1)>kepadamu<italic(0)> juga."}
+{"key":"171.1","src":"e88b550ed07a8951","status":"draft","text":"Sekarang aku harus mengemasi barang dan bersiap untuk perjalanan pulang ke pabrik yang singkat tapi manis. Tapi kalau sebelum aku berangkat kau menemukan inti lagi, dengan senang hati akan kubeli."}
+{"key":"172.0","src":"5339e0283212b6d0","status":"draft","text":"Apa ini? Apakah kesatriaku telah merenggut lebih banyak inti dari jasad dingin para sprite tetangga kita yang ramah?"}
+{"key":"172.4","src":"d5337a5bbc9be106","status":"draft","text":"Hore, hore! Sejak pertama melihatmu, aku tahu kau bukan orang yang suka mengecewakan. Kuangkat topiku untukmu...seandainya aku punya topi."}
+{"key":"172.6","src":"42e7e204940720f4","status":"draft","text":"Menimbun inti tak ada gunanya bagimu. Cuma segelintir orang di negeri ini yang mencarinya, dan kujamin tak satu pun sebaik...atau sekaya aku."}
+{"key":"173.0","src":"b64f2c59bf2a6b21","status":"draft","text":"Ssst! Jangan ribut! Lebih keras sedikit saja, posisiku ketahuan musuh! Di sana. Kaulihat regu kecil tentara kekaisaran itu? Apa tujuan mereka, dan bagaimana mereka bisa masuk sejauh ini ke Twelveswood tanpa ketahuan─itulah yang sedang kuselidiki di sini...sampai para sylph tempered itu datang."}
+{"key":"173.1","src":"e31121b335cbe85f","status":"draft","text":"Sekarang kedua kelompok itu bertempur, dan makin banyak sylph berkumpul. Para tempered pengikut Ramuh memang bukan sahabat Gridania, tapi mungkin keadaan ini bisa kita manfaatkan."}
+{"key":"173.2","src":"c8cc8e1b0c809f9b","status":"draft","text":"Biarkan manusia hewan dan tentara kekaisaran saling melemahkan dulu, lalu kita terjang dan habisi para penyerbu Garlean itu, sekaligus menakuti sylph yang tersisa supaya kabur."}
+{"key":"173.3","src":"53c2a5b11a7211bb","status":"draft","text":"Jalankan rencana nekat Mianne?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"173.4","src":"650b6dd983eee1f4","status":"draft","text":"Bayangkan saja! Kalau ini berhasil, aku bakal dianugerahi Emerald Leaf! Oh, dan, eh...mungkin kau juga dapat sesuatu."}
+{"key":"173.6","src":"536c1771f710330d","status":"draft","text":"Kalau begitu, enyahlah. Aku tak mau diseret dan dijadikan tempered gara-gara kau tak bisa diam."}
+{"key":"174.0","src":"0ff6ed76a17b5a8b","status":"draft","text":"Kau datang di saat yang tepat, petualang. Kalau kau mencari pekerjaan, kau beruntung, karena kami butuh beberapa tangan tambahan."}
+{"key":"174.1","src":"b25e62d09ccf0ee5","status":"draft","text":"Reguku mendapat kabar bahwa para kobold bersiap memulai galian baru di dekat sini, dan sudah mulai mengangkut peralatan ke lokasinya."}
+{"key":"174.2","src":"97d2f0c3ca8f600a","status":"draft","text":"Mereka belum mengendus keberadaan kami, jadi kalau kita menyerang sekarang, mereka takkan siap dan kita yang unggul. Siapa tahu peralatan mereka pun bisa kita hancurkan. Bagaimana? Ada tempat untukmu di barisan kami, dan semua jarahan yang sanggup kaubawa turun dari gunung terkutuk ini boleh kauambil. Kalau kau selamat, tentunya!"}
+{"key":"174.3","src":"eb9a6953ae80ca6f","status":"draft","text":"Ikut menyerbu bersama regu itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"174.6","src":"0c26b97d1f1f672c","status":"draft","text":"Dan kau tega membiarkan kesempatan seperti ini lolos dari jemarimu bagai pasir? Petualang memang sama plinplannya dengan dewi keberuntungan."}
+{"key":"175.0","src":"6cdcfba571a07837","status":"draft","text":"Putri saya! Mereka menculik putri saya!"}
+{"key":"175.1","src":"28658e9e73774097","status":"draft","text":"Mereka berempat, semuanya berjubah lebih merah dari bulan pemburu. Mereka menyebut diri Lambs of Dalamud dan meyakinkan saya bahwa dia takkan disakiti, tapi saya sudah dengar desas-desusnya. Saya tahu soal kurban darah untuk dewa sesat mereka!"}
+{"key":"175.2","src":"459c8507f221be61","status":"draft","text":"Tolonglah, <if(gnum4,Nona,Tuan)>! Saya mohon! Saya cuma lelaki tua, tapi Anda─Anda bisa menyelamatkan putri saya dari nasib mengerikan yang menantinya."}
+{"key":"175.3","src":"9c0be50b86ae8e46","status":"draft","text":"Buru para penculik itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"175.4","src":"a7d28164bb774d9d","status":"draft","text":"Seumur hidup saya berutang budi kepada Anda, <if(gnum4,Nona,Tuan)>!"}
+{"key":"175.6","src":"d753de5e92f35e11","status":"draft","text":"Pertama istri saya...lalu putra-putra saya...dan sekarang putri saya... \\<terisak>"}
+{"key":"176.0","src":"e13511c88327749a","status":"draft","text":"Lambs of Dalamud pasti belum jauh. Temukan mereka dan selamatkan putri saya yang malang. Umurnya baru enam belas tahun!"}
+{"key":"177.0","src":"1d6414ae759cbb75","status":"draft","text":"Tidak! Jangan mendekat!<br>Oh... Kau bukan salah satu dari mereka? Kalau begitu, tolong aku! Cepat, sebelum mereka kembali!"}
+{"key":"178.0","src":"0bf8ea78b54221bf","status":"draft","text":"Entah bagaimana aku harus berterima kasih! Kau tak tahu betapa berartinya ini bagiku dan ayahku. Dia pasti gembira sekali aku pulang."}
+{"key":"178.1","src":"698887864fad41a2","status":"draft","text":"Tapi Lambs of Dalamud... Mereka akan datang lagi, seperti yang sudah berkali-kali terjadi. Ibu dan saudara-saudaraku sudah lebih dulu mereka ambil, dan mereka takkan berhenti sampai darahku pun membasahi gurun dan menghidupkan dewa mereka yang mahakuasa."}
+{"key":"178.2","src":"ade792957d9d5778","status":"draft","text":"Kecuali kalau kita bisa mengakhirinya... Kalau <italic(1)>kau<italic(0)> bisa mengakhirinya. Mereka mengintai di dekat sini. Aku yakin sekarang pun mereka mengawasi kita. Habisi mereka dan bebaskan penduduk Northern Thanalan dari cengkeraman rasa takut...kalau tidak, cuma soal waktu sampai darahku dikuras habis di depan mata ayahku yang malang..."}
+{"key":"178.3","src":"a25bc21f5b786b0a","status":"draft","text":"Buru dan bunuh Lambs of Dalamud?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"178.6","src":"8dba1c336214daa2","status":"draft","text":"Apa nyawa kami begitu tak berarti bagimu?"}
+{"key":"179.0","src":"0452440e5931361c","status":"draft","text":"Darahmu akan memberi kami kekuatan!"}
+{"key":"181.0","src":"5b4590c086199482","status":"draft","text":"Tak ada kobold yang mengikutimu, 'kan? Rasanya aku sudah tak kuat lari dari mereka..."}
+{"key":"181.1","src":"db219365278cc360","status":"draft","text":"Tadinya kami berempat, tapi tiga prajurit Maelstrom yang ditugaskan melindungiku tewas dibunuh kobold. Aku berhasil sampai sejauh ini, tapi kaki chocobo-ku pincang."}
+{"key":"181.2","src":"46f2ca0250ad9e2e","status":"draft","text":"Maukah kau membantuku menuntun chocobo-ku yang terluka ini sampai ke Camp Overlook?"}
+{"key":"181.3","src":"59990483af25a265","status":"draft","text":"Bantu kusir itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"181.6","src":"eb6b51fed132559b","status":"draft","text":"Takkan kulupakan wajah orang yang menolak permohonan orang asing, lihat saja nanti."}
+{"key":"182.0","src":"a072f81ae07f97dc","status":"draft","text":"Buka matamu, petualang. Perbukitan ini penuh Amalj'aa yang siap mencopot kepala daging empuk sepertimu. Atau kau merasa jago bertarung? Darahkah yang kaucari?"}
+{"key":"182.1","src":"b6af218f7ff60f7f","status":"draft","text":"Di sebelah sana, di perkemahan Amalj'aa di Zanr'ak, ada segerombolan kecil binatang itu. Biasanya tak kami pedulikan. Membantai kroco yang sedang memanggang marmot takkan memenangkan perang; tapi kata pengintaiku, hari ini lain. Komandan Diamondjaw Nezedd Gah, entah kenapa, ikut duduk di api unggun itu."}
+{"key":"182.2","src":"ff8213e86eaed81f","status":"draft","text":"Biar kutunggu dua kali seumur hidup pun, kesempatan begini takkan datang lagi, jadi kubawa pasukanku masuk. Lempar saja dadunya, lihat nanti jatuhnya bagaimana. Kalau kau merasa sanggup mengimbangi kami, silakan ikut. Kalau urusannya membunuh, makin ramai makin asyik, 'kan?"}
+{"key":"182.3","src":"15ee276a64d24cd6","status":"draft","text":"Bergabung dengan pasukan penyerbu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"182.6","src":"65190ec4b3c4f311","status":"draft","text":"Kalau begitu, jangan menghalangi. Aku tak mau ada anak buahku yang tersandung kepalamu."}
+{"key":"183.0","src":"35bb9391ed2b729f","status":"draft","text":"Mau menumpahkan darah manusia hewan? Tak usah jauh-jauh, ke Zanr'ak saja."}
+{"key":"183.1","src":"37043cb41d3ed494","status":"draft","text":"Saat ini satu regu prajurit terbaikku sedang membuat hidung para kadal itu berdarah di sana. Beberapa di antaranya petualang sepertimu."}
+{"key":"183.2","src":"cbeebf3b4f258f18","status":"draft","text":"Sasarannya Komandan Diamondjaw Nezedd Gah. Begitu dia tumbang, kami mundur. Ikutlah kalau kau bernyali, tapi jangan menghalangi. Aku tak mau ada prajuritku yang tersandung mayatmu yang tertusuk di sana."}
+{"key":"184.0","src":"ca10fd3a27b0be11","status":"draft","text":"Wood Wailer yang baik tahu bahwa obat terbaik untuk racun adalah racun itu sendiri. Tak penting kalau aku tak tahu <italic(1)>persisnya<italic(0)> bagaimana racun bisa jadi penawarnya sendiri, yang penting aku tahu itu benar. Makanya aku Wood Wailer yang baik. Setidaknya begitu kata orang."}
+{"key":"184.1","src":"beba00045bafedd7","status":"draft","text":"Wood Wailer yang baik <italic(1)>juga<italic(0)> tahu bahwa kalau ada orang lain yang mau mengumpulkan racun untuk penawar itu, kecil kemungkinannya dia sendiri keracunan."}
+{"key":"184.2","src":"0d5f664272d4d13c","status":"draft","text":"Bukannya aku mau <italic(1)>kamu<italic(0)> keracunan, lho. Tidak. Aku cuma mau kamu mengumpulkan spora beracun. Lagi pula, kamu cuma bakal keracunan kalau ceroboh. Atau sial."}
+{"key":"184.3","src":"252427ac7ad63903","status":"draft","text":"Kumpulkan spora beracun untuk Wood Wailer itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"184.4","src":"377d322eb27e7379","status":"draft","text":"Wah, ini...di luar dugaan. Kamu takkan percaya berapa banyak petualang yang mundur gara-gara pidato penyemangatku. Tapi cukup mengobrolnya, ya? Spora sudah menunggu!"}
+{"key":"184.6","src":"029a69d2ee1bd281","status":"draft","text":"Entah kenapa aku sudah tahu kamu bakal bilang begitu. Gara-gara pidatoku, ya? Harusnya tak usah kusebut soal racunnya?"}
+{"key":"185.0","src":"f7aa67ac433807d9","status":"draft","text":"Sejak masuk Wood Wailers, aku sudah sering minum penawar. Pernah aku lagi duduk di rumput memetik bunga daisy, tahu-tahu ada ular kebun merayap masuk ke korsetku dan menggigit─ Tunggu, bukannya kamu harus mengumpulkan spora?"}
+{"key":"186.0","src":"659d952ebbb01350","status":"draft","text":"Kamu kelihatannya sehat. Sepertinya racunnya tak meninggalkan bekas permanen. Jadi, sudah ada spora yang terkumpul?"}
+{"key":"186.4","src":"2efdf2a6ca3ff6c5","status":"draft","text":"Ah, ya. Kamu tak keberatan memasukkannya langsung ke tasku ini, 'kan? Aku tak mau sampai tak sengaja kena dan jadi─\\<terkesiap>─keracunan. Terima kasih."}
+{"key":"186.5","src":"12196b631cc52c34","status":"draft","text":"Kamu...eh...kebetulan tak punya lagi, ya?"}
+{"key":"186.6","src":"4b0766481f0225fd","status":"draft","text":"Tak ada spora? Lalu apa itu di tanganmu, yang sedang meresap ke dalam tubuhmu saat ini juga? Mungkin aku lupa bilang, racunnya dipakai untuk <italic(1)>membuat<italic(0)> penawar. Racunnya sendiri bukan penawar. Kamu yakin tak mau menyerahkannya?"}
+{"key":"187.0","src":"de6ee4f48fa5cd5d","status":"draft","text":"Ya, ini lebih dari cukup untuk meramu penawarnya. Kali ini aku mungkin kebagian sebotol penuh! Tak ada lagi dua belas detik penderitaan kalau nanti aku menginjak funguar nyasar."}
+{"key":"188.0","src":"ed64d05ddf3e0a95","status":"draft","text":"Wah, semangat sekali, ya? Boleh juga kuterima beberapa spora lagi. Kamu 'kan sudah repot-repot mengumpulkannya."}
+{"key":"188.4","src":"16943693ef4fe97d","status":"draft","text":"Ya. Ingat, langsung ke dalam tas─dan pelan-pelan. Jangan sampai ada awan spora yang merusak paru-paruku. Terima kasih."}
+{"key":"188.6","src":"4b0766481f0225fd","status":"draft","text":"Tak ada spora? Lalu apa itu di tanganmu, yang sedang meresap ke dalam tubuhmu saat ini juga? Mungkin aku lupa bilang, racunnya dipakai untuk <italic(1)>membuat<italic(0)> penawar. Racunnya sendiri bukan penawar. Kamu yakin tak mau menyerahkannya?"}
+{"key":"189.0","src":"2dfd2f75235be295","status":"draft","text":"Permisi, <if(gnum4,Nona,Tuan)>. Saya cuma pekerja di Wineport, tugasnya mengurus tanaman anggur."}
+{"key":"189.1","src":"99672e6f57272de1","status":"draft","text":"Tapi terus terang, yang paling banyak bekerja bukan saya, melainkan lebah-lebah baik di hutan ini. Cuma, saya harus cari segala cara untuk memancing peri-peri terbang itu ke tanaman anggur. Dari musim ke musim, saya tahu nektar raincatcher paling manjur."}
+{"key":"189.2","src":"8be15b236e502875","status":"draft","text":"Kalau bukan gara-gara setan-setan merah muda sialan itu, cairan manisnya pasti sudah saya oleskan ke tanaman. Tapi badan setua ini tak kuat dipatuk di perut. Bolehkah saya minta <if(gnum4,Nona,Tuan)> mengumpulkan nektarnya? Majikan saya akan membayar mahal."}
+{"key":"189.3","src":"65e0f50073494689","status":"draft","text":"Kumpulkan nektar raincatcher?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"189.4","src":"3b2e8f830d14e822","status":"draft","text":"Seribu terima kasih, dan seribu lagi! Saya tunggu nektarnya di sini, sementara Anda memberi colibri-colibri itu ganjarannya!"}
+{"key":"189.6","src":"76952b7f6a6e377e","status":"draft","text":"Majikan saya pasti marah, dan entah berapa cambukan lagi yang sanggup ditahan punggung saya..."}
+{"key":"190.0","src":"f398801fec630329","status":"draft","text":"Nektarnya ada jauh di dalam kantong raincatcher. Itu yang dipakai tanaman itu untuk memikat lalat, tupai, dan sebagainya, supaya masuk, tenggelam, lalu dagingnya yang tak seberapa diisap sampai ke tulang. Cuma the Twelve yang tahu kenapa nektar bunga sekeji itu bisa begitu manis."}
+{"key":"191.0","src":"e78ccbe7c2b128d4","status":"draft","text":"Ada nektar untuk kami, <if(gnum4,Nona,Tuan)>?"}
+{"key":"191.4","src":"3618cf5a37112331","status":"draft","text":"Ah, nektarnya! Manis sekali, dari jarak setengah malm pun sudah tercium! Terima kasih banyak, <if(gnum4,Nona,Tuan)>. Terima kasih banyak!"}
+{"key":"191.6","src":"6a896a572800e1ec","status":"draft","text":"Maafkan saya, <if(gnum4,Nona,Tuan)>. Saya tak bermaksud menyinggung."}
+{"key":"192.0","src":"dbce3c9ac68892e2","status":"draft","text":"Puji the Twelve! Ember saya hampir penuh, dan masih ada sisa waktu satu jam. Sebaiknya saya berkemas dan pulang ke kebun anggur. Tapi rasanya di ember ini masih muat beberapa tetes lagi, asal dibawanya cepat."}
+{"key":"193.0","src":"709b7c2f70ed8353","status":"draft","text":"Apakah <if(gnum4,Nona,Tuan)> membawa nektar lagi?"}
+{"key":"193.4","src":"b95f75d94daa98a0","status":"draft","text":"Baik sekali Anda, <if(gnum4,Nona,Tuan)>. Dengan nektar sebanyak ini, siapa tahu malam ini majikan saya lupa pada rotannya."}
+{"key":"193.6","src":"6a896a572800e1ec","status":"draft","text":"Maafkan saya, <if(gnum4,Nona,Tuan)>. Saya tak bermaksud menyinggung."}
+{"key":"194.0","src":"29a63cea00f3e3b1","status":"draft","text":"K-K-Kau dengar itu? Dan itu? Dan <italic(1)>itu<italic(0)>!? Hutan t<-->t<-->terkutuk ini bakal membuatku gila sebelum hari berganti."}
+{"key":"194.1","src":"b02031ab930a549a","status":"draft","text":"Aku cuma ingin pulang ke istriku, anggurku, dan s<-->s<-->sepasang sandal kamar kulit ph<-->ph<-->phurble-ku yang hangat. Tapi lihat. Kakiku l<-->l<-->lemas seperti agar-agar, dan keringat mengucur dari dahiku seolah ada sungai deras di dalam kepalaku."}
+{"key":"194.2","src":"e4479ad5d06eb228","status":"draft","text":"Aku benar-benar t-t-t-t-tak sanggup pulang! T<-->T<-->Tapi kalau ada yang mau membersihkan jalannya untukku..."}
+{"key":"194.3","src":"cb6361e3c1ac4924","status":"draft","text":"Bantu kuli yang sedang libur itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"194.4","src":"d8bb56ac135b8d64","status":"draft","text":"Kau membuat hatiku tenang, sahabat. Sekarang, ayo cepat, sebelum rasa takut ini kembali."}
+{"key":"194.6","src":"f67a3d5d6fa1512d","status":"draft","text":"L-L-Lalu aku harus bagaimana!?"}
+{"key":"195.0","src":"358703f10d2a4dcf","status":"draft","text":"K-K-Kita dikepung! L-L-Lakukan sesuatu!"}
+{"key":"196.0","src":"a997c29b61871023","status":"draft","text":"Selamatkan kami! Selamatkaaan kami! Manusia batu, dia berjalan! Manusia batu, dia membunuh!"}
+{"key":"196.1","src":"ba3f3197a813f895","status":"draft","text":"O Lord of Crags yang maha pemurah! Kenapa Engkau tinggalkan anak-anak-Mu!? Tak layakkah kami diselamatkan dari manusia batu yang mengerikan ini!?"}
+{"key":"197.0","src":"8bf10f651d9b6811","status":"draft","text":"Tentara kekaisaran tak boleh keluar hidup-hidup dari hutan ini. Kita harus memanfaatkan para sylph tempered, dan hanya melawan kalau mereka menyerang duluan. Biarpun musuh, mereka tetap anak-anak hutan. Nasib mereka ditentukan para elemental."}
+{"key":"198.0","src":"add199b12fbec8fb","status":"draft","text":"Kalau bisa, aku mau bertempur di sisimu, tapi lukaku... Aku takut malah jadi beban."}
+{"key":"199.0","src":"7b1ca01df3ca604b","status":"draft","text":"Sejak lama raksasa dianggap cuma sepintar tikus ladang, tapi kalau mereka sengaja memilih menghancurkan hasil penelitian dan membiarkan peti-peti lain utuh..."}
+{"key":"200.0","src":"ebdbc36a383476d6","status":"draft","text":"Kaki dan punggungku sudah pegal. Mari kita kumpulkan yang bisa dibawa, lalu pergi."}
+{"key":"201.0","src":"57c3dec3838f8bdb","status":"draft","text":"Kita harus bergegas. Firasatku bilang, kita belum melihat yang terakhir dari kawan-kawan raksasa kita."}
+{"key":"202.0","src":"7a16a25de7e13147","status":"draft","text":"Mereka mengejar kita sampai sejauh ini! Apa sebenarnya yang mendorong makhluk-makhluk itu!?"}
+{"key":"203.0","src":"49620c8e3c417f3b","status":"draft","text":"Itu mereka. Kukira masih ada satu kesempatan terakhir untuk membicarakan ini secara beradab, tapi seringai iblis itu berkata lain."}
+{"key":"204.0","src":"f723a8ba6ad90427","status":"draft","text":"Sejam lagi di udara sedingin ini, bokongku bakal <italic(1)>benar-benar<italic(0)> beku dan copot: jatuh dari badanku dan pecah berkeping-keping di tundra. Kenapa kita tidak ditugaskan meneliti misteri teritip di Costa del Sol saja?"}
+{"key":"205.0","src":"d3ddf2ca5993690e","status":"draft","text":"Makin sering melihat raksasa-raksasa ini, makin aku yakin betapa bodohnya aku pernah mengira bisa bicara baik-baik dengan para tolol lamban itu."}
+{"key":"206.0","src":"4dabb3bf8ff5bfdb","status":"draft","text":"Sebenarnya ada berapa banyak makhluk ini!? Membayangkannya saja aku merinding!"}
+{"key":"207.0","src":"862553c2da8e8a74","status":"draft","text":"Omong-omong, apa semua petualang seberani dan semulia kau? Soalnya kabarnya kalian semua bandit kejam yang tega menggorok leher nenek-nenek asal ada gil-nya. Kau tak bakal menggorok leherku, 'kan?"}
+{"key":"208.0","src":"ac02644c64d3c7e6","status":"draft","text":"Sepertinya aku melihat beberapa temanku di kejauhan. Kita tunggu mereka di sini saja."}
+{"key":"209.0","src":"c3f03e78afa54a8d","status":"draft","text":"Itu dia! Aku melihat sisa karavanku...tapi ada yang aneh... Apa mereka sedang diserang?"}
+{"key":"210.0","src":"374904a1f7502e48","status":"draft","text":"Tolong! Jangan biarkan aku mati seperti ini!"}
+{"key":"211.0","src":"982ef1b085b95f43","status":"draft","text":"Kenapa aku!? Kenapa akuuu!?"}
+{"key":"212.0","src":"3b298819353685b8","status":"draft","text":"Andai saja aku punya pedang..."}
+{"key":"213.0","src":"399216e6c8f1e6ea","status":"draft","text":"Biarkan orang-orang tolol itu saling bunuh. Kita jadi tak perlu repot."}
+{"key":"214.0","src":"e8b57856dec52ae7","status":"draft","text":"Salam, petualang. Apakah Anda datang untuk mengikuti pawai kami yang seram nan semarak? Mudah sekali, saya jamin."}
+{"key":"214.1","src":"f07ec221bc6c9efe","status":"draft","text":"Begitu pawai dimulai, bicaralah dengan ahli ilusi yang ganjil di sebelah sana. Dia akan memberi Anda wujud yang meriah sekaligus mengerikan. Selama berwujud itu, rapalkan mantra Festal Cant kepada para penonton yang datang."}
+{"key":"214.2","src":"3b6a18aeeb29fb8c","status":"draft","text":"Jadi, bagaimana? Maukah Anda bergabung dengan arak-arakan kami yang mencekam, dan membawa kebahagiaan serta keberuntungan bagi semua orang?"}
+{"key":"214.3","src":"cb549abce8f2afb3","status":"draft","text":"Ikuti pawai?"}
+{"key":"214.6","src":"cf47f72f560bc780","status":"draft","text":"Oh? Apakah gambaran pawai kami yang menyeramkan membuat Anda gentar? Sayang sekali. Kalau nanti keberanian Anda terkumpul, saya ada di sini."}
+{"key":"221.0","src":"da671a39ad954807","status":"draft","text":"Apa!? Aku cuma salah menaruh beberapa kupo nut, dan sekarang seluruh dunia mengejarku, kupo!"}
+{"key":"221.1","src":"8bab168887b0f66e","status":"draft","text":"Ya, mungkin salah menaruhnya <italic(1)>di dalam<italic(0)> hidung si sisik-melata yang sedang tidur...tapi apa itu alasan untuk menghukum moogle malang tak berdaya, kupo?"}
+{"key":"221.2","src":"9de8b18b66e124da","status":"draft","text":"Selamatkan Mogoosh dari ulahnya sendiri?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"221.6","src":"569a4d47fc36a09a","status":"draft","text":"Tapi aku tidak salah apa-apa, kupo!"}
+{"key":"222.0","src":"ed05ade3860c0b1f","status":"draft","text":"Si nakal Mogoosh sudah terlalu sering mencabut pom, mencolong kacang, dan memukuli naga. Yang dia <italic(1)>butuhkan<italic(0)> itu jitakan keras di jambulnya...tapi jangan dari tangan moogle yang empuk. Tidak, harus kepalan yang keras dan bertulang......seperti yang kebetulan <italic(1)>kamu<italic(0)> punya, kupo!"}
+{"key":"222.1","src":"971201f3b62f75e6","status":"draft","text":"Pinjamkan kepalanmu yang cukup bertulang?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"222.6","src":"9ea938cb8f242351","status":"draft","text":"Tak ada kepalan? Kalau begitu, batu biasa pun jadilah, kupo."}
+{"key":"223.0","src":"2baf1c8500c5d734","status":"draft","text":"Bukit-bukit masih hidu～up. Hidup, kubilang! Percayalah padaku soal ini, kupo!"}
+{"key":"224.0","src":"46c815e941f8f6d9","status":"draft","text":"Lagi! Aku harus punya lagi! Aku tak boleh kalah kerlip! Aku tak boleh kalah kilau! Kamu bawakan kerlip lagi, kupo?"}
+{"key":"224.4","src":"1472b12fc9654327","status":"draft","text":"Mwah hah! Mereka takkan menertawakanku lagi, kupo! Mereka cuma bisa menutup mata karena silau oleh kerlipku!"}
+{"key":"224.6","src":"5141287f572096fe","status":"draft","text":"Leherku... Oh, betapa berkerlip! Oh, betapa pegal... Mungkin sudah waktunya berhenti untuk hari ini, kupo..."}
+{"key":"225.0","src":"d77cd69cbe3246e2","status":"draft","text":"Bukit-bukit hidup oleh suara kerlip, kupo.♪"}
+{"key":"226.0","src":"3f76033a4072612e","status":"draft","text":"Hehehe! Bukit-bukit hidup oleh suara kerlip, kupo!♪"}
+{"key":"226.1","src":"12b8d3b28abb082b","status":"draft","text":"Kamu tak bisa mendengar kerlip, kupo? Tentu saja tak bisa! Kamu bukan moogle! Tapi kamu bisa melihat kerlip, 'kan? Kamu punya mata, 'kan? Kalau begitu, bantu aku mencari kerlip, kupo!"}
+{"key":"226.2","src":"140f259080a9f700","status":"draft","text":"Bantu moogle modis itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"226.4","src":"f8646bc154e1a8b3","status":"draft","text":"Hore! Asyik! Horeee! Kalungku sebentar lagi jadi, kupo!"}
+{"key":"226.6","src":"0e0ee69db64b7640","status":"draft","text":"Tapi kalungku, kupo..."}
+{"key":"227.0","src":"0fdac63684436401","status":"draft","text":"Kamu dengar kerlipnya, kupo?"}
+{"key":"227.4","src":"2a3778d0095307d6","status":"draft","text":"Hah hah! Aku bakal jadi moogle paling berkerlip di seluruh Moghome! Lagi, aku harus punya lagi, kupo!"}
+{"key":"227.6","src":"153c919d80dc6106","status":"draft","text":"Kamu garuk pom-ku, aku garuk...eh...apa ya yang digaruk para penghuni darat kalau butuh sesuatu, kupo?"}
+{"key":"228.0","src":"3c6ff2c5dc979618","status":"draft","text":"Oh, malangnya poroggo malang yang kulitnya akan jadi sepasang sepatu indah untuk Nyonya, krok."}
+{"key":"228.1","src":"386b133d80c5d710","status":"draft","text":"Saya Maro Roggo, salah satu pelayan Nyonya Matoya yang setia, tapi mudah diganti."}
+{"key":"228.2","src":"67a6db049aafc0b4","status":"draft","text":"Dan kalau saya belum kembali ke guanya dengan bahan-bahan ini sebelum kuali mendidih, saya bakal dicemplungkan ke ramuannya, krok! Sudikah Anda mengawal saya pulang secepatnya?"}
+{"key":"228.3","src":"c851a2b2d295648a","status":"draft","text":"Kawal Maro ke Matoya's Cave?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"228.6","src":"046ee890b69bcc63","status":"draft","text":"Apa Anda tak punya hati, krok!?"}
+{"key":"229.0","src":"8c2cb687116d91f0","status":"draft","text":"Slicktrix banyak gemetar-gigil, sebab jelas sekali desis-letup bakal bawa banyak api-petaka dan dar-der-dor. Harus cepat-kaki dan tukar kibas-lidah dengan gobbie-kawanan baikhati."}
+{"key":"230.0","src":"c046a7093182e20c","status":"draft","text":"Pshhh... Shkohhh...<br>Hentikan cepat-kaki dan pinjamkan telinga-buka untuk Slicktrix!"}
+{"key":"230.1","src":"80c416fa2ba79123","status":"draft","text":"Perkara paling gawat jatuh-langit ke kampung-baik kami! Illuminati dan tangan-biru kotor mereka rancang-dalam rencana-gila!"}
+{"key":"230.2","src":"de44d2807189de71","status":"draft","text":"Desis-letup, mereka bikin! Desis-letup, mereka pakai! Apa yang desis? Apa yang letup? Gobbie-baik tak tahu, tapi gobbie-baik harus tahu! Butuh desis-letup untuk lihat!"}
+{"key":"230.3","src":"2680d8935955578b","status":"draft","text":"Bawakan desis-letup untuk Slicktrix?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"230.4","src":"e6ca242d08265a9e","status":"draft","text":"Shkohhh!<br>Slicktrix beri makasih ke orang atas! Slicktrix bakal lebih-lebih makasih kalau desis-letup penuhi gobbie-tas!"}
+{"key":"230.6","src":"3fa76d08c3489255","status":"draft","text":"Kalau begitu Slicktrix tak tukar kibas-lidah lagi dengan orang atas. Kibas-lidah cuma untuk mitra-dagang."}
+{"key":"231.0","src":"a5a134d38285fcc3","status":"draft","text":"Pshhh... Shkohhh...<br>Pembawa-letup tak bawa desis-letup! Hati Slicktrix penuh-luap pikir-cemas!"}
+{"key":"232.0","src":"72963a6ea57c0387","status":"draft","text":"Pshhh... Shkohhh...<br>Pembawa-letup temukan desis-letup tangan-biru? Kalau begitu kita bisa bikin urus-dagang!"}
+{"key":"232.4","src":"29f4eb6de470850a","status":"draft","text":"Shkohhh!<br>Slicktrix beri makasih ke orang atas! Slicktrix bakal banyak lebih makasih kalau banyak lagi desis-letup penuhi gobbie-tas!"}
+{"key":"232.6","src":"c1b7c5394e8e876e","status":"draft","text":"Orang atas pegang urus-dagang, tapi gobbie-tas masih ringan-hawa. Slicktrix selalu-cari banyak lagi desis-letup!"}
+{"key":"233.0","src":"8c049a1dbca35179","status":"draft","text":"Pshhh... Shkohhh...<br>Pembawa-letup temukan lebih-lebih desis-letup? Kalau begitu kita bisa bikin lebih-lebih urus-dagang!"}
+{"key":"233.4","src":"c75ee9da4ff2154f","status":"draft","text":"Shkohhh!<br>Slicktrix beri makasih ke orang atas! Slicktrix bakal makin-terus makasih kalau lebih-lebih desis-letup penuhi gobbie-tas!"}
+{"key":"233.6","src":"1ae277bfc8131ccf","status":"draft","text":"Orang atas pegang urus-dagang paling hebat!"}
+{"key":"234.0","src":"ffbcec249befacac","status":"draft","text":"\\<menghela napas> Apa salahku sampai begini...?"}
+{"key":"234.1","src":"91bdfb861f092dcb","status":"draft","text":"Bukan aku yang menyuruh nenek manja itu berlutut dan berdoa di atas tumpukan tahi rusa."}
+{"key":"234.2","src":"1b4acc272d0b917e","status":"draft","text":"\\<menghela napas> Kau tak berminat membantai sekawanan steinbock tak berdosa bersama kesatria paling sial di Falcon's Nest, 'kan?"}
+{"key":"234.3","src":"0a022ecaaae57e67","status":"draft","text":"Adu tanduk dengan para steinbock?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"234.6","src":"6b5d7417811222b6","status":"draft","text":"\\<menghela napas> Sudah kuduga..."}
+{"key":"235.0","src":"a79e0b659b47eaf3","status":"draft","text":"Pria berwajah muram di sana, yang berseragam lengkap itu, Knight Dragoon terbaru di kompi kami."}
+{"key":"235.1","src":"9c0ba6584049b0ca","status":"draft","text":"Kenapa muram, katamu? Mana kutahu. \\<terkikik>"}
+{"key":"235.2","src":"6ae347a67c6d0e62","status":"draft","text":"Tapi sekarang bocah sinting itu menantang duel siapa saja yang lewat. Silakan uji nyalimu, kalau mau. Tapi awas dengan \\<terkikik> <italic(1)>bokongnya<italic(0)>."}
+{"key":"235.3","src":"c12dd8c5d2f40375","status":"draft","text":"Tantang Ser Alaimbert?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"235.6","src":"07a5bc499b09fb8b","status":"draft","text":"Keputusan bijak. Lagi pula, biarpun dia menang, “gelarnya” takkan kami pertimbangkan ulang. \\<terkikik>"}
+{"key":"236.0","src":"1898f780fd137398","status":"draft","text":"Shkoh... Shkoh... Shkoh...<br>Browfix tak ingat berapa banyak lembar-kata yang salah-ambil, tapi yang ambil-balik sudah lebih dari sedikit. Mungkin sekarang sisa kurang dari sedikit."}
+{"key":"237.0","src":"503bf855eedd6b51","status":"draft","text":"Shkoh... Shkoh... Shkoh...<br>Lagi! Lagi! Pasti ada lagi!"}
+{"key":"237.1","src":"50834556597951bc","status":"draft","text":"Wangi ilmu tinggi di lembar-kata yang salah-ambil gelitik lubang-hidung Browfix!"}
+{"key":"237.4","src":"a1e4838c3027fe4b","status":"draft","text":"Pshhh... Shkohhh...<br>Sedikit-makasih sisa untuk orang atas yang ambil banyak-makasih Browfix, tapi lebih-makasih akan kucari!"}
+{"key":"237.6","src":"c1df99e872881ea6","status":"draft","text":"Pshhh... Shkohhh...<br>Orang atas baikhati temukan banyak lagi lembar-kata yang salah-ambil?"}
+{"key":"238.0","src":"3eb8c62efe9b6d87","status":"draft","text":"Shkoh... Shkoh... Shkoh...<br>Manusia ikan itu makhluk paling licin. Mereka cari lembar-kata bukan demi ilmu tinggi, tapi demi rasa lezat!"}
+{"key":"239.0","src":"90c7a08bbc894c4b","status":"draft","text":"Shkoh... Shkoh... Shkoh...<br>Manusia ikan salah-ambil lembar-kata untuk kotak-otak Browfix, lalu kabur!"}
+{"key":"239.1","src":"fb1f28fd87e07c8e","status":"draft","text":"Kaki-separuhku tak bisa bawa aku secepat sisik licin. Aku cari urus-dagang dengan orang atas yang punya lengan-kuat besar di atas tumit cepat!"}
+{"key":"239.2","src":"e4581563f64263bc","status":"draft","text":"Kau orang atas yang Browfix cari?"}
+{"key":"239.3","src":"bf4303e68a73dfea","status":"draft","text":"Bantu Browfix mengambil kembali folionya yang hilang?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"239.4","src":"36975044f16e7972","status":"draft","text":"Pshhh... Shkohhh...<br>Banyak-makasih kupunya untuk diberi! Banyak-makasih kuberi kalau lembar-kata kembali!"}
+{"key":"239.6","src":"c86d636456e05b3e","status":"draft","text":"Pshhhhhh...<br>Kotak-otakku berduka atas ketidakbaikan orang atas..."}
+{"key":"240.0","src":"ec8f3d7bc31a4fce","status":"draft","text":"Shkoh... Shkoh... Shkoh...<br>Browfix tak ingat berapa banyak lembar-kata yang salah-ambil, tapi yang ambil-balik kurang dari sedikit. Lagi! Lagi! Pasti ada lagi!"}
+{"key":"240.4","src":"b2a3feb97a78f2f6","status":"draft","text":"Pshhh... Shkohhh...<br>Banyak-makasih kuberi ke orang atas! Banyak lebih-makasih kuberi kalau lembar-kata diserah-balik!"}
+{"key":"240.6","src":"c9cda080122abc64","status":"draft","text":"Pshhh... Shkohhh...<br>Banyak lagi lembar-kata yang salah-ambil belum ketemu. Orang atas baikhati mau bawa balik ke Browfix?"}
+{"key":"241.0","src":"bad98190ff96d085","status":"draft","text":"Ser Werner sudah terlalu sering mencoreng nama Convictors, dan aku takkan berpangku tangan selagi dia dengan lancang merampas kejayaan dari tangan yang berhak."}
+{"key":"241.1","src":"61ac98f7ce974122","status":"draft","text":"Kehormatan melarangku beradu pedang dengan saudara seikrar, tapi tak melarangku <italic(1)>membantu<italic(0)> orang yang barangkali <italic(1)>diserang tanpa sebab<italic(0)> oleh saudaraku yang licik dan kurang ajar itu. Bagaimana, petualang?"}
+{"key":"241.2","src":"9d54561d26462976","status":"draft","text":"Bela kehormatan Ser Beaudonet dengan memberi pelajaran Ser Werner?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"241.6","src":"98c78b1255fdba89","status":"draft","text":"Kau pun rela melihat nama Convictors tercoreng? Berarti kau tak lebih baik dari Ser Werner... Tidak, kau lebih buruk."}
+{"key":"242.0","src":"50324a7e02dac39e","status":"draft","text":"Majulah! Akan kubuktikan kepada semua orang keperkasaan Knights Dragoon!"}
+{"key":"243.0","src":"226a6510c5c545d2","status":"draft","text":"Dasar kepala pom tak berguna! Katanya jam segini mereka sudah di sini, kupo!"}
+{"key":"243.1","src":"e5bf49a3b0d35090","status":"draft","text":"Kalau menurut perjanjian kuno <italic(1)>semua<italic(0)> moogle Moghome harus merawat menara suci, kenapa selalu aku-kupo-seorang yang terjebak mengelap dinding sendirian?"}
+{"key":"243.2","src":"b7d44a351a26dc2a","status":"draft","text":"\\<menghela napas> Kamu kebetulan tidak sedang menuju Zenith, 'kan? Aku kebagian kacang terkecil, jadi sekarang harus mengorbankan pom demi menjaga nama baik saudara-saudaraku yang tak tahu terima kasih di mata Hraesvelgr. Masalahnya, kurasa aku tak bisa sampai ke sana sendirian, kupo."}
+{"key":"243.3","src":"2fd482b0e9ce7ed7","status":"draft","text":"Kawal moogle itu ke Zenith?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"243.6","src":"90a13d612233a63f","status":"draft","text":"Masa bodoh, mog! Kalau Hraesvelgr mau turun dari langit tinggi dan meratakan Moghome, biar saja! Setidaknya aku tak perlu mengelap dinding lagi."}
+{"key":"263.0","src":"f56a1cecebe5c16f","status":"draft","text":"Kukira aku bisa kabur dari para penggemarku, tapi nggak kusangka ada bajak laut! Selalu saja begini..."}
+{"key":"264.0","src":"cbf08527508a600e","status":"draft","text":"Tujuh neraka, Mamool Ja sialan ini nggak mau pergi. Dia sudah dilarang ikut perayaan, tapi omonganku sama sekali nggak mempan."}
+{"key":"264.1","src":"ffc691e77882fbbb","status":"draft","text":"“Tarian mandi tradisional”-nya bikin pengunjung lain heboh─pikirkan anak-anak, kata mereka! Dan sudah berapa kali pun diminta, dia nggak mau berhenti meliuk-liuk menjijikkan begitu."}
+{"key":"264.2","src":"a0dd117e625730d0","status":"draft","text":"Dia nggak memberi kita pilihan─terpaksa kita usir dari pantai. Pinjamkan tenagamu, Kawan, soalnya nggak gampang mengendalikan...gairah semacam itu."}
+{"key":"264.3","src":"c9ac44ddf889e033","status":"draft","text":"Usir Mamool Ja yang penuh gairah itu?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"264.6","src":"65666e6ee553444e","status":"draft","text":"Aku mengerti... Kalau ini bukan tugasku, aku juga maunya bermalas-malasan di pantai. Apa boleh buat, kuusir sendiri saja... Demi anak-anak!"}
+{"key":"265.0","src":"b1ce41c133057651","status":"draft","text":"Bajak laut ini mau menyalakan kembang api rongsokan mereka di pantai! Kita tidak boleh membiarkan tamu-tamu kita dalam bahaya, dan mereka cuma mau mendengar kalau dihajar."}
+{"key":"265.1","src":"96b7dbaf2d969b2e","status":"draft","text":"Anda kelihatannya sanggup menghadapi bajak laut sekejam apa pun. Tolong, usir mereka dari pantai sebelum ada yang terluka!"}
+{"key":"265.2","src":"9de8d38ab627ae0b","status":"draft","text":"Cegah bajak laut menyalakan kembang api?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"265.6","src":"7de8379db3f4b4de","status":"draft","text":"Saya tidak menyalahkan Anda. Bajak laut itu tampaknya bertekad meledakkan kita semua. Saya tunggu orang lain lewat saja."}
+{"key":"266.0","src":"aeb782ad93962ee3","status":"draft","text":"Para bajak laut itu menebar botol grog mereka di seluruh pantai. Kalau dibiarkan, mereka bakal mabuk-mabukan sampai matahari terbit."}
+{"key":"266.1","src":"d0e83f9e3bf7a4f2","status":"draft","text":"Aku nggak peduli kalau kau harus mencongkelnya dari jari-jari mabuk mereka, pokoknya bawakan sebanyak yang bisa kauangkut!"}
+{"key":"267.0","src":"a05552e345e98e30","status":"draft","text":"Bajak laut di sini sudah cukup menyebalkan, tapi kalau kemasukan minuman jadi lebih parah! Mereka membawa bertong-tong grog pasar gelap: cukup untuk bertahan lama."}
+{"key":"267.1","src":"4778b203e4e48b87","status":"draft","text":"Kita nggak bisa membiarkan mereka mengganggu tamu dan mengotori pantai lebih lama lagi. Ambil sebanyak mungkin botol minuman busuk itu. Merebutnya langsung dari tangan mereka yang gemetaran juga nggak masalah."}
+{"key":"267.2","src":"d171979749db900d","status":"draft","text":"Bantu pengawas mengembalikan ketenangan dan kebersihan pantai?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"267.6","src":"b52bdf3400a44e76","status":"draft","text":"Yah, asal kau nggak berniat ikut mabuk-mabukan dengan bajak laut itu. Mereka nggak bakal pergi dalam waktu dekat, jadi bicaralah lagi denganku kalau kau mau membantu."}
+{"key":"268.0","src":"f10f1d19649f002f","status":"draft","text":"Berhasil mengumpulkan botol grog busuk itu?"}
+{"key":"268.4","src":"fe9b768be844cb08","status":"draft","text":"Terima kasih. Kelihatannya persediaan bajak laut itu masih banyak, jadi bawakan padaku kalau sudah kaukumpulkan."}
+{"key":"268.6","src":"fdfbc12f0ad0cdf2","status":"draft","text":"Hmmm...kayaknya belum semuanya. Kalau kau melihat lagi, langsung bawa kemari, ya."}
+{"key":"269.0","src":"687f28d005c1abbd","status":"draft","text":"Semoga ini mencegah bajak laut itu makin liar. Pantainya juga jadi sedikit lebih bersih, tapi masih ada grog berserakan. Bawakan botol lain yang kautemukan."}
+{"key":"270.0","src":"831ac40033537713","status":"draft","text":"Sudah kuduga masih ada lagi─berapa banyak sih grog yang dibawa bajak laut itu?"}
+{"key":"270.4","src":"12da4307dc74b1ea","status":"draft","text":"Banyak sekali! Sekarang bajak laut itu nggak bisa apa-apa lagi selain tidur sampai sadar."}
+{"key":"270.6","src":"df2fe694c693787c","status":"draft","text":"Tapi mereka 'kan membawa bertong-tong. Kalau kau melihat lagi, bawa kemari sebelum mereka kepikiran minum-minum lagi."}
+{"key":"271.0","src":"f20cb6352979cadf","status":"draft","text":"Bajak laut ini membuntuti kami terus di sepanjang pantai. Tolong, usir mereka!"}
+{"key":"271.1","src":"7facc76e005ff8fc","status":"draft","text":"Bantu pengunjung yang ketakutan?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"271.6","src":"32002416cf66f25a","status":"draft","text":"Terus apa gunanya kamu!? Nggak lihat kami lagi kesusahan!?"}
+{"key":"272.0","src":"cb6b23521eec8075","status":"draft","text":"Menyuruh cyclops menumbuk beras untuk kami awalnya tampak seperti gagasan cemerlang...sampai kami sadar mereka sama sekali tidak berniat menghentikan hantaman pengguncang bumi itu."}
+{"key":"272.1","src":"20fdff9370254215","status":"draft","text":"Bersediakah Anda menantang palu raksasa ini dan mengambil mochi kami yang berharga? Mohon serahkan setiap advent cake yang Anda selamatkan kepada Jiromaru di sini."}
+{"key":"273.0","src":"cb6b23521eec8075","status":"draft","text":"Menyuruh cyclops menumbuk beras untuk kami awalnya tampak seperti gagasan cemerlang...sampai kami sadar mereka sama sekali tidak berniat menghentikan hantaman pengguncang bumi itu."}
+{"key":"273.1","src":"20fdff9370254215","status":"draft","text":"Bersediakah Anda menantang palu raksasa ini dan mengambil mochi kami yang berharga? Mohon serahkan setiap advent cake yang Anda selamatkan kepada Jiromaru di sini."}
+{"key":"273.2","src":"9a54676dc77a0081","status":"draft","text":"Bantu mengambil mochi?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"273.6","src":"b82a637b576b147d","status":"draft","text":"Jadi Anda tidak bersedia membantu kami? Saya mengerti. Sekali saja salah waktu, Anda hanya akan menjadi noda di palu monster itu..."}
+{"key":"275.0","src":"cf459fbb75c9236d","status":"draft","text":"Persediaan kami untuk festival sudah lumayan banyak. Tapi seperti kata orang, makin banyak mochi, makin meriah! Mohon ambil advent cake sebanyak mungkin!"}
+{"key":"279.0","src":"0b248c0e8a74a7b5","status":"draft","text":"Kamu beri teluuur! Cepaaat teluuur! Banyak teluuuuuur!"}
+{"key":"280.0","src":"d65f281401e48896","status":"draft","text":"Teluuur kilaaau! Tapi kurang. Butuh teluuur lagi!"}
+{"key":"280.4","src":"9c3654986f726d16","status":"draft","text":"Teluuuuuur lagi, lagi!"}
+{"key":"280.6","src":"0259bb103c213ef3","status":"draft","text":"Teluuur!"}
+{"key":"281.0","src":"620c05d2801cd4fc","status":"draft","text":"Banyaaak teluuur! Teluuur kilaaau! Untuuung sekaliii!"}
+{"key":"287.0","src":"f421f77e2729a2d1","status":"draft","text":"Semuanya berjalan lancar sampai aroma mochi segar mengundang burung-burung lapar. Hantaman palu cyclops yang mengguncang bumi pun tak mempan mengusir mereka!"}
+{"key":"287.1","src":"b372b0fa2bd0fc07","status":"draft","text":"Orang segesit Anda pasti bisa menghindari palu raksasa itu dan mengambil sisa isi lumpangnya. Mohon serahkan setiap advent cake yang berhasil Anda selamatkan kepada Jiromaru."}
+{"key":"288.0","src":"f421f77e2729a2d1","status":"draft","text":"Semuanya berjalan lancar sampai aroma mochi segar mengundang burung-burung lapar. Hantaman palu cyclops yang mengguncang bumi pun tak mempan mengusir mereka!"}
+{"key":"288.1","src":"b372b0fa2bd0fc07","status":"draft","text":"Orang segesit Anda pasti bisa menghindari palu raksasa itu dan mengambil sisa isi lumpangnya. Mohon serahkan setiap advent cake yang berhasil Anda selamatkan kepada Jiromaru."}
+{"key":"288.2","src":"9a54676dc77a0081","status":"draft","text":"Bantu mengambil mochi?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"288.6","src":"20c3fac20e1d92f6","status":"draft","text":"Ah, jadi Anda tidak akan membantu kami? Saya sangat mengerti. Melesat menyambar mochi sambil menghindari tumbukan dan patukan maut memang tantangan yang terlalu berat, bahkan bagi petualang paling nekat."}
+{"key":"290.0","src":"6fed34086930b106","status":"draft","text":"Kata Anda masih ada beberapa genggam di dasarnya? Bisakah Anda kembali dan mengeruk sisanya? Kami butuh mochi sebanyak mungkin untuk memberi makan orang-orang yang lapar!"}
+{"key":"294.0","src":"ec82fc9f561f86c2","status":"draft","text":"Semuanya berjalan baik sampai Rabid Wives terkutuk itu datang dan melepas anjing-anjing kapal mereka. Anjing itu terlatih bertempur, jadi tumbukan dahsyat cyclops pun tidak membuat mereka gentar."}
+{"key":"294.1","src":"5a36cd85c1d429d7","status":"draft","text":"Anda harus mencari jalan ke lumpang dan mengambil mochi, sambil mewaspadai taring dan palu sekaligus. Apa pun yang Anda dapatkan, silakan titipkan kepada Taro."}
+{"key":"295.0","src":"ec82fc9f561f86c2","status":"draft","text":"Semuanya berjalan baik sampai Rabid Wives terkutuk itu datang dan melepas anjing-anjing kapal mereka. Anjing itu terlatih bertempur, jadi tumbukan dahsyat cyclops pun tidak membuat mereka gentar."}
+{"key":"295.1","src":"5a36cd85c1d429d7","status":"draft","text":"Anda harus mencari jalan ke lumpang dan mengambil mochi, sambil mewaspadai taring dan palu sekaligus. Apa pun yang Anda dapatkan, silakan titipkan kepada Taro."}
+{"key":"295.2","src":"9a54676dc77a0081","status":"draft","text":"Bantu mengambil mochi?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"295.6","src":"b90297cb74cb9404","status":"draft","text":"Begitu, ya... Saya tidak akan menutupi kekecewaan saya, tapi saya juga tak bisa menyalahkan Anda. Melihat binatang berliur itu, pengambil mochi kawakan pun lari terbirit-birit."}
+{"key":"296.4","src":"a329e1f8ef68f0f7","status":"draft","text":"Guk! Arrguk!"}
+{"key":"296.6","src":"d39fc9740c8f9e45","status":"draft","text":"\\<merengek>"}
+{"key":"297.0","src":"8581f5c8a551e0a2","status":"draft","text":"Kami sudah mendapatkan cukup banyak mochi, tapi masih perlu lebih banyak lagi agar perayaan ini sukses. Mohon bertahanlah sebentar lagi!"}
+{"key":"299.0","src":"ad8ad41db3be4122","status":"draft","text":"\\<mengendus> \\<mengendus>"}
+{"key":"437.0","src":"9ab44ef696866c2a","status":"draft","text":"Aku sedang mengantar semua ikan ini ke dapur festival, tapi beberapa snipper mencium baunya."}
+{"key":"437.1","src":"fce0f81e5f89e9c6","status":"draft","text":"Kalau capit mereka sampai menyentuh ikanku, tamatlah riwayatku sebagai pedagang! Tolong, demi aku dan demi festival, bunuh semua pemakan bangkai busuk itu!"}
+{"key":"437.2","src":"c863dbcf88722f93","status":"draft","text":"Bantu membunuh snipper?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"437.4","src":"334fb6e87227f819","status":"draft","text":"Terima kasih, terima kasih banyak. Aku mengandalkanmu, begitu juga Moonfire Faire!"}
+{"key":"437.6","src":"62513560f46956b0","status":"draft","text":"Tidak... Tidak, tidak mungkin! Kamu tahu berapa gil yang kuhabiskan untuk semua ikan itu!?"}
+{"key":"438.0","src":"e805a8fed4412d79","status":"draft","text":"Saya senang festival ini ramai, tapi sampah ini tidak boleh merusak pantai pulau kita. Gegeruju pasti menangis kalau melihatnya."}
+{"key":"438.1","src":"c10729d3133e960e","status":"draft","text":"Maukah Anda membantu kami membereskannya? Kami mau mengumpulkan semua sampah ini dan mengembalikan keindahan asli pantai."}
+{"key":"438.2","src":"01ba7837d12e654e","status":"draft","text":"Bantu mengumpulkan sampah?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"438.4","src":"9fcb8f25297af240","status":"draft","text":"Hati Anda baik, Petualang. Tapi waspadalah─ada colibri liar yang mencari makan di antara sampah, dan mereka tidak suka diganggu saat makan. Kalau bertemu, Anda terpaksa membasminya."}
+{"key":"438.6","src":"4d6c6bab3a9d17ee","status":"draft","text":"Usaha yang mulia, tapi tetap saja sayang. Nah, harus kita apakan semua sampah ini..."}
+{"key":"439.0","src":"09b22d42455efb66","status":"draft","text":"Apa Anda membawa sampah yang sudah terkumpul?"}
+{"key":"439.4","src":"d1042bd658983196","status":"draft","text":"Terima kasih! Tapi di luar sana masih banyak. Bawalah lagi kemari, dan mari kita buat pantai ini indah kembali."}
+{"key":"439.6","src":"f716c9199dcfb815","status":"draft","text":"Apa Anda mau membawa pulang sampah itu? Saya sih tidak keberatan, tapi..."}
+{"key":"440.0","src":"411f49466d7dc6ba","status":"draft","text":"Pantai ini sungguh memukau. Siapa yang tidak ingin menjaga keindahan alam seperti ini?"}
+{"key":"441.0","src":"1fb060826a9e96a0","status":"draft","text":"Bagus sekali! Anda sungguh tak kenal lelah."}
+{"key":"441.4","src":"e7f484989397e976","status":"draft","text":"Luar biasa! Berkat Anda, pantai ini akan kembali indah!"}
+{"key":"441.6","src":"f716c9199dcfb815","status":"draft","text":"Apa Anda mau membawa pulang sampah itu? Saya sih tidak keberatan, tapi..."}
+{"key":"442.0","src":"95c11289f22641c9","status":"draft","text":"Keindahan tempat ini sudah banyak pulih. Tapi masih ada sampah yang harus dikumpulkan, artinya pekerjaan belum selesai. Bawakan sampah apa pun yang Anda temukan."}
+{"key":"443.0","src":"4927f6eb4009a507","status":"draft","text":"Semuanya berjalan sesuai rencana sampai gumpalan bulu terbang ini datang. Hantaman palu cyclops yang menggelegar pun gagal mengusir mereka."}
+{"key":"443.1","src":"72c6f90a6702858f","status":"draft","text":"Tolong, Anda harus mencapai lumpang dan menyelamatkan mochi sebisanya untuk festival."}
+{"key":"443.2","src":"9a54676dc77a0081","status":"draft","text":"Bantu mengambil mochi?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"443.6","src":"d12496541a829e1c","status":"draft","text":"Tentu, saya mengerti. Mempertaruhkan nyawa menghindari palu cyclops yang mengguncang bumi saja sudah berat. Melakukannya sambil menghindari kucing neraka bersayap itu mungkin memang mustahil."}
+{"key":"444.0","src":"6a000eb57bc0f84c","status":"draft","text":"Ah, apakah itu mochi di tangan Anda?"}
+{"key":"444.4","src":"6346b482ecd24bb0","status":"draft","text":"Bagus sekali. Yang terkumpul sudah cukup banyak, tapi mochi tak pernah terlalu banyak. Mohon ambil lagi sebanyak mungkin."}
+{"key":"444.6","src":"224f4e0e12eec473","status":"draft","text":"Anda mau menyimpannya dulu sampai nanti? Kalau begitu, semoga jumlahnya sudah bertambah saat Anda kembali."}
+{"key":"445.0","src":"72c6f90a6702858f","status":"draft","text":"Tolong, Anda harus mencapai lumpang dan menyelamatkan mochi sebisanya untuk festival."}
+{"key":"446.0","src":"156e1545c02ff4ef","status":"draft","text":"Bagus sekali. Persediaan kami sudah cukup, tapi mochi tak pernah terlalu banyak. Mohon ambil lagi sebanyak mungkin."}
+{"key":"446.4","src":"4883fbadff991055","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>. Anda telah memenuhi, bahkan melampaui, semua harapan kami."}
+{"key":"446.6","src":"049a12ef9ec68621","status":"draft","text":"Anda tidak bermaksud memakannya sendiri, 'kan?"}
+{"key":"447.0","src":"1cfd7e094e6e116b","status":"draft","text":"Dengan persediaan mochi sebanyak ini, festival pasti sukses!"}
+{"key":"448.0","src":"6c8232ac2669ea39","status":"draft","text":"Oh, hei. Kau juga penasaran soal MT, ya?"}
+{"key":"448.1","src":"f651f04a4f7333c1","status":"draft","text":"Mengintai bersama Noctis?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"448.6","src":"eb3b7679877b6873","status":"draft","text":"Hah, terus ngapain kau di sini?"}
+{"key":"536.0","src":"02de58f1a337edeb","status":"draft","text":"Salam, Petualang. Kalau Anda datang untuk menonton penumbukan mochi, di sinilah tempatnya."}
+{"key":"536.1","src":"ee8e3efc0276d4c7","status":"draft","text":"Persiapan baru saja selesai, dan Gozu kami siap menumbuk beras mochi sampai benar-benar lumat."}
+{"key":"536.2","src":"ce7064e6e0465258","status":"draft","text":"Tonton penumbukan mochi?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"536.6","src":"a8215ee7cb7ab7d2","status":"draft","text":"Baiklah. Kalau Anda berubah pikiran, Anda tahu di mana mencari kami."}
+{"key":"538.0","src":"32737a0570d45f83","status":"draft","text":"Salam, Kawan! Anda datang untuk ikut pawai? Mari bergabung, supaya kita bisa membawa senyum ke wajah setiap anak di Gridania!"}
+{"key":"538.1","src":"f227036b2879271b","status":"draft","text":"Tugasnya gampang. Cukup pakai kostum kelinci dan mulai berjalan, sisanya akan beres sendiri, percayalah!"}
+{"key":"538.2","src":"2a45e9bf86c3d3bf","status":"draft","text":"Ikut pawai?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"538.6","src":"3b42276faffa9e84","status":"draft","text":"Sayang sekali. Ya sudah...pasti tidak <italic(1)>semua<italic(0)> anak akan kecewa berat."}
+{"key":"540.0","src":"c96303c2aca70d86","status":"draft","text":"Oh, di sini Anda rupanya. Anda datang untuk membantu mengumpulkan ayam-ayam kami, 'kan? Kami benar-benar butuh tenaga tambahan sekarang..."}
+{"key":"540.1","src":"4f6f5378b4207a4f","status":"draft","text":"Sebentar lagi helpmeet akan menggiring ayam-ayam itu kemari. Anda tinggal menangkap makhluk kecil licin itu sebanyak mungkin."}
+{"key":"540.2","src":"32d56d127bdc188d","status":"draft","text":"Bantu menangkap ayam?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"540.6","src":"8ed7a495de819ad0","status":"draft","text":"Terlalu sibuk, ya? Kalau nanti berubah pikiran, Anda tahu di mana mencari saya. Dan ingat: ini bukan demi kami─ini demi anak-anak."}
+{"key":"541.0","src":"a5e3e58f23f0a08a","status":"draft","text":"Neraka, percaya nggak!? Aku cuma datang mau jual satu-dua ketel sialan, sekarang lihat aku!"}
+{"key":"542.0","src":"a63764cdcdfa575e","status":"draft","text":"“Kalau kau nggak bisa bayar utang, aku punya tawaran lain!” katanya. Tahu-tahu aku sudah pakai kepala kelinci terkutuk ini di bawah terik matahari!"}
+{"key":"543.0","src":"a727f048b5aa0b90","status":"draft","text":"Spriggan terkutuk. Apa orang nggak boleh istirahat sebentar saja tanpa semuanya mereka kacaukan!?"}
+{"key":"544.0","src":"58037a2b8caef121","status":"draft","text":"Wah, wah. Nggak kusangka bertemu kau di sini. Kaget melihatku? Asal tahu saja, aku melakukan ini bukan buat amal."}
+{"key":"545.0","src":"667049930cd56dd9","status":"draft","text":"Di dalam tiap telur itu─selain hadiah buat anak-anak, tentu saja─ada secarik perkamen yang mengiklankan barang terbaru di House of Splendors."}
+{"key":"546.0","src":"a5d3b2a94c163218","status":"draft","text":"Kesempatan memperluas bisnis 'kan sayang kalau dilewatkan. Omong-omong, kelinci yang satu itu mengingatkanmu pada─ah, nggak mungkin."}
+{"key":"562.0","src":"307d85edd11acb57","status":"draft","text":"Ah, Petualang. Senang bertemu lagi dengan Anda. Persiapan ritual akhirnya selesai. Kami ingin meminta Anda memerankan sang prajurit mulia."}
+{"key":"562.1","src":"bac7914dc15d2630","status":"draft","text":"Caranya cukup sederhana. Kami akan memanggil bayangan tora yang perkasa dari sekat lipat, dan Anda tinggal membunuhnya. Bisakah kami mengandalkan bantuan Anda?"}
+{"key":"562.2","src":"f47a11a57eebd275","status":"draft","text":"Bantu ritualnya?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"562.6","src":"84d69b483eeee709","status":"draft","text":"Begitu, ya. Sungguh disayangkan."}
+{"key":"567.0","src":"892cd3ef213aac2b","status":"draft","text":"Nah, bagaimana? Bersediakah Anda memerankan sang prajurit mulia dalam ritual Heavensturn kami?"}
+{"key":"568.0","src":"f9545955caf84715","status":"draft","text":"Upacara ini didasarkan pada Tale of Tenzen. Tentu saja, ia melawan harimau ganas sungguhan, sedangkan Anda hanya akan menghadapi bayangannya."}
+{"key":"569.0","src":"3c07696eb49ccbd5","status":"draft","text":"Telur apa pun yang Anda kumpulkan aman di tangan saya!"}
+{"key":"569.4","src":"faebf45be2305a22","status":"draft","text":"Luar biasa! Saya akan berusaha sekuat tenaga menjaga harta ini tetap utuh..."}
+{"key":"569.6","src":"dca20b41cc59087f","status":"draft","text":"Ah. Kalau begitu, hati-hati jangan sampai ada yang jatuh─telur retak itu bukan lelu-cangkang!"}
+{"key":"570.0","src":"f161111d57f18a04","status":"draft","text":"Syukurlah Anda datang, Petualang! Kelihatannya para induk ayam sudah mau bertelur."}
+{"key":"570.1","src":"0fcac27b2c6c7089","status":"draft","text":"Cuma, ayam-ayam jantannya sedang, ehem, “bergairah”. Kami butuh tangan yang cekatan─dan sebaiknya berlapis zirah─untuk membantu mengumpulkan telurnya..."}
+{"key":"570.2","src":"868ddefc0786cc21","status":"draft","text":"Bantu mengumpulkan telur?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"570.6","src":"6aba9d991fc54f9c","status":"draft","text":"Tidak berminat, ya...? Saya tidak menyalahkan Anda, tapi beri tahu saya kalau berubah pikiran."}
+{"key":"571.0","src":"0e7bf5dbbb576cca","status":"draft","text":"Berkat Anda, telur yang terkumpul sudah sebanyak yang bisa kami bawa! Sekarang tinggal menyelinap keluar tanpa insiden lagi..."}
+{"key":"571.1","src":"170405b729cff3d5","status":"draft","text":"Nanti Anda akan datang membantu lagi, 'kan!?"}
+{"key":"572.0","src":"3c07696eb49ccbd5","status":"draft","text":"Telur apa pun yang Anda kumpulkan aman di tangan saya!"}
+{"key":"572.4","src":"7e69643b225c10f2","status":"draft","text":"Ya, untuk sementara segitu cukup. Kita tidak mau membuat para induk ayam lebih gelisah daripada yang perlu."}
+{"key":"572.5","src":"7451a69c8e6d3e19","status":"draft","text":"Hari ini cukup sampai di sini, tapi mampirlah lagi nanti kalau mau berlari satu putaran lagi di kandang!"}
+{"key":"572.6","src":"dca20b41cc59087f","status":"draft","text":"Ah. Kalau begitu, hati-hati jangan sampai ada yang jatuh─telur retak itu bukan lelu-cangkang!"}
+{"key":"575.0","src":"cf1d0f01c6488361","status":"draft","text":"Ayam-ayam jantan itu benar-benar bandel. Entah diberi makan apa mereka oleh Master Pawlin...?"}
+{"key":"676.0","src":"f0a50ef1d1988b7e","status":"draft","text":"\\<terengah> \\<terengah> ...Kita harus menangkap kelinci-kelinci itu, kalau tidak, Hatching<-->tide tahun ini berakhir jadi bencana!"}
+{"key":"676.1","src":"069c6780d7636ea7","status":"draft","text":"Celakanya, segerombolan ayam marah sedang mengejar mereka saat ini juga. Maukah Anda membantu kami?"}
+{"key":"676.2","src":"acac2fde80dcf9fd","status":"draft","text":"Bantu aksi tangkap kelinci ini?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"676.6","src":"31432ccd7cd35934","status":"draft","text":"...Begitu, ya. Kalau Anda berubah pikiran, Anda tahu di mana mencari kami."}
+{"key":"677.0","src":"4cc58b57d58f2bc3","status":"draft","text":"Kau datang! \\<mendengus> Seperti kaulihat, karavan dan mammet pengantar tak berdaya menghadapi para sylph penjarah itu. Kita harus bergegas!"}
+{"key":"677.1","src":"851d1388f4f1ebde","status":"draft","text":"Kenakan samaran suci ini untuk menakuti para pengacau itu, lalu antarkan muatannya kepadaku. \\<napas berat> Saat penentuan telah tiba, Tonberry. Sudah siapkah kau?"}
+{"key":"677.2","src":"09bb9101a292349c","status":"draft","text":"Sudah siap, Tonberry?<br><br><colortype(500)><edgecolortype(501)>※Level yang disarankan untuk FATE ini adalah <num(lnum1)>.<edgecolortype(0)><colortype(0)>"}
+{"key":"677.6","src":"41867fa570885f58","status":"draft","text":"Aku mengerti. Bagaimanapun, beban di pundakmu besar. \\<mendengus> Tenangkan dirimu sejenak─aku akan menunggu selama yang kauperlukan."}
+{"key":"678.0","src":"07fed2b44ab3244c","status":"draft","text":"Sudah kaudapatkan telurnya!?"}
+{"key":"678.4","src":"6dd0efb3e866e8f7","status":"draft","text":"Ya, Tonberry! Ya! \\<mendengus> Tunjukkan lagi. Bawakan lagi! Lepaskan seluruh potensimu!"}
+{"key":"678.6","src":"929eaddde32f3d4d","status":"draft","text":"Oh, tapi awas ekornya, ya? Bagi para pemberani, telur pecah adalah mimpi yang pecah. Melangkahlah hati-hati, dan bawakan apa yang telah kaukumpulkan!"}
+{"key":"679.0","src":"6e9885e0c6cb2421","status":"draft","text":"Mana telurnya, Tonberry!? \\<napas berat> Bawakan aku telur!"}
+{"key":"680.0","src":"07fed2b44ab3244c","status":"draft","text":"Sudah kaudapatkan telurnya!?"}
+{"key":"680.4","src":"e72e9ead565ded45","status":"draft","text":"Fenomenal, Tonberry! \\<mendengus> Berkat kau, secara kiasan kita kini mengerami gunung harta berupa telur Archon dalam arti yang paling harfiah."}
+{"key":"680.6","src":"60d046ffd676953a","status":"draft","text":"Aku akan mulai bersiap kembali ke Gridania, tapi panggillah aku kalau kau punya tambahan telur."}
+{"key":"681.0","src":"03cd8c5a78b11791","status":"draft","text":"Jasamu sudah lebih dari cukup, Tonberry! \\<mendengus> Aku akan mulai bersiap kembali ke Gridania, tapi panggillah aku kalau kau punya tambahan telur."}

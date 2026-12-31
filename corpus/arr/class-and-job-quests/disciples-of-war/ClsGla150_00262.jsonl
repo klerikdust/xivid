@@ -1,0 +1,63 @@
+{"key":"TITLE","src":"69d7c9d70c46ea29","status":"draft","text":"Rasa yang Dulu Pernah Ada"}
+{"key":"TEXT_CLSGLA150_00262_SEQ_00","src":"065267c0f3cf2e0e","status":"draft","text":"First Sword Mylla ingin memberimu tugas lagi."}
+{"key":"TEXT_CLSGLA150_00262_SEQ_01","src":"ee3c403ef2db57e4","status":"draft","text":"Segerombolan pemanah Amalj'aa menyerbu karavan di dekat Camp Drybone. Mylla sudah mengirim beberapa gladiator untuk membantu patroli, dan menyuruhmu pergi ke Eastern Thanalan untuk bergabung dengan mereka."}
+{"key":"TEXT_CLSGLA150_00262_SEQ_02","src":"b51d59a59713b02e","status":"draft","text":"Kebetulan kamu memergoki dan membunuh para pemanah Amalj'aa itu, sekaligus menyelamatkan rekan guild yang terluka dan seorang pedagang yang ketakutan. Tanyakan apakah gladiator itu butuh pertolongan."}
+{"key":"TEXT_CLSGLA150_00262_SEQ_03","src":"9a90079d6ada748d","status":"draft","text":"Rekanmu meyakinkanmu bahwa lukanya tidak mematikan dan dia sanggup menjaga pedagang itu. Kembalilah ke Gladiators' Guild dan lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA150_00262_SEQ_04","src":"28a14a47f06ff98d","status":"draft","text":"Tak lama setelah kamu kembali, guild mendadak gempar karena Aldis masuk. First Sword-lah yang paling murka. Dia menyuruh Aldis pergi atau menanggung akibatnya. Aldis menurut, tetapi sebelum pergi dia mengajakmu minum bersamanya di Quicksand."}
+{"key":"TEXT_CLSGLA150_00262_SEQ_05","src":"d0dd2015cd8248d5","status":"draft","text":"Obrolanmu dengan Aldis terputus ketika segerombolan pedang bayaran menerobos masuk ke Quicksand untuk membunuhnya. Dengan ilmu pedang yang memukau, Aldis menghabisi sebagian besar pembunuh itu, dan kamu pun ikut andil. Suasana hatinya telanjur rusak, Aldis pergi mencari kedai yang lebih tenang. Kembalilah ke guild dan bicara dengan Mylla."}
+{"key":"TEXT_CLSGLA150_00262_SEQ_06","src":"02e0549005415090","status":"draft","text":"Setelah pulih dari rasa kaget akibat kemunculan Aldis, Mylla baru ingat bahwa dia ingin mengajarimu sesuatu yang baru. Dia berharap teknik Shield Lob, yang bisa menyerang musuh dari jauh, akan berguna bagimu kelak.<br><br>※Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 20."}
+{"key":"TEXT_CLSGLA150_00262_TODO_00","src":"fa5a4b8b45ac8486","status":"draft","text":"Cari rekan guild-mu di dekat Camp Drybone."}
+{"key":"TEXT_CLSGLA150_00262_TODO_01","src":"3e139b70f750247c","status":"draft","text":"Bicara dengan gladiator yang terluka."}
+{"key":"TEXT_CLSGLA150_00262_TODO_02","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA150_00262_TODO_03","src":"4860a2f33dddd15c","status":"draft","text":"Temui Aldis di Quicksand."}
+{"key":"TEXT_CLSGLA150_00262_TODO_04","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_1","src":"86dacf43abf03424","status":"draft","text":"Salam, <split(<string(gstr1)>, ,1)>. Kau datang di saat yang tepat. Ada tugas lagi untukmu."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_2","src":"a1569bcc3b4b18b0","status":"draft","text":"Immortal Flames dan Brass Blades sama-sama meminta bantuan guild untuk menjaga keamanan di Camp Drybone, pos penting di sepanjang Royal Allagan Sunway."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_3","src":"f75333aedcbd79ed","status":"draft","text":"Kaum Amalj'aa menyerbu karavan dengan membabi buta, sampai perdagangan sangat terganggu."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_4","src":"e0f6d5929d66cfbf","status":"draft","text":"Ul'dah punya sejarah panjang dan kelam dengan kaum Amalj'aa, jadi penyerbuan bukan hal baru. Tapi kali ini mereka makin menjadi-jadi, dan itu harus ditangani."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_5","src":"d5f9244ef83511cb","status":"draft","text":"Pergilah ke Camp Drybone dan cari para penyerbu itu, <split(<string(gstr1)>, ,1)>. Aku sudah mengirim gladiator lain untuk berpatroli di sana, jadi sebaiknya kautanyai salah satu dari mereka."}
+{"key":"TEXT_CLSGLA150_00262_GUILDMEMBER_000_30","src":"06d3be77b7bd77bb","status":"draft","text":"Tiarap! Mereka masih di sini!"}
+{"key":"TEXT_CLSGLA150_00262_GUILDMEMBER_AFTER","src":"9295dfe22a8470c5","status":"draft","text":"\\<batuk> \\<mengi> Jangan khawatir, Kawan, aku nggak apa-apa─walau mungkin lain ceritanya kalau First Sword sudah selesai mengomeliku, ya? Sana, kabari dia kalau para Amalj'aa itu sudah mati─si pedagang biar aku yang urus."}
+{"key":"TEXT_CLSGLA150_00262_GUILDMEMBER_000_33","src":"922595a76c320fdf","status":"draft","text":"\\<batuk> \\<mengi> Kabari First Sword kalau para Amalj'aa itu sudah mati. Si pedagang biar aku yang jaga."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_50","src":"bd4efd0bc48187b1","status":"draft","text":"Aku tahu keputusanku mengirimmu tepat, <split(<string(gstr1)>, ,1)>! Kau membuat kami bangga."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_53","src":"0df21deffffac393","status":"draft","text":"Tujuh neraka, tempat ini bau keringat! Mana bisa orang memusatkan pikiran pada ilmu pedang kalau begini!?"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_57","src":"74c4de76b83ac231","status":"draft","text":"Kau masih ingat aku! Apa kabar, Kawan? Masih mengayunkan pedang seperti kemoceng?"}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_58","src":"a20a856b00830188","status":"draft","text":"Kau...kau..."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_59","src":"daab77e17b6a3467","status":"draft","text":"Senang bertemu denganmu juga, Mylla sayang. Kau lebih cantik daripada yang kuingat."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_62","src":"a0f8151c15f33cf5","status":"draft","text":"K-Kau masih hidup!? Ke mana saja kau bertahun-tahun ini!? Jawab aku!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_63","src":"3eca1166b5811190","status":"draft","text":"Aku? Yah, kalau kau memang mau tahu, aku sedang menempuh perjalanan batin untuk mencari jati diri."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_64","src":"49b13ad67c93b8c4","status":"draft","text":"Sialan, Aldis, ini serius! Kami semua mengira kau sudah mati! Lalu kau melenggang masuk ke sini, seolah tak pernah terjadi apa-apa─kau lupa bagaimana kau mencoreng nama kami!? Seharusnya kutebas kau sekarang juga!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_67","src":"a881802e053e6d43","status":"draft","text":"Ho ho, ini baru Mylla yang kuingat, galak dan berapi-api! Sudah kuduga wajah cantik itu masih bisa berubah menyeramkan!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_68","src":"04534b15cd801fd1","status":"draft","text":"Ahhh, jangan cemberut, Manis, aku cuma bercanda. Tapi baiklah, kalau itu maumu, aku pergi."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_69","src":"68ef65bf1a08680a","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ya? Bagaimana kalau kau menyusulku ke Quicksand? Aku butuh teman minum, dan rasanya tak ada orang lain di sini yang sebaik itu."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_80","src":"b67186e6f1ff6ee2","status":"draft","text":"Si...si keparat itu. Kenapa sekarang, setelah bertahun-tahun...?"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_100","src":"7437de2adb243d6a","status":"draft","text":"Ho, kau datang. Maaf kau harus menyaksikan reuni kecilku dengan Mylla."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_102","src":"ae51cf085beee17b","status":"draft","text":"Sword of Nald bangkit dari kubur─kukira aku bakal disambut kerumunan pemuja, bukan ancaman kekerasan..."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_104","src":"ee7ec6768ed6aa8c","status":"draft","text":"Dengar, <split(<string(gstr1)>, ,1)>. Kau pandai memainkan pedang, itu jelas terlihat."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_105","src":"167c2fcb61edd07e","status":"draft","text":"Tapi lebih dari itu, kau punya tujuan. Ada api yang menyala di dalam dirimu."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_107","src":"7c8aa0641bbded78","status":"draft","text":"Aku pernah menjadi orang yang teguh pada keyakinan, jadi aku mengenali jiwa yang serupa."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_110","src":"c661a774dd01df15","status":"draft","text":"Gerolt menamainya <italic(1)>Frenzy<italic(0)>. Dia satu dari sepasang pedang luar biasa yang ditempa si genius pemabuk itu untuk para jawara Coliseum."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_112","src":"afeec6a2f86de60e","status":"draft","text":"Orang yang memegang kembarannya punya mata yang menyala seperti matamu..."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_115","src":"e2f59d8c05b06a27","status":"draft","text":"Apa-apaan ini!?"}
+{"key":"TEXT_CLSGLA150_00262_ARCHER_000_116","src":"09bb8997f17bab92","status":"draft","text":"Aldis, Sword of Nald! Kami datang untuk mengambil kepalamu!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_117","src":"581c519cb6663500","status":"draft","text":"Kalau kepalaku diambil, bagaimana aku bisa menikmati birku?"}
+{"key":"TEXT_CLSGLA150_00262_ARCHER_000_118","src":"b1e5f290f2960f74","status":"draft","text":"Dasar bodoh sombong! Bersiaplah menghadap penciptamu!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_120","src":"8b9cff8dabfbb816","status":"draft","text":"Wah, kalian ini tidak sabaran dan tak punya selera humor."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_121","src":"5a8a8b9016ffaaae","status":"draft","text":"Mau bersenang-senang sedikit, <split(<string(gstr1)>, ,1)>? Aku di depan, kau ikuti."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_131","src":"458ae96bb79b479d","status":"draft","text":"Tak kusangka dia sampai mengirim segerombolan pedang bayaran ke Quicksand di siang bolong."}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_135","src":"618a0ddb9b9e8db3","status":"draft","text":"Kenapa tak pernah serombongan gadis cantik?"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_000_136","src":"e8861da28e32577a","status":"draft","text":"Kita lanjutkan lain kali saja, ya? Aku harus mencari tempat minum baru─yang tamunya lebih sedap dipandang daripada gerombolan payah ini."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_140","src":"2b1ea29c96c01cd8","status":"draft","text":"Maafkan aku, <split(<string(gstr1)>, ,1)>─tadi aku mau mengajarimu teknik baru, tapi begitu si tolol itu datang, aku lupa sama sekali. Dia itu benar-benar...menjengkelkan."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_148","src":"f57a167b3685e9dd","status":"draft","text":"Ehem. Dengan teknik Shield Lob, kau bisa menyerang dari jauh tanpa membutuhkan senjata jarak jauh."}
+{"key":"TEXT_CLSGLA150_00262_MYLLA_000_152","src":"5a863b2d846c7364","status":"draft","text":"Karena kita para gladiator terutama bertarung dari dekat, kemampuan menarik perhatian musuh yang jauh sangatlah berharga. Semoga berguna bagimu di lapangan, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_CLSGLA150_00262_SYSTEM_000_160","src":"3f33c8b805498fb1","status":"draft","text":"Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 20."}
+{"key":"TEXT_CLSGLA150_00262_POP_MESSAGE","src":"9a1f1ac876385c3c","status":"draft","text":"Embusan angin terasa saat sebatang anak panah mendesing di samping kepalamu!"}
+{"key":"TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_TITLE","src":"b338d443a77cad3c","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan “CLSGLA150”?"}
+{"key":"TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSGLA150_00262_SCENE00040_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSGLA150_00262_QIB_TODO001","src":"f3cf93160f3d6d08","status":"draft","text":"Lindungi dirimu dari para penyerang tak dikenal!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_BATTLETALK_001","src":"4db6ddbd8be978ae","status":"draft","text":"Perhatikan baik-baik, <split(<string(gstr1)>, ,1)>!<br>Kutunjukkan cara jawara Coliseum bertarung!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_BATTLETALK_004","src":"c79baa79e0268c7c","status":"draft","text":"Cuma segini kemampuan kalian!? Jangan sampai ketinggalan, bocah-bocah!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_BATTLETALK_002","src":"11267b4b5714ce03","status":"draft","text":"Yang lemah-lemah itu bagianmu, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_BATTLETALK_ALDIS_HP50","src":"2318f615a321a924","status":"draft","text":"Ya, hiburan macam inilah yang kucari!"}
+{"key":"TEXT_CLSGLA150_00262_ALDIS_BATTLETALK_003","src":"06dbda555a9dee55","status":"draft","text":"Perhatikan matanya, <split(<string(gstr1)>, ,1)>, bukan tangannya!"}

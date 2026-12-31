@@ -1,0 +1,12 @@
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_MENU_BUY_ROOM","src":"3b2e88b2106261a5","status":"draft","text":"Beli kamar pribadi (<kilo(lnum1,\\,)> gil)"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_MENU_GO_MY_ROOM","src":"173622aeaec382db","status":"draft","text":"Pindah ke kamar pribadimu"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_MENU_GO_OTHER_ROOM","src":"5e25a6c07239c3f0","status":"draft","text":"Pindah ke kamar pribadi tertentu"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_MENU_EXIT","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_NO_PERMIT_TO_BUY1","src":"c71773f272824630","status":"draft","text":"Kamu tidak bisa membeli kamar pribadi sebelum mencapai level 50 di salah satu class."}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_NO_PERMIT_TO_BUY2","src":"93799c078aad60b0","status":"draft","text":"Selain itu, kamu harus sudah mencapai rank second lieutenant di Maelstrom, Order of the Twin Adder, atau Immortal Flames."}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_BUY_CONFIRM_TITLE","src":"5afcdcd34247eb07","status":"draft","text":"Apakah kamu mau membeli kamar pribadi seharga <kilo(lnum1,\\,)> gil?<br>Uang pembelian tidak akan dikembalikan dalam keadaan apa pun."}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_BUY_CONFIRM_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_BUY_CONFIRM_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_BUY_WORKSHOP_MENU","src":"178e98d580fb1b6e","status":"draft","text":"Beli company workshop (<kilo(lnum1,\\,)> gil)"}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_BUY_WORKSHOP_CONF","src":"a9e9bf0d2bd4ceb3","status":"draft","text":"Apakah kamu mau membeli company workshop seharga <kilo(lnum1,\\,)> gil?<br>Uang pembelian tidak akan dikembalikan dalam keadaan apa pun."}
+{"key":"TEXT_CMNDEFHOUSINGPERSONALROOMENTRANCE_00178_GOTO_WORKSHOP","src":"ebd3ece697c9743c","status":"draft","text":"Pindah ke company workshop"}

@@ -1,0 +1,57 @@
+{"key":"TITLE","src":"5a6d8eed1385cb31","status":"draft","text":"Merebut Kembali"}
+{"key":"TEXT_MANFST405_00520_SEQ_00","src":"e48bf92041db6a2a","status":"draft","text":"Alphinaud siap kembali ke Waking Sands."}
+{"key":"TEXT_MANFST405_00520_SEQ_01","src":"eeb677563f84c065","status":"draft","text":"Sebelum memikirkan cara menghadapi senjata baru Kekaisaran yang mengerikan, Scions of the Seventh Dawn harus dilahirkan kembali. Kembalilah ke Waking Sands bersama Cid dan Alphinaud."}
+{"key":"TEXT_MANFST405_00520_SEQ_02","src":"b982564895ac0a09","status":"draft","text":"Di aula Waking Sands yang bergema, kamu bertemu kembali dengan Yda, lalu dengan Y'shtola. Semua terkejut dan gembira. Keduanya bercerita bahwa sejak penyerbuan itu mereka mencari keterangan tentang para Scion yang ditawan Kekaisaran. Lebih dari itu, penyelidikan terakhir Y'shtola membuahkan hasil: rekan-rekanmu ditahan di Castrum Centri, benteng kekaisaran di Mor Dhona. Selagi yang lain mencerna kabar ini, kamu justru merenungkan peringatan penuh teka-teki yang disampaikan Hydaelyn dalam penglihatan lain..."}
+{"key":"TEXT_MANFST405_00520_TODO_00","src":"a5ea8f840a5b29bf","status":"draft","text":"Bicara dengan Alphinaud di Waking Sands."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_000","src":"3d59d9fa248ac0a2","status":"draft","text":"Sudah saatnya kita kembali ke Waking Sands."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_001","src":"67ab8d33aa17fe01","status":"draft","text":"Membiarkan markas kita porak-poranda lebih lama lagi berarti menodai kenangan mereka yang gugur di sana."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_002","src":"43e31c2479fb3d2a","status":"draft","text":"Kita telah dipaksa berlutut, tetapi kita akan beristirahat, membangun kembali, dan bangkit sekali lagi."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_010","src":"360cfa4629efa10f","status":"draft","text":"Katakan, <split(<string(gstr1)>, ,1)>...adakah yang terasa janggal bagimu di sini? Kulihat ada tanda-tanda tempat ini baru saja dihuni. Mungkinkah ada penyusup?"}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_011","src":"2f71ac48560802b8","status":"draft","text":"Hm. Barangkali hanya khayalanku. Ayo, kita ke ruang pribadi."}
+{"key":"TEXT_MANFST405_00520_CID_000_100","src":"b0c879abe018f5ce","status":"draft","text":"Tunggu."}
+{"key":"TEXT_MANFST405_00520_YDA_000_101","src":"d422f9d45bf8ca9f","status":"draft","text":"Siapa itu!?"}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_102","src":"49d1da284423f22e","status":"draft","text":"Wah, wah, Yda─begitukah caramu menyambut kawan?"}
+{"key":"TEXT_MANFST405_00520_YDA_000_104","src":"4b6e1777158dbc52","status":"draft","text":"<italic(1)>Cid<italic(0)>!? Tunggu, ini mimpi, ya?"}
+{"key":"TEXT_MANFST405_00520_CID_000_105","src":"60f626454ec942a9","status":"draft","text":"Setahuku bukan! Lama tak jumpa, Yda."}
+{"key":"TEXT_MANFST405_00520_YDA_000_106","src":"01fa7c958966761d","status":"draft","text":"Aku...aku nggak percaya... Kukira kamu sudah─"}
+{"key":"TEXT_MANFST405_00520_CID_000_107","src":"7270b3de83491fce","status":"draft","text":"Tempat ini sudah tak seperti dulu lagi."}
+{"key":"TEXT_MANFST405_00520_YDA_000_108","src":"2f64f3ebf22dce68","status":"draft","text":"Eh...sebenarnya, aku nggak ada di sini waktu... A-Aku masih ikut perundingan di Adders' Nest..."}
+{"key":"TEXT_MANFST405_00520_YDA_000_109","src":"efb8cf649955fa60","status":"draft","text":"Aku baru tahu waktu aku pulang, dan...dan kulihat..."}
+{"key":"TEXT_MANFST405_00520_YDA_000_111","src":"af70f338cc186ebd","status":"draft","text":"Jenazahnya sudah diurus gereja, tapi masih ada...bekas nodanya... A-Aku bingung harus mulai dari mana... Kalau nggak ada Y'shtola yang membantuku─"}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_112","src":"468cc64819a4f034","status":"draft","text":"Y'shtola juga di sini?"}
+{"key":"TEXT_MANFST405_00520_YDA_000_113","src":"6ab2bc272f3a6585","status":"draft","text":"Iya. Tapi sekarang dia lagi nggak ada. Dia ke Ul'dah menemui orang yang mungkin tahu nasib yang lain."}
+{"key":"TEXT_MANFST405_00520_YDA_000_114","src":"6cceaafb55dc9f48","status":"draft","text":"Papalymo dan Minfilia nggak ada di antara yang meninggal, kata pihak gereja. Menurut Y'shtola, mereka dibawa ke suatu tempat."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_115","src":"c2a57f49e63e60d3","status":"draft","text":"Pasti atas perintah sang Black Wolf."}
+{"key":"TEXT_MANFST405_00520_CID_000_116","src":"131925918f6b1a69","status":"draft","text":"...Untuk apa <italic(1)>dia<italic(0)> menginginkan mereka?"}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_117","src":"04ed2e64335bbbb0","status":"draft","text":"Karena mereka punya sesuatu yang diidamkannya: pengetahuan tentang kekuatan lain yang bisa dikerahkan melawan primal─kekuatan yang belum dikuasai Gaius..."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_118","src":"a66b2ba552d713d9","status":"draft","text":"Echo."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_119","src":"67c4514a1303e94d","status":"draft","text":"Gaius pasti tahu kekuatan itu ada, dan tahu pula bahwa pemiliknya kebal terhadap pengaruh primal."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_120","src":"ddcdbfc8b180244f","status":"draft","text":"Seperkasa apa pun senjata Allag miliknya, dia pasti menginginkan perlindungan seperti itu."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_121","src":"73406af92754154d","status":"draft","text":"Dia bermaksud memanfaatkan Minfilia untuk memahami Echo."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_122","src":"4d89900277597e95","status":"draft","text":"...Semua itu tetap tidak menjelaskan bagaimana Kekaisaran bisa tahu letak Waking Sands..."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_123","src":"b1c68839f144475c","status":"draft","text":"Sudahlah. Kekaisaran telah membuka kartunya, dan sekarang kita harus bertindak. Kitalah yang harus membangun kembali para Scion dan menyelamatkan Eorzea."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_124","src":"40190a9cea653033","status":"draft","text":"Bisakah aku mengandalkanmu, Yda?"}
+{"key":"TEXT_MANFST405_00520_YDA_000_125","src":"08d29ec65cd3ae42","status":"draft","text":"Apa? Oh, ya─ya, tentu dong! Apa pun yang kalian butuhkan!"}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_126","src":"537033e5f2f6b4c3","status":"draft","text":"Langkah berikutnya bisa kita bicarakan setelah Y'shtola kembali."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_127","src":"4ba85c1343048158","status":"draft","text":"Untuk sekarang, sebaiknya kita beristirahat."}
+{"key":"TEXT_MANFST405_00520_100010_HYDAELYN","src":"244a862f69aed4b9","status":"draft","text":"Dengarlah... Rasakanlah... Renungkanlah..."}
+{"key":"TEXT_MANFST405_00520_200020_HYDAELYN","src":"ed9ca115562160ca","status":"draft","text":"Wahai Bringer of Light..."}
+{"key":"TEXT_MANFST405_00520_200030_HYDAELYN","src":"2be8e502dd25eca4","status":"draft","text":"Pengumpul Kristal nan berani...jiwamu menyala terang!"}
+{"key":"TEXT_MANFST405_00520_200040_HYDAELYN","src":"b83b6dc33e7ff417","status":"draft","text":"Akulah Hydaelyn. Segala yang menjadi satu."}
+{"key":"TEXT_MANFST405_00520_200050_HYDAELYN","src":"18ecf607ff3f3e28","status":"draft","text":"Dengarkanlah aku kini, sebab Kegelapan telah mulai menyebar."}
+{"key":"TEXT_MANFST405_00520_200060_HYDAELYN","src":"9b7b65e4efa8e5d4","status":"draft","text":"Waspadalah terhadap penyandang Crimson Brand, sebab dialah Avatar of Shadow, yang senantiasa diiringi maut."}
+{"key":"TEXT_MANFST405_00520_200070_HYDAELYN","src":"80e63fc6f45e8410","status":"draft","text":"Kristal-kristal itulah penyelamatmu─pedang sekaligus perisaimu."}
+{"key":"TEXT_MANFST405_00520_200080_HYDAELYN","src":"bb3c7398879ddd11","status":"draft","text":"Teguhkanlah hatimu, sebab pada saat yang telah ditentukan..."}
+{"key":"TEXT_MANFST405_00520_200090_HYDAELYN","src":"51d3c747c7cb05c7","status":"draft","text":"Engkau akan menatap ke dalam Heart of Darkness."}
+{"key":"TEXT_MANFST405_00520_200100_HYDAELYN","src":"77c50ff50b2b1133","status":"draft","text":"Melangkahlah dengan waspada, anakku, tetapi jangan gentar─sebab aku senantiasa menyertaimu."}
+{"key":"TEXT_MANFST405_00520_YSHTOLA_000_131","src":"c153eec4fd669f11","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Rupanya kau dan Alphinaud selamat. Dan...dan Cid."}
+{"key":"TEXT_MANFST405_00520_YSHTOLA_000_132","src":"0059e2a85520d7f5","status":"draft","text":"Kita berlima bertemu seperti ini, sungguh sulit dijelaskan dengan akal. Seakan tangan Master Louisoix yang penuh kasih masih menuntun kita."}
+{"key":"TEXT_MANFST405_00520_YSHTOLA_000_133","src":"33e109feef733502","status":"draft","text":"Beliau takkan membiarkan kita hancur semudah itu. Apalagi sekarang, ketika kita begitu dibutuhkan."}
+{"key":"TEXT_MANFST405_00520_YSHTOLA_000_134","src":"f9bf6155fb59be82","status":"draft","text":"Aku tahu di mana Minfilia dan yang lain ditahan."}
+{"key":"TEXT_MANFST405_00520_ALPHINAUD_000_135","src":"91f45115c34f7dcf","status":"draft","text":"Di mana?"}
+{"key":"TEXT_MANFST405_00520_YSHTOLA_000_136","src":"3e0a96ad79f6a137","status":"draft","text":"Benteng kekaisaran di jantung Mor Dhona─Castrum Centri."}
+{"key":"TEXT_MANFST405_00520_ELYENORA_000_140","src":"48decf027d876f33","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)>. Apakah Anda ingin menuju kapal Anda?"}
+{"key":"TEXT_MANFST405_00520_Q1_000_150","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju area landasan?"}
+{"key":"TEXT_MANFST405_00520_A1_000_151","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_MANFST405_00520_A1_000_152","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_MANFST405_00520_CID_000_160","src":"e8168ddbaff474e6","status":"draft","text":"Aku...aku sama sekali tak tahu, <split(<string(gstr1)>, ,1)>. Hanya bisa kubayangkan perasaanmu saat kembali hari itu..."}

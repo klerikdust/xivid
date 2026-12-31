@@ -1,0 +1,13 @@
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_TALK_ACTOR_02","src":"04761c23c76fdafe","status":"draft","text":"Tidak puas dengan nama “<string(lstr1)>”? Saya mengerti. Izinkan saya memeriksa pendaftaran Anda..."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_002_02","src":"674d82c183cb6219","status":"draft","text":"Setiap penggantian nama dikenai biaya 2.000 gil."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_RENAME_Q1","src":"343150473a3a33c1","status":"draft","text":"Ganti nama chocobo balapmu menjadi <head(lstr1)> dengan biaya <kilo(lnum2,\\,)> gil?"}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_RENAME_A1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_RENAME_A2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_RENAME_DONE","src":"d3cd50c089732b65","status":"draft","text":"Pilihan yang bagus sekali, <if(gnum4,Nona,Tuan)>. Saya rasa semua orang di sini setuju <string(lstr1)> nama yang jauh lebih baik."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_TALK_ACTOR","src":"64955ad42311b776","status":"draft","text":"Tidak puas dengan nama chocobo balap Anda? Saya mengerti. Izinkan saya memeriksa pendaftaran Anda..."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_001_01","src":"b6dbcdaabb4903a2","status":"draft","text":"Maaf, apa saya salah menangkap permintaan Anda? Saya tidak menemukan catatan chocobo balap yang terdaftar atas nama Anda..."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_001_02","src":"e78fa481fbaa2e49","status":"draft","text":"Kamu hanya bisa mengganti nama chocobo balap yang terdaftar."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_002_01","src":"66013a320c0b147d","status":"draft","text":"Saya tidak bermaksud mempermalukan Anda, <if(gnum4,Nona,Tuan)>, tapi tampaknya gil Anda tidak cukup..."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_003_01","src":"234c92907f2efd85","status":"draft","text":"Ah... Maaf, tapi nama yang Anda minta tampaknya... Bagaimana saya mengatakannya, ya? Tidak layak."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_003_02","src":"cfd9f475ed3bd66f","status":"draft","text":"Kombinasi kata yang kamu pilih dilarang. Pilih nama lain."}
+{"key":"TEXT_CMNGSCCHOCOBORACERENAME_00231_ERROR_004_01","src":"7d5680e9ea540dce","status":"draft","text":"Jadi, nama chocobo balap Anda dibiarkan seperti sekarang, <if(gnum4,Nona,Tuan)>? Baiklah."}

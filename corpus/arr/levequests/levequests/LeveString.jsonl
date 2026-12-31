@@ -1,0 +1,33 @@
+{"key":"1","src":"9cd53411757774aa","status":"draft","text":"Kalahkan musuh target."}
+{"key":"2","src":"decb1ccae68a6bff","status":"draft","text":"Dapatkan item target."}
+{"key":"3","src":"6bf2bfa29cc4f655","status":"draft","text":"Habisi musuh target."}
+{"key":"4","src":"db5824098edf8ea4","status":"draft","text":"Kejar dan kalahkan musuh target."}
+{"key":"5","src":"7f4ae968b3f4eaf8","status":"draft","text":"Lemahkan target, lalu tenangkan dengan <if([lnum1==0],emote /soothe,<ennoun(EventItem,3,lnum1,1,1)>)>."}
+{"key":"6","src":"e6d2272841387cf9","status":"draft","text":"<if([lnum1==0],Serang target untuk mengungkap,Gunakan <ennoun(EventItem,3,lnum1,1,1)> untuk mengungkap)> wujud aslinya, lalu kalahkan."}
+{"key":"7","src":"509788bde83d263a","status":"draft","text":"Kalahkan semua target di lokasi yang ditentukan."}
+{"key":"8","src":"e8cb7cf272a064cc","status":"draft","text":"Kumpulkan semua halaman <italic(1)>Necrologos<italic(0)> yang hilang dan kalahkan makhluk yang terpanggil dari dalamnya."}
+{"key":"9","src":"b2f29a2aa13e0b3a","status":"draft","text":"Gunakan emote /beckon untuk menuntun <ennoun(BNpcName,3,lnum1,1,1)> dengan selamat ke lokasi yang ditentukan."}
+{"key":"10","src":"526c015b69a9b43b","status":"draft","text":"Kumpulkan item di semua lokasi yang ditentukan.<br><colortype(504)><edgecolortype(505)>Bonus Evaluasi:<edgecolortype(0)><colortype(0)><br>320～ +25%<br>303～ +10%<br>286～  +5%"}
+{"key":"11","src":"decb1ccae68a6bff","status":"draft","text":"Dapatkan item target."}
+{"key":"12","src":"58f1fed4e703feb8","status":"draft","text":"Datangi semua lokasi yang ditentukan dan dapatkan item target."}
+{"key":"13","src":"76c01f3df4d6867d","status":"draft","text":"Survei area target.<br><colortype(504)><edgecolortype(505)>Bonus Evaluasi:<edgecolortype(0)><colortype(0)><br>160～ +25%<br>152～ +10%<br>143～  +5%"}
+{"key":"14","src":"79418162536b4781","status":"draft","text":"Antarkan item ke lokasi yang ditentukan."}
+{"key":"15","src":"346a9f885fc9f134","status":"draft","text":"Levequest dianggap gagal kalau item yang didapat terlalu sedikit."}
+{"key":"16","src":"84f5b9bb53523219","status":"draft","text":"Survei area target."}
+{"key":"17","src":"e613fe5b109e0934","status":"draft","text":"Pancing target keluar dari persembunyian dan bunuh."}
+{"key":"18","src":"cf45ff6e7a6ecb4d","status":"draft","text":"Kumpulkan item di semua lokasi yang ditentukan.<br><colortype(504)><edgecolortype(505)>Bonus Evaluasi:<edgecolortype(0)><colortype(0)><br>479～ +25%<br>454～ +10%<br>429～  +5%"}
+{"key":"19","src":"2e8c09f82069cca7","status":"draft","text":"Survei area target.<br><colortype(504)><edgecolortype(505)>Bonus Evaluasi:<edgecolortype(0)><colortype(0)><br>240～ +25%<br>227～ +10%<br>215～  +5%"}
+{"key":"20","src":"e8cb7cf272a064cc","status":"draft","text":"Kumpulkan semua halaman <italic(1)>Necrologos<italic(0)> yang hilang dan kalahkan makhluk yang terpanggil dari dalamnya."}
+{"key":"22","src":"693b75f17a43d782","status":"draft","text":"Lokasi dikunjungi"}
+{"key":"23","src":"488f9328ff635d9a","status":"draft","text":"Target akan mengamuk kalau ditenangkan terlalu dini.<br>Levequest dianggap gagal kalau target tidak sengaja terbunuh."}
+{"key":"24","src":"e100052be432cc14","status":"draft","text":"Kalahkan <ennoun(BNpcName,3,lnum1,1,1)> untuk mendapatkan <ennoun(EventItem,3,lnum2,1,1)> penghapus glamour."}
+{"key":"25","src":"59ed7201cbad384c","status":"draft","text":"Levequest dianggap gagal kalau <ennoun(BNpcName,3,lnum1,1,1)> terbunuh."}
+{"key":"26","src":"f03d96ca927e9722","status":"draft","text":"Kalahkan musuh sambil melindungi pihak yang kamu kawal."}
+{"key":"27","src":"50245d136323c64e","status":"draft","text":"Kalahkan musuh sebanyak mungkin dalam batas waktu."}
+{"key":"28","src":"cbf89cabf3394284","status":"draft","text":"Cari tahu siapa yang membawa <ennoun(EventItem,3,lnum1,1,1)> dan bunuh target itu."}
+{"key":"30","src":"c77587c13094eabe","status":"draft","text":"Kalahkan musuh yang memanggil bala bantuan."}
+{"key":"31","src":"fd275bb15d229cb2","status":"draft","text":"Tugas gagal kalau jumlah musuh yang dibunuh tidak cukup."}
+{"key":"32","src":"450bd0a2c0aa157a","status":"draft","text":"Bunuh musuh yang bereaksi terhadap emote <if([lnum1==1],/poke,/doubt)> dan kumpulkan <ennoun(EventItem,3,lnum2,1,1)>."}
+{"key":"33","src":"0355b4e68a5d4446","status":"draft","text":"Tugas gagal kalau semua <ennoun(BNpcName,3,lnum1,1,1)> hilang."}
+{"key":"34","src":"adea592d40597621","status":"draft","text":"Gunakan <ennoun(EventItem,3,lnum2,1,1)> yang didapat dari <ennoun(BNpcName,3,lnum1,1,1)> pada <ennoun(EObj,3,lnum3,1,1)> untuk memancing <ennoun(BNpcName,3,lnum4,1,1)> keluar."}
+{"key":"35","src":"8f12b70c9de116da","status":"draft","text":"Target akan mengamuk kalau ditenangkan terlalu dini."}

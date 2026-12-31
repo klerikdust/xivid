@@ -1,0 +1,99 @@
+{"key":"TITLE","src":"5b07ae0db135dd9e","status":"draft","text":"Kembalinya Sang Holyfist"}
+{"key":"TEXT_CLSPGL300_00567_SEQ_00","src":"3381075ba4e1b035","status":"draft","text":"Hamon ingin meminta bantuanmu dalam latihannya."}
+{"key":"TEXT_CLSPGL300_00567_SEQ_01","src":"9f653ce149bc6ac7","status":"draft","text":"Untuk menuntaskan kebangkitannya, Hamon memintamu berlatih tanding dengannya sekali lagi. Temui dia di Forgotten Springs di Southern Thanalan untuk menerima petunjuk selanjutnya."}
+{"key":"TEXT_CLSPGL300_00567_SEQ_02","src":"02dedc72c601bf66","status":"draft","text":"Sebagai pemanasan sebelum bertanding, Hamon menyuruhmu mengalahkan lima sandworm yang menghuni wilayah di selatan Forgotten Springs."}
+{"key":"TEXT_CLSPGL300_00567_SEQ_03","src":"98d5b24fad47b6a7","status":"draft","text":"Kamu telah mengalahkan lima sandworm. Lapor kembali kepada Hamon."}
+{"key":"TEXT_CLSPGL300_00567_SEQ_04","src":"659e8500e9097bcf","status":"draft","text":"Begitu latihan kalian selesai, Chuchuto datang membawa kabar bahwa Weggfarr sudah kembali ke Ul'dah dan menuntut Hamon datang untuk tanding ulang. Pergilah ke Emerald Avenue, tempat marauder menyebalkan itu menunggu."}
+{"key":"TEXT_CLSPGL300_00567_SEQ_05","src":"38fd25f19223f8db","status":"draft","text":"Weggfarr terguncang karena sudah dirobohkan Hamon bahkan sebelum sempat mengayunkan kapaknya. Tak sudi mengaku kalah, dia memakai zat bernama pluto untuk memperkuat diri, lalu menyerang membabi buta. Dengan Rurukuta di pihakmu kali ini, kamu berhasil mengalahkan sang marauder dan anak buahnya. Pergilah ke Pugilists' Guild, tempat Hamon menunggu."}
+{"key":"TEXT_CLSPGL300_00567_SEQ_06","src":"cdf01a66ef472312","status":"draft","text":"Berkat bantuanmu yang tidak sedikit, Hamon mengalahkan rival lamanya, dan masa depan guild pun aman. Rurukuta menyadari kesalahannya dan memutuskan mengembara untuk mencari jati diri. Hamon memintamu terus tekun berlatih, agar suatu hari kamu pun menjadi legenda."}
+{"key":"TEXT_CLSPGL300_00567_TODO_00","src":"ee94757a4ef17dfe","status":"draft","text":"Temui Hamon di Forgotten Springs."}
+{"key":"TEXT_CLSPGL300_00567_TODO_01","src":"615cf91db31239d7","status":"draft","text":"Kalahkan sandworm."}
+{"key":"TEXT_CLSPGL300_00567_TODO_02","src":"dc960ce4d2992f81","status":"draft","text":"Lapor kepada Hamon."}
+{"key":"TEXT_CLSPGL300_00567_TODO_03","src":"cc03cb5fa940ace1","status":"draft","text":"Bicara dengan Weggfarr di Emerald Avenue."}
+{"key":"TEXT_CLSPGL300_00567_TODO_04","src":"050db34bb893c9e9","status":"draft","text":"Bicara dengan Hamon di Pugilists' Guild."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_2","src":"4d23415db6401ee8","status":"draft","text":"Dengan senang hati kuumumkan bahwa semua boneka itu berhasil kutemukan dan kugebuk. Pintar kau memilih tempatnya, Nak. Gara-gara kau, aku nyaris mati beberapa kali!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_4","src":"e45c96103408eba2","status":"draft","text":"Tapi apa yang tak membunuhmu akan membuatmu makin kuat, dan sudah lama aku tak merasa sekuat ini. Malah, kurasa kekuatanku yang dulu sudah hampir kembali. Tinggal satu langkah lagi, dan langkah itu adalah bertanding lagi denganmu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_6","src":"511001b443fe1a2b","status":"draft","text":"Temui aku di Sagolii Desert, di permukiman bernama Forgotten Springs. Di sanalah tinggal gadis-gadis Miqo'te paling aduhai di seantero Eorzea! Ya dewa, tak sabar aku memandangi lekuk tubuh mereka lagi!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_10","src":"1e96ab2b9c41661b","status":"draft","text":"Datanglah ke Forgotten Springs di Sagolii Desert. Ya dewa, tak sabar aku melihat gadis-gadis aduhai di sana lagi!"}
+{"key":"TEXT_CLSPGL300_00567_CHUCHUTO_000_15","src":"97d4130646b2039f","status":"draft","text":"Aku bertugas menjaga guild selama kamu dan Guru Hamon berlatih di gurun. Sampai jumpa nanti!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_20","src":"1c3c934a929b80c5","status":"draft","text":"Pemandangan ini membangkitkan kenangan. Pasir sejauh mata memandang... Mata air bening yang menyejukkan kaki... Gadis-gadis berbaju minim cekikikan sambil mandi dan bermain air..."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_21","src":"7e1ad1286955b719","status":"draft","text":"\\<menghela napas> Hal-hal <italic(1)>begitu<italic(0)> masih kuingat betul, tapi tubuhku sudah lupa combo mulus yang memberiku julukan Holyfist."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_22","src":"c6621a6bc03d5467","status":"draft","text":"Di situlah peranmu, <split(<string(gstr1)>, ,1)>. Berlatih tanding denganmulah yang dulu membuatku bangkit lagi. Sekarang waktunya kita tuntaskan. Tapi sebelum mulai, pemanasan dulu."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_23","src":"23892aca920fac4c","status":"draft","text":"Pergilah melintasi bukit pasir di selatan dan kalahkan lima sandworm. Kutunggu kau di sini."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_25","src":"4d1ef05b2d843742","status":"draft","text":"Apa? <italic(1)>Aku<italic(0)> juga perlu pemanasan? Oh, jangan khawatir, aku sudah selesai jauh sebelum kau datang. Cacing-cacing raksasa itu sampai tak sadar apa yang menghajar mereka!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_26","src":"a52bc5472884302c","status":"draft","text":"Hah hah hah! Kalau tak mau kalah dari kakek tua ini, cepat pergi dan hajar mereka juga!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_30","src":"9de015e4b9356967","status":"draft","text":"Sandworm-nya sudah kaubereskan? Jangan lama-lama─sendi-sendiku mulai kaku."}
+{"key":"TEXT_CLSPGL300_00567_SYSTEM_000_1","src":"e689f78c37623da9","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Kembalinya Sang Holyfist”?"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_40","src":"02f9edf874c1813b","status":"draft","text":"Ah, jadi sandworm-nya sudah beres? Hebat! Sekarang latihan sungguhannya bisa dimulai!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_43","src":"91d6c1c80457f9cb","status":"draft","text":"Berkat kau, sebagian besar staminaku sudah kembali. Aku yakin bisa bertahan sampai akhir melawan petarung paling bugar sekalipun."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_45","src":"f81b4b85662d816d","status":"draft","text":"Tapi untuk mengalahkan Weggfarr, daya tahan saja tak cukup. Aku harus ingat lagi bagaimana tiap pukulan mengalir ke pukulan berikutnya. Dan <italic(1)>kaulah<italic(0)> yang akan menyegarkan ingatanku...dengan menggebukiku sampai aku waras lagi!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_50","src":"49065db3917b0d20","status":"draft","text":"\\<batuk> \\<terkesiap> Aku...aku dapat!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_51","src":"67c78d99444cef33","status":"draft","text":"Bagai sungai mengalir ke lautan, tak hirau segala rintangan, begitulah mestinya rangkaian pukulan! Ooh, malah berima!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_52","src":"451d7851749ab58a","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>! Derasnya hujan pukulanmu seperti petir yang menyambar batok kepalaku. Aku ingat...<italic(1)>semuanya<italic(0)>!"}
+{"key":"TEXT_CLSPGL300_00567_CHUCHUTO_000_53","src":"04b821c34aa8d292","status":"draft","text":"G-Guru! Ini soal Weggfarr! Dia sudah kembali ke Ul'dah, dan dia menuntut Guru melawannya─<italic(1)>sekarang<italic(0)>!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_55","src":"73b121b5f30858a2","status":"draft","text":"Jadi sudah dimulai... Baiklah, akan kuselesaikan perhitunganku dengan Weggfarr. Dialah orang pertama yang akan tahu bahwa sang Holyfist telah kembali!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_60","src":"62072c0290af7d2f","status":"draft","text":"Heh, nggak kusangka kau datang secepat ini, kukira malah nggak bakal datang. Yakin mau lanjut? Aku ini orangnya bisa diajak bicara, dan sebenarnya aku ogah menyakitimu. Menyerah saja sekarang, dan kita akhiri sandiwara konyol ini. Kau bisa hidup tenang sampai mati."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_61","src":"b679261d1fb6078f","status":"draft","text":"Satu-satunya sandiwara konyol di sini adalah orang yang mau berkelit dari tantangannya sendiri. Nah, kuberi kau tawaran yang <italic(1)>sama<italic(0)>: pergilah, dan kau tak akan terluka."}
+{"key":"TEXT_CLSPGL300_00567_MOBA_000_62","src":"fd7eee54cbf8a2d1","status":"draft","text":"Katanya Hamon Holyfist mau memperagakan jurus legendarisnya!"}
+{"key":"TEXT_CLSPGL300_00567_MOBAB_000_63","src":"ef936d61c5d808fa","status":"draft","text":"Di jalanan sini!? Memangnya aman!?"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_64","src":"668b0140556bb50a","status":"draft","text":"Gahaha! Rupanya bukan cuma tenagamu yang dimakan usia, otakmu juga!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_65","src":"806b9966947974aa","status":"draft","text":"Yah, kalau kau memang kepingin sakit, masa kutolak? Ingat saja, begitu kepalamu melayang, nggak ada jalan balik."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_66","src":"8e647f141c6a9abe","status":"draft","text":"Persis seperti dulu... Ya, Weggfarr?"}
+{"key":"TEXT_CLSPGL300_00567_MOBC_000_67","src":"4b00a65faeb0bf8c","status":"draft","text":"(-Crowd-)Hore!!!"}
+{"key":"TEXT_CLSPGL300_00567_MOBD_000_68","src":"328cd5b978e71b02","status":"draft","text":"Kau lihat barusan!? Soalnya aku jelas <italic(1)>tidak<italic(0)>! Dia <italic(1)>terlalu<italic(0)> cepat!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_70","src":"6fa3683058ce2f04","status":"draft","text":"Nggaaak! I-Ini nggak mungkin! Aku nggak sudi dikalahkan kakek pikun!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_72","src":"dd44780f13f5310a","status":"draft","text":"Seret bokong kalian ke sini, semuanya!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_73","src":"4c7edadef4ef54ea","status":"draft","text":"Kalau kalian penasaran, itu tadi <italic(1)>pluto<italic(0)>!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_74","src":"e4ff1e64eb4966fb","status":"draft","text":"Seteguk saja, dan badanmu jadi sekeras besi! Pedang pun nggak bakal tembus!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_75","src":"60667502826593f3","status":"draft","text":"Hmph, bajingan keras kepala..."}
+{"key":"TEXT_CLSPGL300_00567_CHUCHUTO_000_76","src":"1e994ab35b6cf128","status":"draft","text":"Rurukuta!? Tapi...<italic(1)>kenapa<italic(0)>?"}
+{"key":"TEXT_CLSPGL300_00567_RURUKUTA_000_77","src":"cf428d3d4928e969","status":"draft","text":"Aku tak sudi bertarung di pihak orang curang."}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_78","src":"b3f076ece0fff05b","status":"draft","text":"Gahahahahaha! Berdoalah sana pada dewa apa pun yang kalian sembah!"}
+{"key":"TEXT_CLSPGL300_00567_WEGGFARR_000_79","src":"b05c6bb4093aa4cc","status":"draft","text":"Begitu aku selesai, ibu kalian pun nggak bakal mengenali kalian!"}
+{"key":"TEXT_CLSPGL300_00567_CHUCHUTO_000_90","src":"8a1137722db7c2db","status":"draft","text":"\\<terengah> \\<tersengal> Guru...Guru Hamon berhasil! Guru menang!"}
+{"key":"TEXT_CLSPGL300_00567_RURUKUTA_000_92","src":"24ae7b04b7e4db03","status":"draft","text":"Guru..."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_93","src":"106def47117639dc","status":"draft","text":"Bukan, Chuchuto─<italic(1)>kita<italic(0)> yang menang. Kemenangan ini bukan milikku seorang."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_94","src":"2f0079257e99aa7c","status":"draft","text":"Demi segala tinju, itu tadi luar biasa! Para bajingan itu kalian pakai buat mengepel jalan!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_95","src":"7995116605cf8001","status":"draft","text":"Kejadian di sini tadi bakal kuceritakan sampai ke cucu-cucuku!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_96","src":"51cb0f650d242841","status":"draft","text":"Urusan kita di sini selesai. Ayo semuanya pulang─ke guild!"}
+{"key":"TEXT_CLSPGL300_00567_RURUKUTA_000_99","src":"6ca6fe61c8148ae6","status":"draft","text":"Guild ini tak berubah sedikit pun..."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_100","src":"7706d5b9afb51bfa","status":"draft","text":"Sekali lagi terima kasih, <split(<string(gstr1)>, ,1)>. Berkat kaulah semangat juangku menyala lagi dan ketakutanku bisa kutaklukkan."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_102","src":"92055ccba279536f","status":"draft","text":"Dan mungkin yang lebih penting, Rurukuta sudah sadar, dan Chuchuto kembali ceria seperti dulu."}
+{"key":"TEXT_CLSPGL300_00567_RURUKUTA_000_103","src":"7d3caf4b42e371c0","status":"draft","text":"Maafkan aku, Guru. Aku tak akan berurusan lagi dengan Alacran. Aku akan mengembara sampai menemukan jati diriku, dan berusaha menjadi pugilist hebat seperti Guru."}
+{"key":"TEXT_CLSPGL300_00567_CHUCHUTO_000_105","src":"e89a067928a20786","status":"draft","text":"Baru saja kembali, kamu sudah mau pergi lagi? \\<menghela napas> Apa pun kataku pasti tak akan mengubah keputusanmu. Tapi kalau kamu butuh teman atau lawan latihan, pintu kami selalu terbuka untukmu."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_106","src":"f65a428783ce4a03","status":"draft","text":"Hah hah hah! Tenaga anak muda memang anugerah! Hati-hati di jalan, anakku. Aku yakin sekali kau akan membuatku bangga."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_107","src":"584f0fb6d127bea4","status":"draft","text":"Dan kau, <split(<string(gstr1)>, ,1)>. Combo-mu sungguh indah dipandang...dan sakitnya bukan main waktu diterima. Sambil membantuku berlatih, kau sendiri sudah menjadi pugilist sejati."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_110","src":"338990dc150ef3b2","status":"draft","text":"Kau sudah kuat, <split(<string(gstr1)>, ,1)>, tapi perjalananmu sebagai pugilist masih jauh dari selesai. Untuk sampai sejauh aku, masih banyak sekali cobaan dan rintangan yang harus kaulewati."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_112","src":"907f87d0286b980f","status":"draft","text":"Tapi apa pun yang menghadang, aku yakin kau mampu membuka jalanmu sendiri."}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_113","src":"ed6e2067a60869f5","status":"draft","text":"Selama semangatmu menyala terang dan tinjumu melesat dengan keyakinan, tak ada yang tak bisa kauraih. Akulah buktinya!"}
+{"key":"TEXT_CLSPGL300_00567_HAMON_000_114","src":"9b7cf3c8aac5420a","status":"draft","text":"Majulah terus, anak muda, dan ukirlah legenda yang tak akan pernah dilupakan!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_TODO_1","src":"cd989c20a102e234","status":"draft","text":"Gunakan Snap Punch pada Hamon Holyfist tiga kali!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_TODO_2","src":"3decf03d2b6e9e93","status":"draft","text":"Kalahkan Hamon Holyfist!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON1_5CEC","src":"ffc54ec9e923bc1c","status":"draft","text":"Pukul aku, <split(<string(gstr1)>, ,1)>! Sekuat tenagamu!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON1_8CEC","src":"7ca205b97f74a90e","status":"draft","text":"Jangan ditahan-tahan!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON1_ACT_OK1","src":"4f22d0e68863ee57","status":"draft","text":"Urgh! Nah, begitu! Lagi!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON1_ACT_OK2","src":"bea4de52591bc6b6","status":"draft","text":"Ya! Sakitnya ini... Mulai terasa khasiatnya!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON1_ACT_OK3","src":"113f7c0f3ed3ff18","status":"draft","text":"Perasaan ini... Ini dia!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON2_5CEC","src":"fd363eda00ceb197","status":"draft","text":"Hah hah hah! <italic(1)>Ini<italic(0)> baru namanya sakit karena tumbuh!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON2_8CEC","src":"0dacad540871a11a","status":"draft","text":"Sekarang kita bertarung! Kali ini kubalas setiap pukulanmu!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON2_HP50","src":"45d5d7a0da13728d","status":"draft","text":"Aku belum habis!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON2_HP0","src":"8c9cb2e8edc2c960","status":"draft","text":"Ngaaah! Ingat, ronde berikutnya...milikku..."}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON3_5CEC","src":"30b15524e93f5d87","status":"draft","text":"Hah hah hah! Tak ada yang bisa merobohkanku!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON3_HP50","src":"2467ae63cb830b79","status":"draft","text":"Bersiaplah, <split(<string(gstr1)>, ,1)>! Akan kuselesaikan ini!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON3_HP25","src":"c82d1c912fa967d9","status":"draft","text":"Hah hah hah! Kalau soal pantang menyerah, akulah jagonya!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_001_HAMON3_HP0","src":"2369485e57c6fd46","status":"draft","text":"\\<terengah> \\<tersengal> Aku...aku dapat!"}
+{"key":"TEXT_CLSPGL300_00567_INSTANCE_BATTLE_YESNO_TITLE","src":"e689f78c37623da9","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Kembalinya Sang Holyfist”?"}
+{"key":"TEXT_CLSPGL300_00567_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CLSPGL300_00567_INSTANCE_BATTLE_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CLSPGL300_00567_QIB_TODO_1","src":"08b11361afb1e8d3","status":"draft","text":"Kalahkan Weggfarr Wideaxe dan anak buahnya!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_01_WEGGFARR_01","src":"3e801e66c5dd4c93","status":"draft","text":"Gahahaha! Kupenggal kepala kalian, terus kuberaki leher kalian!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_01_HAMON_01","src":"639bb93014038cc6","status":"draft","text":"Weggfarr serahkan padaku!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_01_RURUKUTA_01","src":"e6a80993cdbb0b54","status":"draft","text":"Kalian dengar Guru Hamon! Kita urus anak buahnya!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_01_CHUCHUTO_01","src":"36a337372b0a9b56","status":"draft","text":"Kujaga punggungmu!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_01_RURUKUTA_02","src":"7de8da9631d0ef4a","status":"draft","text":"Demi neraka, Weggfarr membantai anak buahnya sendiri!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_02_CHUCHUTO_01","src":"f6b054b4a0a5646e","status":"draft","text":"Benar-benar gila!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_02_CHUCHUTO_02","src":"99fe1bb4ef857979","status":"draft","text":"Jauhi Weggfarr!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_03_WEGGFARR_01","src":"875cbbd7d4b4de26","status":"draft","text":"Gahahaha! Dagingmu alot macam kambing tua, Hamon!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_03_WEGGFARR_02","src":"8628388c2e2d398b","status":"draft","text":"Mungkin kucoba yang lebih empuk...seiris muridmu yang imut-imut itu, misalnya!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_03_HAMON_01","src":"beea7c8d41a4665a","status":"draft","text":"Jangan, Weggfarr! Akulah yang mau kaulawan!"}
+{"key":"TEXT_CLSPGL300_00567_QIB_02_03_CHUCHUTO_01","src":"8e4c8dcd4bcb8c80","status":"draft","text":"Awas, <split(<string(gstr1)>, ,1)>! Weggfarr datang!"}

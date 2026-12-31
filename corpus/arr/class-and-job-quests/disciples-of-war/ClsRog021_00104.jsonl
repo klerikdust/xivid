@@ -1,0 +1,19 @@
+{"key":"TITLE","src":"c3ab54ca4aa15662","status":"draft","text":"Si Runcing di Tangan"}
+{"key":"TEXT_CLSROG021_00104_SEQ_00","src":"2137569af0862eaa","status":"draft","text":"Jacke ingin memberimu beberapa petunjuk tentang permainan belati."}
+{"key":"TEXT_CLSROG021_00104_SEQ_01","src":"07a710e5de00d98a","status":"draft","text":"Supaya kamu terbiasa dengan senjata barumu, Jacke menyarankan agar kamu pergi ke padang di luar Limsa Lominsa dan memburu satwa liar di sana. Pergilah ke Middle La Noscea, lalu kalahkan tiga wharf rat, tiga lost lamb, dan tiga pugil."}
+{"key":"TEXT_CLSROG021_00104_SEQ_02","src":"8ce39558f9eb674d","status":"draft","text":"Kamu telah membunuh semua hewan yang diminta. Kembalilah ke Rogues' Guild dan lapor kepada Jacke."}
+{"key":"TEXT_CLSROG021_00104_SEQ_03","src":"bbea41c2eff04bdf","status":"draft","text":"Jacke menyambutmu sepulang latihan dengan sebutir nasihat lagi: dalam pertempuran, rogue lebih mengandalkan kelincahan daripada tenaga. Ingatlah kata-kata sang ketua guild selagi kamu bersiap untuk pekerjaan apa pun yang akan dia berikan.<br><br>※Quest rogue berikutnya bisa diambil dari Jacke setelah kamu mencapai level 5."}
+{"key":"TEXT_CLSROG021_00104_TODO_00","src":"b906b078c4b1e08f","status":"draft","text":"Bunuh lost lamb sebagai rogue."}
+{"key":"TEXT_CLSROG021_00104_TODO_01","src":"c61f946da3ab1066","status":"draft","text":"Bunuh wharf rat sebagai rogue."}
+{"key":"TEXT_CLSROG021_00104_TODO_02","src":"b8e03c72c4fef949","status":"draft","text":"Bunuh pugil sebagai rogue."}
+{"key":"TEXT_CLSROG021_00104_TODO_03","src":"d1c2241e447134a2","status":"draft","text":"Lapor kepada Jacke di Rogues' Guild."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_000","src":"579d8a124b1fe63e","status":"draft","text":"Berhasil memasang belati itu tanpa melukai diri sendiri? Wah, awal yang bagus."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_001","src":"8c2eca66f57988d9","status":"draft","text":"Berikutnya, kau harus terbiasa dengan bobot dan kecepatan senjata barumu. Kurasa domba-domba berisik di padang luar Limsa cocok buat pelajaran pertama."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_002","src":"ca8e4fe7165f1140","status":"draft","text":"Yap, jajal pisaumu pada beberapa anak domba, lalu iris juga tikus dan pugil sekalian. Tapi hajar satu-satu ya, <if(gnum4,Nona,Bung)>. Aku tahu kau pernah menumbangkan yang jauh lebih ganas, tapi dengan si runcing kau belum jadi jagoan!"}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_010","src":"ad76adb4f7d71840","status":"draft","text":"Pergilah ke padang dan jajal pisaumu pada hama setempat. Beberapa anak domba dan tikus, lalu pugil biar agak menantang."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_020","src":"de29494c90936f7c","status":"draft","text":"Sudah puas menghajar mereka? Yang namanya latihan pisau nggak pernah ada cukupnya, <if(gnum4,Nona,Bung)>."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_021","src":"b5d7f561680afd8c","status":"draft","text":"Malah, akan kutambahkan daftar incaran ke catatan berburumu. Lawan semuanya, dan sebentar saja kau sudah hafal beberapa langkah baru buat tarian belatimu."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_022","src":"80942771d25fe7df","status":"draft","text":"Ya, anggap dirimu penari─bukan tukang jagal. Menancapkan pisau pendek sampai ke gagangnya nggak butuh tenaga sebanyak itu."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_023","src":"a27193d8f0e4a2fe","status":"draft","text":"Jitu dan cepat─itulah cara memakai si runcing sebaik-baiknya. Zirah tebal cuma bikin kau terseok-seok macam aurochs kikuk, jadi pastikan juga perlengkapanmu nggak menghambat gerak."}
+{"key":"TEXT_CLSROG021_00104_JACKE_000_024","src":"5fb8bd94c0f2fed5","status":"draft","text":"Paham? Asah permainan pisaumu, <split(<string(gstr1)>, ,1)>, dan siapa tahu nanti aku punya kerjaan untukmu..."}
+{"key":"TEXT_CLSROG021_00104_SYSTEM_000_030","src":"3cb4a7b95cf830aa","status":"draft","text":"Quest rogue berikutnya bisa diambil dari Jacke setelah kamu mencapai level 5."}

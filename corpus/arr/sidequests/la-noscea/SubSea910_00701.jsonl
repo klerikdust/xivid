@@ -1,0 +1,29 @@
+{"key":"TEXT_SUBSEA910_00701_SEQ_00","src":"4bdb6772c6957125","status":"draft","text":"R'ashaht Rhiki menyarankanmu mengurus chocobo pribadi."}
+{"key":"TEXT_SUBSEA910_00701_SEQ_01","src":"fe22cd6e0c8945f9","status":"draft","text":"Untuk mendapatkan chocobo pribadi, kamu harus menyerahkan Storm Chocobo Issuance kepada Fraegeim. Dokumen ini bisa ditukar dengan company seal pada storm quartermaster. Semoga saja kamu rajin menabung seal..."}
+{"key":"TEXT_SUBSEA910_00701_SEQ_02","src":"14d163be8703c122","status":"draft","text":"Fraegeim membawakan burungmu, dan kamu jatuh cinta pada pandangan pertama. Beri nama teman barumu agar resmi."}
+{"key":"TEXT_SUBSEA910_00701_SEQ_03","src":"aebd327587e60009","status":"draft","text":"Setelah menimbang-nimbang, kamu memutuskan nama yang layak bagi tunggangan paling mulia. Beri tahu Fraegeim untuk menyelesaikan syarat terakhir."}
+{"key":"TEXT_SUBSEA910_00701_SEQ_04","src":"21dbf0c3be5774d6","status":"draft","text":"Maka dimulailah petualangan <string(gstr1)> dan <string(gstr55)>. Semoga persahabatan mereka abadi selamanya!"}
+{"key":"TEXT_SUBSEA910_00701_TODO_00","src":"53cab12ee063f173","status":"draft","text":"Serahkan Storm Chocobo Issuance kepada Fraegeim."}
+{"key":"TEXT_SUBSEA910_00701_TODO_01","src":"a14809c4119cdeb7","status":"draft","text":"Beri nama chocobo-mu."}
+{"key":"TEXT_SUBSEA910_00701_TODO_02","src":"6ce7becf3aecf849","status":"draft","text":"Bicara dengan Fraegeim."}
+{"key":"TEXT_SUBSEA910_00701_Rashaht_000","src":"766f96fa09baa0dd","status":"draft","text":"Wah, rupanya <head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>! Harus saya akui, kisah kiprah Anda membakar semangat para prajurit."}
+{"key":"TEXT_SUBSEA910_00701_Rashaht_001","src":"9a693e0fe16d1f16","status":"draft","text":"Tugas membawa kita ke mana-mana, dan saya berani bertaruh sudah banyak malm yang Anda tempuh hanya dengan kedua kaki Anda sendiri."}
+{"key":"TEXT_SUBSEA910_00701_Rashaht_002","src":"07bfee126ea006e3","status":"draft","text":"Prajurit Maelstrom secemerlang Anda layak punya tunggangan sendiri. Mari kita urus."}
+{"key":"TEXT_SUBSEA910_00701_Rashaht_003","src":"15ddbd73ef0713e8","status":"draft","text":"Anda hanya perlu menukarkan company seal dengan Storm Chocobo Issuance pada quartermaster. Setelah surat itu di tangan, serahkan kepada Fraegeim, dan dia akan mendudukkan Anda di pelana salah satu burung andalan kami."}
+{"key":"TEXT_SUBSEA910_00701_Rashaht_010","src":"6cfe42614b2cf051","status":"draft","text":"Untuk memperoleh chocobo pribadi, Anda harus lebih dulu menukarkan company seal dengan Storm Chocobo Issuance pada quartermaster. Setelah surat itu di tangan, serahkan kepada Fraegeim, dan dia akan mendudukkan Anda di pelana salah satu burung andalan kami."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_000","src":"2fac79fb14c4ac5e","status":"draft","text":"Anda mau mengambil burung? Kalau begitu, saya perlu melihat Storm Chocobo Issuance Anda."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_010","src":"ade74f06fe65a21b","status":"draft","text":"Ya, sepertinya semua sudah beres."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_011","src":"15dfbbc938224c68","status":"draft","text":"Mohon tunggu sebentar. Saya segera kembali membawa chocobo Anda."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_012","src":"972e924345006163","status":"draft","text":"Nah, ini dia! Beberapa jam terakhir dia riang sekali. Pasti dia bisa merasakan tuannya akan datang!"}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_013","src":"2331615b06bfec01","status":"draft","text":"Nah, supaya resmi, tunggangan gagah Anda ini perlu diberi nama."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_020","src":"caa1b42a0ff00549","status":"draft","text":"Anda mau mengambil burung? Kalau begitu, saya perlu melihat Storm Chocobo Issuance Anda. Surat itu bisa didapat dari storm quartermaster di Maelstrom Command."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_021","src":"92aff1bf6ce54f55","status":"draft","text":"Tentu saja, Anda harus menukarnya dengan Storm Seal. Seal itu bisa diperoleh dengan mengerjakan tugas untuk Maelstrom, Grand Company Limsa Lominsa."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_030","src":"2331615b06bfec01","status":"draft","text":"Nah, supaya resmi, tunggangan gagah Anda ini perlu diberi nama."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_040","src":"16fe54420f722f53","status":"draft","text":"Heh heh! Kelihatannya dia suka namanya!"}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_041","src":"30e335e58ba89888","status":"draft","text":"Ini peluit chocobo milik Anda sendiri. Tiup saja, dan sahabat berbulu Anda akan berlari menghampiri."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_042","src":"607ec4c8fdffbdb2","status":"draft","text":"Tapi maafkanlah kalau dia tidak datang saat dipanggil di kota yang ramai atau di sarang penuh monster. Chocobo memang pemberani, tapi ada batasnya juga."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_043","src":"543cd742d6ded934","status":"draft","text":"Dan terakhir, ini surat izin penunggang chocobo Anda, sesuai ketentuan hukum."}
+{"key":"TEXT_SUBSEA910_00701_Fraegeim_044","src":"3bb9797ad53e4211","status":"draft","text":"Dengan begitu, semua urusan resmi selesai! Semoga Anda dan chocobo Anda menjadi sahabat yang bahagia sampai bertahun-tahun!"}
+{"key":"TEXT_SUBSEA910_00701_CHOCOBO_PROMPT_TITLE","src":"a778c41cc6e22db0","status":"draft","text":"Namai Chocobo-mu"}
+{"key":"TEXT_SUBSEA910_00701_CHOCOBO_PROMPT_CAPTION","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"TEXT_SUBSEA910_00701_CHOCOBO_PROMPT_MES0","src":"04230b2f52acdf18","status":"draft","text":"Nama harus terdiri dari 2 sampai 20 huruf alfabet."}

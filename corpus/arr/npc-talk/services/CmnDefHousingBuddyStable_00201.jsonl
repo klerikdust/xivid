@@ -1,0 +1,61 @@
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_NONE","src":"632aad72e7877ccd","status":"draft","text":"Pilih topik."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_TITLE","src":"8d63ebefef499e3c","status":"draft","text":"Chocobo di Kandang: <num(lnum1)><br>Kebersihan Kandang: <switch(lnum2,Cukup,Buruk,Baik)>"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_LIST","src":"1a4739065c69d67c","status":"draft","text":"Urus Chocobo Tertentu"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_MY_CHOCOBO","src":"39fa518977798336","status":"draft","text":"Urus Chocobo-ku"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CLEAN_STABLE","src":"2b410aa8087a9616","status":"draft","text":"Bersihkan Kandang"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_EXPLAIN","src":"0baa7cfda53f01ce","status":"draft","text":"Pelajari Cara Merawat Chocobo"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CANCEL","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_LEAVE_MY_CHOCOBO","src":"2f3d632c89126684","status":"draft","text":"Kandangkan Chocobo-ku"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CONFIRM_CLEAN","src":"ddf93b9edbcf0e8c","status":"draft","text":"Gunakan magicked stable broom untuk membersihkan kandang?"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CONFIRM_CLEAN_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CONFIRM_CLEAN_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CONFIRM_LEAVE","src":"f18b59409e639927","status":"draft","text":"Kandangkan chocobo-mu?"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CONFIRM_LEAVE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MAIN_MENU_CONFIRM_LEAVE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_TRAIN_A","src":"f1d841b531696f6e","status":"draft","text":"Melatih Chocobo-ku"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_TRAIN_B","src":"61f8456c65cdf9f0","status":"draft","text":"Pakan Khusus"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_TRAIN_C","src":"929d20e3495fd408","status":"draft","text":"Melatih Chocobo Orang Lain"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_CHANGE_COLOR_A","src":"cae5addaab3eae7d","status":"draft","text":"Camilan"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_CHANGE_COLOR_B","src":"be5d255c7dfa7a2a","status":"draft","text":"Mengembalikan Warna Bulu"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_CLEAN","src":"71fe42debce06daf","status":"draft","text":"Menjaga Kebersihan Kandang"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MENU_EXPLAIN_CANCEL","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_A1","src":"b4d25cf1d8f78c5f","status":"draft","text":"Chocobo-mu bisa dilatih selama berada di kandang. Latihan memberinya EXP Companion. Untuk melatih chocobo, siapkan dulu <colortype(500)><edgecolortype(501)>pakan<edgecolortype(0)><colortype(0)> sebagai <colortype(500)><edgecolortype(501)>hadiah<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_A2","src":"2f439d19d0c7cecb","status":"draft","text":"Setelah dilatih, chocobo-mu harus beristirahat dan memulihkan diri sebelum bisa dilatih lagi."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_A3","src":"ea7343b9c3d70d77","status":"draft","text":"Kalau EXP Companion chocobo-mu sudah mencapai batas untuk rank-nya saat ini, naikkan rank-nya lewat pertempuran."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_A4","src":"0c799af73ec43872","status":"draft","text":"Selain itu, kalau chocobo-mu sudah mencapai rank maksimum, beri dia Thavnairian onion setelah latihan untuk menaikkan batas itu."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_A5","src":"b8d87303b712f0ff","status":"draft","text":"Kamu juga bisa melatih chocobo orang lain kalau punya wewenangnya. Namun, kamu tidak bisa menaikkan rank maksimum chocobo orang lain, atau memengaruhi pakan kesukaannya."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_A6","src":"6858ab7614a9bc47","status":"draft","text":"Chocobo harus beristirahat di antara sesi latihanmu. Namun, karena chocobo senang dengan rangsangan baru, anggota lain bisa melatih chocobo yang sama selama masa itu─setelah itu, mereka pun harus menunggu sebelum bisa melatihnya lagi."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_B1","src":"24ddc38ae31b25b6","status":"draft","text":"Jenis pakan tertentu memberi efek menguntungkan kepada chocobo-mu saat dia dipanggil bertempur."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_B2","src":"89490646559d8799","status":"draft","text":"Pakan itu meliputi curiel root, sylkis bud, mimett gourd, dan pahsana fruit."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_B3","src":"339008464aa35725","status":"draft","text":"Kalau chocobo terus diberi pakan yang sama, pakan itu akan menjadi <colortype(500)><edgecolortype(501)>pakan favorit<edgecolortype(0)><colortype(0)>-nya, dan efek menguntungkannya saat dia dikerahkan akan meningkat."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_B4","src":"7810cbcd85808c4d","status":"draft","text":"Selain itu, kalau chocobo-mu sudah mencapai rank maksimum, Thavnairian onion akan menaikkan batas itu."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_C1","src":"88354a22f6a595fd","status":"draft","text":"Kamu bisa melatih chocobo orang lain kalau punya wewenangnya."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_C2","src":"92085223116c2231","status":"draft","text":"Kalau kamu berbagi estate pribadi dengan orang lain, kamu bisa memberinya wewenang untuk mengandangkan chocobo-nya dan melatih chocobo orang lain."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_C3","src":"55cff95c57d1bf9a","status":"draft","text":"Kalau tinggal di apartemen, kamu juga bisa melatih chocobo milik penghuni lain di gedung yang sama."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_C4","src":"1584c49df10062f5","status":"draft","text":"Untuk melatih chocobo orang lain, harus lewat waktu tertentu dulu sejak chocobo itu dikandangkan."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_TRAIN_C5","src":"9046ac841dc4df98","status":"draft","text":"Latihan oleh pemilik chocobo dan latihan oleh orang lain dihitung terpisah; waktu pemulihan yang satu tidak memengaruhi yang lain. Selain itu, kamu tidak bisa menaikkan rank maksimum chocobo orang lain, atau memengaruhi pakan kesukaannya."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CLEAN_1","src":"003504f785b8dd9e","status":"draft","text":"Latihan lebih efektif kalau chocobo tinggal di kandang yang bersih."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CLEAN_2","src":"398a4de6850968a1","status":"draft","text":"Kandang bisa dibersihkan dengan <colortype(500)><edgecolortype(501)>magicked stable broom<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CHANGE_COLOR_A1","src":"885c375d6dcdfcd4","status":"draft","text":"Kalau ingin mengubah warna bulu chocobo-mu, <colortype(500)><edgecolortype(501)>beri dia makan<edgecolortype(0)><colortype(0)> camilan."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CHANGE_COLOR_A2","src":"13f2fee6b350d53c","status":"draft","text":"Camilan meliputi Xelphatol apple, valfruit, Mamook pear, Cieldalaes pineapple, O'Ghomoro berry, dan Doman plum. Setiap camilan memengaruhi warna bulu chocobo-mu dengan cara berbeda."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CHANGE_COLOR_A3","src":"3d27b165cd2d1427","status":"draft","text":"Setelah pertama kali memberi makan chocobo-mu, biarkan dia beristirahat di kandang setidaknya enam jam agar warna bulunya berubah."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CHANGE_COLOR_A4","src":"b2e0d4117f34e5c1","status":"draft","text":"Warna bulu tidak akan berubah kalau chocobo-mu dikeluarkan dari kandang terlalu cepat."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_EXPLAIN_CHANGE_COLOR_B1","src":"ec73feae0436edbc","status":"draft","text":"Memberi chocobo-mu Han lemon akan mengembalikan bulunya ke warna kuning semula."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_TITLE","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih salah satu."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_TRAIN","src":"4fc80744160b9c6f","status":"draft","text":"Latih chocobo-ku."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_FEED","src":"f44554c6e6d41cc2","status":"draft","text":"Beri makan chocobo-ku."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_RENAME","src":"e9c87e5099605cc3","status":"draft","text":"Ganti nama chocobo-ku."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_GET","src":"9daa5154a6ff14c0","status":"draft","text":"Ambil chocobo-ku."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_DETAIL","src":"b1cf37480ecbf144","status":"draft","text":"Periksa chocobo."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_CANCEL","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_CONFIRM_GET_MY_CHOCOBO","src":"e08a99cefddbb016","status":"draft","text":"Ambil chocobo-mu dari kandang?"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_NOT_TRAIN","src":"89206064ef4c17fb","status":"draft","text":"Latih chocobo-ku. (Beristirahat <if([lnum1>0],<num(lnum1)> menit,kurang dari 1 menit)>)"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_MY_CHOCOBO_NOT_GET","src":"626693e69f7c91f9","status":"draft","text":"Ambil chocobo-ku. (Beristirahat <if([lnum1>0],<num(lnum1)> menit,kurang dari 1 menit)>)"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_PROMPT_BUDDY_RENAME_TITLE","src":"bfa13b157c8fe88f","status":"draft","text":"Beri nama baru untuk chocobo pribadimu."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_PROMPT_BUDDY_RENAME_CAPTION","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_PROMPT_BUDDY_RENAME_MES0","src":"ac99aec1e59517c7","status":"draft","text":"Nama harus terdiri dari 2 hingga 20 huruf alfabet, boleh memakai apostrof, tetapi tidak boleh memakai tanda hubung."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_PROMPT_BUDDY_RENAME_SUCCESS","src":"031b0d5096e0c1f2","status":"draft","text":"Nama chocobo-mu diganti menjadi <string(lstr1)>."}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_CONFIRM_GET_MY_CHOCOBO2","src":"5b33137126f90fb1","status":"draft","text":"Warna bulu tidak akan berubah kalau chocobo-mu dikeluarkan dari kandang terlalu cepat. Apakah kamu yakin mau melakukannya?"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_CONFIRM_GET_MY_CHOCOBO2_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_CONFIRM_GET_MY_CHOCOBO2_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFHOUSINGBUDDYSTABLE_00201_SUB_MENU_TITLE","src":"fb9b34c2220f6897","status":"draft","text":"Warna bulu berubah dalam <if([lnum1>0],<num(lnum1)> jam<if([lnum2>0], <num(lnum2)> menit,)>,<if([lnum2>0],<num(lnum2)> menit,1 menit)>)><br>Pilih salah satu."}

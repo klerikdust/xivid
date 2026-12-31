@@ -1,0 +1,15 @@
+{"key":"TEXT_GUILDORDERGUIDE_SELECT_MENU_TITLE","src":"f98aef1a5f461e4f","status":"draft","text":"Apa yang membuatmu tertarik hari ini?"}
+{"key":"TEXT_GUILDORDERGUIDE_SELECT_MENU_00","src":"6aec30ba3b3fd2ae","status":"draft","text":"Ikut guildhest."}
+{"key":"TEXT_GUILDORDERGUIDE_SELECT_MENU_01","src":"34acc137e0ed632e","status":"draft","text":"Pelajari lebih lanjut tentang guildhest."}
+{"key":"TEXT_GUILDORDERGUIDE_SELECT_MENU_02","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_GUILDORDERGUIDE_SELECT_STAGE_MENU_TITLE","src":"ad83929dcd0d3367","status":"draft","text":"Pilih operasi."}
+{"key":"TEXT_GUILDORDERGUIDE_SELECT_STAGE_MENU_CANCEL","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_GUILDORDERGUIDE_START_MENU_TITLE","src":"e846cfd0187460bd","status":"draft","text":"Mulai operasi?"}
+{"key":"TEXT_GUILDORDERGUIDE_START_MENU_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GUILDORDERGUIDE_START_MENU_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_GUILDORDERGUIDE_INFO_TALK_00","src":"a06f832553cb5ae0","status":"draft","text":"Guildhest adalah operasi kecil untuk party yang diselenggarakan Adventurers' Guild."}
+{"key":"TEXT_GUILDORDERGUIDE_INFO_TALK_01","src":"609094d4ec39b161","status":"draft","text":"Pertempurannya berlangsung di dalam instance, dengan batas waktu yang berbeda-beda."}
+{"key":"TEXT_GUILDORDERGUIDE_INFO_TALK_02","src":"cf5137ffb33bb97c","status":"draft","text":"Hadiah untuk menyelesaikan operasi bergantung pada kinerja party-mu. Kamu mendapat bonus saat pertama kali menyelesaikan sebuah guildhest dengan setiap class."}
+{"key":"TEXT_GUILDORDERGUIDE_INFO_TALK_03","src":"ca5c609d0d36bd08","status":"draft","text":"Bonus juga diberikan jika operasi diselesaikan dengan jumlah KO yang sangat sedikit."}
+{"key":"TEXT_GUILDORDERGUIDE_INFO_TALK_04","src":"f84439ba33af2ae2","status":"draft","text":"Operasi baru akan tersedia saat level-mu naik atau saat guildhest yang ada telah diselesaikan. Beberapa operasi hanya bisa dibuka dengan berbicara kepada battlewarden tertentu."}
+{"key":"TEXT_GUILDORDERGUIDE_ERROR_TALK","src":"e513506ce784f379","status":"draft","text":"Kamu tidak bisa memulai “<sheet(InstanceContent,lnum2,3)>.”"}

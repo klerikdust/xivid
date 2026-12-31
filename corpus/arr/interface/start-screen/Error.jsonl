@@ -1,0 +1,61 @@
+{"key":"13001","src":"2512305a1c32d378","status":"draft","text":"Terjadi kesalahan pada koneksi server lobi."}
+{"key":"13002","src":"7095456a46760d95","status":"draft","text":"Server sedang sangat padat.<br>Coba lagi nanti."}
+{"key":"13003","src":"ecaed0b46696385f","status":"draft","text":"Karakter sedang dikeluarkan dari sesi bermain sebelumnya.<br>Tunggu dulu dan coba login nanti."}
+{"key":"13004","src":"22ba713fa7d6aefd","status":"draft","text":"Nama karakter itu tidak bisa digunakan.<br>Masukkan nama lain."}
+{"key":"13006","src":"ff31a68ee3410cb5","status":"draft","text":"Server lobi mengalami masalah."}
+{"key":"13100","src":"26215e365ae05086","status":"draft","text":"Terjadi kesalahan autentikasi.<br>Keluar dari FINAL FANTASY XIV."}
+{"key":"13101","src":"141088e118a58258","status":"draft","text":"Pembaruan versi diperlukan.<br>Pilih OK dan jalankan game lagi."}
+{"key":"13102","src":"43e5c5c14231e7f0","status":"draft","text":"Akun layanan ini tidak bisa dipakai di lingkungan saat ini. Untuk memakai akun ini di luar warnet, diperlukan perjanjian pemain khusus. Kunjungi FINAL FANTASY XIV: Mog Station (https://sqex.to/Msp) untuk informasi lebih lanjut."}
+{"key":"13103","src":"b9a92b030db314bd","status":"draft","text":"Akun layanan ini tidak bisa dipakai di lingkungan saat ini. Untuk memakai satu akun di beberapa platform, tiap platform harus didaftarkan dengan benar. Kunjungi FINAL FANTASY XIV: Mog Station (https://sqex.to/Msp) untuk informasi lebih lanjut."}
+{"key":"13200","src":"572909d4dba051e7","status":"draft","text":"Semua World sedang dalam pemeliharaan.<br>Coba login nanti."}
+{"key":"13201","src":"eefc4166f4df3510","status":"draft","text":"Data World tidak bisa diambil.<br>Coba login nanti."}
+{"key":"13202","src":"e488302be3ead5b5","status":"draft","text":"Karakter baru tidak bisa dibuat di World ini saat ini."}
+{"key":"13203","src":"e1bb7c976393315c","status":"draft","text":"Akun layananmu saat ini tidak bisa membuat karakter lagi."}
+{"key":"13204","src":"874f8fcc902a2af3","status":"draft","text":"Akun layananmu saat ini tidak bisa membuat karakter lagi di World ini."}
+{"key":"13205","src":"89005b087c1595b2","status":"draft","text":"World ini sedang penuh. Tunggu sampai ada tempat kosong, lalu coba lagi."}
+{"key":"13206","src":"77bbe4d66d3c2657","status":"draft","text":"Server sedang padat.<br>Pemain dalam antrean: <kilo(lnum1,\\,)>."}
+{"key":"13207","src":"f646d11f5da54d24","status":"draft","text":"Kamu masih login di game. Tunggu sebentar sampai proses log out selesai. Jika masalah berlanjut, hubungi layanan pelanggan."}
+{"key":"13208","src":"def71275e8984887","status":"draft","text":"Nama karaktermu tidak didaftarkan tepat waktu. Coba lagi."}
+{"key":"13209","src":"e39092cd58d4cbfb","status":"draft","text":"FINAL FANTASY XIV belum didaftarkan di platform ini, atau langganan akun layananmu sudah habis. Tutup aplikasi dan selesaikan proses pendaftaran. Untuk menambahkan platform ke akun layananmu atau memperpanjang langganan, kunjungi Mog Station (https://sqex.to/Msp). Untuk mendaftarkan platform lain, kamu harus membeli lisensi platform tersebut atau menyelesaikan pendaftaran dengan kode registrasi yang disertakan dalam pembelianmu."}
+{"key":"13210","src":"2781f68221efd229","status":"draft","text":"FINAL FANTASY XIV belum didaftarkan di akun layanan ini. Untuk bermain, selesaikan dulu proses pendaftaran dengan kode registrasi yang disertakan dalam paketmu atau pembelian dari PlayStation™Store. Untuk mendaftar, keluar dari game dan gunakan browser internet XMB™ untuk membuka FINAL FANTASY XIV: Mog Station (https://sqex.to/Msp)."}
+{"key":"13211","src":"c144f07d554e0298","status":"draft","text":"Data karaktermu sedang dipindahkan. Proses ini bisa memakan waktu beberapa menit, atau kadang lebih dari satu jam. Tunggu dulu dan coba login lagi nanti."}
+{"key":"13212","src":"f1b36f186e501bc7","status":"draft","text":"Kamu sudah mencapai batas pembuatan karakter untuk satu hari."}
+{"key":"13213","src":"8bfc5e4adb631637","status":"draft","text":"FINAL FANTASY XIV belum didaftarkan di platform ini, atau langganan akun layananmu sudah habis. Tutup aplikasi dan selesaikan proses pendaftaran. Untuk menambahkan lisensi PlayStation®5 atau PlayStation®4 ke akun layananmu, kunjungi PlayStation™Store. Untuk memperpanjang langganan, kunjungi FINAL FANTASY XIV: Mog Station (https://sqex.to/Msp)."}
+{"key":"13214","src":"b94bfedd3d4ec687","status":"draft","text":"Karakter yang dipilih tidak log out dengan benar atau sedang login di client lain. Karakter sedang dikeluarkan. Tunggu dulu sebelum login lagi."}
+{"key":"13215","src":"16df8089d50c1ebe","status":"draft","text":"Tidak bisa menghapus karakter. Kembali ke World Standard dan coba lagi."}
+{"key":"13216","src":"7ac74116f8f77631","status":"draft","text":"World ini sedang penuh. Tunggu sampai ada tempat kosong, lalu coba lagi. Jika memakai free trial, kamu tidak bisa login selama ada antrean."}
+{"key":"13217","src":"616b7f9cdef4454c","status":"draft","text":"Waktu percobaan pindah World habis. Kembali ke layar judul."}
+{"key":"13218","src":"273bde0bc86a4287","status":"draft","text":"Perpindahan World sebelumnya masih berlangsung. Tunggu dulu sebelum mengirim permintaan lagi.<br><colortype(506)><edgecolortype(507)>※ Hubungi layanan bantuan jika masalah ini belum teratasi setelah menunggu lama.<edgecolortype(0)><colortype(0)>"}
+{"key":"13219","src":"643e3e4d0da4877e","status":"draft","text":"Tidak bisa mengunjungi World lain saat berada dalam party."}
+{"key":"13220","src":"adf83340cc306419","status":"draft","text":"Sistem Kunjungan World sedang tidak tersedia untuk sementara."}
+{"key":"13221","src":"e4571e40191dd9a2","status":"draft","text":"Waktu percobaan Kunjungan Data Center habis."}
+{"key":"13222","src":"0d4f644bb4eb0845","status":"draft","text":"Perjalanan data center yang diminta sebelumnya masih berlangsung. Tunggu dulu sebelum mengirim permintaan lagi.<br><colortype(506)><edgecolortype(507)>※Hubungi layanan bantuan jika masalah ini belum teratasi setelah menunggu lama.<edgecolortype(0)><colortype(0)>"}
+{"key":"13223","src":"8cc5c412c1b3b747","status":"draft","text":"Tidak bisa mengunjungi data center lain saat berada dalam party."}
+{"key":"13224","src":"9f14fbe626c8aa01","status":"draft","text":"Sistem Kunjungan Data Center sedang tidak tersedia untuk sementara."}
+{"key":"13225","src":"41118c532b118be0","status":"draft","text":"Waktu percobaan Kembali ke Home World habis. Kembali ke layar judul."}
+{"key":"13226","src":"1fc8d44df4889829","status":"draft","text":"Opsi Kembali ke Home World sedang tidak tersedia untuk sementara."}
+{"key":"13227","src":"6bedd4c3dc807c3f","status":"draft","text":"Waktu percobaan Kembali ke Home World habis."}
+{"key":"13228","src":"ba34ff6a1950ba0e","status":"draft","text":"Tidak bisa kembali ke Home World saat berada dalam party."}
+{"key":"13229","src":"bff575b59e137a9f","status":"draft","text":"Sistem Kembali ke Home World sedang tidak tersedia untuk sementara."}
+{"key":"13230","src":"bc256403ca6de960","status":"draft","text":"Terjadi kesalahan saat menghubungi server. Keluar dari game."}
+{"key":"13231","src":"a347a50233738386","status":"draft","text":"Permintaan Perjalanan Data Center tidak bisa diproses. Keluar dari game."}
+{"key":"13233","src":"632cc818c0e0ea5f","status":"draft","text":"Permintaan Perjalanan Data Center tidak bisa diproses. Jumlah karakter di akun layanan ini sudah mencapai batas maksimum untuk wilayah yang dipilih."}
+{"key":"13234","src":"aa2f93078da2860a","status":"draft","text":"FINAL FANTASY XIV belum didaftarkan di platform ini, atau langganan akun layananmu sudah habis. Tutup aplikasi dan selesaikan proses pendaftaran. Untuk menambahkan lisensi Xbox ke akun layananmu, kunjungi Microsoft Store. Untuk memperpanjang langganan, kunjungi FINAL FANTASY XIV: Mog Station (https://sqex.to/mog-xbox)."}
+{"key":"13235","src":"eebd3a1bb08d73cd","status":"draft","text":"World ini sedang padat. Karakter yang berkunjung tidak bisa login saat ini."}
+{"key":"13236","src":"df362921d3d4ae91","status":"draft","text":"Permintaan Perjalanan Data Center tidak berhasil diselesaikan. Jika karaktermu tidak tercantum di Data Center tujuan, tunggu sebentar sebelum mencoba lagi."}
+{"key":"13237","src":"c741004b3f084e14","status":"draft","text":"FINAL FANTASY XIV belum didaftarkan di platform ini, atau langganan akun layananmu sudah habis. Tutup aplikasi dan selesaikan proses pendaftaran. Untuk menambahkan lisensi <switchplatform(461)> ke akun layananmu, kunjungi <switchplatform(421)>. Untuk memperpanjang langganan, kunjungi FINAL FANTASY XIV: Mog Station (https://sqex.to/mog-switch2)."}
+{"key":"13300","src":"edc5963a665ea7a6","status":"draft","text":"Terjadi kesalahan. Pencadangan dibatalkan."}
+{"key":"13301","src":"edc5963a665ea7a6","status":"draft","text":"Terjadi kesalahan. Pencadangan dibatalkan."}
+{"key":"13302","src":"e52d1161fe4a4abb","status":"draft","text":"Tidak bisa tersambung ke server. Fungsi pencadangan sedang offline."}
+{"key":"13303","src":"7f1ddbad328ec67a","status":"draft","text":"Pencadangan data tidak tersedia selama free trial."}
+{"key":"13304","src":"898ee8112c9a509c","status":"draft","text":"Cadangan tidak bisa diunduh. Data mungkin hilang atau rusak."}
+{"key":"13305","src":"b7c22ac733baa9cf","status":"draft","text":"Server sedang padat. Fungsi pencadangan sedang offline."}
+{"key":"13306","src":"9e6448b5b3700132","status":"draft","text":"Tidak bisa tersambung ke server. Coba lagi nanti."}
+{"key":"13307","src":"1602912ef1d23a4b","status":"draft","text":"Data tidak bisa diunggah secepat ini setelah unggahan sebelumnya."}
+{"key":"14000","src":"90f913dc24d02bc9","status":"draft","text":"Terjadi kesalahan sistem."}
+{"key":"14001","src":"90f913dc24d02bc9","status":"draft","text":"Terjadi kesalahan sistem."}
+{"key":"15000","src":"90f913dc24d02bc9","status":"draft","text":"Terjadi kesalahan sistem."}
+{"key":"15001","src":"90f913dc24d02bc9","status":"draft","text":"Terjadi kesalahan sistem."}
+{"key":"15002","src":"90f913dc24d02bc9","status":"draft","text":"Terjadi kesalahan sistem."}
+{"key":"16000","src":"17a6cf569898c0bd","status":"draft","text":"Koneksi dengan server terputus."}
+{"key":"16001","src":"93db3c244bc30ae8","status":"draft","text":"Data sistem tidak ditemukan. Kembali ke launcher.<br>Tekan tombol PS untuk keluar dari game."}

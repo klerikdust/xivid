@@ -1,0 +1,18 @@
+{"key":"TITLE","src":"0550e75e08e536d1","status":"draft","text":"Lebih Baik Terlambat"}
+{"key":"TEXT_GAIUSC308_00975_SEQ_00","src":"0b1854e6e6c978db","status":"draft","text":"Hedyn lupa mengembalikan kristal tercemarmu."}
+{"key":"TEXT_GAIUSC308_00975_SEQ_01","src":"8bd066ebf0fa072a","status":"draft","text":"Pencarian kristal tercemar yang entah kenapa begitu panjang dan berlarut-larut akhirnya selesai. Antarkan kristal itu kepada Cid di landasan kapal udara di New Gridania."}
+{"key":"TEXT_GAIUSC308_00975_SEQ_02","src":"adb38a23334395a7","status":"draft","text":"Pekerjaan Cid pada <italic(1)>Enterprise<italic(0)> hampir rampung. Tinggal menguji kristal yang kamu bawa. Dengan suara penuh kebanggaan, Cid menyatakan bahwa kapal udara itu sebentar lagi akan menjelma menjadi sesuatu yang jauh lebih hebat, sesuatu yang luar biasa. Kamu tinggal menunggu buah kerja kerasnya."}
+{"key":"TEXT_GAIUSC308_00975_TODO_00","src":"63108cbe9ad9ab06","status":"draft","text":"Antarkan kristal tercemar kepada Cid."}
+{"key":"TEXT_GAIUSC308_00975_HEDYN_000_000","src":"a71d094c9204af91","status":"draft","text":"Maaf, <split(<string(gstr1)>, ,1)>─saya lupa mengembalikan kristal Anda."}
+{"key":"TEXT_GAIUSC308_00975_HEDYN_000_001","src":"ec22d26a44d3d592","status":"draft","text":"Oh, dan ada pesan untuk Anda dari Profesor Lamberteint. Soal orang bernama Marques? Katanya sang profesor merindukan teman berpikirnya. Maaf, seharusnya saya mencatatnya."}
+{"key":"TEXT_GAIUSC308_00975_HEDYN_000_002","src":"a13a990093ef4b5a","status":"draft","text":"Baru saya sadari, saya belum bertanya <italic(1)>kenapa<italic(0)> Anda membutuhkan kristal itu. Anda tidak merencanakan sesuatu yang jahat, 'kan? Nama saya dan penelitian saya bisa tercoreng kalau dipakai untuk tujuan buruk..."}
+{"key":"TEXT_GAIUSC308_00975_HEDYN_000_003","src":"40f9893dc8ae680a","status":"draft","text":"Ah, yah, mungkin lebih baik saya tidak tahu. Saya tidak menjadi murid terhebat sang profesor dengan menjejali kepala dengan keterangan yang tak perlu."}
+{"key":"TEXT_GAIUSC308_00975_CID_000_010","src":"0cb472b356370c86","status":"draft","text":"Semua perbaikan dan modifikasi sudah selesai, <split(<string(gstr1)>, ,1)>. Begitu kau membawakan kristal itu, takkan ada lagi yang menghalangi kita dari Garuda."}
+{"key":"TEXT_GAIUSC308_00975_CID_000_020","src":"068b0fede0cee151","status":"draft","text":"Aku perlu mengujinya dulu supaya yakin, tapi kelihatannya ini persis yang kita butuhkan."}
+{"key":"TEXT_GAIUSC308_00975_CID_000_021","src":"0391a654f3040070","status":"draft","text":"Jangan khawatir, <split(<string(gstr1)>, ,1)>. Akan kupastikan kerja kerasmu tidak sia-sia."}
+{"key":"TEXT_GAIUSC308_00975_CID_000_022","src":"c7e6a82ffaa617ad","status":"draft","text":"<italic(1)>Enterprise<italic(0)> sudah lebih dari sekadar kapal udara biasa. Tapi ingat kata-kataku: sebentar lagi ia akan menjadi sesuatu yang lebih besar, sesuatu yang <italic(1)>luar biasa<italic(0)>."}
+{"key":"TEXT_GAIUSC308_00975_CID_000_023","src":"7e40268ae8da8eb9","status":"draft","text":"Ini...inilah aku. Untuk inilah aku dilahirkan."}
+{"key":"TEXT_GAIUSC308_00975_LIONNELLAIS_000_030","src":"48decf027d876f33","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)>. Apakah Anda ingin menuju kapal Anda?"}
+{"key":"TEXT_GAIUSC308_00975_Q1_000_040","src":"46efbdbbbe7bc5f3","status":"draft","text":"Menuju area landasan?"}
+{"key":"TEXT_GAIUSC308_00975_A1_000_041","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_GAIUSC308_00975_A1_000_042","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

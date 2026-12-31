@@ -1,0 +1,10 @@
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_WHICH_Q","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_WHICH_CANCEL","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_HELP","src":"57bbca43b4be5adf","status":"draft","text":"Rasanya hampir tiap hari ada saja jenis tomestone yang tak lagi kami terima. Pasti tiba saatnya Rowena bilang tomestone itu sudah tak sepadan dengan repotnya."}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_TALK_NOT_HAVE","src":"68d58c0b05c78b99","status":"draft","text":"Tapi mungkin aku masih bisa memanfaatkannya. Kalau kau punya yang tak terpakai, bawa kemari, nanti kutukar dengan sesuatu yang lebih menarik."}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_TALK_Q","src":"f4a03e0ee7a7d5a6","status":"draft","text":"Tapi mungkin aku masih bisa memanfaatkannya. Kalau kau punya yang tak terpakai, kutukar dengan sesuatu yang lebih menarik."}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_EXCHANGE_Q","src":"ea067bfe493d955a","status":"draft","text":"Tukarkan <kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,1,1)> dengan <kilo(lnum4,\\,)> <ennoun(Item,3,lnum3,1,1)>?"}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_EXCHANGE_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_EXCHANGE_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_TALK_NOT_GET","src":"09920d280fc5fa5b","status":"draft","text":"Oh? Kelihatannya tanganmu sudah penuh."}
+{"key":"TEXT_CMNDEFTOMESTONECONVERT_00391_OVERMAX_Q","src":"8f5b7e5d914b4bb3","status":"draft","text":"Peringatan: Kamu tidak akan bisa menerima semua <ennoun(Item,3,lnum1,1,1)>. Tetap lanjutkan?"}
