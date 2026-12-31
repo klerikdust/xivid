@@ -14,7 +14,7 @@ Play the quests of A Realm Reborn in Bahasa Indonesia, with every part of the te
 | Translation | Drafted by AI, reviewed by nabil. Unreviewed lines are marked |
 | Tone | Neutral narration, characters in their own style. See the [style guide](style-guide.md) |
 | Names | Actions, items, jobs, places and characters stay in English, on every client |
-| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed |
+| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then the main story of Heavensward |
 | Holding a key to see English | Not in this build |
 
 ## Content
@@ -59,14 +59,29 @@ Everything else that the game files hold for A Realm Reborn, or without an expan
 | Items | descriptions, key items, fish, minions, mounts, cards, orchestrion rolls, facewear, fashion accessories | 6 | 23,557 |
 | Collections | conditions of achievements, sightseeing log, guardian deities | 3 | 4,188 |
 | List of quests in the Unending Journey | copies of the quest titles | 1 | 1,785 |
-| Remaining windows, shops, tutorials, commands, start screen, logs |  | 6 | 13,771 |
-| **Total** | | **29** | **78,807** |
+| Remaining windows, shops, tutorials, commands, start screen, logs |  | 6 | 13,777 |
+| **Total** | | **29** | **78,813** |
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 182,996 lines in 156 packs.
+### Heavensward
+
+The main story is complete, from "Coming to Ishgard" to "The Far Edge of Fate", as drafts:
+
+| Pack | Quests | Lines | English words |
+|---|---|---|---|
+| Heavensward (3.0) | 94 | 3,470 | 74,300 |
+| Dragonsong War (3.1 to 3.3) | 25 | 1,354 | 31,600 |
+| Post-Dragonsong War (3.4 to 3.56) | 19 | 1,116 | 27,800 |
+| Voiced cutscenes of these quests | | 2,474 | 45,000 |
+| List of quests in the Unending Journey, copies of the titles | | 135 | |
+| **Total** | **138** | **8,549** | **178,700** |
+
+The other 682 quests of Heavensward and everything outside its quests are not translated yet.
+
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 191,551 lines in 161 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of the later expansions. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items are translated when they need no level above 50 and have an item level of 130 at most;
+- the quests, cutscenes, NPCs, items and duties of the later expansions, apart from the main story of Heavensward. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items are translated when they need no level above 50 and have an item level of 130 at most;
 - large separate features of later expansions, such as the island sanctuary, Cosmic Exploration, Eureka Orthos and the Bozjan front;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.

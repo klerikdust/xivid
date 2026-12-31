@@ -1,0 +1,32 @@
+{"key":"TITLE","src":"e932f2dc5f0a19b5","status":"draft","text":"Menembus Biru"}
+{"key":"TEXT_HEAVNA502_01643_SEQ_00","src":"761fb929c48dec51","status":"draft","text":"Ada satu hal terakhir yang harus diurus Alphinaud sebelum berangkat."}
+{"key":"TEXT_HEAVNA502_01643_SEQ_01","src":"4daac6494f5ea2c6","status":"draft","text":"Alphinaud, yang selalu memikirkan perasaan orang lain, berkata akan memberi tahu Tataru tentang rencana kalian, dan menyuruhmu lebih dulu ke landasan kapal udara. Beri tahu Cid bahwa dia akan segera menyusul."}
+{"key":"TEXT_HEAVNA502_01643_SEQ_02","src":"cfcdf883b0c7da10","status":"draft","text":"<italic(1)>Enterprise<italic(0)> sudah siap berangkat, dan Alphinaud sudah bergabung lagi denganmu. Beri tahu Wedge bahwa kamu siap naik."}
+{"key":"TEXT_HEAVNA502_01643_SEQ_03","src":"fd8c68dd558258fe","status":"draft","text":"Di atas <italic(1)>Enterprise<italic(0)>, kamu menyendiri sejenak dan memandang Sea of Clouds. Dalam keheningan, kata-kata yang kamu kenal bergema di benakmu. “Demi mereka yang telah gugur. Demi mereka yang masih bisa kita selamatkan.” Kamu memejamkan mata dan mencoba memikirkan hal lain─tetapi yang muncul justru kenangan akan sebuah perisai yang patah..."}
+{"key":"TEXT_HEAVNA502_01643_SEQ_04","src":"ff1f3a048b7963f0","status":"draft","text":"Setiba di Blue Window, tak ada Vanu yang menunggu kedatangan kalian. Meski begitu, Alphinaud tampak tegang."}
+{"key":"TEXT_HEAVNA502_01643_SEQ_05","src":"cee35fffacfc539c","status":"draft","text":"Alphinaud menasihatimu agar waspada, sebab pengintai mereka bisa bersembunyi di mana saja─bahkan mungkin sedang mengawasi kalian saat ini juga..."}
+{"key":"TEXT_HEAVNA502_01643_TODO_00","src":"3c6973bc77f362ea","status":"draft","text":"Bicara dengan Cid di landasan kapal udara."}
+{"key":"TEXT_HEAVNA502_01643_TODO_01","src":"cb1e41d803cf95a6","status":"draft","text":"Bicara dengan Wedge."}
+{"key":"TEXT_HEAVNA502_01643_TODO_02","src":"cb1e41d803cf95a6","status":"draft","text":"Bicara dengan Wedge."}
+{"key":"TEXT_HEAVNA502_01643_TODO_03","src":"9864d28a6a2116dd","status":"draft","text":"Bicara dengan Alphinaud."}
+{"key":"TEXT_HEAVNA502_01643_ALPHINAUD_000_000","src":"c20ef9ac1af4e931","status":"draft","text":"<italic(1)>Ke dalam<italic(0)> kobaran api, ya... Kalau begitu, aku harus memberi tahu Tataru tentang rencana kita."}
+{"key":"TEXT_HEAVNA502_01643_ALPHINAUD_000_001","src":"b74cec878fdd5fad","status":"draft","text":"Pergilah lebih dulu ke landasan kapal udara. Aku akan segera menyusul."}
+{"key":"TEXT_HEAVNA502_01643_CID_000_010","src":"33b087fabf228eee","status":"draft","text":"Anak-anak sudah bekerja keras menyiapkan penerbangan kita, dan dengan senang hati kunyatakan kita siap berangkat."}
+{"key":"TEXT_HEAVNA502_01643_CID_000_011","src":"79cf519cf078edb0","status":"draft","text":"Maksudku, begitu seseorang... Ah."}
+{"key":"TEXT_HEAVNA502_01643_ALPHINAUD_000_012","src":"8697d2be7dbe1eff","status":"draft","text":"Maafkan keterlambatanku. Banyak yang harus kubicarakan dengan Tataru."}
+{"key":"TEXT_HEAVNA502_01643_ALPHINAUD_000_013","src":"3a0bbc149c69d439","status":"draft","text":"Belum ada kabar tentang para Scion yang hilang, tapi dia meyakinkanku bahwa Urianger dan Riol sedang mengikuti petunjuk yang menjanjikan."}
+{"key":"TEXT_HEAVNA502_01643_CID_000_014","src":"86b260022533aab6","status":"draft","text":"Ayo, ayo─obrolan ini bisa kita lanjutkan di atas <italic(1)>Enterprise<italic(0)>!"}
+{"key":"TEXT_HEAVNA502_01643_WEDGE_000_015","src":"2dc8dcaeba7da4ca","status":"draft","text":"Senang ketemu lagi, <split(<string(gstr1)>, ,1)>! Asyik, kau naik <italic(1)>Enterprise<italic(0)> lagi!"}
+{"key":"TEXT_HEAVNA502_01643_BIGGS_000_016","src":"09bd70449d277ff8","status":"draft","text":"Aku, eh, sudah dengar soal Haurchefant, kawanmu itu... Aku turut berduka, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_HEAVNA502_01643_WEDGE_000_020","src":"0fe5cc5ce1ac8d90","status":"draft","text":"Yang lain sudah menunggumu di atas <italic(1)>Enterprise<italic(0)>, <split(<string(gstr1)>, ,1)>! Kita berangkat?"}
+{"key":"TEXT_HEAVNA502_01643_Q1_000_000","src":"c31c64ae77a6fad3","status":"draft","text":"Naik ke <italic(1)>Enterprise<italic(0)>?"}
+{"key":"TEXT_HEAVNA502_01643_A1_000_001","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_HEAVNA502_01643_A1_000_002","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_HEAVNA502_01643_LKHONEBB_000_020","src":"b220304fc891a47a","status":"draft","text":"Halo, <if(gnum4,Nona,Tuan)>! Sekadar informasi, begitu Bos selesai memetakan jalurnya, saya siap mengantar Anda bolak-balik. Perintah wakil presiden, begitulah."}
+{"key":"TEXT_HEAVNA502_01643_IRONWORKER01643_000_020","src":"1c4a33a75ce9aa91","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Perlu diantar ke Blue Window?"}
+{"key":"TEXT_HEAVNA502_01643_ALPHINAUD_000_030","src":"3cee7c22d663f547","status":"draft","text":"Dari sini, Camp Cloudtop kelihatan jauh juga..."}
+{"key":"TEXT_HEAVNA502_01643_ALPHINAUD_000_031","src":"3b28d6560d37581f","status":"draft","text":"Ehem. Waspadalah, <split(<string(gstr1)>, ,1)>. Vanu bisa ada di mana saja─bahkan mungkin sedang mengawasi kita saat ini juga..."}
+{"key":"TEXT_HEAVNA502_01643_CID_000_040","src":"f4d1b93b18e47154","status":"draft","text":"<italic(1)>Enterprise<italic(0)> tetap di sini untuk sementara, tapi kalau kalian perlu kembali ke Ishgard, pakai panji itu untuk memanggil kapal udara Ironworks."}
+{"key":"TEXT_HEAVNA502_01643_CID_000_041","src":"04ad409ae783f0aa","status":"draft","text":"Tenang─kami sudah memetakan jalur yang cukup aman untuk diterbangi orang lain...kecuali kalau primal itu muncul. Tapi seberapa besar sih kemungkinannya, ya kan?"}
+{"key":"TEXT_HEAVNA502_01643_WEDGE_000_042","src":"f597c73754009fa9","status":"draft","text":"Kami akan terus berkabar dengan kawan Temple Knight kalian, jangan khawatir!"}
+{"key":"TEXT_HEAVNA502_01643_BIGGS_000_043","src":"8e3a9aecd1ddac49","status":"draft","text":"<italic(1)>Enterprise<italic(0)> siap terbang kapan saja. Lari saja kemari kalau kalian ketemu sesuatu yang nggak bisa kalian tangani."}

@@ -1,0 +1,51 @@
+{"key":"TITLE","src":"6ce2cf7127e73fda","status":"draft","text":"Kepada Node Kami Percaya"}
+{"key":"TEXT_HEAVNA703_01665_SEQ_00","src":"e34a3beca39c98e4","status":"draft","text":"Guidance node yang sudah berusia ribuan tahun itu menunggu perintah dengan sabar."}
+{"key":"TEXT_HEAVNA703_01665_SEQ_01","src":"272f213e7914a0e0","status":"draft","text":"Tampaknya guidance node bisa menunjukkan jalan ke Aetherochemical Research Facility di “Flagship,” pulau pusat Azys Lla. Tanyakan pendapat Alphinaud soal mengikuti mesin Allag yang kelewat suka menolong ini."}
+{"key":"TEXT_HEAVNA703_01665_SEQ_02","src":"305eb3c5600662c1","status":"draft","text":"Karena tak ada cara yang lebih pasti untuk mencapai tujuan, kalian memutuskan memercayai guidance node. Ikuti node itu ke Matter Conduit II-III dan tanyakan petunjuk selanjutnya."}
+{"key":"TEXT_HEAVNA703_01665_SEQ_03","src":"0a837e744e55ba72","status":"draft","text":"Kalau guidance node bisa dipercaya, matter conduit itu akan mengirim kalian ke Beta Quadrant. Operasikan alat teleportasi Allag di tengah conduit kalau kamu sudah siap."}
+{"key":"TEXT_HEAVNA703_01665_SEQ_04","src":"27189cf4df366b66","status":"draft","text":"Kamu menggunakan matter conduit dan, sesuai janji, muncul di Beta Quadrant. Minta petunjuk selanjutnya kepada guidance node."}
+{"key":"TEXT_HEAVNA703_01665_SEQ_05","src":"81f6670e2dc98db7","status":"draft","text":"Dengan cara yang tak lazim bagi sebuah mesin, guidance node mengungkapkan keheranannya karena conduit itu masih berfungsi dengan baik setelah lebih dari lima ribu tahun tak dipakai."}
+{"key":"TEXT_HEAVNA703_01665_TODO_00","src":"9864d28a6a2116dd","status":"draft","text":"Bicara dengan Alphinaud."}
+{"key":"TEXT_HEAVNA703_01665_TODO_01","src":"6d27aab1ef2b7440","status":"draft","text":"Bicara dengan guidance node di Matter Conduit II-III."}
+{"key":"TEXT_HEAVNA703_01665_TODO_02","src":"235f645ab159f1cc","status":"draft","text":"Gunakan alat teleportasi Allag untuk pergi ke Beta Quadrant."}
+{"key":"TEXT_HEAVNA703_01665_TODO_03","src":"1c66ec5dd73f1997","status":"draft","text":"Bicara dengan guidance node di Matter Conduit III-II."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_000","src":"47728cb21597807d","status":"draft","text":"\\<bip> Salam, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>. Adakah yang ingin Anda ketahui?"}
+{"key":"TEXT_HEAVNA703_01665_Q1_000_000","src":"c2af73373189f81d","status":"draft","text":"Apa jawabanmu?"}
+{"key":"TEXT_HEAVNA703_01665_A1_000_001","src":"21c0a88861501d62","status":"draft","text":"Bagaimana cara ke Flagship?"}
+{"key":"TEXT_HEAVNA703_01665_A1_000_002","src":"bf15c8209b1b43e2","status":"draft","text":"Bagaimana cara ke Aetherochemical Research Facility?"}
+{"key":"TEXT_HEAVNA703_01665_A1_000_003","src":"d5f38a91b9be78d4","status":"draft","text":"Tidak ada apa-apa, Gilly."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_200_001","src":"f0f37de22f2b23f7","status":"draft","text":"Menentukan lokasi yang disarankan untuk inspeksi rutin...<br>Lokasi telah ditentukan."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_001","src":"ec8ac68f1430c302","status":"draft","text":"\\<bip> Meminta akses ke Aetherochemical Research Facility...<br>Akses diberikan. Menyusun rute..."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_002","src":"c9b5cf266f5e174b","status":"draft","text":"\\<bip> Rute telah disusun. Memulai panduan ke tujuan pilihan Anda."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_003","src":"d362618750660da4","status":"draft","text":"Harap diperhatikan bahwa rute yang ditetapkan mungkin melewati sektor terlarang, dan sistem pertahanan pulau mungkin mencoba memusnahkan Anda.<br>Kami ingatkan dengan hormat bahwa, sesuai syarat dan ketentuan penggunaan, Anda dan rombongan menanggung sendiri segala risiko kerugian atau cedera, termasuk kematian, selama perjalanan ke tujuan."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_004","src":"33b66f7406bdc95d","status":"draft","text":"Warring Triad... Entah kenapa aku ragu mereka bisa diajak berunding."}
+{"key":"TEXT_HEAVNA703_01665_ESTINIEN_000_005","src":"130a9f5aad1a3680","status":"draft","text":"Demi sang Fury, benda apa itu?"}
+{"key":"TEXT_HEAVNA703_01665_YSHTOLA_000_006","src":"81ce1bd7eb1056fd","status":"draft","text":"Warring Triad mengingatkanku pada dongeng masa kecilku. Kisah tentang tiga dewa yang terjebak dalam pertikaian abadi."}
+{"key":"TEXT_HEAVNA703_01665_CID_000_007","src":"85a95f6cd1f6f830","status":"draft","text":"Wah, node ini ternyata jauh lebih berguna dari dugaanku!"}
+{"key":"TEXT_HEAVNA703_01665_BIGGS_000_008","src":"30f7e977ad6c8364","status":"draft","text":"Beberapa tahun lalu, Wedge kepingin punya anjing. Waktu kami bilang nggak boleh, dia ngambek sebulan penuh, sialan."}
+{"key":"TEXT_HEAVNA703_01665_WEDGE_000_009","src":"90ab155c3465a499","status":"draft","text":"Gilly anak pintar! Siapa yang pintar? Gilly, kan?"}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_010","src":"5671b8cc25f4dda8","status":"draft","text":"Bisakah guidance node ini dipercaya? Aku tak tahu, tapi pilihan kita tak banyak. Mari kita lihat ke mana dia membawa kita."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_011","src":"7c726dbc0394ed51","status":"draft","text":"<split(<string(gstr1)>, ,1)>, Y'shtola, Estinien─kita berempat akan pergi ke fasilitas penelitian."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_012","src":"62ace28f64b2d5e0","status":"draft","text":"Cid, <italic(1)>Excelsior<italic(0)> satu-satunya jalan keluar kita. Tolong tetap di sini dan pastikan dia siap berangkat setiap saat."}
+{"key":"TEXT_HEAVNA703_01665_CID_000_013","src":"04da7c7fd53d9b84","status":"draft","text":"Beres. Akan kami perbaiki sampai siap terbang. Kalau ada apa-apa, kabari saja lewat linkpearl."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_014","src":"89ead439411f6b80","status":"draft","text":"Waspadalah, kawan-kawan─musuh bisa ada di mana saja."}
+{"key":"TEXT_HEAVNA703_01665_BIGGS_000_015","src":"94820dcb23b33257","status":"draft","text":"Dulu Maggie, sekarang Gilly... Mungkin mestinya dulu dia kita bolehkan punya anjing itu..."}
+{"key":"TEXT_HEAVNA703_01665_WEDGE_000_016","src":"4ec16ebf601bf79c","status":"draft","text":"Janji, ya, kau akan menjaga Gilly baik-baik! Jangan sampai dia kenapa-kenapa!"}
+{"key":"TEXT_HEAVNA703_01665_CID_000_017","src":"c437a5a9bf02dce2","status":"draft","text":"Kalau kau perlu kembali ke Ishgard untuk mengambil perbekalan, pakai saja tiang panji itu untuk memanggil kapal udara Ironworks, sama seperti dulu."}
+{"key":"TEXT_HEAVNA703_01665_CID_000_018","src":"11fac086218f3c2a","status":"draft","text":"Kalau urusanmu di bawah sudah selesai, bilang saja pada orang kami di landasan kapal udara, dan dia akan mengantarmu kembali kemari untuk melanjutkan misi."}
+{"key":"TEXT_HEAVNA703_01665_ESTINIEN_000_019","src":"ab55534b91ac2d16","status":"draft","text":"Jadi kita harus mengikuti...benda itu? ...Kuserahkan saja kepadamu untuk mengurusnya."}
+{"key":"TEXT_HEAVNA703_01665_YSHTOLA_100_019","src":"b604e7a80cf4611e","status":"draft","text":"Kita tak tahu banyak soal node itu, apalagi soal fasilitas ini. Mari kita lihat ke mana dia membawa kita."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_020","src":"ac2ce79ed4b05629","status":"draft","text":"\\<bip> Saat ini Anda berada di Alpha Quadrant."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_021","src":"1cd7eba9cbe4cd34","status":"draft","text":"Pertama, Anda harus memakai matter conduit di dekat sini untuk pergi ke Beta Quadrant. Mohon tunggu sebentar selagi saya mengaktifkannya."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_023","src":"8b0b324ea656099e","status":"draft","text":"Kalau aku tak salah, ini semacam alat teleportasi."}
+{"key":"TEXT_HEAVNA703_01665_ESTINIEN_000_024","src":"8f4280c1a0f5b50f","status":"draft","text":"Baru saja mulai, dan dia sudah membawa kita ke jalan buntu."}
+{"key":"TEXT_HEAVNA703_01665_YSHTOLA_000_025","src":"4448219bd9f701a2","status":"draft","text":"Barangkali node itu punya petunjuk lain untuk kita."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_022","src":"5f26a8c0244aad24","status":"draft","text":"Conduit telah aktif. Silakan pergi ke Beta Quadrant kapan pun Anda berkenan."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_100_023","src":"8b0b324ea656099e","status":"draft","text":"Kalau aku tak salah, ini semacam alat teleportasi."}
+{"key":"TEXT_HEAVNA703_01665_ESTINIEN_100_024","src":"8f4280c1a0f5b50f","status":"draft","text":"Baru saja mulai, dan dia sudah membawa kita ke jalan buntu."}
+{"key":"TEXT_HEAVNA703_01665_YSHTOLA_100_025","src":"4448219bd9f701a2","status":"draft","text":"Barangkali node itu punya petunjuk lain untuk kita."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_030","src":"ed11678017ac7ae6","status":"draft","text":"Menurut catatan saya, conduit ini terakhir diservis kira-kira lima ribu empat belas tahun, enam bulan, sebelas hari, tujuh jam, dan tiga belas menit yang lalu."}
+{"key":"TEXT_HEAVNA703_01665_GUIDANCESYSTEM_000_031","src":"cefb74a66a9d3726","status":"draft","text":"Bahwa alat ini masih berfungsi tanpa kecelakaan dapat disebut sebuah mukjizat."}
+{"key":"TEXT_HEAVNA703_01665_ESTINIEN_000_032","src":"79e830ce647a12bf","status":"draft","text":"Kau yakin bijak memercayakan nyawa kita pada bola ini?"}
+{"key":"TEXT_HEAVNA703_01665_YSHTOLA_000_033","src":"45af35ddd7e0139f","status":"draft","text":"Node itu tak seperti kelihatannya. Dari balik logamnya kurasakan tatapan makhluk hidup. Berhati-hatilah di dekatnya."}
+{"key":"TEXT_HEAVNA703_01665_ALPHINAUD_000_034","src":"24ea02ec2429b02e","status":"draft","text":"Tampaknya matter conduit bekerja dengan prinsip yang sama seperti aetheryte. Luar biasa sekali benda ini masih berfungsi setelah sekian lama..."}

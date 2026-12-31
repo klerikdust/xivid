@@ -1,0 +1,73 @@
+{"key":"TITLE","src":"2d23a022eafb007c","status":"draft","text":"Penjelajahan Sistematis"}
+{"key":"TEXT_HEAVNA702_01664_SEQ_00","src":"938a1bfb0176d1b5","status":"draft","text":"Dari tampangnya, Cid sudah punya rencana."}
+{"key":"TEXT_HEAVNA702_01664_SEQ_01","src":"0f51110f83a3c073","status":"draft","text":"Setelah markas darurat didirikan, Cid menyarankan agar kalian menemukan salah satu terminal yang terhubung ke pusat kendali pulau. Cari terminal yang masih aktif di sekitar sini."}
+{"key":"TEXT_HEAVNA702_01664_SEQ_02","src":"962a50111fc06dfd","status":"draft","text":"Pencarianmu tidak membuahkan hasil. Kembalilah ke markas darurat dan lapor kepada Cid."}
+{"key":"TEXT_HEAVNA702_01664_SEQ_03","src":"c39b198496424f40","status":"draft","text":"Selagi merenungkan laporanmu, Cid tersentak menyadari Wedge pergi entah ke mana tanpa sepatah kata pun. Bantu dia menemukan rekannya yang pelupa itu sebelum masalah menemukannya lebih dulu."}
+{"key":"TEXT_HEAVNA702_01664_SEQ_04","src":"8b18315d29732f04","status":"draft","text":"Kamu menemukan Wedge, yang pada gilirannya menemukan sebuah...<italic(1)>benda<italic(0)> bulat aneh, yang ternyata sebuah “guidance node.” Tanyakan pendapat Cid tentang penemuan ini."}
+{"key":"TEXT_HEAVNA702_01664_SEQ_05","src":"70669b51f27cffa6","status":"draft","text":"Setelah sedikit dibujuk, node itu memberi kalian sebuah tujuan: Aetherochemical Research Facility, yang terletak di Flagship. Meski belum jelas apa yang dicari uskup agung di area bertanda “Triad Control,” sudah pasti bukan sesuatu yang baik."}
+{"key":"TEXT_HEAVNA702_01664_TODO_00","src":"f3d8251a29d9922e","status":"draft","text":"Cari terminal yang aktif."}
+{"key":"TEXT_HEAVNA702_01664_TODO_01","src":"20b2dc60082911fd","status":"draft","text":"Bicara dengan Cid."}
+{"key":"TEXT_HEAVNA702_01664_TODO_02","src":"b921f26b8616a42b","status":"draft","text":"Cari Wedge."}
+{"key":"TEXT_HEAVNA702_01664_TODO_03","src":"20b2dc60082911fd","status":"draft","text":"Bicara dengan Cid."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_000","src":"3ccaee7c1671e584","status":"draft","text":"Pertama-tama, supaya efisien, kusarankan tempat ini jadi markas darurat kita. Pencarian uskup agung bisa kita atur dari sini."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_001","src":"1716ae9f37654fec","status":"draft","text":"Aku tak keberatan. Setelah berdiri di Azys Lla, baru terasa betapa luasnya pulau ini. Kita harus bekerja dengan teratur kalau ingin menemukan buruan kita."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_002","src":"37642d9f738a80b3","status":"draft","text":"Bagus. Nah, kalau aku tak salah, dulu ini landasan kapal udara, dan bukan yang kecil. Setahuku soal rancangan Allag, di dekat sini mestinya ada terminal yang terhubung ke pusat kendali pulau."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_003","src":"d923ce8d95716292","status":"draft","text":"Kalau terminal itu ketemu, mestinya kita bisa tahu sedikit soal keberadaan uskup agung. Ayo berpencar dan mencarinya."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_004","src":"da00f52d0dd71a9b","status":"draft","text":"Terminal ini sudah lama mati. Cari yang lain."}
+{"key":"TEXT_HEAVNA702_01664_BIGGS_000_005","src":"2ccff6564e021426","status":"draft","text":"Masih menyala─semuanya..."}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_006","src":"887323e5113a9a7d","status":"draft","text":"Astaga... Tempat ini seperti keluar dari mimpiku..."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_007","src":"dd85816fc1263f81","status":"draft","text":"Cid benar. Demi Ysayle, kita harus menuntaskan misi ini."}
+{"key":"TEXT_HEAVNA702_01664_ESTINIEN_000_008","src":"94239f8def420ce4","status":"draft","text":"Aku merasakan kehadiran yang mencekam..."}
+{"key":"TEXT_HEAVNA702_01664_YSHTOLA_000_009","src":"3890eeef99dd4f52","status":"draft","text":"Seberat apa pun hati kita, kita harus terus maju─demi mereka yang telah tiada."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_010","src":"e3fa53538af3eb15","status":"draft","text":"Kurasa landasan ini cukup besar bahkan untuk kapal kelas Ragnarok... Luar biasa."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_011","src":"1cfcafaa2e540bee","status":"draft","text":"Kapal sedahsyat apa yang pernah dibangun bangsa Allag, sampai mereka butuh landasan seluas ini?"}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_012","src":"9b50779be5d69170","status":"draft","text":"Bayangkan, bangunan sebesar ini melayang di atas kepala kita selama ribuan tahun... Sungguh sulit dipercaya..."}
+{"key":"TEXT_HEAVNA702_01664_BIGGS_000_020","src":"b7563535005203b2","status":"draft","text":"Kebanyakan teknologi Kekaisaran dipinjam dari peninggalan Allag. Kalau terminalnya ketemu, kayaknya kita bisa mengoperasikannya."}
+{"key":"TEXT_HEAVNA702_01664_BIGGS_000_021","src":"7a37c6e62c25d017","status":"draft","text":"Tempat ini taman bermain buat insinyur. Kalau punya waktu, sudah kuteliti sejengkal demi sejengkal pakai kaca pembesar."}
+{"key":"TEXT_HEAVNA702_01664_ESTINIEN_000_030","src":"7d6562c4b72f0f9d","status":"draft","text":"Aku tak paham mesin─biar yang lain saja yang mencari “terminal” ini. Yang lebih merisaukanku adalah naga-naga yang kurasakan di dekat sini."}
+{"key":"TEXT_HEAVNA702_01664_ESTINIEN_000_031","src":"792638b04e604578","status":"draft","text":"Kehadiran yang mencekam ini... Milik siapa?"}
+{"key":"TEXT_HEAVNA702_01664_YSHTOLA_000_032","src":"2e03163ba2f29a28","status":"draft","text":"Sayangnya, aku tak menemukan apa pun yang berguna."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_040","src":"053dda49f4e42695","status":"draft","text":"...Tak ada? Sialan. Berarti tinggal terminal yang ini, tapi dia tak menanggapi apa pun yang kulakukan. Ada ide cemerlang, Wedge?"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_041","src":"bc0fff7112e61ffa","status":"draft","text":"...Wedge? Barusan dia masih di sini. Aduh, jangan bilang dia keluyuran lagi..."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_042","src":"ed6d510c0bfc4ccc","status":"draft","text":"Maaf, <split(<string(gstr1)>, ,1)>, bisa bantu aku mencarinya? Orangnya pelupa, jadi aku khawatir dia tersesat keluar dari daerah landasan dan berkenalan dengan penjaga setempat."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_043","src":"967229f07b039802","status":"draft","text":"Tolong bantu aku mencari Wedge. Orangnya pelupa, jadi aku khawatir dia tersesat keluar dari daerah landasan dan berkenalan dengan penjaga setempat."}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_050","src":"75b51c233e08409c","status":"draft","text":"Aduuuh..."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_051","src":"11ee8f46e3e5eddd","status":"draft","text":"Wedge! Kau tak apa-apa!?"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_052","src":"4b4e78e54db1c2e4","status":"draft","text":"A-Aku baik-baik saja, Bos. Cuma tersandung."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_053","src":"fa174eb93d95070f","status":"draft","text":"Dasar Lalafell tolol! Apa yang kaupikirkan, datang kemari sendirian!? Mati karena kebanyakan kerja itu satu hal─mati karena <italic(1)>kebodohan<italic(0)> lain lagi ceritanya!"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_054","src":"645f5feeac5ab40b","status":"draft","text":"Maaf, Bos... T-Tapi kurasa aku menemukan sesuatu!"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_055","src":"cad3388a079e3ed2","status":"draft","text":"Apa ini? Bangkai mesin penjaga?"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_056","src":"796df14b8a91407a","status":"draft","text":"Ini bukan bangkai, Bos! Dia masih berfungsi!"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_057","src":"48a44d121bf1dcb5","status":"draft","text":"Lihat, kan?"}
+{"key":"TEXT_HEAVNA702_01664_GUIDANCESYSTEM_000_058","src":"287840e355aedd75","status":"draft","text":"\\<bip> Memulai...<br>Menjalankan diagnosis...<br>\\<bip> Diagnosis selesai.<br>Untuk melanjutkan, mohon setujui syarat dan ketentuan penggunaan."}
+{"key":"TEXT_HEAVNA702_01664_Q1_000_000","src":"8076590f76e4bc6b","status":"draft","text":"Apakah Anda setuju?"}
+{"key":"TEXT_HEAVNA702_01664_A1_000_001","src":"5f9a2b795615ba6a","status":"draft","text":"Ya."}
+{"key":"TEXT_HEAVNA702_01664_A1_000_002","src":"94fab9fb3236dbf2","status":"draft","text":"Eh...setuju saja, deh?"}
+{"key":"TEXT_HEAVNA702_01664_GUIDANCESYSTEM_000_059","src":"14b5eefb6a80bf79","status":"draft","text":"Terima kasih. Untuk mendaftar sebagai pengguna, mohon sebutkan nama Anda."}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_060","src":"5eab3961eb007cdb","status":"draft","text":"Aku Wedge, dan yang itu <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_HEAVNA702_01664_GUIDANCESYSTEM_000_061","src":"7665fa994deafd68","status":"draft","text":"\\<bip> Pendaftaran pengguna selesai. Selamat datang di Azys Lla, Tuan Wedge dan <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>. Saya Guidance Node G-LI."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_070","src":"dc1aaf6ec7636ed6","status":"draft","text":"Hm. Bukan ini yang kubayangkan, tapi mungkin cukup juga."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_071","src":"e4bbcfaaf09a5b7b","status":"draft","text":"Wedge, bawa node itu kemari, ya? Ada yang mau kucoba."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_072","src":"d3f3b5fad30d06ef","status":"draft","text":"Node! Aku butuh laporan keadaan fasilitas ini!"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_073","src":"d6f285d493fc79cb","status":"draft","text":"Gilly! Kau harus menuruti kata Bos!"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_074","src":"9a6070e0da24c439","status":"draft","text":"Ya, begitu! Anak pintar!"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_075","src":"794de4f16f7fb36e","status":"draft","text":"Ah, ini dia... Hmmm, tak banyak yang menarik. Rupanya baru-baru ini ada yang mengaktifkan lagi “Helix,” yaitu daerah ini."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_076","src":"3bd133570508d4e5","status":"draft","text":"Mengaktifkan lagi, katamu?"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_077","src":"4786a219b3628b96","status":"draft","text":"Ulah uskup agung, kukira. Kurasa tempat ini terbangun waktu dia memakai kunci kaum Vanu."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_078","src":"3bcdef22f52a5e62","status":"draft","text":"Ada orang lain di fasilitas ini? Kalau ada, di mana?"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_079","src":"f20264777bc20b0d","status":"draft","text":"Coba kita lihat... Di “Flagship”─itu pulau yang di tengah─ada tanda-tanda kehadiran di Aetherochemical Research Facility dan Fractal Continuum..."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_080","src":"2e2d5002f8b84ab0","status":"draft","text":"Dan apa ini? Penyusup terdeteksi di Gamma Quadrant, sistem pertahanan diaktifkan."}
+{"key":"TEXT_HEAVNA702_01664_YSHTOLA_000_081","src":"353c4437de932d7e","status":"draft","text":"Kawan-kawan kekaisaran kita, kukira. Semoga mereka menikmati sistem pertahanannya. Tapi bagaimana dengan uskup agung dan kroni-kroninya?"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_082","src":"7c9014e26f15bd42","status":"draft","text":"Hmmm, apa ya yang bisa jadi petunjuk? ...Ah! Bagaimana kalau begini: daerah mana yang sekarang memakan energi paling banyak?"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_083","src":"01a734dae791cf46","status":"draft","text":"...Tempat bernama “Triad Control,” di dalam fasilitas penelitian."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_084","src":"67b750a752f0725f","status":"draft","text":"Tempat macam apa itu?"}
+{"key":"TEXT_HEAVNA702_01664_CID_000_085","src":"0c93cfe1963c124e","status":"draft","text":"Menurut keterangannya, “fasilitas pengaturan bagi subjek uji 'Warring Triad'.” Cuma itu. Keterangan selebihnya hanya bisa dibuka pengguna dengan hak akses konsul."}
+{"key":"TEXT_HEAVNA702_01664_YSHTOLA_000_086","src":"cedd371c4eee6a94","status":"draft","text":"Aku tak suka mendengarnya...dan justru karena itu aku yakin memang di sanalah tempatnya."}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_000_087","src":"f63c4d4b1d77c539","status":"draft","text":"Aku cenderung sependapat dengan Y'shtola. Apa pun yang dicari uskup agung, kemungkinan besar ada di sana."}
+{"key":"TEXT_HEAVNA702_01664_CID_000_088","src":"8c440d4e5363f087","status":"draft","text":"Kalau begitu beres. Ayo cari jalan menyeberang ke Flagship."}
+{"key":"TEXT_HEAVNA702_01664_BIGGS_000_089","src":"fc54526b9b4faa70","status":"draft","text":"Dasar Lalafell tolol, selalu bikin kita khawatir... Eh, node-nya malah sudah dia kasih nama! Percaya nggak?"}
+{"key":"TEXT_HEAVNA702_01664_WEDGE_000_090","src":"dbc0ea7cc927ec99","status":"draft","text":"Maaf... Aku janji mulai sekarang akan lebih hati-hati..."}
+{"key":"TEXT_HEAVNA702_01664_GUIDANCESYSTEM_000_091","src":"47728cb21597807d","status":"draft","text":"\\<bip> Salam, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>. Adakah yang ingin Anda ketahui?"}
+{"key":"TEXT_HEAVNA702_01664_ALPHINAUD_100_092","src":"a5aed8ff01525f48","status":"draft","text":"Alat ini berfungsi sebagai aetheryte, padahal tidak terbuat dari kristal. Siapa sangka bangsa Allag mampu meniru sifat zat yang begitu mendasar..."}
+{"key":"TEXT_HEAVNA702_01664_ESTINIEN_000_092","src":"8f33102c11a83865","status":"draft","text":"Kau menemukan sesuatu?"}
+{"key":"TEXT_HEAVNA702_01664_YSHTOLA_000_093","src":"83e857f07a5d3572","status":"draft","text":"Tidak. Sama sekali tidak ada."}

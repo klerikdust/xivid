@@ -1,0 +1,17 @@
+{"key":"TITLE","src":"8ce1bc3139f58605","status":"draft","text":"Ujian Moghan"}
+{"key":"TEXT_HEAVNA319_01620_SEQ_00","src":"10d112fafbb9792f","status":"draft","text":"Moghan ingin menguji apakah kamu bisa dipercaya."}
+{"key":"TEXT_HEAVNA319_01620_SEQ_01","src":"b19b84fdc282ed5f","status":"draft","text":"Kamu berbicara dengan Moghan, satu dari tiga pemberi ujian yang disebut Moglin, dan sang alchemist moogle memintamu mengumpulkan bahan khusus untuk ramuannya. Jelajahi sekitar Eil Tohm dan kumpulkan tiga tangkai cloudsbreath."}
+{"key":"TEXT_HEAVNA319_01620_SEQ_02","src":"bd07f89b73fd4efe","status":"draft","text":"Kamu telah memetik tiga tangkai bunga putih yang rapuh itu. Kembalilah ke Moghome, dan antarkan kepada Moghan yang menunggu."}
+{"key":"TEXT_HEAVNA319_01620_SEQ_03","src":"7b3e24bac925d121","status":"draft","text":"Kamu menyerahkan tangkai-tangkai cloudsbreath, dan Moghan sangat berterima kasih. Kata sang alchemist, bunga itu bahan utama tonik yang bisa membuat pom paling lembek pun kembali membal."}
+{"key":"TEXT_HEAVNA319_01620_TODO_00","src":"02dc56fc95a81308","status":"draft","text":"Dapatkan cloudsbreath."}
+{"key":"TEXT_HEAVNA319_01620_TODO_01","src":"128b7d317a7b1a11","status":"draft","text":"Antarkan cloudsbreath kepada Moghan."}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_000","src":"dcb7eff07a2ff7d8","status":"draft","text":"Halo! Ya, aku Moghan─alchemist nomor satu di Moghome, kalau kamu mau tahu!"}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_001","src":"2767c835856d23d8","status":"draft","text":"Perutmu melilit, sayapmu berkerut? Aku punya ramuan penyembuhnya!"}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_002","src":"30c6811427b99d46","status":"draft","text":"Yah, mestinya punya, kalau saja bahannya tidak habis terus. Untung kamu datang mengerjakan tugasku─ Eh, ujian! Ya! Pergilah, wahai petualang perkasa, dan dengan perkasa petiklah tiga tangkai cloudsbreath untukku!"}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_003","src":"85d03fc873161ac3","status":"draft","text":"Bunganya mekar di dekat pintu masuk Eil Tohm. Tempatnya tidak terlalu aman, jadi jangan sampai kamu terlena oleh bunga-bunga cantik, kupo!"}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_004","src":"d4fef1e8bfdeddd7","status":"draft","text":"Petik tiga tangkai cloudsbreath─itulah ujianmu. Gampang, kan, kupo?"}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_005","src":"b0fbc65756a0df0e","status":"draft","text":"Tapi awas dengan penghuni di sekitar Eil Tohm. Mereka tidak terlalu, em, ramah!"}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_010","src":"690561642817b1a2","status":"draft","text":"Susah tidak, mencari cloudsbreath? Aku butuh cepat, lho..."}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_011","src":"6c214cf2779241b3","status":"draft","text":"Oh, ya, ini sempurna, kupo! Sekarang aku punya bahan utama untuk tonik pom-ku."}
+{"key":"TEXT_HEAVNA319_01620_MOGHAN_000_012","src":"79c53af7c4687b01","status":"draft","text":"...Omong-omong, <italic(1)>kamu<italic(0)> sendiri bagaimana, <if(gnum4,Nona,Tuan)>? Kalau pom-mu mulai kurang membal, akulah moogle yang kamu cari, kupo!"}
+{"key":"TEXT_HEAVNA319_01620_SYSTEM_000_900","src":"7386b31943d70391","status":"draft","text":"Kamu telah menyelesaikan Ujian Kepercayaan. Kembalilah kepada Kepala Suku Moglin dan tunggu keputusannya."}

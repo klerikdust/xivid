@@ -72,6 +72,24 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Naoki Yoshida | saya | Anda | Warm and grateful |
 | Ixal | aku | kau | Turn their sentences around |
 | Kobolds, Sahagin, goblins | aku | kau | Kobolds repeat words, Sahagin hiss, goblins keep their breath sounds |
+| **Heavensward** | | | |
+| Edmont | saya (*aku* to his sons and as narrator) | Anda | Fatherly count, courteous and weighty |
+| Artoirel | aku | kau | Cool, correct, proud; warmer later |
+| Emmanellain | aku | kau | Lazy, vain dandy who chatters |
+| Honoroit | saya | Anda | Clever, polite page |
+| Hilda | aku | kau | Street-wise leader of the poor: *nggak*, *'kan*, *cuma* |
+| Gibrillont | aku | kau | Easy, shrewd barkeep |
+| Laniaitte, Redwald, Marielle, Handeloup | saya | Anda | Knights in command of a camp |
+| Thordan, Charibert and the Heavens' Ward | aku | kau | Lofty; Charibert cruel and mocking |
+| Nidhogg, Hraesvelgr, Vidofnir, Tiamat | aku | engkau | Ancient, majestic |
+| Krile | aku | kau | Scholar, warm and quick |
+| Matoya | aku | kau | Cranky, brilliant old woman: *bocah*, *Nak* |
+| Vanu Vanu | own name | own name, *penghuni bawah* | Third person, few small words, pictures of wind and cloud |
+| Gnath and Vath | aku, kami | kau, kalian | Insects: short, careful sentences. "Fleshling" is *si daging* |
+| Allagan machines | saya | Anda | Smooth politeness of an announcement |
+| The Griffin and the Masks | aku | kau | Fiery speaker, hard rebels |
+| Warriors of Darkness | aku | kau | Bitter, tired heroes |
+| Gosetsu, Zenos | aku | kau | Booming old samurai; bored, cold prince |
 
 A character not listed gets the style of their group. When a new recurring character appears, add a row here first.
 
@@ -128,6 +146,18 @@ These are real lines from the first pack. Each one was encoded with the same lib
 | action (of a class, on the hotbar) | skill |
 | deputy postmoogle | wakil postmoogle |
 | titles of primals, such as Lord of the Inferno | unchanged |
+| archbishop, high priest, clergy | uskup agung, imam besar, rohaniwan |
+| the Fury, by the Fury! | sang Fury, demi sang Fury! |
+| highborn; lowborn, commoner | kaum bangsawan; rakyat jelata |
+| ward of a House | tamu di bawah perlindungan House, not *anak asuh* |
+| Lord Commander, First Commander, Viceroy, Azure Dragoon, Heavens' Ward, Holy See, High House, Horde | unchanged |
+| House of Lords, House of Commons, Resistance, Word of the Mother | unchanged |
+| grand melee; the watch (Hilda's) | laga akbar; pasukan jaga |
+| brood-brother, brood-sister | saudara seinduk, saudari seinduk; after that saudara, saudari |
+| the reflections of the Source | cerminan-cerminan Source |
+| great wyrm; the first brood; the Eye | wyrm agung; keturunan pertama; sang Mata |
+| aether current, manacutter | unchanged |
+| netherling (Vanu Vanu), cloud sea | penghuni bawah, lautan awan |
 
 Some lines need more than a word list:
 
