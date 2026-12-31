@@ -1,10 +1,10 @@
 // Adapted on 2026-12-29 from FFXIV-Spanish-Patcher v0.7.5, src/FFXIVSpanishPatcher.Plugin/Engine/SafeMemory.cs
 // (https://github.com/JadeArkadian/FFXIV-Spanish-Patcher).
 // Copyright (C) 2027 Jade Arkadian and contributors. SPDX-License-Identifier: AGPL-3.0-only
-// Changes: keeps only the readability checks; measures a text instead of copying it.
+// Changes: keeps only the readability checks; asks page by page, at a cost that does not grow with the size of the
+// game's heap; measures a text instead of copying it.
 
 using System;
-using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using System.Threading;
 using FFXIVClientStructs.FFXIV.Common.Component.Excel;
@@ -14,36 +14,29 @@ namespace Xivid.Engine;
 /// <summary>Asks Windows whether memory can be read, before following a pointer that may be wrong.</summary>
 internal static unsafe partial class SafeMemory
 {
-    private const uint Committed = 0x1000;
-    private const uint ReadableAccess = 0x02 | 0x04 | 0x08 | 0x20 | 0x40 | 0x80;
-    private const uint Guard = 0x100;
+    private const int PageSize = 0x1000;
+
+    // A power of two. Each page has one place, so looking one up costs the same however many are known.
+    private const int KnownPages = 256;
 
     // The user-mode range of a Windows x64 process.
     private const long LowestAddress = 0x10000;
     private const long HighestAddress = 0x7FFF_FFFF_FFFF;
 
-    [StructLayout(LayoutKind.Sequential)]
-    private struct MemoryInfo
-    {
-        public nint BaseAddress;
-        public nint AllocationBase;
-        public uint AllocationProtect;
-        public ushort PartitionId;
-        public nint RegionSize;
-        public uint State;
-        public uint Protect;
-        public uint Type;
-    }
-
+    // VirtualQuery would answer for a whole region at once, but it walks every page of it first: 10 ms for 1 GB in use.
+    // Reading one byte takes about 1 us, wherever the page is, and fails without an exception.
     [LibraryImport("kernel32.dll")]
-    private static partial nint VirtualQuery(nint address, out MemoryInfo info, nint length);
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static partial bool ReadProcessMemory(nint process, nint address, out byte buffer, nint size, nint read);
 
-    // Regions this thread already asked about. They count until the next Forget, on any thread.
+    private const nint ThisProcess = -1;
+
+    // Pages this thread already read from. They count until the next Forget, on any thread.
     [ThreadStatic]
-    private static List<(nint Start, nint End)>? _regions;
+    private static nint[]? _pages;
 
     [ThreadStatic]
-    private static int _regionsGeneration;
+    private static int _pagesGeneration;
 
     private static int _generation;
 
@@ -57,15 +50,12 @@ internal static unsafe partial class SafeMemory
             return false;
         }
 
-        var at = address;
-        while (at < address + size)
+        for (var page = address & -PageSize; page < address + size; page += PageSize)
         {
-            if (ReadableRegionEnd(at) is not { } end)
+            if (!ReadablePage(page))
             {
                 return false;
             }
-
-            at = end;
         }
 
         return true;
@@ -74,13 +64,25 @@ internal static unsafe partial class SafeMemory
     /// <summary>Length of the text at this address, or null when it cannot be read to its end.</summary>
     public static int? TextLength(byte* text, int max = 0x100000)
     {
-        if (!Readable((nint)text, 1) || ReadableRegionEnd((nint)text) is not { } end)
+        for (var length = 0; length < max;)
         {
-            return null;
+            var at = text + length;
+            if (!Readable((nint)at, 1))
+            {
+                return null;
+            }
+
+            var onThisPage = Math.Min(max - length, PageSize - (int)((nint)at & (PageSize - 1)));
+            var end = new ReadOnlySpan<byte>(at, onThisPage).IndexOf((byte)0);
+            if (end >= 0)
+            {
+                return length + end;
+            }
+
+            length += onThisPage;
         }
 
-        var length = new ReadOnlySpan<byte>(text, (int)Math.Min(max, end - (nint)text)).IndexOf((byte)0);
-        return length < 0 ? null : length;
+        return null;
     }
 
     /// <summary>Whether this looks like one of the game's sheets: readable, with a short plain name.</summary>
@@ -89,36 +91,28 @@ internal static unsafe partial class SafeMemory
             && TextLength(sheet->SheetNameVar.SheetNamePtr.Value, 64) is > 0 and var length
             && new ReadOnlySpan<byte>(sheet->SheetNameVar.SheetNamePtr.Value, length).IndexOfAnyExceptInRange((byte)0x20, (byte)0x7E) < 0;
 
-    private static nint? ReadableRegionEnd(nint address)
+    private static bool ReadablePage(nint page)
     {
-        var regions = _regions ??= [];
+        var pages = _pages ??= new nint[KnownPages];
         var generation = Volatile.Read(ref _generation);
-        if (_regionsGeneration != generation)
+        if (_pagesGeneration != generation)
         {
-            regions.Clear();
-            _regionsGeneration = generation;
+            Array.Clear(pages);
+            _pagesGeneration = generation;
         }
 
-        foreach (var (start, end) in regions)
+        ref var known = ref pages[(int)(page / PageSize) & (KnownPages - 1)];
+        if (known == page)
         {
-            if (address >= start && address < end)
-            {
-                return end;
-            }
+            return true;
         }
 
-        if (VirtualQuery(address, out var info, sizeof(MemoryInfo)) == 0
-            || info.State != Committed || (info.Protect & ReadableAccess) == 0 || (info.Protect & Guard) != 0)
+        if (!ReadProcessMemory(ThisProcess, page, out _, 1, 0))
         {
-            return null;
+            return false;
         }
 
-        if (regions.Count >= 64)
-        {
-            regions.RemoveAt(0);
-        }
-
-        regions.Add((info.BaseAddress, info.BaseAddress + info.RegionSize));
-        return info.BaseAddress + info.RegionSize;
+        known = page;
+        return true;
     }
 }

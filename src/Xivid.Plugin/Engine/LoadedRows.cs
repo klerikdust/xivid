@@ -43,6 +43,8 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
     private long _ticks;
 
     // Where the search goes on in the next frame, what this round of it has found, and when this frame's part ends.
+    // The sheet is counted within its list, so the lists already done are not walked again in every frame.
+    private int _nextList;
     private int _nextSheet;
     private int _nextRow;
     private int _foundThisRound;
@@ -79,7 +81,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
             _rows.Apply(lines);
         }
 
-        (_nextSheet, _nextRow, _foundThisRound, Searching) = (0, 0, 0, Failure is null);
+        (_nextList, _nextSheet, _nextRow, _foundThisRound, Searching) = (0, 0, 0, 0, Failure is null);
     }
 
     /// <summary>Gives every row its own text back and lets go of all of them.</summary>
@@ -173,10 +175,9 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
             return;
         }
 
-        var position = 0;
-        for (var bucket = 0; bucket < layout.Sheets.Buckets; bucket++)
+        for (; _nextList < layout.Sheets.Buckets; (_nextList, _nextSheet, _nextRow) = (_nextList + 1, 0, 0))
         {
-            var list = lists + (bucket * layout.Sheets.Stride);
+            var list = lists + (_nextList * layout.Sheets.Stride);
             var sheet = *(ExcelSheet**)(list + layout.Sheets.First);
             var count = *(int*)(list + layout.Sheets.Count);
             if (count is < 0 or > MaxSheets)
@@ -185,7 +186,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
                 return;
             }
 
-            for (; count > 0 && sheet != null; count--, position++)
+            for (var position = 0; position < count && sheet != null; position++)
             {
                 if (!SafeMemory.Readable((nint)sheet, sizeof(ExcelSheet)))
                 {
@@ -213,7 +214,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         }
 
         Searching = _foundThisRound > 0;
-        (_nextSheet, _nextRow, _foundThisRound) = (0, 0, 0);
+        (_nextList, _foundThisRound) = (0, 0);
     }
 
     /// <returns>False when the search has to stop here: the time is up, or something is wrong.</returns>
