@@ -24,11 +24,22 @@ internal sealed class MainWindow : Window
         (TextKind.System, "System messages"),
         (TextKind.QuestTitle, "Quest titles"),
         (TextKind.SkillDescription, "Skill descriptions"),
+        (TextKind.TraitDescription, "Trait descriptions"),
+        (TextKind.StatusDescription, "Buffs and debuffs"),
+        (TextKind.Spellbook, "Blue magic spellbook"),
     ];
+
+    /// <summary>The table draws every row it is given, on every frame, and a pack can have more than a thousand.</summary>
+    private const int MostRows = 200;
+
+    private static readonly string[] Expansions = ["A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail"];
 
     private readonly Translation _translation;
     private readonly Configuration _configuration;
+    private IReadOnlyList<Pack> _packs = [];
+    private List<IGrouping<string, Line>> _sources = [];
     private string _source = "";
+    private string _search = "";
 
     public MainWindow(Translation translation, Configuration configuration)
         : base("xivid")
@@ -62,15 +73,61 @@ internal sealed class MainWindow : Window
     private void DrawPacks()
     {
         Header("Text packs");
-        foreach (var pack in _translation.Packs)
+        foreach (var expansion in _translation.Packs.GroupBy(pack => pack.Expansion).OrderBy(packs => Array.IndexOf(Expansions, packs.Key)))
         {
-            var share = pack.Lines.Count == 0 ? "off" : $"{pack.Lines.Count(line => line.Status == LineStatus.Reviewed)} of {pack.Lines.Count} lines reviewed";
-            Switch(
-                $"{pack.Expansion} / {pack.Group} / {pack.Name} ({share})###{pack.Id}",
-                !_configuration.PacksOff.Contains(pack.Id),
-                on => Set(_configuration.PacksOff, pack.Id, on),
-                reread: true);
+            using var outer = Fold(expansion.Key, expansion);
+            if (!outer)
+            {
+                continue;
+            }
+
+            foreach (var group in expansion.GroupBy(pack => pack.Group))
+            {
+                using var inner = Fold(group.Key, group);
+                if (!inner)
+                {
+                    continue;
+                }
+
+                foreach (var pack in group)
+                {
+                    var share = pack.Lines.Count == 0 ? "off" : $"{pack.Lines.Count(line => line.Status == LineStatus.Reviewed)} of {pack.Lines.Count} lines reviewed";
+                    Switch(
+                        $"{pack.Name} ({share})###{pack.Id}",
+                        !_configuration.PacksOff.Contains(pack.Id),
+                        on => Set(_configuration.PacksOff, pack.Id, on),
+                        reread: true);
+                }
+            }
         }
+    }
+
+    /// <summary>A fold over some packs. While it is open, it starts with two buttons for all of them.</summary>
+    private ImRaii.TreeNodeDisposable Fold(string name, IEnumerable<Pack> packs)
+    {
+        var fold = ImRaii.TreeNode($"{name} ({packs.Count(pack => !_configuration.PacksOff.Contains(pack.Id))} of {packs.Count()} on)###{name}");
+        if (!fold)
+        {
+            return fold;
+        }
+
+        foreach (var (label, on) in new[] { ("All on", true), ("All off", false) })
+        {
+            if (ImGui.SmallButton(label))
+            {
+                foreach (var pack in packs)
+                {
+                    Set(_configuration.PacksOff, pack.Id, on);
+                }
+
+                _translation.SwitchesChanged(reread: true);
+            }
+
+            ImGui.SameLine();
+        }
+
+        ImGui.NewLine();
+        return fold;
     }
 
     private void DrawKinds()
@@ -129,20 +186,25 @@ internal sealed class MainWindow : Window
 
     private void DrawLines()
     {
-        var sources = _translation.Packs.SelectMany(pack => pack.Lines).GroupBy(line => line.Source).ToList();
-        if (sources.Count == 0)
+        if (!ReferenceEquals(_packs, _translation.Packs))
+        {
+            _packs = _translation.Packs;
+            _sources = [.. _packs.SelectMany(pack => pack.Lines).GroupBy(line => line.Source)];
+        }
+
+        if (_sources.Count == 0)
         {
             return;
         }
 
         Header("Lines");
-        var chosen = sources.Find(source => source.Key == _source) ?? sources[0];
+        var chosen = _sources.Find(source => source.Key == _source) ?? _sources[0];
         ImGui.SetNextItemWidth(-1);
         using (var combo = ImRaii.Combo("##source", chosen.Key))
         {
             if (combo)
             {
-                foreach (var source in sources)
+                foreach (var source in _sources)
                 {
                     if (ImGui.Selectable(source.Key, source == chosen))
                     {
@@ -152,7 +214,17 @@ internal sealed class MainWindow : Window
             }
         }
 
-        using var table = ImRaii.Table("lines", 5, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Resizable, new Vector2(-1, -1));
+        ImGui.SetNextItemWidth(-1);
+        ImGui.InputTextWithHint("##search", "Search these lines by name, English or Indonesian", ref _search, 100);
+        var lines = chosen.Where(Matches).ToList();
+        if (lines.Count > MostRows)
+        {
+            ImGui.TextDisabled($"The first {MostRows} of {lines.Count:N0} lines. Search to see the others.");
+        }
+
+        // Open folds can take the whole window. It scrolls then, instead of leaving no room for the lines.
+        var height = Math.Max(ImGui.GetContentRegionAvail().Y, 200 * ImGui.GetIO().FontGlobalScale);
+        using var table = ImRaii.Table("lines", 5, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Resizable, new Vector2(-1, height));
         if (!table)
         {
             return;
@@ -165,7 +237,7 @@ internal sealed class MainWindow : Window
         ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthStretch, 0.6f);
         ImGui.TableSetupColumn("In game", ImGuiTableColumnFlags.WidthStretch, 0.7f);
         ImGui.TableHeadersRow();
-        foreach (var line in chosen)
+        foreach (var line in lines.Take(MostRows))
         {
             Cell(line.Label.Length > 0 ? line.Label : Array.Find(Kinds, kind => kind.Kind == line.Kind).Label);
             Cell(line.EnglishText);
@@ -174,6 +246,9 @@ internal sealed class MainWindow : Window
             Cell(line.InUse > 0 ? "Shown" : line.Differs ? "Text differs" : "Not loaded");
         }
     }
+
+    private bool Matches(Line line)
+        => new[] { line.Label, line.EnglishText, line.IndonesianText }.Any(text => text.Contains(_search, StringComparison.OrdinalIgnoreCase));
 
     private static void Header(string text)
     {

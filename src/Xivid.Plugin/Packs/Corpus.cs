@@ -35,13 +35,20 @@ internal static partial class Corpus
     /// <summary>The key of a quest's title. The game gives keys only to the lines inside a quest.</summary>
     private const string TitleKey = "TITLE";
 
-    /// <summary>
-    /// The game's lists that a file can translate, by the file's name. The keys are row numbers. The first text of a
-    /// row is translated, and the row with the same number in a second list has the name it belongs to.
-    /// </summary>
-    private static readonly Dictionary<string, (TextKind Kind, string Names)> Lists = new()
+    /// <summary>The game's lists that a file can translate, by the file's name. The keys are row numbers.</summary>
+    private static readonly Dictionary<string, GameList> Lists = new()
     {
-        ["ActionTransient"] = (TextKind.SkillDescription, "Action"),
+        ["ActionTransient"] = new("ActionTransient", 0, TextKind.SkillDescription, "Action"),
+        ["ActionComboRouteTransient"] = new("ActionComboRouteTransient", 0, TextKind.SkillDescription, "ActionComboRoute"),
+        ["CraftAction"] = new("CraftAction", 1, TextKind.SkillDescription, "CraftAction"),
+        ["PetAction"] = new("PetAction", 1, TextKind.SkillDescription, "PetAction"),
+        ["BuddyAction"] = new("BuddyAction", 1, TextKind.SkillDescription, "BuddyAction"),
+        ["XBMPet.First"] = new("XBMPet", 1, TextKind.SkillDescription, "Pet") { NamesBy = "XBMPet" },
+        ["XBMPet.Second"] = new("XBMPet", 2, TextKind.SkillDescription, "Pet") { NamesBy = "XBMPet" },
+        ["TraitTransient"] = new("TraitTransient", 0, TextKind.TraitDescription, "Trait"),
+        ["Status"] = new("Status", 1, TextKind.StatusDescription, "Status"),
+        ["AozActionTransient"] = new("AozActionTransient", 1, TextKind.Spellbook, "Action") { NamesBy = "AozAction" },
+        ["AozActionTransient.Details"] = new("AozActionTransient", 0, TextKind.Spellbook, "Action") { NamesBy = "AozAction" },
     };
 
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web)
@@ -55,6 +62,14 @@ internal static partial class Corpus
 
     /// <param name="Src">Fingerprint of the English this was translated from.</param>
     private sealed record Entry(string Key, string Src, LineStatus Status, string Text);
+
+    /// <param name="Text">Which of a row's texts is translated.</param>
+    /// <param name="Names">The list whose first text is the name of what the text describes, in the row with the same number.</param>
+    private sealed record GameList(string Sheet, int Text, TextKind Kind, string Names)
+    {
+        /// <summary>The list whose first column gives the row in "Names", where that is not the same number.</summary>
+        public string? NamesBy { get; init; }
+    }
 
     private sealed record GameText(string Sheet, uint Row, int Offset, ReadOnlySeString English)
     {
@@ -215,17 +230,27 @@ internal static partial class Corpus
     /// <summary>The texts of one of the <see cref="Lists"/>, straight from the game files.</summary>
     private static Source ListSource(ExcelModule excel, string list, Pack pack)
     {
-        var (kind, names) = Lists[list];
-        GameText? First(string sheet, uint id) => excel.GetSheet<RawRow>(Language.English, sheet).TryGetRow(id, out var row) ? FirstTexts(row, sheet)[0] : null;
-        return new Source($"{pack.Name} ({list})", key =>
-            uint.TryParse(key, NumberStyles.None, CultureInfo.InvariantCulture, out var id) && First(list, id) is { } text
-                ? text with { Kind = kind, Label = First(names, id)?.English.ExtractText() ?? "" }
+        var from = Lists[list];
+        RawRow? Row(string sheet, uint id) => excel.GetSheet<RawRow>(Language.English, sheet).TryGetRow(id, out var row) ? row : null;
+        string Name(uint id)
+        {
+            if (from.NamesBy is not null)
+            {
+                id = Row(from.NamesBy, id) is { } link ? Convert.ToUInt32(link.ReadColumn(0), CultureInfo.InvariantCulture) : 0;
+            }
+
+            return Row(from.Names, id) is { } row ? FirstTexts(row, from.Names)[0].English.ExtractText() : "";
+        }
+
+        return new Source($"{pack.Expansion} / {pack.Group} / {pack.Name} ({list})", key =>
+            uint.TryParse(key, NumberStyles.None, CultureInfo.InvariantCulture, out var id) && Row(from.Sheet, id) is { } row
+                ? FirstTexts(row, from.Sheet)[from.Text] with { Kind = from.Kind, Label = Name(id) }
                 : null);
     }
 
-    /// <summary>The first two texts of a row, or its only one.</summary>
+    /// <summary>The first texts of a row, as many as any list or quest needs.</summary>
     private static GameText[] FirstTexts(RawRow row, string sheet)
-        => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(2)
+        => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(3)
             .Select(column => new GameText(sheet, row.RowId, column.Offset, row.ReadString((nuint)column.Offset)))];
 
     internal static string Fingerprint(ReadOnlySpan<byte> english) => Convert.ToHexStringLower(SHA256.HashData(english))[..16];

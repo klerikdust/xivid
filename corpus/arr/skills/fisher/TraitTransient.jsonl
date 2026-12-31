@@ -1,0 +1,17 @@
+{"key":"59","src":"cc69a93f0387af77","status":"draft","text":"Kamu dapat mengetahui letak fishing hole yang levelnya setara atau di bawah levelmu."}
+{"key":"244","src":"78f8bc200d3e2bc7","status":"draft","text":"Dapat memberikan satu stack <colortype(506)><edgecolortype(507)>Angler's Art<edgecolortype(0)><colortype(0)> saat mendapat ikan berukuran besar.<br><colortype(504)><edgecolortype(505)>Stack Maksimum: <edgecolortype(0)><colortype(0)>10<if([gnum68==18],<if([gnum69>=61],<br>Peluang mendapat <colortype(506)><edgecolortype(507)>Angler's Art<edgecolortype(0)><colortype(0)> berbeda antara memancing dan spearfishing.,)>,)>"}
+{"key":"330","src":"c2ae77fb2e8a5089","status":"draft","text":"Otomatis mengaktifkan <colortype(506)><edgecolortype(507)>Sneak<edgecolortype(0)><colortype(0)> saat kamu berganti class menjadi fisher. Efek juga aktif otomatis saat berpindah area.<br><colortype(500)><edgecolortype(501)>Sneak<edgecolortype(0)><colortype(0)> tidak otomatis aktif di area tempat aksi itu tidak bisa digunakan."}
+{"key":"54","src":"7150468351b10398","status":"draft","text":"Kamu dapat memancing di pasir gurun."}
+{"key":"62","src":"9e030d78e7172101","status":"draft","text":"Kamu dapat melakukan mooch dengan ikan hasil mooch."}
+{"key":"55","src":"0e2cfdaf67372488","status":"draft","text":"Kamu dapat memancing di awan."}
+{"key":"649","src":"ddb436954763a470","status":"draft","text":"Selama <if([gnum68==18],<if([gnum69>=61],<colortype(506)><edgecolortype(507)>Fisher's Intuition<edgecolortype(0)><colortype(0)> atau <colortype(506)><edgecolortype(507)>Spearfisher's Intuition<edgecolortype(0)><colortype(0)>,<colortype(506)><edgecolortype(507)>Fisher's Intuition<edgecolortype(0)><colortype(0)>)>,)> aktif, mengulang durasi efek dari awal saat menangkap ikan tertentu.<br>Peluang efek ini terpicu berbeda untuk setiap ikan."}
+{"key":"106","src":"4609c6fa527fd958","status":"draft","text":"Kamu dapat memancing dari pulau terapung."}
+{"key":"110","src":"58c41e15ea0a3edc","status":"draft","text":"Kamu dapat memancing di magma."}
+{"key":"111","src":"42fcff5e04ebaa49","status":"draft","text":"Kamu dapat memancing di kolam aetherochemical."}
+{"key":"154","src":"eff13091335b3834","status":"draft","text":"Otomatis mengaktifkan <colortype(506)><edgecolortype(507)>Fathom<edgecolortype(0)><colortype(0)> saat kamu berganti class menjadi fisher."}
+{"key":"135","src":"6d0179be9b1a3be7","status":"draft","text":"Kamu dapat memancing di danau garam."}
+{"key":"194","src":"6f0c6d963fbf89de","status":"draft","text":"Menaikkan regenerasi dasar GP sebanyak satu."}
+{"key":"327","src":"29b7025210d4472d","status":"draft","text":"Otomatis mengaktifkan <colortype(506)><edgecolortype(507)>Truth of Oceans<edgecolortype(0)><colortype(0)> saat kamu berganti class menjadi fisher."}
+{"key":"238","src":"14d6892dfef41ce4","status":"draft","text":"Menaikkan regenerasi dasar GP sebanyak dua secara total."}
+{"key":"241","src":"e93ab2e81bae22c0","status":"draft","text":"Menaikkan regenerasi dasar GP sebanyak tiga secara total."}
+{"key":"501","src":"563278444c5db7dc","status":"draft","text":"Kamu dapat memancing di luar angkasa."}

@@ -1,6 +1,6 @@
 # First build specification
 
-Draft for review, 29 December 2026. Nothing described here is built yet. Counts were measured on game version 2026.11.25.
+Draft for review, 29 December 2026. The plugin is built; the command line tool is not. Counts were measured on game version 2026.11.25.
 
 ## Goal
 
@@ -39,8 +39,8 @@ Not included: idle NPC chatter, FATEs, sidequests, class quests and the interfac
 ## Switches
 
 1. Everything on or off.
-2. **Packs**, which decide what content is translated. This build has one: *A Realm Reborn / Main story / Limsa Lominsa*.
-3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions. A client that is not in English has one more: English skill names.
+2. **Packs**, which decide what content is translated, such as *A Realm Reborn / Main story / Limsa Lominsa*. Each job's skills are a pack of their own, under the expansion that added the job, and its PvP skills are another. Buffs and debuffs are one pack per expansion. The window folds the packs by expansion and by group.
+3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, trait descriptions, buffs and debuffs, the blue magic spellbook. A client that is not in English has one more: English skill names.
 4. Reviewed lines only.
 5. Mark drafts on screen, which puts a small symbol before each unreviewed line.
 
@@ -70,7 +70,22 @@ One line of text per row, so a review shows exactly what changed:
 ```
 
 - `key` is the game's own name for the line. It also gives the type of text and the speaker.
-- Skills have no such names. Their file is named after the game's list, `ActionTransient.jsonl`, and `key` is the row number of the skill.
+- Skills have no such names. Their files are named after the game's lists, and `key` is the row number:
+
+  | File | What it translates |
+  |---|---|
+  | `ActionTransient.jsonl` | actions, PvP actions, and the skills that pets use on their own |
+  | `ActionComboRouteTransient.jsonl` | PvP combos |
+  | `CraftAction.jsonl` | the crafters' own actions |
+  | `TraitTransient.jsonl` | traits |
+  | `Status.jsonl` | buffs and debuffs |
+  | `PetAction.jsonl`, `BuddyAction.jsonl` | orders to a pet and to the companion chocobo |
+  | `AozActionTransient.jsonl`, `AozActionTransient.Details.jsonl` | the blue mage's spellbook: the story of a spell, and its type, aspect and rank |
+  | `XBMPet.First.jsonl`, `XBMPet.Second.jsonl` | the two skills of each beastmaster familiar |
+
+- Skills that several jobs share, such as role actions and limit breaks, are in `corpus/arr/skills/role-actions/`, and the PvP ones in `corpus/arr/pvp/role-actions/`. No line is in two packs.
+- The game does not say which expansion an effect belongs to, but it adds new ones at the end of the list. So the packs are cut at the first effect of each expansion's new skills: row 725 for Heavensward, 1174 for Stormblood, 1814 for Shadowbringers, 2586 for Endwalker and 3645 for Dawntrail.
+- Some effects have only a Japanese text in the English files. They are translated from that. Effects whose text is a stand-in (`_rsv_`) until the server sends the real one are left out.
 - `src` is a fingerprint of the English line. If a patch changes the English, the line stays English until someone looks at it again.
 - `status` is `todo`, `draft` or `reviewed`. Lines marked `todo` are never shown.
 - `text` is the Indonesian. Inserted values use Lumina's readable form, such as `<string(gstr1)>` for the player's name. This form rebuilt all 1,624,527 English strings in the game byte for byte.
@@ -110,6 +125,9 @@ A **warning** only lists the line:
 | Choice | 83 | 172 |
 | System message | 256 | 455 |
 | Quest title | 36 | 51 |
+| Skill or trait | 673 | 965 |
+| Buff or debuff | 162 | 322 |
+| Blue magic spellbook | 306 | 311 |
 
 ## Engine
 

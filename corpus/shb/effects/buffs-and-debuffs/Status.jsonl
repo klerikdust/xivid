@@ -1,0 +1,734 @@
+{"key":"1814","src":"d0badbcc715d4464","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Reverse Cascade<edgecolortype(0)><colortype(0)>."}
+{"key":"1815","src":"38ef86f419a2aec1","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Fountainfall<edgecolortype(0)><colortype(0)>."}
+{"key":"1816","src":"5dd7b8168b6b151f","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Rising Windmill<edgecolortype(0)><colortype(0)>."}
+{"key":"1817","src":"36e3e3f3e0c3d104","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Bloodshower<edgecolortype(0)><colortype(0)>."}
+{"key":"1818","src":"5dec6cf11f54a5a2","status":"draft","text":"Larut dalam tarian dan hanya bisa menggunakan aksi step, role action, Sprint, Limit Break, <colortype(500)><edgecolortype(501)>Standard Finish<edgecolortype(0)><colortype(0)>, <if([gnum68==38],<if([gnum72>=52],<colortype(500)><edgecolortype(501)>Curing Waltz<edgecolortype(0)><colortype(0)>\\, ,)>,)><if([gnum68==38],<if([gnum72>=56],<colortype(500)><edgecolortype(501)>Shield Samba<edgecolortype(0)><colortype(0)>\\, ,)>,)>dan <colortype(500)><edgecolortype(501)>En Avant<edgecolortype(0)><colortype(0)>."}
+{"key":"1819","src":"45890656e4623bbf","status":"draft","text":"Larut dalam tarian dan hanya bisa menggunakan aksi step, role action, Sprint, Limit Break, <colortype(500)><edgecolortype(501)>Technical Finish<edgecolortype(0)><colortype(0)>, <if([gnum68==38],<if([gnum72>=52],<colortype(500)><edgecolortype(501)>Curing Waltz<edgecolortype(0)><colortype(0)>\\, ,)>,)><if([gnum68==38],<if([gnum72>=56],<colortype(500)><edgecolortype(501)>Shield Samba<edgecolortype(0)><colortype(0)>\\, ,)>,)>dan <colortype(500)><edgecolortype(501)>En Avant<edgecolortype(0)><colortype(0)>."}
+{"key":"1820","src":"520bce03ce1b057f","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Fan Dance III<edgecolortype(0)><colortype(0)>."}
+{"key":"1821","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1822","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1823","src":"aca639e3a4355bea","status":"draft","text":"Berbagi efek aksi tertentu dengan satu anggota party."}
+{"key":"1824","src":"b9fb0aa0bb2c9123","status":"draft","text":"Ikut menerima efek aksi tertentu yang digunakan rekan dancer-mu."}
+{"key":"1825","src":"80ee1061c2f09987","status":"draft","text":"Peluang critical hit dan direct hit meningkat."}
+{"key":"1826","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1827","src":"c7d6d18f8b97fa13","status":"draft","text":"Menari mengikuti irama sendiri."}
+{"key":"1828","src":"5624e95827476e31","status":"draft","text":"Potensi sihir penyembuhan meningkat."}
+{"key":"1829","src":"6dadb619503844c1","status":"draft","text":"Kebal terhadap semua damage."}
+{"key":"1830","src":"54c4fa1d42758e66","status":"draft","text":"Sihir keji telah mengubah tubuh dan pikiran secara mengerikan."}
+{"key":"1831","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1832","src":"f85fe55bf9b552d8","status":"draft","text":"Peluang parry meningkat, sementara damage yang diterima berkurang."}
+{"key":"1833","src":"1b081187e58033c1","status":"draft","text":"Enmity meningkat."}
+{"key":"1834","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1835","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"1836","src":"4ffc830b509a9a01","status":"draft","text":"Kebal terhadap sebagian besar serangan."}
+{"key":"1837","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"1838","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"1839","src":"180ae24ecf468af2","status":"draft","text":"Damage fisik dan sihir yang diterima berkurang."}
+{"key":"1840","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1842","src":"baa0b60cc308c687","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Jugular Rip<edgecolortype(0)><colortype(0)>."}
+{"key":"1843","src":"b7c5e54a295c2bbf","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Abdomen Tear<edgecolortype(0)><colortype(0)>."}
+{"key":"1844","src":"0cc32f9c2f6fead0","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Eye Gouge<edgecolortype(0)><colortype(0)>."}
+{"key":"1845","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"1846","src":"fc0ad9c996c03f0f","status":"draft","text":"Wabah kutukan kuno memenuhi pikiranmu dan mendorongmu menyangkal keberadaanmu sendiri. Paparan berlanjut akhirnya berujung pada kegilaan dan kematian."}
+{"key":"1847","src":"fbc38151bbe8c2a9","status":"draft","text":"<colortype(500)><edgecolortype(501)>Esprit Gauge<edgecolortype(0)><colortype(0)> bertambah saat kamu atau anggota party yang menjadi <colortype(506)><edgecolortype(507)>Dance Partner<edgecolortype(0)><colortype(0)>-mu menggunakan weaponskill atau merapal spell."}
+{"key":"1848","src":"caa73aee06d3be5f","status":"draft","text":"<colortype(500)><edgecolortype(501)>Esprit Gauge<edgecolortype(0)><colortype(0)> bertambah saat kamu atau anggota party menggunakan weaponskill atau merapal spell."}
+{"key":"1849","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
+{"key":"1850","src":"c8afacc46969077d","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Surging Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1851","src":"77f6f41e15bacc2a","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Splashing Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1852","src":"ea116818327c488a","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Swirling Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1853","src":"1f8e30afecd47971","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Smothering Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1854","src":"f5acefef20f58225","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Sundering Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1855","src":"a120af5f6a3d37cc","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Sweeping Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1856","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1857","src":"fe7736e94aa97a25","status":"draft","text":"HP pulih setiap kali weaponskill mengenai musuh."}
+{"key":"1858","src":"33e135b1a6b028ea","status":"draft","text":"Menerima 100% dari semua HP yang dipulihkan warrior pemberi status ini lewat <colortype(500)><edgecolortype(501)>Nascent Flash<edgecolortype(0)><colortype(0)>. Damage yang diterima berkurang."}
+{"key":"1859","src":"0be7250e048da780","status":"draft","text":"Teknik penyamaran mengurangi aether penopang hidup dan membebani tubuh. Bila efek ini tidak dihapus, kamu akan KO."}
+{"key":"1860","src":"bc2fa435b2f0ee3e","status":"draft","text":"Memutus aliran aether penopang hidup demi menghindari deteksi telah merusak fungsi vital tubuh. Kecepatan gerak sangat berkurang."}
+{"key":"1861","src":"b9f0d3b8e417b1c3","status":"draft","text":"<colortype(500)><edgecolortype(501)>Bootshine<edgecolortype(0)><colortype(0)> berikutnya memberikan damage lebih besar."}
+{"key":"1862","src":"6b209d8b115f52f0","status":"draft","text":"Hitungan waktu form dan <colortype(506)><edgecolortype(507)>Disciplined Fist<edgecolortype(0)><colortype(0)> terhenti karena ketenangan batin yang luar biasa."}
+{"key":"1863","src":"3963f614f8dbdf9e","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Raiden Thrust<edgecolortype(0)><colortype(0)><if([gnum68==22],<if([gnum72>=82], dan <colortype(500)><edgecolortype(501)>Draconian Fury<edgecolortype(0)><colortype(0)>,)>,)>."}
+{"key":"1864","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1865","src":"9238e6ca7b5d8801","status":"draft","text":"Tenggelam dalam renungan."}
+{"key":"1866","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"1867","src":"4ca6b0b60e514f50","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Brand of Purgatory<edgecolortype(0)><colortype(0)>."}
+{"key":"1868","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"1869","src":"6bdb0f8f966d8083","status":"draft","text":"Mempertahankan badai angin setempat."}
+{"key":"1870","src":"6f30c3977c3090d3","status":"draft","text":"<colortype(500)><edgecolortype(501)>Piercing Talon<edgecolortype(0)><colortype(0)> berikutnya memberikan damage lebih besar."}
+{"key":"1871","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"1872","src":"642f1537c3c32bd8","status":"draft","text":"Potensi sihir penyembuhan meningkat, sementara damage yang diterima anggota party di sekitar berkurang."}
+{"key":"1873","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1874","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"1875","src":"a0babb3792a7fc9f","status":"draft","text":"Pertahanan sihir dan potensi sihir penyembuhan meningkat."}
+{"key":"1876","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1877","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1878","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1879","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"1880","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
+{"key":"1881","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"1882","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1883","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1884","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1885","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1886","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1887","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1888","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"1889","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
+{"key":"1890","src":"dd5c290e0835c196","status":"draft","text":"Siap menerima efek penyembuhan dari <colortype(500)><edgecolortype(501)>Horoscope<edgecolortype(0)><colortype(0)>."}
+{"key":"1891","src":"dd5c290e0835c196","status":"draft","text":"Siap menerima efek penyembuhan dari <colortype(500)><edgecolortype(501)>Horoscope<edgecolortype(0)><colortype(0)>."}
+{"key":"1892","src":"5624e95827476e31","status":"draft","text":"Potensi sihir penyembuhan meningkat."}
+{"key":"1893","src":"93033a15cbd18973","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Scouring Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis."}
+{"key":"1894","src":"180ae24ecf468af2","status":"draft","text":"Damage fisik dan sihir yang diterima berkurang."}
+{"key":"1895","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"1896","src":"c8e7d3a23c59926f","status":"draft","text":"<colortype(500)><edgecolortype(501)>Adloquium<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)><if([gnum68==28],<if([gnum72>=96],Concitation,Succor)>,Succor)><edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Indomitability<edgecolortype(0)><colortype(0)>, atau <colortype(500)><edgecolortype(501)>Excogitation<edgecolortype(0)><colortype(0)> berikutnya tidak memakan MP atau stack <colortype(506)><edgecolortype(507)>Aetherflow<edgecolortype(0)><colortype(0)>, dan memulihkan HP secara critical."}
+{"key":"1897","src":"9f8de50b0f165166","status":"draft","text":"Mengumpulkan cukup amarah di <colortype(500)><edgecolortype(501)>Beast Gauge<edgecolortype(0)><colortype(0)> akan meningkatkan <colortype(500)><edgecolortype(501)>Decimate<edgecolortype(0)><colortype(0)> menjadi <colortype(500)><edgecolortype(501)>Chaotic Cyclone<edgecolortype(0)><colortype(0)>.<br><colortype(500)><edgecolortype(501)>Fell Cleave<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Inner Chaos<edgecolortype(0)><colortype(0)> setelah dipelajari."}
+{"key":"1898","src":"5a1db54d244726c8","status":"draft","text":"Manuver bertahan yang sangat efektif menangkal damage."}
+{"key":"1899","src":"3a23ab181835b392","status":"draft","text":"Menerima damage berkala elemen petir."}
+{"key":"1900","src":"c5132d78d86ea450","status":"draft","text":"Sebidang tanah telah diberi perlindungan, yang mengurangi damage yang diterima semua orang di dalamnya."}
+{"key":"1901","src":"e5c641a894ea4f3a","status":"draft","text":"Perisai bersayap mengurangi damage yang diterima."}
+{"key":"1902","src":"6986f1433bbc1e09","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Atonement<edgecolortype(0)><colortype(0)>."}
+{"key":"1903","src":"02e78baf4a9c0e6d","status":"draft","text":"Tanpa wujud jasmani."}
+{"key":"1904","src":"66fe68965d4348d5","status":"draft","text":"Melepaskan Light yang terperangkap di dalam dirimu untuk menentang Darkness. Damage yang diberikan dan pemulihan HP meningkat."}
+{"key":"1905","src":"ce2c68cddfc6cc36","status":"draft","text":"Kemampuan tempur meningkat tajam berkat kekuatan Gukumatz."}
+{"key":"1906","src":"34868fd2417524ee","status":"draft","text":"Karena aliran aether penopang hidup sangat dibatasi, kehadiranmu tersembunyi, tetapi kamu terkena efek <colortype(506)><edgecolortype(507)>Fading Fast<edgecolortype(0)><colortype(0)>."}
+{"key":"1907","src":"2b85fc47292234d6","status":"draft","text":"Tubuh yang terbebani tidak bisa menggunakan aksi."}
+{"key":"1908","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
+{"key":"1909","src":"5a215296382ba5ab","status":"draft","text":"Area efek aksi meluas."}
+{"key":"1910","src":"675afe475ec3b953","status":"draft","text":"Damage yang diberikan meningkat dan semua syarat arah aksi ditiadakan."}
+{"key":"1911","src":"3ae15ad41700d23e","status":"draft","text":"Tabir penolong memulihkan anggota party di dalam area."}
+{"key":"1912","src":"5f2049d52834f243","status":"draft","text":"Pemulihan HP dari aksi penyembuhan meningkat."}
+{"key":"1913","src":"add8fb47b7fc3c73","status":"draft","text":"Diberkati Vauthry dan mengalami penajaman indra."}
+{"key":"1914","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1915","src":"3751cc3f140fe26f","status":"draft","text":"Pet telah diberi perintah aksi."}
+{"key":"1916","src":"dd13aa593b35cfa7","status":"draft","text":"Efisiensi <colortype(500)><edgecolortype(501)>Brand of the Elements<edgecolortype(0)><colortype(0)> meningkat."}
+{"key":"1917","src":"6429967b2b1d574f","status":"draft","text":"Pelindung suci menangkal damage."}
+{"key":"1918","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
+{"key":"1919","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1920","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"1921","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
+{"key":"1922","src":"add8fb47b7fc3c73","status":"draft","text":"Diberkati Vauthry dan mengalami penajaman indra."}
+{"key":"1923","src":"add8fb47b7fc3c73","status":"draft","text":"Diberkati Vauthry dan mengalami penajaman indra."}
+{"key":"1924","src":"add8fb47b7fc3c73","status":"draft","text":"Diberkati Vauthry dan mengalami penajaman indra."}
+{"key":"1925","src":"add8fb47b7fc3c73","status":"draft","text":"Diberkati Vauthry dan mengalami penajaman indra."}
+{"key":"1926","src":"8f728ff4232d8549","status":"draft","text":"Mengambil arcanum baru setelah menggunakan <colortype(500)><edgecolortype(501)>Play<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Minor Arcana<edgecolortype(0)><colortype(0)>, atau <colortype(500)><edgecolortype(501)>Undraw<edgecolortype(0)><colortype(0)>."}
+{"key":"1927","src":"1b081187e58033c1","status":"draft","text":"Enmity meningkat."}
+{"key":"1928","src":"0246e84b2bbde7bd","status":"draft","text":"Medan petir halus meretih di sekeliling tubuh, yang meningkatkan pertahanan."}
+{"key":"1929","src":"cd7a7083516a20ac","status":"draft","text":"Melepaskan Light yang terperangkap di dalam dirimu untuk menentang Darkness."}
+{"key":"1931","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1932","src":"adecbfa513329ac4","status":"draft","text":"Jeda auto-attack serta waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"1933","src":"a9a978ed78f818c8","status":"draft","text":"Menyanyikan <colortype(500)><edgecolortype(501)>Mage's Ballad<edgecolortype(0)><colortype(0)> atau <colortype(500)><edgecolortype(501)>Wanderer's Minuet<edgecolortype(0)><colortype(0)> akan memberikan efek <colortype(506)><edgecolortype(507)>Army's Muse<edgecolortype(0)><colortype(0)>."}
+{"key":"1934","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1935","src":"b0bdf23fc99a66d0","status":"draft","text":"Perlengkapan basah kuyup mengurangi kecepatan gerak."}
+{"key":"1936","src":"cc677f0934a87612","status":"draft","text":"Pelindung tak terlihat tetapi sekeras batu menangkal damage."}
+{"key":"1937","src":"cc883b60e0445f2c","status":"draft","text":"Mengikuti event dalam game."}
+{"key":"1938","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
+{"key":"1939","src":"c0fc359aa1fa1711","status":"draft","text":"Sihir fae mencengkerammu, dan kehendakmu tidak sepenuhnya milikmu."}
+{"key":"1940","src":"9a4614a72d9ec73f","status":"draft","text":"Basah kuyup oleh air sedingin es, yang menimbulkan damage berkala."}
+{"key":"1941","src":"76f1bb97fda71d02","status":"draft","text":"Kebusukan kuno menimbulkan damage berkala."}
+{"key":"1942","src":"ab3dddfd30e8ecb0","status":"draft","text":"Mengintai wilayah. Akan berhenti bila terlibat pertarungan. Bila tidak, akan mengakhiri pengintaian dan pulang."}
+{"key":"1943","src":"c5132d78d86ea450","status":"draft","text":"Sebidang tanah telah diberi perlindungan, yang mengurangi damage yang diterima semua orang di dalamnya."}
+{"key":"1944","src":"839fbc835d0603f7","status":"draft","text":"Lingkaran tanah suci memulihkan anggota party dan mengurangi damage yang diterima di dalamnya."}
+{"key":"1945","src":"579ac1ca921837b5","status":"draft","text":"Tidak bisa memanggil atau menaiki mount, atau memakai fashion accessory."}
+{"key":"1946","src":"8311be197123dbfd","status":"draft","text":"Sedang memberikan <colortype(506)><edgecolortype(507)>Wildfire<edgecolortype(0)><colortype(0)> pada satu musuh."}
+{"key":"1947","src":"defb8d72912ae15c","status":"draft","text":"Rasa kantuk yang hebat membuatmu tidak bisa menggunakan aksi."}
+{"key":"1948","src":"87309a46dd2f48e3","status":"draft","text":"Damage sihir yang diberikan berkurang."}
+{"key":"1949","src":"5beae939f04411fa","status":"draft","text":"Meluap dengan aether elemen air. <colortype(500)><edgecolortype(501)>Splashing Tsunami<edgecolortype(0)><colortype(0)> akan terjadi saat efek habis. Efek dibatalkan bila terkena aksi tertentu."}
+{"key":"1950","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi."}
+{"key":"1951","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"1952","src":"36eac9185c0b8ce7","status":"draft","text":"Tidak bisa terdeteksi. Kecepatan gerak sangat berkurang."}
+{"key":"1953","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi."}
+{"key":"1954","src":"b1c56cf03f4d6685","status":"draft","text":"Bayanganmu yang mewujud menyerang setiap kali kamu menggunakan weaponskill."}
+{"key":"1955","src":"2a3bce4105867b01","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Assassinate<edgecolortype(0)><colortype(0)>."}
+{"key":"1956","src":"1bbe368e8b9d2f8e","status":"draft","text":"Karena aliran aether penopang hidup diputus, kehadiranmu tersembunyi sepenuhnya, tetapi kamu terkena efek <colortype(506)><edgecolortype(507)>Fading Fast<edgecolortype(0)><colortype(0)> dan <colortype(506)><edgecolortype(507)>Vital Sign<edgecolortype(0)><colortype(0)>."}
+{"key":"1958","src":"10b31903cf4e2512","status":"draft","text":"Menerima perintah untuk maju. Perintah dijalankan saat status hilang."}
+{"key":"1959","src":"cac193b75327137c","status":"draft","text":"Menerima perintah untuk mundur. Perintah dijalankan saat status hilang."}
+{"key":"1960","src":"bd6b26031727170a","status":"draft","text":"Menerima perintah untuk bergerak ke kiri. Perintah dijalankan saat status hilang."}
+{"key":"1961","src":"82655550e697dfcd","status":"draft","text":"Menerima perintah untuk bergerak ke kanan. Perintah dijalankan saat status hilang."}
+{"key":"1962","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"1963","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi."}
+{"key":"1964","src":"3751cc3f140fe26f","status":"draft","text":"Pet telah diberi perintah aksi."}
+{"key":"1965","src":"3751cc3f140fe26f","status":"draft","text":"Pet telah diberi perintah aksi."}
+{"key":"1966","src":"3751cc3f140fe26f","status":"draft","text":"Pet telah diberi perintah aksi."}
+{"key":"1967","src":"cfd2fb8919f4b689","status":"draft","text":"Terlalu bersemangat untuk mudah tergoda kantuk."}
+{"key":"1968","src":"1d2e9abfbe1a7803","status":"draft","text":"Kepala terjepit canggung di dalam helm dwarf, yang memberikan resistansi terhadap Sleep."}
+{"key":"1969","src":"ffe54647d91315e5","status":"draft","text":"Helm dwarf mencegah penggunaan aksi pemulihan tertentu."}
+{"key":"1970","src":"93b0f98d641a49c9","status":"draft","text":"Pasti mati saat hitungan mencapai nol."}
+{"key":"1971","src":"a6acf00195d60e23","status":"draft","text":"Jangkauan <colortype(500)><edgecolortype(501)>Enchanted Riposte<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Enchanted Zwerchhau<edgecolortype(0)><colortype(0)>, dan <colortype(500)><edgecolortype(501)>Enchanted Redoublement<edgecolortype(0)><colortype(0)> diperpanjang."}
+{"key":"1972","src":"6f43590750d2fde7","status":"draft","text":"Biaya Blackblood <colortype(500)><edgecolortype(501)>Bloodspiller<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Quietus<edgecolortype(0)><colortype(0)> ditiadakan, dan MP pulih saat salah satunya mengenai musuh."}
+{"key":"1973","src":"d2d49be41462c809","status":"draft","text":"Resistansi elemen petir berkurang drastis."}
+{"key":"1974","src":"679c2f99c2df86b1","status":"draft","text":"Kekuatan sihir meningkat."}
+{"key":"1975","src":"4e6d8ec9acb0da7b","status":"draft","text":"Tubuh telah membesar hingga ukuran raksasa."}
+{"key":"1976","src":"6459d75fe3363cce","status":"draft","text":"Tubuh telah membesar hingga ukuran maksimum."}
+{"key":"1977","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"1978","src":"8fd662496038624c","status":"draft","text":"Damage yang diterima berkurang, sementara HP yang pulih dari aksi penyembuhan meningkat."}
+{"key":"1979","src":"bac80525549599bc","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"1980","src":"eec27c729fe351a3","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"1981","src":"d56cc18e8dbba4a8","status":"draft","text":"Damage yang diberikan dan damage yang diterima meningkat."}
+{"key":"1982","src":"87c01ff352094e1b","status":"draft","text":"Damage yang diberikan meningkat, dan serangan menghasilkan HP setara sebagian damage yang diberikan."}
+{"key":"1983","src":"5ec646a5b4595c8f","status":"draft","text":"Semua efek <colortype(506)><edgecolortype(507)>Stun<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Sleep<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Bind<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Heavy<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Silence<edgecolortype(0)><colortype(0)>, knockback, dan draw-in ditangkal."}
+{"key":"1984","src":"26780fbbd8a42964","status":"draft","text":"Damage yang diterima berkurang. Kebal terhadap satu efek Stun, Sleep, Bind, Heavy, Silence, knockback, atau draw-in berikutnya."}
+{"key":"1985","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
+{"key":"1986","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"1987","src":"ec65565315449672","status":"draft","text":"Spell berikutnya dirapal seketika."}
+{"key":"1988","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"1989","src":"f339ffb18ef89cc9","status":"draft","text":"Pelindung aether menahan damage."}
+{"key":"1990","src":"a1d123eee4bb4505","status":"draft","text":"Damage yang diterima berkurang drastis. Tidak bisa bertindak."}
+{"key":"1991","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"1992","src":"dae7a5ef5678116f","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Chaotic Cyclone<edgecolortype(0)><colortype(0)>."}
+{"key":"1993","src":"9396f14e970ad17f","status":"draft","text":"Pelindung menahan damage."}
+{"key":"1994","src":"a4b16ea01ba11a79","status":"draft","text":"Pemulihan HP yang kamu terima berkurang."}
+{"key":"1995","src":"a4b16ea01ba11a79","status":"draft","text":"Pemulihan HP yang kamu terima berkurang."}
+{"key":"1996","src":"3fc3dbfd485c24dc","status":"draft","text":"Biaya Blackblood ditiadakan."}
+{"key":"1997","src":"5a1db54d244726c8","status":"draft","text":"Manuver bertahan yang sangat efektif menangkal damage."}
+{"key":"1998","src":"bac80525549599bc","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"1999","src":"bac80525549599bc","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2000","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2001","src":"ea0d46afac0783d4","status":"draft","text":"HP tidak bisa turun hingga di bawah 1 oleh serangan apa pun."}
+{"key":"2002","src":"baa0b60cc308c687","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Jugular Rip<edgecolortype(0)><colortype(0)>."}
+{"key":"2003","src":"b7c5e54a295c2bbf","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Abdomen Tear<edgecolortype(0)><colortype(0)>."}
+{"key":"2004","src":"0cc32f9c2f6fead0","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Eye Gouge<edgecolortype(0)><colortype(0)>."}
+{"key":"2005","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2006","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2007","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
+{"key":"2008","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2009","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2010","src":"b1c56cf03f4d6685","status":"draft","text":"Bayanganmu yang mewujud menyerang setiap kali kamu menggunakan weaponskill."}
+{"key":"2011","src":"b771e288c7407d6e","status":"draft","text":"Bayangan menangkal damage."}
+{"key":"2012","src":"9396f14e970ad17f","status":"draft","text":"Pelindung menahan damage."}
+{"key":"2013","src":"8c04d3418420ed28","status":"draft","text":"Spell berikutnya yang dirapal memberikan damage lebih besar."}
+{"key":"2014","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2015","src":"6986f1433bbc1e09","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Atonement<edgecolortype(0)><colortype(0)>."}
+{"key":"2016","src":"d0f41969c0074777","status":"draft","text":"Potensi Holy Spirit berikutnya meningkat."}
+{"key":"2017","src":"0caaa3cd9add5979","status":"draft","text":"Damage dari weaponskill meningkat."}
+{"key":"2018","src":"8311be197123dbfd","status":"draft","text":"Sedang memberikan <colortype(506)><edgecolortype(507)>Wildfire<edgecolortype(0)><colortype(0)> pada satu musuh."}
+{"key":"2019","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"2020","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2021","src":"520bce03ce1b057f","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Fan Dance III<edgecolortype(0)><colortype(0)>."}
+{"key":"2022","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2023","src":"8960e92212816323","status":"draft","text":"Larut dalam tarian dan hanya bisa menggunakan aksi step, aksi tambahan, <colortype(500)><edgecolortype(501)>Head Graze<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Bolt<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Medical Kit<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Standard Finish<edgecolortype(0)><colortype(0)>, dan <colortype(500)><edgecolortype(501)>En Avant<edgecolortype(0)><colortype(0)>."}
+{"key":"2024","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2025","src":"fbc38151bbe8c2a9","status":"draft","text":"<colortype(500)><edgecolortype(501)>Esprit Gauge<edgecolortype(0)><colortype(0)> bertambah saat kamu atau anggota party yang menjadi <colortype(506)><edgecolortype(507)>Dance Partner<edgecolortype(0)><colortype(0)>-mu menggunakan weaponskill atau merapal spell."}
+{"key":"2026","src":"aca639e3a4355bea","status":"draft","text":"Berbagi efek aksi tertentu dengan satu anggota party."}
+{"key":"2027","src":"b9fb0aa0bb2c9123","status":"draft","text":"Ikut menerima efek aksi tertentu yang digunakan rekan dancer-mu."}
+{"key":"2028","src":"2c488b18521e1f6f","status":"draft","text":"Spell dirapal seketika."}
+{"key":"2029","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
+{"key":"2030","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2031","src":"0d42459b40a5377f","status":"draft","text":"Menerima damage berkala."}
+{"key":"2032","src":"0d42459b40a5377f","status":"draft","text":"Menerima damage berkala."}
+{"key":"2033","src":"9396f14e970ad17f","status":"draft","text":"Pelindung menahan damage."}
+{"key":"2034","src":"092858195224d92f","status":"draft","text":"Damage yang diberikan meningkat dan damage yang diterima berkurang."}
+{"key":"2035","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2036","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2037","src":"e8a701f3e9c2ab62","status":"draft","text":"HP dirimu dan anggota party di sekitar pulih secara bertahap."}
+{"key":"2038","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2039","src":"00244495a049cd42","status":"draft","text":"Pembusukan daging yang cepat mengurangi pemulihan HP."}
+{"key":"2040","src":"f339ffb18ef89cc9","status":"draft","text":"Pelindung aether menahan damage."}
+{"key":"2041","src":"fdcc32a27f7bb760","status":"draft","text":"Damage yang diberikan dan potensi semua aksi pemulihan HP berkurang."}
+{"key":"2042","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2043","src":"f339ffb18ef89cc9","status":"draft","text":"Pelindung aether menahan damage."}
+{"key":"2044","src":"301101efc943f060","status":"draft","text":"Waktu cast dan recast spell berkurang.<br><colortype(500)><edgecolortype(501)>Helios<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Aspected Helios<edgecolortype(0)><colortype(0)>, sementara <colortype(500)><edgecolortype(501)>Benefic<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Aspected Benefic<edgecolortype(0)><colortype(0)>."}
+{"key":"2045","src":"bac80525549599bc","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2046","src":"a91b1c4507755e43","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2047","src":"69c0a6e6459f13ac","status":"draft","text":"Serum yang tidak enak tetapi manjur memberikan resistansi terhadap efek dream powder."}
+{"key":"2048","src":"e53cd43de26a3b9a","status":"draft","text":"<colortype(500)><edgecolortype(501)>Cascade<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Reverse Cascade<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Fountain<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Fountainfall<edgecolortype(0)><colortype(0)>."}
+{"key":"2049","src":"09b1114235c6e038","status":"draft","text":"Larut dalam tarian dan hanya bisa menggunakan aksi step, aksi tambahan, <colortype(500)><edgecolortype(501)>Technical Finish<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>En Avant<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Head Graze<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Bolt<edgecolortype(0)><colortype(0)>, dan <colortype(500)><edgecolortype(501)>Medical Kit<edgecolortype(0)><colortype(0)>."}
+{"key":"2050","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2051","src":"caa73aee06d3be5f","status":"draft","text":"<colortype(500)><edgecolortype(501)>Esprit Gauge<edgecolortype(0)><colortype(0)> bertambah saat kamu atau anggota party menggunakan weaponskill atau merapal spell."}
+{"key":"2052","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2053","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2054","src":"ee19dedde21890f2","status":"draft","text":"Kartu <colortype(506)><edgecolortype(507)>Lord of Crowns<edgecolortype(0)><colortype(0)> telah diambil."}
+{"key":"2055","src":"14f98891b00ce60d","status":"draft","text":"Kartu <colortype(506)><edgecolortype(507)>Lady of Crowns<edgecolortype(0)><colortype(0)> telah diambil."}
+{"key":"2061","src":"3dd1ebf0d1326581","status":"draft","text":"Menyerap HP setiap kali serangan fisik mengenai musuh. Damage yang diterima juga berkurang."}
+{"key":"2062","src":"316babb1d3cc66b3","status":"draft","text":"Damage yang diterima berkurang, dan menerima 100% dari semua HP yang diserap warrior pemberi status ini lewat <colortype(500)><edgecolortype(501)>Nascent Flash<edgecolortype(0)><colortype(0)>."}
+{"key":"2063","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2064","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
+{"key":"2065","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2066","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2067","src":"fdcc32a27f7bb760","status":"draft","text":"Damage yang diberikan dan potensi semua aksi pemulihan HP berkurang."}
+{"key":"2068","src":"1fbf498d78926dcc","status":"draft","text":"Akurasi dan damage yang diberikan meningkat."}
+{"key":"2069","src":"3022388649858d2d","status":"draft","text":"Damage yang diberikan dan potensi semua aksi pemulihan HP meningkat."}
+{"key":"2070","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2071","src":"f339ffb18ef89cc9","status":"draft","text":"Pelindung aether menahan damage."}
+{"key":"2072","src":"5f2049d52834f243","status":"draft","text":"Pemulihan HP dari aksi penyembuhan meningkat."}
+{"key":"2073","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
+{"key":"2074","src":"780d11f676ddec28","status":"draft","text":"Damage fisik yang diberikan meningkat."}
+{"key":"2075","src":"3a23ab181835b392","status":"draft","text":"Menerima damage berkala elemen petir."}
+{"key":"2076","src":"fdcc32a27f7bb760","status":"draft","text":"Damage yang diberikan dan potensi semua aksi pemulihan HP berkurang."}
+{"key":"2077","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2078","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2079","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat senjata tebas mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"2080","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat senjata tusuk mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"2081","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat senjata tumpul menimbulkan damage berkala."}
+{"key":"2082","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
+{"key":"2083","src":"0a3b257d9f1d1c25","status":"draft","text":"Menerima damage berkala elemen es."}
+{"key":"2084","src":"6af8b9c2a05a956c","status":"draft","text":"Menerima damage berkala elemen angin."}
+{"key":"2085","src":"098301d70fec686c","status":"draft","text":"Menerima damage berkala elemen tanah."}
+{"key":"2086","src":"3a23ab181835b392","status":"draft","text":"Menerima damage berkala elemen petir."}
+{"key":"2087","src":"690a83d4f7e9f407","status":"draft","text":"Menerima damage berkala elemen air."}
+{"key":"2088","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"2089","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
+{"key":"2090","src":"585de012a39729a8","status":"draft","text":"Damage fisik yang diterima meningkat."}
+{"key":"2091","src":"b0ec3489eadfb610","status":"draft","text":"Damage sihir yang diterima meningkat."}
+{"key":"2092","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"2093","src":"08420736f0a7019b","status":"draft","text":"Pemulihan HP dari sihir penyembuhan berkurang."}
+{"key":"2094","src":"cc21470447d33c9f","status":"draft","text":"Resistansi elemen air berkurang drastis."}
+{"key":"2095","src":"d2d49be41462c809","status":"draft","text":"Resistansi elemen petir berkurang drastis."}
+{"key":"2096","src":"66146650c72eafdc","status":"draft","text":"Resistansi elemen angin berkurang drastis."}
+{"key":"2097","src":"e7e51950f633d6f0","status":"draft","text":"Resistansi elemen tanah berkurang drastis."}
+{"key":"2098","src":"7985debbf7011da2","status":"draft","text":"Resistansi elemen api berkurang drastis."}
+{"key":"2099","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
+{"key":"2100","src":"c98bf1daa1fd2277","status":"draft","text":"Gravitasi di sekitarmu sangat tidak stabil dan akan pecah saat efek ini habis, yang memberikan damage tanpa elemen pada semua yang ada dalam jangkauan."}
+{"key":"2101","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"2102","src":"f3048aade3c9c2e1","status":"draft","text":"Pemulihan HP berkurang."}
+{"key":"2103","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat senjata tumpul menimbulkan damage berkala."}
+{"key":"2104","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
+{"key":"2105","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2106","src":"f47e2a73ac45e082","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Flare<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2108","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2109","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
+{"key":"2110","src":"bae3829f12d39b28","status":"draft","text":"Kegelapan pekat menyebar dari tempatmu berdiri. <colortype(500)><edgecolortype(501)>Ancient Circle<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2111","src":"c13efc65f4b1f0db","status":"draft","text":"Ditandai sebagai mangsa. Anggota party yang kamu dekati akan ditandai menggantikanmu."}
+{"key":"2112","src":"c13efc65f4b1f0db","status":"draft","text":"Ditandai sebagai mangsa. Anggota party yang kamu dekati akan ditandai menggantikanmu."}
+{"key":"2113","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2114","src":"19d152c2be9def52","status":"draft","text":"Kulit yang mengeras menyerap damage."}
+{"key":"2115","src":"694b167e2bd34e08","status":"draft","text":"Intelligence dan mind berkurang."}
+{"key":"2116","src":"e6e1e12b15723b61","status":"draft","text":"Satu anggota party sedang melindungimu."}
+{"key":"2117","src":"e258fadc38409cf4","status":"draft","text":"Kamu sedang melindungi satu anggota party."}
+{"key":"2118","src":"7f11251af97adb55","status":"draft","text":"Potensi spell damage fisik berikutnya meningkat."}
+{"key":"2119","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2120","src":"c0f7e3ff20c891a6","status":"draft","text":"HP maksimum meningkat."}
+{"key":"2121","src":"956f6ea79ae55eb2","status":"draft","text":"Damage elemen api, angin, dan petir yang diterima meningkat."}
+{"key":"2122","src":"090dc3bb587b994e","status":"draft","text":"Damage elemen air, tanah, dan es yang diterima meningkat."}
+{"key":"2123","src":"585de012a39729a8","status":"draft","text":"Damage fisik yang diterima meningkat."}
+{"key":"2124","src":"3aeb039a170d793c","status":"draft","text":"Meniru sifat aether seorang tank."}
+{"key":"2125","src":"c4981b08e79800f6","status":"draft","text":"Meniru sifat aether seorang DPS."}
+{"key":"2126","src":"38de385f17f9d89f","status":"draft","text":"Meniru sifat aether seorang healer."}
+{"key":"2127","src":"0bb6074ecfcebb57","status":"draft","text":"Tekadmu telah meninggalkanmu. Kamu tidak bisa melakukan aksi yang akan menyebabkan kematianmu."}
+{"key":"2128","src":"0575f78228badeb7","status":"draft","text":"Dicap dengan tanda api dan tidak bisa memberikan damage pada bayangan Lahabrea. Damage elemen api yang diterima meningkat."}
+{"key":"2129","src":"9c3c1e7a28789f68","status":"draft","text":"Dicap dengan tanda es dan tidak bisa memberikan damage pada bayangan Igeyorhm. Damage elemen es yang diterima meningkat."}
+{"key":"2130","src":"5b9ad20f5fb2a1f1","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Surpanakha<edgecolortype(0)><colortype(0)> meningkat."}
+{"key":"2131","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
+{"key":"2132","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
+{"key":"2133","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
+{"key":"2134","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
+{"key":"2135","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
+{"key":"2136","src":"62a521fc1a80c4d8","status":"draft","text":"Terselubung api lapar yang tidak akan padam sebelum membakar sesuatu menjadi abu."}
+{"key":"2137","src":"d5fcbc49c449716a","status":"draft","text":"<colortype(506)><edgecolortype(507)>Decree Nisi γ<edgecolortype(0)><colortype(0)> telah dijatuhkan."}
+{"key":"2138","src":"b7985af6ed214ab8","status":"draft","text":"<colortype(506)><edgecolortype(507)>Decree Nisi δ<edgecolortype(0)><colortype(0)> telah dijatuhkan."}
+{"key":"2139","src":"b7ab915b8b702ddd","status":"draft","text":"Dihukum menerima <colortype(506)><edgecolortype(507)>Decree Nisi γ<edgecolortype(0)><colortype(0)>. Ketidakpatuhan akan mendatangkan hukuman ilahi."}
+{"key":"2140","src":"40a011686e7b1a51","status":"draft","text":"Dihukum menerima <colortype(506)><edgecolortype(507)>Decree Nisi δ<edgecolortype(0)><colortype(0)>. Ketidakpatuhan akan mendatangkan hukuman ilahi."}
+{"key":"2141","src":"ab013b25f99e0ebb","status":"draft","text":"Dihukum menerima efek pelemah IV. Ketidakpatuhan akan mendatangkan hukuman ilahi."}
+{"key":"2142","src":"e6e5364258b039b2","status":"draft","text":"Energi aether bertekanan tinggi menutupi tubuh. Damage elemen air diberikan saat efek berakhir."}
+{"key":"2143","src":"d0cb3efcb6f29fd4","status":"draft","text":"Energi aether bertekanan tinggi menutupi tubuh. Damage elemen petir diberikan saat efek berakhir."}
+{"key":"2144","src":"cc21470447d33c9f","status":"draft","text":"Resistansi elemen air berkurang drastis."}
+{"key":"2145","src":"d2d49be41462c809","status":"draft","text":"Resistansi elemen petir berkurang drastis."}
+{"key":"2146","src":"40b785937f017619","status":"draft","text":"Kodeks memberimu kekuatan untuk memanipulasi waktu."}
+{"key":"2147","src":"40b785937f017619","status":"draft","text":"Kodeks memberimu kekuatan untuk memanipulasi waktu."}
+{"key":"2148","src":"af4dc36e001691fc","status":"draft","text":"Kamu menerima perintah larangan kontak."}
+{"key":"2149","src":"3009346093064b9e","status":"draft","text":"Kamu menerima perintah pengaturan kontak."}
+{"key":"2150","src":"95cda6235366b6c4","status":"draft","text":"Kamu menerima perintah larangan melarikan diri."}
+{"key":"2151","src":"3ad4e5cf4e9f8e0c","status":"draft","text":"Kamu menerima perintah pendeteksian pelarian."}
+{"key":"2152","src":"e2f6b6cdc215438f","status":"draft","text":"Kamu mendapat surat larangan kontak."}
+{"key":"2153","src":"ba24181bac4b10e7","status":"draft","text":"Kamu mendapat surat pengaturan kontak."}
+{"key":"2154","src":"45405ba761c91613","status":"draft","text":"Kamu mendapat surat larangan melarikan diri."}
+{"key":"2155","src":"55dc189f19fee07b","status":"draft","text":"Kamu mendapat surat pendeteksian pelarian."}
+{"key":"2156","src":"8f9484ec875f7ed7","status":"draft","text":"HP maksimum berkurang dan damage yang diterima meningkat."}
+{"key":"2157","src":"cbb4899e0deb7881","status":"draft","text":"Berlumur minyak lengket. Kecepatan gerak dan resistansi elemen api berkurang."}
+{"key":"2158","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
+{"key":"2159","src":"396046fa3ddd55d7","status":"draft","text":"Gerakan terhenti."}
+{"key":"2161","src":"10b31903cf4e2512","status":"draft","text":"Menerima perintah untuk maju. Perintah dijalankan saat status hilang."}
+{"key":"2162","src":"cac193b75327137c","status":"draft","text":"Menerima perintah untuk mundur. Perintah dijalankan saat status hilang."}
+{"key":"2163","src":"bd6b26031727170a","status":"draft","text":"Menerima perintah untuk bergerak ke kiri. Perintah dijalankan saat status hilang."}
+{"key":"2164","src":"82655550e697dfcd","status":"draft","text":"Menerima perintah untuk bergerak ke kanan. Perintah dijalankan saat status hilang."}
+{"key":"2165","src":"994e67780788ee85","status":"draft","text":"Waktu terhenti."}
+{"key":"2166","src":"333fa9636f8f81d9","status":"draft","text":"Serangan sihir diserap dan dipantulkan."}
+{"key":"2168","src":"46ed940944c64a4e","status":"draft","text":"Pelindung suci menangkal damage. Bila pelindung habis karena menyerap damage, membentuk pelindung pada semua anggota party di sekitar."}
+{"key":"2169","src":"6429967b2b1d574f","status":"draft","text":"Pelindung suci menangkal damage."}
+{"key":"2170","src":"8721ecb8cd384d9a","status":"draft","text":"Pemulihan HP dari aksi penyembuhan berkurang."}
+{"key":"2171","src":"8fd662496038624c","status":"draft","text":"Damage yang diterima berkurang, sementara HP yang pulih dari aksi penyembuhan meningkat."}
+{"key":"2172","src":"caf7650821aab7c4","status":"draft","text":"Melemahkan musuh saat diserang. Damage yang diterima berkurang."}
+{"key":"2173","src":"4ed2160b6b3717a0","status":"draft","text":"Memberikan peluang membuka satu chakra pada monk yang memberikan efek ini saat kamu atau anggota party dengan efek ini menggunakan weaponskill atau merapal spell."}
+{"key":"2174","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2175","src":"89728922b98b06a7","status":"draft","text":"Weaponskill berikutnya memberikan damage lebih besar."}
+{"key":"2176","src":"9238e6ca7b5d8801","status":"draft","text":"Tenggelam dalam renungan."}
+{"key":"2177","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2178","src":"b5dd83a9e125b68d","status":"draft","text":"Damage yang diterima berkurang, sementara HP yang pulih dari aksi penyembuhan meningkat. Kecepatan gerak juga meningkat."}
+{"key":"2179","src":"5a1db54d244726c8","status":"draft","text":"Manuver bertahan yang sangat efektif menangkal damage."}
+{"key":"2180","src":"7b2026b9ff9fa0a2","status":"draft","text":"Waktu recast weaponskill berkurang."}
+{"key":"2181","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"2182","src":"6109683103049ef4","status":"draft","text":"HP pulih secara otomatis saat turun di bawah batas tertentu atau saat durasi efek habis."}
+{"key":"2183","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
+{"key":"2184","src":"fe41cdf4bdb329d8","status":"draft","text":"Memberikan damage balasan setiap kali diserang."}
+{"key":"2185","src":"aae3071b3fb0b64f","status":"draft","text":"Menerima damage lebih besar dari pengguna <colortype(500)><edgecolortype(501)>Feint<edgecolortype(0)><colortype(0)> ini."}
+{"key":"2186","src":"89728922b98b06a7","status":"draft","text":"Weaponskill berikutnya memberikan damage lebih besar."}
+{"key":"2187","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan recast weaponskill dan spell bertambah."}
+{"key":"2188","src":"5ee17daa90279aa6","status":"draft","text":"Potensi semua aksi pemulihan HP meningkat."}
+{"key":"2189","src":"797b325db8a90cc0","status":"draft","text":"Efisiensi aksi <colortype(500)><edgecolortype(501)>Touch<edgecolortype(0)><colortype(0)> meningkat."}
+{"key":"2190","src":"f0d6bee9c1c589d7","status":"draft","text":"Siap berhenti tepat sebelum synthesis selesai."}
+{"key":"2191","src":"68d4ab36fb5298b7","status":"draft","text":"Efisiensi aksi <colortype(500)><edgecolortype(501)>Synthesis<edgecolortype(0)><colortype(0)> berikutnya meningkat drastis."}
+{"key":"2192","src":"0026ce561a95ff89","status":"draft","text":"Menerima damage berkala karena paru-paru dipenuhi kebusukan. Damage dari serangan lain juga meningkat."}
+{"key":"2194","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
+{"key":"2196","src":"b8fea6cb77d28237","status":"draft","text":"Melepaskan Light yang terperangkap di dalam dirimu untuk menentang Darkness. Damage yang diberikan dan pemulihan HP meningkat."}
+{"key":"2197","src":"e38dcd1abf6335a4","status":"draft","text":"Terseok-seok di batas antara mati dan undead."}
+{"key":"2198","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2199","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
+{"key":"2200","src":"3a23ab181835b392","status":"draft","text":"Menerima damage berkala elemen petir."}
+{"key":"2201","src":"b7eeacf2ebca5e41","status":"draft","text":"Setiap aksi yang digunakan langsung diulang."}
+{"key":"2203","src":"e2699a5a3728d33b","status":"draft","text":"Dicap dengan tanda membara yang akan membuatmu meledak dahsyat saat efek habis."}
+{"key":"2204","src":"27e85804ea87f0a5","status":"draft","text":"Suhu tubuh tetap normal."}
+{"key":"2205","src":"3c28cc611a5f2dd9","status":"draft","text":"Suhu tubuh naik 1 tingkat di atas normal."}
+{"key":"2206","src":"22b169402868cfff","status":"draft","text":"Menahan beban bintang jatuh. Saat efek ini habis, benturannya berarti KO."}
+{"key":"2207","src":"8866984336598c83","status":"draft","text":"Dilindungi perisai tak kasatmata, sehingga semua serangan tidak berpengaruh."}
+{"key":"2208","src":"9ce07d0c4ae977ff","status":"draft","text":"Begitu dikuasai amarah hingga perasaan orang lain tampak tak berarti. Serangan pemain dengan Pall of Rage tidak berpengaruh."}
+{"key":"2209","src":"b7d2af952325501b","status":"draft","text":"Begitu dikuasai duka hingga perasaan orang lain tampak tak berarti. Serangan pemain dengan Pall of Grief tidak berpengaruh."}
+{"key":"2210","src":"53e9f2db9fea05a8","status":"draft","text":"Dilanda amarah yang tak bisa dijelaskan. Serangan tidak berpengaruh pada target dengan Blind to Rage."}
+{"key":"2211","src":"86a820a473b76757","status":"draft","text":"Dilanda rasa kehilangan yang tak bisa dijelaskan. Serangan tidak berpengaruh pada target dengan Blind to Grief."}
+{"key":"2212","src":"2e2e852c04e24c9c","status":"draft","text":"Suhu tubuh naik 2 tingkat di atas normal."}
+{"key":"2213","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2214","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2215","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2216","src":"e2a4b4594c3e365f","status":"draft","text":"Peluang critical hit meningkat."}
+{"key":"2217","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2218","src":"fa2b9e77b7273d33","status":"draft","text":"Peluang direct hit meningkat."}
+{"key":"2219","src":"024dbee673f2d89a","status":"draft","text":"Menggunakan kekuatan warisan Nidhogg."}
+{"key":"2220","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2221","src":"687e61efb1a3861e","status":"draft","text":"Dihukum menerima efek pelemah III. Ketidakpatuhan akan mendatangkan hukuman ilahi."}
+{"key":"2222","src":"26b811fb6b176164","status":"draft","text":"<colortype(506)><edgecolortype(507)>Decree Nisi α<edgecolortype(0)><colortype(0)> telah dijatuhkan."}
+{"key":"2223","src":"b3dfbe0e44f2e06c","status":"draft","text":"<colortype(506)><edgecolortype(507)>Decree Nisi β<edgecolortype(0)><colortype(0)> telah dijatuhkan."}
+{"key":"2224","src":"19e013e41fcd0ea4","status":"draft","text":"Dihukum menerima <colortype(506)><edgecolortype(507)>Decree Nisi α<edgecolortype(0)><colortype(0)>. Ketidakpatuhan akan mendatangkan hukuman ilahi."}
+{"key":"2225","src":"ef66559db9647b10","status":"draft","text":"Dihukum menerima <colortype(506)><edgecolortype(507)>Decree Nisi β<edgecolortype(0)><colortype(0)>. Ketidakpatuhan akan mendatangkan hukuman ilahi."}
+{"key":"2226","src":"28c9105eb2d799a1","status":"draft","text":"Efisiensi aksi <colortype(500)><edgecolortype(501)>Synthesis<edgecolortype(0)><colortype(0)> meningkat."}
+{"key":"2227","src":"dcd518527e652a50","status":"draft","text":"Menyerap HP setiap kali serangan fisik mengenai musuh."}
+{"key":"2228","src":"c1b8bf4772aa512a","status":"draft","text":"Tubuhmu berlapis zat penghantar, yang mengurangi damage serangan tertentu."}
+{"key":"2229","src":"654660e75670ecc8","status":"draft","text":"Listrik berlebih tersimpan di tubuhmu dan mengurangi pemulihan HP."}
+{"key":"2230","src":"7cf45284244be104","status":"draft","text":"Dilanda panik dan bergerak menjauhi Ramuh."}
+{"key":"2231","src":"57aab4614862c438","status":"draft","text":"Kelebihan muatan listrik. Serangan berikutnya memberikan damage lebih besar atau berubah jangkauannya."}
+{"key":"2232","src":"bfe5688489917ee7","status":"draft","text":"Tersengat listrik melemahkan jantungmu. Sengatan berikutnya akan berakibat fatal dan membuatmu KO."}
+{"key":"2233","src":"988c34185628ba79","status":"draft","text":"Tersiksa oleh listrik. Pemain di sekitar juga akan terkena Electrified saat efek berakhir dan muatannya menyebar."}
+{"key":"2235","src":"8998522cfabc07d8","status":"draft","text":"Ejekan terkutuk angin mendorongmu melawan Garuda saja. Damage pada semua target lain ditiadakan."}
+{"key":"2236","src":"5c8dc122b7127cd0","status":"draft","text":"Percikan terkutuk api mendorongmu melawan Ifrit saja. Damage pada semua target lain ditiadakan."}
+{"key":"2237","src":"dc6588a146622671","status":"draft","text":"Terbelenggu rantai membara. Akan menerima damage bila terpisah dari anggota party yang terantai serupa."}
+{"key":"2238","src":"7d18fb3cacba3eeb","status":"draft","text":"Karena keseimbangan aether sangat terganggu, damage yang diterima dari serangan bermuatan astral meningkat. Damage yang diterima dari serangan bermuatan umbral berkurang, dan akan menimbulkan Umbral Effect."}
+{"key":"2239","src":"0ae912cad8bfd811","status":"draft","text":"Karena keseimbangan aether sangat terganggu, damage yang diterima dari serangan bermuatan umbral meningkat. Damage yang diterima dari serangan bermuatan astral berkurang, dan akan menimbulkan Astral Effect."}
+{"key":"2240","src":"5a67012ca54bcbf1","status":"draft","text":"Terkena sihir pemindah. Saat efek ini berakhir, kamu terkena Stun, lalu dipaksa bergerak ke depan."}
+{"key":"2241","src":"b3aa3b1737632960","status":"draft","text":"Terkena sihir pemindah. Saat efek ini berakhir, kamu terkena Stun, lalu dipaksa bergerak ke belakang."}
+{"key":"2242","src":"d502be68bd4489e5","status":"draft","text":"Terkena sihir pemindah. Saat efek ini berakhir, kamu terkena Stun, lalu dipaksa bergerak ke kiri."}
+{"key":"2243","src":"6e3d84efa182dc4f","status":"draft","text":"Terkena sihir pemindah. Saat efek ini berakhir, kamu terkena Stun, lalu dipaksa bergerak ke kanan."}
+{"key":"2244","src":"0e38513dac60e0c5","status":"draft","text":"Kawanan sin eater telah berwujud siklon."}
+{"key":"2245","src":"45262724f01e9f26","status":"draft","text":"Ramuh mengutukmu untuk melepaskan ledakan damage elemen petir secara berkala. Saat efek ini habis, kamu akan terkena Panic."}
+{"key":"2246","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah."}
+{"key":"2247","src":"ed622e3488f47cba","status":"draft","text":"Batu penunjuk arah bagi kawanan sin eater. Saat efek ini habis, kamu akan terkena Stun."}
+{"key":"2248","src":"cdc95fadaf3f7443","status":"draft","text":"Resistansi hantaman berkurang."}
+{"key":"2249","src":"2bfa3fae2ce2ebb1","status":"draft","text":"Tidak bisa menjaga keseimbangan. Damage yang diterima meningkat."}
+{"key":"2250","src":"62cb97ab0cf8daf4","status":"draft","text":"Mengalami pusing. Serangan tertentu akan menimbulkan Concussion."}
+{"key":"2251","src":"58583976c12b95ba","status":"draft","text":"Tubuhmu perlahan berubah menjadi es. Saat efek ini habis, kamu akan terkena Deep Freeze."}
+{"key":"2252","src":"736cab44ea54a8ad","status":"draft","text":"Tubuhmu terbungkus es, sehingga tidak bisa bertindak."}
+{"key":"2253","src":"d38f1cfddf553b50","status":"draft","text":"Terbelenggu rantai cahaya. Refulgent Fate-mu akan ditetapkan saat efek ini habis."}
+{"key":"2254","src":"d38f1cfddf553b50","status":"draft","text":"Terbelenggu rantai cahaya. Refulgent Fate-mu akan ditetapkan saat efek ini habis."}
+{"key":"2255","src":"9e9be7b34a5fe08c","status":"draft","text":"Terkutuk cahaya pengikat. Bila jarak antara kamu dan pemain yang terikat denganmu terlalu jauh atau terlalu dekat, kamu akan memberikan damage tanpa elemen pada yang ada di sekitar."}
+{"key":"2256","src":"9e9be7b34a5fe08c","status":"draft","text":"Terkutuk cahaya pengikat. Bila jarak antara kamu dan pemain yang terikat denganmu terlalu jauh atau terlalu dekat, kamu akan memberikan damage tanpa elemen pada yang ada di sekitar."}
+{"key":"2257","src":"aba93ded3196a378","status":"draft","text":"Meluap dengan energi astral. Setelah terkumpul 5 stack, kamu akan memberikan damage tanpa elemen pada yang ada di sekitar."}
+{"key":"2258","src":"71428bdef10960df","status":"draft","text":"Tercabik cakar naga. Kamu akan KO saat hitungan mundur mencapai 0."}
+{"key":"2259","src":"4904db333ee9786f","status":"draft","text":"Terkoyak gigi naga. Kamu akan KO saat hitungan mundur mencapai 0."}
+{"key":"2260","src":"4c6d4470812bdc38","status":"draft","text":"Dikutuk oleh sang lady sendiri. Damage dari Hraesvelgr meningkat."}
+{"key":"2261","src":"03621609d6798c37","status":"draft","text":"Dikutuk oleh sang great wyrm sendiri. Damage dari Shiva meningkat."}
+{"key":"2262","src":"3a494833389fec98","status":"draft","text":"Diberkati oleh Light. Damage yang diberikan meningkat."}
+{"key":"2263","src":"ef43a9ea5bd38048","status":"draft","text":"Duri elemen memberikan damage elemen petir pada penyerang."}
+{"key":"2264","src":"1c397e93246851b6","status":"draft","text":"Siap dan bisa menggunakan <colortype(500)><edgecolortype(501)>Stand Firm<edgecolortype(0)><colortype(0)>."}
+{"key":"2265","src":"297b1fe718329d31","status":"draft","text":"Tak goyah meski digempur tanpa henti."}
+{"key":"2266","src":"a07c08c1b4b7b471","status":"draft","text":"Terpikat oleh kekuatan yang tak bisa ditolak dan tidak bisa bertindak atas kehendak sendiri."}
+{"key":"2267","src":"30299e92e24f75c9","status":"draft","text":"Para bawahan menjadi tameng. Semua damage ditiadakan."}
+{"key":"2268","src":"e0dd108d4be0977f","status":"draft","text":"Suhu tubuh turun 1 tingkat di bawah normal."}
+{"key":"2269","src":"e729ac82032e4531","status":"draft","text":"Sedang aktif mengikuti FATE. Aksi khusus FATE tersedia, tetapi aksi standar tertentu tidak tersedia."}
+{"key":"2271","src":"638c83b4b519cd9f","status":"draft","text":"Ketakutan luar biasa. Dikuasai dorongan untuk lari dari musuh tertentu."}
+{"key":"2274","src":"b4ca7724a96d5737","status":"draft","text":"Suhu tubuh turun 2 tingkat di bawah normal."}
+{"key":"2275","src":"83f45d888e82d227","status":"draft","text":"Mudah terpengaruh perubahan suhu tubuh. Saat efek habis, suhu yang terlalu panas atau dingin berarti KO."}
+{"key":"2276","src":"8be3e62bbbbb07ab","status":"draft","text":"Berpakaian tidak biasa."}
+{"key":"2277","src":"486d3ac785483e2c","status":"draft","text":"Menyandang cap pemicu demam. Suhu tubuh akan naik 1 tingkat saat efek ini habis."}
+{"key":"2278","src":"ef0d6e291c0e3970","status":"draft","text":"Resistansi Light berkurang."}
+{"key":"2280","src":"4e6d8ec9acb0da7b","status":"draft","text":"Tubuh telah membesar hingga ukuran raksasa."}
+{"key":"2281","src":"6459d75fe3363cce","status":"draft","text":"Tubuh telah membesar hingga ukuran maksimum."}
+{"key":"2282","src":"092858195224d92f","status":"draft","text":"Damage yang diberikan meningkat dan damage yang diterima berkurang."}
+{"key":"2283","src":"221734d2d49cf7f0","status":"draft","text":"Terbentuk area penyelarasan pikiran, yang mengurangi damage yang diterima semua orang di dalamnya."}
+{"key":"2284","src":"23e4a61aacae0773","status":"draft","text":"Mengerahkan kekuatan penuh sesuai perintah."}
+{"key":"2285","src":"056013617604718b","status":"draft","text":"Tidak bisa menggunakan aksi dan menerima damage berkala."}
+{"key":"2286","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
+{"key":"2287","src":"90801734e587ed0c","status":"draft","text":"Kebal terhadap semua damage."}
+{"key":"2288","src":"9867c000e08f5644","status":"draft","text":"Protokol perisai A aktif. Serangan pada target tertentu tidak berpengaruh."}
+{"key":"2289","src":"dd28a79a69dc6281","status":"draft","text":"Protokol perisai B aktif. Serangan pada target tertentu tidak berpengaruh."}
+{"key":"2290","src":"af2ff1d32ff314c9","status":"draft","text":"Protokol perisai C aktif. Serangan pada target tertentu tidak berpengaruh."}
+{"key":"2291","src":"630e60b12cf1b29d","status":"draft","text":"Menyandang cap pemicu demam. Suhu tubuh akan naik 2 tingkat saat efek ini habis."}
+{"key":"2292","src":"995030c2f16c753f","status":"draft","text":"Menyandang cap pemicu dingin. Suhu tubuh akan turun 1 tingkat saat efek ini habis."}
+{"key":"2293","src":"82d5b4f3f946f2a0","status":"draft","text":"Kecepatan gerak meningkat drastis."}
+{"key":"2294","src":"f166442c19a64b79","status":"draft","text":"Kemampuan G-Warrior diperkuat, sehingga waktu cast dan recast weaponskill berkurang dan kecepatan gerak meningkat. Mode ini menguras HP secara bertahap."}
+{"key":"2295","src":"23071cf4fd4026ef","status":"draft","text":"G-Warrior dilindungi pelindung aether, sehingga damage yang diterima berkurang. Mode ini menguras EP secara bertahap."}
+{"key":"2296","src":"085e763b227a2ad8","status":"draft","text":"Menyandang cap pemicu dingin. Suhu tubuh akan turun 2 tingkat saat efek ini habis."}
+{"key":"2297","src":"c2348c88971f5f7d","status":"draft","text":"Suhu entropic blade naik 1 tingkat."}
+{"key":"2298","src":"41a1c22b5b95681a","status":"draft","text":"Suhu entropic blade naik 2 tingkat."}
+{"key":"2299","src":"fb6e2c474ccae67b","status":"draft","text":"Suhu entropic blade turun 1 tingkat."}
+{"key":"2300","src":"9212649b597e2b78","status":"draft","text":"Suhu entropic blade turun 2 tingkat."}
+{"key":"2301","src":"e2a04c863e0b566b","status":"draft","text":"Dibanjiri kasih sayang. Damage yang diterima dari serangan tertentu meningkat."}
+{"key":"2302","src":"a5903481a4ade971","status":"draft","text":"Dibanjiri rasa getir yang posesif. Damage yang diterima dari serangan tertentu meningkat."}
+{"key":"2303","src":"8c1e8966c797309e","status":"draft","text":"Pasti mati saat hitungan mencapai nol. Efek hilang setelah menerima pemulihan sebanyak HP maksimummu."}
+{"key":"2304","src":"1d34c8748c5124f9","status":"draft","text":"Terikat di udara dan tidak bisa bergerak."}
+{"key":"2305","src":"7aaa15281a060a07","status":"draft","text":"Berubah menjadi zombi tanpa akal di bawah kendali musuh."}
+{"key":"2306","src":"926e4e278b325ac3","status":"draft","text":"Protokol Boot Camp telah dimuat."}
+{"key":"2307","src":"ca18f3cee557c61c","status":"draft","text":"Kunci pengaman aktif, sehingga Pyretic Booster tidak bisa digunakan."}
+{"key":"2308","src":"3300d88e3906e5b2","status":"draft","text":"Kunci pengaman aktif, sehingga Aetherial Aegis tidak bisa digunakan."}
+{"key":"2309","src":"235012f1d023af47","status":"draft","text":"Mulai menikmati kekerasan. Akan menjadi <colortype(506)><edgecolortype(507)>Truly Berserk<edgecolortype(0)><colortype(0)> saat stack mencapai maksimum."}
+{"key":"2310","src":"4b0df69a03dacbd9","status":"draft","text":"Tanpa pikir panjang menghujani target utama dengan auto-attack, dan menerima damage besar setiap kali melakukannya."}
+{"key":"2311","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2312","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2313","src":"5ee17daa90279aa6","status":"draft","text":"Potensi semua aksi pemulihan HP meningkat."}
+{"key":"2314","src":"802f2e5e016cde7b","status":"draft","text":"HP maksimum dan pertahanan meningkat."}
+{"key":"2315","src":"802f2e5e016cde7b","status":"draft","text":"HP maksimum dan pertahanan meningkat."}
+{"key":"2316","src":"802f2e5e016cde7b","status":"draft","text":"HP maksimum dan pertahanan meningkat."}
+{"key":"2317","src":"d87cb76b97908ffd","status":"draft","text":"MP maksimum, damage yang diberikan, dan potensi semua aksi pemulihan HP meningkat."}
+{"key":"2318","src":"765c3d0e07cbeeff","status":"draft","text":"Damage yang diberikan dan peluang critical hit meningkat."}
+{"key":"2319","src":"c3cdb7e151347a96","status":"draft","text":"Evasion meningkat, tetapi HP maksimum berkurang."}
+{"key":"2320","src":"0ed99456c28981f4","status":"draft","text":"Damage yang diberikan meningkat, tetapi potensi semua aksi pemulihan HP berkurang."}
+{"key":"2321","src":"9c93de3bf00bca94","status":"draft","text":"Damage yang diberikan dan diterima meningkat, tetapi HP maksimum berkurang."}
+{"key":"2322","src":"9fd4f6eb30ea9973","status":"draft","text":"Evasion, kecepatan gerak, dan resistansi Poison meningkat."}
+{"key":"2323","src":"87c01ff352094e1b","status":"draft","text":"Damage yang diberikan meningkat, dan serangan menghasilkan HP setara sebagian damage yang diberikan."}
+{"key":"2324","src":"5edcbd7f5ad2d3c0","status":"draft","text":"HP maksimum dan pertahanan meningkat, dan serangan menghasilkan HP setara sebagian damage yang diberikan."}
+{"key":"2325","src":"73a6faa7471ede6d","status":"draft","text":"HP maksimum, pertahanan, dan damage yang diberikan meningkat."}
+{"key":"2326","src":"eedf148b3e6557d6","status":"draft","text":"HP yang pulih dari sebagian besar aksi penyembuhan ditiadakan, tetapi damage yang diberikan meningkat."}
+{"key":"2327","src":"e74a21de690c74e5","status":"draft","text":"Menerima damage berkala sebagai ganti damage yang diberikan meningkat."}
+{"key":"2328","src":"b89e45eb9ca22049","status":"draft","text":"Damage yang diterima meningkat, tetapi keyakinanmu menguat setiap kali diserang. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Unyielding Defense<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Unyielding Defense: Damage yang diterima berkurang."}
+{"key":"2329","src":"88a8bf44cbd2c48d","status":"draft","text":"Damage yang diberikan berkurang, tetapi tekadmu menguat setiap kali diserang. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Unyielding Defense<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Unyielding Defense: Damage yang diterima berkurang."}
+{"key":"2330","src":"286e8d782fa6fc1e","status":"draft","text":"Kamu meluangkan waktu untuk menenangkan pikiran, dan makin jernih seiring waktu. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Limitless Grace<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Limitless Grace: Potensi aksi pemulihan HP meningkat, sementara biaya MP berkurang."}
+{"key":"2331","src":"534e9fffefb4b125","status":"draft","text":"Damage yang diterima naik, tetapi indramu menajam setiap menghindari serangan. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Transcendent Finesse<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Transcendent Finesse: Peluang critical hit meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2332","src":"ff6d1e214c104ff0","status":"draft","text":"Meningkatkan damage yang diberikan sambil menguras MP sendiri."}
+{"key":"2333","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
+{"key":"2334","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}
+{"key":"2335","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
+{"key":"2336","src":"36eac9185c0b8ce7","status":"draft","text":"Tidak bisa terdeteksi. Kecepatan gerak sangat berkurang."}
+{"key":"2337","src":"9b7c2815d45fd8a9","status":"draft","text":"Memantulkan sihir kembali ke perapalnya."}
+{"key":"2338","src":"2af458d665126184","status":"draft","text":"Semua serangan memberikan damage sihir."}
+{"key":"2339","src":"82cf206889f97dc3","status":"draft","text":"Semua serangan memberikan damage fisik."}
+{"key":"2340","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2341","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2342","src":"eb2d8c27242e4265","status":"draft","text":"HP pulih otomatis saat HP turun di bawah 50%. Setiap kali terpicu, ada peluang 50% efek ini berakhir. Selama dikobarkan <colortype(506)><edgecolortype(507)>Spirit of the Breathtaker<edgecolortype(0)><colortype(0)>, peluang ini berkurang menjadi 10%."}
+{"key":"2343","src":"2efa8c0a54f7dfc5","status":"draft","text":"MP pulih otomatis saat MP turun di bawah 20%. Setiap kali terpicu, ada peluang 50% efek ini berakhir. Selama dikobarkan <colortype(506)><edgecolortype(507)>Spirit of the Breathtaker<edgecolortype(0)><colortype(0)>, peluang ini berkurang menjadi 10%."}
+{"key":"2344","src":"4064a091694075bf","status":"draft","text":"Status buruk berikutnya yang diterima akan disembuhkan otomatis."}
+{"key":"2345","src":"2cefdb62653c498f","status":"draft","text":"Damage yang diterima berkurang, dan kebal terhadap sebagian besar efek knockback dan draw-in."}
+{"key":"2346","src":"765c3d0e07cbeeff","status":"draft","text":"Damage yang diberikan dan peluang critical hit meningkat."}
+{"key":"2347","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2348","src":"86b1a41805a8f5f4","status":"draft","text":"Merenungkan kenangan mereka yang gugur. Siap menggunakan lost action tertentu."}
+{"key":"2349","src":"92fdb83736b87a46","status":"draft","text":"Peluang critical hit meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2350","src":"c5132d78d86ea450","status":"draft","text":"Sebidang tanah telah diberi perlindungan, yang mengurangi damage yang diterima semua orang di dalamnya."}
+{"key":"2351","src":"5d4fe4121a71b905","status":"draft","text":"Damage yang diterima berkurang drastis."}
+{"key":"2352","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2353","src":"e6823766b6a15d67","status":"draft","text":"Potensi semua aksi pemulihan HP meningkat, sementara biaya MP berkurang."}
+{"key":"2354","src":"cc6cbfd176d51702","status":"draft","text":"Peluang critical hit meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2355","src":"0fd5b005b86c67eb","status":"draft","text":"Ada peluang bangkit otomatis saat KO."}
+{"key":"2356","src":"9d0d573561df6387","status":"draft","text":"Enmity meningkat dan damage yang diterima berkurang."}
+{"key":"2357","src":"533922f9e53bfa99","status":"draft","text":"Semua kelemahan telah terdeteksi. Setiap damage yang diterima akan parah."}
+{"key":"2358","src":"37ded2c8454ce3fa","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam critical engagement atas perintah pimpinan Resistance."}
+{"key":"2359","src":"cc3b4ad205c52459","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Vigil for the Lost atas perintah pimpinan Resistance."}
+{"key":"2360","src":"e91029b4cfbf3c2c","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Kill It with Fire atas perintah pimpinan Resistance."}
+{"key":"2361","src":"22c59901535a5cc7","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Hunt for Red Choctober atas perintah pimpinan Resistance."}
+{"key":"2362","src":"42eba99e4206181f","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Final Furlong atas perintah pimpinan Resistance."}
+{"key":"2363","src":"9a1614654ff14ea2","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Rise of the Robots atas perintah pimpinan Resistance."}
+{"key":"2364","src":"8f1166bc8dae3639","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Metal Fox Chaos atas perintah pimpinan Resistance."}
+{"key":"2365","src":"f2a459b2ece91f62","status":"draft","text":"Semangat pantang gentar menuntunmu menuju kemenangan. Mettle yang didapat meningkat."}
+{"key":"2367","src":"585de1c246f9272c","status":"draft","text":"Kegelapan yang merayap mengganggu akurasimu, sekaligus membuatmu kebal terhadap <colortype(500)><edgecolortype(501)>Demon Eye<edgecolortype(0)><colortype(0)>."}
+{"key":"2368","src":"dc4659fc60ed30b8","status":"draft","text":"Gairah tempur membuatmu makin haus pertarungan. Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
+{"key":"2369","src":"69cb488642a69e31","status":"draft","text":"Rentan terhadap serangan fisik."}
+{"key":"2370","src":"16cea73e79df41de","status":"draft","text":"Rentan terhadap serangan sihir."}
+{"key":"2371","src":"29e84a817533979d","status":"draft","text":"Resistansi elemen petir berkurang."}
+{"key":"2372","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2373","src":"141c8cd9a3594591","status":"draft","text":"Dicap dengan tanda kefanaan. Damage yang diberikan berkurang. Terlalu banyak stack berarti KO."}
+{"key":"2374","src":"d96beaf42e1bce16","status":"draft","text":"Regenerasi EP terhenti."}
+{"key":"2375","src":"f4b4175dc6bdfd00","status":"draft","text":"Lebih mudah terbakar karena efek tarian api."}
+{"key":"2376","src":"ae740765c36a969b","status":"draft","text":"Bisa merapal hingga 5 spell berturut-turut tanpa waktu recast."}
+{"key":"2377","src":"4ac135bf6e79979d","status":"draft","text":"Saber dialiri sihir."}
+{"key":"2378","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2379","src":"d3551ca736bca101","status":"draft","text":"Beroperasi di luar kondisi tempur biasa."}
+{"key":"2380","src":"dc4659fc60ed30b8","status":"draft","text":"Gairah tempur membuatmu makin haus pertarungan. Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
+{"key":"2381","src":"10b31903cf4e2512","status":"draft","text":"Menerima perintah untuk maju. Perintah dijalankan saat status hilang."}
+{"key":"2382","src":"cac193b75327137c","status":"draft","text":"Menerima perintah untuk mundur. Perintah dijalankan saat status hilang."}
+{"key":"2383","src":"bd6b26031727170a","status":"draft","text":"Menerima perintah untuk bergerak ke kiri. Perintah dijalankan saat status hilang."}
+{"key":"2384","src":"82655550e697dfcd","status":"draft","text":"Menerima perintah untuk bergerak ke kanan. Perintah dijalankan saat status hilang."}
+{"key":"2385","src":"6c0ac43acb3da814","status":"draft","text":"Menarik awan bermuatan tinggi tanpa bisa dicegah."}
+{"key":"2386","src":"33c41d1084c0493f","status":"draft","text":"Menerima damage berkala dari sulur yang mencengkeram."}
+{"key":"2387","src":"2c90ea18039e4126","status":"draft","text":"Dikutuk menjadi abdi keji, dan akan melepaskan <colortype(500)><edgecolortype(501)>Particle Beam<edgecolortype(0)><colortype(0)> saat efek ini habis."}
+{"key":"2388","src":"8fb4cdbae62efec3","status":"draft","text":"Merasa seakan bisa muntah kapan saja. Damage yang diberikan dan HP maksimum berkurang."}
+{"key":"2389","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"2390","src":"d844b09562f31045","status":"draft","text":"Melayang di atas tanah."}
+{"key":"2391","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
+{"key":"2392","src":"89728922b98b06a7","status":"draft","text":"Weaponskill berikutnya memberikan damage lebih besar."}
+{"key":"2394","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2395","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2396","src":"7329f000a03b8edd","status":"draft","text":"Tidak bisa menggunakan limit break."}
+{"key":"2398","src":"aa7e4660b49c5e5a","status":"draft","text":"Semua pemulihan HP ditiadakan."}
+{"key":"2399","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"2400","src":"6768a129a60f0675","status":"draft","text":"Menjadi panik bila terpisah dari kawan."}
+{"key":"2401","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
+{"key":"2402","src":"0acc0b64c5ead164","status":"draft","text":"Evasion meningkat."}
+{"key":"2403","src":"e78e6479833a9c50","status":"draft","text":"Evasion berkurang."}
+{"key":"2404","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"2405","src":"eecad39a71945600","status":"draft","text":"Terpisah dari tuannya dan makin gelisah. Makin banyak stack, makin besar damage yang diberikan."}
+{"key":"2406","src":"58bb25967550b380","status":"draft","text":"Duri elemen memberikan damage elemen petir pada penyerang dan kadang memberinya Stun."}
+{"key":"2407","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
+{"key":"2408","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi."}
+{"key":"2409","src":"43c67ef554d06dc7","status":"draft","text":"Dioptimalkan untuk melawan alliance A. Serangan anggota alliance lain ditiadakan."}
+{"key":"2410","src":"3bb5df161b1f4ce1","status":"draft","text":"Dioptimalkan untuk melawan alliance B. Serangan anggota alliance lain ditiadakan."}
+{"key":"2411","src":"2a81ee0536245cae","status":"draft","text":"Dioptimalkan untuk melawan alliance C. Serangan anggota alliance lain ditiadakan."}
+{"key":"2412","src":"29b40fdcbaccfbd3","status":"draft","text":"Melindungi satu sekutu."}
+{"key":"2413","src":"fa62d5d9912dd2c9","status":"draft","text":"Dilindungi oleh satu sekutu."}
+{"key":"2415","src":"a09a64e7f6c4996f","status":"draft","text":"Tidak bisa berganti class atau job."}
+{"key":"2416","src":"cd7a7083516a20ac","status":"draft","text":"Melepaskan Light yang terperangkap di dalam dirimu untuk menentang Darkness."}
+{"key":"2418","src":"a947b198bd3829bc","status":"draft","text":"Efektivitas aksi brazen dan meticulous meningkat."}
+{"key":"2419","src":"a673ac441ba3c520","status":"draft","text":"Terikat kontrak dengan Shadowkeeper, dan Shadow Servant akan segera muncul di kakimu."}
+{"key":"2420","src":"a673ac441ba3c520","status":"draft","text":"Terikat kontrak dengan Shadowkeeper, dan Shadow Servant akan segera muncul di kakimu."}
+{"key":"2421","src":"a673ac441ba3c520","status":"draft","text":"Terikat kontrak dengan Shadowkeeper, dan Shadow Servant akan segera muncul di kakimu."}
+{"key":"2422","src":"a673ac441ba3c520","status":"draft","text":"Terikat kontrak dengan Shadowkeeper, dan Shadow Servant akan segera muncul di kakimu."}
+{"key":"2423","src":"b927cd527d8d8889","status":"draft","text":"Bayanganmu telah direbut Shadowkeeper. Damage yang diterima bayanganmu juga diterima olehmu."}
+{"key":"2424","src":"2f75e728503001bd","status":"draft","text":"Terlalu dekat dengan sekutu yang terantai denganmu akan meningkatkan damage yang diterima."}
+{"key":"2425","src":"3ec852de27240ab3","status":"draft","text":"Terlalu jauh dari sekutu yang terantai denganmu akan meningkatkan damage yang diterima."}
+{"key":"2430","src":"a86e04d61fbf98a0","status":"draft","text":"Korban takdir labirin, yang menimbulkan knockback saat <colortype(500)><edgecolortype(501)>Fateful Words<edgecolortype(0)><colortype(0)> diucapkan."}
+{"key":"2431","src":"0c809c0f953fd3c9","status":"draft","text":"Korban takdir labirin, yang akan ditarik oleh <colortype(500)><edgecolortype(501)>Fateful Words<edgecolortype(0)><colortype(0)>."}
+{"key":"2432","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"2433","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2434","src":"adf268fa4c2dfd4d","status":"draft","text":"Evasion, peluang critical hit, dan peluang direct hit meningkat."}
+{"key":"2435","src":"e5654a7240be3c97","status":"draft","text":"Pertahanan, damage yang diberikan, dan HP maksimum meningkat."}
+{"key":"2436","src":"e5654a7240be3c97","status":"draft","text":"Pertahanan, damage yang diberikan, dan HP maksimum meningkat."}
+{"key":"2437","src":"e5654a7240be3c97","status":"draft","text":"Pertahanan, damage yang diberikan, dan HP maksimum meningkat."}
+{"key":"2438","src":"e5654a7240be3c97","status":"draft","text":"Pertahanan, damage yang diberikan, dan HP maksimum meningkat."}
+{"key":"2439","src":"e5654a7240be3c97","status":"draft","text":"Pertahanan, damage yang diberikan, dan HP maksimum meningkat."}
+{"key":"2440","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
+{"key":"2441","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2442","src":"eec27c729fe351a3","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"2443","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2444","src":"66444d7d99f78b41","status":"draft","text":"Peluang critical hit dan damage yang diberikan meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2445","src":"e8cd6971045c58f1","status":"draft","text":"Memegang pedang."}
+{"key":"2446","src":"95990c27980b90ce","status":"draft","text":"Memegang perisai."}
+{"key":"2447","src":"6e808ce34778e262","status":"draft","text":"Hukum gravitasi terbalik. Yang berat menjadi ringan, dan yang ringan menjadi berat."}
+{"key":"2448","src":"cc0c141beee95777","status":"draft","text":"Menghimpun kekuatan. Potensi aksi berikutnya meningkat."}
+{"key":"2449","src":"cdf913113d31b700","status":"draft","text":"Kebangkitan dengan cara tertentu mustahil."}
+{"key":"2450","src":"046325be256f0b3e","status":"draft","text":"Meniru aksi lawan. Serangan fisik dibalas dengan serangan fisik, serangan sihir dengan serangan sihir."}
+{"key":"2451","src":"0b3caff11b7a60bf","status":"draft","text":"Dicap dengan tanda yang akan membuatmu meledak saat efek habis."}
+{"key":"2452","src":"c52ba6ae8b475e8d","status":"draft","text":"Aethermu terjalin dengan temporal manifold. Kamu akan terkena Stun dan ditarik kembali ke jejak aethermu saat efek ini habis."}
+{"key":"2453","src":"3d5724fd52c85808","status":"draft","text":"Aethermu terjalin dengan temporal manifold. <colortype(506)><edgecolortype(507)>Return<edgecolortype(0)><colortype(0)> akan diberikan saat efek ini habis."}
+{"key":"2454","src":"34b3f4c716be37fe","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Unholy Darkness<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2455","src":"25d0418441111e76","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Dark Fire III<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2456","src":"a4bdf1642fbcbfcd","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Shadoweye<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2460","src":"1a47debaf1828211","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Dark Eruption<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2461","src":"00b9769a7afb0821","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Dark Water III<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2462","src":"feacee76cdc77644","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Dark Blizzard III<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2463","src":"6a88cb5237c23c64","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Dark Aero III<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2464","src":"aa6a992d234477ec","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Return<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2465","src":"baaf6d73e1a50fcb","status":"draft","text":"Resistansi elemen es berkurang drastis."}
+{"key":"2466","src":"4829d22020df8a52","status":"draft","text":"Menyiapkan kenangan akan para primal Eden."}
+{"key":"2467","src":"848b2ba869039a4c","status":"draft","text":"Diberkati roh singa betina. Kemampuan fisik meningkat."}
+{"key":"2468","src":"68c44655937f6b09","status":"draft","text":"Mengambil kekuatan dari kenangan akan Shiva."}
+{"key":"2469","src":"748f8458c3710616","status":"draft","text":"Mengambil kekuatan dari kenangan akan Titan."}
+{"key":"2470","src":"11d55a60ac9a4e12","status":"draft","text":"Bangkit sebagai Oracle of Darkness."}
+{"key":"2471","src":"45607a8e2f0f8df4","status":"draft","text":"Bertengger di atas awan dan tidak bisa terkena serangan dari bawah."}
+{"key":"2472","src":"7a401f612228c487","status":"draft","text":"Bertengger di atas awan dan bisa menyerang musuh di puncak awan."}
+{"key":"2473","src":"0d3844af4cdde8c3","status":"draft","text":"Aether memudar, sehingga kemampuan fisik berkurang."}
+{"key":"2474","src":"cc9ea09dcb794524","status":"draft","text":"Untuk sementara mengabdi pada Queen. <colortype(506)><edgecolortype(507)>Your Move: 2 Squares<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2475","src":"430dca836ed1f12a","status":"draft","text":"Untuk sementara mengabdi pada Queen. <colortype(506)><edgecolortype(507)>Your Move: 3 Squares<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2476","src":"9878100e8a9dd0e4","status":"draft","text":"Untuk sementara mengabdi pada Queen. <colortype(506)><edgecolortype(507)>Your Move: 4 Squares<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2477","src":"cc9ea09dcb794524","status":"draft","text":"Untuk sementara mengabdi pada Queen. <colortype(506)><edgecolortype(507)>Your Move: 2 Squares<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2478","src":"430dca836ed1f12a","status":"draft","text":"Untuk sementara mengabdi pada Queen. <colortype(506)><edgecolortype(507)>Your Move: 3 Squares<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2479","src":"9878100e8a9dd0e4","status":"draft","text":"Untuk sementara mengabdi pada Queen. <colortype(506)><edgecolortype(507)>Your Move: 4 Squares<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
+{"key":"2480","src":"ca165838a9c131a5","status":"draft","text":"Diperintahkan bergerak sejauh total 2 petak dari titik efek ini aktif. Ketidakpatuhan akan menimbulkan damage besar."}
+{"key":"2481","src":"48d1f10b46b657a6","status":"draft","text":"Terikat untuk menjalankan titah Queen dengan bergerak sejauh total 3 petak dari titik efek ini aktif. Ketidakpatuhan akan menimbulkan damage besar."}
+{"key":"2482","src":"e5e464e811a23ce0","status":"draft","text":"Terikat untuk menjalankan titah Queen dengan bergerak sejauh total 4 petak dari titik efek ini aktif. Ketidakpatuhan akan menimbulkan damage besar."}
+{"key":"2483","src":"109cef440a1810d8","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat, sehingga damage yang diberikan berkurang. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
+{"key":"2484","src":"8a48730075fc89f9","status":"draft","text":"Potensi pemulihan berkurang, sementara damage yang diberikan meningkat."}
+{"key":"2485","src":"109cef440a1810d8","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat, sehingga damage yang diberikan berkurang. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
+{"key":"2486","src":"261f23d01e931fb6","status":"draft","text":"Tertarik ke satu arah tanpa bisa ditahan. Tidak bisa melompat atau menggunakan aksi."}
+{"key":"2487","src":"e2699a5a3728d33b","status":"draft","text":"Dicap dengan tanda membara yang akan membuatmu meledak dahsyat saat efek habis."}
+{"key":"2488","src":"a88cbe8412bcda9d","status":"draft","text":"Memegang bilah aether. Damage yang diberikan berkurang, tetapi tebasannya tidak terhalang benda fisik."}
+{"key":"2489","src":"cd60ca353a6ddae1","status":"draft","text":"Memegang katana anggun dengan gaya yang mengingatkan pada Blaz."}
+{"key":"2490","src":"57fab67537175fb6","status":"draft","text":"Memegang greatsword menggentarkan dengan gaya yang mengingatkan pada Velibor."}
+{"key":"2491","src":"deb542682531160b","status":"draft","text":"Mengayunkan tinju tanpa henti dengan gaya yang mengingatkan pada Aggie."}
+{"key":"2492","src":"7f11251af97adb55","status":"draft","text":"Potensi spell damage fisik berikutnya meningkat."}
+{"key":"2493","src":"ef1087126bfeb9e5","status":"draft","text":"Terselubung kabut dingin. Setiap damage yang diterima memberikan efek <colortype(506)><edgecolortype(507)>Touch of Frost<edgecolortype(0)><colortype(0)>."}
+{"key":"2494","src":"8c74b95e80776f64","status":"draft","text":"Terselubung kabut es. Bisa menggunakan spell blue magic <colortype(500)><edgecolortype(501)>White Death<edgecolortype(0)><colortype(0)>."}
+{"key":"2495","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
+{"key":"2496","src":"fae5f2ce7336c3e6","status":"draft","text":"Damage yang diterima berkurang. Menerima damage dalam jumlah tertentu memberikan efek <colortype(506)><edgecolortype(507)>Auspicious Trance<edgecolortype(0)><colortype(0)>."}
+{"key":"2497","src":"77eabff2d6a418f3","status":"draft","text":"Bisa menggunakan spell blue magic <colortype(500)><edgecolortype(501)>Divine Cataract<edgecolortype(0)><colortype(0)>."}
+{"key":"2498","src":"e96dd02a05b0fea7","status":"draft","text":"Kecepatan gerak, damage yang diberikan, dan potensi pemulihan meningkat. <colortype(506)><edgecolortype(507)>Mighty Guard<edgecolortype(0)><colortype(0)> tidak akan mengurangi damage yang diberikan selama <colortype(506)><edgecolortype(507)>Basic Instinct<edgecolortype(0)><colortype(0)> aktif."}
+{"key":"2499","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
+{"key":"2500","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2501","src":"72b72d0310c6ba69","status":"draft","text":"Mengalami pusing. Serangan tertentu akan menimbulkan efek tambahan."}
+{"key":"2502","src":"41de2329ed5c88d8","status":"draft","text":"Menggunakan <colortype(500)><edgecolortype(501)>Phantom Flurry<edgecolortype(0)><colortype(0)>."}
+{"key":"2503","src":"be2cbac38b4940d8","status":"draft","text":"Dilindungi pelindung sihir. Damage yang diterima berkurang."}
+{"key":"2504","src":"0eea2360a0ad6d57","status":"draft","text":"Menyusut menjadi sebagian kecil ukuran normal. Kecepatan gerak dan damage yang diberikan berkurang, sementara damage yang diterima meningkat."}
+{"key":"2505","src":"a3d8d36c6872ad10","status":"draft","text":"Berubah menjadi leafman. Tidak bisa bergerak atau menggunakan aksi."}
+{"key":"2506","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
+{"key":"2507","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2508","src":"ac9962c1913ed7f8","status":"draft","text":"Resistansi tebasan berkurang."}
+{"key":"2509","src":"ffbddda20dce2dd5","status":"draft","text":"Karapas memerah, tanda bahwa kekuatan bertambah dengan mengorbankan kecepatan."}
+{"key":"2510","src":"b6b7678d829beb20","status":"draft","text":"Karapas membiru, tanda kecenderungan pada kekerasan tanpa pandang bulu."}
+{"key":"2511","src":"77221eaaba2d40fd","status":"draft","text":"Karapas menghijau, tanda kecenderungan melahap golem lain."}
+{"key":"2512","src":"1cfef8cb7fb778c2","status":"draft","text":"Karapas memutih, tanda bahwa kemampuan regenerasi telah aktif."}
+{"key":"2513","src":"62d2fb7e7f88d13c","status":"draft","text":"Menggunakan ketiga kuda-kuda pugilist─opo-opo, raptor, dan coeurl. Efek tambahan aksi dalam form ini juga akan terpicu."}
+{"key":"2514","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
+{"key":"2516","src":"93b0f98d641a49c9","status":"draft","text":"Pasti mati saat hitungan mencapai nol."}
+{"key":"2517","src":"4c89a59f50c5df6f","status":"draft","text":"Meniadakan damage dari area tanah tertentu. Efek berlangsung hingga Transcendent habis atau kamu pindah ke area aman."}
+{"key":"2518","src":"ec7b0161becd8cbf","status":"draft","text":"Tidak bisa bergerak."}
+{"key":"2519","src":"93b0f98d641a49c9","status":"draft","text":"Pasti mati saat hitungan mencapai nol."}
+{"key":"2520","src":"08420736f0a7019b","status":"draft","text":"Pemulihan HP dari sihir penyembuhan berkurang."}
+{"key":"2521","src":"9aff25d844258483","status":"draft","text":"HP maksimum berkurang."}
+{"key":"2522","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
+{"key":"2523","src":"17f8f61eaef09e4a","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi tertentu karena batasan duty."}
+{"key":"2524","src":"46d2f04dc0bf63f8","status":"draft","text":"Kecakapan tempur mencapai puncaknya."}
+{"key":"2527","src":"e2699a5a3728d33b","status":"draft","text":"Dicap dengan tanda membara yang akan membuatmu meledak dahsyat saat efek habis."}
+{"key":"2528","src":"61913239212198ac","status":"draft","text":"Duri elemen memberikan damage elemen es pada penyerang dan memperlambatnya."}
+{"key":"2529","src":"261f23d01e931fb6","status":"draft","text":"Tertarik ke satu arah tanpa bisa ditahan. Tidak bisa melompat atau menggunakan aksi."}
+{"key":"2530","src":"a1c08a443bb5c2c4","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
+{"key":"2531","src":"a1f9f5ce21762b3a","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Quietus<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
+{"key":"2532","src":"ac66601d7f3b0fec","status":"draft","text":"Tidak bisa melompat karena sihir udara Cloud of Darkness."}
+{"key":"2533","src":"cb0d2945dca27cbf","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat, dan mengurangi damage yang diberikan. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
+{"key":"2534","src":"a1c08a443bb5c2c4","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
+{"key":"2535","src":"aeb6b33a53b726b7","status":"draft","text":"Gelombang hitam berdenyut di depanmu dan gelombang putih di belakangmu, yang menimbulkan damage besar bila terkena serangan warna sebaliknya."}
+{"key":"2537","src":"1880dc5258d1d01a","status":"draft","text":"Senjata diperkuat.<br><br>Akan memberikan efek <colortype(506)><edgecolortype(507)>Stronger Together<edgecolortype(0)><colortype(0)> bila Hansel dan Gretel saling mendekat."}
+{"key":"2538","src":"6d9daba498b630da","status":"draft","text":"Perisai diperkuat, sehingga damage yang diterima berkurang. Serangan dari samping dan belakang dibalikkan ke penyerangnya.<br><br>Akan memberikan efek <colortype(506)><edgecolortype(507)>Stronger Together<edgecolortype(0)><colortype(0)> bila Hansel dan Gretel saling mendekat."}
+{"key":"2539","src":"c786a43e8ae20a78","status":"draft","text":"Kedekatan Hansel dan Gretel memperkuat senjata dan perisai mereka, sehingga damage yang diterima berkurang. Serangan dari samping dan belakang dibalikkan ke penyerangnya."}
+{"key":"2540","src":"cc3327dbcddede53","status":"draft","text":"Makin dingin setiap saat. Berhenti bergerak sebelum efek ini habis akan menimbulkan <colortype(506)><edgecolortype(507)>Deep Freeze<edgecolortype(0)><colortype(0)>."}
+{"key":"2541","src":"8502672f2ed723c7","status":"draft","text":"Mulai digerogoti kenajisan. Pada hitungan 0, kamu dilanda ketakutan dan berusaha menjauhi target."}
+{"key":"2542","src":"5855e28381361ae4","status":"draft","text":"Ketakutan akan kenajisan membuatmu tidak bisa bertindak, dan kamu berusaha menjauhi target."}
+{"key":"2543","src":"bb34fb8fa1501102","status":"draft","text":"Berubah menjadi lendir tanpa tulang yang tidak bisa melompat atau menggunakan aksi. Kecepatan gerak berkurang."}
+{"key":"2545","src":"16eb9524f0ed4a8b","status":"draft","text":"Ditantang bertarung satu lawan satu. Damage dari serangan pertama lawan akan berkurang, tetapi bila tidak menerima serangan darinya sebelum efek ini habis, kamu akan KO."}
+{"key":"2547","src":"ad5343d34d317b84","status":"draft","text":"Bersenjatakan kapak berapi. Efek tambahan diberikan pada auto-attack."}
+{"key":"2548","src":"3aa30a9e9f141f8f","status":"draft","text":"Wujud jasmani telah berubah."}
+{"key":"2549","src":"0d07a999bd20b8cf","status":"draft","text":"Gunberd terisi amunisi khusus."}
+{"key":"2550","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
+{"key":"2551","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
+{"key":"2553","src":"0759187880f79320","status":"draft","text":"Saling memberi dan menerima dukungan. Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
+{"key":"2554","src":"a62d6bd105619aac","status":"draft","text":"Taktik tempur dioptimalkan untuk bertahan."}
+{"key":"2555","src":"780d11f676ddec28","status":"draft","text":"Damage fisik yang diberikan meningkat."}
+{"key":"2556","src":"544f23df02441821","status":"draft","text":"Damage sihir yang diberikan meningkat."}
+{"key":"2557","src":"321453a3dea9aabb","status":"draft","text":"Damage elemen petir ditambahkan pada auto-attack."}
+{"key":"2558","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2559","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
+{"key":"2560","src":"92188b1dc0e549dd","status":"draft","text":"Spell dirapal seketika."}
+{"key":"2561","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
+{"key":"2562","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}
+{"key":"2563","src":"c0f7e3ff20c891a6","status":"draft","text":"HP maksimum meningkat."}
+{"key":"2564","src":"5c10d022d583cae8","status":"draft","text":"Kebal terhadap sebagian besar serangan. Damage yang diberikan meningkat."}
+{"key":"2565","src":"a98da75d090c2079","status":"draft","text":"Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
+{"key":"2566","src":"a98da75d090c2079","status":"draft","text":"Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
+{"key":"2567","src":"7d03a1322a6b8572","status":"draft","text":"HP dan MP pulih secara bertahap. Damage yang diberikan meningkat dan waktu recast ability berkurang."}
+{"key":"2568","src":"aee6505851e881b7","status":"draft","text":"Peluang mendapat ikan besar saat memancing meningkat."}
+{"key":"2569","src":"844eb84e0e9dc6ec","status":"draft","text":"Laju regenerasi GP meningkat."}
+{"key":"2570","src":"357d7c19f63d133d","status":"draft","text":"Peluang memicu spectral current meningkat."}
+{"key":"2571","src":"02ebcc0af9e1d810","status":"draft","text":"Satu arcanum diambil dari dek sesuai kehendak nasib."}
+{"key":"2572","src":"ec863153e58ccc98","status":"draft","text":"Damage yang diberikan meningkat. Jeda auto-attack serta waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2573","src":"3bca5918c3b09661","status":"draft","text":"Aktivitas sangat terhambat."}
+{"key":"2574","src":"b0bc322aed79bc65","status":"draft","text":"Sangat mudah menghantarkan listrik dan cenderung menjadi sasaran petir."}
+{"key":"2575","src":"ffec57ac2f4481a1","status":"draft","text":"Lengan kanan diperkuat."}
+{"key":"2576","src":"41704ad4c89739f4","status":"draft","text":"Lengan kiri diperkuat."}
+{"key":"2577","src":"92ed0e408c7d76a9","status":"draft","text":"Sedang aktif mengikuti FATE."}
+{"key":"2578","src":"041a8d48862286b9","status":"draft","text":"Tidak bisa berteleportasi karena sistem kelebihan beban."}
+{"key":"2579","src":"f9824221e20b8171","status":"draft","text":"Berpakaian sesuai acara."}
+{"key":"2580","src":"ab22d9dd83b766db","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Feeling the Burn atas perintah pimpinan Resistance."}
+{"key":"2581","src":"6dff346ccad695e0","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement On Serpents' Wings atas perintah pimpinan Resistance."}
+{"key":"2582","src":"1acac39c4b4b6105","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Never Cry Wolf atas perintah pimpinan Resistance."}
+{"key":"2583","src":"1b0cf769fdcfae15","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Here Comes the Cavalry atas perintah pimpinan Resistance."}
+{"key":"2584","src":"c68c88b260446cdf","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement Worn to a Shadow atas perintah pimpinan Resistance."}
+{"key":"2585","src":"262c3149ab74aa20","status":"draft","text":"Resmi terpilih untuk pengerahan prioritas dalam engagement A Familiar Face atas perintah pimpinan Resistance."}

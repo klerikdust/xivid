@@ -55,7 +55,7 @@ These are real lines from the first pack. Each one was encoded with the same lib
 7. **Length.** Aim for no more than 20% longer than the English. Shorten the sentence before shortening the character.
 8. **Quest titles** are translated and have their own switch.
 
-## Skill descriptions
+## Skill and trait descriptions
 
 These are read in the middle of a fight, so they are short, exact and the same for every skill. Each line of the English stays one line, and every number stays.
 
@@ -69,13 +69,61 @@ These are read in the middle of a fight, so they are short, exact and the same f
 | barrier | pelindung |
 | action | aksi |
 | Additional Effect, Duration | Efek Tambahan, Durasi |
-| Cure Potency | Potensi Pemulihan |
+| Cure Potency, X Potency | Potensi Pemulihan, Potensi X |
+| X Effect, X Duration, X Cost | Efek X, Durasi X, Biaya X |
 | Combo Action, Combo Potency, Combo Bonus | Aksi Combo, Potensi Combo, Bonus Combo |
 | Maximum Charges, Blood Gauge Cost | Charge Maksimum, Biaya Blood Gauge |
 | under the effect of X | selama X aktif |
+| fire, ice, wind, earth, lightning, water damage | damage elemen api, es, angin, tanah, petir, air |
+| damage over time | damage berkala |
+| for the first enemy, and 50% less for all remaining enemies | untuk musuh pertama dan 50% lebih kecil untuk musuh lainnya |
+| to all nearby enemies | semua musuh di sekitar |
+| in a cone, in a straight line before you | dalam area kerucut, dalam garis lurus di depanmu |
+| self or target party member | dirimu atau satu anggota party |
+| upgrades X to Y | meningkatkan X menjadi Y |
+| cast immediately | dirapal seketika |
+| progress, quality, durability, CP, GP, integrity, collectability, synthesis, gathering, mooch, swimbait | unchanged: the crafting and gathering windows show them |
+| Efficiency, Success Rate (crafting) | Efisiensi, Peluang Berhasil |
+| step (crafting), step (dancer) | langkah, step |
 | 30s, 1,200 | 30 detik, 1.200 |
 
-A code such as `<if([gnum68==32],<if([gnum72>=94],600,500)>,500)>` gives the number for the player's job and level. Copy it whole.
+A code such as `<if([gnum68==32],<if([gnum72>=94],600,500)>,500)>` gives the number for the player's job and level. Copy it whole. Where it chooses between words, translate the words and keep the conditions. A comma inside it is written `\,`.
+
+A label ends in a colon and a space, both inside its colour: `Durasi: `.
+
+### Buffs and debuffs
+
+These say what is happening to the player now, so most have no subject: "Damage yang diterima berkurang", not "Damage yang kamu terima dikurangi". An effect on an enemy is written the same way.
+
+| English | Indonesian |
+|---|---|
+| damage dealt, damage taken | damage yang diberikan, damage yang diterima |
+| is increased, is reduced | meningkat, berkurang |
+| significantly, greatly, dramatically | drastis |
+| sustaining, taking, suffering damage over time | menerima damage berkala |
+| regenerating HP over time | HP pulih secara bertahap |
+| HP recovery via healing actions | pemulihan HP dari aksi penyembuhan |
+| unable to execute actions, unable to move | tidak bisa menggunakan aksi, tidak bisa bergerak |
+| able to execute X | bisa menggunakan X |
+| next X will require no time to cast | X berikutnya dirapal seketika |
+| when this effect expires | saat efek ini habis |
+| impervious, invulnerable, immune to | kebal terhadap |
+| a barrier is nullifying damage | pelindung menangkal damage |
+| status afflictions that can be removed by X | status merugikan yang bisa dihapus dengan X |
+| fire resistance, slashing resistance | resistansi elemen api, resistansi tebasan |
+| certain death when counter reaches zero | pasti mati saat hitungan mencapai nol |
+| knockback, draw-in, evasion, parry, critical hit, direct hit | unchanged |
+
+### Blue mage spellbook
+
+| English | Indonesian |
+|---|---|
+| Type: Magic, Physical | Jenis: Sihir, Fisik |
+| Aspect: Fire, None | Elemen: Api, Tidak ada |
+| Damage: Slashing, Piercing, Blunt | Damage: Tebasan, Tusukan, Hantaman |
+| Rank | Peringkat |
+
+The story of a spell is told with a wink, in the voice of someone who collects monsters' tricks. Names of spells, monsters and places stay in English.
 
 ## Markup
 

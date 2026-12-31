@@ -6,7 +6,7 @@ using System.Linq;
 
 namespace Xivid.Packs;
 
-/// <summary>The types of text that can be switched on and off.</summary>
+/// <summary>The types of text that can be switched on and off. The settings save them by number, so new ones go last.</summary>
 public enum TextKind
 {
     Dialogue,
@@ -19,6 +19,13 @@ public enum TextKind
 
     /// <summary>The only type that is not Indonesian: see <see cref="EnglishNames"/>.</summary>
     SkillName,
+    TraitDescription,
+
+    /// <summary>What a buff or debuff does.</summary>
+    StatusDescription,
+
+    /// <summary>The blue mage's own list of spells.</summary>
+    Spellbook,
 }
 
 public enum LineStatus
@@ -39,7 +46,7 @@ public sealed class Line
 
     public required TextKind Kind { get; init; }
 
-    /// <summary>Who says the line or which skill it describes, for the window. Empty for the other types.</summary>
+    /// <summary>Who says the line, or the skill, trait or effect it describes, for the window. Empty for the other types.</summary>
     public required string Label { get; init; }
 
     public required LineStatus Status { get; init; }
