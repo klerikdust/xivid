@@ -24,6 +24,7 @@ internal sealed class MainWindow : Window
         (TextKind.System, "System messages"),
         (TextKind.QuestTitle, "Quest titles"),
         (TextKind.SkillDescription, "Skill descriptions"),
+        (TextKind.SkillLabel, "Skill types, range, cast and recast"),
         (TextKind.TraitDescription, "Trait descriptions"),
         (TextKind.StatusDescription, "Buffs and debuffs"),
         (TextKind.Spellbook, "Blue magic spellbook"),

@@ -120,7 +120,7 @@
 {"key":"1296","src":"82655550e697dfcd","status":"draft","text":"Menerima perintah untuk bergerak ke kanan. Perintah dijalankan saat status hilang."}
 {"key":"1297","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"1298","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"1299","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"1299","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"1300","src":"ae1d848bbc12b9f5","status":"draft","text":"Melindungi satu anggota party."}
 {"key":"1301","src":"9708e68252f42859","status":"draft","text":"Dilindungi oleh satu anggota party."}
 {"key":"1302","src":"4ffc830b509a9a01","status":"draft","text":"Kebal terhadap sebagian besar serangan."}
@@ -167,7 +167,7 @@
 {"key":"1343","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
 {"key":"1344","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
 {"key":"1345","src":"ec7b0161becd8cbf","status":"draft","text":"Tidak bisa bergerak."}
-{"key":"1346","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan recast weaponskill dan spell bertambah."}
+{"key":"1346","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell bertambah."}
 {"key":"1347","src":"f91662d557035c4b","status":"draft","text":"Sihir yang menyesakkan membuatmu tidak bisa menggunakan aksi apa pun."}
 {"key":"1348","src":"defb8d72912ae15c","status":"draft","text":"Rasa kantuk yang hebat membuatmu tidak bisa menggunakan aksi."}
 {"key":"1349","src":"2ee95074bd28bbbf","status":"draft","text":"Kebal terhadap efek Stun."}
@@ -270,7 +270,7 @@
 {"key":"1447","src":"ecaaae472cd8b4e3","status":"draft","text":"Elemental EXP dari pertarungan meningkat selama elemental level di bawah 50."}
 {"key":"1448","src":"3aa30a9e9f141f8f","status":"draft","text":"Wujud jasmani telah berubah."}
 {"key":"1449","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"1450","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"1450","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"1451","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"1452","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"1453","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
@@ -329,7 +329,7 @@
 {"key":"1506","src":"0d81d76e9242ab15","status":"draft","text":"Sedikitnya medali yang terkumpul meningkatkan kemampuan menahan serangan. Makin banyak stack, makin kecil damage yang diterima."}
 {"key":"1507","src":"034cd45d8c12f462","status":"draft","text":"Serbuk sari mematikan memenuhi paru-paru dan menimbulkan damage berkala."}
 {"key":"1508","src":"6af8b9c2a05a956c","status":"draft","text":"Menerima damage berkala elemen angin."}
-{"key":"1509","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah."}
+{"key":"1509","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack bertambah."}
 {"key":"1510","src":"defb8d72912ae15c","status":"draft","text":"Rasa kantuk yang hebat membuatmu tidak bisa menggunakan aksi."}
 {"key":"1511","src":"af3799fc55de7264","status":"draft","text":"Tubuh sekaku batu, sehingga tidak bisa menggunakan aksi."}
 {"key":"1512","src":"7ab2e992c812da04","status":"draft","text":"Tidak bisa menggunakan efek knockback dan draw-in."}
@@ -343,7 +343,7 @@
 {"key":"1520","src":"084b71bbcff625cf","status":"draft","text":"Menunggangi Rathalos."}
 {"key":"1521","src":"6bdae6ede4086499","status":"draft","text":"Tidak bisa bertindak dan menerima damage lebih besar."}
 {"key":"1522","src":"0176c7cafb091818","status":"draft","text":"Tidak bisa bertindak."}
-{"key":"1523","src":"4bf22e0ee2e5783e","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang. Efek tidak bisa ditangkal."}
+{"key":"1523","src":"4bf22e0ee2e5783e","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang. Efek tidak bisa ditangkal."}
 {"key":"1524","src":"544035ec6d5478b4","status":"draft","text":"Kegelapan yang merayap menurunkan akurasi."}
 {"key":"1525","src":"22a7f5822ca17c20","status":"draft","text":"Angin sedang kencang."}
 {"key":"1526","src":"9b32737a1e9ac894","status":"draft","text":"Angin telah reda. Resistansi terhadap damage elemen angin meningkat."}
@@ -388,7 +388,7 @@
 {"key":"1565","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"1566","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"1567","src":"6dadb619503844c1","status":"draft","text":"Kebal terhadap semua damage."}
-{"key":"1568","src":"559d5b9ccf623cc6","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah. Efek tidak bisa ditangkal."}
+{"key":"1568","src":"559d5b9ccf623cc6","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack bertambah. Efek tidak bisa ditangkal."}
 {"key":"1569","src":"c810ce4d14bc40c1","status":"draft","text":"Untuk sementara dianugerahi kekuatan auspice."}
 {"key":"1570","src":"6dadb619503844c1","status":"draft","text":"Kebal terhadap semua damage."}
 {"key":"1571","src":"3379df4d58377d51","status":"draft","text":"Efek <colortype(506)><edgecolortype(507)>Temporal Stasis<edgecolortype(0)><colortype(0)> ditiadakan."}
@@ -413,7 +413,7 @@
 {"key":"1591","src":"d36a69075d3900e8","status":"draft","text":"Terisi aether secara berlebih."}
 {"key":"1592","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"1593","src":"d2fde583f6bc7c6b","status":"draft","text":"Telah beradaptasi dengan lingkungan aether yang tidak stabil."}
-{"key":"1594","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"1594","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"1595","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
 {"key":"1596","src":"defb8d72912ae15c","status":"draft","text":"Rasa kantuk yang hebat membuatmu tidak bisa menggunakan aksi."}
 {"key":"1597","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
@@ -464,7 +464,7 @@
 {"key":"1642","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
 {"key":"1643","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}
 {"key":"1644","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
-{"key":"1645","src":"28561010048a4324","status":"draft","text":"Waktu recast ability berikutnya berkurang."}
+{"key":"1645","src":"28561010048a4324","status":"draft","text":"Cooldown ability berikutnya berkurang."}
 {"key":"1646","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"1647","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
 {"key":"1648","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}

@@ -124,7 +124,7 @@
 {"key":"2712","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
 {"key":"2713","src":"19b28d5ceecf962a","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Redraw<edgecolortype(0)><colortype(0)>."}
 {"key":"2714","src":"eabd8f307b61bcdf","status":"draft","text":"MP pulih secara bertahap."}
-{"key":"2715","src":"893269809202e13b","status":"draft","text":"Waktu cast dan recast spell serta jeda auto-attack berkurang."}
+{"key":"2715","src":"893269809202e13b","status":"draft","text":"Waktu cast dan cooldown spell serta jeda auto-attack berkurang."}
 {"key":"2716","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
 {"key":"2717","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"2718","src":"e604cdb041e74647","status":"draft","text":"Memulihkan HP saat durasi efek habis atau saat astrologian pemberi efek ini menggunakan <colortype(500)><edgecolortype(501)>Microcosmos<edgecolortype(0)><colortype(0)>. Potensi pemulihan tergantung damage yang diterima dan diakumulasi selama efek aktif."}
@@ -243,7 +243,7 @@
 {"key":"2842","src":"32ddc784f81597e9","status":"draft","text":"Terdorong untuk menghadap ke belakang."}
 {"key":"2843","src":"1b081187e58033c1","status":"draft","text":"Enmity meningkat."}
 {"key":"2844","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
-{"key":"2845","src":"9493cf76c83ffb59","status":"draft","text":"<colortype(500)><edgecolortype(501)>Harpe<edgecolortype(0)><colortype(0)> berikutnya dirapal seketika dan akan mengurangi waktu recast <colortype(500)><edgecolortype(501)>Hell's Ingress<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Hell's Egress<edgecolortype(0)><colortype(0)>."}
+{"key":"2845","src":"9493cf76c83ffb59","status":"draft","text":"<colortype(500)><edgecolortype(501)>Harpe<edgecolortype(0)><colortype(0)> berikutnya dirapal seketika dan akan mengurangi cooldown <colortype(500)><edgecolortype(501)>Hell's Ingress<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Hell's Egress<edgecolortype(0)><colortype(0)>."}
 {"key":"2846","src":"ebd85d0fa5175bd1","status":"draft","text":"Spell serangan berikutnya yang dirapal akan disimpan dalam ingatan."}
 {"key":"2847","src":"13cf743f914fc2bc","status":"draft","text":"Spell yang dirapal selama <colortype(506)><edgecolortype(507)>Whispered Incantation<edgecolortype(0)><colortype(0)> telah disimpan dalam ingatan dan bisa dirapal seketika."}
 {"key":"2848","src":"aecc7b5e333d3441","status":"draft","text":"Area efek serangan berikutnya akan dibalik."}
@@ -260,7 +260,7 @@
 {"key":"2861","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
 {"key":"2862","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
 {"key":"2863","src":"3dccd86090ba569d","status":"draft","text":"Tubuh dirasuki avatar."}
-{"key":"2864","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan recast weaponskill dan spell bertambah."}
+{"key":"2864","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell bertambah."}
 {"key":"2865","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
 {"key":"2866","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
 {"key":"2867","src":"fa82ce46d9e5e172","status":"draft","text":"Aksi tertentu sedang diperkuat."}
@@ -278,7 +278,7 @@
 {"key":"2879","src":"1b081187e58033c1","status":"draft","text":"Enmity meningkat."}
 {"key":"2880","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
 {"key":"2882","src":"2e5b528d0048c2d0","status":"draft","text":"Damage fisik yang diterima meningkat."}
-{"key":"2883","src":"f59fd9ed2d216595","status":"draft","text":"Jeda auto-attack serta waktu cast dan recast weaponskill dan spell bertambah."}
+{"key":"2883","src":"f59fd9ed2d216595","status":"draft","text":"Jeda auto-attack serta waktu cast dan cooldown weaponskill dan spell bertambah."}
 {"key":"2884","src":"2393e777dc8fb752","status":"draft","text":"Regenerasi alami HP ditiadakan."}
 {"key":"2885","src":"a6a4da3e763970be","status":"draft","text":"Terlilit rantai yang mengikatmu makin erat pada sekutu di dekatmu."}
 {"key":"2886","src":"a6a4da3e763970be","status":"draft","text":"Terlilit rantai yang mengikatmu makin erat pada sekutu di dekatmu."}
@@ -376,7 +376,7 @@
 {"key":"2992","src":"8a50517fecb44837","status":"draft","text":"Dikuasai kenangan putus asa Meteion. Akan melancarkan Benevolence saat efek ini habis."}
 {"key":"2993","src":"1dc08311f4253c37","status":"draft","text":"Terbelenggu ikatan putus asa dan menerima damage berkala."}
 {"key":"2994","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"2995","src":"08961445f2f772df","status":"draft","text":"Kecepatan gerak meningkat, sementara waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2995","src":"08961445f2f772df","status":"draft","text":"Kecepatan gerak meningkat, sementara waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"2996","src":"82d5b4f3f946f2a0","status":"draft","text":"Kecepatan gerak meningkat drastis."}
 {"key":"2997","src":"82d5b4f3f946f2a0","status":"draft","text":"Kecepatan gerak meningkat drastis."}
 {"key":"2998","src":"d2d49be41462c809","status":"draft","text":"Resistansi elemen petir berkurang drastis."}
@@ -513,13 +513,13 @@
 {"key":"3135","src":"ef0d6e291c0e3970","status":"draft","text":"Resistansi Light berkurang."}
 {"key":"3136","src":"2f054cf3ddbfd084","status":"draft","text":"Resistansi Dark berkurang."}
 {"key":"3137","src":"e055aae5d36e2dc1","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Pitch Perfect<edgecolortype(0)><colortype(0)>."}
-{"key":"3138","src":"eb9f51b5792403ad","status":"draft","text":"Waktu cast dan recast weaponskill berkurang, sementara damage yang diberikan anggota party di sekitar meningkat."}
+{"key":"3138","src":"eb9f51b5792403ad","status":"draft","text":"Waktu cast dan cooldown weaponskill berkurang, sementara damage yang diberikan anggota party di sekitar meningkat."}
 {"key":"3139","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"3140","src":"eb9f51b5792403ad","status":"draft","text":"Waktu cast dan recast weaponskill berkurang, sementara damage yang diberikan anggota party di sekitar meningkat."}
+{"key":"3140","src":"eb9f51b5792403ad","status":"draft","text":"Waktu cast dan cooldown weaponskill berkurang, sementara damage yang diberikan anggota party di sekitar meningkat."}
 {"key":"3141","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"3142","src":"a2804d82b1262be6","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Blast Arrow<edgecolortype(0)><colortype(0)>."}
 {"key":"3143","src":"3d8c0b73b58f908d","status":"draft","text":"Menangkal status merugikan yang bisa dihapus dengan <colortype(500)><edgecolortype(501)>Purify<edgecolortype(0)><colortype(0)>."}
-{"key":"3144","src":"879448678e788395","status":"draft","text":"Waktu cast dan recast weaponskill berkurang. Meningkatkan damage dirimu dan anggota party di sekitar, sekaligus menaikkan kecepatan gerak dan mengisi limit gauge secara bertahap."}
+{"key":"3144","src":"879448678e788395","status":"draft","text":"Waktu cast dan cooldown weaponskill berkurang. Meningkatkan damage dirimu dan anggota party di sekitar, sekaligus menaikkan kecepatan gerak dan mengisi limit gauge secara bertahap."}
 {"key":"3145","src":"2c457d16923dc16b","status":"draft","text":"Damage yang diberikan dan kecepatan gerak meningkat. Limit gauge terisi secara bertahap."}
 {"key":"3148","src":"4d62b6e4f409c2ba","status":"draft","text":"Senjata api menghasilkan panas. Menjadi <colortype(506)><edgecolortype(507)>Overheated<edgecolortype(0)><colortype(0)> saat terkumpul 3 stack."}
 {"key":"3149","src":"28aa01103e447eac","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Blazing Shot<edgecolortype(0)><colortype(0)>. Kecepatan gerak juga meningkat."}
@@ -557,7 +557,7 @@
 {"key":"3183","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"3184","src":"ce25d721240c0975","status":"draft","text":"Menerima damage berkala."}
 {"key":"3185","src":"c0f7e3ff20c891a6","status":"draft","text":"HP maksimum meningkat."}
-{"key":"3186","src":"df81b992b72c1644","status":"draft","text":"Pelindung sihir menangkal damage. Waktu cast dan recast weaponskill berkurang, sementara kecepatan gerak meningkat."}
+{"key":"3186","src":"df81b992b72c1644","status":"draft","text":"Pelindung sihir menangkal damage. Waktu cast dan cooldown weaponskill berkurang, sementara kecepatan gerak meningkat."}
 {"key":"3187","src":"fe1863e007d7a04f","status":"draft","text":"Sihir keji mencemari tanah dan memberikan damage elemen tanah pada siapa pun yang menginjaknya."}
 {"key":"3188","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"3189","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
@@ -754,7 +754,7 @@
 {"key":"3399","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
 {"key":"3400","src":"cb200d120a3cf3fe","status":"draft","text":"Ditumpangi parasit glossal, yang akan menguasai tubuh saat efek ini habis."}
 {"key":"3401","src":"9aff25d844258483","status":"draft","text":"HP maksimum berkurang."}
-{"key":"3402","src":"c6be597d5b3a7612","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang. Kecepatan gerak juga meningkat."}
+{"key":"3402","src":"c6be597d5b3a7612","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang. Kecepatan gerak juga meningkat."}
 {"key":"3403","src":"2f4b90d422d91fff","status":"draft","text":"Kartu <colortype(506)><edgecolortype(507)>Bole<edgecolortype(0)><colortype(0)> telah diambil."}
 {"key":"3404","src":"fcc6065ddade4e7b","status":"draft","text":"Kartu <colortype(506)><edgecolortype(507)>Arrow<edgecolortype(0)><colortype(0)> telah diambil."}
 {"key":"3405","src":"930d1a60d7de7dcd","status":"draft","text":"Pelindung menangkal damage."}
@@ -814,7 +814,7 @@
 {"key":"3461","src":"e7ae65baf7eebb96","status":"draft","text":"Kicauan burung tanpa henti memecah pikiran, sehingga semua aksi tidak bisa digunakan."}
 {"key":"3462","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
 {"key":"3463","src":"eec9f14d72f02853","status":"draft","text":"Saraf yang mati rasa kadang membuatmu tidak bisa menggunakan aksi."}
-{"key":"3464","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah."}
+{"key":"3464","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack bertambah."}
 {"key":"3465","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
 {"key":"3466","src":"defb8d72912ae15c","status":"draft","text":"Rasa kantuk yang hebat membuatmu tidak bisa menggunakan aksi."}
 {"key":"3467","src":"82ec519e3a6b3fe6","status":"draft","text":"Kewalahan dan sama sekali tidak bisa bertindak."}
@@ -843,7 +843,7 @@
 {"key":"3490","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"3491","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"3492","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
-{"key":"3493","src":"d1f69dcc0879965e","status":"draft","text":"Jeda auto-attack serta waktu cast dan recast weaponskill dan spell bertambah."}
+{"key":"3493","src":"d1f69dcc0879965e","status":"draft","text":"Jeda auto-attack serta waktu cast dan cooldown weaponskill dan spell bertambah."}
 {"key":"3494","src":"544035ec6d5478b4","status":"draft","text":"Kegelapan yang merayap menurunkan akurasi."}
 {"key":"3495","src":"dabac8ce0bcf17ca","status":"draft","text":"Menjadi sasaran peluncuran missile kyrios. Serangan yang ditentukan akan terjadi saat efek ini habis."}
 {"key":"3496","src":"dabac8ce0bcf17ca","status":"draft","text":"Menjadi sasaran peluncuran missile kyrios. Serangan yang ditentukan akan terjadi saat efek ini habis."}
@@ -958,7 +958,7 @@
 {"key":"3613","src":"ea649b75bd9a733a","status":"draft","text":"Hangat dan segar berkat semangkuk kari pedas."}
 {"key":"3614","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"3615","src":"1b081187e58033c1","status":"draft","text":"Enmity meningkat."}
-{"key":"3616","src":"d3195fbb29502246","status":"draft","text":"Waktu recast berkurang, sehingga shuriken bisa dilemparkan bertubi-tubi."}
+{"key":"3616","src":"d3195fbb29502246","status":"draft","text":"Cooldown berkurang, sehingga shuriken bisa dilemparkan bertubi-tubi."}
 {"key":"3617","src":"a8acb93d1093ec8e","status":"draft","text":"Kebal terhadap entropifaction."}
 {"key":"3618","src":"8080745e64dab7a6","status":"draft","text":"Tidak terpengaruh sentuhan orang dengan faktor tidak stabil."}
 {"key":"3619","src":"2f054cf3ddbfd084","status":"draft","text":"Resistansi Dark berkurang."}

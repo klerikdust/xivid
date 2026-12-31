@@ -49,6 +49,8 @@ internal static partial class Corpus
         ["Status"] = new("Status", 1, TextKind.StatusDescription, "Status"),
         ["AozActionTransient"] = new("AozActionTransient", 1, TextKind.Spellbook, "Action") { NamesBy = "AozAction" },
         ["AozActionTransient.Details"] = new("AozActionTransient", 0, TextKind.Spellbook, "Action") { NamesBy = "AozAction" },
+        ["Addon.SkillTooltip"] = new("Addon", 0, TextKind.SkillLabel, "Addon"),
+        ["ActionCategory"] = new("ActionCategory", 0, TextKind.SkillLabel, "ActionCategory"),
     };
 
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web)

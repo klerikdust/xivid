@@ -40,7 +40,7 @@ Not included: idle NPC chatter, FATEs, sidequests, class quests and the interfac
 
 1. Everything on or off.
 2. **Packs**, which decide what content is translated, such as *A Realm Reborn / Main story / Limsa Lominsa*. Each job's skills are a pack of their own, under the expansion that added the job, and its PvP skills are another. Buffs and debuffs are one pack per expansion. The window folds the packs by expansion and by group.
-3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, trait descriptions, buffs and debuffs, the blue magic spellbook. A client that is not in English has one more: English skill names.
+3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, skill types and tooltip labels, trait descriptions, buffs and debuffs, the blue magic spellbook. A client that is not in English has one more: English skill names.
 4. Reviewed lines only.
 5. Mark drafts on screen, which puts a small symbol before each unreviewed line.
 
@@ -82,8 +82,11 @@ One line of text per row, so a review shows exactly what changed:
   | `PetAction.jsonl`, `BuddyAction.jsonl` | orders to a pet and to the companion chocobo |
   | `AozActionTransient.jsonl`, `AozActionTransient.Details.jsonl` | the blue mage's spellbook: the story of a spell, and its type, aspect and rank |
   | `XBMPet.First.jsonl`, `XBMPet.Second.jsonl` | the two skills of each beastmaster familiar |
+  | `Addon.SkillTooltip.jsonl` | the labels in a skill's tooltip, such as range and cast, and the unit after a time |
+  | `ActionCategory.jsonl` | the type of a skill |
 
 - Skills that several jobs share, such as role actions and limit breaks, are in `corpus/arr/skills/role-actions/`, and the PvP ones in `corpus/arr/pvp/role-actions/`. No line is in two packs.
+- `Addon` is the game's list of interface texts. The rows in `Addon.SkillTooltip.jsonl` are the ones the game's tooltip code asks for, so other windows keep theirs. The game puts most of them in again each time a tooltip opens. Three are part of the window's layout, and the game puts them in only once after login: *Acquired*, *Affinity* and *More: Ctrl+Alt*. The plugin puts those in again itself after every change of the switches, so they need no new login.
 - The game does not say which expansion an effect belongs to, but it adds new ones at the end of the list. So the packs are cut at the first effect of each expansion's new skills: row 725 for Heavensward, 1174 for Stormblood, 1814 for Shadowbringers, 2586 for Endwalker and 3645 for Dawntrail.
 - Some effects have only a Japanese text in the English files. They are translated from that. Effects whose text is a stand-in (`_rsv_`) until the server sends the real one are left out.
 - `src` is a fingerprint of the English line. If a patch changes the English, the line stays English until someone looks at it again.

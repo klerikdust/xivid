@@ -12,7 +12,7 @@
 {"key":"3666","src":"83a47549a08af290","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Uncoiled Twinblood<edgecolortype(0)><colortype(0)> meningkat."}
 {"key":"3667","src":"b201596a6f9b3d31","status":"draft","text":"Damage yang diterima dari viper pemberi efek ini meningkat."}
 {"key":"3668","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"3669","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"3669","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"3670","src":"ecb2f5b186bfc79c","status":"draft","text":"Membangkitkan kekuatan leluhur pemburumu."}
 {"key":"3671","src":"7530f717c117d6bc","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Reawaken<edgecolortype(0)><colortype(0)> tanpa biaya <colortype(500)><edgecolortype(501)>Serpent Offerings Gauge<edgecolortype(0)><colortype(0)>."}
 {"key":"3672","src":"ef19cc01f30319b6","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Steel Fangs<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Steel Maw<edgecolortype(0)><colortype(0)> meningkat."}
@@ -20,7 +20,7 @@
 {"key":"3674","src":"e2e2ca173a303d39","status":"draft","text":"Sifat spell pictomancy-mu telah berubah."}
 {"key":"3675","src":"4d9c44ee89115339","status":"draft","text":"Bisa merapal sihir hijau dan kuning."}
 {"key":"3676","src":"0e88d71b39255fb7","status":"draft","text":"Bisa merapal sihir biru dan magenta."}
-{"key":"3679","src":"6afcbb99dd213d42","status":"draft","text":"<colortype(500)><edgecolortype(501)>Rainbow Drip<edgecolortype(0)><colortype(0)> berikutnya dirapal seketika, dan waktu recast-nya berkurang."}
+{"key":"3679","src":"6afcbb99dd213d42","status":"draft","text":"<colortype(500)><edgecolortype(501)>Rainbow Drip<edgecolortype(0)><colortype(0)> berikutnya dirapal seketika, dan cooldown-nya berkurang."}
 {"key":"3680","src":"c8177df12dbac34f","status":"draft","text":"Bisa menggunakan combo palu."}
 {"key":"3681","src":"db27206125d4aaae","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Star Prism<edgecolortype(0)><colortype(0)>."}
 {"key":"3683","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
@@ -29,7 +29,7 @@
 {"key":"3686","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
 {"key":"3687","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
 {"key":"3688","src":"a08d335f8a402600","status":"draft","text":"Starry Muse telah dibentangkan."}
-{"key":"3689","src":"002464acf0711aae","status":"draft","text":"Terilhami <colortype(500)><edgecolortype(501)>Starry Muse<edgecolortype(0)><colortype(0)>, sehingga waktu cast dan recast spell-mu berkurang."}
+{"key":"3689","src":"002464acf0711aae","status":"draft","text":"Terilhami <colortype(500)><edgecolortype(501)>Starry Muse<edgecolortype(0)><colortype(0)>, sehingga waktu cast dan cooldown spell-mu berkurang."}
 {"key":"3690","src":"58bca0f0a5332b80","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Subtractive Palette<edgecolortype(0)><colortype(0)> tanpa biaya."}
 {"key":"3691","src":"4a4fe6baf20dd90c","status":"draft","text":"Satu stack <colortype(506)><edgecolortype(507)>White Paint<edgecolortype(0)><colortype(0)> telah diubah menjadi <colortype(506)><edgecolortype(507)>Black Paint<edgecolortype(0)><colortype(0)>."}
 {"key":"3692","src":"aeb1e566a1bbd089","status":"draft","text":"Racun kuat perlahan menguras HP dan mengurangi pemulihan HP."}
@@ -391,7 +391,7 @@
 {"key":"4107","src":"29c2c03baea5f05f","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Clawed Muse<edgecolortype(0)><colortype(0)>."}
 {"key":"4108","src":"17fb1ffc106a52cd","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Fanged Muse<edgecolortype(0)><colortype(0)>."}
 {"key":"4109","src":"465827f3aace17bc","status":"draft","text":"Damage yang diberikan dan potensi aksi pemulihan HP meningkat."}
-{"key":"4110","src":"9ebd289e984e0c31","status":"draft","text":"Waktu cast dan recast spell berkurang. Kecepatan gerak juga meningkat."}
+{"key":"4110","src":"9ebd289e984e0c31","status":"draft","text":"Waktu cast dan cooldown spell berkurang. Kecepatan gerak juga meningkat."}
 {"key":"4111","src":"3ff1295c98158737","status":"draft","text":"Damage yang diterima meningkat, sementara HP yang pulih dari aksi penyembuhan berkurang."}
 {"key":"4112","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
 {"key":"4113","src":"6c3a91d633dd4f72","status":"draft","text":"Kecepatan gerak meningkat."}
@@ -402,7 +402,7 @@
 {"key":"4118","src":"db27206125d4aaae","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Star Prism<edgecolortype(0)><colortype(0)>."}
 {"key":"4119","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"4120","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"4121","src":"7b2026b9ff9fa0a2","status":"draft","text":"Waktu recast weaponskill berkurang."}
+{"key":"4121","src":"7b2026b9ff9fa0a2","status":"draft","text":"Cooldown weaponskill berkurang."}
 {"key":"4122","src":"99b77220755aa2d1","status":"draft","text":"Api Valigarmanda perlahan melahapmu, yang menimbulkan damage berkala dan meningkatkan damage yang diterima. Efek ini tidak akan habis hingga Valigarmanda dikalahkan."}
 {"key":"4123","src":"bdb6c967ae5e3e50","status":"draft","text":"Serangan menghasilkan HP setara sebagian damage yang diberikan."}
 {"key":"4124","src":"04ec7b36c6c333bf","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Pom Motif<edgecolortype(0)><colortype(0)>."}
@@ -413,7 +413,7 @@
 {"key":"4129","src":"d0fb1f802c86d473","status":"draft","text":"Terilhami tekad Wuk Lamat yang pantang menyerah dan melampaui segala batas manusia."}
 {"key":"4130","src":"653430db5a53098a","status":"draft","text":"Terkena <colortype(500)><edgecolortype(501)>Absolute Authority<edgecolortype(0)><colortype(0)>. Bergerak saat efek berakhir akan meledakkannya."}
 {"key":"4132","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi."}
-{"key":"4133","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"4133","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"4134","src":"c4f91beebbc73952","status":"draft","text":"Mengambil kuda-kuda tempur terhormat yang akan memengaruhi serangan berikutnya."}
 {"key":"4135","src":"8584b60d400120a6","status":"draft","text":"Mengingat dan menyimpan serangan yang baru saja dilancarkan."}
 {"key":"4136","src":"243d7c56e4b9b1bc","status":"draft","text":"Menyimpan aether elemen di dalam tubuh. Aether itu dilepaskan saat menyerang."}
@@ -515,7 +515,7 @@
 {"key":"4247","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"4248","src":"994e67780788ee85","status":"draft","text":"Waktu terhenti."}
 {"key":"4249","src":"f885e4eb762a8143","status":"draft","text":"Damage yang diberikan dan potensi pemulihan meningkat, sementara damage yang diterima berkurang."}
-{"key":"4250","src":"45f04f9250559d40","status":"draft","text":"Damage yang diberikan dan potensi pemulihan berkurang. Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack juga berkurang."}
+{"key":"4250","src":"45f04f9250559d40","status":"draft","text":"Damage yang diberikan dan potensi pemulihan berkurang. Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack juga berkurang."}
 {"key":"4251","src":"e9a686e6a885d42d","status":"draft","text":"Damage yang diberikan meningkat setiap kali menerima damage."}
 {"key":"4252","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"4253","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
@@ -731,7 +731,7 @@
 {"key":"4475","src":"1ba6e9ca1f1d5f6d","status":"draft","text":"Tidak terpengaruh efek yang mengubah gravitasi pada tubuh."}
 {"key":"4476","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"4477","src":"9fc8516d567ce58d","status":"draft","text":"Semua efek <colortype(506)><edgecolortype(507)>Stun<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Heavy<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Bind<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Silence<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Half-asleep<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Sleep<edgecolortype(0)><colortype(0)>, <colortype(506)><edgecolortype(507)>Deep Freeze<edgecolortype(0)><colortype(0)>, knockback, dan draw-in ditangkal. Kecepatan gerak juga meningkat drastis."}
-{"key":"4478","src":"c6be597d5b3a7612","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang. Kecepatan gerak juga meningkat."}
+{"key":"4478","src":"c6be597d5b3a7612","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang. Kecepatan gerak juga meningkat."}
 {"key":"4479","src":"092858195224d92f","status":"draft","text":"Damage yang diberikan meningkat dan damage yang diterima berkurang."}
 {"key":"4480","src":"fdcc32a27f7bb760","status":"draft","text":"Damage yang diberikan dan potensi semua aksi pemulihan HP berkurang."}
 {"key":"4481","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
@@ -817,7 +817,7 @@
 {"key":"4587","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
 {"key":"4588","src":"f1bff3aeedb1737e","status":"draft","text":"Damage yang diterima dan diberikan meningkat, dan serangan menghasilkan HP setara sebagian damage yang diberikan."}
 {"key":"4589","src":"4064a091694075bf","status":"draft","text":"Status buruk berikutnya yang diterima akan disembuhkan otomatis."}
-{"key":"4590","src":"11dabd8c12b0dd11","status":"draft","text":"Waktu recast ability berkurang, kecuali aksi yang memiliki charge."}
+{"key":"4590","src":"11dabd8c12b0dd11","status":"draft","text":"Cooldown ability berkurang, kecuali aksi yang memiliki charge."}
 {"key":"4591","src":"570495a6449b95f8","status":"draft","text":"Tidak bisa membakar dupa."}
 {"key":"4594","src":"93b0f98d641a49c9","status":"draft","text":"Pasti mati saat hitungan mencapai nol."}
 {"key":"4595","src":"d774acc8b9d96609","status":"draft","text":"Merasa <colortype(506)><edgecolortype(507)>Volant<edgecolortype(0)><colortype(0)>. Menggunakan skill naluriah dengan afinitas <colortype(506)><edgecolortype(507)>Rampant<edgecolortype(0)><colortype(0)> akan memicu combo disengaja."}
@@ -867,7 +867,7 @@
 {"key":"4708","src":"3aa30a9e9f141f8f","status":"draft","text":"Wujud jasmani telah berubah."}
 {"key":"4709","src":"82d5b4f3f946f2a0","status":"draft","text":"Kecepatan gerak meningkat drastis."}
 {"key":"4710","src":"c0f7e3ff20c891a6","status":"draft","text":"HP maksimum meningkat."}
-{"key":"4718","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"4718","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"4719","src":"46dd37a30651ba05","status":"draft","text":"Terbukti menjadi penghantar yang cocok. Serangan tertentu juga akan menimbulkan ledakan plasma."}
 {"key":"4720","src":"abdfc103eade669a","status":"draft","text":"Penguatan aether meningkatkan kekuatan serangan tertentu."}
 {"key":"4722","src":"47fa73aa11fecb26","status":"draft","text":"Mual karena makan buah morbol. Tidak bisa makan lagi hingga efek habis."}
@@ -991,7 +991,7 @@
 {"key":"4855","src":"803dd3fb02178540","status":"draft","text":"Kemenangan berikutnya di dalam Crucible of the Unbroken berpeluang menghasilkan loot melimpah."}
 {"key":"4856","src":"e36f7d7260508f56","status":"draft","text":"Kemenangan berikutnya di dalam Crucible of the Unbroken berpeluang menghasilkan territory token melimpah."}
 {"key":"4857","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
-{"key":"4858","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"4858","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"4859","src":"780d11f676ddec28","status":"draft","text":"Damage fisik yang diberikan meningkat."}
 {"key":"4860","src":"544f23df02441821","status":"draft","text":"Damage sihir yang diberikan meningkat."}
 {"key":"4861","src":"e2a4b4594c3e365f","status":"draft","text":"Peluang critical hit meningkat."}
@@ -1027,7 +1027,7 @@
 {"key":"4959","src":"c98a376c1d6004c4","status":"draft","text":"Resistansi Petrification meningkat."}
 {"key":"4960","src":"ee865199cb26a3de","status":"draft","text":"Resistansi Blind meningkat."}
 {"key":"4961","src":"c87604a0a0db0b6a","status":"draft","text":"Resistansi Poison meningkat."}
-{"key":"4962","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"4962","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"4963","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
 {"key":"4964","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}
 {"key":"4965","src":"f188bb76fbe1ae08","status":"draft","text":"Restu roh salju menangkal damage."}
@@ -1121,7 +1121,7 @@
 {"key":"5198","src":"ed12f392929ac646","status":"draft","text":"Resistansi elemen api, angin, dan petir meningkat."}
 {"key":"5199","src":"09e85064cbeb2400","status":"draft","text":"Resistansi elemen air, tanah, dan es meningkat."}
 {"key":"5314","src":"88d363fa393a9996","status":"draft","text":"Mengisi Molt Python Maximum dengan aether elemen petir. Akan memberikan efek <colortype(506)><edgecolortype(507)>Fission Chamber<edgecolortype(0)><colortype(0)> saat terkumpul 2 stack."}
-{"key":"5315","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"5315","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"5316","src":"dfea9c0489690468","status":"draft","text":"Kebal terhadap sebagian besar serangan sihir untuk satu serangan."}
 {"key":"5317","src":"53bf59c77a12c5a1","status":"draft","text":"Berubah menjadi katak yang sangat ajaib, tetapi tetap saja tidak bisa menggunakan aksi."}
 {"key":"5318","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
@@ -1181,13 +1181,13 @@
 {"key":"5387","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
 {"key":"5388","src":"eec9f14d72f02853","status":"draft","text":"Saraf yang mati rasa kadang membuatmu tidak bisa menggunakan aksi."}
 {"key":"5389","src":"544035ec6d5478b4","status":"draft","text":"Kegelapan yang merayap menurunkan akurasi."}
-{"key":"5390","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"5390","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"5391","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"5392","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}
 {"key":"5393","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
 {"key":"5394","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
 {"key":"5395","src":"3d845284037fa500","status":"draft","text":"Kegembiraan yang memuncak membuat aksi menjadi tak menentu."}
-{"key":"5396","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah."}
+{"key":"5396","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack bertambah."}
 {"key":"5398","src":"7c82539b36e5c529","status":"draft","text":"Ditandai sihir angin yang akan memanggil badai kuat dari timur saat efek ini habis."}
 {"key":"5399","src":"1c89df4a1df6cc3a","status":"draft","text":"Ditandai sihir angin yang akan memanggil badai kuat dari barat saat efek ini habis."}
 {"key":"5400","src":"60a97121299518b6","status":"draft","text":"Berduel dalam pertarungan penentu. Damage dari mereka yang tidak dijuluki Epic Hero ditiadakan."}
@@ -1258,4 +1258,4 @@
 {"key":"5586","src":"1b081187e58033c1","status":"draft","text":"Enmity meningkat."}
 {"key":"5710","src":"ec7b0161becd8cbf","status":"draft","text":"Tidak bisa bergerak."}
 {"key":"5803","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
-{"key":"5804","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah."}
+{"key":"5804","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack bertambah."}

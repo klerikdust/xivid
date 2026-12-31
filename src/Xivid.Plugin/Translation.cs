@@ -23,6 +23,7 @@ internal sealed class Translation(
     IFramework framework,
     ISigScanner scanner,
     IGameInteropProvider interop,
+    IGameGui gui,
     IPluginLog log) : IDisposable
 {
     private GameLayout? _layout;
@@ -163,6 +164,10 @@ internal sealed class Translation(
         if (_hooks?.Rows.Searching != true)
         {
             framework.Update -= Update;
+            if (_hooks is not null)
+            {
+                TooltipLabels.Refresh(gui, log);
+            }
         }
     }
 
@@ -177,6 +182,10 @@ internal sealed class Translation(
     {
         _disposed = true;
         framework.Update -= Update;
-        _hooks?.Dispose();
+        if (_hooks is not null)
+        {
+            _hooks.Dispose();
+            TooltipLabels.Refresh(gui, log);
+        }
     }
 }

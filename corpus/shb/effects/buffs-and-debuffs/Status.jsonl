@@ -114,7 +114,7 @@
 {"key":"1928","src":"0246e84b2bbde7bd","status":"draft","text":"Medan petir halus meretih di sekeliling tubuh, yang meningkatkan pertahanan."}
 {"key":"1929","src":"cd7a7083516a20ac","status":"draft","text":"Melepaskan Light yang terperangkap di dalam dirimu untuk menentang Darkness."}
 {"key":"1931","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
-{"key":"1932","src":"adecbfa513329ac4","status":"draft","text":"Jeda auto-attack serta waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"1932","src":"adecbfa513329ac4","status":"draft","text":"Jeda auto-attack serta waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"1933","src":"a9a978ed78f818c8","status":"draft","text":"Menyanyikan <colortype(500)><edgecolortype(501)>Mage's Ballad<edgecolortype(0)><colortype(0)> atau <colortype(500)><edgecolortype(501)>Wanderer's Minuet<edgecolortype(0)><colortype(0)> akan memberikan efek <colortype(506)><edgecolortype(507)>Army's Muse<edgecolortype(0)><colortype(0)>."}
 {"key":"1934","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"1935","src":"b0bdf23fc99a66d0","status":"draft","text":"Perlengkapan basah kuyup mengurangi kecepatan gerak."}
@@ -143,7 +143,7 @@
 {"key":"1959","src":"cac193b75327137c","status":"draft","text":"Menerima perintah untuk mundur. Perintah dijalankan saat status hilang."}
 {"key":"1960","src":"bd6b26031727170a","status":"draft","text":"Menerima perintah untuk bergerak ke kiri. Perintah dijalankan saat status hilang."}
 {"key":"1961","src":"82655550e697dfcd","status":"draft","text":"Menerima perintah untuk bergerak ke kanan. Perintah dijalankan saat status hilang."}
-{"key":"1962","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"1962","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"1963","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan aksi."}
 {"key":"1964","src":"3751cc3f140fe26f","status":"draft","text":"Pet telah diberi perintah aksi."}
 {"key":"1965","src":"3751cc3f140fe26f","status":"draft","text":"Pet telah diberi perintah aksi."}
@@ -205,7 +205,7 @@
 {"key":"2021","src":"520bce03ce1b057f","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Fan Dance III<edgecolortype(0)><colortype(0)>."}
 {"key":"2022","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"2023","src":"8960e92212816323","status":"draft","text":"Larut dalam tarian dan hanya bisa menggunakan aksi step, aksi tambahan, <colortype(500)><edgecolortype(501)>Head Graze<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Bolt<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Medical Kit<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Standard Finish<edgecolortype(0)><colortype(0)>, dan <colortype(500)><edgecolortype(501)>En Avant<edgecolortype(0)><colortype(0)>."}
-{"key":"2024","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2024","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"2025","src":"fbc38151bbe8c2a9","status":"draft","text":"<colortype(500)><edgecolortype(501)>Esprit Gauge<edgecolortype(0)><colortype(0)> bertambah saat kamu atau anggota party yang menjadi <colortype(506)><edgecolortype(507)>Dance Partner<edgecolortype(0)><colortype(0)>-mu menggunakan weaponskill atau merapal spell."}
 {"key":"2026","src":"aca639e3a4355bea","status":"draft","text":"Berbagi efek aksi tertentu dengan satu anggota party."}
 {"key":"2027","src":"b9fb0aa0bb2c9123","status":"draft","text":"Ikut menerima efek aksi tertentu yang digunakan rekan dancer-mu."}
@@ -225,13 +225,13 @@
 {"key":"2041","src":"fdcc32a27f7bb760","status":"draft","text":"Damage yang diberikan dan potensi semua aksi pemulihan HP berkurang."}
 {"key":"2042","src":"e996a27c4068986c","status":"draft","text":"HP pulih secara bertahap."}
 {"key":"2043","src":"f339ffb18ef89cc9","status":"draft","text":"Pelindung aether menahan damage."}
-{"key":"2044","src":"301101efc943f060","status":"draft","text":"Waktu cast dan recast spell berkurang.<br><colortype(500)><edgecolortype(501)>Helios<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Aspected Helios<edgecolortype(0)><colortype(0)>, sementara <colortype(500)><edgecolortype(501)>Benefic<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Aspected Benefic<edgecolortype(0)><colortype(0)>."}
+{"key":"2044","src":"301101efc943f060","status":"draft","text":"Waktu cast dan cooldown spell berkurang.<br><colortype(500)><edgecolortype(501)>Helios<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Aspected Helios<edgecolortype(0)><colortype(0)>, sementara <colortype(500)><edgecolortype(501)>Benefic<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Aspected Benefic<edgecolortype(0)><colortype(0)>."}
 {"key":"2045","src":"bac80525549599bc","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"2046","src":"a91b1c4507755e43","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"2047","src":"69c0a6e6459f13ac","status":"draft","text":"Serum yang tidak enak tetapi manjur memberikan resistansi terhadap efek dream powder."}
 {"key":"2048","src":"e53cd43de26a3b9a","status":"draft","text":"<colortype(500)><edgecolortype(501)>Cascade<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Reverse Cascade<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Fountain<edgecolortype(0)><colortype(0)> meningkat menjadi <colortype(500)><edgecolortype(501)>Fountainfall<edgecolortype(0)><colortype(0)>."}
 {"key":"2049","src":"09b1114235c6e038","status":"draft","text":"Larut dalam tarian dan hanya bisa menggunakan aksi step, aksi tambahan, <colortype(500)><edgecolortype(501)>Technical Finish<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>En Avant<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Head Graze<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Bolt<edgecolortype(0)><colortype(0)>, dan <colortype(500)><edgecolortype(501)>Medical Kit<edgecolortype(0)><colortype(0)>."}
-{"key":"2050","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2050","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"2051","src":"caa73aee06d3be5f","status":"draft","text":"<colortype(500)><edgecolortype(501)>Esprit Gauge<edgecolortype(0)><colortype(0)> bertambah saat kamu atau anggota party menggunakan weaponskill atau merapal spell."}
 {"key":"2052","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"2053","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
@@ -288,7 +288,7 @@
 {"key":"2110","src":"bae3829f12d39b28","status":"draft","text":"Kegelapan pekat menyebar dari tempatmu berdiri. <colortype(500)><edgecolortype(501)>Ancient Circle<edgecolortype(0)><colortype(0)> akan aktif saat efek ini habis."}
 {"key":"2111","src":"c13efc65f4b1f0db","status":"draft","text":"Ditandai sebagai mangsa. Anggota party yang kamu dekati akan ditandai menggantikanmu."}
 {"key":"2112","src":"c13efc65f4b1f0db","status":"draft","text":"Ditandai sebagai mangsa. Anggota party yang kamu dekati akan ditandai menggantikanmu."}
-{"key":"2113","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2113","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"2114","src":"19d152c2be9def52","status":"draft","text":"Kulit yang mengeras menyerap damage."}
 {"key":"2115","src":"694b167e2bd34e08","status":"draft","text":"Intelligence dan mind berkurang."}
 {"key":"2116","src":"e6e1e12b15723b61","status":"draft","text":"Satu anggota party sedang melindungimu."}
@@ -353,14 +353,14 @@
 {"key":"2177","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"2178","src":"b5dd83a9e125b68d","status":"draft","text":"Damage yang diterima berkurang, sementara HP yang pulih dari aksi penyembuhan meningkat. Kecepatan gerak juga meningkat."}
 {"key":"2179","src":"5a1db54d244726c8","status":"draft","text":"Manuver bertahan yang sangat efektif menangkal damage."}
-{"key":"2180","src":"7b2026b9ff9fa0a2","status":"draft","text":"Waktu recast weaponskill berkurang."}
+{"key":"2180","src":"7b2026b9ff9fa0a2","status":"draft","text":"Cooldown weaponskill berkurang."}
 {"key":"2181","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
 {"key":"2182","src":"6109683103049ef4","status":"draft","text":"HP pulih secara otomatis saat turun di bawah batas tertentu atau saat durasi efek habis."}
 {"key":"2183","src":"d71f3e7de3e59e8b","status":"draft","text":"Pelindung sihir menangkal damage."}
 {"key":"2184","src":"fe41cdf4bdb329d8","status":"draft","text":"Memberikan damage balasan setiap kali diserang."}
 {"key":"2185","src":"aae3071b3fb0b64f","status":"draft","text":"Menerima damage lebih besar dari pengguna <colortype(500)><edgecolortype(501)>Feint<edgecolortype(0)><colortype(0)> ini."}
 {"key":"2186","src":"89728922b98b06a7","status":"draft","text":"Weaponskill berikutnya memberikan damage lebih besar."}
-{"key":"2187","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan recast weaponskill dan spell bertambah."}
+{"key":"2187","src":"524a6bf751ac7bfd","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell bertambah."}
 {"key":"2188","src":"5ee17daa90279aa6","status":"draft","text":"Potensi semua aksi pemulihan HP meningkat."}
 {"key":"2189","src":"797b325db8a90cc0","status":"draft","text":"Efisiensi aksi <colortype(500)><edgecolortype(501)>Touch<edgecolortype(0)><colortype(0)> meningkat."}
 {"key":"2190","src":"f0d6bee9c1c589d7","status":"draft","text":"Siap berhenti tepat sebelum synthesis selesai."}
@@ -384,7 +384,7 @@
 {"key":"2211","src":"86a820a473b76757","status":"draft","text":"Dilanda rasa kehilangan yang tak bisa dijelaskan. Serangan tidak berpengaruh pada target dengan Blind to Grief."}
 {"key":"2212","src":"2e2e852c04e24c9c","status":"draft","text":"Suhu tubuh naik 2 tingkat di atas normal."}
 {"key":"2213","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
-{"key":"2214","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2214","src":"e91cb9fcdc18e837","status":"draft","text":"Waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"2215","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"2216","src":"e2a4b4594c3e365f","status":"draft","text":"Peluang critical hit meningkat."}
 {"key":"2217","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
@@ -415,7 +415,7 @@
 {"key":"2243","src":"6e3d84efa182dc4f","status":"draft","text":"Terkena sihir pemindah. Saat efek ini berakhir, kamu terkena Stun, lalu dipaksa bergerak ke kanan."}
 {"key":"2244","src":"0e38513dac60e0c5","status":"draft","text":"Kawanan sin eater telah berwujud siklon."}
 {"key":"2245","src":"45262724f01e9f26","status":"draft","text":"Ramuh mengutukmu untuk melepaskan ledakan damage elemen petir secara berkala. Saat efek ini habis, kamu akan terkena Panic."}
-{"key":"2246","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack bertambah."}
+{"key":"2246","src":"3bd817a9731275e5","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack bertambah."}
 {"key":"2247","src":"ed622e3488f47cba","status":"draft","text":"Batu penunjuk arah bagi kawanan sin eater. Saat efek ini habis, kamu akan terkena Stun."}
 {"key":"2248","src":"cdc95fadaf3f7443","status":"draft","text":"Resistansi hantaman berkurang."}
 {"key":"2249","src":"2bfa3fae2ce2ebb1","status":"draft","text":"Tidak bisa menjaga keseimbangan. Damage yang diterima meningkat."}
@@ -459,7 +459,7 @@
 {"key":"2291","src":"630e60b12cf1b29d","status":"draft","text":"Menyandang cap pemicu demam. Suhu tubuh akan naik 2 tingkat saat efek ini habis."}
 {"key":"2292","src":"995030c2f16c753f","status":"draft","text":"Menyandang cap pemicu dingin. Suhu tubuh akan turun 1 tingkat saat efek ini habis."}
 {"key":"2293","src":"82d5b4f3f946f2a0","status":"draft","text":"Kecepatan gerak meningkat drastis."}
-{"key":"2294","src":"f166442c19a64b79","status":"draft","text":"Kemampuan G-Warrior diperkuat, sehingga waktu cast dan recast weaponskill berkurang dan kecepatan gerak meningkat. Mode ini menguras HP secara bertahap."}
+{"key":"2294","src":"f166442c19a64b79","status":"draft","text":"Kemampuan G-Warrior diperkuat, sehingga waktu cast dan cooldown weaponskill berkurang dan kecepatan gerak meningkat. Mode ini menguras HP secara bertahap."}
 {"key":"2295","src":"23071cf4fd4026ef","status":"draft","text":"G-Warrior dilindungi pelindung aether, sehingga damage yang diterima berkurang. Mode ini menguras EP secara bertahap."}
 {"key":"2296","src":"085e763b227a2ad8","status":"draft","text":"Menyandang cap pemicu dingin. Suhu tubuh akan turun 2 tingkat saat efek ini habis."}
 {"key":"2297","src":"c2348c88971f5f7d","status":"draft","text":"Suhu entropic blade naik 1 tingkat."}
@@ -496,7 +496,7 @@
 {"key":"2328","src":"b89e45eb9ca22049","status":"draft","text":"Damage yang diterima meningkat, tetapi keyakinanmu menguat setiap kali diserang. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Unyielding Defense<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Unyielding Defense: Damage yang diterima berkurang."}
 {"key":"2329","src":"88a8bf44cbd2c48d","status":"draft","text":"Damage yang diberikan berkurang, tetapi tekadmu menguat setiap kali diserang. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Unyielding Defense<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Unyielding Defense: Damage yang diterima berkurang."}
 {"key":"2330","src":"286e8d782fa6fc1e","status":"draft","text":"Kamu meluangkan waktu untuk menenangkan pikiran, dan makin jernih seiring waktu. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Limitless Grace<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Limitless Grace: Potensi aksi pemulihan HP meningkat, sementara biaya MP berkurang."}
-{"key":"2331","src":"534e9fffefb4b125","status":"draft","text":"Damage yang diterima naik, tetapi indramu menajam setiap menghindari serangan. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Transcendent Finesse<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Transcendent Finesse: Peluang critical hit meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2331","src":"534e9fffefb4b125","status":"draft","text":"Damage yang diterima naik, tetapi indramu menajam setiap menghindari serangan. Pada stack maksimum, kibarkan <colortype(506)><edgecolortype(507)>Banner of Transcendent Finesse<edgecolortype(0)><colortype(0)>.<br>Efek Banner of Transcendent Finesse: Peluang critical hit meningkat, sementara waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"2332","src":"ff6d1e214c104ff0","status":"draft","text":"Meningkatkan damage yang diberikan sambil menguras MP sendiri."}
 {"key":"2333","src":"13efdf420ca6145b","status":"draft","text":"Damage fisik yang diterima berkurang."}
 {"key":"2334","src":"e795edf457a8a2fd","status":"draft","text":"Damage sihir yang diterima berkurang."}
@@ -514,12 +514,12 @@
 {"key":"2346","src":"765c3d0e07cbeeff","status":"draft","text":"Damage yang diberikan dan peluang critical hit meningkat."}
 {"key":"2347","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"2348","src":"86b1a41805a8f5f4","status":"draft","text":"Merenungkan kenangan mereka yang gugur. Siap menggunakan lost action tertentu."}
-{"key":"2349","src":"92fdb83736b87a46","status":"draft","text":"Peluang critical hit meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2349","src":"92fdb83736b87a46","status":"draft","text":"Peluang critical hit meningkat, sementara waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"2350","src":"c5132d78d86ea450","status":"draft","text":"Sebidang tanah telah diberi perlindungan, yang mengurangi damage yang diterima semua orang di dalamnya."}
 {"key":"2351","src":"5d4fe4121a71b905","status":"draft","text":"Damage yang diterima berkurang drastis."}
 {"key":"2352","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"2353","src":"e6823766b6a15d67","status":"draft","text":"Potensi semua aksi pemulihan HP meningkat, sementara biaya MP berkurang."}
-{"key":"2354","src":"cc6cbfd176d51702","status":"draft","text":"Peluang critical hit meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2354","src":"cc6cbfd176d51702","status":"draft","text":"Peluang critical hit meningkat, sementara waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"2355","src":"0fd5b005b86c67eb","status":"draft","text":"Ada peluang bangkit otomatis saat KO."}
 {"key":"2356","src":"9d0d573561df6387","status":"draft","text":"Enmity meningkat dan damage yang diterima berkurang."}
 {"key":"2357","src":"533922f9e53bfa99","status":"draft","text":"Semua kelemahan telah terdeteksi. Setiap damage yang diterima akan parah."}
@@ -540,9 +540,9 @@
 {"key":"2373","src":"141c8cd9a3594591","status":"draft","text":"Dicap dengan tanda kefanaan. Damage yang diberikan berkurang. Terlalu banyak stack berarti KO."}
 {"key":"2374","src":"d96beaf42e1bce16","status":"draft","text":"Regenerasi EP terhenti."}
 {"key":"2375","src":"f4b4175dc6bdfd00","status":"draft","text":"Lebih mudah terbakar karena efek tarian api."}
-{"key":"2376","src":"ae740765c36a969b","status":"draft","text":"Bisa merapal hingga 5 spell berturut-turut tanpa waktu recast."}
+{"key":"2376","src":"ae740765c36a969b","status":"draft","text":"Bisa merapal hingga 5 spell berturut-turut tanpa cooldown."}
 {"key":"2377","src":"4ac135bf6e79979d","status":"draft","text":"Saber dialiri sihir."}
-{"key":"2378","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2378","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"2379","src":"d3551ca736bca101","status":"draft","text":"Beroperasi di luar kondisi tempur biasa."}
 {"key":"2380","src":"dc4659fc60ed30b8","status":"draft","text":"Gairah tempur membuatmu makin haus pertarungan. Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
 {"key":"2381","src":"10b31903cf4e2512","status":"draft","text":"Menerima perintah untuk maju. Perintah dijalankan saat status hilang."}
@@ -600,7 +600,7 @@
 {"key":"2441","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"2442","src":"eec27c729fe351a3","status":"draft","text":"Damage yang diberikan berkurang."}
 {"key":"2443","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
-{"key":"2444","src":"66444d7d99f78b41","status":"draft","text":"Peluang critical hit dan damage yang diberikan meningkat, sementara waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"2444","src":"66444d7d99f78b41","status":"draft","text":"Peluang critical hit dan damage yang diberikan meningkat, sementara waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"2445","src":"e8cd6971045c58f1","status":"draft","text":"Memegang pedang."}
 {"key":"2446","src":"95990c27980b90ce","status":"draft","text":"Memegang perisai."}
 {"key":"2447","src":"6e808ce34778e262","status":"draft","text":"Hukum gravitasi terbalik. Yang berat menjadi ringan, dan yang ringan menjadi berat."}
@@ -713,12 +713,12 @@
 {"key":"2564","src":"5c10d022d583cae8","status":"draft","text":"Kebal terhadap sebagian besar serangan. Damage yang diberikan meningkat."}
 {"key":"2565","src":"a98da75d090c2079","status":"draft","text":"Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
 {"key":"2566","src":"a98da75d090c2079","status":"draft","text":"Damage yang diberikan meningkat, sementara damage yang diterima berkurang."}
-{"key":"2567","src":"7d03a1322a6b8572","status":"draft","text":"HP dan MP pulih secara bertahap. Damage yang diberikan meningkat dan waktu recast ability berkurang."}
+{"key":"2567","src":"7d03a1322a6b8572","status":"draft","text":"HP dan MP pulih secara bertahap. Damage yang diberikan meningkat dan cooldown ability berkurang."}
 {"key":"2568","src":"aee6505851e881b7","status":"draft","text":"Peluang mendapat ikan besar saat memancing meningkat."}
 {"key":"2569","src":"844eb84e0e9dc6ec","status":"draft","text":"Laju regenerasi GP meningkat."}
 {"key":"2570","src":"357d7c19f63d133d","status":"draft","text":"Peluang memicu spectral current meningkat."}
 {"key":"2571","src":"02ebcc0af9e1d810","status":"draft","text":"Satu arcanum diambil dari dek sesuai kehendak nasib."}
-{"key":"2572","src":"ec863153e58ccc98","status":"draft","text":"Damage yang diberikan meningkat. Jeda auto-attack serta waktu cast dan recast weaponskill dan spell berkurang."}
+{"key":"2572","src":"ec863153e58ccc98","status":"draft","text":"Damage yang diberikan meningkat. Jeda auto-attack serta waktu cast dan cooldown weaponskill dan spell berkurang."}
 {"key":"2573","src":"3bca5918c3b09661","status":"draft","text":"Aktivitas sangat terhambat."}
 {"key":"2574","src":"b0bc322aed79bc65","status":"draft","text":"Sangat mudah menghantarkan listrik dan cenderung menjadi sasaran petir."}
 {"key":"2575","src":"ffec57ac2f4481a1","status":"draft","text":"Lengan kanan diperkuat."}

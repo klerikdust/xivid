@@ -62,11 +62,13 @@ These are read in the middle of a fight, so they are short, exact and the same f
 | English | Indonesian |
 |---|---|
 | names of skills, effects and gauges | unchanged, also on a Japanese client |
-| damage, enmity, combo, stack, charge, recast, party, hotbar, weaponskill, spell, ability, HP, MP, KO | unchanged: players, guides and the interface use them |
+| damage, enmity, combo, stack, charge, party, hotbar, weaponskill, spell, ability, HP, MP, KO | unchanged: players, guides and the interface use them |
 | potency | potensi |
 | unaspected damage | damage tanpa elemen |
 | physical damage, magic damage | damage fisik, damage sihir |
 | barrier | pelindung |
+| recast, recast time | cooldown |
+| cast time and recast time | waktu cast dan cooldown |
 | action | aksi |
 | Additional Effect, Duration | Efek Tambahan, Durasi |
 | Cure Potency, X Potency | Potensi Pemulihan, Potensi X |
@@ -90,6 +92,23 @@ These are read in the middle of a fight, so they are short, exact and the same f
 A code such as `<if([gnum68==32],<if([gnum72>=94],600,500)>,500)>` gives the number for the player's job and level. Copy it whole. Where it chooses between words, translate the words and keep the conditions. A comma inside it is written `\,`.
 
 A label ends in a colon and a space, both inside its colour: `Durasi: `.
+
+### Labels in the tooltip
+
+The labels around the description are short, and the types of skills stay in English, as they do inside a description. Each label has a box of fixed width, so a longer word may not fit: 50 pixels for range and radius, 86 for the last two rows and 114 for cast, recast and cost.
+
+| English | Indonesian |
+|---|---|
+| Spell, Weaponskill, Ability, Auto-attack, DoL Ability, DoH Ability | unchanged, also on a Japanese client |
+| Trait | Pasif |
+| Range, Radius | Jarak, Radius |
+| Cast | unchanged |
+| Recast | Cooldown |
+| Instant | Instan |
+| 2.50s | 2.50 dtk (the game writes the number itself; descriptions say *detik*) |
+| MP Cost | Biaya MP |
+| Acquired | Dipelajari |
+| Affinity | Untuk Job |
 
 ### Buffs and debuffs
 
@@ -140,7 +159,7 @@ The story of a spell is told with a wink, in the voice of someone who collects m
 | Actions, status effects, gauges, items, jobs, places, characters, organisations | unchanged | Matches the interface, macros and guides |
 | Calamity, Echo, Ascian, primal, aether, beast tribe, elemental, Seventh Umbral Era | unchanged | World terms that players look up |
 | quest, level, guild | unchanged | Already normal among Indonesian players |
-| duty list, map and other interface labels | unchanged | They must match what is on screen while the interface is English |
+| duty list, map and other interface labels | unchanged, except in a skill's tooltip | They must match what is on screen while the interface is English |
 | adventurer | petualang | |
 | city-state | negara-kota | |
 | pirate | bajak laut | |

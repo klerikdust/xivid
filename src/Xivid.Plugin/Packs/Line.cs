@@ -26,6 +26,9 @@ public enum TextKind
 
     /// <summary>The blue mage's own list of spells.</summary>
     Spellbook,
+
+    /// <summary>What a skill's tooltip shows around the description: its type, range, cast and recast.</summary>
+    SkillLabel,
 }
 
 public enum LineStatus

@@ -11,7 +11,7 @@
 {"key":"735","src":"7a9d2c84771af7bb","status":"draft","text":"Damage yang diterima berkurang dan HP pulih setiap kali weaponskill mengenai musuh."}
 {"key":"736","src":"ee09817aa3cb07db","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Jump<edgecolortype(0)><colortype(0)> dan <colortype(500)><edgecolortype(501)>Spineshatter Dive<edgecolortype(0)><colortype(0)> meningkat."}
 {"key":"737","src":"585f754c5857ff42","status":"draft","text":"Ley line alami telah dihubungkan menjadi lingkaran kekuatan."}
-{"key":"738","src":"c55632c08168d635","status":"draft","text":"Waktu cast dan recast spell serta jeda auto-attack berkurang."}
+{"key":"738","src":"c55632c08168d635","status":"draft","text":"Waktu cast dan cooldown spell serta jeda auto-attack berkurang."}
 {"key":"739","src":"3ae15ad41700d23e","status":"draft","text":"Tabir penolong memulihkan anggota party di dalam area."}
 {"key":"740","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"741","src":"5b2c5eb4667602b2","status":"draft","text":"Kewarasan memudar dan menimbulkan damage berkala."}
@@ -70,7 +70,7 @@
 {"key":"796","src":"13a3c39328d92f4a","status":"draft","text":"Chakra pertama, kedua, ketiga, dan keempat terbuka."}
 {"key":"797","src":"e4fcb541c61d7bbf","status":"draft","text":"Chakra pertama, kedua, ketiga, keempat, dan kelima terbuka."}
 {"key":"798","src":"5914d11d33aa7101","status":"draft","text":"Arus udara kencang mengoyak daging dan menimbulkan damage berkala elemen angin."}
-{"key":"799","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"799","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"800","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
 {"key":"801","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
 {"key":"802","src":"ec5fee93988ab4b8","status":"draft","text":"Bisa menggunakan <colortype(500)><edgecolortype(501)>Fang and Claw<edgecolortype(0)><colortype(0)>."}
@@ -101,7 +101,7 @@
 {"key":"828","src":"9c1184a54c2ee6d1","status":"draft","text":"Satu arcanum disimpan di dalam spread."}
 {"key":"829","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"830","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
-{"key":"831","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"831","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"832","src":"e2a4b4594c3e365f","status":"draft","text":"Peluang critical hit meningkat."}
 {"key":"833","src":"eabd8f307b61bcdf","status":"draft","text":"MP pulih secara bertahap."}
 {"key":"834","src":"96eb8b891bd67d10","status":"draft","text":"TP pulih secara bertahap."}
@@ -123,7 +123,7 @@
 {"key":"850","src":"f22481438fb277c8","status":"draft","text":"Peluang mendapat tangkapan besar saat memancing meningkat."}
 {"key":"851","src":"c9bc769fcef7bd4e","status":"draft","text":"Weaponskill berikutnya menjadi critical hit dan direct hit. Damage meningkat saat efek yang menaikkan peluang critical hit atau direct hit aktif."}
 {"key":"852","src":"1bfd088333f274ad","status":"draft","text":"Mode auto-attack autoturret dimatikan."}
-{"key":"853","src":"7b2026b9ff9fa0a2","status":"draft","text":"Waktu recast weaponskill berkurang."}
+{"key":"853","src":"7b2026b9ff9fa0a2","status":"draft","text":"Cooldown weaponskill berkurang."}
 {"key":"854","src":"db8e7e0ca7d33289","status":"draft","text":"Timbal beracun perlahan menyebar lewat aliran darah dan menimbulkan damage berkala."}
 {"key":"855","src":"780d11f676ddec28","status":"draft","text":"Damage fisik yang diberikan meningkat."}
 {"key":"856","src":"00d02f81d1bfd765","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Slug Shot<edgecolortype(0)><colortype(0)> berikutnya meningkat."}
@@ -342,7 +342,7 @@
 {"key":"1088","src":"544035ec6d5478b4","status":"draft","text":"Kegelapan yang merayap menurunkan akurasi."}
 {"key":"1089","src":"53ae1cc14ed5510d","status":"draft","text":"HP maksimum berkurang."}
 {"key":"1090","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
-{"key":"1091","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"1091","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"1092","src":"f623d2efd377986f","status":"draft","text":"Tidak bisa menggunakan ability."}
 {"key":"1093","src":"b3179b95d8c9d9e6","status":"draft","text":"HP dan MP maksimum meningkat."}
 {"key":"1094","src":"6a3a5f6591a0ba59","status":"draft","text":"Tidak bisa menggunakan item biasa atau item khusus dungeon tertentu."}
@@ -367,7 +367,7 @@
 {"key":"1113","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan aksi."}
 {"key":"1114","src":"af491a8ca2c0b0d3","status":"draft","text":"Kecepatan gerak dan pemulihan HP dari sihir penyembuhan berkurang."}
 {"key":"1115","src":"a09a6be025783a08","status":"draft","text":"Berubah menjadi zombi saat hitungan mencapai nol atau saat KO. KO tidak menghapus efek ini."}
-{"key":"1116","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan recast weaponskill, waktu cast dan recast spell, serta jeda auto-attack berkurang."}
+{"key":"1116","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
 {"key":"1117","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat senjata tusuk mengucurkan darah dan menimbulkan damage berkala."}
 {"key":"1118","src":"eb305f57c6b8bc91","status":"draft","text":"Menaiki benda bergerak."}
 {"key":"1119","src":"994e67780788ee85","status":"draft","text":"Waktu terhenti."}
