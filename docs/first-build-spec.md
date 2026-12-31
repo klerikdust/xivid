@@ -53,19 +53,20 @@ Everything else that the game files hold for A Realm Reborn, or without an expan
 | NPC talk outside quests | people in towns and fields, clerks, guilds, travel, events, shouts and speech balloons | 7 | 26,004 |
 | Gold Saucer | talk, games and rules | 1 | 1,061 |
 | Talk and objectives in duties | bosses, objectives, short messages | 1 | 2,865 |
+| Deep dungeons | pomanders, magicite and other items, effects of a floor | 1 | 86 |
 | FATEs | descriptions, objectives and talk | 1 | 1,386 |
 | Levequests | names, letters, levemetes | 1 | 2,580 |
-| Items | descriptions, key items, fish, minions, mounts, cards, orchestrion rolls, facewear, fashion accessories | 6 | 8,289 |
-| Collections | conditions of achievements, sightseeing log, guardian deities | 3 | 1,300 |
+| Items | descriptions, key items, fish, minions, mounts, cards, orchestrion rolls, facewear, fashion accessories | 6 | 23,557 |
+| Collections | conditions of achievements, sightseeing log, guardian deities | 3 | 4,188 |
 | List of quests in the Unending Journey | copies of the quest titles | 1 | 1,785 |
-| Remaining windows, shops, tutorials, commands, start screen, logs |  | 6 | 13,652 |
-| **Total** | | **28** | **60,446** |
+| Remaining windows, shops, tutorials, commands, start screen, logs |  | 6 | 13,771 |
+| **Total** | | **29** | **78,807** |
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 164,361 lines in 154 packs.
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 182,996 lines in 156 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of the later expansions. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn and those without an expansion are translated;
+- the quests, cutscenes, NPCs, items and duties of the later expansions. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items are translated when they need no level above 50 and have an item level of 130 at most;
 - large separate features of later expansions, such as the island sanctuary, Cosmic Exploration, Eureka Orthos and the Bozjan front;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.
@@ -136,11 +137,13 @@ One line of text per row, so a review shows exactly what changed:
   | `ContentTalk.jsonl`, `InstanceContentTextData.jsonl`, `PublicContentTextData.jsonl`, `GimmickYesNo.jsonl` | talk, messages and questions inside duties |
   | `Fate.jsonl`, `FateEvent.jsonl` | FATEs: description, objective, counter, talk |
   | `Leve.jsonl`, `LeveClient.jsonl`, `CraftLeveTalk.jsonl` | levequests: name, letter, client, talk |
-  | `Item.jsonl`, `EventItemHelp.jsonl`, `FishParameter.jsonl`, `CompanionTransient.jsonl`, `MountTransient.jsonl`, `TripleTriadCard.jsonl` | descriptions of items, key items, fish, minions, mounts and cards |
+  | `Item.jsonl`, `EventItemHelp.jsonl`, `FishParameter.jsonl`, `SpearfishingItem.jsonl`, `CompanionTransient.jsonl`, `MountTransient.jsonl`, `TripleTriadCard.jsonl` | descriptions of items, key items, fish, minions, mounts and cards |
+  | `DeepDungeonItem.jsonl`, `DeepDungeonMagicStone.jsonl`, `DeepDungeonEquipment.jsonl`, `DeepDungeonDemiclone.jsonl` | what the items of the deep dungeons do |
+  | `IKDContentBonus.jsonl`, `IKDPlayerMissionCondition.jsonl`, `AOZScore.jsonl` | bonuses and missions of ocean fishing, and the scores of the Masked Carnivale |
   | `Achievement.jsonl`, `Adventure.jsonl` | conditions of achievements, and the sightseeing log |
   | `HowTo.jsonl`, `HowToPage.jsonl`, `TextCommand.jsonl`, `Lobby.jsonl` | tutorials, explanations of text commands, start screen |
 
-- Skills that several jobs share, such as role actions and limit breaks, are in `corpus/arr/skills/role-actions/`, and the PvP ones in `corpus/arr/pvp/role-actions/`. No line is in two packs.
+- Skills that several jobs share, such as role actions and limit breaks, are in `corpus/arr/skills/role-actions/`, and the PvP ones in `corpus/arr/pvp/role-actions/`. The skills of mounts, fashion accessories and seasonal events are in `corpus/arr/skills/mounts/`. No line is in two packs.
 - `Addon` is the game's list of interface texts. The rows in `Addon.SkillTooltip.jsonl` are the ones the game's tooltip code asks for, so other windows keep theirs. The game puts most of them in again each time a tooltip opens. Three are part of the window's layout, and the game puts them in only once after login: *Acquired*, *Affinity* and *More: Ctrl+Alt*.
 - The windows that the main menu and the extras open are in `corpus/arr/interface/`, one pack per group of that menu. `windows-shared` has the texts that several groups use. Notifications are two packs, `messages` and `errors`. The rows of `Addon` were chosen by the layouts of those windows and by the rows between them. The remaining rows, such as those of shops and the market board, are in `windows-other`.
 - The texts of the Duty Finder, its settings, its confirmation and queue windows and the Raid Finder were found in the game's code: every row of `Addon` that the functions of these windows ask for is translated. The names of categories and roulettes are in `ContentType`, `ContentUICategory` and `ContentRoulette`, and "Disciples of War or Magic" and the like in `ClassJobCategory`. The names of duties stay in English.

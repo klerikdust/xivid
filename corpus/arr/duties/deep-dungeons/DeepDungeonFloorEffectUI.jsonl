@@ -1,0 +1,30 @@
+{"key":"1.0","src":"ce07afe79de712cd","status":"draft","text":"Efek Area: Blindness"}
+{"key":"1.1","src":"00a2d716b325f934","status":"draft","text":"Akurasi semua anggota party berkurang."}
+{"key":"2.0","src":"51d3cf63a2c03040","status":"draft","text":"Efek Area: Penalti HP"}
+{"key":"2.1","src":"6841dccafd76c9a9","status":"draft","text":"HP maksimum semua anggota party berkurang."}
+{"key":"3.0","src":"7d2b43b93ed0686d","status":"draft","text":"Efek Area: Penalti Damage"}
+{"key":"3.1","src":"656c0b18d9f5e98a","status":"draft","text":"Damage yang diberikan semua anggota party berkurang."}
+{"key":"4.0","src":"c82e7516db40901c","status":"draft","text":"Efek Area: Tanpa Ability"}
+{"key":"4.1","src":"0bdf32f2a0ce935a","status":"draft","text":"Semua anggota party tidak bisa menggunakan ability."}
+{"key":"5.0","src":"bf24204fa155d2ec","status":"draft","text":"Efek Area: Haste"}
+{"key":"5.1","src":"8a55f3a828a618b0","status":"draft","text":"Cooldown weaponskill, cooldown spell, dan jeda auto-attack semua anggota party berkurang."}
+{"key":"6.0","src":"4fed6907f712d54f","status":"draft","text":"Efek Area: HP/MP Meningkat"}
+{"key":"6.1","src":"3942c85befb8fad4","status":"draft","text":"HP dan MP maksimum semua anggota party bertambah."}
+{"key":"7.0","src":"2560a3172f7b3d16","status":"draft","text":"Efek Area: Larangan Item"}
+{"key":"7.1","src":"37824d5d901aade3","status":"draft","text":"Semua anggota party tidak bisa menggunakan item (termasuk item khusus dungeon)."}
+{"key":"8.0","src":"37d055861f9c4de7","status":"draft","text":"Efek Area: Larangan Sprint"}
+{"key":"8.1","src":"2c24a962fd5b0243","status":"draft","text":"Semua anggota party tidak bisa menggunakan skill Sprint."}
+{"key":"9.0","src":"8af4d037cd428bec","status":"draft","text":"Efek Area: Tanpa Knockback"}
+{"key":"9.1","src":"f5975892650afe5a","status":"draft","text":"Efek knockback dan tarikan tidak berlaku bagi musuh maupun kawan."}
+{"key":"10.0","src":"6ce75011cb68a7b7","status":"draft","text":"Efek Area: Tanpa Pemulihan Otomatis"}
+{"key":"10.1","src":"e75d231c77960253","status":"draft","text":"Pemulihan HP otomatis semua anggota party dinonaktifkan."}
+{"key":"11.0","src":"3b55b5c170f577b2","status":"draft","text":"Efek Area: Gloom"}
+{"key":"11.1","src":"2919a83b083b8d4d","status":"draft","text":"Kecepatan gerak musuh meningkat. Musuh juga memberikan damage lebih besar dan menerima damage lebih kecil."}
+{"key":"12.0","src":"95bc8908710da944","status":"draft","text":"Efek Area: Sprint"}
+{"key":"12.1","src":"3be59a22229314c7","status":"draft","text":"Kecepatan gerak semua anggota party meningkat."}
+{"key":"13.0","src":"2896870edca6935c","status":"draft","text":"Efek Area: Larangan Magicite"}
+{"key":"13.1","src":"979164cc6201f22f","status":"draft","text":"Semua anggota party tidak bisa menggunakan magicite."}
+{"key":"14.0","src":"c039c05601ad282a","status":"draft","text":"Efek Area: Larangan Demiclone"}
+{"key":"14.1","src":"9dbb3087a246dc2a","status":"draft","text":"Semua anggota party tidak bisa menggunakan demiclone."}
+{"key":"15.0","src":"b2c49ba706832254","status":"draft","text":"Efek Area: Larangan Dupa"}
+{"key":"15.1","src":"9d0a08b1ad6e3424","status":"draft","text":"Semua anggota party tidak bisa menggunakan dupa."}

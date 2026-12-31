@@ -378,6 +378,8 @@ A command is a verb without "me-", as on a button.
 - **Names of levequests are translated** like quest titles: short, catchy, often a pun.
 - The letter of a levequest is written in the voice of the client. The line that names the client begins with *Klien:*. An ordinary trade is translated, a name is not.
 - **Names of achievements and the titles they give stay English.** The condition is a short order without *kamu*: Selesaikan, Kalahkan, Dapatkan, Kumpulkan, Capai level 40 sebagai fisher. The same kind of condition reads the same every time.
+- Levels of reputation in a condition: Netral, Dikenal, Bersahabat, Dipercaya, Dihormati, Dimuliakan, Terikat Sumpah.
+- A quest named in a condition has its Indonesian title if the corpus has one, and its English title if not. Correct the condition when the quest gets a title.
 - **Sightseeing log.** The first text is a traveller's quotation and may be literary. The second describes the place and is neutral.
 
 ## Items
@@ -386,6 +388,13 @@ A command is a verb without "me-", as on a button.
 - A description is a noun phrase, not a sentence with "Ini adalah".
 - Sentences that return in many items are the same each time. Stories about fish, minions and mounts keep their wit.
 - An orchestrion roll says where it comes from: *Bisa dibeli di X*, *Bisa ditukar di X*, *Didapat di X*, *Bahan pembuatannya didapat di X*. The names of places and duties lose "the".
+- **Minions and mounts.** The first text says what the summons does and keeps the name in English: *Memanggil minion X-mu.*, *Memanggil X-mu.* A joke may follow it. A quotation keeps its line breaks, with about 32 characters to a line, and the speaker's name stays as it is.
+- A quoted pun is made again in Indonesian. If that fails, the text gets another joke of the same kind, not an explanation.
+- An item that calls for something names it with *-mu*: *memanggil X-mu ke sisimu*.
+- Jokes that a series repeats use the same word each time, such as *autentik* in the furnishings of the seasonal events.
+- **Fish.** The name stays English, the kind of animal is an ordinary word: *kepiting*, *udang mantis*, *sefalopoda*, *teripang*. `wavekin`, `scalekin` and the like stay. A pun on an English name keeps the English word in quotes next to its joke.
+- **Key items.** One or two short sentences. Someone else's letter or note keeps its voice, and the player is *kamu*.
+- **Cards.** A description is neutral. A quotation keeps the voice that the character has in the quests, without the name of the speaker.
 
 | English | Indonesian |
 |---|---|
@@ -393,11 +402,26 @@ A command is a verb without "me-", as on a button.
 | 30m, 15s, 24 hours (in a description) | 30 menit, 15 detik, 24 jam |
 | cured hide, log, plank | kulit yang sudah disamak, gelondongan, papan |
 | in the riviera, glade, oasis style | bergaya riviera, glade, oasis |
+| set of armor, attire, arms, accessories | satu set zirah, pakaian, senjata, aksesori |
+| suited for fending, slaying, aiming, healing, casting | untuk fending, slaying, aiming, healing, casting |
+| banded chest | peti berikat besi |
+| horn, whistle, flute (that call a mount) | terompet tanduk, peluit, seruling |
+| illustrated manual (that teaches an emote) | buku panduan bergambar |
+| facewear | aksesori wajah |
+| Background, Frame, Accent (of a portrait) | Latar Belakang, Bingkai, Aksen |
+| estate, small, medium, large plot | estate, plot tanah kecil, sedang, besar |
+| mammet, automaton, warmachina, familiar | unchanged |
 | live bait, processed bait, artificial lure | umpan hidup, umpan olahan, umpan tiruan |
 | Fits: All | Cocok untuk: Semua |
 | action party (minions of Lord of Verminion) | party aksi |
 | ATK, DEF, SPD | unchanged |
 | obsolete | usang |
+| faerie, fae (as a kind of being) | peri; the scholar's faerie and names such as sky faerie stay |
+| beastman, beast tribe | manusia hewan, beast tribe |
+| the ancients | kaum ancient |
+| the tempered | para tempered |
+| alchemist (not the class) | alkemis |
+| spectral current | unchanged |
 
 ## Shops, tutorials, commands and the battle log
 
