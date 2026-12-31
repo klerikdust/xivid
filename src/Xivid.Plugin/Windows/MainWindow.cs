@@ -25,9 +25,12 @@ internal sealed class MainWindow : Window
         (TextKind.QuestTitle, "Quest titles"),
         (TextKind.SkillDescription, "Skill descriptions"),
         (TextKind.SkillLabel, "Skill types, range, cast and recast"),
+        (TextKind.ActionsWindow, "Actions & Traits window, commands"),
         (TextKind.TraitDescription, "Trait descriptions"),
         (TextKind.StatusDescription, "Buffs and debuffs"),
         (TextKind.Spellbook, "Blue magic spellbook"),
+        (TextKind.Interface, "Other windows and menus"),
+        (TextKind.Notification, "Notifications and errors"),
     ];
 
     /// <summary>The table draws every row it is given, on every frame, and a pack can have more than a thousand.</summary>

@@ -23,9 +23,9 @@ internal sealed class Translation(
     IFramework framework,
     ISigScanner scanner,
     IGameInteropProvider interop,
-    IGameGui gui,
     IPluginLog log) : IDisposable
 {
+    private readonly WindowLabels _labels = new(log);
     private GameLayout? _layout;
     private GameHooks? _hooks;
     private string? _failure;
@@ -137,6 +137,7 @@ internal sealed class Translation(
 
         try
         {
+            _labels.Know(Packs.SelectMany(pack => pack.Lines));
             var lines = LinesOn();
             if (lines.Count > 0)
             {
@@ -166,7 +167,7 @@ internal sealed class Translation(
             framework.Update -= Update;
             if (_hooks is not null)
             {
-                TooltipLabels.Refresh(gui, log);
+                _labels.Refresh();
             }
         }
     }
@@ -185,7 +186,7 @@ internal sealed class Translation(
         if (_hooks is not null)
         {
             _hooks.Dispose();
-            TooltipLabels.Refresh(gui, log);
+            _labels.Refresh();
         }
     }
 }

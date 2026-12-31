@@ -164,6 +164,11 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         foreach (var (row, entry) in Live())
         {
             var lines = index.Sheet(entry.Sheet)?.GetValueOrDefault(entry.RowId) ?? [];
+            if (ShowsAll(entry, lines))
+            {
+                continue;
+            }
+
             var missing = lines.Count(line => !line.Differs);
             foreach (ref var cell in entry.Cells.AsSpan())
             {
@@ -192,6 +197,26 @@ internal sealed unsafe class RowStore(IGameHeap heap)
             Drop(row, entry);
             Adopt(row, entry.Sheet, entry.RowId, entry.FixedSize, entry.TextColumns, lines, releaseOld: false);
         }
+    }
+
+    /// <summary>Whether a row shows these lines already. A click on a switch leaves most rows as they are.</summary>
+    private static bool ShowsAll(Entry entry, Line[] lines)
+    {
+        var usable = 0;
+        foreach (var line in lines)
+        {
+            usable += line.Differs ? 0 : 1;
+        }
+
+        foreach (ref readonly var cell in entry.Cells.AsSpan())
+        {
+            if (!cell.Shown || Array.IndexOf(lines, cell.Line) < 0)
+            {
+                return false;
+            }
+        }
+
+        return usable == entry.Cells.Length;
     }
 
     /// <summary>Gives every row its own text back and lets go of them. The game frees the blocks as usual.</summary>

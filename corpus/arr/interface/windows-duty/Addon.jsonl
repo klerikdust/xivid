@@ -1,0 +1,365 @@
+{"key":"148","src":"8e5343f533fbfd87","status":"draft","text":"   Sisa <num(lnum1)>:<sec(lnum2)>  <settime(lnum3)><string(lstr4)><if([gnum77==3],<num(t_day)>/<num(t_mon)>,<num(t_mon)>/<num(t_day)>)> <num(t_hour)>:<sec(t_min)><string(lstr5)>"}
+{"key":"450","src":"43b7c75d56f02a88","status":"draft","text":"Jurnal"}
+{"key":"452","src":"e0d1b68224bf0b31","status":"draft","text":"Saat Ini"}
+{"key":"453","src":"143b270a32602d41","status":"draft","text":"Selesai"}
+{"key":"454","src":"60d40d9b2a83282a","status":"draft","text":"Quest"}
+{"key":"455","src":"9e801c8e209f7c7e","status":"draft","text":"Levequest"}
+{"key":"456","src":"36767cc95d6f451a","status":"draft","text":"Jatah"}
+{"key":"457","src":"7c01fc23531cbfdf","status":"draft","text":"Riwayat Leve"}
+{"key":"459","src":"92ae01c1946e7be0","status":"draft","text":"Tidak ada duty yang sedang berjalan."}
+{"key":"460","src":"89713b9c9c1b8f65","status":"draft","text":"Terima"}
+{"key":"461","src":"a2d285b352873457","status":"draft","text":"Tolak"}
+{"key":"462","src":"eba92953899468e3","status":"draft","text":"Tujuan"}
+{"key":"463","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"465","src":"d0db8b5e364b6989","status":"draft","text":"Opsi"}
+{"key":"466","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"467","src":"be176b0015c424b7","status":"draft","text":"Peta"}
+{"key":"468","src":"942087cc2d41e013","status":"draft","text":"Coba Lagi"}
+{"key":"469","src":"d09252c46a7b55e6","status":"draft","text":"Batalkan"}
+{"key":"470","src":"505d1ad3a739e558","status":"draft","text":"Mulai"}
+{"key":"471","src":"3bcfc5e34cb26aa5","status":"draft","text":"Bonus Penyelesaian"}
+{"key":"472","src":"143b270a32602d41","status":"draft","text":"Selesai"}
+{"key":"473","src":"37387d012cb0b3fc","status":"draft","text":"Batalkan “<string(lstr2)>”?"}
+{"key":"474","src":"60d40d9b2a83282a","status":"draft","text":"Quest"}
+{"key":"475","src":"9e801c8e209f7c7e","status":"draft","text":"Levequest"}
+{"key":"476","src":"8e76a94ac8320d51","status":"draft","text":"Ringkasan"}
+{"key":"477","src":"5b99cb317983d688","status":"draft","text":"Kamu belum menyelesaikan duty apa pun."}
+{"key":"478","src":"5b0d57f2042484d3","status":"draft","text":"Kamu bisa mencoba lagi levequest yang gagal dengan <if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)> jatah leve. Lanjutkan?"}
+{"key":"479","src":"fb5c1c2d70b05b75","status":"draft","text":"Quest ini belum tersedia."}
+{"key":"543","src":"526e0087cc3f254d","status":"draft","text":"Keterangan"}
+{"key":"2500","src":"1bbfa146b4348471","status":"draft","text":"Pencari Duty"}
+{"key":"2504","src":"fd30fe681b4b2d9e","status":"draft","text":"Gabung"}
+{"key":"2505","src":"0692a89a59bf1848","status":"draft","text":"Status Duty"}
+{"key":"2506","src":"164546a9c5481480","status":"draft","text":"Mundur"}
+{"key":"2507","src":"513d02ef4e3fb27f","status":"draft","text":"Tambah Anggota"}
+{"key":"2508","src":"fc6e4a408d56be96","status":"draft","text":"Keluar"}
+{"key":"2520","src":"5754575ffa2210e2","status":"draft","text":"Duty Siap"}
+{"key":"2522","src":"18bf613c84f0d813","status":"draft","text":"Class-mu berubah. Duty tidak bisa dimulai."}
+{"key":"2523","src":"da9e37e472625df0","status":"draft","text":"Sebelumnya: "}
+{"key":"2524","src":"f1560699839571d3","status":"draft","text":"Saat Ini: "}
+{"key":"2525","src":"3efde6356ac614db","status":"draft","text":"Mulai"}
+{"key":"2526","src":"164546a9c5481480","status":"draft","text":"Mundur"}
+{"key":"2527","src":"98b67055d64b78d8","status":"draft","text":"Kamu sedang KO. Duty tidak bisa dimulai."}
+{"key":"2528","src":"3e76e9aaebc6093d","status":"draft","text":"Item level terlalu rendah. Duty tidak bisa dimulai."}
+{"key":"2529","src":"b494938243b23c10","status":"draft","text":"Mengambil data..."}
+{"key":"2530","src":"0692a89a59bf1848","status":"draft","text":"Status Duty"}
+{"key":"2532","src":"8401d6d1ea9875b3","status":"draft","text":"Class Saat Ini: "}
+{"key":"2533","src":"9cbace8a9781adb0","status":"draft","text":"Rerata Tunggu"}
+{"key":"2534","src":"c1128691ff8915a4","status":"draft","text":"Waktu Habis"}
+{"key":"2535","src":"164546a9c5481480","status":"draft","text":"Mundur"}
+{"key":"2536","src":"9e4aec39f330cfbb","status":"draft","text":"Membentuk Party"}
+{"key":"2537","src":"6907dc037359fef2","status":"draft","text":"Menyiapkan Server"}
+{"key":"2538","src":"915b2e7d3838c241","status":"draft","text":"Class Terpilih: "}
+{"key":"2539","src":"654b728ef841ddab","status":"draft","text":"※Anggota yang offline tidak akan bisa kembali."}
+{"key":"2540","src":"513d02ef4e3fb27f","status":"draft","text":"Tambah Anggota"}
+{"key":"2542","src":"3be06ec500a8ea3b","status":"draft","text":"Cari anggota pengganti?"}
+{"key":"2543","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"2544","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2780","src":"9e813c6643d1ee69","status":"draft","text":"Memeriksa status anggota..."}
+{"key":"2783","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
+{"key":"2835","src":"e0cdd07f6a270b82","status":"draft","text":"Syarat"}
+{"key":"2836","src":"1cb0ba125f84c982","status":"draft","text":"Informasi"}
+{"key":"3050","src":"3f1bdce676668f5c","status":"draft","text":"Perekam Duty"}
+{"key":"3052","src":"bf7364c1677f8324","status":"draft","text":"Pengaturan Perekam"}
+{"key":"3053","src":"5342e09f2729fbc6","status":"draft","text":"Aktifkan"}
+{"key":"3054","src":"b7e3e4aa4257b9a1","status":"draft","text":"Nonaktifkan"}
+{"key":"3055","src":"1507f5597aaa07a7","status":"draft","text":"Rekaman Duty"}
+{"key":"3057","src":"f036105778d60e28","status":"draft","text":"Belum ada duty yang direkam."}
+{"key":"3058","src":"2d3608d5c5407aaf","status":"draft","text":"Durasi - <digit(lnum1,2)>:<digit(lnum2,2)>:<digit(lnum3,2)>"}
+{"key":"3059","src":"436e61016e26fcb7","status":"draft","text":"Putar"}
+{"key":"3060","src":"db44b8db4f05d720","status":"draft","text":"Kunci"}
+{"key":"3061","src":"4ac709aa58bcfe5d","status":"draft","text":"Buka Kunci"}
+{"key":"3062","src":"a89ed5d995d4fc3c","status":"draft","text":"Mengaktifkan perekaman duty saat semua syarat terpenuhi."}
+{"key":"3063","src":"dd3119002719681d","status":"draft","text":"Menonaktifkan perekaman duty meski semua syarat terpenuhi."}
+{"key":"3064","src":"49e9a137687e5a98","status":"draft","text":"Tampilkan bantuan Perekam Duty."}
+{"key":"3065","src":"f412bd7c2aab6547","status":"draft","text":"<colortype(508)><edgecolortype(509)>Rekaman hanya bisa diputar di penginapan.<edgecolortype(0)><colortype(0)>"}
+{"key":"3066","src":"f599f22e05521c3f","status":"draft","text":"<colortype(508)><edgecolortype(509)>Versi data sudah lama. Tidak bisa diputar.<edgecolortype(0)><colortype(0)>"}
+{"key":"3067","src":"c43b5934857e7612","status":"draft","text":"<colortype(508)><edgecolortype(509)>Data rusak. Tidak bisa diputar.<edgecolortype(0)><colortype(0)>"}
+{"key":"3068","src":"80f9b95feef1316f","status":"draft","text":"Panduan Perekam"}
+{"key":"3072","src":"90f51254593810c1","status":"draft","text":"<colortype(514)>Duty yang Bisa Direkam<colortype(0)>"}
+{"key":"3074","src":"f036105778d60e28","status":"draft","text":"Belum ada duty yang direkam."}
+{"key":"3075","src":"272a3b643a1a2927","status":"draft","text":"・Terkunci"}
+{"key":"3079","src":"74b2a3c543837044","status":"draft","text":"[<num(lnum1)>] <digit(lnum2,2)>:<digit(lnum3,2)>:<digit(lnum4,2)> <if([lnum5>0],<switch(lnum5,Mulai/Mulai Ulang,Cutscene)>,Hitung Mundur)>"}
+{"key":"3080","src":"efaad27fb41161a6","status":"draft","text":"Pilih Bab"}
+{"key":"3081","src":"8fdef7129733691c","status":"draft","text":"<colortype(500)><edgecolortype(501)>Putar<edgecolortype(0)><colortype(0)><br><if([gnum78==3],space,Spacebar)>/<icon2(11)>"}
+{"key":"3082","src":"560fcf3878261b64","status":"draft","text":"<colortype(500)><edgecolortype(501)>Jeda<edgecolortype(0)><colortype(0)><br><if([gnum78==3],space,Spacebar)>/<icon2(11)>"}
+{"key":"3083","src":"d17d84a604994b72","status":"draft","text":"Keluar"}
+{"key":"3085","src":"69e32b30d4e0c0f4","status":"draft","text":"Aktifkan/Nonaktifkan Focus Target"}
+{"key":"3086","src":"8279f2ff5c428564","status":"draft","text":"Tampilkan/Sembunyikan HUD"}
+{"key":"3087","src":"d08af307ce97037f","status":"draft","text":"Tampilkan Bantuan"}
+{"key":"3088","src":"de3d9714e5577f83","status":"draft","text":"Aktifkan Pose Bersama"}
+{"key":"3089","src":"02b0f2bed7b914f5","status":"draft","text":"Aktifkan Kamera Idle"}
+{"key":"3090","src":"72a250b0d0a2ed44","status":"draft","text":"Bab Berikutnya"}
+{"key":"3091","src":"71033b9cb6b3bfff","status":"draft","text":"Bab Sebelumnya"}
+{"key":"3092","src":"b01e5e021a7ead4f","status":"draft","text":"Pilih Bab"}
+{"key":"3096","src":"a3d707d0a3f56f5a","status":"draft","text":"Keluar dari mode tonton?"}
+{"key":"3097","src":"80f9b95feef1316f","status":"draft","text":"Panduan Perekam"}
+{"key":"3099","src":"aa673c8c7675202b","status":"draft","text":"<colortype(500)><edgecolortype(501)>Kecepatan Putar<edgecolortype(0)><colortype(0)> x1<br>Tombol <if([gnum78==3],num9,Num9)>/<icon2(13)>"}
+{"key":"3100","src":"c06510b667edff25","status":"draft","text":"<colortype(500)><edgecolortype(501)>Kecepatan Putar<edgecolortype(0)><colortype(0)> x2<br>Tombol <if([gnum78==3],num9,Num9)>/<icon2(13)>"}
+{"key":"3101","src":"d89830d55e3c3388","status":"draft","text":"<colortype(500)><edgecolortype(501)>Kecepatan Putar<edgecolortype(0)><colortype(0)> x4<br>Tombol <if([gnum78==3],num9,Num9)>/<icon2(13)>"}
+{"key":"3102","src":"2e178e6c65f95e64","status":"draft","text":"Perhatian"}
+{"key":"3104","src":"26ed74c30a012cae","status":"draft","text":"Memulai <colortype(506)><edgecolortype(507)>cek kesiapan rekaman<edgecolortype(0)><colortype(0)>.<br>Hitung mundur dan perekaman duty dimulai setelah semua anggota duty memilih “Ya”.<br><colortype(508)><edgecolortype(509)>※Konfirmasi ini tidak akan muncul untuk rekaman berikutnya.<edgecolortype(0)><colortype(0)>"}
+{"key":"3105","src":"46afeb521a81abb7","status":"draft","text":"Memulai <colortype(506)><edgecolortype(507)>cek kesiapan rekaman<edgecolortype(0)><colortype(0)>.<br>Hitung mundur dan perekaman duty dimulai<br>setelah semua anggota duty memilih “Ya”.<br><colortype(508)><edgecolortype(509)>※Konfirmasi ini tidak akan muncul<br>　untuk rekaman berikutnya.<edgecolortype(0)><colortype(0)>"}
+{"key":"3106","src":"7097d13420219c3e","status":"draft","text":"Tentukan lama hitung mundur (5-30 detik)"}
+{"key":"3107","src":"a1e10bb0901670c9","status":"draft","text":"<colortype(500)><edgecolortype(501)>Sisa waktu cek kesiapan rekaman: <num(lnum1)>m <num(lnum2)>s<edgecolortype(0)><colortype(0)>"}
+{"key":"3108","src":"05ec07a033bcae7b","status":"draft","text":"<colortype(500)><edgecolortype(501)>Perekaman Nonaktif<br>Duty ini tidak akan direkam.<edgecolortype(0)><colortype(0)>"}
+{"key":"3109","src":"3d412201479ae2fc","status":"draft","text":"<colortype(500)><edgecolortype(501)>Perekaman Aktif<br>Duty ini akan direkam.<edgecolortype(0)><colortype(0)>"}
+{"key":"3110","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
+{"key":"3111","src":"01ded16d6868de6e","status":"draft","text":"<colortype(500)><edgecolortype(501)>Menunggu semua anggota duty mengonfirmasi cek kesiapan rekaman.<edgecolortype(0)><colortype(0)>"}
+{"key":"3112","src":"68234863345fa6ad","status":"draft","text":"Cek Kesiapan Rekaman"}
+{"key":"3114","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"3160","src":"eba92953899468e3","status":"draft","text":"Tujuan"}
+{"key":"3530","src":"0738ee00b61bc3af","status":"draft","text":"Rekomendasi"}
+{"key":"3690","src":"d330335cfd607437","status":"draft","text":"Informasi sisa waktu tidak bisa diambil."}
+{"key":"4577","src":"2d9e28289facab94","status":"draft","text":"Diminta"}
+{"key":"4580","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
+{"key":"4581","src":"deb1d0789e771fcb","status":"draft","text":"Jatah Misi Berikutnya dalam <num(lnum1)> jam dan <num(lnum2)> menit, pukul <settime(lnum3)><if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:<sec(t_min)> <if([t_hour>=12],p.m.,a.m.)> tanggal <num(t_mon)>/<num(t_day)> (waktu Bumi)."}
+{"key":"4582","src":"e01ddf6594a4387b","status":"draft","text":"ke-1"}
+{"key":"4583","src":"c21365c7ea5b3c9d","status":"draft","text":"ke-2"}
+{"key":"4584","src":"c0d751710cfbad24","status":"draft","text":"ke-3"}
+{"key":"4586","src":"86ff7e58bd63c853","status":"draft","text":"Misi expert delivery tersedia setelah kamu mencapai rank <switch(lnum1,<sheet(GCRankLimsaMaleText,lnum2,0)>,<sheet(GCRankGridaniaMaleText,lnum2,0)>,<sheet(GCRankUldahMaleText,lnum2,0)>)>."}
+{"key":"4587","src":"0a100b64f80fc4a6","status":"draft","text":"Kamu tidak punya item yang sesuai."}
+{"key":"4588","src":"b2d1c85030c781f6","status":"draft","text":"Pengiriman untuk hari ini sudah ditutup."}
+{"key":"4589","src":"b2d1c85030c781f6","status":"draft","text":"Pengiriman untuk hari ini sudah ditutup."}
+{"key":"4590","src":"cca94c56deb8a862","status":"draft","text":"Sisa Waktu"}
+{"key":"4593","src":"d8ad63e9e5476087","status":"draft","text":"Jatah Leve Berikutnya"}
+{"key":"4594","src":"aa52ad14f74351f6","status":"draft","text":" Sisa <num(lnum1)>:<sec(lnum2)>  (<settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>,<num(t_mon)>/<num(t_day)>)> <num(t_hour)>:<sec(t_min)>)"}
+{"key":"4595","src":"06f6143a39676057","status":"draft","text":"Misi Supply"}
+{"key":"4596","src":"2fcf7e6bbaec6128","status":"draft","text":"Misi Provisioning"}
+{"key":"4597","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"4598","src":"7376b4ab761f4c41","status":"draft","text":"Jatah Misi Berikutnya"}
+{"key":"4599","src":"b2d1c85030c781f6","status":"draft","text":"Pengiriman untuk hari ini sudah ditutup."}
+{"key":"4600","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"4625","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"5472","src":"49c266baaaa70981","status":"draft","text":"Cari"}
+{"key":"5473","src":"8b8233da580cd472","status":"draft","text":"Cari quest yang memuat kata tertentu. Gerakkan kursor naik/turun untuk melihat riwayat pencarian.<br><br><colortype(506)><edgecolortype(507)>※Hapus centang Hanya Judul untuk mencari kata itu di seluruh teks quest.<br>Hasilnya mungkin lebih lama muncul.<edgecolortype(0)><colortype(0)>"}
+{"key":"5474","src":"120c4e9fe2e0d85a","status":"draft","text":"Tidak ada quest yang cocok."}
+{"key":"5476","src":"55010cffabd2c7be","status":"draft","text":"Hanya Judul"}
+{"key":"5477","src":"143b270a32602d41","status":"draft","text":"Selesai"}
+{"key":"5478","src":"ec8c191eead783f7","status":"draft","text":"??? Sidequest"}
+{"key":"5479","src":"143025e23c1a8be4","status":"draft","text":"Tidak ada hadiah."}
+{"key":"5675","src":"6d8769962515a8c1","status":"draft","text":"Pohon Quest Main Scenario"}
+{"key":"5677","src":"0caf1fc353b31c23","status":"draft","text":"<if([lnum1==5678],Pilih Grand Company yang akan kamu ikuti.<br>Pilihan ini bisa diubah nanti.,Pilih jalur main scenario yang ingin kamu tempuh. Quest yang tidak kamu pilih bisa dimainkan nanti.)>"}
+{"key":"6162","src":"fd11a2240d7ad26c","status":"draft","text":"Tidak ada venture berjalan."}
+{"key":"6164","src":"9e65f5595e546c47","status":"draft","text":"Sisa Waktu"}
+{"key":"6166","src":"b14002b65e9ae854","status":"draft","text":"<if([lnum1>0],<num(lnum1)>h <if([lnum2>0],<num(lnum2)>m,)>,<if([lnum2>0],<num(lnum2)>m,kurang dari satu menit)>)>"}
+{"key":"6167","src":"143b270a32602d41","status":"draft","text":"Selesai"}
+{"key":"6168","src":"1eb37392986e0d71","status":"draft","text":"Periksa sisa waktu sampai venture selesai."}
+{"key":"6169","src":"f5ae93d18e2bad18","status":"draft","text":"Periksa daftar item yang diminta."}
+{"key":"6171","src":"3d77ee1a9ed20e39","status":"draft","text":"Lihat daftar item yang sedang diminta."}
+{"key":"6172","src":"010dd7b94f5f3d31","status":"draft","text":"Individu"}
+{"key":"6174","src":"e9b6fa238b07069d","status":"draft","text":"Proyek Company"}
+{"key":"6175","src":"f5ae93d18e2bad18","status":"draft","text":"Periksa daftar item yang diminta."}
+{"key":"6176","src":"484232e38ba3294c","status":"draft","text":"Pembangunan proyek sedang berjalan."}
+{"key":"6177","src":"09aabc32f2bbc9ca","status":"draft","text":"Tidak ada proyek berjalan."}
+{"key":"6178","src":"ef4b311cba0874ab","status":"draft","text":"Pelayaran Eksplorasi/Bawah Laut"}
+{"key":"6179","src":"d1ca9a873b3ab114","status":"draft","text":"Periksa sisa waktu sampai pelayaran saat ini selesai."}
+{"key":"6180","src":"fff5a45e0a970456","status":"draft","text":"Pelayaran selesai: <num(lnum1)> (sisa <num(lnum2)>/<num(lnum3)>)"}
+{"key":"6181","src":"7c69c0bb68b11a42","status":"draft","text":"Tidak ada pelayaran berjalan."}
+{"key":"6182","src":"b222ee0d86a3956c","status":"draft","text":"Kapal Company"}
+{"key":"6183","src":"9e65f5595e546c47","status":"draft","text":"Sisa Waktu"}
+{"key":"6185","src":"65a6c0d27a3b8691","status":"draft","text":"<if([lnum3>0],<num(lnum3)> hari<if([lnum1>0],\\, <num(lnum1)> jam,)><if([lnum2>0],<if([lnum1>0],\\,,)> dan <num(lnum2)> menit, dan kurang dari 1 menit)>,<if([lnum1>0],<num(lnum1)> jam,)><if([lnum2>0],<if([lnum1>0], dan ,)><num(lnum2)> menit,<if([lnum1>0], dan ,)><if([lnum1>0],kurang dari 1 menit,Kurang dari 1 menit)>)>)>"}
+{"key":"6186","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"6187","src":"27c32265325a9324","status":"draft","text":"Mengambil informasi..."}
+{"key":"6188","src":"9c83e45d51d7a56d","status":"draft","text":"Detail pelayaran saat ini:"}
+{"key":"6189","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"6190","src":"22bdba4bab9b5159","status":"draft","text":"Pelayaran Selesai"}
+{"key":"6191","src":"768ecda1c908a216","status":"draft","text":"Menunggu kelanjutan proyek."}
+{"key":"6192","src":"af8c55c9478133ee","status":"draft","text":"Tahap selesai."}
+{"key":"6193","src":"3b087dd508f5f122","status":"draft","text":"Data tidak bisa diambil selama kamu berada di dalam duty."}
+{"key":"8813","src":"0c77fe09ab336a3e","status":"draft","text":"Klien"}
+{"key":"8815","src":"07674f7ecdcb9693","status":"draft","text":"Kepuasan"}
+{"key":"8816","src":"4af86ba8f580244e","status":"draft","text":"Airship"}
+{"key":"8817","src":"e02432c212f66551","status":"draft","text":"Submersible"}
+{"key":"8818","src":"42ed84a1d0b54234","status":"draft","text":"Status Undian Perumahan"}
+{"key":"8820","src":"3f8cce269c1a9576","status":"draft","text":"Periksa tantangan fashion saat ini."}
+{"key":"8821","src":"d803888fc6562cd6","status":"draft","text":"Rekonstruksi Doman Enclave"}
+{"key":"8823","src":"9e76434661404163","status":"draft","text":"Lihat status donasi."}
+{"key":"8824","src":"d803888fc6562cd6","status":"draft","text":"Rekonstruksi Doman Enclave"}
+{"key":"8825","src":"491869c7ef9cb7d0","status":"draft","text":"Keranjang Donasi"}
+{"key":"8826","src":"6bbd2dd810b610ea","status":"draft","text":"Dana Mingguan: "}
+{"key":"8828","src":"d810f4f2c41471e1","status":"draft","text":"Tarif: "}
+{"key":"8830","src":"ce567f12a0561f1c","status":"draft","text":"Minggu Baru Dimulai"}
+{"key":"8831","src":"31443fba59cc3524","status":"draft","text":"Donasi sedang tidak diterima."}
+{"key":"8833","src":"eaad04d0ca29d4d4","status":"draft","text":"Periksa progres target mingguan."}
+{"key":"8834","src":"6ed2bc6c75a8e6ef","status":"draft","text":" Sisa <if([lnum1>0],<num(lnum1)>:<sec(lnum2)>,<if([lnum2>0],<num(lnum1)>:<sec(lnum2)>,kurang dari 1 menit)>)> (<settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>,<num(t_mon)>/<num(t_day)>)> <num(t_hour)>:<sec(t_min)>) <if([lnum4>0],Semua Selesai,Belum Selesai)>"}
+{"key":"8835","src":"774c57ccf9b8565e","status":"draft","text":"Syarat Target Mingguan"}
+{"key":"8839","src":"040d48ee53669420","status":"draft","text":" [Belum Selesai]"}
+{"key":"8840","src":"6c6b8a9ed691ec12","status":"draft","text":" [Selesai]"}
+{"key":"8841","src":"ffc210994a6551e3","status":"draft","text":"Kamu harus berada di Home World untuk mengambil data."}
+{"key":"8842","src":"26d7d600b9b609f9","status":"draft","text":"<icon(63)>Data tidak bisa diambil."}
+{"key":"8843","src":"42ed84a1d0b54234","status":"draft","text":"Status Undian Perumahan"}
+{"key":"8844","src":"6db0c0371d58bc16","status":"draft","text":"Masa pendaftaran berlangsung."}
+{"key":"8845","src":"940dd88494c5d9d4","status":"draft","text":"Masa pengumuman berlangsung."}
+{"key":"8846","src":"cf3e21ff2f67141c","status":"draft","text":"Pendaftaran Saat Ini"}
+{"key":"8884","src":"cd049826d5832bca","status":"draft","text":"Daftar Klien"}
+{"key":"8886","src":"5c0c8b1348a0aa29","status":"draft","text":"Jatah: <num(lnum1)>"}
+{"key":"10002","src":"de25c2b881e65d22","status":"draft","text":"Pengaturan Pencari Duty"}
+{"key":"10004","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
+{"key":"10005","src":"e0cdd07f6a270b82","status":"draft","text":"Syarat"}
+{"key":"10006","src":"aad3ee93e2ccec2c","status":"draft","text":"Aturan Loot"}
+{"key":"10007","src":"24b6e6f7f3df7f2e","status":"draft","text":"Atur syarat khusus untuk ikut serta."}
+{"key":"10012","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"10036","src":"1b3bb43a54befb95","status":"draft","text":"Party Lain yang Merekrut"}
+{"key":"10037","src":"327dea6c088b859c","status":"draft","text":"Menunggu pencocokan..."}
+{"key":"10038","src":"e45c4b9f71e16eef","status":"draft","text":"Daftar Tunggu Role"}
+{"key":"10040","src":"7fe446c7c260a5cb","status":"draft","text":"Setelah No. 50"}
+{"key":"10060","src":"6afd838a0a431e68","status":"draft","text":"Menu Duty"}
+{"key":"10062","src":"75e942e5b366227e","status":"draft","text":"Fungsi"}
+{"key":"10063","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"10064","src":"b74a9cb8f520d7b2","status":"draft","text":"Keluar dari Duty"}
+{"key":"10065","src":"6ee62647945a4d79","status":"draft","text":"Keluar dari duty saat ini.<br><colortype(506)><edgecolortype(507)>※Kamu terkena penalti Pencari Duty dalam kasus berikut:<br>　Kamu yang pertama keluar dari party hasil pencocokan sebelum duty selesai.<br>　Kamu yang pertama keluar dari party bentukan sendiri dalam waktu kurang dari 10 menit.<br><edgecolortype(0)><colortype(0)>"}
+{"key":"10066","src":"5ea1a34131612749","status":"draft","text":"Vote Menyerah"}
+{"key":"10067","src":"3fbda0a93e196785","status":"draft","text":"Mulai vote untuk menyerah dari duty saat ini.<br><colortype(506)><edgecolortype(507)>※Vote baru bisa dilakukan 15 menit<br>　setelah duty dimulai.<edgecolortype(0)><colortype(0)>"}
+{"key":"10068","src":"513d02ef4e3fb27f","status":"draft","text":"Tambah Anggota"}
+{"key":"10069","src":"3b5cd555a0db4e71","status":"draft","text":"Cari anggota party baru jika jumlah anggota kurang dari batas minimum."}
+{"key":"10070","src":"5bc4e8ce26599f4b","status":"draft","text":"Tampilkan Informasi Duty"}
+{"key":"10071","src":"dd2d1d642f687a0b","status":"draft","text":"Periksa syarat dan hadiah duty."}
+{"key":"10072","src":"45989de49fb7f66d","status":"draft","text":"Detail"}
+{"key":"10073","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"10074","src":"de25c2b881e65d22","status":"draft","text":"Pengaturan Pencari Duty"}
+{"key":"10075","src":"3790dde944089909","status":"draft","text":"Opsi yang dipilih di pengaturan Pencari Duty.<br><colortype(506)><edgecolortype(507)>※Hanya pengaturan untuk duty saat ini yang bisa dilihat.<edgecolortype(0)><colortype(0)>"}
+{"key":"10076","src":"16b65781cef44cd7","status":"draft","text":"Pencari Raid"}
+{"key":"10078","src":"c59dde1d18015ebc","status":"draft","text":"Syarat Pencocokan"}
+{"key":"10079","src":"47258bc0bdbc2c15","status":"draft","text":"Duty Selesai"}
+{"key":"10080","src":"4f3ed5185dce2043","status":"draft","text":"Belum Selesai"}
+{"key":"10081","src":"d4b3e5179b0cbfa2","status":"draft","text":"Opsi ini hanya tersedia setelah duty selesai."}
+{"key":"10082","src":"d4e8830a71c73edf","status":"draft","text":"Tujuan"}
+{"key":"10083","src":"13332a8dfcebbba2","status":"draft","text":"Selesaikan Duty"}
+{"key":"10084","src":"d3857b12b4cea2bc","status":"draft","text":"Latihan"}
+{"key":"10085","src":"a174e2f08bea35b6","status":"draft","text":"Fase Awal"}
+{"key":"10086","src":"b99f121a994e9041","status":"draft","text":"Fase Tengah"}
+{"key":"10087","src":"d7c5fe4f44a48dd0","status":"draft","text":"Fase Akhir"}
+{"key":"10088","src":"11268bda9bdbf2cb","status":"draft","text":"※Opsi ini hanya tersedia jika hadiah mingguan belum diambil."}
+{"key":"10089","src":"8491c7cc62ecae1c","status":"draft","text":"※Memilih fase tidak berarti fase lain dilewati."}
+{"key":"10090","src":"c9912de08108f89a","status":"draft","text":"<colortype(506)><edgecolortype(507)>※Opsi “Duty Selesai” hanya tersedia untuk duty<br>　yang pernah diselesaikan.<br><if([lnum1==0],※Opsi “Selesaikan Duty” hanya tersedia jika<br>　hadiah mingguan belum didapat.<br>,)>※Memilih fase latihan tidak berarti fase lain<br>　dilewati.<edgecolortype(0)><colortype(0)><br><if([lnum1==0],<colortype(508)><edgecolortype(509)>※Jika masa pendaftaran melewati reset mingguan\\,<br>　pendaftaran akan dibatalkan.<br>※Jika 1 sampai 4 anggota sudah menerima hadiah mingguan\\,<br>　atau ada anggota yang log out atau terputus\\, jumlah hadiah<br>　akan berkurang. Peti tidak akan muncul jika 5 anggota<br>　atau lebih sudah menerima hadiah.<edgecolortype(0)><colortype(0)>,)>"}
+{"key":"10091","src":"ce9c9590ba6ebcb7","status":"draft","text":"Batalkan Pilihan"}
+{"key":"10092","src":"fd30fe681b4b2d9e","status":"draft","text":"Gabung"}
+{"key":"10093","src":"6724b8b01a5f333a","status":"draft","text":"<if([lnum1==lnum2],<head(<if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)>)> pemain,<head(<if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)>)> sampai <if(lnum2,<if([lnum2<=10],<switch(lnum2,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum2)>)>,<num(lnum2)>)> pemain)><br><if([lnum2>1],\\(<num(lnum3)> tank\\, <num(lnum4)> healer\\, <num(lnum5)> melee DPS\\, <num(lnum6)> physical ranged DPS\\, <num(lnum7)> magical ranged DPS\\, <num(lnum8)> DPS lain\\),)>"}
+{"key":"10095","src":"a2d19789f5a60b7b","status":"draft","text":"Satu Pemain/Job"}
+{"key":"10096","src":"b6eacdd84cd72b65","status":"draft","text":"Duty yang dipilih melampaui ceritamu saat ini. Duty sebelumnya akan dilewati dan <colortype(510)><edgecolortype(511)>hadiah mingguannya hangus<edgecolortype(0)><colortype(0)>. Lanjutkan?"}
+{"key":"10097","src":"094f3f9ae1f441cd","status":"draft","text":"Pilihan Fase Latihan"}
+{"key":"10119","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"10132","src":"4c944bb2f2d2e2fc","status":"draft","text":"Pelatihan <if([lnum3>0],Taktik,<string(lstr1)>)> - Latihan <num(lnum2)>"}
+{"key":"10133","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
+{"key":"10134","src":"6efbe4f3a9ccb964","status":"draft","text":"Class/Job Saat Ini:"}
+{"key":"10137","src":"852fdc06081de4b1","status":"draft","text":"Tampilkan Semua Latihan"}
+{"key":"10138","src":"57403616fe5fab48","status":"draft","text":"Ulangi latihan yang sudah selesai."}
+{"key":"10139","src":"943f61eef598bf9d","status":"draft","text":"Kamu belum memenuhi syarat latihan berikut:"}
+{"key":"10142","src":"f6fad93578c76799","status":"draft","text":"Quest class berikut harus diselesaikan dulu:"}
+{"key":"10144","src":"c2407b1d7557159a","status":"draft","text":"※Tersedia dari Mylla di Gladiators' Guild, Steps of Thal, Ul'dah."}
+{"key":"10145","src":"2bff547ab41eda62","status":"draft","text":"※Tersedia dari Wyrnzoen di Marauders' Guild, dek atas Limsa Lominsa."}
+{"key":"10147","src":"988f06b3635487bb","status":"draft","text":"Latihan"}
+{"key":"10149","src":"06d4311372a675e3","status":"draft","text":"Pelatihan <if([lnum4>0],Taktik,<string(lstr1)>)> - Latihan <num(lnum3)>: <string(lstr2)>"}
+{"key":"10150","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"10151","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"10531","src":"2d7ef9f70f7df914","status":"draft","text":" Sisa <if([lnum1==0],<if([lnum2>0],<num(lnum2)> menit,kurang dari 1 menit)>,<num(lnum1)> jam<if([lnum2>0],<if([lnum1>0], dan ,)>,)><if([lnum2>0],<num(lnum2)> menit,)>)> [<settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> <num(t_hour)>:<sec(t_min)>]"}
+{"key":"10532","src":"feb16b1ee3a3081b","status":"draft","text":"Perintah Squadron"}
+{"key":"10535","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"10536","src":"9e65f5595e546c47","status":"draft","text":"Sisa Waktu"}
+{"key":"10537","src":"a61f27c8d91e15b0","status":"draft","text":"Rekrutan Baru"}
+{"key":"10732","src":"8ae8f36b20e679e4","status":"draft","text":"Penonton"}
+{"key":"10733","src":"ac4335628d14218b","status":"draft","text":"Menampilkan daftar petualang yang menonton pertandingan ini."}
+{"key":"10821","src":"936d2739fa209ddb","status":"draft","text":"Duty Biasa"}
+{"key":"10822","src":"1fbca9eb27e47969","status":"draft","text":"Duty High-end"}
+{"key":"11614","src":"9db7954bd9b8fa74","status":"draft","text":"<colortype(506)><edgecolortype(507)>Data tidak bisa diambil.<edgecolortype(0)><colortype(0)>"}
+{"key":"11615","src":"9e65f5595e546c47","status":"draft","text":"Sisa Waktu"}
+{"key":"11685","src":"131d46666c22e82c","status":"draft","text":"Prioritas"}
+{"key":"12702","src":"d8f6cc64d4157642","status":"draft","text":"Party Saat Ini"}
+{"key":"12703","src":"94f038da3255dd0f","status":"draft","text":"Pilihan Party"}
+{"key":"12706","src":"9fe028ad8d19b248","status":"draft","text":"Daftar Duty"}
+{"key":"12707","src":"120cfe6978ffbe85","status":"draft","text":"Glamour"}
+{"key":"12708","src":"2fcb5d374697f5ff","status":"draft","text":"Skenario"}
+{"key":"12709","src":"2fcb5d374697f5ff","status":"draft","text":"Skenario"}
+{"key":"12710","src":"ebfa009ef61b8bfe","status":"draft","text":"EXP Trust"}
+{"key":"12711","src":"68a49f196ac7c11f","status":"draft","text":"Tampilkan bantuan Trust."}
+{"key":"12718","src":"623203b24c430858","status":"draft","text":"Bantuan Trust"}
+{"key":"12720","src":"5fe2fc3aef062b8f","status":"draft","text":"Level Tidak Cukup"}
+{"key":"12721","src":"944fa0ba789b6e14","status":"draft","text":"Bukan Disciple of War atau Magic"}
+{"key":"12725","src":"fedfdc14d4f7bbb0","status":"draft","text":"Avatar"}
+{"key":"12726","src":"fedfdc14d4f7bbb0","status":"draft","text":"Avatar"}
+{"key":"13350","src":"7a5b0e8451d3b794","status":"draft","text":"Ulangi Petualangan Masa Lalu!"}
+{"key":"13351","src":"c421b2ced333a40c","status":"draft","text":"Mode New Game+"}
+{"key":"13354","src":"3efde6356ac614db","status":"draft","text":"Mulai"}
+{"key":"13355","src":"d640c7421da06661","status":"draft","text":"Lanjutkan"}
+{"key":"13356","src":"4948e134182f8420","status":"draft","text":"Jeda"}
+{"key":"13358","src":"7225eaaf9aabf9a7","status":"draft","text":"Batalkan bab yang sedang berjalan dan mulai dari awal?<br><colortype(500)><edgecolortype(501)>Progres di bab yang dijeda akan hilang.<edgecolortype(0)><colortype(0)>"}
+{"key":"13359","src":"8bb712724bb9cc72","status":"draft","text":"Tidak ada bab yang sedang berjalan."}
+{"key":"13360","src":"91a5e8d5654b3838","status":"draft","text":"Batalkan Bab"}
+{"key":"13361","src":"4532068a6edcc724","status":"draft","text":"Progres di bab ini akan hilang.<br>Lanjutkan?"}
+{"key":"13363","src":"e73ec555af0e7651","status":"draft","text":"Kamu akan memulai bab baru. Lanjutkan?"}
+{"key":"13364","src":"7dde76fe10e3dda9","status":"draft","text":"Kamu akan melanjutkan bab yang dijeda. Lanjutkan?"}
+{"key":"13365","src":"b44932a994027286","status":"draft","text":"Jeda bab ini dan simpan progresmu saat ini?"}
+{"key":"13366","src":"4948e134182f8420","status":"draft","text":"Jeda"}
+{"key":"13367","src":"b79cac926e0b2e34","status":"draft","text":"Info"}
+{"key":"13368","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"14802","src":"94f038da3255dd0f","status":"draft","text":"Pilihan Party"}
+{"key":"14803","src":"7f399354fb7b81fb","status":"draft","text":"<if([lnum1>0],Rerata Item Level: <num(lnum1)> ,)><if([lnum2>0],<br>Item Level Sync: <num(lnum2)>,)>"}
+{"key":"14804","src":"ff652496e088805f","status":"draft","text":"Dukungan Duty"}
+{"key":"14806","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"14807","src":"1cb0ba125f84c982","status":"draft","text":"Informasi"}
+{"key":"14808","src":"28c29166ea98cf12","status":"draft","text":"Panduan Dukungan Duty"}
+{"key":"14809","src":"a4a0bc8155525db8","status":"draft","text":"Bantuan Dukungan Duty"}
+{"key":"14812","src":"83c956522f70db1e","status":"draft","text":"<string(lstr1)>: Sidequest"}
+{"key":"14813","src":"762e4a03482aa174","status":"draft","text":"Tampilkan bantuan Pencari Duty."}
+{"key":"14814","src":"2ef5f236b5282555","status":"draft","text":"Anggota Bisa Dipilih"}
+{"key":"14815","src":"1b4f49620371b365","status":"draft","text":"Dukungan party NPC akan ditambahkan untuk <sheet(ContentFinderCondition,lnum1,43)> di pembaruan mendatang"}
+{"key":"14816","src":"e8c6bde53c4f0200","status":"draft","text":"Opsi Dukungan Duty akan tersedia di pembaruan mendatang."}
+{"key":"14945","src":"67a5dfc097368163","status":"draft","text":"Tampilkan Potret Party"}
+{"key":"14949","src":"e920fc22ba638ba5","status":"draft","text":"Tampilkan potret anggota party dan buka pengaturannya.<br><colortype(506)><edgecolortype(507)>※Tidak tersedia di duty tertentu.<edgecolortype(0)><colortype(0)>"}
+{"key":"15400","src":"5f357d5ef3f5988f","status":"draft","text":"Pencari Dungeon V&C"}
+{"key":"15404","src":"a9204d2d071fc635","status":"draft","text":"Rekrut Anggota"}
+{"key":"15405","src":"32e4807cda2a99b9","status":"draft","text":"Lihat Party yang Memenuhi Syarat"}
+{"key":"15406","src":"26ee6060ea2522f0","status":"draft","text":"<if([lnum4>0],Level Sync: <num(lnum4)><br>,)><if([lnum1>0],Rerata Item Level: <num(lnum1)><br>,)><if([lnum2>0],Item Level Sync: <num(lnum2)><br>,)><if([lnum3>0],<switch(lnum3,Boleh Ganti Job,Dilarang Ganti Job<br>Kebangkitan Dibatasi,Dilarang Ganti Job<br>Kebangkitan Dibatasi<br>Instance Direset jika Seluruh Party KO,Boleh Ganti Job)>,)>"}
+{"key":"15407","src":"4a20801120d7c2b0","status":"draft","text":"Syarat berikut belum terpenuhi:"}
+{"key":"15408","src":"b836dfc68a5456d6","status":"draft","text":"Aksi Variant<br>(Pilih dua)"}
+{"key":"15409","src":"6abb06753d35a91e","status":"draft","text":"Aksi Variant<br>(Hanya preset)"}
+{"key":"15410","src":"9da3f63ab93d9f76","status":"draft","text":"Aksi Variant<br>(Tidak tersedia)"}
+{"key":"15411","src":"60f7156790af48ee","status":"draft","text":"Hanya bisa diatur oleh Disciple of War atau Magic<br>(kecuali limited job)"}
+{"key":"15412","src":"5410320510f6c1ab","status":"draft","text":"Atur Aksi"}
+{"key":"15413","src":"e3b287d2d70ba936","status":"draft","text":"Aksi Variant"}
+{"key":"15415","src":"d4d9fd3da90de259","status":"draft","text":"Aksi I"}
+{"key":"15416","src":"4ea981434d06b1cd","status":"draft","text":"Aksi II"}
+{"key":"15417","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"15418","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"15419","src":"3c55d501cfbc6728","status":"draft","text":"Aktifkan pencocokan party."}
+{"key":"15420","src":"63f4212d22c17609","status":"draft","text":"Pencocokan party akan digunakan untuk membentuk party empat pemain."}
+{"key":"15421","src":"a24e67a2bc881b57","status":"draft","text":"Bentuk party empat pemain."}
+{"key":"15422","src":"9fe028ad8d19b248","status":"draft","text":"Daftar Duty"}
+{"key":"15423","src":"d359ae1b6e16790d","status":"draft","text":"Entri <num(lnum1)>/<num(lnum2)>"}
+{"key":"15424","src":"e35224a56d59869a","status":"draft","text":"Entri ini belum ditulis..."}
+{"key":"15425","src":"2bd70e4d392664f3","status":"draft","text":"Halaman Kosong"}
+{"key":"15426","src":"96876dba6c4b91c9","status":"draft","text":"Baca entri."}
+{"key":"15427","src":"f29462d9a3bcfd1e","status":"draft","text":"Tampilkan bantuan pencari V&C."}
+{"key":"15428","src":"96f1ddb6c82f3793","status":"draft","text":"Bantuan Pencari Dungeon V&C"}
+{"key":"15430","src":"dc1bc3b29539b8c0","status":"draft","text":"Masuk dungeon sendirian?"}
+{"key":"15431","src":"a1560d220bdd3061","status":"draft","text":"Aksi variant tidak bisa diubah saat bertarung atau selama cooldown berjalan."}
+{"key":"15432","src":"284459adb3e6e4d4","status":"draft","text":"Untuk membaca entri ini, selesaikan dulu quest “<sheet(Quest,lnum1,0)>”."}
+{"key":"15433","src":"417d931bd45dbc4e","status":"draft","text":"Vote: <num(lnum1)>/<num(lnum2)>"}
+{"key":"15434","src":"67d324457f590163","status":"draft","text":"Sisa Waktu: <num(lnum1)>s"}
+{"key":"15435","src":"adc74704d65d5cc9","status":"draft","text":"Rute"}
+{"key":"15436","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"16437","src":"528187d72f870c23","status":"draft","text":"Panduan Bertarung"}
+{"key":"16438","src":"a6384ca704714e35","status":"draft","text":"Hall of the Novice menyediakan latihan untuk bertarung dalam party."}
+{"key":"16439","src":"e3b20a5d9a127c81","status":"draft","text":"Untuk tahu lebih banyak, kunjungi Hall of the Novice di western La Noscea atau bicara dengan Smith di Adventurers' Guild setelah mencapai level 15 ke atas sebagai Disciple of War atau Magic."}
+{"key":"16440","src":"597de9613d4187f1","status":"draft","text":"Buka Peta Area"}
+{"key":"16441","src":"f74c1f2542930730","status":"draft","text":"Terbuka setelah kamu maju lebih jauh di main scenario."}
+{"key":"16442","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
+{"key":"16443","src":"9d4bd6c6f3b8df93","status":"draft","text":"Selesaikan semua latihan taktik untuk hadiah istimewa!"}
+{"key":"16444","src":"e07331ffd6ab0b77","status":"draft","text":"Setelah menyelesaikan latihan ini, kamu akan menerima perlengkapan baru untuk role pilihanmu serta brand-new ring, yang menambah EXP sebesar 30% sampai level 30."}
+{"key":"16445","src":"b6333ecc99a8f8a6","status":"draft","text":"Seiring naiknya levelmu, kamu akan menghadapi pertarungan yang lebih berat dengan berbagai serangan musuh yang berbahaya. Latihan ini membekalimu dengan pengetahuan untuk bertahan hidup. Setelah menyelesaikannya, kamu akan menerima neophyte's ring, yang menambah EXP sebesar 30% sampai level 60."}
+{"key":"16446","src":"88caa98809349a5b","status":"draft","text":"SELESAI!"}
+{"key":"16449","src":"0291de1a7a0dff97","status":"draft","text":"Latihan ini bisa dijalani oleh class/job berikut:"}
+{"key":"16453","src":"6335595ad41d7169","status":"draft","text":"Ganti ke Pelatihan Dasar"}
+{"key":"16454","src":"c40b3fdae41188df","status":"draft","text":"Lihat Latihan"}
+{"key":"102242","src":"aa839c21c7e21c9d","status":"draft","text":"Pilih hadiah."}
+{"key":"102243","src":"02d4f3857009c4b8","status":"draft","text":"Hadiah Dasar"}
+{"key":"102610","src":"26b83994dca8b4b4","status":"draft","text":"Tunggu"}
+{"key":"102611","src":"c8fd502ab3aeabe0","status":"draft","text":"Mundur dari duty tiga kali dalam sehari, baik lewat tombol Mundur maupun karena waktu habis, akan membuatmu terkena <colortype(506)><edgecolortype(507)>penalti sementara dan tidak bisa mendaftar duty.<edgecolortype(0)><colortype(0)><br>Lanjutkan?"}
+{"key":"102612","src":"eab9a6099a11a4b1","status":"draft","text":"Memanggil companion sekarang akan membatalkan pendaftaranmu di Pencari Duty. Lanjutkan?"}
+{"key":"102613","src":"865eef406809ea15","status":"draft","text":"Konfirmasi Ikut Duty"}
+{"key":"102615","src":"091c0157992b1f0c","status":"draft","text":"<sheet(ExVersion,lnum1,0)> Belum Terdaftar"}
+{"key":"102616","src":"23bd13af202627d3","status":"draft","text":"Level <num(lnum1)><br>※Level dan atribut pemain diabaikan selama PvP dan diganti dengan nilai khusus PvP."}
+{"key":"102617","src":"88a7776eb9bd5ea7","status":"draft","text":"Hanya Anggota Tim PvP"}
+{"key":"102619","src":"8e71e3351321b3c3","status":"draft","text":"Perekaman Duty Aktif"}
+{"key":"102620","src":"5ea1a34131612749","status":"draft","text":"Vote Menyerah"}

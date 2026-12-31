@@ -1,0 +1,269 @@
+{"key":"212","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"215","src":"39b36d38d6eb03c8","status":"draft","text":"Kondisi"}
+{"key":"218","src":"8e6a6cca7aae1d1e","status":"draft","text":"Langkah"}
+{"key":"222","src":"b3eb37acb66ba4bb","status":"draft","text":"Keluar"}
+{"key":"223","src":"6d9a6f97a5fdaf3b","status":"draft","text":"Berhasil"}
+{"key":"224","src":"031a8f0f659df890","status":"draft","text":"Gagal"}
+{"key":"610","src":"56ea9ed1b3e4af07","status":"draft","text":"Log Gathering"}
+{"key":"612","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
+{"key":"629","src":"7e6fefff0f0aeb6c","status":"draft","text":"Tersembunyi"}
+{"key":"1400","src":"071304bd5e8ff404","status":"draft","text":"Log Crafting"}
+{"key":"1404","src":"4709948d6754e2ba","status":"draft","text":"Buat"}
+{"key":"1405","src":"30385237387ab082","status":"draft","text":"Ekstra"}
+{"key":"1406","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
+{"key":"1408","src":"438afc64975e0bfc","status":"draft","text":"Level Resep"}
+{"key":"1409","src":"7b69cb405e6ba15f","status":"draft","text":"Resep Khusus"}
+{"key":"1410","src":"943f553188af4717","status":"draft","text":"Tidak ada resep."}
+{"key":"1412","src":"c728c8eb5cf5cbbd","status":"draft","text":"Cari Resep"}
+{"key":"1413","src":"3c313131f37fcd25","status":"draft","text":"Ketik nama item, lengkap atau sebagian, lalu tekan Enter untuk memulai pencarian."}
+{"key":"1414","src":"3153fb27667e98f6","status":"draft","text":"Cari Item Menurut Cara Pembuatan"}
+{"key":"1415","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"1417","src":"dd729c764e56898d","status":"draft","text":"Karakteristik"}
+{"key":"1418","src":"aaf9a60e97342c1d","status":"draft","text":"Quick Synthesis Tidak Tersedia"}
+{"key":"1419","src":"b28cedff01f55942","status":"draft","text":"HQ Tidak Bisa Dibuat"}
+{"key":"1420","src":"571ef3199f28002b","status":"draft","text":"Craftsmanship Minimum: <num(lnum1)>"}
+{"key":"1421","src":"690a37143f1d401b","status":"draft","text":"Control Minimum: <num(lnum1)>"}
+{"key":"1422","src":"1fd2f73fddf4ae94","status":"draft","text":"Perlengkapan yang Diperlukan: <sheet(Item,lnum1,9)>"}
+{"key":"1423","src":"93a78e7e2e82cebe","status":"draft","text":"Status yang Diperlukan: <colortype(549)><edgecolortype(550)><sheet(Status,lnum1,0)><edgecolortype(0)><colortype(0)>"}
+{"key":"1424","src":"0eea4a616e9a597f","status":"draft","text":"Collectable Synthesis Tersedia"}
+{"key":"1425","src":"2006d7393ce61d28","status":"draft","text":"HQ Tidak Bisa Dibuat/Collectable Synthesis Tersedia"}
+{"key":"1426","src":"55066fdfc6369079","status":"draft","text":"Craftsmanship Minimum Quick Synthesis: <num(lnum1)>"}
+{"key":"1427","src":"cdd95b00cd08a3db","status":"draft","text":"Control Minimum Quick Synthesis: <num(lnum1)>"}
+{"key":"1429","src":"db95d9a8da1b75fa","status":"draft","text":"Resep Specialist"}
+{"key":"1431","src":"be44133ed57f9e44","status":"draft","text":"Kesulitan"}
+{"key":"1433","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
+{"key":"1438","src":"b053c961f2acb0b9","status":"draft","text":"Tas"}
+{"key":"1439","src":"827c784aad055980","status":"draft","text":"Bisa Dibuat"}
+{"key":"1440","src":"26118cfc7e5b8d7f","status":"draft","text":"Tak Dipilih"}
+{"key":"1441","src":"57fd7a0cf33f2666","status":"draft","text":"Dipilih"}
+{"key":"1443","src":"182201700b0762cb","status":"draft","text":"Tanpa EXP"}
+{"key":"1444","src":"41f1d8fcea5eee64","status":"draft","text":"Tampilkan Hanya Resep Terbaru"}
+{"key":"1445","src":"a71c64b15fc79133","status":"draft","text":"Pilih Bahan"}
+{"key":"1446","src":"2461cfb0ed432bab","status":"draft","text":"Tambah ke Favorit"}
+{"key":"1447","src":"33fb0dd35e917ac5","status":"draft","text":"Hapus dari Favorit"}
+{"key":"1449","src":"78f24a0176a607ac","status":"draft","text":"Resep yang Dihapus"}
+{"key":"1450","src":"8187f48692288a01","status":"draft","text":"Selesaikan item berikut sebagai collectable?<br><colortype(504)><edgecolortype(505)>Nilai Collectability:<edgecolortype(0)><colortype(0)> <num(lnum1)><br><br><colortype(500)><edgecolortype(501)>Collectable hanya bisa dibuat satu per satu. Collectable tidak bisa ditukar atau dijual di market.<edgecolortype(0)><colortype(0)>"}
+{"key":"1451","src":"ae630a7b695374a6","status":"draft","text":"Craftsmanship yang Disarankan: <num(lnum1)>"}
+{"key":"1452","src":"6c8883c577ea0c02","status":"draft","text":"Resep Expert"}
+{"key":"1453","src":"6c8883c577ea0c02","status":"draft","text":"Resep Expert"}
+{"key":"1470","src":"70627669605e0a26","status":"draft","text":"Cari Item"}
+{"key":"1471","src":"3c313131f37fcd25","status":"draft","text":"Ketik nama item, lengkap atau sebagian, lalu tekan Enter untuk memulai pencarian."}
+{"key":"1472","src":"875726c6872f371b","status":"draft","text":"Cari Item Menurut Cara Gathering"}
+{"key":"1473","src":"15705071f421d060","status":"draft","text":"Pada efisiensi 100%, progress bertambah <num(lnum1)>."}
+{"key":"1474","src":"468bbf9a54f95ce7","status":"draft","text":"Pada efisiensi 100%, quality bertambah <num(lnum1)>."}
+{"key":"1475","src":"15705071f421d060","status":"draft","text":"Pada efisiensi 100%, progress bertambah <num(lnum1)>."}
+{"key":"1476","src":"468bbf9a54f95ce7","status":"draft","text":"Pada efisiensi 100%, quality bertambah <num(lnum1)>."}
+{"key":"1477","src":"f210aca9d63fb10e","status":"draft","text":"Hanya 9 ikon yang bisa ditampilkan. Periksa HUD."}
+{"key":"1702","src":"e1edbd6403c2e140","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"1703","src":"83de4b8867a605e5","status":"draft","text":"Resep yang Dicari"}
+{"key":"1704","src":"29ef8f7fe9e83331","status":"draft","text":"Resep Asal"}
+{"key":"1705","src":"9e90ec20a815e20e","status":"draft","text":"Syarat Filter"}
+{"key":"1706","src":"29e863a74c3447ec","status":"draft","text":"Sembunyikan Resep yang Selesai"}
+{"key":"1707","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"1708","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1710","src":"b8aa56bd46409563","status":"draft","text":"Resep Menurut Level"}
+{"key":"1711","src":"7b69cb405e6ba15f","status":"draft","text":"Resep Khusus"}
+{"key":"1712","src":"0a7e1540460d9f92","status":"draft","text":"Pohon Resep"}
+{"key":"1714","src":"9dc4f50439a50cc8","status":"draft","text":"Bahan Mentah"}
+{"key":"1715","src":"83be44e525c6301b","status":"draft","text":"Periksa Isi Inventaris"}
+{"key":"1719","src":"0bf3558a814f5ac2","status":"draft","text":"Daftar Bahan Mentah"}
+{"key":"1732","src":"3e94b76d3a6d3321","status":"draft","text":"Tampilkan Hanya Resep yang Bisa Dicatat"}
+{"key":"1733","src":"29e863a74c3447ec","status":"draft","text":"Sembunyikan Resep yang Selesai"}
+{"key":"1871","src":"b93900bded315d04","status":"draft","text":"Memproses..."}
+{"key":"1873","src":"9f5db0af557facc7","status":"draft","text":"Jumlah item lampiran surat yang belum diambil saat ini (tidak termasuk gil)."}
+{"key":"1874","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"1875","src":"99306e6660f907bc","status":"draft","text":"<switch(lnum1,Tampilkan Semua,Tampilkan yang Selesai,Tampilkan yang Belum Selesai)>"}
+{"key":"1877","src":"f9a98093685910fa","status":"draft","text":"Kesulitan <num(lnum1)>"}
+{"key":"1880","src":"1e125d82d167967d","status":"draft","text":"Log Perburuan"}
+{"key":"1884","src":"d09574256ea7ace2","status":"draft","text":"Selesai!"}
+{"key":"1885","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"1887","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"1888","src":"1e125d82d167967d","status":"draft","text":"Log Perburuan"}
+{"key":"1889","src":"2e876739cc0d711e","status":"draft","text":"Entri Selesai"}
+{"key":"1890","src":"e44c9579d3c2b8d2","status":"draft","text":"Rank Kesulitan Selesai"}
+{"key":"1893","src":"ea94768f5328af52","status":"draft","text":"Syarat untuk rank <num(lnum1)>:"}
+{"key":"1894","src":"b5228901a2b6254c","status":"draft","text":"Selesaikan tujuan rank <num(lnum1)>"}
+{"key":"1895","src":"c1ad2cb98aa39d6e","status":"draft","text":"Capai level <num(lnum1)>0 ke atas"}
+{"key":"3800","src":"ec8747ccbdacadc1","status":"draft","text":"Log Memancing"}
+{"key":"3802","src":"d3a008ef1335692d","status":"draft","text":"Wilayah"}
+{"key":"3804","src":"1ce6a630d3fc2539","status":"draft","text":"Panduan Ikan"}
+{"key":"3805","src":"47a84e92d5b225ee","status":"draft","text":"Rekor"}
+{"key":"3806","src":"d09574256ea7ace2","status":"draft","text":"Selesai!"}
+{"key":"3807","src":"a2d7b5d74449f1bb","status":"draft","text":"Lokasi Ditemukan: <num(lnum1)>/<num(lnum2)>"}
+{"key":"3811","src":"496519386ea852af","status":"draft","text":"Belum Ditemukan"}
+{"key":"3812","src":"ec8747ccbdacadc1","status":"draft","text":"Log Memancing"}
+{"key":"3813","src":"ea69bdeba4ddda98","status":"draft","text":"Pengetahuan yang Diperlukan: <sheet(Item,lnum1,9)><if([lnum2==0],, \\(Sudah Dipelajari\\))>"}
+{"key":"3814","src":"04a693e7999ecea0","status":"draft","text":"Syarat Cuaca: <switch(lnum1,Ya,Tidak Ada,???)><br>Syarat Waktu: <switch(lnum2,Ya,Tidak Ada,???)><br>Syarat Khusus: <switch(lnum3,Ya,Tidak Ada,???)>"}
+{"key":"3815","src":"d08af988456179f9","status":"draft","text":"Simpan item berikut dengan collectability <colortype(504)><edgecolortype(505)><num(lnum1)><edgecolortype(0)><colortype(0)>?<br><br><colortype(500)><edgecolortype(501)>※Item yang disimpan sebagai collectable tidak bisa ditukar atau dijual.<edgecolortype(0)><colortype(0)>"}
+{"key":"3816","src":"c532f094cfafbaf5","status":"draft","text":"Alihkan antara memancing dan spearfishing."}
+{"key":"3820","src":"1ce6a630d3fc2539","status":"draft","text":"Panduan Ikan"}
+{"key":"3823","src":"7b2a67006b5dc526","status":"draft","text":"Lokasi Terbaik"}
+{"key":"3825","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"3826","src":"9276bb4d881a3858","status":"draft","text":"Informasi Tambahan"}
+{"key":"3828","src":"0d4def311ea7d6d1","status":"draft","text":"Syarat Gathering: <if([lnum3==0],Tome of Regional Folklore,<sheet(Item,lnum1,9)> \\(<if([lnum2==0],Belum Dimiliki,Dimiliki)>\\))>"}
+{"key":"3829","src":"a56db29ba0b68ec9","status":"draft","text":"<sheet(GatheringSubCategory,lnum1,5)> (<if([lnum2==0],Belum Didapat,Sudah Didapat)>)"}
+{"key":"3830","src":"47a84e92d5b225ee","status":"draft","text":"Rekor"}
+{"key":"3832","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"4850","src":"eca21db7436d0705","status":"draft","text":"Jumlah (Maks.: <num(lnum1)>)"}
+{"key":"4851","src":"dd77e52414b89945","status":"draft","text":"Gunakan bahan HQ."}
+{"key":"4852","src":"4709948d6754e2ba","status":"draft","text":"Buat"}
+{"key":"4853","src":"35add1e795146e04","status":"draft","text":"<colortype(500)><edgecolortype(501)>※Bahan HQ tidak akan menaikkan quality item.<edgecolortype(0)><colortype(0)>"}
+{"key":"4854","src":"680a220d16c1408c","status":"draft","text":"Pilih jumlah yang ingin kamu buat."}
+{"key":"4855","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"4856","src":"55867742f90e02ca","status":"draft","text":"<colortype(500)><edgecolortype(501)>※Quick synthesis tidak bisa digunakan untuk membuat collectable.<edgecolortype(0)><colortype(0)>"}
+{"key":"4857","src":"5dea2456e361e108","status":"draft","text":"Buat hanya item NQ."}
+{"key":"7050","src":"86afa7eb1dbd8f79","status":"draft","text":"Playlist Orchestrion"}
+{"key":"7053","src":"730fb697a00f85da","status":"draft","text":"Putar Semua"}
+{"key":"7054","src":"317cb3a7efadd989","status":"draft","text":"Acak"}
+{"key":"7055","src":"b6b7a0065808a62e","status":"draft","text":"Ulangi"}
+{"key":"7056","src":"fa0516f73862c9c7","status":"draft","text":"Hak Pemilik Estate"}
+{"key":"7060","src":"afca116f9fa4387b","status":"draft","text":"Tidak ada lagu yang sedang diputar."}
+{"key":"7064","src":"fd01d357d2fb0ce3","status":"draft","text":"<string(lstr2)> (<if([lnum1==0],Belum Didapat,Sudah Didapat)>)"}
+{"key":"7065","src":"730fb697a00f85da","status":"draft","text":"Putar Semua"}
+{"key":"7066","src":"317cb3a7efadd989","status":"draft","text":"Acak"}
+{"key":"7067","src":"b6b7a0065808a62e","status":"draft","text":"Ulangi"}
+{"key":"7068","src":"225d29f6201e1a63","status":"draft","text":"Dengarkan"}
+{"key":"7069","src":"bdd908207ad83a7d","status":"draft","text":"Hentikan Lagu Ini"}
+{"key":"7070","src":"f5a377d0ff696c9d","status":"draft","text":"Berhenti Dengar"}
+{"key":"7071","src":"d2cb1a12867e0bb5","status":"draft","text":"Playlist ini kosong."}
+{"key":"7072","src":"bc2452b0d7fb6767","status":"draft","text":"Mulai putar <italic(1)><string(lstr2)><italic(0)> (mode: <string(lstr1)>)?<br><br><colortype(506)><edgecolortype(507)>※Memengaruhi BGM estate.<edgecolortype(0)><colortype(0)>"}
+{"key":"7073","src":"cafba5d0c0807e7e","status":"draft","text":"Hentikan playlist saat ini?<br><br><colortype(506)><edgecolortype(507)>※Memengaruhi BGM estate.<edgecolortype(0)><colortype(0)>"}
+{"key":"7074","src":"97036768e4fa689c","status":"draft","text":"Ganti playlist saat ini ke <string(lstr1)>?<br><br><colortype(506)><edgecolortype(507)>※Memengaruhi BGM estate.<edgecolortype(0)><colortype(0)>"}
+{"key":"7075","src":"b086c6a16a698985","status":"draft","text":"BGM Estate"}
+{"key":"7078","src":"345a4efc4e10666c","status":"draft","text":"Pilih Lagu"}
+{"key":"7080","src":"7d7b41ddad2396f4","status":"draft","text":"Editor Playlist"}
+{"key":"7083","src":"7e8cd2056da73a7f","status":"draft","text":"Gelar"}
+{"key":"7084","src":"1359626e7b696434","status":"draft","text":"Naikkan"}
+{"key":"7085","src":"b58330ac25057a44","status":"draft","text":"Turunkan"}
+{"key":"7086","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
+{"key":"7087","src":"c7c2e6a108d13fca","status":"draft","text":"Tambah Lagu"}
+{"key":"7088","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"7089","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"7090","src":"803fc5947c5f5e96","status":"draft","text":"Perbarui playlist?<br><br><colortype(506)><edgecolortype(507)>※Bisa memengaruhi BGM estate.<edgecolortype(0)><colortype(0)>"}
+{"key":"7091","src":"0fa82aae452a8173","status":"draft","text":"Buang perubahan dan kembali ke playlist?"}
+{"key":"7095","src":"18d5a4f66a969e7c","status":"draft","text":"Lagu di Playlist"}
+{"key":"7097","src":"9e3b1833d66148ac","status":"draft","text":"Tambah ke Editor Playlist"}
+{"key":"7100","src":"0588cafcd5f32ebd","status":"draft","text":"Daftar Orchestrion"}
+{"key":"7102","src":"24d06c549e29300d","status":"draft","text":"Hanya roll yang sudah didapat."}
+{"key":"7103","src":"339d063e8a84d0c0","status":"draft","text":"Tempat Mendapatkan"}
+{"key":"7105","src":"064cc73516bc9213","status":"draft","text":"Pengaturan Orchestrion"}
+{"key":"7107","src":"b086c6a16a698985","status":"draft","text":"BGM Estate"}
+{"key":"7108","src":"28c1e8db05f1b5d4","status":"draft","text":"Kategori: <string(lstr1)>"}
+{"key":"7109","src":"2dd205f2d94bf452","status":"draft","text":"Lagu: <string(lstr1)>"}
+{"key":"7110","src":"436e61016e26fcb7","status":"draft","text":"Putar"}
+{"key":"7111","src":"47e7eb103811ba43","status":"draft","text":"Putar Berulang"}
+{"key":"7112","src":"298e31e38713defd","status":"draft","text":"Berhenti Mengulang"}
+{"key":"7113","src":"cae7d57bc067a514","status":"draft","text":"Hentikan"}
+{"key":"7114","src":"acaf95b5a4f98ffa","status":"draft","text":"Ganti musik latar seluruh estate menjadi <italic(1)><string(lstr1)><italic(0)>?"}
+{"key":"7115","src":"61df78e64872ed8a","status":"draft","text":"Menghentikan orchestrion akan mengembalikan musik latar seluruh estate ke bawaan. Lanjutkan?"}
+{"key":"7116","src":"605caca4a6b3ac98","status":"draft","text":"Tidak ada lagu yang sedang diputar."}
+{"key":"7117","src":"eece2de1535e822e","status":"draft","text":"Tidak ada lagu yang bisa ditampilkan."}
+{"key":"8140","src":"08f976f12cce860e","status":"draft","text":"Log Pemandangan"}
+{"key":"8144","src":"c6310e909e403a79","status":"draft","text":"Kesan"}
+{"key":"8145","src":"c7ad9d83bf147986","status":"draft","text":"Tampilkan kesan."}
+{"key":"8146","src":"131f706852f645e1","status":"draft","text":"Catatan Pemandangan"}
+{"key":"8147","src":"1eb5e07f0bf7a5f4","status":"draft","text":"Tampilkan catatan."}
+{"key":"8148","src":"6010826db69f76c4","status":"draft","text":"Pilih entri."}
+{"key":"8149","src":"b9ba024d3d901531","status":"draft","text":"<icon2(11)> Tampilkan Kesan"}
+{"key":"8150","src":"0bc9a3cc8391bf15","status":"draft","text":"Log Tantangan"}
+{"key":"8152","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
+{"key":"8153","src":"6ee16297fb907991","status":"draft","text":"Batas Waktu"}
+{"key":"8154","src":"aa52ad14f74351f6","status":"draft","text":" Sisa <num(lnum1)>:<sec(lnum2)>  (<settime(lnum3)><if([gnum77==3],<num(t_day)>/<num(t_mon)>,<num(t_mon)>/<num(t_day)>)> <num(t_hour)>:<sec(t_min)>)"}
+{"key":"8155","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"8162","src":"bf40ec5b62df0f30","status":"draft","text":"Tampilkan catatan otomatis saat pemandangan baru selesai."}
+{"key":"8163","src":"99e5e86b5e3f4b4b","status":"draft","text":"Lihat Pemandangan"}
+{"key":"8164","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"8165","src":"534349556b618116","status":"draft","text":"Tantangan Selesai"}
+{"key":"8166","src":"d09574256ea7ace2","status":"draft","text":"Selesai!"}
+{"key":"8167","src":"b494938243b23c10","status":"draft","text":"Mengambil data..."}
+{"key":"11626","src":"f11fe173a3b3ac5b","status":"draft","text":"Elemental EXP yang bisa didapat ditampilkan di area yang sesuai."}
+{"key":"13409","src":"64b5791a58e5eb9f","status":"draft","text":"BAHAN"}
+{"key":"13410","src":"271def5e9bd016dd","status":"draft","text":"CRYSTAL"}
+{"key":"13411","src":"6604c048deb81c3c","status":"draft","text":"Centered<br>Menaikkan peluang berhasil aksi sebesar 25%."}
+{"key":"13412","src":"d662361bbae899c3","status":"draft","text":"Sturdy<br>Mengurangi penurunan <colortype(506)><edgecolortype(507)>durability<edgecolortype(0)><colortype(0)> sebesar 50%."}
+{"key":"13413","src":"fb0926ff0e9c8510","status":"draft","text":"Pliant<br>Mengurangi biaya CP sebesar 50%."}
+{"key":"13414","src":"2fdef3f2c42c51ff","status":"draft","text":"Perhitungan"}
+{"key":"13415","src":"f081472a40b6fd9d","status":"draft","text":"Perhitungan Efisiensi"}
+{"key":"13417","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
+{"key":"13420","src":"09d5eb30b226e703","status":"draft","text":"Kamu belum mempelajari aksi ini."}
+{"key":"13421","src":"d1b3e88bd91b827b","status":"draft","text":"Aksi ini tidak bisa digunakan sekarang."}
+{"key":"13422","src":"b20464c276f7d434","status":"draft","text":"CP tidak cukup."}
+{"key":"13423","src":"66e8aac91a3a8c2a","status":"draft","text":"Pada efisiensi <num(lnum1)>%, progress bertambah <num(lnum2)>."}
+{"key":"13424","src":"46efe688f6527f5d","status":"draft","text":"Pada efisiensi <num(lnum1)>%, quality bertambah <num(lnum2)>."}
+{"key":"13425","src":"2461cfb0ed432bab","status":"draft","text":"Tambah ke Favorit"}
+{"key":"13426","src":"33fb0dd35e917ac5","status":"draft","text":"Hapus dari Favorit"}
+{"key":"13427","src":"97ec98f63758e3ef","status":"draft","text":"Naikkan Aksi"}
+{"key":"13428","src":"4a6036dbdc6ef077","status":"draft","text":"Turunkan Aksi"}
+{"key":"13429","src":"71246fa602c0b2eb","status":"draft","text":"Tampilkan hanya bahan yang stoknya kurang."}
+{"key":"13430","src":"97d6062295265284","status":"draft","text":"Tidak ada bahan yang bisa ditampilkan."}
+{"key":"13431","src":"659f0daba8c4507f","status":"draft","text":"Kebutuhan Bahan"}
+{"key":"13432","src":"659f0daba8c4507f","status":"draft","text":"Kebutuhan Bahan"}
+{"key":"13434","src":"bbcbab3e40af21f9","status":"draft","text":"Sebelum Inspeksi"}
+{"key":"13435","src":"1683c722bd8a4f07","status":"draft","text":"Sesudah Inspeksi"}
+{"key":"13436","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
+{"key":"13439","src":"c356c0859e743e5c","status":"draft","text":"Cari Resep yang Menggunakan Bahan Ini"}
+{"key":"13440","src":"e9b06b7579b50f38","status":"draft","text":"Daftar Resep"}
+{"key":"13443","src":"58e4ed15f55018b2","status":"draft","text":"Lv. Resep"}
+{"key":"13444","src":"65eb9bbef957f68d","status":"draft","text":"Lv. Item"}
+{"key":"13445","src":"a29d836c91dcc48c","status":"draft","text":"Tidak ada resep yang memerlukan item itu."}
+{"key":"13448","src":"e8d02285717b5a7c","status":"draft","text":"Syarat Belum Terpenuhi"}
+{"key":"13449","src":"4c014c4901189902","status":"draft","text":"Mulai Trial Synthesis<br>Bahan tidak akan terpakai selama percobaan. Namun, kamu tidak akan menerima item meski synthesis berhasil diselesaikan."}
+{"key":"13452","src":"433b61a014bb0d13","status":"draft","text":"Primed<br>Status berikutnya dari aksi bertahan dua langkah lebih lama."}
+{"key":"13453","src":"32d8b341d91bf8f9","status":"draft","text":"Malleable<br>Kenaikan <colortype(506)><edgecolortype(507)>progress<edgecolortype(0)><colortype(0)> 1,5 kali lebih besar dari biasanya."}
+{"key":"13456","src":"1646c6ed814c3bcc","status":"draft","text":"Daftar Kemungkinan Kondisi"}
+{"key":"13457","src":"1646c6ed814c3bcc","status":"draft","text":"Daftar Kemungkinan Kondisi"}
+{"key":"14185","src":"103456e9e42f094e","status":"draft","text":"Pengaturan Filter"}
+{"key":"14186","src":"8ec7cb0b08acdca0","status":"draft","text":"Hanya Item yang Bisa Dicatat"}
+{"key":"14187","src":"60942417e0cc1b09","status":"draft","text":"Sembunyikan Item yang Sudah Diambil"}
+{"key":"14188","src":"a9a3044a3f108e7b","status":"draft","text":"Sembunyikan Item di Luar Pencapaian"}
+{"key":"14189","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"14190","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"14200","src":"10782b035192715e","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> normal."}
+{"key":"14201","src":"c6606cbb13a95774","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> menjadi <float(lnum1,100,.,0)> kali lipat dari normal."}
+{"key":"14202","src":"395353e894dfa23b","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> menjadi 4 kali lipat dari normal."}
+{"key":"14203","src":"d95cbc0c48eae991","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>quality<edgecolortype(0)><colortype(0)> menjadi setengahnya."}
+{"key":"14204","src":"b0744577be242c27","status":"draft","text":"Menaikkan peluang berhasil aksi sebesar 25%."}
+{"key":"14205","src":"4ced2359c14ddac7","status":"draft","text":"Mengurangi penurunan <colortype(506)><edgecolortype(507)>durability<edgecolortype(0)><colortype(0)> sebesar 50%."}
+{"key":"14206","src":"10118f8c1b96f6b4","status":"draft","text":"Mengurangi biaya CP sebesar 50%."}
+{"key":"14207","src":"9aa1b7bbca64d246","status":"draft","text":"Status berikutnya yang diberikan aksi bertahan dua langkah lebih lama."}
+{"key":"14208","src":"b760860c9aec9e37","status":"draft","text":"Kenaikan <colortype(506)><edgecolortype(507)>progress<edgecolortype(0)><colortype(0)> menjadi 1.5 kali lipat dari normal."}
+{"key":"14209","src":"3a61f7b8c436d114","status":"draft","text":"Syarat Collectability"}
+{"key":"14211","src":"aafcf4b3946c8da2","status":"draft","text":"Quality Minimum untuk Synthesis"}
+{"key":"14212","src":"1a77d8d5c3faeee4","status":"draft","text":"Resep Master"}
+{"key":"14213","src":"3f1f97f4c892eb63","status":"draft","text":"Good Omen.<br>Menjamin kondisi bahan <colortype(506)><edgecolortype(507)>Good<edgecolortype(0)><colortype(0)> pada langkah berikutnya."}
+{"key":"14215","src":"5405c50af5ef9690","status":"draft","text":"Menjamin kondisi bahan <colortype(506)><edgecolortype(507)>Good<edgecolortype(0)><colortype(0)> pada langkah berikutnya."}
+{"key":"14216","src":"b5417d111cc3d72c","status":"draft","text":"Resep ini tidak memakai bahan yang perlu diperiksa."}
+{"key":"14217","src":"cea6ada393e09b19","status":"draft","text":"Robust<br>Mengurangi penurunan <colortype(506)><edgecolortype(507)>durability<edgecolortype(0)><colortype(0)> sebesar 50%, dan menjamin kondisi bahan <colortype(506)><edgecolortype(507)>Sturdy<edgecolortype(0)><colortype(0)> pada langkah berikutnya."}
+{"key":"14219","src":"d1fc35979c6b0e96","status":"draft","text":"Mengurangi penurunan <colortype(506)><edgecolortype(507)>durability<edgecolortype(0)><colortype(0)> sebesar 50%, dan menjamin kondisi bahan <colortype(506)><edgecolortype(507)>Sturdy<edgecolortype(0)><colortype(0)>."}
+{"key":"14220","src":"0108d02d6f6f0e8c","status":"draft","text":"Konfirmasi pengaturan untuk trial synthesis."}
+{"key":"14221","src":"efafbedb8e27fe0c","status":"draft","text":"Quality Awal"}
+{"key":"14222","src":"498c42e725f3f0d3","status":"draft","text":"Quality Awal Maks.: <num(lnum1)>"}
+{"key":"14223","src":"ca4903eb84963752","status":"draft","text":"Kondisi selalu Normal."}
+{"key":"14224","src":"4709948d6754e2ba","status":"draft","text":"Buat"}
+{"key":"14225","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"14350","src":"c8029c4367b106ec","status":"draft","text":"Pilihan Pelepasan"}
+{"key":"14352","src":"46c7cf527e08ecbc","status":"draft","text":"Ukuran Sedang"}
+{"key":"14353","src":"11e7a5a7d0a80427","status":"draft","text":"Ukuran Besar"}
+{"key":"14354","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"14355","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"14356","src":"85bcf41666a53691","status":"draft","text":"Buang perubahan?"}
+{"key":"14357","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"14367","src":"75a8bc84ea9a7688","status":"draft","text":"<if([lnum1==0],Umpan Kesukaan,Ukuran Siluet)>"}
+{"key":"14369","src":"103456e9e42f094e","status":"draft","text":"Pengaturan Filter"}
+{"key":"14370","src":"103456e9e42f094e","status":"draft","text":"Pengaturan Filter"}
+{"key":"14372","src":"c1e902361b7a16a8","status":"draft","text":"Filter Menurut:"}
+{"key":"14373","src":"d3a008ef1335692d","status":"draft","text":"Wilayah"}
+{"key":"14374","src":"fceb463c9e89aed2","status":"draft","text":"Semua Area"}
+{"key":"14375","src":"666afe9092b8a5ba","status":"draft","text":"Folklor Wilayah"}
+{"key":"14376","src":"2604d337dc134f1e","status":"draft","text":"Tidak Ditentukan"}
+{"key":"14379","src":"99046a6060b47b93","status":"draft","text":"Bisa di Akuarium"}
+{"key":"14380","src":"72a9d0b9258adf73","status":"draft","text":"Reset Kriteria"}
+{"key":"14381","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"14382","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"14383","src":"4dc1af9e02c3e4a3","status":"draft","text":"Ketik nama ikan, lengkap atau sebagian, lalu tekan Enter untuk mulai mencari. Maksimal 100 hasil ditampilkan."}
+{"key":"14384","src":"be250c74068dd42d","status":"draft","text":"Tidak ada ikan yang cocok."}
+{"key":"14387","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"14388","src":"8e588cd187741f1c","status":"draft","text":"Sedang"}
+{"key":"14389","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"14392","src":"5105d3ddbfa42343","status":"draft","text":"Ukuran Ikan"}
+{"key":"15733","src":"9e471951a1b4106e","status":"draft","text":"Lingkungan"}

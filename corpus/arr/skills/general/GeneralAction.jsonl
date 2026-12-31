@@ -1,0 +1,43 @@
+{"key":"1","src":"e09e32dfd0eede16","status":"draft","text":"Menyerang target secara otomatis dengan jeda yang ditentukan oleh senjatamu."}
+{"key":"2","src":"33528dadafb22583","status":"draft","text":"Melompat dari tanah atau pijakan lain dengan menekuk lalu meluruskan kaki sekuat tenaga."}
+{"key":"3","src":"8502b2cf9f47bd91","status":"draft","text":"Menggunakan energi yang terkumpul di limit gauge party untuk melancarkan teknik tempur yang dahsyat. Tekniknya ditentukan oleh <colortype(500)><edgecolortype(501)>role<edgecolortype(0)><colortype(0)> anggota party yang memulainya.<br>Tank: Memperkuat pertahanan party (area efek: 50y).<br>Melee: Menyerang satu target.<br>Ranged: Menyerang semua target dalam garis lurus (jarak: 30y).<br>Caster: Menyerang semua target dalam area (8y/10y/15y).<br>Healer: Memulihkan HP. Raise pada level 3 (area efek: 50y).<br>※Jika target tidak terkena Weakness saat di-Raise, target bangkit tanpa Weakness. Jika target terkena Weakness saat di-Raise, durasi Weakness diulang dari awal."}
+{"key":"4","src":"91abc474530030d1","status":"draft","text":"Meningkatkan kecepatan gerak.<br><colortype(504)><edgecolortype(505)>Durasi: <edgecolortype(0)><colortype(0)>10 detik (20 detik di luar pertarungan)<br>※Tidak bisa digunakan dalam PvP."}
+{"key":"5","src":"b3f599f9f34271be","status":"draft","text":"Membongkar item menjadi satu atau beberapa bahan asalnya."}
+{"key":"6","src":"d3abcdffeb96bd7d","status":"draft","text":"Memperbaiki perlengkapan yang rusak dengan dark matter."}
+{"key":"7","src":"6da3ebf964c44ecc","status":"draft","text":"Mengurai tubuhmu menjadi aether untuk langsung berpindah ke aetheryte mana pun yang sudah pernah kamu selaraskan. Ada biaya gil yang dibayar saat tiba di tujuan."}
+{"key":"8","src":"a1e01dfa88db0fae","status":"draft","text":"Langsung kembali ke home point-mu saat ini."}
+{"key":"9","src":"b98be4a6e61c751d","status":"draft","text":"Memanggil mount secara acak."}
+{"key":"10","src":"32cc5d4fe5ecb0b3","status":"draft","text":"Memanggil minion secara acak."}
+{"key":"12","src":"19c0fec0074482a2","status":"draft","text":"Memasang materia pada senjata dan armor."}
+{"key":"13","src":"90eeceaedf3d0bb3","status":"draft","text":"Memasang materia pada senjata dan armor. Materia juga bisa dipasang pada item yang slotnya sudah habis, tetapi belum tentu berhasil."}
+{"key":"14","src":"9c0018b49afdd1b6","status":"draft","text":"Mengekstrak aether dari item yang spiritbond-nya sudah penuh, lalu mengkristalkan sisanya menjadi zat pekat yang disebut “materia”."}
+{"key":"15","src":"aceb1f6fa23fbc88","status":"draft","text":"Mewarnai perlengkapan dengan dye."}
+{"key":"16","src":"65c431d421b40d4b","status":"draft","text":"Memilih musuh di sekitar secara berurutan maju."}
+{"key":"17","src":"ddc34095b4ba14a0","status":"draft","text":"Memilih musuh di sekitar secara berurutan mundur."}
+{"key":"18","src":"7dd1e4f6b5e99b21","status":"draft","text":"Menurunkan benda yang sedang kamu bawa."}
+{"key":"19","src":"9848971c73063cc4","status":"draft","text":"Mengeluarkan peta usang dari botol kacanya dan menguak misterinya."}
+{"key":"20","src":"870635d7014f2ef8","status":"draft","text":"Menemukan peti harta karun yang terkubur dalam radius 30 yalm dan menggalinya dari tanah."}
+{"key":"21","src":"5cbd00bef7f69c36","status":"draft","text":"Mengurai item menjadi komponen aether-nya."}
+{"key":"22","src":"4d770c5ed5542a39","status":"draft","text":"Menggunakan glamour prism untuk memasang ilusi optik pada perlengkapan, sehingga penampilannya berubah."}
+{"key":"23","src":"5c3ac1f68574f497","status":"draft","text":"Turun dari mount yang sedang ditunggangi."}
+{"key":"24","src":"e63a03e994b40a01","status":"draft","text":"Memanggil mount terbang secara acak."}
+{"key":"25","src":"e6542b6b0669a5ae","status":"draft","text":"Membuat satu set berisi beberapa glamour untuk dipasang sekaligus."}
+{"key":"26","src":"5a42753ae48af299","status":"draft","text":"Menggunakan aksi khusus duty."}
+{"key":"27","src":"5a42753ae48af299","status":"draft","text":"Menggunakan aksi khusus duty."}
+{"key":"28","src":"8f8c846c12dd469d","status":"draft","text":"Menyimpan barang pribadi."}
+{"key":"29","src":"0059287e20b37032","status":"draft","text":"Mengubah urutan aksi yang dipasang di hotbar."}
+{"key":"30","src":"0059287e20b37032","status":"draft","text":"Mengubah urutan aksi yang dipasang di hotbar."}
+{"key":"31","src":"c36d7f21a7a373f4","status":"draft","text":"Menggunakan phantom action."}
+{"key":"32","src":"c36d7f21a7a373f4","status":"draft","text":"Menggunakan phantom action."}
+{"key":"33","src":"c36d7f21a7a373f4","status":"draft","text":"Menggunakan phantom action."}
+{"key":"34","src":"c36d7f21a7a373f4","status":"draft","text":"Menggunakan phantom action."}
+{"key":"35","src":"c36d7f21a7a373f4","status":"draft","text":"Menggunakan phantom action."}
+{"key":"36","src":"7ecabc7cd954f299","status":"draft","text":"Memilih target dengan tanda serang. Jika ada beberapa target yang ditandai, target dipilih bergantian dari nomor terkecil ke terbesar."}
+{"key":"37","src":"197829ad06e2dae5","status":"draft","text":"Memilih target dengan tanda ikat. Jika ada beberapa target yang ditandai, target dipilih bergantian dari nomor terkecil ke terbesar."}
+{"key":"38","src":"f812f68f492620ca","status":"draft","text":"Memilih target dengan tanda abaikan. Jika ada beberapa target yang ditandai, target dipilih bergantian dari nomor terkecil ke terbesar."}
+{"key":"39","src":"7d06f99fc112dea6","status":"draft","text":"Memilih target dengan tanda persegi."}
+{"key":"40","src":"1b70c6414200fb1b","status":"draft","text":"Memilih target dengan tanda lingkaran."}
+{"key":"41","src":"f87463a577639fcb","status":"draft","text":"Memilih target dengan tanda plus."}
+{"key":"42","src":"7ff57edb8d3a1128","status":"draft","text":"Memilih target dengan tanda segitiga."}
+{"key":"43","src":"de5759fdc02de305","status":"draft","text":"Menampilkan Papan Strategi berikutnya."}
+{"key":"44","src":"3f05474516d86bd4","status":"draft","text":"Menampilkan Papan Strategi sebelumnya."}

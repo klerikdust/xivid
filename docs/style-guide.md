@@ -152,6 +152,58 @@ The story of a spell is told with a wink, in the voice of someone who collects m
 - Translate stage directions and keep the backslash: `\<sigh>` becomes `\<menghela napas>`.
 - Keep the game's own dash (─) and curly quotes (“ ”).
 
+## Actions & Traits window
+
+A tab has room for 172 pixels in the game's large font, about 16 letters. The names of main commands and extras are translated, and a description uses the same name as the command (Inventaris, Perekam Duty, Panel Perintah). A name may be 169 pixels wide in the small font, as wide as the longest English one. The names of general actions such as Sprint stay in English, because macros look them up by name. So do the terms players use for crafting and gathering (progress, quality, durability, collectable, soul crystal).
+
+| English | Indonesian |
+|---|---|
+| Actions & Traits | Aksi & Pasif |
+| Role, Class, Job, Pet, Companion, Squadron, Specialist, Spearfishing | unchanged |
+| Weaponskills, Spells, Abilities, Duties | Weaponskill, Spell, Ability, Duty |
+| General, Extras, Other | Umum, Ekstra, Lainnya |
+| Main Commands, Orders, Performance | Perintah Utama, Perintah, Pertunjukan |
+| Upgrades | Peningkatan |
+| recast timer | cooldown |
+| User Macros, Inventory, Journal, Map | Makro, Inventaris, Jurnal, Peta |
+| ... Log | Log ...: Log Perburuan, Log Crafting, Log Tantangan |
+| ... Finder | Pencari ...: Pencari Duty, Pencari Party, Pencari Raid |
+| ... Guide | Panduan ...: Panduan Mount, Panduan Ikan |
+| Friend List, Blacklist, Mute List | Daftar Teman, Daftar Hitam, Daftar Bisu |
+| ... Configuration | Konfigurasi ...: Konfigurasi Sistem, Konfigurasi Karakter |
+| fashion accessory, facewear | aksesori fashion, aksesori wajah |
+| Free Company, Linkshell, Fellowship, Gold Saucer, Hall of the Novice, New Game+, Trust | unchanged |
+| Character, Logs, Travel, Social, System | Karakter, Log, Perjalanan, Sosial, Sistem |
+
+## Other windows and notifications
+
+- A button or tab is as short as the English. Where the box is known, the text has to fit in it. Three labels have no room for the usual word and use another: *New* and *Place* stay in English, *Help* on the New Game+ window is "Info".
+- Titles, tabs and buttons use capitals like the English (Simpan Pengaturan). Sentences do not.
+- A window or button named in a sentence has the name it shows on screen.
+- `<ennoun(Item,3,lnum1,1,1)>` prints a noun without an article. Choices that only served English grammar (a/an, his/her, was/were) are dropped.
+- "your" becomes "-mu", with a hyphen after an English word: karaktermu, party-mu, retainer-mu.
+
+| English | Indonesian |
+|---|---|
+| Unable to execute command. | Perintah tidak bisa dijalankan. |
+| Unable to X. | Tidak bisa X. |
+| You are not authorized to X. | Kamu tidak punya izin untuk X. |
+| X canceled. Insufficient X. | X dibatalkan. X tidak cukup. |
+| Settings, Configuration | Pengaturan, Konfigurasi |
+| Apply, Cancel, Close, Save, Discard | Terapkan, Batal, Tutup, Simpan, Buang |
+| default, toggle, cycle | bawaan, alihkan, gilir |
+| enhancements, enfeeblements | buff, debuff |
+| progress | progres, but the crafting stat stays "progress" |
+| cross-world | lintas world |
+| application, recruitment | lamaran, perekrutan |
+| crest, furnishing, fixture, storeroom | lambang, perabot, komponen, gudang |
+| company chest, saddlebag, treasure coffer | peti company, tas pelana, peti harta |
+| waymark, strategy board, share code | penanda lokasi, papan strategi, kode berbagi |
+| portrait, adventurer plate, frame, accent | potret, kartu petualang, bingkai, aksen |
+| unconscious, incapacitated | KO |
+| gear set, glamour, glamour plate, hotbar, party, duty, retainer, venture, orchestrion, market board, estate hall | unchanged |
+| h, m after a number | unchanged, as in the timers the game draws itself |
+
 ## Names and terms
 
 | English | Indonesian | Why |
@@ -159,7 +211,7 @@ The story of a spell is told with a wink, in the voice of someone who collects m
 | Actions, status effects, gauges, items, jobs, places, characters, organisations | unchanged | Matches the interface, macros and guides |
 | Calamity, Echo, Ascian, primal, aether, beast tribe, elemental, Seventh Umbral Era | unchanged | World terms that players look up |
 | quest, level, guild | unchanged | Already normal among Indonesian players |
-| duty list, map and other interface labels | unchanged, except in a skill's tooltip | They must match what is on screen while the interface is English |
+| duty list, map and other interface labels | unchanged, except where that window is translated: "daftar duty", "Pencari Duty" | They must match what is on screen |
 | adventurer | petualang | |
 | city-state | negara-kota | |
 | pirate | bajak laut | |

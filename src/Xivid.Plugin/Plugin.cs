@@ -25,13 +25,12 @@ public sealed class Plugin : IDalamudPlugin
         IFramework framework,
         ISigScanner scanner,
         IGameInteropProvider interop,
-        IGameGui gui,
         IPluginLog log)
     {
         _pluginInterface = pluginInterface;
         _commands = commands;
         var configuration = pluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
-        _translation = new Translation(configuration, pluginInterface, data, framework, scanner, interop, gui, log);
+        _translation = new Translation(configuration, pluginInterface, data, framework, scanner, interop, log);
         _window = new MainWindow(_translation, configuration);
         _windows.AddWindow(_window);
 

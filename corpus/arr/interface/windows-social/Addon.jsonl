@@ -1,0 +1,1103 @@
+{"key":"292","src":"ef02d5ab1198620f","status":"draft","text":"Syarat Pencarian"}
+{"key":"296","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
+{"key":"299","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
+{"key":"300","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"302","src":"9fd728c66c9a256b","status":"draft","text":"Tambah"}
+{"key":"303","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"304","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
+{"key":"305","src":"8d569d78605f824a","status":"draft","text":"Info Pencarian"}
+{"key":"325","src":"49c266baaaa70981","status":"draft","text":"Cari"}
+{"key":"327","src":"e3a67d9540e9a204","status":"draft","text":"Jalankan"}
+{"key":"328","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"330","src":"96ce6e6193a04726","status":"draft","text":"Nama Depan"}
+{"key":"331","src":"f55563b386a39dc3","status":"draft","text":"Nama Belakang"}
+{"key":"332","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"333","src":"22e74604c4cc15f7","status":"draft","text":"Status Online"}
+{"key":"336","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
+{"key":"338","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
+{"key":"339","src":"ffdb3e2f71af57ce","status":"draft","text":"Tidak ada hasil pencarian."}
+{"key":"341","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"342","src":"b937e216fada667b","status":"draft","text":"Komentar Pencarian"}
+{"key":"343","src":"ed07858d1ce66e87","status":"draft","text":"Maksimal 200 hasil pencarian ditampilkan."}
+{"key":"344","src":"0e669f6b93df4ac4","status":"draft","text":"Huruf yang disorot menunjukkan bahasa yang dikuasai pemain: Jepang (J), Inggris (E), Jerman (D), Prancis (F). Huruf bergaris bawah menunjukkan bahasa client saat ini."}
+{"key":"345","src":"9fd728c66c9a256b","status":"draft","text":"Tambah"}
+{"key":"346","src":"c1c1009d3f37ec05","status":"draft","text":"Perbarui"}
+{"key":"347","src":"19cad59cc37af75a","status":"draft","text":"Tambah Pemain ke Daftar Hitam"}
+{"key":"348","src":"c27003879357b961","status":"draft","text":"Tambah Pemain ke Daftar Teman"}
+{"key":"349","src":"4280e4ad57cbcfcf","status":"draft","text":"Taruh pemain online paling atas."}
+{"key":"410","src":"b8f8c8667761fdd0","status":"draft","text":"Linkshell"}
+{"key":"412","src":"6f202f54a7b2d8fe","status":"draft","text":"Daftar"}
+{"key":"413","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"416","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
+{"key":"418","src":"e556285552ae2ec9","status":"draft","text":"Bhs."}
+{"key":"780","src":"25521701981e1ad3","status":"draft","text":"Emote"}
+{"key":"960","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"961","src":"ce64ffc939bf162d","status":"draft","text":"Daftar Teman"}
+{"key":"962","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"963","src":"4438d1ae0c587770","status":"draft","text":"Cari Pemain"}
+{"key":"1165","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"1166","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
+{"key":"1286","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"1288","src":"bf477e01deb6978f","status":"draft","text":"Lokasi Kustom"}
+{"key":"1291","src":"a1a5936d3b0f8a69","status":"draft","text":"Maks"}
+{"key":"1293","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"1296","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"1297","src":"21f90a75ba671a31","status":"draft","text":"ATUR PENCARIAN CLASS JOB"}
+{"key":"1299","src":"b4959284de176cbe","status":"draft","text":"Grand Company"}
+{"key":"1351","src":"86e8fa2facf89dde","status":"draft","text":"Data tidak bisa diambil. Pemain itu berada di World lain."}
+{"key":"1352","src":"bb63a1b5d107eabf","status":"draft","text":"<icon2(10)>Subperintah  <icon2(11)>Pilih Item"}
+{"key":"1353","src":"c32dfd723de1d930","status":"draft","text":"<icon2(8)> Jual  <icon2(10)> Subperintah"}
+{"key":"1354","src":"5f0d98bb6f9ecb2a","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(11)> Pilih Item"}
+{"key":"1355","src":"89713b9c9c1b8f65","status":"draft","text":"Terima"}
+{"key":"1356","src":"a2d285b352873457","status":"draft","text":"Tolak"}
+{"key":"1358","src":"aac5c2baa57dfe33","status":"draft","text":"Palet Warna"}
+{"key":"1361","src":"660db531699fac31","status":"draft","text":"Ekstraksi: <if([lnum1>0],Y,T)>  Proyeksi: <if([lnum2>0],Y,T)>  Desynthesis: <if([lnum3>0],<num(lnum4)>.00,T)>"}
+{"key":"1679","src":"d0ecd50dc5e7cde3","status":"draft","text":"Grup Teman"}
+{"key":"1681","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"1682","src":"14c2ea2f7d8d4dcc","status":"draft","text":"Hari Berteman:"}
+{"key":"1684","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"1685","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1686","src":"d685e67a37589413","status":"draft","text":"Masukkan nama baru untuk <string(lstr1)>Grup <num(lnum2)>."}
+{"key":"1688","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1689","src":"8e7526fdcc5cc34f","status":"draft","text":"Nama Grup"}
+{"key":"1690","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"1691","src":"72095b052c026ddb","status":"draft","text":"Reduksi: <if([lnum1>0],Ya,Tidak)>"}
+{"key":"1692","src":"ad8ad677f4fd7c66","status":"draft","text":"Harga Jual ke Toko: Tidak Ada"}
+{"key":"1693","src":"7269fd2e3e159680","status":"draft","text":"Harga Jual ke Toko<if([lnum2>0],, \\(NQ\\))>: <kilo(lnum1,\\,)>"}
+{"key":"1694","src":"33b34e69183615a0","status":"draft","text":"Harga Jual ke Toko<if([lnum2>0],, \\(NQ\\))>: <kilo(lnum1,\\,)> (Terbatas)"}
+{"key":"1695","src":"45b45094a6a24a0e","status":"draft","text":"Menampilkan: <head(<string(lstr1)>)>"}
+{"key":"1696","src":"cd73f03894ab5970","status":"draft","text":"Jumlah Teman di Grup: <num(lnum1)>"}
+{"key":"1697","src":"a2b035794c7e2d44","status":"draft","text":"Linkshell tidak bisa digunakan selama kamu mengunjungi World atau data center lain."}
+{"key":"2111","src":"23fe913136a024d7","status":"draft","text":"Tanpa Hak Perabot"}
+{"key":"2112","src":"4a415c2fe8279e53","status":"draft","text":"Pasang Perabot"}
+{"key":"2113","src":"776ab306df531dc1","status":"draft","text":"Pasang/Angkat Perabot"}
+{"key":"2118","src":"e584cb030e28409d","status":"draft","text":"Perumahan II"}
+{"key":"2120","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"2121","src":"5a6dda27a23badd1","status":"draft","text":"Perumahan tidak tersedia."}
+{"key":"2554","src":"e22820fcf5cd90e3","status":"draft","text":"Topik"}
+{"key":"2555","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"2557","src":"38da1505ca837328","status":"draft","text":"Aktivitas"}
+{"key":"2559","src":"43b7c75d56f02a88","status":"draft","text":"Jurnal"}
+{"key":"2560","src":"d5d0a30b517e3bea","status":"draft","text":"Kalender"}
+{"key":"2561","src":"22b99db15e3d67ce","status":"draft","text":"Serikat"}
+{"key":"2562","src":"f1a921b46cf0ba9f","status":"draft","text":"<sheet(GrandCompany,lnum1,0)><br> <colortype(lnum3)>\\<Reputasi: <sheet(FCReputation,lnum2,4)>><colortype(0)>"}
+{"key":"2564","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
+{"key":"2565","src":"bb4e21632349ef41","status":"draft","text":"Anggota Online dan di Home World: <num(lnum1)>/<num(lnum2)>"}
+{"key":"2566","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"2569","src":"2af06c9f5c477ec0","status":"draft","text":"Level: <num(lnum1)> (Sync ke <num(lnum1)>)"}
+{"key":"2571","src":"775bbfa65b1d3a81","status":"draft","text":"Pesan Singkat"}
+{"key":"2572","src":"63b17becd812dfd3","status":"draft","text":"Diundang"}
+{"key":"2573","src":"69318b0c6a928e7e","status":"draft","text":"Bergabung"}
+{"key":"2574","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"2577","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
+{"key":"2579","src":"e556285552ae2ec9","status":"draft","text":"Bhs."}
+{"key":"2581","src":"04d7b48339271ea6","status":"draft","text":"Pesan"}
+{"key":"2582","src":"22e2bada8f1c65cd","status":"draft","text":"Pembaruan"}
+{"key":"2583","src":"63b17becd812dfd3","status":"draft","text":"Diundang"}
+{"key":"2584","src":"0c79a9c222840ed0","status":"draft","text":"Diajukan"}
+{"key":"2586","src":"64aee8c6cbd026d9","status":"draft","text":"Pemain"}
+{"key":"2587","src":"b2c8f392ec1e9772","status":"draft","text":"Keluar Company"}
+{"key":"2588","src":"9d60841e0a7891df","status":"draft","text":"Periksa"}
+{"key":"2589","src":"ad9bd9ed6fc3aab7","status":"draft","text":"Master company tidak bisa keluar dari company."}
+{"key":"2592","src":"7e8cd2056da73a7f","status":"draft","text":"Gelar"}
+{"key":"2593","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"2594","src":"8843dc012b8f49ba","status":"draft","text":"Rank ini tidak punya hak apa pun."}
+{"key":"2595","src":"0e2a58bf537ffe61","status":"draft","text":"Pengaturan Izin"}
+{"key":"2596","src":"c84a82cbd1cb2c6a","status":"draft","text":"Izin Anggota"}
+{"key":"2597","src":"dd54badf2b715b44","status":"draft","text":"Izin Komunitas"}
+{"key":"2598","src":"9ff3021dc5ecabb1","status":"draft","text":"Izin Duty"}
+{"key":"2599","src":"6334d1ae417a0d0d","status":"draft","text":"Ubah Hierarki"}
+{"key":"2600","src":"08f2233e54e11b1f","status":"draft","text":"Tambah Rank"}
+{"key":"2601","src":"7212812964cedfed","status":"draft","text":"Kamu tidak punya izin untuk mengubah pengaturan hierarki."}
+{"key":"2602","src":"72b12f943628d2bb","status":"draft","text":"Tidak bisa menambah rank lagi."}
+{"key":"2603","src":"ca5839e38a15433e","status":"draft","text":"Izin"}
+{"key":"2604","src":"69114ea1c7aaf47b","status":"draft","text":"Masukkan nama untuk rank baru."}
+{"key":"2605","src":"766562f327c97ef9","status":"draft","text":"Nama Rank"}
+{"key":"2606","src":"379c034dc0408795","status":"draft","text":"Tampilkan hanya anggota yang online."}
+{"key":"2607","src":"e8e43b8338490084","status":"draft","text":"Mengambil data."}
+{"key":"2608","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
+{"key":"2609","src":"64aee8c6cbd026d9","status":"draft","text":"Pemain"}
+{"key":"2610","src":"de4479cf1f9ebf50","status":"draft","text":"Pemberitahuan Aktivitas"}
+{"key":"2612","src":"80a7b9d22ac81725","status":"draft","text":"Pesan Singkat"}
+{"key":"2613","src":"454cd847a5ea3e6d","status":"draft","text":"Kamu tidak punya izin untuk mengirim pesan singkat."}
+{"key":"2614","src":"39a81b9d98588040","status":"draft","text":"Belum ada pesan singkat yang dikirim."}
+{"key":"2615","src":"1b2faaed0e3e9a89","status":"draft","text":"Tampilkan Profil Estate"}
+{"key":"2620","src":"b4caf9e98175eba6","status":"draft","text":"Petisi Free Company"}
+{"key":"2621","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"2623","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"2624","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
+{"key":"2625","src":"738904d57345a13a","status":"draft","text":"Batalkan"}
+{"key":"2626","src":"6314c9459d052a05","status":"draft","text":"Cabut Tanda Tangan"}
+{"key":"2627","src":"0c9618e9849a62c6","status":"draft","text":"Tanda Tangani"}
+{"key":"2628","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2629","src":"8e384960c7013ff1","status":"draft","text":"Belum ada tanda tangan."}
+{"key":"2630","src":"72e8825dea3b0030","status":"draft","text":"Profil Company"}
+{"key":"2632","src":"c93811a224cc5a50","status":"draft","text":"Menunggu Persetujuan"}
+{"key":"2634","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"2635","src":"917f8f91ceedb7b5","status":"draft","text":"Tanggal Berdiri"}
+{"key":"2636","src":"f1a921b46cf0ba9f","status":"draft","text":"<sheet(GrandCompany,lnum1,0)><br> <colortype(lnum3)>\\<Reputasi: <sheet(FCReputation,lnum2,4)>><colortype(0)>"}
+{"key":"2638","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
+{"key":"2642","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"2643","src":"8fdac69c6fe9cdbc","status":"draft","text":"Dibekukan"}
+{"key":"2646","src":"a0b2af5c741021c8","status":"draft","text":"Tidak ada slogan."}
+{"key":"2647","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"2648","src":"5a6dda27a23badd1","status":"draft","text":"Perumahan tidak tersedia."}
+{"key":"2649","src":"2e9ff4038b4d652b","status":"draft","text":"Tentukan rank anggota ini."}
+{"key":"2650","src":"744ae3270196100a","status":"draft","text":"Kenaikan/Penurunan Rank"}
+{"key":"2652","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"2655","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"2656","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2657","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2658","src":"fc177492a007fbcf","status":"draft","text":"Hanya master yang bisa menjadikan anggota lain master."}
+{"key":"2659","src":"6db4b292096932e6","status":"draft","text":"Pilih rank yang berbeda dari yang sekarang."}
+{"key":"2660","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"2674","src":"c81f8236b08b699e","status":"draft","text":"Menggunakan Chat Company"}
+{"key":"2680","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2681","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2682","src":"46091d255fcb1ac5","status":"draft","text":"Pengaturan izin master tidak bisa diubah."}
+{"key":"2683","src":"5bfaca36d7d94847","status":"draft","text":"Pengaturan ini tidak bisa diubah."}
+{"key":"2684","src":"bc7bc9104fbf1f2c","status":"draft","text":"Pengaturan Dasar"}
+{"key":"2685","src":"6163dd4b67e4199f","status":"draft","text":"Akses Peti"}
+{"key":"2686","src":"d4926c6313a04bf6","status":"draft","text":"Tampilkan lambang di perlengkapan."}
+{"key":"2687","src":"186077474a3c128f","status":"draft","text":"Tanpa Akses"}
+{"key":"2688","src":"f52cc51406d6ba95","status":"draft","text":"Hanya Lihat"}
+{"key":"2689","src":"1d36da8581e01919","status":"draft","text":"Akses Penuh"}
+{"key":"2690","src":"23be567534abe4a1","status":"draft","text":"Hierarki"}
+{"key":"2692","src":"72933d1467558f8e","status":"draft","text":"Pilih rank yang ingin dipindahkan."}
+{"key":"2693","src":"b6b1c0d6b5cf5af6","status":"draft","text":"Naikkan atau turunkan rank dalam hierarki company."}
+{"key":"2696","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"2697","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2698","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2699","src":"024609727efaf5fb","status":"draft","text":"Master tidak bisa dipindahkan."}
+{"key":"2700","src":"ebae79ea9827ea68","status":"draft","text":"Tamu tidak bisa dipindahkan."}
+{"key":"2701","src":"1d95f6b52ffd2432","status":"draft","text":"Hanya Simpan"}
+{"key":"2705","src":"63b6cef5e49dbe9d","status":"draft","text":"Ajukan Keanggotaan"}
+{"key":"2706","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"2707","src":"b19ce974bbcd84ac","status":"draft","text":"Estate hall belum dibangun."}
+{"key":"2708","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"2712","src":"9993f49ad966e89a","status":"draft","text":"Gil Saat Ini: "}
+{"key":"2713","src":"10d0be9bf10ce16c","status":"draft","text":"Biaya: "}
+{"key":"2717","src":"b494938243b23c10","status":"draft","text":"Mengambil data..."}
+{"key":"2762","src":"d0b17860560ae725","status":"draft","text":"Bisa digunakan dengan aksesori obor."}
+{"key":"2820","src":"16eaa0cc3e582c74","status":"draft","text":"Papan Company"}
+{"key":"2822","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2823","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2880","src":"0b0876a75abade78","status":"draft","text":"Peti Company"}
+{"key":"2882","src":"b502b407719d0563","status":"draft","text":"Crystal"}
+{"key":"2884","src":"1d95f6b52ffd2432","status":"draft","text":"Hanya Simpan"}
+{"key":"2885","src":"f52cc51406d6ba95","status":"draft","text":"Hanya Lihat"}
+{"key":"2886","src":"36cfb31f98de2807","status":"draft","text":"Akses ke peti ditolak."}
+{"key":"2887","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"2888","src":"1301998acd8c646c","status":"draft","text":"Ubah Nama"}
+{"key":"2889","src":"b7519115e9775046","status":"draft","text":"Hanya Ambil"}
+{"key":"2891","src":"d890ed2c86b320a1","status":"draft","text":"Simpan <ennoun(Item,3,lnum1,1,1)> di peti company?"}
+{"key":"2892","src":"14dd767774d2b6b5","status":"draft","text":"Simpan <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> di peti company?"}
+{"key":"2893","src":"94a8087ba74a0ab1","status":"draft","text":"Hanya anggota free company yang boleh mengakses peti company."}
+{"key":"2894","src":"013b0a68aaac8d8e","status":"draft","text":"Peti company tidak tersedia saat ini."}
+{"key":"2895","src":"bb5e90ba107f0047","status":"draft","text":"Ambil <ennoun(Item,3,lnum1,1,1)> dari peti company?"}
+{"key":"2896","src":"70025ff7399c0d18","status":"draft","text":"Ambil <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> dari peti company?"}
+{"key":"2897","src":"7b764550ddb39ae7","status":"draft","text":"Pilih jumlah yang ingin disimpan."}
+{"key":"2898","src":"97c57ec4ed8843ed","status":"draft","text":"Pilih jumlah yang ingin diambil."}
+{"key":"2899","src":"9f9ebf5aa99cc73b","status":"draft","text":"Kamu tidak punya izin untuk menggunakan peti company."}
+{"key":"2900","src":"ac012343e32e7200","status":"draft","text":"Mengumpulkan Tanda Tangan untuk Petisi Free Company"}
+{"key":"2901","src":"f3f85873595f1ed8","status":"draft","text":"Mengajukan Petisi Free Company untuk Disetujui"}
+{"key":"2902","src":"effd500befad89ae","status":"draft","text":"Menandatangani Petisi Free Company"}
+{"key":"2903","src":"45989de49fb7f66d","status":"draft","text":"Detail"}
+{"key":"2904","src":"186077474a3c128f","status":"draft","text":"Tanpa Akses"}
+{"key":"2905","src":"f52cc51406d6ba95","status":"draft","text":"Hanya Lihat"}
+{"key":"2906","src":"102dc0b888cf153e","status":"draft","text":"Hanya Simpan Uang"}
+{"key":"2907","src":"1d36da8581e01919","status":"draft","text":"Akses Penuh"}
+{"key":"2908","src":"1bd1910fce424350","status":"draft","text":"Keluarkan dari company."}
+{"key":"2909","src":"149f7f6306942d5e","status":"draft","text":"Keluar dari company."}
+{"key":"2910","src":"12b8136e34a9ad64","status":"draft","text":"Tiga tanda tangan diperlukan untuk membentuk free company. Permintaan tanda tangan dikirim dengan cara yang sama seperti undangan party. Mereka yang menandatangani petisimu akan menjadi anggota pertama free company-mu. Ingat, hanya pemain yang sedang tidak menjadi anggota free company lain yang bisa menandatangani petisimu."}
+{"key":"2911","src":"781c48ca60d9b52f","status":"draft","text":"Setelah mendapat tiga tanda tangan, bicaralah dengan administrator Order of Independent Companies (OIC) untuk mengajukan petisimu dan membayar biaya 15.000 gil."}
+{"key":"2912","src":"9396f16ac496ae0c","status":"draft","text":"Dengan menandatangani petisi free company, kamu akan menjadi salah satu anggota pendirinya."}
+{"key":"2920","src":"8fc9f71b0f344b10","status":"draft","text":"Permintaan Tanda Tangan"}
+{"key":"2921","src":"b4caf9e98175eba6","status":"draft","text":"Petisi Free Company"}
+{"key":"2922","src":"20c5fc631c73b240","status":"draft","text":"Undangan Free Company"}
+{"key":"2940","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"2941","src":"bd104d1b98d03227","status":"draft","text":"Teman"}
+{"key":"2943","src":"5ad26002ad2a7a70","status":"draft","text":"Musuh"}
+{"key":"2944","src":"1b18ebbc3f490c84","status":"draft","text":"Pertarungan"}
+{"key":"2945","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"2946","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"2950","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
+{"key":"2951","src":"fc618dcb2d0b7cb9","status":"draft","text":"Simpan di Peti"}
+{"key":"2952","src":"8e2f29635410ba45","status":"draft","text":"Pilih kompartemen."}
+{"key":"2953","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
+{"key":"2970","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"2972","src":"d3d18ffc1365ac44","status":"draft","text":"Kamu tidak punya izin untuk melihat riwayat."}
+{"key":"2973","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"2974","src":"512fd3c6042cd1d9","status":"draft","text":"Kotak"}
+{"key":"2976","src":"822bab8d41bca8d7","status":"draft","text":"Jumlah"}
+{"key":"2977","src":"99c40ab405926cb5","status":"draft","text":"Tanggal"}
+{"key":"2978","src":"ac42a705cdcf29ad","status":"draft","text":"Tidak ada riwayat yang bisa ditampilkan."}
+{"key":"3423","src":"b3d2b1751b2e7615","status":"draft","text":"Company-mu belum menjalankan aksi apa pun."}
+{"key":"3424","src":"a3f11de20bfaabf7","status":"draft","text":"Company-mu tidak punya aksi apa pun."}
+{"key":"3425","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
+{"key":"3430","src":"b354991afa88932b","status":"draft","text":"Aksi Aktif"}
+{"key":"3431","src":"45c9b76ea95552dc","status":"draft","text":"Aksi Nonaktif"}
+{"key":"3432","src":"57cb6908a99be92c","status":"draft","text":"Tidak ada aksi aktif."}
+{"key":"3433","src":"b9c929f5dde169fa","status":"draft","text":"Tidak ada aksi nonaktif."}
+{"key":"3434","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
+{"key":"3440","src":"be29963156b45aa5","status":"draft","text":"Warna Pola"}
+{"key":"3442","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"3443","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"3444","src":"5410171934306942","status":"draft","text":"Warna 1"}
+{"key":"3445","src":"2b15cf81fcb3bc15","status":"draft","text":"Warna 2"}
+{"key":"3450","src":"b44004f276f69d04","status":"draft","text":"Lambang Perlengkapan"}
+{"key":"3452","src":"665ccb96e73b5946","status":"draft","text":"Pasang Lambang"}
+{"key":"3453","src":"6f1766bc9f939c3a","status":"draft","text":"Lepas Lambang"}
+{"key":"3454","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
+{"key":"3455","src":"a4de650be369fff6","status":"draft","text":"Pasang ke Semua"}
+{"key":"3457","src":"f842c3e1858df8c8","status":"draft","text":"Biaya"}
+{"key":"3459","src":"cd325cc65218dd61","status":"draft","text":"Kamu tidak punya perlengkapan yang bisa dipasangi lambang."}
+{"key":"3460","src":"26e5c2219c06e6ca","status":"draft","text":"Penukaran Credit"}
+{"key":"3463","src":"58831ac31717fb32","status":"draft","text":"Aksi Company"}
+{"key":"3465","src":"2a6b24ad28722034","status":"draft","text":"Credit"}
+{"key":"3466","src":"3ebce331da8003d1","status":"draft","text":"Kamu tidak punya izin untuk memakai company credit."}
+{"key":"3467","src":"2d3ca042df572d41","status":"draft","text":"Aksi Aktif"}
+{"key":"3468","src":"45c9b76ea95552dc","status":"draft","text":"Aksi Nonaktif"}
+{"key":"3520","src":"383e48d47e37752f","status":"draft","text":"Tidak ada lambang di perlengkapanmu."}
+{"key":"3540","src":"7f129f1b8168ed71","status":"draft","text":"Warna Simbol"}
+{"key":"3542","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"3543","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"3689","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
+{"key":"3694","src":"e9ad19d05e22822b","status":"draft","text":"Pengambilan Barang Estate"}
+{"key":"3696","src":"68376c71298eef5d","status":"draft","text":"Ambil <ennoun(Item,3,lnum1,1,1)>?"}
+{"key":"3697","src":"c9bef9d78c92d588","status":"draft","text":"Tidak ada item yang bisa diambil."}
+{"key":"3698","src":"d8e7b869e0fc7a84","status":"draft","text":"Slot Inventaris Kosong: <num(lnum1)>"}
+{"key":"3699","src":"4e0a4062b8b04a0d","status":"draft","text":"Item Dimiliki: <num(lnum1)>"}
+{"key":"4130","src":"16eaa0cc3e582c74","status":"draft","text":"Papan Company"}
+{"key":"4131","src":"9f8a6824be2da2c8","status":"draft","text":"Aktivitas Terbaru"}
+{"key":"4132","src":"348ae8dd71245069","status":"draft","text":"Anggota Online dan di Home World"}
+{"key":"4134","src":"3bf8f391abe2b507","status":"draft","text":"Kamu tidak punya izin untuk mengedit papan company."}
+{"key":"4135","src":"ce33bd134bcb1c24","status":"draft","text":"Tidak ada pesan."}
+{"key":"4136","src":"b354991afa88932b","status":"draft","text":"Aksi Aktif"}
+{"key":"4137","src":"57cb6908a99be92c","status":"draft","text":"Tidak ada aksi aktif."}
+{"key":"4138","src":"b9c929f5dde169fa","status":"draft","text":"Tidak ada aksi nonaktif."}
+{"key":"4139","src":"0902a8fa9436f9a0","status":"draft","text":"Kamu tidak punya izin untuk menjalankan aksi company."}
+{"key":"4784","src":"72e8825dea3b0030","status":"draft","text":"Profil Company"}
+{"key":"4785","src":"2cc79c9e300d3cb5","status":"draft","text":"Hak Istimewa"}
+{"key":"4786","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"4787","src":"e4b35726fbafe7f9","status":"draft","text":"Reputasi"}
+{"key":"4788","src":"917f8f91ceedb7b5","status":"draft","text":"Tanggal Berdiri"}
+{"key":"4790","src":"0fbbb1c3e86cbc61","status":"draft","text":"EXP Company"}
+{"key":"4791","src":"8b4a368bb2e2a65a","status":"draft","text":"Company Credit"}
+{"key":"4792","src":"fec2ac0f4cf167e3","status":"draft","text":"Edit Profil"}
+{"key":"4793","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"4794","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"4795","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"4796","src":"55b3a96cb4724922","status":"draft","text":"Slogan company belum dibuat."}
+{"key":"4820","src":"d6d337e93b8e6f71","status":"draft","text":"Editor Lambang"}
+{"key":"4822","src":"324b134f57c70c72","status":"draft","text":"Pratinjau"}
+{"key":"4823","src":"ff9f88ce353a2228","status":"draft","text":"Simbol"}
+{"key":"4824","src":"f46f36f72dc634e2","status":"draft","text":"Pola"}
+{"key":"4826","src":"dcef7c7e87823752","status":"draft","text":"Bentuk Perisai"}
+{"key":"4828","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"4829","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"4980","src":"c59c8f87cc696062","status":"draft","text":"Editor Profil"}
+{"key":"4982","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"4983","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"4984","src":"7a6b125ac7ea6fe9","status":"draft","text":"Slogan Company"}
+{"key":"6213","src":"6ebc4b3eea9dd758","status":"draft","text":"Pengaturan Interior"}
+{"key":"6215","src":"a5ff648773802366","status":"draft","text":"Mode Tata Letak"}
+{"key":"6216","src":"6ecc3df6bffdd06c","status":"draft","text":"Pindahkan"}
+{"key":"6217","src":"c3613b1704f54c8b","status":"draft","text":"Putar"}
+{"key":"6218","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
+{"key":"6219","src":"8f6b40cb9a34ba90","status":"draft","text":"Aktifkan/nonaktifkan penempatan di atas meja. "}
+{"key":"6220","src":"c92f13888dd278b4","status":"draft","text":"Aktifkan/nonaktifkan grid snap."}
+{"key":"6221","src":"48ba013b2b194850","status":"draft","text":"Pindahkan objek yang dipilih."}
+{"key":"6222","src":"cfa01e54819acc4c","status":"draft","text":"Putar objek yang dipilih."}
+{"key":"6223","src":"bdf2e28c5a3bee17","status":"draft","text":"Masukkan objek yang dipilih ke inventaris."}
+{"key":"6224","src":"7764ac1578cfd35e","status":"draft","text":"Masukkan item yang dipilih ke gudang."}
+{"key":"6225","src":"7c9ef8a8be6b3169","status":"draft","text":"Lepas objek yang dipilih."}
+{"key":"6227","src":"70b608fe71528110","status":"draft","text":"Aktifkan Grid Snap"}
+{"key":"6228","src":"ff0e947b58069d8b","status":"draft","text":"Aktifkan Penempatan di Meja"}
+{"key":"6230","src":"61c11b6de90d1639","status":"draft","text":"Pengaturan Estate"}
+{"key":"6232","src":"c833d786b060468d","status":"draft","text":"Ubah Nama Estate"}
+{"key":"6233","src":"d725c174f016ccfd","status":"draft","text":"Edit Salam"}
+{"key":"6234","src":"ff331f0b6b657476","status":"draft","text":"Lepaskan Lahan"}
+{"key":"6235","src":"d9fbc089644c95cf","status":"draft","text":"Pengaturan Akses Tamu"}
+{"key":"6236","src":"ba58925122fc71d2","status":"draft","text":"Tentang Perumahan"}
+{"key":"6237","src":"a511909161e1b84f","status":"draft","text":"Tata Letak"}
+{"key":"6238","src":"9968b16faf628e39","status":"draft","text":"Nonaktifkan Grid Snap"}
+{"key":"6239","src":"cc2ddaac5a57cea6","status":"draft","text":"Nonaktifkan Penempatan di Meja"}
+{"key":"6240","src":"c833d786b060468d","status":"draft","text":"Ubah Nama Estate"}
+{"key":"6242","src":"fbfb2bb66ff437ea","status":"draft","text":"Masukkan nama estate."}
+{"key":"6243","src":"e2b4a7abf463cac2","status":"draft","text":"Nama harus terdiri dari huruf dan angka. Tanda baca berikut juga boleh digunakan:"}
+{"key":"6245","src":"68a0a59c96652e9b","status":"draft","text":"• Spasi/garis bawah ganda tidak boleh digunakan.<br>• Nama tidak boleh diawali atau diakhiri spasi.<br>• Nama tidak boleh hanya terdiri dari tanda baca."}
+{"key":"6246","src":"59137350acb62a2c","status":"draft","text":"Nama Estate"}
+{"key":"6247","src":"4137b399adfde60f","status":"draft","text":"Tempatkan item perumahan."}
+{"key":"6248","src":"6c193f27b4d3c215","status":"draft","text":"Lepas item perumahan."}
+{"key":"6249","src":"af3d167fa5837368","status":"draft","text":"Konfirmasi Ikat Item"}
+{"key":"6250","src":"d725c174f016ccfd","status":"draft","text":"Edit Salam"}
+{"key":"6252","src":"e0110beac60629ea","status":"draft","text":"Bongkar Workshop"}
+{"key":"6253","src":"5860b4db41aad09e","status":"draft","text":"Jika kamu membongkar workshop company, semua progres proyek company dan pelayaran eksplorasi/bawah laut akan hilang, dan gil yang dipakai untuk membeli fasilitasnya tidak dikembalikan. Lanjutkan?"}
+{"key":"6254","src":"22b72c07ce6ca3b8","status":"draft","text":"Bongkar workshop company."}
+{"key":"6255","src":"f4a474fcda11d66b","status":"draft","text":"Lepaskan kepemilikan plot lahan ini? Harga belinya tidak akan dikembalikan."}
+{"key":"6256","src":"5f0ed449b4967513","status":"draft","text":"Dinding luar saat ini tidak akan hilang. Lanjutkan?"}
+{"key":"6257","src":"1f8546cdcd7469b8","status":"draft","text":"Pengaturan Estate Bersama"}
+{"key":"6258","src":"d9fbc089644c95cf","status":"draft","text":"Pengaturan Akses Tamu"}
+{"key":"6260","src":"14528ac2be3d15af","status":"draft","text":"Beri hak berikut kepada pemain di luar free company:"}
+{"key":"6261","src":"ccc1e127c4b44929","status":"draft","text":"Akses Estate Hall"}
+{"key":"6262","src":"892c6ca96ea86821","status":"draft","text":"Pengaturan Tag Estate"}
+{"key":"6263","src":"fb874afd74a0788a","status":"draft","text":"Pratinjau Perabot Dalam Ruangan"}
+{"key":"6264","src":"42f6462d83a50093","status":"draft","text":"Pratinjau Perabot Luar Ruangan"}
+{"key":"6265","src":"b6a6928c083571cb","status":"draft","text":"Perabot Luar Ruangan"}
+{"key":"6267","src":"cfa70d64a48226d4","status":"draft","text":"Ditempatkan"}
+{"key":"6268","src":"fbab8a665a0a27da","status":"draft","text":"Perabot Luar Ruangan"}
+{"key":"6270","src":"3a9be7123d8d5a48","status":"draft","text":"Tidak ada perabot luar ruangan yang ditempatkan."}
+{"key":"6271","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
+{"key":"6272","src":"50d0cceb2f7a1090","status":"draft","text":"Cat"}
+{"key":"6273","src":"039971e4de52dab0","status":"draft","text":"Tidak ada perabot yang bisa dicat."}
+{"key":"6275","src":"674fd0974756509d","status":"draft","text":"Komponen Eksterior"}
+{"key":"6277","src":"0a0d913f5bbcafd5","status":"draft","text":"Renovasi Eksterior"}
+{"key":"6278","src":"ae2248f30dd9ec6b","status":"draft","text":"Beli Komponen Eksterior"}
+{"key":"6279","src":"a9e716ba9947b9c4","status":"draft","text":"Cat Eksterior"}
+{"key":"6280","src":"0a0d913f5bbcafd5","status":"draft","text":"Renovasi Eksterior"}
+{"key":"6282","src":"74dea1874ae8eca4","status":"draft","text":"Komponen Dasar"}
+{"key":"6283","src":"6c88f87f05a02525","status":"draft","text":"Komponen Opsional"}
+{"key":"6284","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
+{"key":"6285","src":"0026c505347863ae","status":"draft","text":"Kembalikan"}
+{"key":"6286","src":"c2f6a4d9ec7682e6","status":"draft","text":"Atap"}
+{"key":"6287","src":"2784061ba201696b","status":"draft","text":"Dinding Luar"}
+{"key":"6288","src":"19734a1b58cabc22","status":"draft","text":"Jendela"}
+{"key":"6289","src":"fbf247e43d3745e5","status":"draft","text":"Pintu"}
+{"key":"6290","src":"721f07e75dccf974","status":"draft","text":"Dekorasi Atap"}
+{"key":"6291","src":"9c0b218eaa969f7e","status":"draft","text":"Dekorasi Dinding Luar"}
+{"key":"6292","src":"9ae7c09384df06c0","status":"draft","text":"Papan Nama"}
+{"key":"6293","src":"96c0727e4b1222ae","status":"draft","text":"Pagar"}
+{"key":"6294","src":"8d7992fe38ecc517","status":"draft","text":"Yakin ingin melepas komponen ini?"}
+{"key":"6295","src":"0a7c59b1c45a291f","status":"draft","text":"Lanjutkan dengan perubahan ini?"}
+{"key":"6296","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"6297","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"6298","src":"a9e716ba9947b9c4","status":"draft","text":"Cat Eksterior"}
+{"key":"6302","src":"281465a44e34fe19","status":"draft","text":"Beli Izin Bangunan"}
+{"key":"6303","src":"494f0439de337987","status":"draft","text":"Bangun Estate Hall"}
+{"key":"6304","src":"dc982304fe7bb375","status":"draft","text":"Bongkar Estate Hall"}
+{"key":"6305","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"6306","src":"d08af307ce97037f","status":"draft","text":"Tampilkan Bantuan"}
+{"key":"6307","src":"30dd76fe4be96348","status":"draft","text":"Komponen yang sudah dilepas tidak bisa dijual lagi.<br><colortype(508)><edgecolortype(509)>Item juga bisa hilang karena hal berikut:<br>  - Item dilepas oleh pemain lain<br>  - Kamu keluar atau dikeluarkan dari<br>  free company<br>  - Estate tidak lagi dibagikan<br>  - Estate dibongkar<edgecolortype(0)><colortype(0)><br><br>Komponen eksterior estate bisa dilepas kapan saja<br>dan dikembalikan ke inventarismu.<br>Memasang komponen eksterior baru akan otomatis<br>melepas komponen yang ada dan mengembalikannya<br>ke inventarismu juga.<br><br>Pilih “Konfirmasi” untuk menetapkan semua perubahan."}
+{"key":"6308","src":"c21e1f2e2b8c48a4","status":"draft","text":"Komponen yang sudah dilepas tidak bisa dijual lagi.<br><colortype(508)><edgecolortype(509)>Item juga bisa hilang karena hal berikut:<br>  - Item dilepas oleh pemain lain<br>  - Kamu keluar atau dikeluarkan dari<br>  free company<br>  - Estate tidak lagi dibagikan<br>  - Estate dibongkar<edgecolortype(0)><colortype(0)><br>Ini termasuk item yang dibeli di online store atau ditukar dengan kode promosi.<br><br>Perabot interior estate bisa dilepas kapan saja<br>dan dikembalikan ke inventarismu.<br><br>Pilih “Konfirmasi” untuk menetapkan semua perubahan."}
+{"key":"6310","src":"7768906820e76a96","status":"draft","text":"Izin Bangunan"}
+{"key":"6312","src":"46c2813f1f284227","status":"draft","text":"Kamu akan membangun <sheet(HousingPreset,lnum1,0)>. Yakin ingin melanjutkan?"}
+{"key":"6313","src":"12ff21ddd61399c2","status":"draft","text":"Saat estate hall dibongkar, hanya izin bangunan yang bisa diselamatkan. Yakin ingin melanjutkan?"}
+{"key":"6314","src":"0d605151004230a1","status":"draft","text":"Kamu tidak punya izin bangunan."}
+{"key":"6315","src":"be72a5a475b89aac","status":"draft","text":"Perabot Dalam Ruangan"}
+{"key":"6317","src":"cfa70d64a48226d4","status":"draft","text":"Ditempatkan"}
+{"key":"6318","src":"be72a5a475b89aac","status":"draft","text":"Perabot Dalam Ruangan"}
+{"key":"6319","src":"e3fe2a3fe52c9c35","status":"draft","text":"Meja"}
+{"key":"6320","src":"c3dee2da944918b3","status":"draft","text":"Atas Meja"}
+{"key":"6321","src":"3d53c2e3eca60d66","status":"draft","text":"Perabot Dinding"}
+{"key":"6322","src":"ae81260e01e651f1","status":"draft","text":"Karpet"}
+{"key":"6324","src":"ea9f2547807c7fd8","status":"draft","text":"Tidak ada perabot dalam ruangan yang ditempatkan."}
+{"key":"6325","src":"83f2b28c8efa1719","status":"draft","text":"Komponen Interior"}
+{"key":"6327","src":"2ef4dfb85254e429","status":"draft","text":"Renovasi Interior"}
+{"key":"6328","src":"94c277a5e0532cd6","status":"draft","text":"Beli Komponen Interior"}
+{"key":"6329","src":"b29edcb7b9a3716c","status":"draft","text":"Cat Interior"}
+{"key":"6330","src":"b29edcb7b9a3716c","status":"draft","text":"Cat Interior"}
+{"key":"6332","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"6333","src":"0d28bff54e0d269a","status":"draft","text":"Tampilkan Semua"}
+{"key":"6334","src":"039971e4de52dab0","status":"draft","text":"Tidak ada perabot yang bisa dicat."}
+{"key":"6335","src":"2ef4dfb85254e429","status":"draft","text":"Renovasi Interior"}
+{"key":"6337","src":"7fe2bd9c13237ed0","status":"draft","text":"Lantai Dasar"}
+{"key":"6338","src":"b6cb3934e8038914","status":"draft","text":"Ruang Bawah Tanah"}
+{"key":"6339","src":"7bdcd468de32cb2d","status":"draft","text":"Dinding Dalam"}
+{"key":"6340","src":"f8db52bb7e7cfb04","status":"draft","text":"Lantai"}
+{"key":"6341","src":"71b60c2339cc9b48","status":"draft","text":"Lampu Plafon"}
+{"key":"6342","src":"df0ae09a56776251","status":"draft","text":"Lantai <switch(lnum1,Dasar,Dua)> "}
+{"key":"6343","src":"e8a36cacbfdc9623","status":"draft","text":"Lantai Dua"}
+{"key":"6344","src":"5527065374bf5de8","status":"draft","text":"Lanjutkan perubahan komponen?"}
+{"key":"6345","src":"ec7f754e91d0e544","status":"draft","text":"Pilih Ward Perumahan"}
+{"key":"6347","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang ingin kamu lakukan?"}
+{"key":"6349","src":"ae41f6e7d71118f6","status":"draft","text":"Pergi ke ward yang dipilih. (Lihat Tab)"}
+{"key":"6350","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"6352","src":"bd82cf16699be29e","status":"draft","text":"Nomor"}
+{"key":"6353","src":"9537a73171587e59","status":"draft","text":"Pemilik/Harga"}
+{"key":"6354","src":"2a78025de6aae5e7","status":"draft","text":"Pilih"}
+{"key":"6355","src":"6f6f7e3766e5192b","status":"draft","text":"Pergi ke <ordinal(lnum2)> Ward, <sheet(PlaceName,lnum1,0)>?"}
+{"key":"6357","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"6358","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"6361","src":"45989de49fb7f66d","status":"draft","text":"Detail"}
+{"key":"6362","src":"d0db8b5e364b6989","status":"draft","text":"Opsi"}
+{"key":"6365","src":"1a83dec1476e4620","status":"draft","text":"Dijual"}
+{"key":"6367","src":"93c91c851e7acc17","status":"draft","text":"Harga"}
+{"key":"6368","src":"b18e532b98329004","status":"draft","text":"Harga Turun Berikutnya"}
+{"key":"6369","src":"56ef8f20955f2564","status":"draft","text":"Alamat"}
+{"key":"6370","src":"1f7b43beb3ff2ec4","status":"draft","text":"Ukuran Plot"}
+{"key":"6371","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"6372","src":"8e588cd187741f1c","status":"draft","text":"Sedang"}
+{"key":"6373","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"6375","src":"8e2f5df2b79c4303","status":"draft","text":"Beli Lahan"}
+{"key":"6376","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"6380","src":"d71573a57639325f","status":"draft","text":"Profil Estate"}
+{"key":"6382","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"6383","src":"4b1b8aa3608a26da","status":"draft","text":"Pemilik"}
+{"key":"6384","src":"2f35055d7f7e67b9","status":"draft","text":"Salam"}
+{"key":"6385","src":"c7d646e221d78ed1","status":"draft","text":"Belum ada salam yang ditulis."}
+{"key":"6386","src":"635b30c96a8322a5","status":"draft","text":"Plot <num(lnum3)>, <ordinal(lnum2)> Ward, <sheet(PlaceName,lnum1,0)> (<switch(lnum4,Kecil,Sedang,Besar)>)"}
+{"key":"6388","src":"b19ce974bbcd84ac","status":"draft","text":"Estate hall belum dibangun."}
+{"key":"6389","src":"b8392609f8302439","status":"draft","text":"Tampilkan Profil Company"}
+{"key":"6390","src":"aa44cdce93f0b6bb","status":"draft","text":"Buku Pesan"}
+{"key":"6392","src":"20f346e10d695012","status":"draft","text":"Tulis Pesan"}
+{"key":"6393","src":"18fdd549b2ed367a","status":"draft","text":"Baru"}
+{"key":"6395","src":"c5cb408cdf43935e","status":"draft","text":"Tiap pengunjung bisa menulis maksimal tiga pesan."}
+{"key":"6396","src":"f98b9f885214d369","status":"draft","text":"Kamu tidak bisa menulis pesan lagi."}
+{"key":"6397","src":"20f346e10d695012","status":"draft","text":"Tulis Pesan"}
+{"key":"6399","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
+{"key":"6400","src":"0a63a82062362bac","status":"draft","text":"Belum ada pesan yang ditinggalkan."}
+{"key":"6401","src":"0c5ca55ddb3d1482","status":"draft","text":"Data tidak bisa diambil."}
+{"key":"6402","src":"b494938243b23c10","status":"draft","text":"Mengambil data..."}
+{"key":"6403","src":"a263e47b1b8126c4","status":"draft","text":"Tinggalkan area perumahan."}
+{"key":"6404","src":"8c6972b18927ea04","status":"draft","text":"Bongkar estate hall."}
+{"key":"6405","src":"85cb30456281969b","status":"draft","text":"Lepaskan kepemilikan."}
+{"key":"6406","src":"f4d802cc43edf441","status":"draft","text":"Plot 1-30"}
+{"key":"6407","src":"96d8420d9583f5a9","status":"draft","text":"Plot 31-60"}
+{"key":"6408","src":"9f31c07b14ad94f1","status":"draft","text":"Warna Perabot"}
+{"key":"6409","src":"aae82b2578aee08f","status":"draft","text":"Warna Perabot Luar Ruangan"}
+{"key":"6410","src":"0fe4b0b97e9425fd","status":"draft","text":"Berkebun"}
+{"key":"6450","src":"fc7df7a9a99e7b6d","status":"draft","text":"Kamar Pribadi"}
+{"key":"6452","src":"bd32f6cedb5fb7ae","status":"draft","text":"Kamar"}
+{"key":"6453","src":"7bf57150fb9a3c05","status":"draft","text":"<string(lstr1)>, Kamar #<string(lstr2)>"}
+{"key":"6455","src":"4b8dfb17a23409cd","status":"draft","text":"Penghuni"}
+{"key":"6456","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
+{"key":"6457","src":"2f35055d7f7e67b9","status":"draft","text":"Salam"}
+{"key":"6458","src":"e0a8d7381a07de3a","status":"draft","text":"<icon2(8)> Masuk Kamar  <icon2(10)> Lihat Detail Kamar"}
+{"key":"6460","src":"c6c094bc0054f9cb","status":"draft","text":"Kosong"}
+{"key":"6461","src":"9539cf11cb780698","status":"draft","text":"Masuk ke kamar<if([gstr1==gstr3],mu, <if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)>)>?"}
+{"key":"6462","src":"6816c8a3445d0f73","status":"draft","text":"Detail Kamar"}
+{"key":"6464","src":"fc7df7a9a99e7b6d","status":"draft","text":"Kamar Pribadi"}
+{"key":"6465","src":"bfff7107a413cd94","status":"draft","text":"Opsi Kamar"}
+{"key":"6467","src":"3ebffec26f73514d","status":"draft","text":"Ubah Nama Kamar"}
+{"key":"6468","src":"d85a11f38b02e52f","status":"draft","text":"Kosongkan Kamar"}
+{"key":"6469","src":"4d42c1ad5f27f959","status":"draft","text":"Atur pengaturan yang mana?"}
+{"key":"6470","src":"0d622da66c90a559","status":"draft","text":"Estate Free Company"}
+{"key":"6471","src":"fc7df7a9a99e7b6d","status":"draft","text":"Kamar Pribadi"}
+{"key":"6472","src":"d1a9e39751eedc7d","status":"draft","text":"Kembali ke kamarmu sendiri?"}
+{"key":"6473","src":"ecaef51704c0618c","status":"draft","text":"Pertimbangkan baik-baik sebelum memberi orang lain akses ke kamarmu."}
+{"key":"6474","src":"5fb66110488139f3","status":"draft","text":"Izinkan akses."}
+{"key":"6475","src":"5e2c955c60d871f2","status":"draft","text":"Masukkan nama baru."}
+{"key":"6476","src":"770af20484666d8f","status":"draft","text":"Nama Kamar"}
+{"key":"6477","src":"df0ebb945304fecd","status":"draft","text":"Jika kamu mengosongkan kamar, komponen interior yang terpasang akan hilang, dan gil yang dipakai untuk membeli kamar tidak dikembalikan. Perabot yang ditempatkan dan disimpan bisa diambil dari pengurus perumahan dalam 35 hari. Lanjutkan?"}
+{"key":"6478","src":"a3966fe9958a82cf","status":"draft","text":"Akses Dibatasi"}
+{"key":"6479","src":"f32a55131a8f9d7e","status":"draft","text":"Kamar #<num(lnum4)>, Plot <num(lnum3)>, <ordinal(lnum2)> Ward, <sheet(PlaceName,lnum1,0)> "}
+{"key":"6480","src":"3b9f931dd76f077d","status":"draft","text":"Lihat Detail Kamar"}
+{"key":"6481","src":"69f7d943b21babfc","status":"draft","text":"Lihat Detail Estate"}
+{"key":"6482","src":"d3e9eec76f48ced4","status":"draft","text":"Tidak ada detail yang bisa ditampilkan."}
+{"key":"6483","src":"4bf089c23935170b","status":"draft","text":"Tidak ada informasi tentang penghuninya."}
+{"key":"6484","src":"2f030ec846b1c447","status":"draft","text":"Bongkar kamar."}
+{"key":"6487","src":"e68161936ea02eab","status":"draft","text":"Kamar Pribadi "}
+{"key":"6488","src":"f1878a5bd2c9d20b","status":"draft","text":"Estate Pribadi"}
+{"key":"6489","src":"510b6847ea01882a","status":"draft","text":"Airship Company"}
+{"key":"6490","src":"2bfc4d743e90ac69","status":"draft","text":"Kandang Chocobo"}
+{"key":"6492","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"6494","src":"66d0f523a379b2de","status":"draft","text":"Skill"}
+{"key":"6495","src":"4b1b8aa3608a26da","status":"draft","text":"Pemilik"}
+{"key":"6496","src":"36a798e3f39239cc","status":"draft","text":"Pelatihan"}
+{"key":"6497","src":"5fa7aac5375c5815","status":"draft","text":"Siap"}
+{"key":"6498","src":"a84c21eba651ae1a","status":"draft","text":"Dalam <if([lnum1>0],<num(lnum1)>m,kurang dari 1m)>"}
+{"key":"6499","src":"e99c90db87c0e400","status":"draft","text":"Latih"}
+{"key":"6500","src":"396c3cb18f811a18","status":"draft","text":"Beri Makan"}
+{"key":"6501","src":"1301998acd8c646c","status":"draft","text":"Ubah Nama"}
+{"key":"6502","src":"66951ea9c4364344","status":"draft","text":"Beri chocobo hadiah atas perilaku baiknya."}
+{"key":"6503","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"6504","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
+{"key":"6505","src":"d089c8a9fc28e4e5","status":"draft","text":"Tanpa Izin"}
+{"key":"6506","src":"1cecaa6b3db9fa83","status":"draft","text":"Chocobo Pribadi"}
+{"key":"6507","src":"652c02a53c042ad8","status":"draft","text":"Kamu belum mengandangkan chocobo."}
+{"key":"6508","src":"90ee305714d71033","status":"draft","text":"Kandang"}
+{"key":"6510","src":"9ee4193966aa6cf1","status":"draft","text":"Tidak ada chocobo yang bisa ditampilkan."}
+{"key":"6706","src":"ec811d30a89ce96d","status":"draft","text":"Kecerahan"}
+{"key":"6708","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"6709","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"6710","src":"3fc028ffbb163293","status":"draft","text":"Apartemen"}
+{"key":"6711","src":"e981ddae45d8f4ca","status":"draft","text":"Peringatan"}
+{"key":"6712","src":"5057dbf4c24b5bb2","status":"draft","text":"Perubahan hanya terlihat di layarmu sampai kamu mengonfirmasi pengaturan baru."}
+{"key":"6713","src":"6f6f7e3766e5192b","status":"draft","text":"Pergi ke <ordinal(lnum2)> Ward, <sheet(PlaceName,lnum1,0)>?"}
+{"key":"6714","src":"a5f62d2ea7fada8c","status":"draft","text":"Relokasi Kediaman Pribadi (Plot <num(lnum3)>, Ward <num(lnum2)>, <ennoun(PlaceName,3,lnum1,1,1)>)."}
+{"key":"6715","src":"68d740d980e344ec","status":"draft","text":"Relokasi Estate Free Company (Plot <num(lnum3)>, Ward <num(lnum2)>, <ennoun(PlaceName,3,lnum1,1,1)>)."}
+{"key":"6716","src":"1f8546cdcd7469b8","status":"draft","text":"Pengaturan Estate Bersama"}
+{"key":"6718","src":"2ad4b09acf84322f","status":"draft","text":"Penghuni Baru"}
+{"key":"6719","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"6720","src":"a4297210790905bd","status":"draft","text":"Keluarkan"}
+{"key":"6721","src":"bcc08e0c826011a3","status":"draft","text":"Keluarkan <string(lstr1)> dari estate?<br><br><colortype(500)><edgecolortype(501)>※Pemain yang dikeluarkan tidak bisa lagi mengakses fitur estate tertentu.<edgecolortype(0)><colortype(0)>"}
+{"key":"6722","src":"6c3d7024a17ee07d","status":"draft","text":"Konfirmasi pengeluaran."}
+{"key":"6723","src":"242d8a967a028c14","status":"draft","text":"Terima <string(lstr1)> di estate bersama?<br><br><colortype(506)><edgecolortype(507)>※Izin diperbarui setelah jendela ditutup.<edgecolortype(0)><colortype(0)>"}
+{"key":"6724","src":"6e3d71368b6aad4f","status":"draft","text":"Estate Bersama (Plot <num(lnum3)>, <ordinal(lnum2)> Ward, <sheet(PlaceName,lnum1,0)>)"}
+{"key":"6725","src":"6e3d71368b6aad4f","status":"draft","text":"Estate Bersama (Plot <num(lnum3)>, <ordinal(lnum2)> Ward, <sheet(PlaceName,lnum1,0)>)"}
+{"key":"6736","src":"3f6028931d1d87e9","status":"draft","text":"<if([lnum1>1],Relokasi ke estate pribadi baru seharga <kilo(lnum1,\\,)> gil?<br><br><colortype(506)><edgecolortype(507)>※15% dari nilai penuh plot lama telah dipotongkan dari harga plot baru.<edgecolortype(0)><colortype(0)>,)><if([lnum1<1],Relokasi ke estate pribadi baru? Tidak ada biaya.<br><br><colortype(506)><edgecolortype(507)>※15% dari nilai plot lamamu lebih besar daripada harga plot baru.<edgecolortype(0)><colortype(0)>,)>"}
+{"key":"6737","src":"a2a2bed77846cfea","status":"draft","text":"<if([lnum1>1],Relokasi ke estate free company baru seharga <kilo(lnum1,\\,)> gil?<br><br><colortype(506)><edgecolortype(507)>※15% dari nilai plot lama telah dipotongkan dari harga plot baru.<edgecolortype(0)><colortype(0)>,)><if([lnum1<1],Relokasi ke estate free company baru? Tidak ada biaya.<br><br><colortype(506)><edgecolortype(507)>※15% dari nilai plot lamamu lebih besar daripada harga plot baru.<edgecolortype(0)><colortype(0)>,)>"}
+{"key":"6740","src":"fc6e4a408d56be96","status":"draft","text":"Keluar"}
+{"key":"6756","src":"6ebc4b3eea9dd758","status":"draft","text":"Pengaturan Interior"}
+{"key":"6757","src":"34a8c8761701bb09","status":"draft","text":"Peningkatan Render Perabot"}
+{"key":"6758","src":"b11f1aaf69a30fcc","status":"draft","text":"Nonaktifkan SSAO perabot."}
+{"key":"6834","src":"49c266baaaa70981","status":"draft","text":"Cari"}
+{"key":"6835","src":"3c313131f37fcd25","status":"draft","text":"Ketik nama item, lengkap atau sebagian, lalu tekan Enter untuk memulai pencarian."}
+{"key":"6836","src":"7f406b7e22b165ba","status":"draft","text":"Tidak ada item yang cocok."}
+{"key":"6837","src":"cfa70d64a48226d4","status":"draft","text":"Ditempatkan"}
+{"key":"6838","src":"b14dcfb86b728dab","status":"draft","text":"Gudang"}
+{"key":"6839","src":"3db1c9b6c525a718","status":"draft","text":"Tampilkan Pratinjau"}
+{"key":"6840","src":"ee7da936b5cb293e","status":"draft","text":"Simpan"}
+{"key":"6841","src":"2dfd888fdd5e8018","status":"draft","text":"Tunggu sebentar..."}
+{"key":"6842","src":"7ea215d9ec8b754b","status":"draft","text":"Status Gudang"}
+{"key":"6843","src":"7ea215d9ec8b754b","status":"draft","text":"Status Gudang"}
+{"key":"6845","src":"4d9f8d1cb00741d8","status":"draft","text":"Kapasitas Saat Ini"}
+{"key":"6846","src":"a81ca5ea2b02ae28","status":"draft","text":"Perabot Ditempatkan"}
+{"key":"6848","src":"cf4e63879aed8df1","status":"draft","text":"Status Relokasi"}
+{"key":"6849","src":"a9cb38b7dd3c8aa6","status":"draft","text":"Dalam"}
+{"key":"6850","src":"9aac1455b8cf2c41","status":"draft","text":"Luar"}
+{"key":"6851","src":"856f1d4dd5c37602","status":"draft","text":"Tidak ada perabot dalam ruangan yang disimpan."}
+{"key":"6852","src":"f09cab4366338857","status":"draft","text":"Tidak ada perabot luar ruangan yang disimpan."}
+{"key":"6853","src":"cb4e9e2a07ed3e9a","status":"draft","text":"<colortype(506)><edgecolortype(507)>※Kamu tidak bisa merenovasi jika jumlah item di gudang melebihi kapasitas. Saat relokasi, kapasitas sementara naik menjadi 600 perabot dalam ruangan dan 80 perabot luar ruangan. Kandang chocobo dan aetheryte tidak dihitung.<edgecolortype(0)><colortype(0)>"}
+{"key":"6854","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"6855","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"6856","src":"dc6ce2f2c3118675","status":"draft","text":"Mode Penyimpanan"}
+{"key":"6878","src":"e6d31c360010c35a","status":"draft","text":"Teleport"}
+{"key":"6893","src":"aa44cdce93f0b6bb","status":"draft","text":"Buku Pesan"}
+{"key":"6895","src":"1e36e5ac7393bf9c","status":"draft","text":"Sepatah Kata dari Pemilik"}
+{"key":"6897","src":"061d7a5066d4fb4f","status":"draft","text":"Edit Komentar Pembuka"}
+{"key":"6898","src":"7818e617c5054189","status":"draft","text":"Pengaturan Buku Pesan"}
+{"key":"6899","src":"0c1d7b48b2fb73be","status":"draft","text":"Total Suka"}
+{"key":"6902","src":"591935b15b1c88e2","status":"draft","text":"Publik"}
+{"key":"6903","src":"c63eb6720c6e8849","status":"draft","text":"Pribadi"}
+{"key":"6904","src":"43e94c3cb95e2813","status":"draft","text":"Hapus Pesan"}
+{"key":"6905","src":"5d16e3b80f2d0d4d","status":"draft","text":"Tidak ada salam."}
+{"key":"6906","src":"a5d1b5a87416d7b5","status":"draft","text":"Pesan dihapus."}
+{"key":"6907","src":"76aa69c77549743b","status":"draft","text":"Pesan dijadikan pribadi."}
+{"key":"6964","src":"022e96a0dc06ad94","status":"draft","text":"Beri tag aktivitas rumah."}
+{"key":"6965","src":"eb814be3ca3b78c0","status":"draft","text":"Utama"}
+{"key":"6970","src":"eb814be3ca3b78c0","status":"draft","text":"Utama"}
+{"key":"6999","src":"892c6ca96ea86821","status":"draft","text":"Pengaturan Tag Estate"}
+{"key":"7001","src":"41b4b8d8049918b6","status":"draft","text":"Batalkan Penjualan"}
+{"key":"7002","src":"e063cbea64ad3489","status":"draft","text":"Tidak Dijual"}
+{"key":"7003","src":"cc8186cf27741636","status":"draft","text":"Perabot"}
+{"key":"7005","src":"49c266baaaa70981","status":"draft","text":"Cari"}
+{"key":"7006","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
+{"key":"7007","src":"18fdd549b2ed367a","status":"draft","text":"Baru"}
+{"key":"7008","src":"6b73191a0a4b6742","status":"draft","text":"Warna"}
+{"key":"7009","src":"e09a81627355dba9","status":"draft","text":"Warna Pilihan"}
+{"key":"7039","src":"a655b93c58e15d54","status":"draft","text":"Detail Plot"}
+{"key":"8120","src":"6e42206dadc8301f","status":"draft","text":"Tampilkan pesan log."}
+{"key":"8633","src":"ff9f88ce353a2228","status":"draft","text":"Simbol"}
+{"key":"10395","src":"6b2d3126ecd55715","status":"draft","text":"Slot 1 sampai 8 adalah linkshell lintas world yang aktif. Jika kamu membubarkan atau keluar dari salah satu channel ini, slotnya akan diisi channel yang saat ini terdaftar di slot 9.<br><colortype(506)><edgecolortype(507)>※Lewat subperintah, kamu bisa keluar dari linkshell lintas world, memeriksa anggota, dan, jika kamu master, membubarkan linkshell lintas world.<br>※Jika channel pengganti tidak aktif, pindahlah ke area lain.<edgecolortype(0)><colortype(0)>"}
+{"key":"10940","src":"46f948e2f570788b","status":"draft","text":"Daftar Kontak"}
+{"key":"10942","src":"70c32bd2b1d11b4b","status":"draft","text":"Daftar 50 pemain yang terakhir satu party denganmu. Class/Job yang tampil adalah class/job pemain saat party dibentuk."}
+{"key":"10943","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"10945","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"10946","src":"3b59a9ad3edef2e7","status":"draft","text":"<colortype(506)><edgecolortype(507)>Nama pemain dari World lain yang masuk daftar hitam akan disimpan di PC kamu.<edgecolortype(0)><colortype(0)><br><br>Tambah <string(lstr1)> ke daftar hitam?"}
+{"key":"10947","src":"2dbe953e36e95459","status":"draft","text":"Tidak ada pemain yang bisa ditampilkan."}
+{"key":"11435","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"11720","src":"153d6f2991e150e2","status":"draft","text":"Papan Tim PvP"}
+{"key":"11722","src":"44a0e86c6480dd74","status":"draft","text":"Gunakan papan ini bukan hanya untuk membuat tim PvP sendiri,<br>tapi juga untuk melihat cara tim dibentuk dan dinilai."}
+{"key":"11723","src":"971983206060ec7a","status":"draft","text":"Buat Tim"}
+{"key":"11724","src":"b3e52b52dfa187fa","status":"draft","text":"Gambaran Umum Tim PvP"}
+{"key":"11725","src":"c2e3b5986260f824","status":"draft","text":"Sistem Tim PvP"}
+{"key":"11726","src":"65ba7852dc5a1eeb","status":"draft","text":"Apa Itu Tim PvP?"}
+{"key":"11727","src":"ca0f8c8d26b467f4","status":"draft","text":"Tim PvP adalah para petualang yang, alih-alih mendapat rekan acak,<br>bergabung untuk menghadapi Crystalline Conflict dan duty PvP lain dalam party yang mereka susun sendiri.<br><br>Untuk membuat tim PvP, syarat berikut harus dipenuhi:<br>・Hanya leader party yang bisa membuat tim<br>・Anggota tidak boleh tergabung di tim PvP lain<br>・Party harus berisi 4-6 anggota (boleh lintas world)<br>・Semua anggota harus sudah membuka PvP<br>・Pemain dengan akun free trial tidak diperbolehkan<br>・Home World semua anggota harus berada di data center fisik saat ini"}
+{"key":"11728","src":"6a4490f9827e989c","status":"draft","text":"Rating Tim"}
+{"key":"11729","src":"1e15764448f1f2ad","status":"draft","text":"Rating tim adalah angka yang menunjukkan kekuatan relatif sebuah<br>tim PvP. Angka ini naik atau turun sesuai hasil di pertandingan<br>ranked. Untuk mendaftar pertandingan ranked khusus tim PvP,<br>bentuk dulu party 4 anggota dari tim PvP yang sama."}
+{"key":"11730","src":"e7299f6e56eab8c0","status":"draft","text":"Rank Tim"}
+{"key":"11731","src":"698291cac2ed8203","status":"draft","text":"Rank tim ditentukan oleh rating tim saat ini.<br>Rank naik dan turun mengikuti rating tim."}
+{"key":"11732","src":"c15527b19b99ad57","status":"draft","text":"Season"}
+{"key":"11733","src":"dc4754fc0f7c32ae","status":"draft","text":"“Season” adalah jangka waktu tertentu saat pertandingan PvP resmi<br>untuk tim dan solo diadakan. Hanya pertandingan ranked yang diikuti<br>selama season yang memengaruhi rating PvP kamu.<br>Tim dengan peringkat tertinggi di akhir season mendapat<br>hadiah khusus.<br>Rating dan peringkat tim direset di akhir setiap season.<br>Jadwal season dan informasi peringkat bisa dilihat di<br><colortype(500)><edgecolortype(501)>Tim PvP<edgecolortype(0)><colortype(0)> pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>."}
+{"key":"11734","src":"6bcbac8f213922ae","status":"draft","text":"Pengelolaan Tim"}
+{"key":"11735","src":"cc901d6b28136412","status":"draft","text":"Informasi tim, termasuk status anggota saat ini, bisa dilihat<br>di <colortype(500)><edgecolortype(501)>Tim PvP<edgecolortype(0)><colortype(0)> pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>."}
+{"key":"11736","src":"7972047e0aa3de6e","status":"draft","text":"Mengundang Pemain"}
+{"key":"11737","src":"9ee4a4ea3a88e367","status":"draft","text":"Untuk mengundang pemain ke tim PvP, jadikan dia target lalu pilih<br><colortype(500)><edgecolortype(501)>Undang ke Tim PvP<edgecolortype(0)><colortype(0)> dari subperintah. Pemain itu akan bergabung<br>dengan tim setelah menyetujui undangan. Untuk mengundang pemain<br>dari World lain ke tim PvP kamu, kamu harus lebih dulu berada<br>dalam party lintas world bersamanya.<br><br>Anggota tim PvP dikeluarkan dengan cara yang sama seperti<br>mengundang, tetapi pilih <colortype(500)><edgecolortype(501)>Keluarkan dari Tim PvP<edgecolortype(0)><colortype(0)> dari<br>subperintah setelah pemain itu menjadi target.<br><br><colortype(506)><edgecolortype(507)>* Hanya leader atau subleader tim PvP yang bisa mengundang dan mengeluarkan anggota.<edgecolortype(0)><colortype(0)>"}
+{"key":"11738","src":"c84a82cbd1cb2c6a","status":"draft","text":"Izin Anggota"}
+{"key":"11739","src":"9d85e6e206ecf203","status":"draft","text":"Beberapa tindakan tim, seperti mengubah nama tim atau memperbarui<br>lambang tim, memerlukan izin. Izin ini hanya diberikan<br>kepada leader dan subleader tim. Subleader tim bisa<br>ditunjuk oleh leader lewat subperintah di daftar anggota pada<br>jendela Tim PvP."}
+{"key":"11740","src":"dab31d143ba716c6","status":"draft","text":"Membubarkan/Keluar dari Tim"}
+{"key":"11741","src":"99bd15d952fd847c","status":"draft","text":"Untuk membubarkan tim, leader harus lebih dulu memilih <colortype(500)><edgecolortype(501)>Bubarkan<br>Tim<edgecolortype(0)><colortype(0)> di bagian <colortype(500)><edgecolortype(501)>Status<edgecolortype(0)><colortype(0)> pada jendela Tim PvP. Lebih dari separuh<br>anggota tim lalu harus menyetujui pembubaran sebelum<br>dijalankan.<br><br>Untuk keluar dari tim PvP, anggota harus memilih <colortype(500)><edgecolortype(501)>Keluar dari Tim<edgecolortype(0)><colortype(0)>, juga<br>di bagian <colortype(500)><edgecolortype(501)>Status<edgecolortype(0)><colortype(0)> pada jendela Tim PvP. Setelah keluar,<br>anggota itu tidak lagi punya akses ke fungsi<br>yang terkait dengan tim PvP lamanya."}
+{"key":"11742","src":"8452936d44386b11","status":"draft","text":"Pengalihan Leader Otomatis"}
+{"key":"11743","src":"545092d8e0b65a09","status":"draft","text":"Jika leader tidak online selama lebih dari 90 hari (termasuk jika<br>karakternya dihapus), subleader tim PvP akan otomatis<br>dijadikan leader. Jika tim tidak punya<br>subleader, posisi leader akan diberikan kepada<br>anggota yang paling dulu bergabung dengan tim."}
+{"key":"11744","src":"4d0f49bd321aec63","status":"draft","text":"Pembubaran Otomatis"}
+{"key":"11745","src":"7cb444161956e883","status":"draft","text":"Tim PvP akan otomatis dibubarkan jika tidak ada anggota yang login selama lebih dari 90 hari (waktu Bumi)."}
+{"key":"11750","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
+{"key":"11754","src":"2941539348e482e4","status":"draft","text":"Rating Terbaik"}
+{"key":"11755","src":"953f25e89d079d77","status":"draft","text":"Tier Terbaik"}
+{"key":"11756","src":"928cb4dde428ef98","status":"draft","text":"Anggota: Online <num(lnum1)>/Total <num(lnum2)>"}
+{"key":"11758","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"11759","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
+{"key":"11760","src":"38da1505ca837328","status":"draft","text":"Aktivitas"}
+{"key":"11763","src":"80a7b9d22ac81725","status":"draft","text":"Pesan Singkat"}
+{"key":"11764","src":"f99d5b5e9edcc4b7","status":"draft","text":"Edit Pesan Singkat"}
+{"key":"11765","src":"39a81b9d98588040","status":"draft","text":"Belum ada pesan singkat yang dikirim."}
+{"key":"11766","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"11768","src":"03c0e806becb1425","status":"draft","text":"Pertandingan"}
+{"key":"11769","src":"99c40ab405926cb5","status":"draft","text":"Tanggal"}
+{"key":"11774","src":"80a7b9d22ac81725","status":"draft","text":"Pesan Singkat"}
+{"key":"11776","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"11777","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"11779","src":"43f834aa149aed81","status":"draft","text":"Jadikan Leader"}
+{"key":"11780","src":"63835bfc0617b163","status":"draft","text":"Jadikan Subleader"}
+{"key":"11781","src":"dc5dae2f657ae6a2","status":"draft","text":"Copot dari Subleader"}
+{"key":"11782","src":"273fcab768f16265","status":"draft","text":"Undang ke Tim PvP"}
+{"key":"11783","src":"e3cb3aeffe0ce4ab","status":"draft","text":"Keluarkan dari Tim PvP"}
+{"key":"11785","src":"af94216071a66d6f","status":"draft","text":"Undangan Tim PvP"}
+{"key":"11786","src":"5372afb6e701ff81","status":"draft","text":"Undang <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> ke tim PvP kamu?"}
+{"key":"11787","src":"2221a7f3e838dbdc","status":"draft","text":"Pelanggaran oleh anggota tim PvP mana pun kapan saja bisa membuat tim otomatis dibubarkan. Terima undangan <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>?"}
+{"key":"11788","src":"d2106ce37621810f","status":"draft","text":"Tolak undangan tim PvP dari <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>?"}
+{"key":"11789","src":"a766bc037f3d0422","status":"draft","text":"Keluarkan <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> dari tim PvP? "}
+{"key":"11792","src":"63e85054807143d9","status":"draft","text":"Hasil Tim"}
+{"key":"11793","src":"2f77668a9dfbf8d5","status":"draft","text":"Pesan"}
+{"key":"11794","src":"99c40ab405926cb5","status":"draft","text":"Tanggal"}
+{"key":"11795","src":"5734ac47a3d518d2","status":"draft","text":"Hasil Season"}
+{"key":"11796","src":"87eabf4b45067dbd","status":"draft","text":"Pertandingan:"}
+{"key":"11797","src":"2779ef26bf220782","status":"draft","text":"Kemenangan:"}
+{"key":"11798","src":"85081a2c9c2f34c0","status":"draft","text":"(Menang: <string(lstr1)>%)"}
+{"key":"11799","src":"2acbf1f52bf958a8","status":"draft","text":"Kualifikasi Kenaikan"}
+{"key":"11800","src":"ef7164682bb32603","status":"draft","text":"Kualifikasi Kenaikan Tersedia (<head(<string(lstr1)>)>)"}
+{"key":"11801","src":"6062e41f4f93d5af","status":"draft","text":"Kamu sudah mencapai rank tertinggi."}
+{"key":"11802","src":"f3e4352a5df650e5","status":"draft","text":"Tersisa"}
+{"key":"11804","src":"c7c15931ae221414","status":"draft","text":"Lihat Peringkat"}
+{"key":"11806","src":"f66d44d0d4485451","status":"draft","text":"Peringkat terkini diperbarui secara berkala di Lodestone.<br><string(lstr1)>"}
+{"key":"11807","src":"9d20931ebfbec1f7","status":"draft","text":"Gunakan aplikasi pembaca kode di ponselmu dan buka Lodestone untuk melihat peringkat The Feast saat ini."}
+{"key":"11808","src":"72eb68dfa2c88506","status":"draft","text":"Tidak ada hasil yang bisa ditampilkan."}
+{"key":"11810","src":"de4479cf1f9ebf50","status":"draft","text":"Pemberitahuan Aktivitas"}
+{"key":"11811","src":"49f19beeecf442ef","status":"draft","text":"Diterima"}
+{"key":"11812","src":"825942ffdff22459","status":"draft","text":"<num(lnum1)> hari lalu"}
+{"key":"11813","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"11815","src":"6fdde7a67c6a5633","status":"draft","text":"Tanggal Dibuat"}
+{"key":"11816","src":"6ed5a592c4226ee4","status":"draft","text":"Nama Tim"}
+{"key":"11817","src":"28c6cb4e1becb4d6","status":"draft","text":"Edit Nama"}
+{"key":"11818","src":"f3b4f07a2f643107","status":"draft","text":"Edit Lambang"}
+{"key":"11819","src":"8217240b0d5083df","status":"draft","text":"※Hanya leader dan subleader yang bisa mengedit nama atau lambang tim."}
+{"key":"11820","src":"2f2c08da587e68b8","status":"draft","text":"Keluar dari Tim"}
+{"key":"11821","src":"3e649126cd2f3b54","status":"draft","text":"Bubarkan Tim"}
+{"key":"11822","src":"3ca9f87cc16b6cba","status":"draft","text":"Keluar dari tim akan mereset jumlah pertandingan individu. Hanya leader tim yang bisa membubarkan tim."}
+{"key":"11823","src":"761e248383a4a9de","status":"draft","text":"※Tim PvP akan otomatis dibubarkan jika tidak ada anggota yang login selama lebih dari 90 hari (waktu Bumi)."}
+{"key":"11889","src":"6c0e90cff7e23f24","status":"draft","text":"Periode Pendaftaran"}
+{"key":"12110","src":"403d847a4d04308b","status":"draft","text":"Linkshell Lintas World"}
+{"key":"12112","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"12115","src":"d806eefbe30c0d09","status":"draft","text":"<colortype(506)><edgecolortype(507)>Linkshell dengan kurang dari 2 anggota akan otomatis dibubarkan jika tidak ada anggota baru dalam 24 jam (waktu Bumi).<br>(<if([lnum3>0],Waktu habis. Linkshell akan segera dibubarkan.,Sisa Waktu:<if([lnum1>0], <num(lnum1)>h,)><if([lnum2==0],<if([lnum1==0], Kurang dari 1m,)>, <num(lnum2)>m)>)>)<edgecolortype(0)><colortype(0)>"}
+{"key":"12116","src":"acb077ad95dc8199","status":"draft","text":"Perbarui daftar anggota."}
+{"key":"12117","src":"2dc2df71296dc424","status":"draft","text":"Daftar anggota tidak bisa diambil."}
+{"key":"12118","src":"eed033f8830d35fa","status":"draft","text":"<colortype(504)><edgecolortype(505)>Linkshell lintas world<edgecolortype(0)><colortype(0)> adalah linkshell khusus yang memungkinkan pemain dari world berbeda membentuk grup chat pribadi dan berkomunikasi secara langsung. Setiap pemain bisa membuat linkshell lintas world, atau bergabung lewat undangan. Pemain di world yang sama juga bisa berkomunikasi lewat linkshell lintas world, tetapi untuk itu disarankan memakai linkshell biasa yang tersedia di Limsa Lominsa, Gridania, dan Ul'dah.<br><br>Urutan channel linkshell lintas world bisa diubah lewat subperintah daftar. Informasi ini disimpan di client, jadi jika kamu bermain di beberapa perangkat, sangat disarankan menyimpan datanya dengan fitur cadangan pengaturan.<br><br>Perhatikan, pemain bisa tergabung di maksimal delapan linkshell lintas world sekaligus, dan linkshell dengan kurang dari 2 anggota aktif akan otomatis dibubarkan jika tidak ada anggota baru dalam 24 jam (waktu Bumi). Kamu tidak bisa membuat beberapa linkshell lintas world secara berturut-turut."}
+{"key":"12119","src":"4759498ac2a719c6","status":"draft","text":"Buat"}
+{"key":"12120","src":"46f35d641c2be29d","status":"draft","text":"Terima Undangan Linkshell Lintas World"}
+{"key":"12121","src":"11ce2b491e58ea5b","status":"draft","text":"Tolak Undangan Linkshell Lintas World"}
+{"key":"12122","src":"6c71dfe71084c96b","status":"draft","text":"Buka Komunikasi"}
+{"key":"12123","src":"b58098347786ea36","status":"draft","text":"Mundur sebagai Leader Linkshell Lintas World"}
+{"key":"12124","src":"2958c237ac7e10ac","status":"draft","text":"Keluar dari Linkshell Lintas World"}
+{"key":"12125","src":"9c3d88db25f0c3a6","status":"draft","text":"Bubarkan Linkshell Lintas World"}
+{"key":"12126","src":"46f35d641c2be29d","status":"draft","text":"Terima Undangan Linkshell Lintas World"}
+{"key":"12127","src":"11ce2b491e58ea5b","status":"draft","text":"Tolak Undangan Linkshell Lintas World"}
+{"key":"12128","src":"426b0419603e6c51","status":"draft","text":"Undang ke Linkshell Lintas World"}
+{"key":"12129","src":"b5c43c2fcf45c356","status":"draft","text":"Batalkan Undangan ke Linkshell Lintas World"}
+{"key":"12130","src":"45932804a958dcf3","status":"draft","text":"Jadikan Master Linkshell Lintas World"}
+{"key":"12131","src":"1bddbd97804e3b42","status":"draft","text":"Jadikan Leader Linkshell Lintas World"}
+{"key":"12132","src":"ae00346f689e80e0","status":"draft","text":"Copot dari Leader Linkshell Lintas World"}
+{"key":"12133","src":"0a86f859e242622f","status":"draft","text":"Keluarkan dari Linkshell Lintas World"}
+{"key":"12134","src":"65d3cc80e67bbf62","status":"draft","text":"Terima undangan linkshell lintas world ke “<string(lstr1)>”?"}
+{"key":"12135","src":"06389cfcc0b705a8","status":"draft","text":"Tolak undangan linkshell lintas world ke “<string(lstr1)>”?"}
+{"key":"12136","src":"97fe6c144e130610","status":"draft","text":"Keluar dari “<string(lstr1)>”?"}
+{"key":"12137","src":"90c45f1f9338aa9b","status":"draft","text":"Linkshell lintas world yang sudah dibubarkan tidak bisa dipulihkan. Yakin ini yang kamu inginkan?"}
+{"key":"12138","src":"10c0c327095c500e","status":"draft","text":"Ya. Ini yang benar-benar kuinginkan."}
+{"key":"12139","src":"f632ddee22bcb854","status":"draft","text":"Keluarkan <string(lstr1)> dari linkshell lintas world-mu?"}
+{"key":"12140","src":"24a4c34ffc629abd","status":"draft","text":"Jadikan <string(lstr1)> leader linkshell lintas world?"}
+{"key":"12141","src":"0e28577ea949680a","status":"draft","text":"Copot <string(lstr1)> dari leader linkshell lintas world?"}
+{"key":"12142","src":"141467c34a4f3081","status":"draft","text":"Jadikan <string(lstr1)> master linkshell lintas world dan alihkan semua hak yang terkait dengan posisi itu?"}
+{"key":"12143","src":"89a065e4acf7b53c","status":"draft","text":"Ya, sekarang juga."}
+{"key":"12144","src":"d0c08db1470f7f7e","status":"draft","text":"Batalkan undangan <string(lstr1)> ke linkshell lintas world?"}
+{"key":"12145","src":"57d77dbcd38ae254","status":"draft","text":"Mundur sebagai leader <string(lstr1)>?"}
+{"key":"12146","src":"84f5a5d49d1dbab3","status":"draft","text":"Pilih nama untuk linkshell lintas world-mu."}
+{"key":"12147","src":"cc871a4bd3d346e3","status":"draft","text":"Nama harus terdiri dari 3 sampai 20 huruf atau angka. Tanda baca berikut juga boleh digunakan:"}
+{"key":"12149","src":"68a0a59c96652e9b","status":"draft","text":"• Spasi/garis bawah ganda tidak boleh digunakan.<br>• Nama tidak boleh diawali atau diakhiri spasi.<br>• Nama tidak boleh hanya terdiri dari tanda baca."}
+{"key":"12150","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"12151","src":"eaf520b083a77afa","status":"draft","text":"Tetapkan nama “<string(lstr1)>”?"}
+{"key":"12153","src":"f83f3cdae6451e19","status":"draft","text":"Ubah Nama Linkshell Lintas World"}
+{"key":"12154","src":"9e070bd6bc4a3c01","status":"draft","text":"Mengambil data linkshell lintas world..."}
+{"key":"12155","src":"77f368dd7617e861","status":"draft","text":"Tanggal Dibuat: <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)>"}
+{"key":"12156","src":"05f7c381058bfd2f","status":"draft","text":"Keluar dari “<string(lstr1)>”? Master baru akan dipilih dari anggota yang tersisa."}
+{"key":"12157","src":"3b8063dcc6d4ec5d","status":"draft","text":"Tetap keluar meski berstatus master."}
+{"key":"12158","src":"fa8a0718a057f800","status":"draft","text":"Buka perintah linkshell lintas world."}
+{"key":"12159","src":"d1676623e5e4e26a","status":"draft","text":"Aktifkan Linkshell Lintas World"}
+{"key":"12160","src":"0f03cc5e3ce5a776","status":"draft","text":"Buka Pengaturan Log Channel"}
+{"key":"12161","src":"96d2a62b7ef463ec","status":"draft","text":"Ubah Nomor Linkshell Lintas World"}
+{"key":"12162","src":"131ed6e9a8f73c99","status":"draft","text":"Beri nomor baru untuk CWLS-<num(lnum1)>.<br>Nomor yang sudah dipakai akan ditukar."}
+{"key":"12164","src":"ea3e2c0e976e6468","status":"draft","text":"Undang ke CWLS-<num(lnum1)>: <string(lstr2)>"}
+{"key":"12165","src":"6f202f54a7b2d8fe","status":"draft","text":"Daftar"}
+{"key":"12168","src":"fc989a4e895ec343","status":"draft","text":"Diundang"}
+{"key":"12170","src":"bec69036aa27e7fa","status":"draft","text":"Urutkan"}
+{"key":"12171","src":"bcc957ee4ec02126","status":"draft","text":"Menurut Nomor"}
+{"key":"12172","src":"72e4d39c7709921d","status":"draft","text":"Menurut Abjad"}
+{"key":"12173","src":"1aba9254b115213e","status":"draft","text":"Utamakan anggota yang online."}
+{"key":"12174","src":"3ecac6620be75dc9","status":"draft","text":"Penataan Ulang Channel"}
+{"key":"12176","src":"c44a237eb6ab9ffe","status":"draft","text":"Reset urutan channel."}
+{"key":"12177","src":"7612f3894b5746a1","status":"draft","text":"Urutan channel linkshell lintas world saat ini akan direset. Nomor channel bisa berubah karenanya. Ingat hal ini saat mengaksesnya lewat perintah teks.<br>Semua channel linkshell lintas world yang kamu ikuti akan terpengaruh, di data center mana pun. Lanjutkan?"}
+{"key":"12179","src":"bf3df4b62a5cffb1","status":"draft","text":"<icon(63)>Atur CWLS"}
+{"key":"12189","src":"5d9bf7c32239d844","status":"draft","text":"<colortype(506)><edgecolortype(507)>Batas CWLS aktif terlampaui. Sebagian CWLS kini nonaktif.<edgecolortype(0)><colortype(0)>"}
+{"key":"12190","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"12193","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"12800","src":"d29df442024c8da6","status":"draft","text":"Fellowship"}
+{"key":"12802","src":"b9eeb29d219c6d94","status":"draft","text":"Buat Fellowship"}
+{"key":"12803","src":"20f14d0ca3dbf895","status":"draft","text":"Kamu tidak tergabung di fellowship mana pun."}
+{"key":"12804","src":"78c9d9f6ace0e9b8","status":"draft","text":"Mencari..."}
+{"key":"12805","src":"fce53e9fb8610b77","status":"draft","text":"<if([lnum1==0],Pilih nama untuk fellowship-mu,Pilih nama baru untuk fellowship-mu)>."}
+{"key":"12806","src":"6e142c24f2b673c9","status":"draft","text":"Tanda baca berikut boleh digunakan:<br><colortype(508)><edgecolortype(509)>'<nbsp>. , : ; ! ? & - _<edgecolortype(0)><colortype(0)><br>• Spasi/garis bawah ganda tidak boleh digunakan.<br>• Nama tidak boleh diawali atau diakhiri spasi.<br>• Nama tidak boleh hanya terdiri dari tanda baca."}
+{"key":"12807","src":"17b7d6e37699e963","status":"draft","text":"Salin Nama Fellowship"}
+{"key":"12808","src":"70a2f71edb875f95","status":"draft","text":"Jika kamu keluar sekarang, semua perubahan akan hilang. Lanjutkan?"}
+{"key":"12809","src":"d29df442024c8da6","status":"draft","text":"Fellowship"}
+{"key":"12811","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"12812","src":"f96d9861b002d746","status":"draft","text":"Papan Pesan"}
+{"key":"12813","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"12814","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"12816","src":"880521c8f8a48376","status":"draft","text":"Pengaturan Fellowship"}
+{"key":"12817","src":"dee3cfc2dae348e7","status":"draft","text":"Hanya master fellowship yang bisa membuat perubahan."}
+{"key":"12818","src":"9159df8cf289fa4c","status":"draft","text":"Nama Fellowship"}
+{"key":"12819","src":"439f17bb397f5730","status":"draft","text":"Ubah Nama Fellowship"}
+{"key":"12820","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
+{"key":"12821","src":"eb814be3ca3b78c0","status":"draft","text":"Utama"}
+{"key":"12824","src":"3094851745d4be7e","status":"draft","text":"Daftar Hitam"}
+{"key":"12825","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"12826","src":"475513d36619321b","status":"draft","text":"Bubarkan Fellowship"}
+{"key":"12827","src":"f2a9142052ab7a95","status":"draft","text":"Bubarkan"}
+{"key":"12828","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"12829","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12830","src":"ffcf674321105322","status":"draft","text":"Daftar Hitam Fellowship"}
+{"key":"12832","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"12835","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"12836","src":"84b9f66f8788c846","status":"draft","text":"Hapus dari Daftar Hitam"}
+{"key":"12837","src":"b1cfc03b62681a0d","status":"draft","text":"Kamu akan membubarkan <string(lstr1)>. Yakin ingin melanjutkan?"}
+{"key":"12838","src":"f2a9142052ab7a95","status":"draft","text":"Bubarkan"}
+{"key":"12839","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"12840","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12841","src":"51231ebe1202e03a","status":"draft","text":"Pesan Hari Ini"}
+{"key":"12843","src":"51231ebe1202e03a","status":"draft","text":"Pesan Hari Ini"}
+{"key":"12845","src":"d54f7d124c7d588e","status":"draft","text":"Polling"}
+{"key":"12846","src":"49559155bfa89210","status":"draft","text":"Pengaturan Polling"}
+{"key":"12847","src":"4ed6c999d2cac3aa","status":"draft","text":"Ada polling yang tersedia."}
+{"key":"12848","src":"469147b9096ca765","status":"draft","text":"Tidak tersedia."}
+{"key":"12849","src":"c40103f3b6e48524","status":"draft","text":"Tenggat:  <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:<sec(t_min)> <if([t_hour>=12],p.m.,a.m.)>"}
+{"key":"12850","src":"ff72d2f38ccd6a69","status":"draft","text":"Jawab"}
+{"key":"12851","src":"49559155bfa89210","status":"draft","text":"Pengaturan Polling"}
+{"key":"12853","src":"289aff12b04274cb","status":"draft","text":"Pertanyaan"}
+{"key":"12854","src":"47ba9e35df1f2c50","status":"draft","text":"Pilihan Jawaban"}
+{"key":"12860","src":"6fcb38ddc858fc85","status":"draft","text":"Tenggat"}
+{"key":"12861","src":"e08c0aa8f558f39f","status":"draft","text":"Hari"}
+{"key":"12862","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"12863","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12864","src":"ce089a400b54b676","status":"draft","text":"Terbitkan polling ke anggota fellowship?"}
+{"key":"12866","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
+{"key":"12867","src":"0b51e710bde00012","status":"draft","text":"Yakin ingin menghapus polling ini?"}
+{"key":"12868","src":"d54f7d124c7d588e","status":"draft","text":"Polling"}
+{"key":"12872","src":"00a05fce19732187","status":"draft","text":"Pemberitahuan"}
+{"key":"12873","src":"8da652b2102267d6","status":"draft","text":"Edit Pemberitahuan"}
+{"key":"12874","src":"65659145569b894b","status":"draft","text":"Pemberitahuan"}
+{"key":"12876","src":"9396ed8f2948bfa6","status":"draft","text":"Perekrutan"}
+{"key":"12877","src":"39e9d1fb6d94bf65","status":"draft","text":"Tenggat Perekrutan: <settime(lnum1)><num(t_mon)>/<num(t_day)>/<num(t_year)> <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:<sec(t_min)> <if([t_hour>=12],p.m.,a.m.)>"}
+{"key":"12878","src":"858fd3c4cc3c1552","status":"draft","text":"Pengaturan Perekrutan"}
+{"key":"12880","src":"9159df8cf289fa4c","status":"draft","text":"Nama Fellowship"}
+{"key":"12881","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
+{"key":"12885","src":"44f5e3fbec57be75","status":"draft","text":"Komentar"}
+{"key":"12886","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
+{"key":"12887","src":"bb7234ec12451361","status":"draft","text":"Daftarkan"}
+{"key":"12888","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12889","src":"664c3d2c17ff62ad","status":"draft","text":"Stop Perekrutan"}
+{"key":"12890","src":"3b1b8f8660a1f329","status":"draft","text":"Maksimal 100 komentar ditampilkan, dan yang terlama dihapus lebih dulu."}
+{"key":"12891","src":"dd4e3d54cfbcc78e","status":"draft","text":"Kirim Komentar"}
+{"key":"12892","src":"534716e70e416c6e","status":"draft","text":"Hapus Komentar"}
+{"key":"12893","src":"ba5196268c197c09","status":"draft","text":"Komentar ini sudah dihapus."}
+{"key":"12894","src":"b3ebb3879f1b21b6","status":"draft","text":"Memuat komentar..."}
+{"key":"12896","src":"f96d9861b002d746","status":"draft","text":"Papan Pesan"}
+{"key":"12898","src":"1c6ac69f1e5db9c3","status":"draft","text":"Netral"}
+{"key":"12899","src":"f2bbc82d55fd68c6","status":"draft","text":"Tersenyum Sinis"}
+{"key":"12900","src":"475aaf24db5e572c","status":"draft","text":"Tersenyum"}
+{"key":"12901","src":"e4e05f0297ff0739","status":"draft","text":"Menyeringai"}
+{"key":"12902","src":"e2caa345b05aee45","status":"draft","text":"Berseri-seri"}
+{"key":"12903","src":"a20d12c5e9c428c3","status":"draft","text":"Berpikir"}
+{"key":"12904","src":"4d21bead53629bb0","status":"draft","text":"Menangis"}
+{"key":"12905","src":"2b818fce8ac932f7","status":"draft","text":"Terkejut"}
+{"key":"12906","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"12907","src":"34ca0e76608842ff","status":"draft","text":"Grup"}
+{"key":"12910","src":"8e4622c03c807c51","status":"draft","text":"Pengaturan Grup"}
+{"key":"12911","src":"dd1d3d41f3901ac5","status":"draft","text":"Kirim Permintaan Teman"}
+{"key":"12912","src":"426b0419603e6c51","status":"draft","text":"Undang ke Linkshell Lintas World"}
+{"key":"12913","src":"4f33b796bdf494b6","status":"draft","text":"Keluarkan dari Fellowship"}
+{"key":"12914","src":"3a62ee73c146ec31","status":"draft","text":"Alihkan Hak Master"}
+{"key":"12915","src":"23c6b967e3cf1f3e","status":"draft","text":"Tunjuk Admin Fellowship"}
+{"key":"12916","src":"2a993d3fec9eda06","status":"draft","text":"Tambah ke Daftar Hitam Fellowship"}
+{"key":"12917","src":"742cf9035625c96c","status":"draft","text":"Berhenti Jadi Admin Fellowship"}
+{"key":"12918","src":"c2b3965738fcaa6d","status":"draft","text":"Keluar dari Fellowship"}
+{"key":"12919","src":"0d28bff54e0d269a","status":"draft","text":"Tampilkan Semua"}
+{"key":"12920","src":"8e4622c03c807c51","status":"draft","text":"Pengaturan Grup"}
+{"key":"12922","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"12923","src":"34ca0e76608842ff","status":"draft","text":"Grup"}
+{"key":"12924","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"12925","src":"c6399b5e9f8046ac","status":"draft","text":"Grup <num(lnum1)>"}
+{"key":"12926","src":"c0bf75bd78bf9572","status":"draft","text":"Ubah"}
+{"key":"12927","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12928","src":"42096aee20687f69","status":"draft","text":"Ubah Nama Grup"}
+{"key":"12929","src":"309f1d5f3848cb11","status":"draft","text":"Masukkan nama baru untuk Grup <num(lnum1)>."}
+{"key":"12930","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"12931","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"12932","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12933","src":"8becd1d0694c30b6","status":"draft","text":"Pencari Fellowship"}
+{"key":"12935","src":"9159df8cf289fa4c","status":"draft","text":"Nama Fellowship"}
+{"key":"12936","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
+{"key":"12937","src":"b25031e25d454b7d","status":"draft","text":"Perekrut"}
+{"key":"12938","src":"44f5e3fbec57be75","status":"draft","text":"Komentar"}
+{"key":"12939","src":"9159df8cf289fa4c","status":"draft","text":"Nama Fellowship"}
+{"key":"12940","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
+{"key":"12942","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
+{"key":"12943","src":"44f5e3fbec57be75","status":"draft","text":"Komentar"}
+{"key":"12944","src":"fe66d1b024f3993d","status":"draft","text":"Batas Perekrutan"}
+{"key":"12945","src":"1b74504ee1542731","status":"draft","text":"Gabung dengan fellowship “<string(lstr1)>”?"}
+{"key":"12946","src":"7e27d50f3adc5737","status":"draft","text":"Cari Fellowship"}
+{"key":"12948","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
+{"key":"12949","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
+{"key":"12950","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"12951","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12953","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"12954","src":"b70fb339c0053bc8","status":"draft","text":"Gagal mengambil data."}
+{"key":"12955","src":"81fcab0136beadfa","status":"draft","text":"Target Perekrutan"}
+{"key":"12956","src":"370152da9e31881b","status":"draft","text":"Anggota  (Saat ini: <if([lnum1==1000],<colortype(508)><edgecolortype(509)><kilo(lnum1,\\,)><edgecolortype(0)><colortype(0)>,<kilo(lnum1,\\,)>)>/1,000)"}
+{"key":"12957","src":"7806f352f329f067","status":"draft","text":"Tidak ada komentar yang bisa ditampilkan."}
+{"key":"12958","src":"98df596f0d79204e","status":"draft","text":"Tidak ada anggota yang bisa ditampilkan."}
+{"key":"12959","src":"424a2551d356754c","status":"draft","text":"Kedaluwarsa"}
+{"key":"12960","src":"078d4b11fd64bbd8","status":"draft","text":"Kirim komentar ke papan pesan?"}
+{"key":"12961","src":"64e4ddea6a0d01ea","status":"draft","text":"Hapus komentar berikut?<br><br>“<string(lstr1)>”"}
+{"key":"12963","src":"6852a08cfff5ba52","status":"draft","text":"Undang ke Fellowship"}
+{"key":"12965","src":"845ca759f2bef45a","status":"draft","text":"Undangan Fellowship"}
+{"key":"12966","src":"845ca759f2bef45a","status":"draft","text":"Undangan Fellowship"}
+{"key":"12970","src":"51231ebe1202e03a","status":"draft","text":"Pesan Hari Ini"}
+{"key":"12971","src":"89713b9c9c1b8f65","status":"draft","text":"Terima"}
+{"key":"12972","src":"a2d285b352873457","status":"draft","text":"Tolak"}
+{"key":"12973","src":"3d0f2a4ef577cc12","status":"draft","text":"Terima undangan fellowship ke “<string(lstr1)>”?"}
+{"key":"12974","src":"11e2c52662dd3f2a","status":"draft","text":"Tolak undangan fellowship ke “<string(lstr1)>”?"}
+{"key":"12975","src":"283b8a338de5d24f","status":"draft","text":"Keluar dari fellowship “<string(lstr1)>”?"}
+{"key":"12976","src":"03803bdbf2629da2","status":"draft","text":"Keluar dari fellowship."}
+{"key":"12977","src":"fc989a4e895ec343","status":"draft","text":"Diundang"}
+{"key":"12978","src":"5a8adf6ee6d44ca6","status":"draft","text":"Batalkan Undangan ke Fellowship"}
+{"key":"12979","src":"fc989a4e895ec343","status":"draft","text":"Diundang"}
+{"key":"12980","src":"9feceb9333b5ff62","status":"draft","text":"Keanggotaan"}
+{"key":"12981","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
+{"key":"12987","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
+{"key":"12988","src":"fe92098c2b25b184","status":"draft","text":"Tidak ada fellowship yang bisa ditampilkan."}
+{"key":"12989","src":"429adce82e86413f","status":"draft","text":"Segarkan Daftar"}
+{"key":"12990","src":"da4cd177fcbb62e6","status":"draft","text":"Buka Pencarian Fellowship"}
+{"key":"12991","src":"53e7f458ccf17212","status":"draft","text":"Cabut Hak Admin"}
+{"key":"12992","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
+{"key":"12993","src":"6f12a288275d63d1","status":"draft","text":"Bantuan Fellowship"}
+{"key":"12995","src":"6f12a288275d63d1","status":"draft","text":"Bantuan Fellowship"}
+{"key":"12997","src":"43700c6beea1e5b5","status":"draft","text":"Bantuan Pencari Fellowship"}
+{"key":"13311","src":"d7f47f471b60383d","status":"draft","text":"Master Fellowship"}
+{"key":"13312","src":"b25031e25d454b7d","status":"draft","text":"Perekrut"}
+{"key":"13313","src":"0d28bff54e0d269a","status":"draft","text":"Tampilkan Semua"}
+{"key":"13314","src":"2fb64c946595ae9b","status":"draft","text":"Filter per Grup"}
+{"key":"13315","src":"546ebb8eb993ea56","status":"draft","text":"Filter"}
+{"key":"13316","src":"77ae34e05716e269","status":"draft","text":"Sembunyikan fellowship yang sudah diikuti."}
+{"key":"13317","src":"f771a919f042ae47","status":"draft","text":"Notifikasi Fellowship"}
+{"key":"13318","src":"f23407b771bfd8f3","status":"draft","text":"Tampilkan notifikasi baru saat login."}
+{"key":"13319","src":"eb814be3ca3b78c0","status":"draft","text":"Utama"}
+{"key":"13321","src":"d0ad3b127ce98d91","status":"draft","text":"Home World Perekrut"}
+{"key":"13322","src":"b680073690a3de57","status":"draft","text":"Pengaturan Sorotan"}
+{"key":"13323","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
+{"key":"13324","src":"50486ac843a149cf","status":"draft","text":"Sorot Fellowship"}
+{"key":"13326","src":"37435a02b4172dae","status":"draft","text":"Fellowship yang memenuhi syarat di bawah akan disorot dalam daftar."}
+{"key":"13327","src":"75624eb8a27c05f9","status":"draft","text":"Nama atau Komentar Fellowship"}
+{"key":"13328","src":"7d1288f885e86151","status":"draft","text":"Nama Perekrut"}
+{"key":"13329","src":"53ff2bb1fe7de67c","status":"draft","text":"Ukuran Fellowship"}
+{"key":"13331","src":"03d642054b4f6976","status":"draft","text":"Maks."}
+{"key":"13333","src":"5d9967e53bb05335","status":"draft","text":"Reset pengaturan sorotan?"}
+{"key":"13334","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"13335","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"13336","src":"a56a63adbda31fd4","status":"draft","text":"Sorot fellowship dengan ukuran tertentu."}
+{"key":"14403","src":"49c266baaaa70981","status":"draft","text":"Cari"}
+{"key":"14404","src":"a949de5913a62583","status":"draft","text":"Cari di Daftar Emote.<br>Maksimal 10 hasil ditampilkan."}
+{"key":"14405","src":"fde6d5c6443dca8f","status":"draft","text":"Tidak ada emote yang cocok."}
+{"key":"14406","src":"5794ce78f517438f","status":"draft","text":"Bantuan Emote"}
+{"key":"14408","src":"6331dae8d268715c","status":"draft","text":"Bisa digunakan dalam keadaan normal."}
+{"key":"14409","src":"d9c7b3996eadc1e2","status":"draft","text":"Bisa digunakan saat berenang."}
+{"key":"14410","src":"bea6352ded80e991","status":"draft","text":"Bisa digunakan saat di bawah air."}
+{"key":"14411","src":"acb5b8d1b5cd6870","status":"draft","text":"Bisa digunakan saat duduk di tanah."}
+{"key":"14412","src":"b399cc6e2fb96f24","status":"draft","text":"Bisa digunakan saat duduk di kursi."}
+{"key":"14413","src":"91286336a733bc5f","status":"draft","text":"Bisa digunakan saat menunggangi mount."}
+{"key":"14414","src":"8406bba54a8a19cf","status":"draft","text":"Bisa digunakan dengan aksesori payung."}
+{"key":"14415","src":"de15e0725ccf6bd6","status":"draft","text":"Bisa digunakan dengan aksesori ransel dan sayap."}
+{"key":"14416","src":"a36d77d211349fe2","status":"draft","text":"Bisa digunakan saat memancing."}
+{"key":"14417","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"14821","src":"f33e4c5e33c6b37b","status":"draft","text":"(Nama karakter tidak bisa diambil.)"}
+{"key":"14822","src":"bec9200476da657e","status":"draft","text":"Akun Diblokir"}
+{"key":"14823","src":"9152d99c941092c3","status":"draft","text":"Edit Komentar"}
+{"key":"14824","src":"62a39089aad18235","status":"draft","text":"Karakter yang ditentukan:<br><string(lstr1)>"}
+{"key":"14825","src":"c923f21427826d2d","status":"draft","text":"Komentar (Disimpan lokal)"}
+{"key":"14826","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"14827","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"14828","src":"80064cecdacdc820","status":"draft","text":"(Pesan ini dari karakter di daftar hitam.)"}
+{"key":"14829","src":"c2fc88ce366a7475","status":"draft","text":"Tampilkan Pesan untuk Sementara"}
+{"key":"14830","src":"2aa4a3e2d983a904","status":"draft","text":"Sembunyikan Pesan Lagi"}
+{"key":"14831","src":"295233e87d8743de","status":"draft","text":"Tidak Dikenal <if([lnum1>0],<digit(lnum1,2)>,)>"}
+{"key":"14832","src":"d5df0ecaf61dba3a","status":"draft","text":"(Pesan ini dari karakter di daftar bisu.)"}
+{"key":"14833","src":"a31961a95d4a2c3f","status":"draft","text":"Daftarkan ke Daftar Bisu"}
+{"key":"14834","src":"09f2cea9d21f10a1","status":"draft","text":"Hapus dari Daftar Bisu"}
+{"key":"14835","src":"1c05bc0b33cf9510","status":"draft","text":"<string(lstr1)> akan didaftarkan ke daftar bisu. Pesan dari karakter ini tidak akan ditampilkan lagi.<br><colortype(506)><edgecolortype(507)>※Daftar bisu hanya disimpan secara lokal.<br>※Untuk menyembunyikan model karakter ini selain pesannya, tambahkan ke daftar hitam.<edgecolortype(0)><colortype(0)>"}
+{"key":"14836","src":"f6f068808ca6528d","status":"draft","text":"Hapus <string(lstr1)> dari daftar bisu?"}
+{"key":"14837","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Bisu"}
+{"key":"14839","src":"0541b20cd4266fe5","status":"draft","text":"Pesan dari karakter di daftar bisu tidak akan ditampilkan."}
+{"key":"14840","src":"baaca6bf81062f78","status":"draft","text":"Pesan dari karakter di daftar hitam tidak akan ditampilkan. Model karakternya juga akan disembunyikan."}
+{"key":"15094","src":"7fc3b69fdfd8f461","status":"draft","text":"Edit Komentar Pencarian"}
+{"key":"16062","src":"e0f4c5b4bb7d1522","status":"draft","text":"Editor Filter Kata"}
+{"key":"16064","src":"8f29c7a73b56da83","status":"draft","text":"Kata yang Difilter"}
+{"key":"16066","src":"ca5d2912327dee37","status":"draft","text":"Log Chat yang Difilter"}
+{"key":"16067","src":"bb7234ec12451361","status":"draft","text":"Daftarkan"}
+{"key":"16068","src":"c1c1009d3f37ec05","status":"draft","text":"Perbarui"}
+{"key":"16069","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"16070","src":"f258b6aabeb28cb1","status":"draft","text":"Daftar Filter Kata"}
+{"key":"16072","src":"9c2a7a534a2874e5","status":"draft","text":"Sembunyikan pesan yang berisi kata pilihanmu."}
+{"key":"16073","src":"4f57b6c100d34eba","status":"draft","text":"Hapus Filter Kata"}
+{"key":"16074","src":"34df8f29306f3761","status":"draft","text":"Menerapkan filter ke: <string(lstr1)>"}
+{"key":"16075","src":"2c6b960047271b76","status":"draft","text":"Aktifkan Filter Kata"}
+{"key":"16076","src":"12d81646ca5a1313","status":"draft","text":"Pengaturan Filter Kata"}
+{"key":"16077","src":"12d81646ca5a1313","status":"draft","text":"Pengaturan Filter Kata"}
+{"key":"16079","src":"4b5d1ebfce54b8ad","status":"draft","text":"Tampilan Log Chat saat Filter Diterapkan"}
+{"key":"16080","src":"1fd2462cd45c1e26","status":"draft","text":"Tampilkan nomor filter kata yang berlaku."}
+{"key":"16081","src":"fce6efc6bf843b3d","status":"draft","text":"Sembunyikan seluruh pesan yang terkena."}
+{"key":"16082","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"16083","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"16084","src":"5db4e27b5427bd94","status":"draft","text":"“<string(lstr2)>” akan dihapus dari Daftar Filter Kata. Lanjutkan?"}
+{"key":"16085","src":"1fbc0a2ed6a786d7","status":"draft","text":"(Pesan tidak bisa ditampilkan karena Filter Kata <num(lnum1)>.)"}
+{"key":"16086","src":"f4f493b843f6e9b6","status":"draft","text":"Daftarkan Kata yang Difilter"}
+{"key":"16087","src":"751a23ae20cdab02","status":"draft","text":"Edit Kata yang Difilter"}
+{"key":"16100","src":"7bfdee809babf9e6","status":"draft","text":"Atur resolusi aset UI.<br>Beberapa widget HUD, jendela, atau ikon aksi bisa berubah sesuai pengaturan yang dipilih.<br>※Game harus dimulai ulang sebelum perubahan diterapkan.<br><br>Standar<br>Render aset UI dengan pengaturan resolusi HD atau Full HD.<br><br>Tinggi<br>Render aset UI dengan pengaturan resolusi WQHD atau 4K."}
+{"key":"16101","src":"8a58cd8aad7e6485","status":"draft","text":"Ubah skala resolusi tiap render target secara dinamis untuk mengurangi beban GPU dan menjaga frame rate tetap stabil.<if([gnum78==2],<br>※Saat NVIDIA DLSS dipilih\\, upscaling grafis diproses secara otomatis.<br>※Target frame rate tetap bisa dipilih.,)><if([gnum78==3],<br>※Target frame rate tetap bisa dipilih.,)>"}
+{"key":"16102","src":"ad7cc3a1a884175c","status":"draft","text":"Atur kualitas penskalaan grafis.<br>Tingkatkan performa dengan memilih nilai antara 50% dan 100%.<if([gnum78==2],<br>※Saat NVIDIA DLSS dipilih\\, upscaling grafis diproses secara otomatis.,)>"}
+{"key":"16103","src":"7efa759a25766233","status":"draft","text":"Pilih upscaling grafis NVIDIA atau AMD.<br><br>NVIDIA DLSS (Deep Learning Super Sampling)<br>Menggunakan teknologi deep learning untuk menaikkan resolusi rendah ke pengaturan tampilan yang diinginkan.<br>※Kartu grafis GeForce RTX diperlukan untuk mengaktifkan pengaturan ini.<br><br>AMD FSR (FidelityFX Super Resolution)<br>Menggunakan teknologi upscaling canggih untuk menaikkan resolusi rendah ke pengaturan tampilan yang diinginkan."}
+{"key":"16104","src":"7ea3fc7e25ff9e14","status":"draft","text":"Atur detail objek 3D berdasarkan jaraknya dari kamera.<br>Menjaga kualitas visual dan meningkatkan performa dengan menyederhanakan rendering model karakter dan latar belakang yang jauh."}
+{"key":"16105","src":"952458f3269885d7","status":"draft","text":"Membuat rumput bergerak dan bergoyang mengikuti gerakan karakter."}
+{"key":"16106","src":"db9c9f2681414942","status":"draft","text":"Aktifkan atau nonaktifkan pantulan cahaya dan objek pada air, lantai, dan permukaan lain."}
+{"key":"16107","src":"f32f055dfe5ac9b8","status":"draft","text":"Atur warna agar garis tepi objek menyatu dengan gambar latar, sehingga tepi bergerigi menjadi halus serta kualitas visual dan performa meningkat."}
+{"key":"16108","src":"2c6f038957eee764","status":"draft","text":"Pada pilihan normal, pencahayaan disederhanakan untuk mengurangi beban grafis dan meningkatkan performa."}
+{"key":"16109","src":"ea0b1d794c6be974","status":"draft","text":"Atur kualitas tampilan rumput di lingkungan sekitar."}
+{"key":"16110","src":"d4e603f49775a80f","status":"draft","text":"Menggunakan parallax mapping untuk memberi kesan kedalaman dan ketajaman pada permukaan bertekstur."}
+{"key":"16111","src":"08251856be895804","status":"draft","text":"Menggunakan tessellation untuk memperbaiki tampilan permukaan air."}
+{"key":"16112","src":"dce12020665fe4f2","status":"draft","text":"Aktifkan atau nonaktifkan silau pantulan pada permukaan air."}
+{"key":"16113","src":"3f70d462bf81ccf1","status":"draft","text":"Aktifkan atau nonaktifkan tampilan bayangan. Bisa diatur per kategori untuk performa optimal."}
+{"key":"16114","src":"b92ce9241d105a22","status":"draft","text":"Menjaga kualitas visual dan meningkatkan performa dengan menyederhanakan rendering bayangan karakter yang jauh."}
+{"key":"16115","src":"12bdb61f32fe6d10","status":"draft","text":"Menjaga kualitas visual dan meningkatkan performa dengan menyederhanakan rendering bayangan objek latar yang jauh."}
+{"key":"16116","src":"de57c50b688b2237","status":"draft","text":"Atur resolusi tekstur yang digunakan untuk merender bayangan."}
+{"key":"16117","src":"86bd37794f3646ff","status":"draft","text":"Atur jarak rendering bayangan. Pengaturan yang lebih tinggi memberi visual lebih realistis, tetapi memengaruhi performa."}
+{"key":"16118","src":"f1af09922f3849a6","status":"draft","text":"Melembutkan tepi bayangan agar terlihat lebih alami."}
+{"key":"16119","src":"28244a3d0478d300","status":"draft","text":"Atur resolusi tekstur yang digunakan untuk karakter dan latar belakang.<br>※Game harus dimulai ulang sebelum perubahan diterapkan."}
+{"key":"16120","src":"f2f16b13b78955e5","status":"draft","text":"Atur filtering tekstur.<br><br>Anisotropic<br>Menggunakan sampling agar tekstur di layar tampil tepat sesuai sudut kamera.<br><br>Trilinear<br>Menghaluskan peralihan antara resolusi tekstur yang berbeda dengan memperhitungkan kedalaman.<br><br>Bilinear<br>Menghitung warna rata-rata piksel yang berdekatan untuk membuat tekstur lebih alami."}
+{"key":"16121","src":"9d354ae47e28ce3c","status":"draft","text":"Atur filtering anisotropic. Nilai yang lebih tinggi menghasilkan tekstur yang lebih halus."}
+{"key":"16122","src":"8d5ee49db1bfcce0","status":"draft","text":"Atur fisika gerakan. Bisa diatur per kategori untuk performa optimal."}
+{"key":"16123","src":"383375ecc52341bc","status":"draft","text":"Menggelapkan tepi layar agar perhatian tertuju ke tengah."}
+{"key":"16124","src":"15176e8fbdac5627","status":"draft","text":"Membuat efek buram yang menyebar dari pusat suatu titik di layar, misalnya ledakan."}
+{"key":"16125","src":"c7c4bafed2f3ebfd","status":"draft","text":"Merender bayangan alami untuk objek yang berdekatan agar visual lebih realistis."}
+{"key":"16126","src":"607dfbffeb65344f","status":"draft","text":"Atur intensitas cahaya yang dibiaskan atau dipantulkan permukaan."}
+{"key":"16127","src":"1e4638e0f629d48f","status":"draft","text":"Atur efek distorsi bergelombang pada pemandangan saat dilihat di bawah air."}
+{"key":"16128","src":"4cf6ad154bd33c92","status":"draft","text":"Membuat efek buram pada objek dan pemandangan di luar titik fokus kamera.<br>※Depth of Field hanya berlaku di cutscene dan saat menggunakan pose bersama."}
+{"key":"16129","src":"e41ce2f538f5abbd","status":"draft","text":"Atur tingkat detail untuk objek yang jauh dan pantulan cahaya."}
+{"key":"16130","src":"540e46969a272777","status":"draft","text":"Pilih layar utama. Jika beberapa layar terhubung, layar utama ditentukan oleh pengaturan sistemmu.<br>※Game harus dimulai ulang sebelum perubahan diterapkan."}
+{"key":"16131","src":"83483d7703d4fd39","status":"draft","text":"Pilih mode layar yang diinginkan.<br><br>Jendela<br>Game berbagi ruang layar utama dengan semua aplikasi yang berjalan.<br><br>Jendela Tanpa Bingkai<br>Game berbagi ruang layar utama dengan semua aplikasi yang berjalan, tetapi memenuhi seluruh layar.<br><br>Layar Penuh<br>Game mengendalikan layar utama secara eksklusif."}
+{"key":"16132","src":"ace2709877089b24","status":"draft","text":"Atur resolusi tampilan game.<br><br>Preset<br>Berisi daftar resolusi siap pakai yang didukung layar utamamu.<br>Saat Layar Penuh dipilih, refresh rate layar utama juga akan diterapkan.<br><br>Kustom<br>Atur lebar dan tinggi resolusi layar dengan bebas.<br>※Hanya tersedia saat Jendela dipilih."}
+{"key":"16133","src":"306dceed94428a1e","status":"draft","text":"Secara bawaan, skala elemen HUD tidak mengikuti resolusi layarmu, sehingga UI bisa terlihat terlalu kecil pada resolusi tinggi. Pengaturan ini memungkinkanmu memilih tingkat skala UI yang sesuai dengan resolusi tampilan yang diinginkan.<br>※Saat resolusi yang lebih rendah dipilih, skala akan disesuaikan secara otomatis."}
+{"key":"16134","src":"0c5cc33ac7d58fee","status":"draft","text":"Ukuran tiap elemen HUD dan jendela bisa diatur dengan bebas, tetapi pengaturan ini menentukan ukuran tampilan awalnya.<br>Memilih “Terapkan Semua” akan memberlakukan perubahan ini pada semua elemen UI, termasuk yang sudah tampil di layar."}
+{"key":"16135","src":"216741247b9abe85","status":"draft","text":"Atur kecerahan tampilan game agar warna terlihat tepat di layar. "}
+{"key":"16136","src":"1c606f960b53db2d","status":"draft","text":"Atur kecerahan pencahayaan pribadi karaktermu."}
+{"key":"16137","src":"1cb38b2018381490","status":"draft","text":"Atur batas frame rate game.<br><br>Tidak Ada<br>Frame rate tidak dibatasi dan naik sejauh kemampuan sistemmu.<br><br>Refresh Rate Layar Utama<br>Menjadikan refresh rate layar utama sebagai batas frame rate.<br><br>60 fps<br>Mengatur batas frame rate ke 60 fps.<br><br>30 fps<br>Mengatur batas frame rate ke 30 fps."}
+{"key":"16138","src":"4c93ef66729d04a7","status":"draft","text":"Membatasi frame rate game saat kamu menggunakan aplikasi lain sementara client game terbuka tetapi tidak aktif."}
+{"key":"16139","src":"6e141c3c0ac9f055","status":"draft","text":"Membatasi frame rate game saat client game aktif, tetapi statusmu “Away from Keyboard”."}
+{"key":"16140","src":"a334b0c75ee7a574","status":"draft","text":"Atur resolusi tampilan game.<br><br><if([gnum75==4],Full HD<br>Mengatur resolusi tampilan ke 1920x1080.<br>Disarankan untuk performa terbaik.<br><br>WQHD<br>Mengatur resolusi tampilan ke 2560x1440.<br>Disarankan untuk performa seimbang.<br><br>4K<br>Mengatur resolusi tampilan ke 3840x2160.<br>Disarankan untuk grafis terbaik.,)><if([gnum106==99],Full HD<br>Mengatur resolusi tampilan ke 1920x1080.<br>Disarankan untuk performa terbaik.<br><br>WQHD<br>Mengatur resolusi tampilan ke 2560x1440.<br>Disarankan untuk performa seimbang.<br><br>4K<br>Mengatur resolusi tampilan ke 3840x2160.<br>Disarankan untuk grafis terbaik.,)><if([gnum78==99],<if([gnum75==4],,PS4 Standar<br>Mengatur tampilan ke Full HD =1920x1080.<br><br>PS4 Pro<br>Mengatur tampilan ke WQHD =2560x1440.)>,)>"}
+{"key":"16141","src":"306dceed94428a1e","status":"draft","text":"Secara bawaan, skala elemen HUD tidak mengikuti resolusi layarmu, sehingga UI bisa terlihat terlalu kecil pada resolusi tinggi. Pengaturan ini memungkinkanmu memilih tingkat skala UI yang sesuai dengan resolusi tampilan yang diinginkan.<br>※Saat resolusi yang lebih rendah dipilih, skala akan disesuaikan secara otomatis."}
+{"key":"16142","src":"f7272754de723bbd","status":"draft","text":"Secara bawaan, skala elemen UI sistem tidak mengikuti resolusi layarmu, sehingga menu ini bisa terlihat terlalu kecil pada resolusi tinggi. Jika pengaturan ini aktif, skala UI sistem akan otomatis mengikuti resolusi layarmu."}
+{"key":"16143","src":"6e4d5f776bf323a8","status":"draft","text":"Atur intensitas bayangan yang muncul saat karaktermu diterangi."}
+{"key":"16144","src":"e5e102339d8592e9","status":"draft","text":"Batasi frame rate ke 30 fps.<if([gnum75==7],<br>※Hanya berlaku di mode TV.,)>"}
+{"key":"16145","src":"74345f34133b8417","status":"draft","text":"Aktifkan atau nonaktifkan peringatan visual.<br>Berbagai efek suara dan suara lingkungan dalam game akan ditampilkan sebagai pola gelombang. Peringatan visual ini muncul di sisi kiri atau kanan layar sesuai asal suara terhadap posisi kameramu. Warna pola gelombang menunjukkan jenis suara sebagai berikut:<br>Merah: Suara sistem<br>Hijau: Efek suara, suara lingkungan, suara karakter, alat musik<br>Biru: Musik"}
+{"key":"16146","src":"02a9a9f918af6479","status":"draft","text":"Atur ukuran peringatan visual."}
+{"key":"16147","src":"00485b92ecdbf883","status":"draft","text":"Atur transparansi peringatan visual."}
+{"key":"16148","src":"f5af85ead548422b","status":"draft","text":"Aktifkan filter untuk membantu membedakan warna dan membuat tampilan game lebih jelas.<br>※Pilih tipe filter dari daftar pilihan setelah mengaktifkan opsi ini."}
+{"key":"16149","src":"e5c80eac752c926b","status":"draft","text":"Atur kekuatan efek filter warna."}
+{"key":"16150","src":"9f9c60d6d7d70a60","status":"draft","text":"Pilih filter warna sesuai jenis koreksi warna yang diinginkan.<br><br>Protanopia: Koreksi warna untuk kesulitan melihat cahaya merah.<br>Deuteranopia: Koreksi warna untuk kesulitan melihat cahaya hijau.<br>Tritanopia: Koreksi warna untuk kesulitan melihat cahaya biru."}
+{"key":"16200","src":"fa0516f73862c9c7","status":"draft","text":"Hak Pemilik Estate"}
+{"key":"16202","src":"73c1ffcbefb73c99","status":"draft","text":"Tentukan siapa yang berhak mengeluarkan karakter dari estate hall atau kebunmu dan melarang karakter masuk ke propertimu.<br>Klik tombol bantuan untuk detail lebih lanjut."}
+{"key":"16203","src":"65d746bad24a5063","status":"draft","text":"Tampilkan bantuan hak pemilik estate."}
+{"key":"16204","src":"88ce5cbe81f1e94b","status":"draft","text":"Pengaturan Pemegang Hak"}
+{"key":"16205","src":"9812d7f3f2450c0a","status":"draft","text":"Pemegang Hak Utama"}
+{"key":"16206","src":"21e5558f4adb8c15","status":"draft","text":"Pemegang Hak Sekunder"}
+{"key":"16207","src":"6125dc26cb5f96de","status":"draft","text":"Hapus centang untuk menonaktifkan rujukan daftar hitam."}
+{"key":"16208","src":"2023ead7dec44e28","status":"draft","text":"Hapus karakter terpilih dari pemegang hak sekunder."}
+{"key":"16209","src":"06df35468a952aff","status":"draft","text":"Tambah Pemegang Hak Sekunder"}
+{"key":"16210","src":"3e2e414a018ecb6b","status":"draft","text":"Karakter yang Dilarang Masuk"}
+{"key":"16211","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"16212","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"16213","src":"666ebc175d9548d4","status":"draft","text":"Terapkan pengaturan?"}
+{"key":"16214","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
+{"key":"16215","src":"122f5cebe4768b01","status":"draft","text":"Pengaturan Hak Pemilik Estate"}
+{"key":"16217","src":"c64659eb9fdb5dc2","status":"draft","text":"Anggota Free Company"}
+{"key":"16218","src":"4110fc6442e2611f","status":"draft","text":"Penyewa"}
+{"key":"16219","src":"3e2e414a018ecb6b","status":"draft","text":"Karakter yang Dilarang Masuk"}
+{"key":"16221","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"16223","src":"b8f6d4b2c44f60cd","status":"draft","text":"Sisa"}
+{"key":"16224","src":"9ca9145468df2775","status":"draft","text":"<if([lnum1>0],<num(lnum1)> hari,Kurang dari 1 hari)>"}
+{"key":"16225","src":"ee4db38b5bea5e63","status":"draft","text":"Hapus <string(lstr1)> dari daftar karakter yang dilarang masuk dan izinkan masuk ke propertimu?"}
+{"key":"16226","src":"04d7387321a91bad","status":"draft","text":"Hapus dari Daftar"}
+{"key":"16227","src":"62db9236637fe6d3","status":"draft","text":"Larang Masuk Properti"}
+{"key":"16228","src":"67369677b2696c02","status":"draft","text":"Daftarkan Larangan Masuk"}
+{"key":"16229","src":"3cb909f945c623b6","status":"draft","text":"Semua karakter yang terdaftar di akun ini akan dilarang masuk ke propertimu selama 10 hari. Yakin ingin menambahkannya ke daftar karakter yang dilarang masuk?<br><br>Hanya Pemegang Hak Utama yang bisa menghapus karakter dari daftar."}
+{"key":"16230","src":"7fdeeb072f0953ff","status":"draft","text":"Daftarkan ke Daftar Larangan Masuk"}
+{"key":"16231","src":"f71e7bda03b9cf4d","status":"draft","text":"Bantuan Hak Pemilik Estate"}
+{"key":"16233","src":"41b2ba91a4e2030b","status":"draft","text":"Tidak ditentukan."}
+{"key":"16234","src":"41b2ba91a4e2030b","status":"draft","text":"Tidak ditentukan."}
+{"key":"16235","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
+{"key":"16402","src":"2995dcd05c856a95","status":"draft","text":"Desain Interior"}
+{"key":"16408","src":"48562f9394060a9e","status":"draft","text":"Desain Saat Ini"}
+{"key":"16411","src":"43c615197d5134d1","status":"draft","text":"Ya (Sudah dibeli)"}
+{"key":"16412","src":"2b85fd90178e3eb9","status":"draft","text":"Tidak (Belum dibeli)"}
+{"key":"16413","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"16415","src":"9b197bb9f1503024","status":"draft","text":"Lihat penyimpanan."}
+{"key":"16416","src":"d57b547e4986f090","status":"draft","text":"Batas perabot"}
+{"key":"16418","src":"3f860f98f6556adb","status":"draft","text":"<colortype(506)><edgecolortype(507)>Mengubah gaya interior akan otomatis memindahkan semua perabot yang terpasang ke penyimpanan.<edgecolortype(0)><colortype(0)>"}
+{"key":"16419","src":"47e69edd74df4c6d","status":"draft","text":"Ubah Gaya Interior"}
+{"key":"16421","src":"9729adee1e4ffdec","status":"draft","text":"Kamu tidak punya izin untuk mengubah gaya interior."}
+{"key":"16422","src":"83640898fb8ab9dc","status":"draft","text":"Gaya interior hanya bisa diubah dari halaman estate-mu."}
+{"key":"16423","src":"44fe298d190e096c","status":"draft","text":"Gaya yang dipilih sedang digunakan."}
+{"key":"16424","src":"6572818170ed14bc","status":"draft","text":"Ubah interior ke <string(lstr1)>.<br><colortype(506)><edgecolortype(507)>※Semua perabot yang terpasang akan dipindahkan ke penyimpanan.<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>※Perubahan gaya interior mungkin perlu waktu sampai selesai.<edgecolortype(0)><colortype(0)>"}
+{"key":"16425","src":"a04dd6fbbd002d71","status":"draft","text":"Status Desain"}
+{"key":"102450","src":"59285755195f3bcd","status":"draft","text":"Profil PvP"}
+{"key":"102637","src":"9d3cab2b5efed4ea","status":"draft","text":"Fokus"}
+{"key":"102638","src":"d60b8785cdcd0bad","status":"draft","text":"Mencari"}
+{"key":"102639","src":"92340695899bd2d8","status":"draft","text":"Aktif"}
+{"key":"102640","src":"9396ed8f2948bfa6","status":"draft","text":"Perekrutan"}
+{"key":"102641","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
+{"key":"102642","src":"93dcf1d1d25ef25b","status":"draft","text":"Akhir Pekan"}
+{"key":"102643","src":"6899c06a1fe6bf3f","status":"draft","text":"Terima lamaran"}
+{"key":"102644","src":"9d3cab2b5efed4ea","status":"draft","text":"Fokus"}
+{"key":"102645","src":"d60b8785cdcd0bad","status":"draft","text":"Mencari"}
+{"key":"102646","src":"92340695899bd2d8","status":"draft","text":"Aktif"}
+{"key":"102647","src":"9396ed8f2948bfa6","status":"draft","text":"Perekrutan"}
+{"key":"102648","src":"dc5ad37ab8e60469","status":"draft","text":"Kirim Lamaran"}
+{"key":"102649","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
+{"key":"102650","src":"93dcf1d1d25ef25b","status":"draft","text":"Akhir Pekan"}
+{"key":"102651","src":"de9f057a471cdb8d","status":"draft","text":"Selalu"}
+{"key":"102652","src":"c21ead0614e7e1b7","status":"draft","text":"Tertutup"}
+{"key":"102653","src":"ed077f3d8125d60d","status":"draft","text":"Buka"}
+{"key":"102654","src":"e7ad522ea327e5ba","status":"draft","text":"Lamaran"}
+{"key":"102656","src":"7efb21a50dd63452","status":"draft","text":"Lamar keanggotaan di <string(lstr1)>?"}
+{"key":"102657","src":"321b7302ebeb7c35","status":"draft","text":"Kamu sudah melamar keanggotaan di free company lain.<br>Tarik lamaran itu dan lamar keanggotaan di <string(lstr1)>?"}
+{"key":"102658","src":"56bd20d650c6fce7","status":"draft","text":"Pelamar"}
+{"key":"102659","src":"2f77668a9dfbf8d5","status":"draft","text":"Pesan"}
+{"key":"102660","src":"99c40ab405926cb5","status":"draft","text":"Tanggal"}
+{"key":"102661","src":"025fbe2ade2c582f","status":"draft","text":"Tarik Lamaran"}
+{"key":"102662","src":"f97806ac74896190","status":"draft","text":"Tarik lamaran keanggotaanmu di <string(lstr1)>?"}
+{"key":"102663","src":"4126fd415f2d93aa","status":"draft","text":"Setujui Lamaran"}
+{"key":"102664","src":"8a9f24d5eb5ff7d1","status":"draft","text":"Tolak Lamaran"}
+{"key":"102665","src":"18fee34c8db73c99","status":"draft","text":"Setujui lamaran keanggotaan dari <if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>?"}
+{"key":"102666","src":"e25030bfa10c790a","status":"draft","text":"Tolak lamaran keanggotaan dari <if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>?"}
+{"key":"102667","src":"417c715d3597d54a","status":"draft","text":"Company-mu tidak bisa menerima lamaran lagi."}
+{"key":"102668","src":"9d3cab2b5efed4ea","status":"draft","text":"Fokus"}
+{"key":"102669","src":"d60b8785cdcd0bad","status":"draft","text":"Mencari"}
+{"key":"102670","src":"92340695899bd2d8","status":"draft","text":"Aktif"}
+{"key":"102671","src":"9396ed8f2948bfa6","status":"draft","text":"Perekrutan"}
+{"key":"102672","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
+{"key":"102673","src":"93dcf1d1d25ef25b","status":"draft","text":"Akhir Pekan"}
+{"key":"102674","src":"de9f057a471cdb8d","status":"draft","text":"Selalu"}
+{"key":"102675","src":"c21ead0614e7e1b7","status":"draft","text":"Tertutup"}
+{"key":"102676","src":"ed077f3d8125d60d","status":"draft","text":"Buka"}
+{"key":"102677","src":"2f77668a9dfbf8d5","status":"draft","text":"Pesan"}
+{"key":"102678","src":"25319682d8f1f50b","status":"draft","text":"Ditutup Sementara"}
+{"key":"102679","src":"dc12bec5d71f167b","status":"draft","text":"Tidak ditentukan"}
+{"key":"102680","src":"dc12bec5d71f167b","status":"draft","text":"Tidak ditentukan"}
+{"key":"102681","src":"dc12bec5d71f167b","status":"draft","text":"Tidak ditentukan"}

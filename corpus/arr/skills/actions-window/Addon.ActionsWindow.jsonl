@@ -1,0 +1,40 @@
+{"key":"680","src":"eda38f24b06e4e59","status":"draft","text":"Aksi & Pasif"}
+{"key":"683","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"685","src":"e0ab4adb01b26f98","status":"draft","text":"Pasif"}
+{"key":"686","src":"59e1bd8060ffe8b9","status":"draft","text":"Role Gatherer"}
+{"key":"687","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"692","src":"2df538df1eaf321a","status":"draft","text":"<head(<sheet(ActStr,lnum1,0)>)><br><if(lnum2,Lv. <num(lnum2)> ,)>MP: Semua"}
+{"key":"4904","src":"c56ebcdc0d063fb0","status":"draft","text":"Perintah Utama"}
+{"key":"8572","src":"30385237387ab082","status":"draft","text":"Ekstra"}
+{"key":"8575","src":"14736a2eb9f4159f","status":"draft","text":"Role"}
+{"key":"8578","src":"772809873af6b3fa","status":"draft","text":"Tampilkan keterangan job gauge."}
+{"key":"8585","src":"1dadb3284b8b3582","status":"draft","text":"Companion"}
+{"key":"8586","src":"2b8f7592d572f3b1","status":"draft","text":"Squadron"}
+{"key":"8587","src":"b7e8acdd522e6190","status":"draft","text":"Perintah"}
+{"key":"8590","src":"442aded87a55aa8c","status":"draft","text":"Pertunjukan"}
+{"key":"8592","src":"8f0d1b30eba57426","status":"draft","text":"Pet"}
+{"key":"8594","src":"e4de1616f58383ce","status":"draft","text":"Daftar aksi yang bisa dipasang di hotbar."}
+{"key":"8596","src":"6a7056ead943c5ae","status":"draft","text":"Daftar aksi yang tidak bisa dipasang di hotbar."}
+{"key":"8597","src":"cc89d18f54f3534a","status":"draft","text":"Daftar aksi pet."}
+{"key":"8598","src":"94cb49fbd40dcf49","status":"draft","text":"Pengaturan Perubahan Aksi"}
+{"key":"8599","src":"b3630f43ecae9fd8","status":"draft","text":"Pengaturan perubahan aksi berikut sedang <colortype(506)><edgecolortype(507)>aktif<edgecolortype(0)><colortype(0)>:<br><head(<sheet(Action,lnum1,0)>)> → <head(<sheet(Action,lnum2,0)>)><br>Pengaturan ini bisa diubah di menu <colortype(506)><edgecolortype(507)>Pengaturan Perubahan Aksi<edgecolortype(0)><colortype(0)>."}
+{"key":"14461","src":"faca0f327161e943","status":"draft","text":"Aksi-aksi ini membutuhkan form tertentu untuk digunakan atau untuk mendapat efek tambahannya."}
+{"key":"14465","src":"cb879360f691e5c7","status":"draft","text":"Aksi di bagian atas daftar meningkat menjadi aksi di bawahnya begitu kamu mendapat pasif yang sesuai."}
+{"key":"14466","src":"8ce318babb98d405","status":"draft","text":"Mode Tampilan"}
+{"key":"14487","src":"c094c00ab27edcbc","status":"draft","text":"AKSI (TANPA HOTBAR)"}
+{"key":"14488","src":"15662ecc516e88c7","status":"draft","text":"AKSI PET"}
+{"key":"14489","src":"e02a5941602a57c3","status":"draft","text":"Peningkatan"}
+{"key":"14491","src":"dd2c6c4f2bfb32a3","status":"draft","text":"Peningkatan (<num(lnum1)>)"}
+{"key":"14492","src":"1ba13aa632ae657d","status":"draft","text":"AKSI"}
+{"key":"14857","src":"de54b8ecff6654fe","status":"draft","text":"Ganti Tampilan"}
+{"key":"15782","src":"94cb49fbd40dcf49","status":"draft","text":"Pengaturan Perubahan Aksi"}
+{"key":"15784","src":"25882abda08b2bfb","status":"draft","text":"Atur aksi di bawah ini yang berubah saat syarat penggunaannya terpenuhi."}
+{"key":"15785","src":"2a729ef291346650","status":"draft","text":"Aktifkan perubahan aksi."}
+{"key":"15786","src":"f68ad3ba67e8b908","status":"draft","text":"Aktifkan cooldown untuk mencegah salah tekan."}
+{"key":"15787","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"15788","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"15789","src":"c37cf2d2935adee3","status":"draft","text":"Semua perubahan yang belum disimpan akan hilang. Lanjutkan?"}
+{"key":"15790","src":"e4de1616f58383ce","status":"draft","text":"Daftar aksi yang bisa dipasang di hotbar."}
+{"key":"15791","src":"e4de1616f58383ce","status":"draft","text":"Daftar aksi yang bisa dipasang di hotbar."}
+{"key":"15792","src":"d00b2117106009b9","status":"draft","text":"Untuk mencegah salah tekan akibat tombol ditekan berkali-kali, cooldown akan terpicu saat perubahan aksi terjadi."}
+{"key":"15793","src":"387590666d20f8b3","status":"draft","text":"Duty"}

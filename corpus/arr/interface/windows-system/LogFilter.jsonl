@@ -1,0 +1,218 @@
+{"key":"0","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"5","src":"8ac64dec5c011389","status":"draft","text":"Emote Standar"}
+{"key":"6","src":"1b0a2c2703e6075d","status":"draft","text":"Emote Kustom"}
+{"key":"19","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
+{"key":"20","src":"02edffc1cf602858","status":"draft","text":"Linkshell Lintas World [1]"}
+{"key":"21","src":"2099b087116b45fa","status":"draft","text":"Pesan Sistem"}
+{"key":"23","src":"851d2d1d1e181efb","status":"draft","text":"Pesan Sistem Gathering"}
+{"key":"24","src":"935992e587dc40df","status":"draft","text":"Pesan Error"}
+{"key":"26","src":"1795d263daac59ac","status":"draft","text":"Dialog NPC"}
+{"key":"27","src":"33ef86bbd09bf1c2","status":"draft","text":"Pemberitahuan Loot"}
+{"key":"28","src":"f3680f019df31bb8","status":"draft","text":"Pesan Progres Sendiri"}
+{"key":"29","src":"11ddd6c84cdbf62b","status":"draft","text":"Pesan Progres Pemain Lain"}
+{"key":"30","src":"d2b2e8f64a3bd5fe","status":"draft","text":"Pesan Loot Sendiri"}
+{"key":"31","src":"c4c73e7fae160b3b","status":"draft","text":"Pesan Loot Pemain Lain"}
+{"key":"32","src":"2a664cc129252f55","status":"draft","text":"Pesan Synthesis Sendiri"}
+{"key":"33","src":"26d6999e31122f57","status":"draft","text":"Pesan Synthesis Pemain Lain"}
+{"key":"34","src":"6ee48e6808c8280e","status":"draft","text":"Peringatan Buku Pesan"}
+{"key":"35","src":"3ba567a3548eadeb","status":"draft","text":"Pesan Gathering Sendiri"}
+{"key":"36","src":"c7ec0e3ce368e1a3","status":"draft","text":"Pesan Memancing Pemain Lain"}
+{"key":"37","src":"338314c1ccccfc79","status":"draft","text":"Pesan Sistem Pertarungan Sendiri"}
+{"key":"38","src":"16a9e08659b785c4","status":"draft","text":"Pesan Sistem Pertarungan Pemain Lain"}
+{"key":"39","src":"75b225e44d869f48","status":"draft","text":"Dialog NPC (Pengumuman)"}
+{"key":"40","src":"f403870bc42b2085","status":"draft","text":"Pengumuman Free Company"}
+{"key":"41","src":"0fb97bf2da079ef6","status":"draft","text":"Notifikasi Login Anggota Free Company"}
+{"key":"42","src":"d38328e13b8be0cf","status":"draft","text":"Pesan Progres Anggota Party"}
+{"key":"43","src":"cabe1031818b8bcf","status":"draft","text":"Notifikasi Penjualan Retainer"}
+{"key":"44","src":"11e294853056d81b","status":"draft","text":"Notifikasi Perekrutan Berkala"}
+{"key":"45","src":"6fbe20f30ebbb9c9","status":"draft","text":"Pesan Tanda Target untuk Pemain"}
+{"key":"46","src":"ce89e89e55828de3","status":"draft","text":"Pesan Angka Acak"}
+{"key":"47","src":"2bbb5f595df56ab5","status":"draft","text":"Notifikasi Novice Network"}
+{"key":"48","src":"e45c3e0afb35df84","status":"draft","text":"Pesan Lagu Orchestrion Saat Ini"}
+{"key":"49","src":"77873458b9027f5c","status":"draft","text":"Pengumuman Tim PvP"}
+{"key":"50","src":"248369ffabbc36ac","status":"draft","text":"Notifikasi Login Anggota Tim PvP"}
+{"key":"51","src":"d63da3df72b549ac","status":"draft","text":"Damage yang kamu berikan."}
+{"key":"52","src":"066c1a4862dc649b","status":"draft","text":"Seranganmu yang gagal."}
+{"key":"53","src":"4aa687b0d442d0a4","status":"draft","text":"Aksi yang kamu jalankan."}
+{"key":"54","src":"b5c774912515b0a6","status":"draft","text":"Item yang kamu gunakan."}
+{"key":"55","src":"e94323838bee002f","status":"draft","text":"Efek spell pemulihan darimu."}
+{"key":"56","src":"4631b32255d45ce5","status":"draft","text":"Efek penguat yang kamu berikan."}
+{"key":"57","src":"f87a4eb2050a287a","status":"draft","text":"Efek pelemah yang kamu berikan."}
+{"key":"58","src":"55764b69e4104721","status":"draft","text":"Damage yang kamu terima."}
+{"key":"59","src":"add5d669b359a7b3","status":"draft","text":"Serangan gagal terhadapmu."}
+{"key":"60","src":"a2dfa7c1765e4e64","status":"draft","text":"Aksi yang digunakan padamu."}
+{"key":"61","src":"063af1365c8522ed","status":"draft","text":"Item yang digunakan padamu."}
+{"key":"62","src":"63d8b239e769880c","status":"draft","text":"Efek spell pemulihan padamu."}
+{"key":"63","src":"41277d25d419116f","status":"draft","text":"Efek penguat yang kamu terima."}
+{"key":"64","src":"575bc35227dfb178","status":"draft","text":"Efek pelemah yang kamu terima."}
+{"key":"65","src":"57f69706bc1925c0","status":"draft","text":"Berakhirnya efek penguat padamu."}
+{"key":"66","src":"fceb1747077ccb20","status":"draft","text":"Berakhirnya efek pelemah padamu."}
+{"key":"67","src":"0635033e409ce27f","status":"draft","text":"Notifikasi Alarm"}
+{"key":"68","src":"511c7cfd0bed421a","status":"draft","text":"Notifikasi Glamour"}
+{"key":"71","src":"b897e23782c1b595","status":"draft","text":"Damage yang diberikan anggota party."}
+{"key":"72","src":"05440f6b345e036e","status":"draft","text":"Serangan gagal dari anggota party."}
+{"key":"73","src":"5ace8c0fc834d4b6","status":"draft","text":"Aksi yang dijalankan anggota party."}
+{"key":"74","src":"74a88fefd0df2293","status":"draft","text":"Item yang digunakan anggota party."}
+{"key":"75","src":"4c359bcc7a98d204","status":"draft","text":"Efek spell pemulihan dari anggota party."}
+{"key":"76","src":"e5a517a95cc14529","status":"draft","text":"Efek penguat yang diberikan anggota party."}
+{"key":"77","src":"38459b5d8cdbe39e","status":"draft","text":"Efek pelemah yang diberikan anggota party."}
+{"key":"78","src":"5866851a183a2854","status":"draft","text":"Damage yang diterima anggota party."}
+{"key":"79","src":"8dde18075d3b629a","status":"draft","text":"Serangan gagal terhadap anggota party."}
+{"key":"80","src":"c7b3ab2ae4be1c0c","status":"draft","text":"Aksi yang digunakan pada anggota party."}
+{"key":"81","src":"f9af5d57d5e87fb4","status":"draft","text":"Item yang digunakan pada anggota party."}
+{"key":"82","src":"0ad8ef65cf484fed","status":"draft","text":"Efek spell pemulihan pada anggota party."}
+{"key":"83","src":"53e749eba92a7ba4","status":"draft","text":"Efek penguat yang diterima anggota party."}
+{"key":"84","src":"de60ccadb99acec3","status":"draft","text":"Efek pelemah yang diterima anggota party."}
+{"key":"85","src":"e25084e4f8cbfbe7","status":"draft","text":"Berakhirnya efek penguat pada anggota party."}
+{"key":"86","src":"32cd45d432cc55a5","status":"draft","text":"Berakhirnya efek pelemah pada anggota party."}
+{"key":"91","src":"078f597dc6a8bb14","status":"draft","text":"Damage yang diberikan pemain lain."}
+{"key":"92","src":"83756e5bb41b24c2","status":"draft","text":"Serangan gagal dari pemain lain."}
+{"key":"93","src":"301330c7c8f926b7","status":"draft","text":"Aksi yang dijalankan pemain lain."}
+{"key":"94","src":"62144ccd17d89e0a","status":"draft","text":"Item yang digunakan pemain lain."}
+{"key":"95","src":"311ab8db0b6a4692","status":"draft","text":"Efek spell pemulihan dari pemain lain."}
+{"key":"96","src":"f0e602923b4b8469","status":"draft","text":"Efek penguat yang diberikan pemain lain."}
+{"key":"97","src":"1c2bf6270e98e9d7","status":"draft","text":"Efek pelemah yang diberikan pemain lain."}
+{"key":"98","src":"d62420101d05c560","status":"draft","text":"Damage yang diterima pemain lain."}
+{"key":"99","src":"651adc1f92271418","status":"draft","text":"Serangan gagal terhadap pemain lain."}
+{"key":"100","src":"6f79b0615b69712e","status":"draft","text":"Aksi yang digunakan pada pemain lain."}
+{"key":"101","src":"0ff28f0370cea4ac","status":"draft","text":"Item yang digunakan pada pemain lain."}
+{"key":"102","src":"198ae35d016b32e5","status":"draft","text":"Efek spell pemulihan pada pemain lain."}
+{"key":"103","src":"ba9a0b6b78a32c3c","status":"draft","text":"Efek penguat yang diterima pemain lain."}
+{"key":"104","src":"d03154a457750671","status":"draft","text":"Efek pelemah yang diterima pemain lain."}
+{"key":"105","src":"08842c9cdd76f919","status":"draft","text":"Berakhirnya efek penguat pada pemain lain."}
+{"key":"106","src":"6cdce6fec3e21dd8","status":"draft","text":"Berakhirnya efek pelemah pada pemain lain."}
+{"key":"111","src":"e64e708b815003a6","status":"draft","text":"Damage yang diberikan musuh yang dilawan."}
+{"key":"112","src":"f1b711c1b0c56907","status":"draft","text":"Serangan gagal dari musuh yang dilawan."}
+{"key":"113","src":"55b8e7f8cf993903","status":"draft","text":"Aksi yang dijalankan musuh yang dilawan."}
+{"key":"114","src":"f294e99315752ec2","status":"draft","text":"Item yang digunakan musuh yang dilawan."}
+{"key":"115","src":"7855aff4aacc7711","status":"draft","text":"Efek spell pemulihan dari musuh yang dilawan."}
+{"key":"116","src":"4466429a49f50b86","status":"draft","text":"Efek penguat yang diberikan musuh yang dilawan."}
+{"key":"117","src":"de54c2fe4b441ead","status":"draft","text":"Efek pelemah yang diberikan musuh yang dilawan."}
+{"key":"118","src":"297d35f25a64f971","status":"draft","text":"Damage yang diterima musuh yang dilawan."}
+{"key":"119","src":"e0e36029d0d3c3f1","status":"draft","text":"Serangan gagal terhadap musuh yang dilawan."}
+{"key":"120","src":"f26c6bb7f9b44221","status":"draft","text":"Aksi yang digunakan pada musuh yang dilawan."}
+{"key":"121","src":"5351158fe33b7ecc","status":"draft","text":"Item yang digunakan pada musuh yang dilawan."}
+{"key":"122","src":"49450e5a0942cd4a","status":"draft","text":"Efek spell pemulihan pada musuh yang dilawan."}
+{"key":"123","src":"efded032ba0e4278","status":"draft","text":"Efek penguat yang diterima musuh yang dilawan."}
+{"key":"124","src":"00444faba46ece36","status":"draft","text":"Efek pelemah yang diterima musuh yang dilawan."}
+{"key":"125","src":"f6c63b92548d7df3","status":"draft","text":"Berakhirnya efek penguat pada musuh yang dilawan."}
+{"key":"126","src":"b7ddef083b2c8b0f","status":"draft","text":"Berakhirnya efek pelemah pada musuh yang dilawan."}
+{"key":"131","src":"4c83e6cae9252ab4","status":"draft","text":"Damage yang diberikan musuh yang tidak dilawan."}
+{"key":"132","src":"52ff76da5136674f","status":"draft","text":"Serangan gagal dari musuh yang tidak dilawan."}
+{"key":"133","src":"5dbdbc01937426b0","status":"draft","text":"Aksi yang dijalankan musuh yang tidak dilawan."}
+{"key":"134","src":"8045fa4a9571e9c1","status":"draft","text":"Item yang digunakan musuh yang tidak dilawan."}
+{"key":"135","src":"395c6eaf2adf2482","status":"draft","text":"Efek spell pemulihan dari musuh yang tidak dilawan."}
+{"key":"136","src":"51e5395ec22506ea","status":"draft","text":"Efek penguat yang diberikan musuh yang tidak dilawan."}
+{"key":"137","src":"4ad8605f8094db63","status":"draft","text":"Efek pelemah yang diberikan musuh yang tidak dilawan."}
+{"key":"138","src":"17e511d2a768fc6e","status":"draft","text":"Damage yang diterima musuh yang tidak dilawan."}
+{"key":"139","src":"94b0dc8f755c7e73","status":"draft","text":"Serangan gagal terhadap musuh yang tidak dilawan."}
+{"key":"140","src":"36d941db7c29d952","status":"draft","text":"Aksi yang digunakan pada musuh yang tidak dilawan."}
+{"key":"141","src":"501a489687d2b2e4","status":"draft","text":"Item yang digunakan pada musuh yang tidak dilawan."}
+{"key":"142","src":"3e48211ec4551339","status":"draft","text":"Efek spell pemulihan pada musuh yang tidak dilawan."}
+{"key":"143","src":"4c05cc8a078eaca0","status":"draft","text":"Efek penguat yang diterima musuh yang tidak dilawan."}
+{"key":"144","src":"d0e757c5f343b071","status":"draft","text":"Efek pelemah yang diterima musuh yang tidak dilawan."}
+{"key":"145","src":"4ba5e899526a935d","status":"draft","text":"Berakhirnya efek penguat pada musuh yang tidak dilawan."}
+{"key":"146","src":"bdc54fc8f8f1130c","status":"draft","text":"Berakhirnya efek pelemah pada musuh yang tidak dilawan."}
+{"key":"151","src":"005f2dfd404226da","status":"draft","text":"Damage yang diberikan anggota alliance."}
+{"key":"152","src":"242f278bdce6be89","status":"draft","text":"Serangan gagal dari anggota alliance."}
+{"key":"153","src":"67343a2960a2b59a","status":"draft","text":"Aksi yang dijalankan anggota alliance."}
+{"key":"154","src":"1a64ac43ef38c508","status":"draft","text":"Item yang digunakan anggota alliance."}
+{"key":"155","src":"d696ab7562ad00a2","status":"draft","text":"Efek spell pemulihan dari anggota alliance."}
+{"key":"156","src":"f427e50d63f2e2ff","status":"draft","text":"Efek penguat yang diberikan anggota alliance."}
+{"key":"157","src":"d5b9024e38ee1d47","status":"draft","text":"Efek pelemah yang diberikan anggota alliance."}
+{"key":"158","src":"423e61efb8354d62","status":"draft","text":"Damage yang diterima anggota alliance."}
+{"key":"159","src":"e1a6c306039d6f71","status":"draft","text":"Serangan gagal terhadap anggota alliance."}
+{"key":"160","src":"bb37a86a42748306","status":"draft","text":"Aksi yang digunakan pada anggota alliance."}
+{"key":"161","src":"a25af7f25de2abde","status":"draft","text":"Item yang digunakan pada anggota alliance."}
+{"key":"162","src":"f4660d9b0b217bb0","status":"draft","text":"Efek spell pemulihan pada anggota alliance."}
+{"key":"163","src":"fce5e4d9cf6884c8","status":"draft","text":"Efek penguat yang diterima anggota alliance."}
+{"key":"164","src":"a44ecd994f0c6251","status":"draft","text":"Efek pelemah yang diterima anggota alliance."}
+{"key":"165","src":"19330729af7a1ac7","status":"draft","text":"Berakhirnya efek penguat pada anggota alliance."}
+{"key":"166","src":"90d1550f2e9c1d09","status":"draft","text":"Berakhirnya efek pelemah pada anggota alliance."}
+{"key":"171","src":"914c9c0b6033baae","status":"draft","text":"Damage yang diberikan NPC kawan."}
+{"key":"172","src":"ce013853ee4d7403","status":"draft","text":"Serangan gagal dari NPC kawan."}
+{"key":"173","src":"809dc8dc68f57522","status":"draft","text":"Aksi yang dijalankan NPC kawan."}
+{"key":"174","src":"54afe33931d40ffe","status":"draft","text":"Item yang digunakan NPC kawan."}
+{"key":"175","src":"d517a7672fb6ee7a","status":"draft","text":"Efek spell pemulihan dari NPC kawan."}
+{"key":"176","src":"f96b2dd34a921e5f","status":"draft","text":"Efek penguat yang diberikan NPC kawan."}
+{"key":"177","src":"1036c1ff5f5def32","status":"draft","text":"Efek pelemah yang diberikan NPC kawan."}
+{"key":"178","src":"a27c0ae960ca4033","status":"draft","text":"Damage yang diterima NPC kawan."}
+{"key":"179","src":"a13eb7447a4d2400","status":"draft","text":"Serangan gagal terhadap NPC kawan."}
+{"key":"180","src":"291f46be8d5b3208","status":"draft","text":"Aksi yang digunakan pada NPC kawan."}
+{"key":"181","src":"04d4288113dc43a3","status":"draft","text":"Item yang digunakan pada NPC kawan."}
+{"key":"182","src":"60507b7b17f6b41e","status":"draft","text":"Efek spell pemulihan pada NPC kawan."}
+{"key":"183","src":"12acf965b8a3dc97","status":"draft","text":"Efek penguat yang diterima NPC kawan."}
+{"key":"184","src":"0adac85eb79cb14e","status":"draft","text":"Efek pelemah yang diterima NPC kawan."}
+{"key":"185","src":"c4d450c75c50d5a3","status":"draft","text":"Berakhirnya efek penguat pada NPC kawan."}
+{"key":"186","src":"b2ef378175b7270b","status":"draft","text":"Berakhirnya efek pelemah pada NPC kawan."}
+{"key":"191","src":"8f5a57b966298c54","status":"draft","text":"Damage yang diberikan pet dan companion-mu."}
+{"key":"192","src":"a59f82afe537dffe","status":"draft","text":"Serangan gagal dari pet dan companion-mu."}
+{"key":"193","src":"02a4ed697774e9f3","status":"draft","text":"Aksi yang dijalankan pet dan companion-mu."}
+{"key":"194","src":"af784569925ec7d2","status":"draft","text":"Item yang digunakan pet dan companion-mu."}
+{"key":"195","src":"662fe3d362fa76cb","status":"draft","text":"Efek spell pemulihan dari pet dan companion-mu."}
+{"key":"196","src":"3cc3ebf5dc3e3e60","status":"draft","text":"Efek penguat yang diberikan pet dan companion-mu."}
+{"key":"197","src":"7b96d760497efd68","status":"draft","text":"Efek pelemah yang diberikan pet dan companion-mu."}
+{"key":"198","src":"dee84e31d928e073","status":"draft","text":"Damage yang diterima pet dan companion-mu."}
+{"key":"199","src":"48e393c0ae8ce3c7","status":"draft","text":"Serangan gagal terhadap pet dan companion-mu."}
+{"key":"200","src":"f1ff34ebe01147fe","status":"draft","text":"Aksi yang digunakan pada pet dan companion-mu."}
+{"key":"201","src":"2ee098ff9eb77cac","status":"draft","text":"Item yang digunakan pada pet dan companion-mu."}
+{"key":"202","src":"89d4966e49754c06","status":"draft","text":"Efek spell pemulihan pada pet dan companion-mu."}
+{"key":"203","src":"2420d554c19ca1c1","status":"draft","text":"Efek penguat yang diterima pet dan companion-mu."}
+{"key":"204","src":"a0764328cf368264","status":"draft","text":"Efek pelemah yang diterima pet dan companion-mu."}
+{"key":"205","src":"6a337d176e9e806a","status":"draft","text":"Berakhirnya efek penguat pada pet dan companion-mu."}
+{"key":"206","src":"d3ea5fc16e659ea4","status":"draft","text":"Berakhirnya efek pelemah pada pet dan companion-mu."}
+{"key":"211","src":"3f62beb6564d6de6","status":"draft","text":"Damage yang diberikan pet dan companion anggota party."}
+{"key":"212","src":"dff56d8676fdc043","status":"draft","text":"Serangan gagal dari pet dan companion anggota party."}
+{"key":"213","src":"913779e6fd1b66d1","status":"draft","text":"Aksi yang dijalankan pet dan companion anggota party."}
+{"key":"214","src":"821ba4d6aa4736ce","status":"draft","text":"Item yang digunakan pet dan companion anggota party."}
+{"key":"215","src":"75d363260d065d3a","status":"draft","text":"Efek spell pemulihan dari pet dan companion anggota party."}
+{"key":"216","src":"756a4c5839a69bef","status":"draft","text":"Efek penguat yang diberikan pet dan companion anggota party."}
+{"key":"217","src":"7f97958a04c037f3","status":"draft","text":"Efek pelemah yang diberikan pet dan companion anggota party."}
+{"key":"218","src":"a519968308af5b6a","status":"draft","text":"Damage yang diterima pet dan companion anggota party."}
+{"key":"219","src":"0a8519e46d77c419","status":"draft","text":"Serangan gagal terhadap pet dan companion anggota party."}
+{"key":"220","src":"cc97683f3850ba56","status":"draft","text":"Aksi yang digunakan pada pet dan companion anggota party."}
+{"key":"221","src":"c19d96d519bdb3a4","status":"draft","text":"Item yang digunakan pada pet dan companion anggota party."}
+{"key":"222","src":"6e26868b866dfd36","status":"draft","text":"Efek spell pemulihan pada pet dan companion anggota party."}
+{"key":"223","src":"a5de28e3b25becfc","status":"draft","text":"Efek penguat yang diterima pet dan companion anggota party."}
+{"key":"224","src":"3822d003cf25c7d6","status":"draft","text":"Efek pelemah yang diterima pet dan companion anggota party."}
+{"key":"225","src":"4742b61765fe6f70","status":"draft","text":"Berakhirnya efek penguat pada pet dan companion anggota party."}
+{"key":"226","src":"b0b277679afead1c","status":"draft","text":"Berakhirnya efek pelemah pada pet dan companion anggota party."}
+{"key":"231","src":"0c2ba6922b09fb04","status":"draft","text":"Damage yang diberikan pet dan companion anggota alliance."}
+{"key":"232","src":"646063284026a819","status":"draft","text":"Serangan gagal dari pet dan companion anggota alliance."}
+{"key":"233","src":"64ebf0438f776fba","status":"draft","text":"Aksi yang dijalankan pet dan companion anggota alliance."}
+{"key":"234","src":"f3da9db3ba9dbc46","status":"draft","text":"Item yang digunakan pet dan companion anggota alliance."}
+{"key":"235","src":"22015ba1f405ca0c","status":"draft","text":"Efek spell pemulihan dari pet dan companion anggota alliance."}
+{"key":"236","src":"ff82cc100150fa37","status":"draft","text":"Efek penguat yang diberikan pet dan companion anggota alliance."}
+{"key":"237","src":"1bd79b3c085c5703","status":"draft","text":"Efek pelemah yang diberikan pet dan companion anggota alliance."}
+{"key":"238","src":"2b0e84e3ff555cc6","status":"draft","text":"Damage yang diterima pet dan companion anggota alliance."}
+{"key":"239","src":"19201cafe230a842","status":"draft","text":"Serangan gagal terhadap pet dan companion anggota alliance."}
+{"key":"240","src":"33ad470df102a120","status":"draft","text":"Aksi yang digunakan pada pet dan companion anggota alliance."}
+{"key":"241","src":"ae26794e99172f80","status":"draft","text":"Item yang digunakan pada pet dan companion anggota alliance."}
+{"key":"242","src":"1995f136e6122a34","status":"draft","text":"Efek spell pemulihan pada pet dan companion anggota alliance."}
+{"key":"243","src":"6d3046e755162272","status":"draft","text":"Efek penguat yang diterima pet dan companion anggota alliance."}
+{"key":"244","src":"efaecc4b5e4e3bbb","status":"draft","text":"Efek pelemah yang diterima pet dan companion anggota alliance."}
+{"key":"245","src":"ea08bc8aec433819","status":"draft","text":"Berakhirnya efek penguat pada pet dan companion anggota alliance."}
+{"key":"246","src":"687d592c1a9188c6","status":"draft","text":"Berakhirnya efek pelemah pada pet dan companion anggota alliance."}
+{"key":"251","src":"a4f8b8de0bd29a9c","status":"draft","text":"Damage yang diberikan pet dan companion pemain lain."}
+{"key":"252","src":"c970ede0b22f35b1","status":"draft","text":"Serangan gagal dari pet dan companion pemain lain."}
+{"key":"253","src":"5ca74da897914b6f","status":"draft","text":"Aksi yang dijalankan pet dan companion pemain lain."}
+{"key":"254","src":"d362bb37397c169f","status":"draft","text":"Item yang digunakan pet dan companion pemain lain."}
+{"key":"255","src":"a820af563bdc4a66","status":"draft","text":"Efek spell pemulihan dari pet dan companion pemain lain."}
+{"key":"256","src":"6e2160a3c343db09","status":"draft","text":"Efek penguat yang diberikan pet dan companion pemain lain."}
+{"key":"257","src":"e601acaa0a656507","status":"draft","text":"Efek pelemah yang diberikan pet dan companion pemain lain."}
+{"key":"258","src":"6efc05355b6baa73","status":"draft","text":"Damage yang diterima pet dan companion pemain lain."}
+{"key":"259","src":"b236ad2539d9d2eb","status":"draft","text":"Serangan gagal terhadap pet dan companion pemain lain."}
+{"key":"260","src":"65095cda0465aa8a","status":"draft","text":"Aksi yang digunakan pada pet dan companion pemain lain."}
+{"key":"261","src":"30505c14b8bf609f","status":"draft","text":"Item yang digunakan pada pet dan companion pemain lain."}
+{"key":"262","src":"496dfa0ca0de76b5","status":"draft","text":"Efek spell pemulihan pada pet dan companion pemain lain."}
+{"key":"263","src":"df1be37a949fd09b","status":"draft","text":"Efek penguat yang diterima pet dan companion pemain lain."}
+{"key":"264","src":"bd21d6a6e91f9546","status":"draft","text":"Efek pelemah yang diterima pet dan companion pemain lain."}
+{"key":"265","src":"e042547eab3ff4a4","status":"draft","text":"Berakhirnya efek penguat pada pet dan companion pemain lain."}
+{"key":"266","src":"2e459f903635d34a","status":"draft","text":"Berakhirnya efek pelemah pada pet dan companion pemain lain."}
+{"key":"300","src":"450caa51658ba879","status":"draft","text":"Linkshell Lintas World [2]"}
+{"key":"301","src":"3bdb7a5932cfa2e6","status":"draft","text":"Linkshell Lintas World [3]"}
+{"key":"302","src":"c076d8f33ce7043a","status":"draft","text":"Linkshell Lintas World [4]"}
+{"key":"303","src":"973df94c95f8da9b","status":"draft","text":"Linkshell Lintas World [5]"}
+{"key":"304","src":"84441b6b59fcf2fc","status":"draft","text":"Linkshell Lintas World [6]"}
+{"key":"305","src":"f6fc00908d973955","status":"draft","text":"Linkshell Lintas World [7]"}
+{"key":"306","src":"4768e59136b53599","status":"draft","text":"Linkshell Lintas World [8]"}

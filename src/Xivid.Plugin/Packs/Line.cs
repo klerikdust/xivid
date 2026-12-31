@@ -2,7 +2,7 @@
 
 using System;
 using System.Collections.Generic;
-using System.Linq;
+using System.Runtime.InteropServices;
 
 namespace Xivid.Packs;
 
@@ -29,6 +29,15 @@ public enum TextKind
 
     /// <summary>What a skill's tooltip shows around the description: its type, range, cast and recast.</summary>
     SkillLabel,
+
+    /// <summary>The game's Actions &amp; Traits window: its tabs, headings and messages, and the commands listed there.</summary>
+    ActionsWindow,
+
+    /// <summary>The other windows: titles, tabs, buttons, settings, help and questions.</summary>
+    Interface,
+
+    /// <summary>What the game reports in the chat log and on the screen, errors included.</summary>
+    Notification,
 }
 
 public enum LineStatus
@@ -85,15 +94,29 @@ internal sealed class LineIndex
 {
     public static readonly LineIndex Empty = new([]);
 
-    private readonly Dictionary<string, Dictionary<uint, Line[]>> _sheets;
+    private readonly Dictionary<string, Dictionary<uint, Line[]>> _sheets = new(StringComparer.Ordinal);
 
     public LineIndex(IReadOnlyCollection<Line> lines)
     {
         Count = lines.Count;
-        _sheets = lines.GroupBy(line => line.Sheet, StringComparer.Ordinal).ToDictionary(
-            sheet => sheet.Key,
-            sheet => sheet.GroupBy(line => line.Row).ToDictionary(row => row.Key, row => row.ToArray()),
-            StringComparer.Ordinal);
+
+        // This runs on the game's own thread at each click on a switch. Lines of one sheet mostly follow each other.
+        var name = "";
+        Dictionary<uint, Line[]> rows = [];
+        foreach (var line in lines)
+        {
+            if (!ReferenceEquals(line.Sheet, name) && line.Sheet != name)
+            {
+                name = line.Sheet;
+                if (!_sheets.TryGetValue(name, out rows!))
+                {
+                    _sheets[name] = rows = [];
+                }
+            }
+
+            ref var row = ref CollectionsMarshal.GetValueRefOrAddDefault(rows, line.Row, out var known);
+            row = known ? [.. row!, line] : [line];
+        }
     }
 
     public int Count { get; }

@@ -40,7 +40,7 @@ Not included: idle NPC chatter, FATEs, sidequests, class quests and the interfac
 
 1. Everything on or off.
 2. **Packs**, which decide what content is translated, such as *A Realm Reborn / Main story / Limsa Lominsa*. Each job's skills are a pack of their own, under the expansion that added the job, and its PvP skills are another. Buffs and debuffs are one pack per expansion. The window folds the packs by expansion and by group.
-3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, skill types and tooltip labels, trait descriptions, buffs and debuffs, the blue magic spellbook. A client that is not in English has one more: English skill names.
+3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, skill types and tooltip labels, the Actions & Traits window with the commands it lists, trait descriptions, buffs and debuffs, the blue magic spellbook, the other windows and menus, notifications and errors. A client that is not in English has one more: English skill names.
 4. Reviewed lines only.
 5. Mark drafts on screen, which puts a small symbol before each unreviewed line.
 
@@ -84,9 +84,24 @@ One line of text per row, so a review shows exactly what changed:
   | `XBMPet.First.jsonl`, `XBMPet.Second.jsonl` | the two skills of each beastmaster familiar |
   | `Addon.SkillTooltip.jsonl` | the labels in a skill's tooltip, such as range and cast, and the unit after a time |
   | `ActionCategory.jsonl` | the type of a skill |
+  | `GeneralAction.jsonl`, `BgcArmyActionTransient.jsonl` | general actions such as Sprint and Teleport, and orders to the squadron |
+  | `Addon.ActionsWindow.jsonl` | the tabs, headings and messages of the *Actions & Traits* window and of the two small windows it opens |
+  | `ClassJobActionUICategory.jsonl`, `ClassJobActionUICategory.Details.jsonl` | the headings that group the skills in that window, and the sentence under some of them |
+  | `MainCommandCategory.jsonl` | the groups of main commands, which the game's main menu uses too |
+  | `MainCommand.jsonl`, `ExtraCommand.jsonl` | what the main commands and the extras in that window do |
+  | `MainCommand.Names.jsonl`, `ExtraCommand.Names.jsonl` | the names of those commands, which the main menu and the hotbars show too |
+  | `BgcArmyAction.jsonl`, `Perform.jsonl` | the names of the orders to the squadron, and of the musical instruments |
+  | `Addon.jsonl` | the texts of all other windows: titles, tabs, buttons, settings, help and questions |
+  | `LogMessage.jsonl` | what the game reports in the chat log and on the screen |
+  | `ConfigKey.jsonl`, `Hud.jsonl`, `AddonTransient.jsonl`, `ItemUICategory.jsonl` and about 60 more | smaller lists that those windows show, such as keybinds, parts of the HUD, gamepad hints and kinds of items. `Lists` in `Corpus.cs` names them all |
 
 - Skills that several jobs share, such as role actions and limit breaks, are in `corpus/arr/skills/role-actions/`, and the PvP ones in `corpus/arr/pvp/role-actions/`. No line is in two packs.
-- `Addon` is the game's list of interface texts. The rows in `Addon.SkillTooltip.jsonl` are the ones the game's tooltip code asks for, so other windows keep theirs. The game puts most of them in again each time a tooltip opens. Three are part of the window's layout, and the game puts them in only once after login: *Acquired*, *Affinity* and *More: Ctrl+Alt*. The plugin puts those in again itself after every change of the switches, so they need no new login.
+- `Addon` is the game's list of interface texts. The rows in `Addon.SkillTooltip.jsonl` are the ones the game's tooltip code asks for, so other windows keep theirs. The game puts most of them in again each time a tooltip opens. Three are part of the window's layout, and the game puts them in only once after login: *Acquired*, *Affinity* and *More: Ctrl+Alt*.
+- The windows that the main menu and the extras open are in `corpus/arr/interface/`, one pack per group of that menu. `windows-shared` has the texts that several groups use. Notifications are two packs, `messages` and `errors`. The rows of `Addon` were chosen by the layouts of those windows and by the rows between them, so windows outside that menu, such as shops and the market board, are still in English.
+- Left out of the notifications: the battle log, the lines that emotes write, and the story-like messages of single duties and quests.
+- Many windows stay in memory after they are closed, with the labels of their layout as they were. After every change of the switches the plugin goes through the windows in memory and puts in again each label that still shows a former text of its row. Text that the game set itself is left alone. It changes when the game draws it again.
+- The title and tabs of the *Actions & Traits* window are part of its layout too. No other window's layout uses these rows.
+- The names of main commands, extras, squadron orders and instruments are translated, because no text command looks them up by name. The names of general actions such as Sprint stay in English like those of skills: `/ac` and `/gaction` look them up, and `/pac` and `/cac` do the same for orders to a pet and a companion.
 - The game does not say which expansion an effect belongs to, but it adds new ones at the end of the list. So the packs are cut at the first effect of each expansion's new skills: row 725 for Heavensward, 1174 for Stormblood, 1814 for Shadowbringers, 2586 for Endwalker and 3645 for Dawntrail.
 - Some effects have only a Japanese text in the English files. They are translated from that. Effects whose text is a stand-in (`_rsv_`) until the server sends the real one are left out.
 - `src` is a fingerprint of the English line. If a patch changes the English, the line stays English until someone looks at it again.

@@ -1,0 +1,59 @@
+{"key":"3150","src":"2880f7254b673fb9","status":"draft","text":"Kecepatan Mount"}
+{"key":"3153","src":"c372fee9b4566b85","status":"draft","text":"Kecepatan"}
+{"key":"3924","src":"3a8e126fd6dcf4e9","status":"draft","text":"FATE Bersama"}
+{"key":"3926","src":"7d77f66274b69d29","status":"draft","text":"Tidak ada informasi yang bisa ditampilkan."}
+{"key":"3930","src":"143b270a32602d41","status":"draft","text":"Selesai"}
+{"key":"3931","src":"97417af2b2485d15","status":"draft","text":"Gemstone"}
+{"key":"3932","src":"11d59b83513cf26d","status":"draft","text":"Mengambil data..."}
+{"key":"6866","src":"8ce25e06fb0032ae","status":"draft","text":"Teleport ke Estate"}
+{"key":"6868","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"6869","src":"7925aabaaecbe88b","status":"draft","text":"Tipe Estate"}
+{"key":"6870","src":"56ef8f20955f2564","status":"draft","text":"Alamat"}
+{"key":"6872","src":"e43354a12973226b","status":"draft","text":"Tidak ada tujuan yang bisa diakses.<br>※Data mungkin tidak bisa diambil jika temanmu sedang mengunjungi World lain."}
+{"key":"8480","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"8481","src":"911e48729ee9d838","status":"draft","text":"Gold Saucer Active Time Event baru<br>“The Slice Is Right” kini tersedia!<br><br>Seiring penambahan ini, jadwal GATE<br>telah diperbarui. Bicaralah dengan<br>petugas Gold Saucer di Entrance Square<br>untuk detailnya. "}
+{"key":"8482","src":"f211c50c029f550c","status":"draft","text":"Stage baru telah ditambahkan ke Gold<br>Saucer Active Time Event “Leap of Faith”!<br><br>Seiring penambahan ini, jadwal GATE<br>telah diperbarui. Bicaralah dengan<br>petugas Gold Saucer di Entrance Square<br>untuk detailnya."}
+{"key":"8483","src":"581c01155cd96710","status":"draft","text":"Kamu kini bisa mencoba perlengkapan dari Online Store lewat fitur Dreamfitting.<br>Buka Dreamfitting dari tempat tidur di kamar penginapan mana pun untuk mencoba apa saja, dari satu set lengkap sampai satu bagian, dan biarkan mimpimu bebas!"}
+{"key":"8484","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"8485","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
+{"key":"8486","src":"ad85b000c4e384a2","status":"draft","text":"Ishgard dan Sekitarnya"}
+{"key":"8487","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"8490","src":"47d93b0569d1f1e2","status":"draft","text":"Saat berada di kamar penginapan, kamu kini bisa memakai glamour dengan item yang bukan hanya dari inventaris, tapi juga yang disimpan di glamour dresser atau armoire.<br><br>Masuklah ke kamar pribadi, dan ganti gayamu dengan nyaman!"}
+{"key":"8491","src":"df9a9ab0c1685ef7","status":"draft","text":"Preferensi Tab"}
+{"key":"8493","src":"deef229ca349a89a","status":"draft","text":"Hapus Tujuan Terdaftar"}
+{"key":"8494","src":"bc34280b4d600b21","status":"draft","text":"Hapus <ennoun(PlaceName,3,<sheet(Aetheryte,lnum1,8)>,1,1)> sebagai tujuan <switch(lnum2,gratis security token,<if([gnum78==99],gratis PlayStation®Plus,gratis khusus platform)>,<if([gnum75==7],gratis Nintendo Switch Online,gratis khusus platform)>,favorit)>?"}
+{"key":"8495","src":"3005e087371bca80","status":"draft","text":"Area Perumahan"}
+{"key":"8496","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"8499","src":"ac42de93b09290af","status":"draft","text":"Tampilkan per Ekspansi"}
+{"key":"8500","src":"92eed9089827538c","status":"draft","text":"Tampilkan per Area/Wilayah"}
+{"key":"8501","src":"48f6f0f09ccf4e0c","status":"draft","text":"Aetheryte Ticket: <if([lnum1>999],999+,<num(lnum1)>)>"}
+{"key":"8502","src":"c3e4c45d15ec77ba","status":"draft","text":"Tutup jendela dan buang perubahan?"}
+{"key":"8503","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"8504","src":"12abfe378e024e7c","status":"draft","text":"Simpan ke Riwayat"}
+{"key":"8505","src":"f7bfcbaef5467db1","status":"draft","text":"Hapus dari Riwayat"}
+{"key":"8506","src":"af75a90f49860cc9","status":"draft","text":"Buka Peta"}
+{"key":"8507","src":"8f1ca4831c750ab9","status":"draft","text":"Tidak ada aetheryte yang bisa ditampilkan."}
+{"key":"8512","src":"f842c3e1858df8c8","status":"draft","text":"Biaya"}
+{"key":"8514","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"8515","src":"70f02ad5515ed905","status":"draft","text":"Buka Pengaturan Teleport"}
+{"key":"8516","src":"e4623f666439b52c","status":"draft","text":"Pengaturan Teleport"}
+{"key":"8518","src":"3fc028ffbb163293","status":"draft","text":"Apartemen"}
+{"key":"8519","src":"e8d266ae931a6450","status":"draft","text":"Estate Bersama (Plot <num(lnum2)>, <switch(lnum1,1st,2nd,3rd,4th,5th,6th,7th,8th,9th,10th,11th,12th,13th,14th,15th,16th,17th,18th,19th,20th,21st,22nd,23rd,24th,25th,26th,27th,28th,29th,30th)> Ward)"}
+{"key":"8522","src":"c41989da64720cb3","status":"draft","text":"Penggunaan Aetheryte Ticket"}
+{"key":"8523","src":"26347fd8d8c05506","status":"draft","text":"Selalu Konfirmasi Sebelum Digunakan"}
+{"key":"8524","src":"e41d4390602df665","status":"draft","text":"Selalu Gunakan"}
+{"key":"8525","src":"02ce60bb97b745ca","status":"draft","text":"Jangan Gunakan"}
+{"key":"8526","src":"2a5c843bd0ccda01","status":"draft","text":"Konfirmasi Jika Biaya di Atas Batas Gil"}
+{"key":"8527","src":"c7063488aec04d43","status":"draft","text":"Selalu Gunakan Jika Biaya di Atas Batas Gil"}
+{"key":"8528","src":"fa4c77edf1631ebe","status":"draft","text":"Batas Gil"}
+{"key":"8529","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"12524","src":"e1de6590d24f78ae","status":"draft","text":"Kunjungan World"}
+{"key":"12528","src":"89adc0b400535a0f","status":"draft","text":"Posisi Antrean"}
+{"key":"12529","src":"33b93476cf597a33","status":"draft","text":"Waktu"}
+{"key":"12530","src":"9cbace8a9781adb0","status":"draft","text":"Rerata Tunggu"}
+{"key":"12531","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"12533","src":"1d6225d6b51b2e9f","status":"draft","text":"Lebih dari <num(lnum1)>"}
+{"key":"12535","src":"7623ffb67e9f214c","status":"draft","text":"Lebih dari <num(lnum1)>m"}
+{"key":"12536","src":"56b8236bf3d5986d","status":"draft","text":"Kurang dari <num(lnum1)>m"}
+{"key":"12537","src":"e1de6590d24f78ae","status":"draft","text":"Kunjungan World"}
+{"key":"12538","src":"127c15d6b1edda5d","status":"draft","text":"Siap berpindah."}

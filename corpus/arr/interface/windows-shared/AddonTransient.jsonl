@@ -1,0 +1,555 @@
+{"key":"1","src":"094839f8cf4e9481","status":"draft","text":"<icon2(10)> Ambil Item"}
+{"key":"2","src":"3c4512ad4c8f2bdd","status":"draft","text":"<icon2(12)> + <icon2(13)> Tempel  <icon2(10)> Hapus<if(gnum94,  <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"3","src":"a32094ff230017cc","status":"draft","text":"<icon2(8)> Ubah Urutan  <icon2(10)> Subperintah"}
+{"key":"4","src":"92c96d6510f790ec","status":"draft","text":"<icon2(11)> Mulai Pencarian"}
+{"key":"5","src":"9adb0f680ba706ce","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Beli　<icon2(11)> Pilih Item untuk Dijual"}
+{"key":"6","src":"ff1974506f90d5db","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Perintah Teks"}
+{"key":"7","src":"da0e0178fe00d5ef","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Surat Baru"}
+{"key":"8","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"9","src":"9ac0becc33b876d9","status":"draft","text":"<icon2(8)><icon2(10)>Subperintah  <icon2(9)>Kembali"}
+{"key":"10","src":"cf049bfb1ed39302","status":"draft","text":"<icon2(8)> Pilih Lampiran"}
+{"key":"11","src":"c1460a56228d3d5f","status":"draft","text":"<icon2(10)> Prioritaskan/Sembunyikan di Daftar Duty <icon2(24)> Gulir"}
+{"key":"12","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"15","src":"546af687278a3d3b","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(8)> Jalankan Aksi"}
+{"key":"16","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"17","src":"03f0711c2e4c5417","status":"draft","text":"<icon2(23)> Gulir  <icon2(11)> Ganti Tipe  <icon2(12)>+<icon2(23)> Zoom  <icon2(8)> Alihkan Peta"}
+{"key":"18","src":"2bacbb45e7c28342","status":"draft","text":"<icon2(23)> Gulir  <icon2(11)> Ganti Tipe  <icon2(12)>＋<icon2(10)> Ganti Lantai  <icon2(12)>+<icon2(23)> Zoom  <icon2(8)> Alihkan Peta"}
+{"key":"19","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"20","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"21","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"22","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"23","src":"bb63a1b5d107eabf","status":"draft","text":"<icon2(10)>Subperintah  <icon2(11)>Pilih Item"}
+{"key":"24","src":"c32dfd723de1d930","status":"draft","text":"<icon2(8)> Jual  <icon2(10)> Subperintah"}
+{"key":"25","src":"5f0d98bb6f9ecb2a","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(11)> Pilih Item"}
+{"key":"26","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"27","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"28","src":"2911aac229827278","status":"draft","text":"<icon2(10)> Subperintah　<icon2(9)> Kembali"}
+{"key":"29","src":"2911aac229827278","status":"draft","text":"<icon2(10)> Subperintah　<icon2(9)> Kembali"}
+{"key":"30","src":"78fdb2a896df586c","status":"draft","text":"<icon2(8)>Terima　<icon2(11)>Buka Jurnal  <icon2(24)> Gulir"}
+{"key":"31","src":"92c96d6510f790ec","status":"draft","text":"<icon2(11)> Mulai Pencarian"}
+{"key":"32","src":"2fbd020f3b313ca0","status":"draft","text":"<icon2(10)> Subperintah <icon2(8)> Lihat Hasil Pencarian <icon2(9)> Kembali"}
+{"key":"33","src":"0ee534befce891a4","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Lihat Hasil Pencarian  <icon2(9)> Kembali  <icon2(12)><icon2(13)> Ganti Halaman"}
+{"key":"34","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"35","src":"2dda462c55d3fe9c","status":"draft","text":"<icon2(11)> Muat Ulang Daftar  <icon2(10)> Subperintah  <icon2(8)> Lihat Detail"}
+{"key":"36","src":"c61b1be96e8dcfd5","status":"draft","text":"<icon2(11)> Cari"}
+{"key":"37","src":"f45eda924d1b7403","status":"draft","text":"<icon2(10)><icon2(11)> Gilir Role  <icon2(8)> Tentukan Class/Job"}
+{"key":"38","src":"4b8a81b69e8a883b","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Tukar"}
+{"key":"39","src":"4f9648d349fbe1f2","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"40","src":"77e866907f19b33b","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Konfirmasi  <icon2(9)> Tutup"}
+{"key":"43","src":"e70059c8ca617766","status":"draft","text":"<icon2(23)> Gulir  <icon2(11)> Ganti Tipe  <icon2(12)>+<icon2(23)> Zoom  <icon2(8)> Teleport"}
+{"key":"44","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"45","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"46","src":"d74e90fae86c1549","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Editor Makro  <icon2(24)> Gulir"}
+{"key":"47","src":"63866da8078e37f4","status":"draft","text":"<icon2(8)> Pilih Materia  <icon2(11)> Pindah ke Transmutasi Materia"}
+{"key":"48","src":"31f98e68cd2be12f","status":"draft","text":"<icon2(8)> Batal Pilih Materia  <icon2(11)> Pindah ke Inventaris"}
+{"key":"49","src":"3679373ec1cad0bb","status":"draft","text":"<icon2(11)> Pindah ke Inventaris"}
+{"key":"50","src":"42671daf2f235469","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Cari Item yang Cocok"}
+{"key":"51","src":"abe5ac6662c1dd67","status":"draft","text":"<icon2(20)> Geser <icon2(25)> Putar <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"52","src":"5ea051e165d03ee4","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Daftar"}
+{"key":"53","src":"dd31a864e0ae07b6","status":"draft","text":"<icon2(23)> Gulir"}
+{"key":"54","src":"1fd3dc1c2ade1036","status":"draft","text":"<icon2(10)> Batal"}
+{"key":"55","src":"e0a8d7381a07de3a","status":"draft","text":"<icon2(8)> Masuk Kamar  <icon2(10)> Lihat Detail Kamar"}
+{"key":"56","src":"9e1047d8f177de21","status":"draft","text":"<icon2(8)> Latih  <icon2(10)> Subperintah"}
+{"key":"57","src":"9e1047d8f177de21","status":"draft","text":"<icon2(8)> Latih  <icon2(10)> Subperintah"}
+{"key":"58","src":"d7b1277dddee6979","status":"draft","text":"<icon2(11)> Tampilkan Catatan Pemandangan  <icon2(10)> Subperintah"}
+{"key":"59","src":"d37188fd1c355b98","status":"draft","text":"<icon2(11)> Tampilkan Kesan  <icon2(10)> Subperintah"}
+{"key":"60","src":"6fb57238b0d5d07a","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(8)> Panggil"}
+{"key":"61","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"62","src":"a3f2ae3762c58311","status":"draft","text":"<icon2(11)> Ubah Tampilan  <icon2(10)> Subperintah"}
+{"key":"63","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"64","src":"e29f9d4c209c1775","status":"draft","text":"<icon2(11)> Konfirmasi"}
+{"key":"65","src":"3253f927ed8ffb28","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Pilih"}
+{"key":"66","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"67","src":"7493e05815015a6d","status":"draft","text":"<icon2(10)> Subperintah  <icon2(1)>Pilih Log  <icon2(11)> Perbesar Log"}
+{"key":"68","src":"4adf0b573be0a8d2","status":"draft","text":"<icon2(1)>Pilih Log  <icon2(11)> Perbesar Log"}
+{"key":"69","src":"11605dca359a6fcd","status":"draft","text":"<icon2(8)> Daftarkan ke Aksi Tambahan"}
+{"key":"70","src":"3253f927ed8ffb28","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Pilih"}
+{"key":"71","src":"9602d0d864d0bb87","status":"draft","text":"<icon2(8)> Ganti Perlengkapan  <icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori"}
+{"key":"72","src":"4bba6a8abf096757","status":"draft","text":"<icon2(10)> Subperintah  <icon2(1)> Pilih Log  <icon2(2)> Ganti Tab  <icon2(11)> Perbesar Log"}
+{"key":"73","src":"fd73285b15a0ea35","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Input Chat  <icon2(11)> Perbesar Log"}
+{"key":"74","src":"b8d030b8457d083d","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Input Chat  <icon2(11)> Pulihkan Ukuran Log"}
+{"key":"75","src":"d116248fa9ba71e3","status":"draft","text":"<icon2(5)> Riwayat  <icon2(12)> + <icon2(13)> Tempel  <icon2(10)> Hapus  <icon2(13)> Auto-translate<if(gnum94, <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"76","src":"a17eeea1d5b504f3","status":"draft","text":"<icon2(3)> Sebelumnya  <icon2(4)> Berikutnya  <icon2(13)> Auto-translate"}
+{"key":"77","src":"80bbea8ed64bc30d","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Terapkan"}
+{"key":"78","src":"df201a5735291e74","status":"draft","text":"<icon2(11)> Terapkan  <icon2(10)> Hapus Pengaturan　"}
+{"key":"79","src":"0e878345c27af6e4","status":"draft","text":"<icon2(8)> Lewati  <icon2(9)> Batal"}
+{"key":"80","src":"07487d6543445d65","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Class"}
+{"key":"81","src":"bc297dd2cf1a102e","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(11)> Parameter Pencarian"}
+{"key":"82","src":"8dd21e6b81a5ab25","status":"draft","text":"<icon2(5)> Urutan  <icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"83","src":"875c96ffac44ef57","status":"draft","text":"<icon2(7)> Geser  <icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"84","src":"80c7456c87fe3e70","status":"draft","text":"<icon2(11)> Edit Papan Company"}
+{"key":"85","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"86","src":"9efba80c3ce4c552","status":"draft","text":"<icon2(8)> Ambil Status Online  <icon2(10)> Subperintah"}
+{"key":"87","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"88","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"89","src":"80bbea8ed64bc30d","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Terapkan"}
+{"key":"90","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"91","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"92","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"93","src":"58f73aae800fe86c","status":"draft","text":"<icon2(8)> Pindah ke Peti Perlengkapan  <icon2(10)> Subperintah"}
+{"key":"94","src":"def03fc2f53f65f2","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori"}
+{"key":"95","src":"e14d0d043ae4efd1","status":"draft","text":"<icon2(8)> Buka Inventaris  <icon2(12)><icon2(13)> Ganti Kategori"}
+{"key":"96","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"97","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"98","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"99","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"100","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"101","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"102","src":"9a2339b3f4354666","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan"}
+{"key":"103","src":"d676a76532343ead","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori"}
+{"key":"104","src":"c329729e46652f6c","status":"draft","text":"<icon2(10)> Subperintah  <icon2(3)><icon2(4)> Ganti Halaman"}
+{"key":"105","src":"b575e186d2efd050","status":"draft","text":"<icon2(8)> Ambil Status Online  <icon2(10)> Subperintah  <icon2(3)><icon2(4)> Ganti Halaman"}
+{"key":"106","src":"dd31a864e0ae07b6","status":"draft","text":"<icon2(23)> Gulir"}
+{"key":"107","src":"6161f40a190237b0","status":"draft","text":"<icon2(8)> Gunakan  <icon2(10)> Subperintah"}
+{"key":"108","src":"4d3ba512ee296922","status":"draft","text":"<icon2(10)> Pasang ke Hotbar"}
+{"key":"109","src":"a315ee45fb9c2398","status":"draft","text":"<icon2(10)> Pilih  <icon2(11)> Daftar  <icon2(24)> Gulir"}
+{"key":"110","src":"fa41984e4804dd1c","status":"draft","text":"<icon2(10)> Kembalikan Item"}
+{"key":"111","src":"dda301e67042e187","status":"draft","text":"<icon2(8)> Pilih Item"}
+{"key":"112","src":"98e8023844d5d84b","status":"draft","text":"<icon2(5)> Gulir"}
+{"key":"113","src":"449946fcbe4c4e53","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Pilih Item"}
+{"key":"114","src":"620d200470ce4b62","status":"draft","text":"<icon2(7)> Geser  <icon2(8)> Pilih  <icon2(9)> Batal"}
+{"key":"115","src":"f6842acb88a3b394","status":"draft","text":"<icon2(8)> Keluarkan Item <icon2(11)> Pilih Item"}
+{"key":"116","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"117","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"118","src":"4d3ba512ee296922","status":"draft","text":"<icon2(10)> Pasang ke Hotbar"}
+{"key":"119","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"120","src":"790dc0b63e94bd42","status":"draft","text":"<icon2(8)> Pakai/Lepas Perlengkapan"}
+{"key":"121","src":"bc804056a6ce2488","status":"draft","text":"<icon2(11)> Acak"}
+{"key":"122","src":"7076cae6725f7bb3","status":"draft","text":"<icon2(8)> Pilih Warna  <icon2(11)> Acak"}
+{"key":"123","src":"bf83bdf8f440c0dc","status":"draft","text":"<icon2(8)> Pilih  <icon2(11)> Acak"}
+{"key":"124","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"125","src":"66c0e2767668109d","status":"draft","text":"<icon2(3)><icon2(4)> Geser <icon2(8)> Konfirmasi"}
+{"key":"126","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"127","src":"77f74e1c219c1cd8","status":"draft","text":"<icon2(11)> Pilih Item untuk Disimpan"}
+{"key":"128","src":"6d82cafe7da22aa4","status":"draft","text":"<icon2(10)> Subperintah  <icon2(1)> Pilih Log  <icon2(11)> Pulihkan Ukuran Log"}
+{"key":"129","src":"3aeeca0dd4cffc3c","status":"draft","text":"<icon(17)> Ubah Ukuran Elemen  <icon2(11)> Sembunyikan/Tampilkan"}
+{"key":"130","src":"2b1faa31ed3a4641","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Lihat Set"}
+{"key":"131","src":"1010a31764d78b96","status":"draft","text":"<icon2(8)> Tampilkan Lokasi"}
+{"key":"132","src":"ed0e886b67c86a84","status":"draft","text":"<icon2(23)> Gulir Peta"}
+{"key":"133","src":"5a62b81f0f0e0814","status":"draft","text":"<icon2(23)> Gulir Peta  <icon2(8)> Panduan Ikan"}
+{"key":"134","src":"49fe47926f5921f3","status":"draft","text":"<icon2(1)> Pilih Log  <icon2(2)> Ganti Tab  <icon2(11)> Perbesar Log"}
+{"key":"135","src":"a17d136ee20520ce","status":"draft","text":"<icon2(1)> Pilih Log  <icon2(11)> Pulihkan Ukuran Log"}
+{"key":"136","src":"77f74e1c219c1cd8","status":"draft","text":"<icon2(11)> Pilih Item untuk Disimpan"}
+{"key":"137","src":"a7a5ed615075f001","status":"draft","text":"<icon2(10)> Urungkan Perubahan"}
+{"key":"138","src":"427c6c165f4750ca","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Lihat Perabot"}
+{"key":"139","src":"3219fac5c6b9870a","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Inventaris<if([gnum105==0],  <icon2(14)><icon2(15)> Ganti Gudang,)>"}
+{"key":"140","src":"2eb930fe9024563d","status":"draft","text":"<icon2(11)> Pindahkan"}
+{"key":"141","src":"abe5ac6662c1dd67","status":"draft","text":"<icon2(20)> Geser <icon2(25)> Putar <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"142","src":"0c22435386ef77ea","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan  <icon2(20)> Geser <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"143","src":"4d3ba512ee296922","status":"draft","text":"<icon2(10)> Pasang ke Hotbar"}
+{"key":"144","src":"34678e3962966826","status":"draft","text":"<icon2(10)> Subperintah  <icon2(1)> Pilih Log  <icon2(2)> Ganti Tab"}
+{"key":"145","src":"37ca7ee3f3482faf","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"146","src":"2fdaed87c911ea8d","status":"draft","text":"<icon2(1)> Pilih Log  <icon2(2)> Ganti Tab"}
+{"key":"147","src":"3b33e371622a095d","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Tab"}
+{"key":"148","src":"4b3899ed3e76186a","status":"draft","text":"<icon2(9)> Input Chat  <icon2(11)> Perbesar Log"}
+{"key":"149","src":"5060c08f369821e3","status":"draft","text":"<icon2(9)> Input Chat  <icon2(11)> Pulihkan Ukuran Log"}
+{"key":"150","src":"180e11afdc993074","status":"draft","text":"<icon2(23)> Gulir   <icon2(11)> Ganti Tipe  <icon2(12)>+<icon2(23)> Perbesar/Perkecil"}
+{"key":"151","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"152","src":"4585922138a7ef5c","status":"draft","text":"<icon2(9)> Kembali"}
+{"key":"153","src":"2fdaed87c911ea8d","status":"draft","text":"<icon2(1)> Pilih Log  <icon2(2)> Ganti Tab"}
+{"key":"154","src":"07487d6543445d65","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Class"}
+{"key":"155","src":"b902ab4c6c0aebc9","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori  <icon2(10)> Subperintah  <icon2(11)> Buat"}
+{"key":"156","src":"a8fe7318be699f95","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Buat"}
+{"key":"157","src":"4be8393794f941b6","status":"draft","text":"<icon2(9)> Pilih Tombol Tutup"}
+{"key":"158","src":"4be8393794f941b6","status":"draft","text":"<icon2(9)> Pilih Tombol Tutup"}
+{"key":"159","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"160","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"161","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"162","src":"86a9eb6373873188","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan  <icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>+<icon2(24)> Perbesar/Perkecil"}
+{"key":"163","src":"a23472f4526603dc","status":"draft","text":"<icon2(23)> Gulir  <icon2(11)> Ganti Tipe  <icon2(12)>+<icon2(23)> Perbesar/Perkecil <icon2(12)>+<icon2(13)> Tautan Peta"}
+{"key":"164","src":"84ae961e1f234823","status":"draft","text":"<icon2(23)> Gulir  <icon2(11)> Ganti Tipe  <icon2(12)>＋<icon2(10)> Ganti Lantai  <icon2(12)>+<icon2(23)> Perbesar/Perkecil <icon2(12)>+<icon2(13)> Tautan Peta"}
+{"key":"165","src":"d38180400f09db7c","status":"draft","text":"<icon2(11)> Pilih Angka Acak"}
+{"key":"166","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"167","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"168","src":"ed78d6b11ae3f3fb","status":"draft","text":"<icon2(11)> Pilih Kata Acak"}
+{"key":"169","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"170","src":"ed9bd61f7f784cb3","status":"draft","text":"<icon2(11)> Tampilkan Aturan"}
+{"key":"171","src":"337c58441b1e3de4","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Pilih Item"}
+{"key":"172","src":"4be8393794f941b6","status":"draft","text":"<icon2(9)> Pilih Tombol Tutup"}
+{"key":"174","src":"d676a76532343ead","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori"}
+{"key":"175","src":"06dc1d22e4fecfc6","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Fase  <icon2(10)> Subperintah"}
+{"key":"176","src":"06dc1d22e4fecfc6","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Fase  <icon2(10)> Subperintah"}
+{"key":"177","src":"17e67013e4e826ad","status":"draft","text":"<icon2(9)> Kembali  <icon2(11)> Mulai Pelayaran"}
+{"key":"178","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"179","src":"291e69966f2f9eb2","status":"draft","text":"<icon2(8)> Pilih <icon2(9)> Tutup <icon2(11)> Daftar"}
+{"key":"180","src":"c0b0823235f12e14","status":"draft","text":"<icon2(5)> Riwayat  <icon2(12)> + <icon2(13)> Tempel  <icon2(10)> Hapus<if(gnum94,  <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"181","src":"969373d4e9df4be6","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Terapkan Perubahan dan Tutup"}
+{"key":"182","src":"79743731987a5f29","status":"draft","text":"<icon2(9)> Terapkan Perubahan dan Tutup"}
+{"key":"183","src":"308504301653a9d2","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Tampilkan Daftar Minion"}
+{"key":"184","src":"5739aef77ee0d909","status":"draft","text":"<icon2(8)> Panggil"}
+{"key":"185","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"186","src":"8c292ff1840bd8e7","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(11)> Edit Hotbar Minion  <icon2(8)> Panggil"}
+{"key":"188","src":"cd99859f7443fe9f","status":"draft","text":"'<icon2(8)> Pilih  <icon2(11)> Berangkat  <icon2(24)> Gulir"}
+{"key":"189","src":"b384441ec0e53a5f","status":"draft","text":"<icon2(8)>Ubah Urutan/Tingkat  <icon2(10)> Aktifkan/Nonaktifkan  <icon2(11)> Terapkan"}
+{"key":"190","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"191","src":"3d62be20968b2496","status":"draft","text":"<icon2(5)> Ubah Urutan  <icon2(6)> Ubah Tingkat  <icon2(8)> Konfirmasi  <icon2(9)> Batal  <icon2(10)> Sembunyikan  <icon2(11)> Terapkan"}
+{"key":"192","src":"48458e337836d0ff","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori  <icon2(8)> Dengarkan  <icon2(11)> Pasang Roll  <icon2(10)> Subperintah"}
+{"key":"193","src":"25acf7b9f3c61a66","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori  <icon2(8)> Pasang Roll  <icon2(11)> Hentikan  <icon2(10)> Subperintah"}
+{"key":"194","src":"e4758bf6884dbd18","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori  <icon2(8)> Hentikan  <icon2(10)> Subperintah"}
+{"key":"195","src":"cb0c420ac7b1b4f1","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori  <icon2(8)> Putar  <icon2(10)> Subperintah"}
+{"key":"196","src":"183458e44c0f441b","status":"draft","text":"<icon2(8)> Beli Kembali"}
+{"key":"197","src":"9a2339b3f4354666","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan"}
+{"key":"198","src":"8ae1f8999f2aa915","status":"draft","text":"<icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"199","src":"93e3a2f79223f503","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan  <icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"200","src":"51335a0d372dd6a5","status":"draft","text":"<icon2(8)> Pilih  <icon2(11)> Mulai  <icon2(24)> Gulir"}
+{"key":"201","src":"d676a76532343ead","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori"}
+{"key":"202","src":"872467c27982e4af","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Daftar"}
+{"key":"203","src":"69eeef68a43de7f2","status":"draft","text":"<icon2(8)> Ubah Urutan Role  <icon2(11)> Terapkan"}
+{"key":"204","src":"012a5834dad461ae","status":"draft","text":"<icon2(5)> Geser  <icon2(8)> Konfirmasi  <icon2(9)> Batal  <icon2(11)> Terapkan"}
+{"key":"205","src":"7702d75a9c85ad01","status":"draft","text":"<icon2(10)> Pilih  <icon2(11)> Tutup Konfirmasi  <icon2(24)> Gulir"}
+{"key":"206","src":"29557ac09a9d1a8b","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Periksa"}
+{"key":"207","src":"c260594e0ec699b9","status":"draft","text":"<icon2(9)> Tutup  <icon2(24)> Gulir"}
+{"key":"208","src":"c260594e0ec699b9","status":"draft","text":"<icon2(9)> Tutup  <icon2(24)> Gulir"}
+{"key":"209","src":"71db905d11126852","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"210","src":"71db905d11126852","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"211","src":"c145df288eaebf31","status":"draft","text":"<icon2(8)> Dengarkan  <icon2(11)> Putar  <icon2(10)> Subperintah"}
+{"key":"212","src":"4b69ee78071b7f0f","status":"draft","text":"<icon2(8)> Putar  <icon2(11)> Hentikan  <icon2(10)> Subperintah"}
+{"key":"213","src":"46f126b53b6cd6dc","status":"draft","text":"<icon2(8)> Hentikan  <icon2(10)> Subperintah"}
+{"key":"215","src":"c801d7fd049dae2f","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Tutup"}
+{"key":"216","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"217","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"218","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"219","src":"ce571fe67656e7ec","status":"draft","text":"<icon2(14)><icon2(15)> Alihkan Kamera  <icon2(18)> Lihat Menu"}
+{"key":"220","src":"19f39070e0464d09","status":"draft","text":"<icon2(8)> Pindah ke Kamar  <icon2(10)> Lihat Detail Apartemen"}
+{"key":"221","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"222","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"223","src":"25c759d2fd5f2334","status":"draft","text":"<icon2(23)> Gulir  <icon2(12)>＋<icon2(23)> Zoom  <icon2(13)> Alihkan Kamera"}
+{"key":"224","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"225","src":"e46210602b298001","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Alihkan Lingkungan"}
+{"key":"226","src":"c260594e0ec699b9","status":"draft","text":"<icon2(9)> Tutup  <icon2(24)> Gulir"}
+{"key":"227","src":"22888fdc6a877ee4","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Kategori  <icon2(8)> Tambah  <icon2(10)> Subperintah"}
+{"key":"228","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"229","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"230","src":"d5f93e759977cbe7","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan"}
+{"key":"231","src":"27f38fc04ea827cc","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan  <icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Zoom"}
+{"key":"232","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"233","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"234","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"235","src":"546af687278a3d3b","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(8)> Jalankan Aksi"}
+{"key":"236","src":"5ca11351da70474d","status":"draft","text":"<icon2(8)> Daftarkan ke Aksi PvP Tambahan"}
+{"key":"237","src":"f75efd40480407e2","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)>Pilih"}
+{"key":"238","src":"66c0e2767668109d","status":"draft","text":"<icon2(3)><icon2(4)> Geser <icon2(8)> Konfirmasi"}
+{"key":"239","src":"5402c53be495d603","status":"draft","text":"<icon2(23)> Gulir  <icon2(11)> Ganti Tipe  <icon2(12)>＋<icon2(10)> Ganti Lantai  <icon2(12)>+<icon2(23)> Zoom"}
+{"key":"240","src":"38407a0ed5889eb7","status":"draft","text":"<icon2(8)> Tambah Pasif PvP"}
+{"key":"241","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"242","src":"38dd56d498c119fe","status":"draft","text":"<icon2(9)> Menyerah"}
+{"key":"243","src":"4be8393794f941b6","status":"draft","text":"<icon2(9)> Pilih Tombol Tutup"}
+{"key":"244","src":"68b2fee42fe8c7d7","status":"draft","text":"<icon2(5)> Gulir  <icon2(9)> Tutup"}
+{"key":"246","src":"9efba80c3ce4c552","status":"draft","text":"<icon2(8)> Ambil Status Online  <icon2(10)> Subperintah"}
+{"key":"247","src":"84fca758e455ef47","status":"draft","text":"Saat menggunakan aksi pertunjukan, kamu dilarang keras memainkan musik milik pihak ketiga mana pun. Kamu boleh merekam dan mengunggah pertunjukanmu, dan dengan ini kamu setuju melisensikan rekaman tersebut kepada kami untuk digunakan oleh Square Enix atau pihak lain sesuai dengan ketentuan “FINAL FANTASY XIV Material Usage License”."}
+{"key":"248","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"249","src":"92198d076171359d","status":"draft","text":"<icon2(11)> Mulai/Batalkan"}
+{"key":"250","src":"822dfa430f264d2e","status":"draft","text":"<icon2(11)> Mulai/Coba Lagi  <icon2(10)> Tutup"}
+{"key":"251","src":"449946fcbe4c4e53","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Pilih Item"}
+{"key":"252","src":"875c96ffac44ef57","status":"draft","text":"<icon2(7)> Geser  <icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"253","src":"4b9d67ea2480f8e4","status":"draft","text":"<icon2(10)>Subperintah  <icon2(9)> Kembali"}
+{"key":"254","src":"4b9d67ea2480f8e4","status":"draft","text":"<icon2(10)>Subperintah  <icon2(9)> Kembali"}
+{"key":"255","src":"646f92f72fde6d50","status":"draft","text":"<icon2(10)>Subperintah  <icon2(12)><icon2(13)>Ganti Kategori  <icon2(9)> Kembali"}
+{"key":"256","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"257","src":"fda51f24814fe410","status":"draft","text":"<icon2(8)> Pasang Magicite　<icon2(10)> Lepas Magicite"}
+{"key":"258","src":"e7e9339a944a0fc4","status":"draft","text":"<icon2(11)> Ganti Target   <icon2(10)> Subperintah"}
+{"key":"259","src":"184f049f7eb57856","status":"draft","text":"<icon2(9)><icon2(11)> Ganti Target   <icon2(10)> Subperintah"}
+{"key":"260","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"261","src":"748136e7565bef3a","status":"draft","text":"<icon2(9)> Kembali ke Plate"}
+{"key":"262","src":"b8c7f3cdfc439536","status":"draft","text":"<icon2(10)> Subperintah　<icon2(9)> Kembali ke Plate"}
+{"key":"263","src":"c4b54da2486073d1","status":"draft","text":"<icon2(10)> Subperintah  <icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Zoom"}
+{"key":"264","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"265","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"266","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"267","src":"97b6ab6b03470f0e","status":"draft","text":"<icon2(9)> Tutup"}
+{"key":"268","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"269","src":"e88bc87ce525ac42","status":"draft","text":"<icon2(11)> Centang/Kosongkan Semua"}
+{"key":"270","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"271","src":"e4f71c1ffc5a5a14","status":"draft","text":"<icon2(8)> Keluarkan Item  <icon2(11)> Pilih Item untuk Disumbangkan"}
+{"key":"272","src":"8dd9be8f1227aa1d","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"273","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"274","src":"36d0aede32fd6a0b","status":"draft","text":"<icon2(10)><icon2(8)> Subperintah"}
+{"key":"275","src":"b1d5dc46af42ef39","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Pindahkan Favorit"}
+{"key":"276","src":"931b8a2766a19ee4","status":"draft","text":"<icon2(11)> Pilih Item untuk Disumbangkan"}
+{"key":"277","src":"990b99a45f4e0bfd","status":"draft","text":"<icon2(8)> Panggil/Pulangkan  <icon2(10)> Subperintah  <icon2(11)> Edit Hotbar Minion"}
+{"key":"278","src":"c56cf217d6c26711","status":"draft","text":"<icon2(8)> Panggil/Pulangkan  <icon2(10)> Subperintah <icon2(11)> Pindahkan"}
+{"key":"279","src":"ef215cf8887a446e","status":"draft","text":"<icon2(7)> Geser  <icon2(11)><icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"280","src":"2ac99951e29e6dd6","status":"draft","text":"<icon2(5)> Riwayat  <icon2(12)> + <icon2(13)> Tempel<if(gnum94,  <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"281","src":"8d14b2621e94c9d1","status":"draft","text":"<icon2(5)> Geser  <icon2(8)> Panggil/Pulangkan  <icon2(10)> Subperintah"}
+{"key":"282","src":"3981390426e81e6f","status":"draft","text":"<icon2(8)> Jalankan  <icon2(10)> Subperintah"}
+{"key":"283","src":"5841533b9f3358f4","status":"draft","text":"<icon2(8)> Jalankan  <icon2(10)> Subperintah  <icon2(11)> Pindahkan"}
+{"key":"284","src":"ef215cf8887a446e","status":"draft","text":"<icon2(7)> Geser  <icon2(11)><icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"285","src":"2ac99951e29e6dd6","status":"draft","text":"<icon2(5)> Riwayat  <icon2(12)> + <icon2(13)> Tempel<if(gnum94,  <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"286","src":"01c1caaca29afc6d","status":"draft","text":"<icon2(5)> Geser  <icon2(8)> Jalankan  <icon2(10)> Subperintah"}
+{"key":"287","src":"da7409d51b85e21d","status":"draft","text":"<icon2(7)> Geser  <icon2(11)><icon2(8)><icon2(10)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"288","src":"5d3d1caa2735bb6c","status":"draft","text":"<icon2(8)> Panggil/Pulangkan  <icon2(10)> Subperintah"}
+{"key":"289","src":"d27c1177f875d804","status":"draft","text":"<icon2(11)> Surat Baru"}
+{"key":"290","src":"d2c663924ced45a7","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Terima"}
+{"key":"291","src":"d5750a47a65f6836","status":"draft","text":"<icon2(8)> Tambah ke Aksi Aktif"}
+{"key":"292","src":"ff3f036966d0ef63","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Tetapkan Slot Baru"}
+{"key":"293","src":"875c96ffac44ef57","status":"draft","text":"<icon2(7)> Geser  <icon2(8)> Konfirmasi  <icon2(9)> Batal"}
+{"key":"294","src":"97b6ab6b03470f0e","status":"draft","text":"<icon2(9)> Tutup"}
+{"key":"295","src":"2a137a074e502d16","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Pasang  <icon2(9)> Manipulasi  <icon2(11)> Logos Action"}
+{"key":"296","src":"43534c02b36e2ac2","status":"draft","text":"<icon2(8)> Aktifkan  <icon2(11)> Tutup"}
+{"key":"297","src":"7f20403c0e0a6a2a","status":"draft","text":"<icon2(11)> Pilih Logogram  <icon2(10)> Subperintah"}
+{"key":"298","src":"36d0aede32fd6a0b","status":"draft","text":"<icon2(10)><icon2(8)> Subperintah"}
+{"key":"299","src":"0974db43dd67019d","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)><icon2(11)> Manipulasi"}
+{"key":"300","src":"f3ef9cbd8562b0e7","status":"draft","text":"<icon2(11)> Pilih Logogram  <icon2(9)> Tutup"}
+{"key":"301","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"302","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"303","src":"1c15b73716d6d2ea","status":"draft","text":"<icon2(8)><icon2(10)> Lihat Tag"}
+{"key":"304","src":"1c15b73716d6d2ea","status":"draft","text":"<icon2(8)><icon2(10)> Lihat Tag"}
+{"key":"305","src":"34982a9f9bc97082","status":"draft","text":"<icon2(10)> Hapus<if(gnum94,  <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"306","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"307","src":"f67b5ee7de992c4f","status":"draft","text":"<icon2(8)>Jalankan Aksi  <icon2(10)>Pasang ke Hotbar  <icon2(11)> Edit Hotbar"}
+{"key":"308","src":"c9545de043696fea","status":"draft","text":"<icon2(8)>Jalankan Aksi  <icon2(10)>Pasang ke Hotbar"}
+{"key":"309","src":"c9545de043696fea","status":"draft","text":"<icon2(8)>Jalankan Aksi  <icon2(10)>Pasang ke Hotbar"}
+{"key":"310","src":"c63d2e4e5396e421","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Info Stage"}
+{"key":"311","src":"bdfd8fa6ba47c3bf","status":"draft","text":"<icon2(8)> Konfirmasi  <icon2(11)> Kembali ke Home World  <icon2(24)> Gulir"}
+{"key":"312","src":"91e5014d3286ff2e","status":"draft","text":"<icon2(8)> Konfirmasi  <icon2(11)> Kembali ke Home World"}
+{"key":"313","src":"1eb1f7f9202cf9f1","status":"draft","text":"<icon2(10)> Ubah Call  <icon2(11)> Alihkan Fitur Bantuan"}
+{"key":"314","src":"27e87ea2835bd7eb","status":"draft","text":"<icon2(8)> Ambil Status Online  <icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"315","src":"9c2db42d3352477f","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Info Act  <icon2(8)> Lihat Kelemahan Musuh"}
+{"key":"316","src":"60dea5f79c08aa2d","status":"draft","text":"<icon2(8)> Konfirmasi  <icon2(10)> Subperintah"}
+{"key":"317","src":"2956a5fa4cb3476f","status":"draft","text":"<icon2(8)> Pilih  <icon2(10)> Subperintah"}
+{"key":"318","src":"98e8023844d5d84b","status":"draft","text":"<icon2(5)> Gulir"}
+{"key":"319","src":"dda301e67042e187","status":"draft","text":"<icon2(8)> Pilih Item"}
+{"key":"320","src":"ec32fe2b6fdcf3c1","status":"draft","text":"<icon2(8)> Tambah/Keluarkan Anggota Party"}
+{"key":"321","src":"1837766d794fd038","status":"draft","text":"<icon2(10)>Subperintah  <icon2(8)> Tambah/Keluarkan Anggota Party"}
+{"key":"322","src":"0dcb4c15d11ad924","status":"draft","text":"<icon2(8)> Aktifkan/Nonaktifkan  <icon2(10)> Aktifkan/Nonaktifkan Lainnya  <icon2(11)> Filter"}
+{"key":"323","src":"1e7555dda69b0962","status":"draft","text":"<icon2(9)> Tutup <icon2(24)> Gulir"}
+{"key":"324","src":"ea805c916942c47d","status":"draft","text":"<icon2(8)> Pilih <icon2(9)> Tutup <icon2(11)> Daftar <icon2(24)> Gulir"}
+{"key":"325","src":"004c18a4124e29bc","status":"draft","text":"<icon2(8)> Ke Detail  <icon2(24)> Gulir  <icon2(10)> Subperintah"}
+{"key":"326","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"327","src":"d1e61d5c02da9985","status":"draft","text":"<icon2(10)>Subperintah  <icon2(11)>Aktifkan/Nonaktifkan Quick Gathering"}
+{"key":"328","src":"93dce10cb2463f5e","status":"draft","text":"<icon2(8)> Lihat Detail  <icon2(24)> Gulir <icon2(10)> Subperintah"}
+{"key":"329","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"330","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"331","src":"5743ca7642ea5729","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Halaman"}
+{"key":"332","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"333","src":"546af687278a3d3b","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(8)> Jalankan Aksi"}
+{"key":"334","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"335","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"336","src":"787f7597a206b9ce","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Kembali  <icon2(9)> Tutup"}
+{"key":"337","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"338","src":"3253f927ed8ffb28","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Pilih"}
+{"key":"339","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"340","src":"097c67abe92fe2c4","status":"draft","text":"<icon2(10)> Subperintah <icon2(12)><icon2(13)> Ganti Halaman"}
+{"key":"341","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"342","src":"8def8ec7e7472e13","status":"draft","text":"<icon2(9)> Kembali ke Peti Mainan"}
+{"key":"343","src":"4be8393794f941b6","status":"draft","text":"<icon2(9)> Pilih Tombol Tutup"}
+{"key":"344","src":"25ebb4bf0e79ce7f","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(9)> Kembali"}
+{"key":"345","src":"b0d49c834edd4ae3","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Jalankan"}
+{"key":"346","src":"34d568dc8d4f4fca","status":"draft","text":"<icon2(8)> Gunakan  <icon2(11)> Kembali"}
+{"key":"347","src":"e11895d5c7cd218b","status":"draft","text":"<icon2(7)> Geser  <icon2(8)> Balik Panel"}
+{"key":"348","src":"3f170ffb6af63c41","status":"draft","text":"<icon2(8)> Pindah ke Lost Finds Holster  <icon2(10)> Subperintah  <icon2(11)> Kelola Lost Finds Holster"}
+{"key":"349","src":"55ef28081ce7f111","status":"draft","text":"<icon2(8)> Gunakan  <icon2(10)> Subperintah  <icon2(11)> Kembali"}
+{"key":"350","src":"c19e0e76b5d96738","status":"draft","text":"<icon2(8)> Pindah ke Lost Finds Cache  <icon2(10)> Subperintah  <icon2(11)> Kelola Lost Finds Cache"}
+{"key":"351","src":"449e0feec889671e","status":"draft","text":"<icon2(11)> Kembali"}
+{"key":"352","src":"4fd164d163bf95ae","status":"draft","text":"<icon2(11)> Kelola Lost Finds Cache"}
+{"key":"353","src":"d6ac29e4922975fe","status":"draft","text":"<icon2(11)> Disarankan"}
+{"key":"354","src":"97b6ab6b03470f0e","status":"draft","text":"<icon2(9)> Tutup"}
+{"key":"355","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"356","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"357","src":"4b8a81b69e8a883b","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Tukar"}
+{"key":"358","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"359","src":"d44f6970ff298af8","status":"draft","text":"<icon2(10)> Tampilkan Peta"}
+{"key":"385","src":"6c1b20539c51d35e","status":"draft","text":"<icon2(11)> Gulir Cepat <icon2(10)> Subperintah"}
+{"key":"386","src":"24bd02d3ace907cc","status":"draft","text":"<icon2(5)> Riwayat <icon2(12)> + <icon2(13)> Tempel <icon2(10)> Hapus<if(gnum94,  <icon2(11)> <switchplatform(41)>,<nbsp>)>"}
+{"key":"387","src":"07f5df86242369ff","status":"draft","text":"<icon2(8)> Klaim Hadiah <icon2(10)> Subperintah"}
+{"key":"388","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"389","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"390","src":"0b5b492c157391fb","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Class <icon2(10)> Subperintah"}
+{"key":"391","src":"b12d3595cedb0473","status":"draft","text":"<icon2(12)><icon2(13)> Pilih Class  <icon2(8)> Buka Peta"}
+{"key":"392","src":"1d8abe1c482107e5","status":"draft","text":"<icon2(5)> Pilih Tujuan <icon2(8)> Teleport <icon2(11)> Lokasi Sebelumnya <icon2(23)> Jelajahi Peta"}
+{"key":"393","src":"8eddc5427b61cd8c","status":"draft","text":"<icon2(23)> Gulir <icon2(7)> Kembali ke Daftar <icon2(11)> Lokasi Sebelumnya"}
+{"key":"394","src":"5310bca1db806998","status":"draft","text":"<icon2(23)> Gulir <icon2(8)> Teleport <icon2(11)> Lokasi Sebelumnya <icon2(7)> Kembali ke Daftar"}
+{"key":"395","src":"7d2483fd46bc6641","status":"draft","text":"<icon2(10)> Gilir Role <icon2(8)> Tentukan Class/Job  <icon2(11)> Mulai Pencarian"}
+{"key":"396","src":"13a1b3dc3e1de104","status":"draft","text":"<icon2(10)> Pilih/Batal Pilih Semua  <icon2(11)> Mulai Pencarian"}
+{"key":"397","src":"d020116e9283dd00","status":"draft","text":"<icon2(10)> Alihkan Role atau Satu Class/Job"}
+{"key":"398","src":"010ce937045b05cf","status":"draft","text":"<icon2(10)> Alihkan Area atau Wilayah"}
+{"key":"399","src":"654a4883d6e3c576","status":"draft","text":"<icon2(11)> Pilih dan Tutup"}
+{"key":"400","src":"d2f824dcf31bbd82","status":"draft","text":"<icon2(23)> Gulir <icon2(11)> Ganti Tipe <icon2(12)>＋<icon2(10)> Ganti Lantai <icon2(12)>＋<icon2(23)> Zoom <icon2(8)> Teleport"}
+{"key":"401","src":"88d79db3bd8e3df7","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Daftar  <icon2(24)> Gulir"}
+{"key":"402","src":"9c7feb796f2697ac","status":"draft","text":"<icon2(9)> Kembali ke Daftar  <icon2(24)> Gulir"}
+{"key":"403","src":"475ce2aa5a5b70d2","status":"draft","text":"<icon2(10)> Subperintah  <icon2(24)> Gulir"}
+{"key":"404","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"405","src":"05893eb547cd60bc","status":"draft","text":"<icon2(8)><icon2(11)> Pratinjau  <icon2(10)> Subperintah  <icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Zoom"}
+{"key":"406","src":"b3f1d316447f3c54","status":"draft","text":"<icon2(11)> Konfirmasi dan Daftar  <icon2(10)> Pilihan Party"}
+{"key":"407","src":"b6c00fa8ef4b1dfd","status":"draft","text":"<icon2(8)> Ganti/Keluarkan Anggota  <icon2(9)> Akhiri Pemilihan"}
+{"key":"409","src":"8c130fdef475be83","status":"draft","text":"Kamu bisa menantang kembali dungeon Main Scenario level 71 ke atas yang pernah diselesaikan dengan party berisi <colortype(506)><edgecolortype(507)>avatar NPC<edgecolortype(0)><colortype(0)>. Avatar akan mendapat EXP dan naik level sesuai keikutsertaan mereka dalam duty.<br><br><colortype(500)><edgecolortype(501)>※Saat memakai Trust, peti harta di dalam duty berisi lebih sedikit item. Selain itu, beberapa musuh tidak lagi menjatuhkan hadiah.<edgecolortype(0)><colortype(0)>"}
+{"key":"410","src":"120cfe6978ffbe85","status":"draft","text":"Glamour"}
+{"key":"411","src":"c1a2feddb2bb1ca0","status":"draft","text":"Sistem glamour akan terbuka untuk avatar NPC yang sudah mencapai level 80. Gunakan ikon atau subperintah <colortype(506)><edgecolortype(507)>Glamour<edgecolortype(0)><colortype(0)> di jendela pilihan party untuk mengatur penampilan karakter."}
+{"key":"412","src":"5dfa6a935a47ea91","status":"draft","text":"Batasan Avatar"}
+{"key":"413","src":"21c38b553ba8fbd5","status":"draft","text":"Perlu diingat bahwa avatar tertentu mungkin tidak bisa menemanimu ke beberapa dungeon."}
+{"key":"414","src":"f8b837615aed0bc7","status":"draft","text":"Memasuki Dungeon"}
+{"key":"415","src":"31f85307a67c65e3","status":"draft","text":"Kamu bisa menantang dungeon dengan dua cara: dengan <colortype(506)><edgecolortype(507)>bantuan NPC tepercaya<edgecolortype(0)><colortype(0)>, atau dengan membentuk party <colortype(506)><edgecolortype(507)>bersama pemain lain<edgecolortype(0)><colortype(0)>. Party pemain bisa dibentuk sendiri atau dicarikan lewat Pencari Duty. Cara mana pun yang kamu pilih, duty yang menanti menawarkan kesulitan dan pengalaman yang setara.<br><br><colortype(500)><edgecolortype(501)>※Saat menantang duty bersama NPC, peti harta berisi lebih sedikit item. Selain itu, beberapa musuh tidak lagi menjatuhkan hadiah.<edgecolortype(0)><colortype(0)>"}
+{"key":"416","src":"ff652496e088805f","status":"draft","text":"Dukungan Duty"}
+{"key":"417","src":"49ad50028b3e9c64","status":"draft","text":"Dengan memilih <colortype(506)><edgecolortype(507)>Dukungan Duty<edgecolortype(0)><colortype(0)> di bawah <colortype(506)><edgecolortype(507)>Duty<edgecolortype(0)><colortype(0)> pada menu utama, atau lewat pintu masuk duty yang mendukungnya, kamu bisa memanggil <colortype(506)><edgecolortype(507)>tim sekutu NPC<edgecolortype(0)><colortype(0)> untuk membantumu. Susunan party NPC <colortype(506)><edgecolortype(507)>diseimbangkan otomatis<edgecolortype(0)><colortype(0)> sesuai class atau job kamu saat ini. Setelah persiapan selesai, pilih <colortype(506)><edgecolortype(507)>Daftar Duty<edgecolortype(0)><colortype(0)> dan bersiaplah untuk bertarung!"}
+{"key":"418","src":"7ddf31aaae27fd8e","status":"draft","text":"Memulai Duty"}
+{"key":"419","src":"ac8fb99089383de4","status":"draft","text":"Setelah kamu mendaftar dan duty tersedia, jendela konfirmasi akan muncul disertai <colortype(506)><edgecolortype(507)>suara notifikasi<edgecolortype(0)><colortype(0)>. Mulai duty dengan memilih <colortype(506)><edgecolortype(507)>Mulai<edgecolortype(0)><colortype(0)>.<br><br><colortype(500)><edgecolortype(501)>※Perhatikan bahwa jika kamu tidak memulai duty dalam batas waktu, pendaftaranmu akan dibatalkan otomatis dan kamu harus mengulang prosesnya dari awal.<edgecolortype(0)><colortype(0)>"}
+{"key":"420","src":"cde3ba0ac8d4d095","status":"draft","text":"Apa Selanjutnya?"}
+{"key":"421","src":"879de3b7a1dd0705","status":"draft","text":"Sepanjang petualanganmu, jumlah duty yang tersedia akan terus bertambah. Jika kamu menemui duty yang tidak menyediakan bantuan NPC, buka <colortype(506)><edgecolortype(507)>Pencari Duty<edgecolortype(0)><colortype(0)> untuk bekerja sama dengan pemain lain. Kamu juga bisa menantang lagi duty yang pernah diselesaikan lewat <colortype(506)><edgecolortype(507)>Pencari Duty<edgecolortype(0)><colortype(0)> atau <colortype(506)><edgecolortype(507)>Dukungan Duty<edgecolortype(0)><colortype(0)>, keduanya ada di bawah <colortype(506)><edgecolortype(507)>Duty<edgecolortype(0)><colortype(0)> pada menu utama."}
+{"key":"422","src":"94f038da3255dd0f","status":"draft","text":"Pilihan Party"}
+{"key":"423","src":"f6265a801655c67b","status":"draft","text":"Saat menantang duty Main Scenario level 71 ke atas, kamu bisa memilih <colortype(506)><edgecolortype(507)>NPC pendukung<edgecolortype(0)><colortype(0)> favoritmu untuk membentuk party. Klik salah satu anggota party saat ini untuk melihat semua <colortype(506)><edgecolortype(507)>anggota yang bisa dipilih<edgecolortype(0)><colortype(0)>."}
+{"key":"424","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"425","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"428","src":"1bbfa146b4348471","status":"draft","text":"Pencari Duty"}
+{"key":"429","src":"0ff3b085cfcef633","status":"draft","text":"<colortype(506)><edgecolortype(507)>Pencari Duty<edgecolortype(0)><colortype(0)> memungkinkanmu menantang dungeon dan duty lain bersama <colortype(506)><edgecolortype(507)>party berisi pemain lain<edgecolortype(0)><colortype(0)>. Buka lewat <colortype(506)><edgecolortype(507)>Duty<edgecolortype(0)><colortype(0)> di menu utama, atau dengan memilih opsi yang sesuai di pintu masuk duty mana pun."}
+{"key":"430","src":"c394f0cc149a45bd","status":"draft","text":"Pendaftaran Duty"}
+{"key":"431","src":"f7126bd0a8267b10","status":"draft","text":"Masuki dungeon dan duty lain lewat <colortype(506)><edgecolortype(507)>Pencari Duty<edgecolortype(0)><colortype(0)> dengan memilih duty yang kamu inginkan, lalu pilih <colortype(506)><edgecolortype(507)>Gabung<edgecolortype(0)><colortype(0)>. Kamu akan otomatis dicocokkan dengan pemain lain yang menuju duty yang sama.<br><br><colortype(500)><edgecolortype(501)>※Kamu bisa mendaftar hingga lima duty sekaligus.<br>※Duty bertanda gembok baru bisa diakses setelah syarat tertentu terpenuhi.<edgecolortype(0)><colortype(0)>"}
+{"key":"432","src":"0692a89a59bf1848","status":"draft","text":"Status Duty"}
+{"key":"433","src":"85c53e1ded8b4916","status":"draft","text":"Saat kamu mendaftar suatu duty, duty itu akan muncul bersama ikon di daftar duty. Pilih entri ini untuk memeriksa <colortype(506)><edgecolortype(507)>status duty<edgecolortype(0)><colortype(0)>, termasuk progres pencocokan dan perkiraan waktu tunggu."}
+{"key":"434","src":"7ddf31aaae27fd8e","status":"draft","text":"Memulai Duty"}
+{"key":"435","src":"97e13a8dab6f8efd","status":"draft","text":"Setelah kamu berhasil dicocokkan dengan pemain lain, jendela konfirmasi akan muncul disertai <colortype(506)><edgecolortype(507)>suara notifikasi<edgecolortype(0)><colortype(0)>. Mulai duty dengan memilih <colortype(506)><edgecolortype(507)>Mulai<edgecolortype(0)><colortype(0)>.<br><br><colortype(500)><edgecolortype(501)>※Jika kamu tidak memulai duty dalam batas waktu, pendaftaranmu akan otomatis dibatalkan dan kamu harus mengulang prosesnya dari awal.<edgecolortype(0)><colortype(0)>"}
+{"key":"436","src":"cde3ba0ac8d4d095","status":"draft","text":"Apa Selanjutnya?"}
+{"key":"437","src":"e6895570dbdd93ed","status":"draft","text":"Sepanjang petualanganmu, jumlah duty yang tersedia akan terus bertambah. Banyak duty bisa diselesaikan lewat <colortype(506)><edgecolortype(507)>Pencari Duty<edgecolortype(0)><colortype(0)> maupun <colortype(506)><edgecolortype(507)>Dukungan Duty<edgecolortype(0)><colortype(0)>, jadi ada baiknya kamu mengenal keduanya. Kamu juga bisa menantang ulang dungeon yang sudah pernah diselesaikan dengan membuka <colortype(506)><edgecolortype(507)>Pencari Duty<edgecolortype(0)><colortype(0)> atau <colortype(506)><edgecolortype(507)>Dukungan Duty<edgecolortype(0)><colortype(0)> lewat <colortype(506)><edgecolortype(507)>Duty<edgecolortype(0)><colortype(0)> di menu utama."}
+{"key":"438","src":"abe5ac6662c1dd67","status":"draft","text":"<icon2(20)> Geser <icon2(25)> Putar <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"439","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"440","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"441","src":"a583c8f54c14bf8c","status":"draft","text":"Kontrol Pemutaran"}
+{"key":"442","src":"0b716af289b92d7b","status":"draft","text":"※Pengaturan Keyboard/Mouse yang tercantum adalah bawaan.<br><if([gnum75==0],<br><colortype(506)><edgecolortype(507)>Geser Kamera<edgecolortype(0)><colortype(0)><br>Stick <icon2(20)>/Tombol \\[W\\, A\\, S\\, D\\] \\(Gerakan\\)<br><br><colortype(506)><edgecolortype(507)>Reset Kamera<edgecolortype(0)><colortype(0)><br>Tombol <icon(16)>/Tombol \\[Z\\] \\(Hunus/Sarungkan Senjata\\)<br><br><colortype(506)><edgecolortype(507)>Ganti Karakter Target<edgecolortype(0)><colortype(0)><br>Tombol <icon2(7)>/Tombol \\[<if([gnum78==3],tab\\, shift+tab,Tab\\, Shift+Tab)>\\]<br><br><colortype(506)><edgecolortype(507)>Jeda/Putar<edgecolortype(0)><colortype(0)><br>Tombol <icon2(11)>/\\[<if([gnum78==3],space bar,Space Bar)>\\] \\(Lompat\\)<br><br><colortype(506)><edgecolortype(507)>Buka/Tutup Kontrol<edgecolortype(0)><colortype(0)><br>Tombol <icon2(10)>/Tombol \\[R\\] atau Tombol  \\(Lari Otomatis\\),<br><colortype(506)><edgecolortype(507)>Geser Kamera<edgecolortype(0)><colortype(0)><br>Tombol \\[W\\, A\\, S\\, D\\] \\(Gerakan\\)/Stick <icon2(20)><br><br><colortype(506)><edgecolortype(507)>Reset Kamera<edgecolortype(0)><colortype(0)><br>Tombol \\[Z\\] \\(Hunus/Sarungkan Senjata\\)/Tombol <icon(16)><br><br><colortype(506)><edgecolortype(507)>Ganti Karakter Target<edgecolortype(0)><colortype(0)><br>Tombol \\[<if([gnum78==3],tab\\, shift+tab,Tab\\, Shift+Tab)>\\]/<icon2(7)> <if([gnum106==99],D-pad,Tombol Arah)><br><br><colortype(506)><edgecolortype(507)>Jeda/Putar<edgecolortype(0)><colortype(0)><br>\\[<if([gnum78==3],space bar,Space Bar)>\\] \\(Lompat\\)/Tombol <icon2(11)><br><br><colortype(506)><edgecolortype(507)>Buka/Tutup Kontrol<edgecolortype(0)><colortype(0)><br>Tombol \\[R\\] atau Tombol  \\(Lari Otomatis\\)/Tombol <icon2(10)>)>"}
+{"key":"443","src":"fb1c784a2bf94ad5","status":"draft","text":"Merekam Duty"}
+{"key":"444","src":"f4134c847bbc1a9c","status":"draft","text":"Syarat berikut harus dipenuhi untuk memakai Perekam Duty:<br>　1. Perekam aktif.<br>　2. Duty saat ini bisa direkam.<br>　3. Party memenuhi jumlah anggota minimum.<br>　4. Cek kesiapan rekaman sudah dijalankan.<br><br><colortype(506)><edgecolortype(507)>1. Perekam aktif<edgecolortype(0)><colortype(0)><br>Pengaturan perekam bisa diubah di <colortype(500)><edgecolortype(501)>Perekam Duty<edgecolortype(0)><colortype(0)> pada menu utama.<br><br><colortype(506)><edgecolortype(507)>2. Duty saat ini bisa direkam<edgecolortype(0)><colortype(0)><br>Tidak semua duty bisa direkam.<br>Duty yang bisa direkam ditandai dengan ikon khusus.<br><br><colortype(506)><edgecolortype(507)>3. Party memenuhi jumlah anggota minimum<edgecolortype(0)><colortype(0)><br>Duty yang dijalani party dengan anggota kurang tidak bisa direkam.<br>※Ini termasuk party yang dibentuk lewat Pencari Duty.<br>※Duty dengan pengaturan Unrestricted Party aktif tidak bisa direkam, meski jumlah anggota minimum terpenuhi.<br><br><colortype(506)><edgecolortype(507)>4. Cek kesiapan rekaman sudah dijalankan<edgecolortype(0)><colortype(0)><br>Semua anggota party harus setuju sebelum perekaman bisa dimulai.<br>※Cek kesiapan rekaman harus dijalankan dalam 5 menit setelah duty dimulai.<br><br>Hanya 3 rekaman yang bisa disimpan sekaligus. Rekaman terlama akan ditimpa.<br>※Hingga 2 rekaman bisa dilindungi sekaligus."}
+{"key":"445","src":"6c960e7400acfbea","status":"draft","text":"Menonton Rekaman Duty"}
+{"key":"446","src":"fc41c1e0d01feea4","status":"draft","text":"Syarat berikut harus dipenuhi untuk menonton rekaman duty:<br>　1. Kamu berada di kamar penginapan.<br>　2. Duty direkam di versi game terbaru.<br><br><colortype(506)><edgecolortype(507)>1. Kamu berada di kamar penginapan<edgecolortype(0)><colortype(0)><br>Rekaman duty hanya bisa diputar di kamar penginapan.<br><br><colortype(506)><edgecolortype(507)>2. Duty direkam di versi game terbaru<edgecolortype(0)><colortype(0)><br>Ini mencakup pembaruan besar maupun hotfix kecil.<br>Rekaman tidak bisa diakses lagi setelah patch data terbaru dipasang."}
+{"key":"447","src":"a583c8f54c14bf8c","status":"draft","text":"Kontrol Pemutaran"}
+{"key":"448","src":"0b716af289b92d7b","status":"draft","text":"※Pengaturan Keyboard/Mouse yang tercantum adalah bawaan.<br><if([gnum75==0],<br><colortype(506)><edgecolortype(507)>Geser Kamera<edgecolortype(0)><colortype(0)><br>Stick <icon2(20)>/Tombol \\[W\\, A\\, S\\, D\\] \\(Gerakan\\)<br><br><colortype(506)><edgecolortype(507)>Reset Kamera<edgecolortype(0)><colortype(0)><br>Tombol <icon(16)>/Tombol \\[Z\\] \\(Hunus/Sarungkan Senjata\\)<br><br><colortype(506)><edgecolortype(507)>Ganti Karakter Target<edgecolortype(0)><colortype(0)><br>Tombol <icon2(7)>/Tombol \\[<if([gnum78==3],tab\\, shift+tab,Tab\\, Shift+Tab)>\\]<br><br><colortype(506)><edgecolortype(507)>Jeda/Putar<edgecolortype(0)><colortype(0)><br>Tombol <icon2(11)>/\\[<if([gnum78==3],space bar,Space Bar)>\\] \\(Lompat\\)<br><br><colortype(506)><edgecolortype(507)>Buka/Tutup Kontrol<edgecolortype(0)><colortype(0)><br>Tombol <icon2(10)>/Tombol \\[R\\] atau Tombol  \\(Lari Otomatis\\),<br><colortype(506)><edgecolortype(507)>Geser Kamera<edgecolortype(0)><colortype(0)><br>Tombol \\[W\\, A\\, S\\, D\\] \\(Gerakan\\)/Stick <icon2(20)><br><br><colortype(506)><edgecolortype(507)>Reset Kamera<edgecolortype(0)><colortype(0)><br>Tombol \\[Z\\] \\(Hunus/Sarungkan Senjata\\)/Tombol <icon(16)><br><br><colortype(506)><edgecolortype(507)>Ganti Karakter Target<edgecolortype(0)><colortype(0)><br>Tombol \\[<if([gnum78==3],tab\\, shift+tab,Tab\\, Shift+Tab)>\\]/<icon2(7)> <if([gnum106==99],D-pad,Tombol Arah)><br><br><colortype(506)><edgecolortype(507)>Jeda/Putar<edgecolortype(0)><colortype(0)><br>\\[<if([gnum78==3],space bar,Space Bar)>\\] \\(Lompat\\)/Tombol <icon2(11)><br><br><colortype(506)><edgecolortype(507)>Buka/Tutup Kontrol<edgecolortype(0)><colortype(0)><br>Tombol \\[R\\] atau Tombol  \\(Lari Otomatis\\)/Tombol <icon2(10)>)>"}
+{"key":"449","src":"75e942e5b366227e","status":"draft","text":"Fungsi"}
+{"key":"450","src":"8f744257200b9f61","status":"draft","text":"<colortype(506)><edgecolortype(507)>Jeda<edgecolortype(0)><colortype(0)><br>Hentikan pemutaran untuk sementara.<br><br><colortype(506)><edgecolortype(507)>Pilih Bab<edgecolortype(0)><colortype(0)><br>Mulai pemutaran dari posisi yang dipilih.<br>※Tergantung posisi bab, pemutaran mungkin tidak langsung dimulai.<br><br><colortype(506)><edgecolortype(507)>Bab Berikutnya<edgecolortype(0)><colortype(0)><br>Lompat ke bab berikutnya yang tersedia.<br><br><colortype(506)><edgecolortype(507)>Bab Sebelumnya<edgecolortype(0)><colortype(0)><br>Lompat ke bab sebelumnya.<br><br><colortype(506)><edgecolortype(507)>Tampilan HUD<edgecolortype(0)><colortype(0)><br>Tampilkan/sembunyikan elemen UI di layar.<br>※Pengaturan disimpan untuk pemutaran berikutnya.<br><br><colortype(506)><edgecolortype(507)>Focus Target<edgecolortype(0)><colortype(0)><br>Tampilkan informasi focus target untuk target yang dipilih.<br><br><colortype(506)><edgecolortype(507)>Keluar<edgecolortype(0)><colortype(0)><br>Keluar dari pemutaran."}
+{"key":"451","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"452","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"453","src":"5370a1e16382ca4b","status":"draft","text":"<icon2(8)> Buka  <icon2(24)> Gulir"}
+{"key":"454","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"455","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"456","src":"3cebee6ebfc196e3","status":"draft","text":"<icon2(8)> Lepas Minion  <icon2(10)> Subperintah  <icon2(11)> Pindahkan"}
+{"key":"457","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"458","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"459","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"460","src":"475ce2aa5a5b70d2","status":"draft","text":"<icon2(10)> Subperintah  <icon2(24)> Gulir"}
+{"key":"461","src":"ae4a308c07a8c58e","status":"draft","text":"<icon2(5)> Geser  <icon2(8)> Lepas Minion  <icon2(10)> Subperintah"}
+{"key":"462","src":"b904fbb135f1dbf1","status":"draft","text":"<icon2(8)> Lepas Minion  <icon2(10)> Subperintah"}
+{"key":"463","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"464","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"465","src":"bd09e62dd784289e","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Pilih Beberapa"}
+{"key":"467","src":"2de1c8d9c137f4e1","status":"draft","text":"<icon2(8)> Beri Commendation"}
+{"key":"468","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"469","src":"0e4b11dd55669ee2","status":"draft","text":"<icon2(11)> Klaim Hadiah <icon2(24)> Gulir"}
+{"key":"470","src":"73f2a13df63b50ec","status":"draft","text":"<icon2(10)> Subperintah <icon2(24)> Gulir"}
+{"key":"471","src":"2b7b1d82af915f02","status":"draft","text":"<icon2(11)> Klaim Hadiah <icon2(10)> Subperintah <icon2(24)> Gulir"}
+{"key":"472","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"473","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"474","src":"e29f9d4c209c1775","status":"draft","text":"<icon2(11)> Konfirmasi"}
+{"key":"475","src":"d1566071d31393b4","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(12)><icon2(13)> Ganti Halaman"}
+{"key":"476","src":"0b37698d74f72cc7","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Halaman"}
+{"key":"477","src":"1010a31764d78b96","status":"draft","text":"<icon2(8)> Tampilkan Lokasi"}
+{"key":"478","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"479","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"480","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"481","src":"757256874c22fee8","status":"draft","text":"<icon2(18)> Selesai Menempatkan Glamour Perabot"}
+{"key":"482","src":"a207018f58e36ddb","status":"draft","text":"<icon(13)>+<icon(20)> Geser <icon2(14)><icon2(15)> Putar <icon2(10)> Subperintah <icon2(11)> <if(lnum1,Aktifkan Grid Snap,Nonaktifkan Grid Snap)>"}
+{"key":"483","src":"425eb9cc5ca83f5c","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Daftar Glamour Terdaftar"}
+{"key":"484","src":"aa9e9a609b399aef","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Inventaris<if([gnum105==0],  <icon2(14)><icon2(15)> Ganti Glamour Terdaftar/Terpasang,)>"}
+{"key":"485","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"486","src":"44e0da01b65ef878","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> <if(lnum1,Aktifkan Grid Snap,Nonaktifkan Grid Snap)>"}
+{"key":"487","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"488","src":"018d7e8630194df6","status":"draft","text":"<icon2(18)> Selesai Mewarnai"}
+{"key":"489","src":"f181d7c992b69f98","status":"draft","text":"<icon2(18)> Selesai Menempatkan Perabot"}
+{"key":"490","src":"423a672bf455e800","status":"draft","text":"<icon(13)>+<icon(20)> Geser <icon2(14)><icon2(15)> Putar <icon2(11)><if(lnum1,Aktifkan Grid Snap,Nonaktifkan Grid Snap)>"}
+{"key":"491","src":"5491795120f85193","status":"draft","text":"<icon2(11)><if(lnum1,Aktifkan Grid Snap,Nonaktifkan Grid Snap)>"}
+{"key":"492","src":"c157d5f32d552e74","status":"draft","text":"<icon2(8)> Pilih"}
+{"key":"493","src":"f898978b44311db9","status":"draft","text":"<icon2(10)> Subperintah <icon2(8)> Pakai"}
+{"key":"494","src":"ca1eeb827d7a622a","status":"draft","text":"<icon2(11)> Aktifkan/Nonaktifkan Quick Gathering"}
+{"key":"495","src":"b1c7f933e8316c1c","status":"draft","text":"<icon2(11)> Buat"}
+{"key":"496","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"497","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"498","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"499","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"500","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"501","src":"da9e26540bd2ebbb","status":"draft","text":"<icon2(24)> Gulir"}
+{"key":"502","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"503","src":"d44f6970ff298af8","status":"draft","text":"<icon2(10)> Tampilkan Peta"}
+{"key":"505","src":"7959894a98148d3e","status":"draft","text":"<icon2(8)> Buka/Tutup Pratinjau  <icon2(11)> Pratinjau  <icon2(20)> Geser  <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
+{"key":"506","src":"d3df72e15f9e76fe","status":"draft","text":"<icon2(11)> Terapkan"}
+{"key":"507","src":"4f9648d349fbe1f2","status":"draft","text":"<icon2(10)> Subperintah"}
+{"key":"508","src":"83eef589400fbd4c","status":"draft","text":"<icon2(8)> Konfirmasi <icon2(12)><icon2(13)> Pilih Data Center <icon2(11)> Kembali ke Home World <icon2(24)> Gulir"}
+{"key":"509","src":"9ec65b920a2c9449","status":"draft","text":"<icon2(8)> Konfirmasi <icon2(12)><icon2(13)> Pilih Data Center <icon2(11)> Kembali ke Home World"}
+{"key":"510","src":"e71cc4516e3e2bd9","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah"}
+{"key":"511","src":"6bfc0471ab0fa746","status":"draft","text":"<icon2(11)> Detail <icon2(10)> Subperintah"}
+{"key":"512","src":"43a84ababcd83637","status":"draft","text":"<icon2(11)> Susunan Tim"}
+{"key":"513","src":"4ce75c5e829eff5e","status":"draft","text":"<icon2(11)><icon2(9)> Tata Letak Papan <icon2(10)> Subperintah"}
+{"key":"514","src":"cba8a00212db83bf","status":"draft","text":"<icon2(8)> Jual <icon2(10)> Subperintah <icon2(11)> Inventaris"}
+{"key":"515","src":"506874c08e625f37","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Inventaris"}
+{"key":"516","src":"8a5f86ed56130169","status":"draft","text":"<icon2(11)><icon2(9)> Kembali"}
+{"key":"517","src":"6a87bf750941052b","status":"draft","text":"<icon2(11)> Inventaris"}
+{"key":"518","src":"d05f079e89d60baf","status":"draft","text":"<icon2(11)> Detail"}
+{"key":"519","src":"41ef263df8071401","status":"draft","text":"<icon2(11)><icon2(9)> Tata Letak Papan"}
+{"key":"520","src":"0dcb4c15d11ad924","status":"draft","text":"<icon2(8)> Aktifkan/Nonaktifkan  <icon2(10)> Aktifkan/Nonaktifkan Lainnya  <icon2(11)> Filter"}
+{"key":"1000","src":"1d7cef4422cfb3f1","status":"draft","text":"Laporan tidak bisa dikirim.<br>Coba lagi."}
+{"key":"1003","src":"d29df442024c8da6","status":"draft","text":"Fellowship"}
+{"key":"1004","src":"5937c914480063b3","status":"draft","text":"Fellowship adalah kumpulan pemain dengan minat yang sama. Setiap fellowship bisa menampung hingga 1.000 anggota, sehingga cocok untuk berkenalan dan bergaul dengan petualang yang sehati.<br><br>Siapa pun bisa membuat fellowship sendiri atau menjadi anggota fellowship lain. Fellowship bersifat lintas world, dan kamu bisa bergabung dengan maksimal sepuluh fellowship sekaligus.<br><br>Untuk mencari fellowship yang sedang merekrut, pilih <colortype(500)><edgecolortype(501)>Sosial<edgecolortype(0)><colortype(0)> dari <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>, lalu <colortype(500)><edgecolortype(501)>Pencari Fellowship<edgecolortype(0)><colortype(0)>.<br><br>Setiap fellowship dipimpin seorang master, yang bisa memberi hak admin kepada anggota lain untuk membantunya. Pendiri fellowship otomatis menjadi master, tetapi peran ini juga bisa dialihkan ke anggota lain.<br><br>Bergabunglah dengan fellowship atau buat fellowship-mu sendiri, dan nikmati berbagai manfaatnya!"}
+{"key":"1005","src":"a78534df6b653209","status":"draft","text":"Tab Umum"}
+{"key":"1006","src":"a9b5b723398c4b69","status":"draft","text":"■Pesan Hari Ini<br>Tinggalkan pesan untuk dilihat anggota fellowship, entah itu moto, pengumuman, atau apa saja. Pesan bisa ditulis oleh master dan anggota admin.<br><br>■Polling<br>Polling bisa dibuat oleh master fellowship dan anggota admin. Semua anggota berhak memberi satu suara di setiap polling.<br><br>■Pemberitahuan<br>Pasang hingga lima pemberitahuan sekaligus. Fitur ini hanya tersedia bagi master fellowship dan anggota admin."}
+{"key":"1007","src":"93a0d480779c8ec3","status":"draft","text":"Tab Papan Pesan"}
+{"key":"1008","src":"81e3df15b6bf6944","status":"draft","text":"Semua anggota fellowship bisa menulis komentar di papan pesan.<br><br>Hingga 100 komentar ditampilkan, dan komentar terlama dihapus lebih dulu. Master fellowship dan anggota admin bisa menghapus komentar kapan saja.<br><br>* Karakter free trial tidak bisa menulis di papan pesan selama 14 hari pertama sebagai anggota fellowship."}
+{"key":"1009","src":"b3f48b2dd7d96118","status":"draft","text":"Tab Anggota"}
+{"key":"1010","src":"2dd6b5534951c641","status":"draft","text":"Menampilkan daftar anggota fellowship. Di sini kamu bisa menjalankan berbagai tugas administrasi, seperti menunjuk anggota admin dan mengalihkan hak master.<br><br>Pemain juga bisa dimasukkan ke daftar hitam. Dengan begitu, mereka dikeluarkan dari fellowship dan tidak bisa bergabung lagi di kemudian hari."}
+{"key":"1011","src":"4fbe5d696c7b8c33","status":"draft","text":"Fungsi Lainnya"}
+{"key":"1012","src":"cdc2fb6d075407fa","status":"draft","text":"■Pengaturan<br>Menu ini hanya bisa dibuka oleh master. Di sini kamu bisa mengubah nama fellowship, menentukan aktivitas fellowship, mengelola daftar hitam, dan membubarkan fellowship. <br><br>■Perekrutan<br>Lewat menu ini, kamu bisa merekrut anggota baru untuk fellowship. Perekrutan berakhir saat targetnya tercapai, satu minggu berlalu, atau perekrut membatalkannya. <br><br>■Admin<br>Master bisa menunjuk anggota admin untuk membantu mengelola fellowship. Hak master hanya bisa dialihkan ke anggota admin. Selain itu, master harus mengalihkan haknya lebih dulu sebelum bisa keluar dari fellowship."}
+{"key":"1013","src":"8becd1d0694c30b6","status":"draft","text":"Pencari Fellowship"}
+{"key":"1014","src":"dccb41ffe15695bc","status":"draft","text":"Menu ini menampilkan fellowship yang sedang merekrut anggota, dengan pilihan filter menurut aktivitas dan bahasa."}
+{"key":"1015","src":"1a134db67470c530","status":"draft","text":"Informasi Penting"}
+{"key":"1016","src":"a28504502d7df61f","status":"draft","text":"<colortype(514)>■Aksi Pertunjukan: Informasi Penting<colortype(0)><br>Saat menggunakan aksi pertunjukan, kamu dilarang keras memainkan musik milik pihak ketiga mana pun. Kamu boleh merekam dan mengunggah pertunjukanmu, dan dengan ini kamu setuju melisensikan rekaman tersebut kepada kami untuk digunakan oleh Square Enix atau pihak lain sesuai dengan ketentuan “FINAL FANTASY XIV Material Usage License”."}
+{"key":"1017","src":"d54aee45af44043c","status":"draft","text":"Mode Ansambel"}
+{"key":"1018","src":"1c3e322763d154e8","status":"draft","text":"<colortype(514)>■Ringkasan<colortype(0)><br>Mode ansambel memudahkanmu dan anggota party-mu bermain serempak untuk menghibur penonton.<br><br><colortype(514)>■Perbedaan Pemutaran antara Pertunjukan Biasa dan Mode Ansambel<colortype(0)><br>Saat mode ansambel aktif, permainan semua anggota party akan terdengar serempak oleh pemain di sekitar, tetapi bagi yang bermain akan ada jeda antara input dan suara yang terdengar, sesuai tipe pemutaran.<br>Jika memilih “Hanya Sendiri”, kamu hanya mendengar alat musikmu sendiri, sedangkan “Semua Anggota” memainkan alat musik semua anggota dengan jeda yang lebih lama.<br>※“Tipe Pemutaran” ada di menu pengaturan mode ansambel.<br><br><colortype(514)>■Masuk Mode Ansambel<colortype(0)><br>Ikuti langkah berikut untuk masuk mode ansambel.<br> 1. Pilih “Cek Kesiapan Ansambel” dari menu metronom.<br> 2. Dengan “Masuk mode ansambel” aktif, pilih Mulai.<br> 3. Setelah semua anggota party menjawab cek kesiapan, kamu akan masuk mode ansambel.<br><br><colortype(514)>■Syarat Mode Ansambel<colortype(0)><br>Mode ansambel hanya bisa digunakan jika syarat berikut terpenuhi:<br> 1. Leader party sedang memakai mode pertunjukan.<br> 2. Semua anggota party berada di area yang mengizinkan aksi pertunjukan. Mode ansambel tidak bisa digunakan di kamar penginapan atau barak Grand Company.<br> 3. Setiap area punya batas jumlah ansambel yang bisa hadir bersamaan. Jika batas ini sudah tercapai, kamu tidak bisa memakai mode ansambel di area itu.<br>"}
+{"key":"1019","src":"fb445456708e1b8c","status":"draft","text":"Bantuan Pertunjukan"}
+{"key":"1020","src":"9bf63a3d12354ce7","status":"draft","text":"<colortype(514)>■Bantuan Pertunjukan<colortype(0)><br>Fitur ini membantumu memainkan sejumlah lagu dengan menampilkan waktu dan tombol yang harus ditekan selama pertunjukan.<br><br><colortype(514)>■Cara Memakai Bantuan Pertunjukan<colortype(0)><br>Ikuti langkah berikut untuk memakai Bantuan Pertunjukan.<br> 1. Pilih Bantuan Pertunjukan dari menu Pertunjukan.<br> 2. Pilih lagu.<br> 3. Kamu bisa memilih kecepatan putar dan apakah metronom dipakai atau tidak.<br><br><colortype(514)>■Penting<colortype(0)><br>Jika seorang anggota party memulai cek kesiapan mode ansambel saat kamu memakai Bantuan Pertunjukan, jawaban “Tidak” akan dikirim otomatis. Karena itu, sebaiknya jangan memakai Bantuan Pertunjukan saat berada dalam party.<br>"}
+{"key":"1021","src":"00554463b2948201","status":"draft","text":"<colortype(7)><edgecolortype(3)>Aturan pertempuran di Bozjan southern front berbeda dari yang pernah kamu temui. Halaman-halaman berikut menjelaskan secara rinci apa yang akan kamu hadapi di medan tempur.<edgecolortype(0)><colortype(0)><br><br><colortype(14)>Baca dan pahami baik-baik jika kamu ingin mengungguli IVth Legion milik Empire.<colortype(0)>"}
+{"key":"1022","src":"e93e8a9aafcebf2c","status":"draft","text":"<colortype(7)><edgecolortype(3)>■Level Sync<edgecolortype(0)><colortype(0)><br><br>Meski Bozjan southern front bisa diikuti mulai level 71, level semua pemain akan disesuaikan ke level 80 selama berada di duty. Item level juga akan disesuaikan.<br><br><colortype(14)>* Semua aksi job yang terbuka sampai level 80 juga bisa digunakan selama berada di duty.<colortype(0)>"}
+{"key":"1023","src":"1d100b9bd6f94f60","status":"draft","text":"<colortype(7)><edgecolortype(3)>■Resistance Rank<edgecolortype(0)><colortype(0)><br><br>Di garis depan, semua pemain mengikuti sistem level terpisah yang ditunjukkan oleh “Resistance rank”. Berjuang dengan baik dalam pertempuran besar seperti skirmish dan critical engagement akan menambah “mettle”, yang serupa dengan poin pengalaman.<br><br><colortype(14)>* Sekadar mengalahkan tentara kekaisaran dan monster tidak cukup untuk membuktikan mettle-mu─kamu harus ikut dalam operasi militer yang berhasil.<colortype(0)>"}
+{"key":"1024","src":"30c55232e8703aaa","status":"draft","text":"Jika mettle-mu sudah cukup saat melapor kepada komandan Resistance, Resistance rank kamu akan naik. Rank yang lebih tinggi membuka lebih banyak area di garis depan, juga quest tambahan.<br><br><colortype(14)>* Resistance rank kamu tidak akan naik tanpa persetujuan komandan, jadi jangan lupa melapor untuk dinilai!<colortype(0)>"}
+{"key":"1025","src":"2fa195e781e86c33","status":"draft","text":"<colortype(7)><edgecolortype(3)>■Menaikkan Level Job<edgecolortype(0)><colortype(0)><br><br>Setelah operasi militer berhasil, kamu akan mendapat poin pengalaman biasa selain mettle. Pengalaman ini menaikkan level job seperti biasa, jadi sebaiknya gunakan job yang belum mencapai level 80 agar poin pengalaman itu tidak terbuang."}
+{"key":"1026","src":"0703bdfabb22d6de","status":"draft","text":"<colortype(7)><edgecolortype(3)>■Tunggu Dulu...<edgecolortype(0)><colortype(0)><br><br>Informasi lebih lanjut bisa kamu dapatkan dari Sjeros di Gangos dan rekan-rekan Resistance di southern front, jadi jangan ragu mengajak mereka bicara!"}
+{"key":"1027","src":"324440efafc24d47","status":"draft","text":"Collectable"}
+{"key":"1028","src":"342fa54c0c09213b","status":"draft","text":"Semakin tinggi collectability suatu item, semakin menarik item itu bagi NPC tertentu yang ingin membeli atau menukarnya. Namun, perlu diingat bahwa item harus mencapai batas collectability tertentu sebelum diterima NPC."}
+{"key":"1029","src":"10681489a76cb513","status":"draft","text":"Antarmuka Collectable"}
+{"key":"1030","src":"4a7c9c1a45f26b40","status":"draft","text":"Memilih item collectable di jendela gathering akan membuka antarmuka collectable. Di sini kamu bisa mencoba menaikkan nilai collectability item sebelum memasukkannya ke inventaris."}
+{"key":"1031","src":"e23a9cb130fd516c","status":"draft","text":"Menaikkan Collectability"}
+{"key":"1032","src":"deae6efef4d4f31e","status":"draft","text":"Teknik seperti <colortype(500)><edgecolortype(501)>Scour<edgecolortype(0)><colortype(0)> bisa digunakan untuk menaikkan collectability item. Namun, perlu diingat bahwa <colortype(500)><edgecolortype(501)>integrity<edgecolortype(0)><colortype(0)> titik gathering berkurang setiap kali aksi seperti itu digunakan. Integrity juga berkurang saat item diambil. Gunakan aksimu dengan cermat agar integrity masih tersisa setelah nilai collectability yang diinginkan tercapai."}
+{"key":"1033","src":"567c7125e9a2208e","status":"draft","text":"Aksi Collectable"}
+{"key":"1034","src":"0a79ed446e3c3cf4","status":"draft","text":"Ada tiga aksi utama untuk menaikkan collectability, dan masing-masing mengurangi integrity titik gathering sebanyak satu.<br><br>Scour<br>Menaikkan collectability dengan jumlah tetap yang ditentukan oleh gathering-mu.<br><br>Brazen Prospector / Brazen Woodsman<br>Menaikkan collectability dengan jumlah acak yang bisa lebih rendah atau jauh lebih tinggi dari Scour. Pilihan yang bisa efisien saat item yang kamu cari melimpah di lokasi itu.<br><br>Meticulous Prospector / Meticulous Woodsman<br>Menaikkan collectability dengan jumlah tetap yang lebih rendah dari Scour. Namun, ada peluang integrity tidak berkurang. Pilihan yang bagus saat kamu yakin aksi berikutnya akan mencapai nilai collectability yang diinginkan."}
+{"key":"1035","src":"6de001fb0f10cb70","status":"draft","text":"Mengambil Collectable"}
+{"key":"1036","src":"cfd6849f16d74b4d","status":"draft","text":"Saat item mencapai nilai collectability yang cukup, gunakan aksi <colortype(500)><edgecolortype(501)>Collect<edgecolortype(0)><colortype(0)> untuk mengambil item dan memasukkannya ke inventaris. Namun, ingat bahwa integrity titik gathering berkurang satu untuk setiap item yang diambil. Saat integrity mencapai nol, tidak ada lagi item yang bisa diambil.<br><br>※Kamu bisa gagal mengambil item jika peluang gathering-nya bukan 100%."}
+{"key":"1037","src":"724479e3efbf9bb7","status":"draft","text":"Meningkatkan Collectability"}
+{"key":"1038","src":"26f8ce954a260b78","status":"draft","text":"Efektivitas aksi collectable seperti Scour bisa ditingkatkan lagi dengan lebih dulu menggunakan <colortype(500)><edgecolortype(501)>Scrutiny<edgecolortype(0)><colortype(0)>. Aksi ini tidak memengaruhi integrity titik gathering, tetapi memakai GP. Perception yang lebih tinggi meningkatkan efek aksi ini."}
+{"key":"1040","src":"3d3f379dfc6ad30d","status":"draft","text":"Saat menggunakan aksi collectable, ada peluang memicu <colortype(500)><edgecolortype(501)>Collector's Intuition<edgecolortype(0)><colortype(0)>, yang memberikan bonus collectability. Peluang memicu bonus ini naik sesuai perception-mu.<br><br>※Kamu juga bisa menaikkan peluang memicu bonus ini dengan menggunakan Collector's Focus."}
+{"key":"1042","src":"ce5c96a7b9dec223","status":"draft","text":"Saat menggunakan aksi collectable, ada peluang kamu mendapat efek <colortype(500)><edgecolortype(501)>Collector's Standard<edgecolortype(0)><colortype(0)>. Selama efek ini aktif, efektivitas aksi Brazen dan Meticulous meningkat drastis."}
+{"key":"1043","src":"36510d2b199556c7","status":"draft","text":"Aksi Lainnya"}
+{"key":"1044","src":"adc76d1d9a8820e9","status":"draft","text":"Menaikkan collectability bukan satu-satunya hal yang perlu kamu perhatikan saat mengambil collectable. Aksi yang menaikkan peluang gathering, serta yang memberikan kesempatan gathering tambahan atau memulihkan integrity, juga penting untuk mendapatkan collectable sebanyak mungkin. Perencanaan yang cermat dan penggunaan semua aksi secara efektif adalah kunci keberhasilan bagi Disciple of the Land yang andal."}
+{"key":"1045","src":"eb015f528bfa7655","status":"draft","text":"Collectable Prime dan Sublime"}
+{"key":"1046","src":"7ff6f71099fda4ec","status":"draft","text":"Item collectable prime yang mencapai collectability maksimum terkadang menghasilkan item yang sangat langka lewat aetherial reduction.<br><br>Selain itu, collectable prime ini juga bisa menjadi sublime jika diambil dengan collectability maksimum, yang menjamin item langka dari aetherial reduction.<br><br>Peluang gathering yang lebih tinggi menaikkan peluang collectable prime menjadi sublime."}
+{"key":"1048","src":"012e67a48e9aac8a","status":"draft","text":"Collectability suatu item adalah ukuran lain dari kualitas dasarnya.<br><br>Collectability yang diperlukan untuk menyerahkan item bisa dilihat di kanan atas antarmuka.<br><br>Saat mengurai item lewat aetherial reduction, nilai ini menunjukkan collectability yang diperlukan untuk mendapat item selain crystal."}
+{"key":"1050","src":"491bc9a27c96fae4","status":"draft","text":"Memasuki Dungeon V&C"}
+{"key":"1051","src":"0a17f39bc11a00c0","status":"draft","text":"Kamu bisa memasuki dungeon variant atau criterion lewat jendela Pencari Dungeon V&C, yang dibuka dengan berbicara kepada NPC di pintu masuk dungeon, atau dengan memilih opsinya dari <colortype(506)><edgecolortype(507)>Duty<edgecolortype(0)><colortype(0)> pada menu utama.<br><br>Jendela ini memuat semua informasi yang diperlukan untuk memasuki dungeon, serta pengaturan khusus setiap dungeon."}
+{"key":"1052","src":"77347199abc92fb1","status":"draft","text":"Dungeon Variant"}
+{"key":"1053","src":"a0a4bb9d4aa726cb","status":"draft","text":"Kesulitan <colortype(506)><edgecolortype(507)>dungeon variant<edgecolortype(0)><colortype(0)> otomatis disesuaikan agar tetap menantang bagi party berisi satu hingga empat pemain. Kemenangan butuh usaha dan ketelitian, tetapi dungeon ini sangat mungkin diselesaikan sendirian. <br><br>Jika kamu ingin masuk sendirian atau bersama anggota party saat ini, pastikan opsi <colortype(506)><edgecolortype(507)>Aktifkan pencocokan party<edgecolortype(0)><colortype(0)> tidak dicentang (nonaktif secara bawaan). Sebaliknya, jika opsi ini aktif, kamu akan dicocokkan dengan petualang lain untuk menghadapi dungeon dalam party berisi empat pemain."}
+{"key":"1054","src":"e3b287d2d70ba936","status":"draft","text":"Aksi Variant"}
+{"key":"1055","src":"1ef5ed648bda6d7e","status":"draft","text":"Agar pilihan role lebih bebas, dungeon variant memberi pemain <colortype(506)><edgecolortype(507)>aksi variant<edgecolortype(0)><colortype(0)> khusus.<br><br>Aksi ini meniru ability yang sudah ada seperti <colortype(506)><edgecolortype(507)>Cure<edgecolortype(0)><colortype(0)> atau <colortype(506)><edgecolortype(507)>Rampart<edgecolortype(0)><colortype(0)>, sehingga tank, DPS, atau healer khusus tidak diperlukan. Setiap pemain punya dua aksi yang bisa digunakan di dalam dungeon, dan aksi ini bisa diganti <colortype(506)><edgecolortype(507)>kapan saja<edgecolortype(0)><colortype(0)> lewat tombol <colortype(506)><edgecolortype(507)>Atur Aksi<edgecolortype(0)><colortype(0)> di jendela Pencari Dungeon V&C."}
+{"key":"1056","src":"f32c909635e8383e","status":"draft","text":"Mengungkap Cerita"}
+{"key":"1057","src":"c54f5c8c3298f639","status":"draft","text":"Dungeon variant memiliki <colortype(506)><edgecolortype(507)>jalur bercabang<edgecolortype(0)><colortype(0)>. Dengan menjelajahi pilihan-pilihan ini bersama karakter quest, kamu akan mengungkap bagian baru dari keseluruhan cerita.<br><br>Setiap kali satu jalur diselesaikan, entri baru akan ditambahkan ke jurnal atau log ekspedisi dungeon tersebut. Buka jendela Pencari Dungeon V&C dan pilih potret karakter untuk melihat entri yang sudah selesai."}
+{"key":"1058","src":"3af5465377c55fe6","status":"draft","text":"Dungeon Criterion"}
+{"key":"1059","src":"5b28b56b7b275d4d","status":"draft","text":"Kamu telah membuka <colortype(506)><edgecolortype(507)>dungeon criterion<edgecolortype(0)><colortype(0)>, deretan kesulitan yang lebih tinggi yang bisa diakses dengan mengganti tab di bagian atas jendela Pencari Dungeon V&C. <br><br>Dungeon criterion tidak memiliki NPC pendamping atau jalur bercabang untuk dijelajahi. Sebagai ganti bagian cerita yang baru ditemukan, tab ini menampilkan daftar dungeon yang tersedia serta jumlah <colortype(506)><edgecolortype(507)>mata uang khusus<edgecolortype(0)><colortype(0)> yang didapat dari menyelesaikan tantangan yang lebih berat ini."}
+{"key":"1060","src":"724e0cb71273198b","status":"draft","text":"Batasan Dungeon Criterion"}
+{"key":"1061","src":"34a861ea4598edc1","status":"draft","text":"Berbeda dari dungeon variant, dungeon criterion <colortype(506)><edgecolortype(507)>tidak mengizinkan ganti job<edgecolortype(0)><colortype(0)>. Kebangkitan lewat Raise atau ability lain juga dibatasi, dan hanya bisa dilakukan dengan aksi khusus Variant Raise II.<br><br>Dungeon criterion dengan kesulitan <colortype(506)><edgecolortype(507)>Savage<edgecolortype(0)><colortype(0)> sama sekali tidak mengizinkan aksi variant, dan harus dihadapi oleh party empat pemain bentukan sendiri yang memenuhi syarat masuk."}
+{"key":"1062","src":"fa0516f73862c9c7","status":"draft","text":"Hak Pemilik Estate"}
+{"key":"1063","src":"9ed3943d03a7f127","status":"draft","text":"Pemegang hak bisa mengeluarkan pemain tertentu dari estate hall atau kebun mereka dan melarangnya masuk ke properti selama jangka waktu tertentu.<br><br>Dari menu Sosial, pilih “Perumahan”, lalu “Pengaturan Estate”, dan terakhir “Hak Pemilik Estate” untuk mengatur hal ini."}
+{"key":"1064","src":"2e629960d7537966","status":"draft","text":"Pemegang Hak"}
+{"key":"1065","src":"2dec6a56a6160d8d","status":"draft","text":"Hanya karakter yang ditetapkan sebagai Pemegang Hak yang bisa memakai fitur ini. Pemegang Hak Utama ditentukan otomatis berdasarkan tipe estate. Dalam beberapa kasus, Pemegang Hak Sekunder juga bisa ditunjuk.<br><br>Untuk estate free company, master company ditetapkan sebagai Pemegang Hak Utama dan bisa menunjuk anggota estate bersama sebagai Pemegang Hak Sekunder.<br><br>Apartemen dan kamar pribadi hanya bisa memiliki Pemegang Hak Utama."}
+{"key":"1066","src":"3e2e414a018ecb6b","status":"draft","text":"Karakter yang Dilarang Masuk"}
+{"key":"1067","src":"38a60d5578d8b0ea","status":"draft","text":"Karakter yang dilarang masuk ke propertimu ditampilkan di daftar Karakter yang Dilarang Masuk. Pemegang Hak Utama dan Sekunder bisa membuka daftar ini dengan memilih “Karakter yang Dilarang Masuk” dari jendela Hak Pemilik Estate.<br><br>Untuk melarang karakter masuk ke propertimu, kamu harus berada di estate-mu dan memiliki hak yang diperlukan. Jadikan karakter itu target dan pilih “Larang Masuk Properti” dari subperintah, lalu pilih “Daftarkan Larangan Masuk”.<br><br>Karakter akan tetap ada di daftar Karakter yang Dilarang Masuk selama 10 hari. Selama itu, mereka tidak bisa masuk ke estate hall atau kebunmu.<br><br>Pemegang Hak Utama bisa menghapus karakter dari daftar ini kapan pun mereka mau."}
+{"key":"1068","src":"cb47953751a740ce","status":"draft","text":"Rujukan Daftar Hitam"}
+{"key":"1069","src":"2fcb959781dabca8","status":"draft","text":"Rujukan daftar hitam adalah fitur yang otomatis melarang karakter di daftar hitam pemegang hak masuk ke properti. Saat Pemegang Hak Utama atau Sekunder yang mengaktifkan pengaturan ini berada di estate, karakter di daftar hitamnya tidak bisa masuk ke properti, dan akan otomatis didaftarkan ke daftar Karakter yang Dilarang Masuk jika mencoba masuk.<br><br>Pengaturan ini bisa diaktifkan atau dinonaktifkan dengan kotak centang di sebelah kiri nama karakter di “Pengaturan Pemegang Hak”."}
+{"key":"1070","src":"a0c002f91bf98dba","status":"draft","text":"Pengecualian"}
+{"key":"1072","src":"2995dcd05c856a95","status":"draft","text":"Desain Interior"}
+{"key":"1073","src":"13753e6f6f75a423","status":"draft","text":"Renovasi interior estate dengan fitur desain interior.<br><br>Dari menu Sosial, pilih “Perumahan”, lalu “Desain Interior” untuk membuka jendelanya, tempat kamu bisa memilih gaya interior yang diinginkan.<br><br>Setelah diterapkan, semua yang ada di dalam estate akan berubah, kecuali wallpaper, lantai, dan lampu langit-langit. Perhatikan bahwa denah lantai, termasuk posisi tangga, juga bisa berubah."}
+{"key":"1074","src":"e0cdd07f6a270b82","status":"draft","text":"Syarat"}
+{"key":"1075","src":"033091f2a61a5f28","status":"draft","text":"Desain interior cottage, house, dan mansion bisa diubah.<br><br>Agar gaya interior baru bisa diterapkan, semua perabot yang terpasang akan dipindahkan ke gudang. Proses desain interior tidak bisa diselesaikan jika ruang di gudang tidak cukup.<br><br>Selain itu, desain interior tidak bisa diubah dalam lima belas hari menjelang pembongkaran otomatis estate.<br><br><colortype(500)><edgecolortype(501)>※Desain interior apartemen dan kamar pribadi tidak bisa diubah.<edgecolortype(0)><colortype(0)>"}
+{"key":"1076","src":"ca5839e38a15433e","status":"draft","text":"Izin"}
+{"key":"1077","src":"6579018e937ff661","status":"draft","text":"Desain interior estate hanya bisa diubah oleh pemain yang memiliki izin yang diperlukan.<br><br>Estate Free Company: Anggota yang memiliki izin renovasi hall sekaligus izin penempatan perabot bisa mengubah desain interior estate.<br><br>Estate Pribadi: Selain pemilik, penyewa yang memiliki izin untuk menambah, melepas, atau mengubah posisi/warna perabot atau dinding estate bisa mengubah desain interior estate."}
+{"key":"1078","src":"a2d9e9082857f2ca","status":"draft","text":"<icon2(10)>Subperintah　<icon2(11)>Percepat Kursor"}
+{"key":"1079","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}

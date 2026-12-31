@@ -1,0 +1,39 @@
+{"key":"1","src":"1c80eff13d8d42f6","status":"draft","text":"Memengaruhi damage fisik dari senjata Gladiator, Marauder, Dark Knight, Gunbreaker, Pugilist, Lancer, Samurai, Reaper, Beastmaster, Thaumaturge, Arcanist, Red Mage, Pictomancer, Blue Mage, Conjurer, Astrologian, dan Sage."}
+{"key":"2","src":"42340786c7880c9d","status":"draft","text":"Memengaruhi damage fisik dari senjata Rogue, Viper, Archer, Machinist, dan Dancer."}
+{"key":"3","src":"cc5c1bb7b20d168e","status":"draft","text":"Memengaruhi HP maksimum."}
+{"key":"4","src":"a1487b0778385d06","status":"draft","text":"Memengaruhi potensi sihir serangan jika role-mu DPS."}
+{"key":"5","src":"0571b3659f7415e2","status":"draft","text":"Memengaruhi potensi sihir pemulihan. Juga memengaruhi potensi sihir serangan jika role-mu Healer."}
+{"key":"6","src":"e1062134544df4b8","status":"draft","text":"Memengaruhi pemulihan MP. Laju pemulihannya ditentukan oleh Piety. Hanya berlaku saat bertarung dan jika role-mu Healer."}
+{"key":"19","src":"7819bf0e0f60a6fa","status":"draft","text":"Memengaruhi jumlah damage fisik dan sihir yang diberikan dan diterima, serta HP yang dipulihkan. Makin tinggi nilainya, makin besar damage yang diberikan, makin banyak HP yang dipulihkan, dan makin kecil damage yang diterima. Hanya berlaku jika role-mu Tank."}
+{"key":"20","src":"c3def0dc42243a24","status":"draft","text":"Memengaruhi jumlah damage yang diberikan serangan fisik. Makin tinggi nilainya, makin besar damage yang diberikan."}
+{"key":"21","src":"7ddf2acf0eed9ee3","status":"draft","text":"Memengaruhi jumlah damage yang diterima dari serangan fisik. Makin tinggi nilainya, makin kecil damage yang diterima."}
+{"key":"22","src":"7d189e04757956ad","status":"draft","text":"Memengaruhi peluang serangan fisik dan sihirmu menjadi direct hit, yang damage-nya sedikit lebih besar daripada serangan biasa. Makin tinggi nilainya, makin sering seranganmu menjadi direct hit. Nilai yang lebih tinggi juga memperbesar damage aksi yang pasti menghasilkan direct hit."}
+{"key":"24","src":"778caae106cf53dd","status":"draft","text":"Memengaruhi jumlah damage yang diterima dari serangan sihir. Makin tinggi nilainya, makin kecil damage yang diterima."}
+{"key":"27","src":"ffedd0c2f0ac62e6","status":"draft","text":"Memengaruhi jumlah damage fisik dan sihir yang diberikan, serta HP yang dipulihkan. Makin tinggi nilainya, makin sering seranganmu menjadi critical hit/makin tinggi potensi critical hit."}
+{"key":"29","src":"8d36736f05418bb6","status":"draft","text":"Mengurangi damage dari serangan tebasan."}
+{"key":"30","src":"7ee27683fbcb423a","status":"draft","text":"Mengurangi damage dari serangan tusukan."}
+{"key":"31","src":"2276ef4a6034cccb","status":"draft","text":"Mengurangi damage dari serangan tumpul."}
+{"key":"33","src":"596398dd75b57cd2","status":"draft","text":"Memengaruhi jumlah damage yang diberikan serangan sihir."}
+{"key":"34","src":"3fe53135381058e8","status":"draft","text":"Memengaruhi jumlah HP yang dipulihkan sihir pemulihan."}
+{"key":"37","src":"3c2d032084af11ed","status":"draft","text":"Mengurangi damage elemen api."}
+{"key":"38","src":"f9f64825a38ab578","status":"draft","text":"Mengurangi damage elemen es."}
+{"key":"39","src":"59b5411397ef05e0","status":"draft","text":"Mengurangi damage elemen angin."}
+{"key":"40","src":"3e24d648735f6cab","status":"draft","text":"Mengurangi damage elemen tanah."}
+{"key":"41","src":"8239047874b19da0","status":"draft","text":"Mengurangi damage elemen petir."}
+{"key":"42","src":"3f49b00408dcaf27","status":"draft","text":"Mengurangi damage elemen air."}
+{"key":"44","src":"b77131b1d7302981","status":"draft","text":"Memengaruhi jumlah damage yang diberikan serangan fisik dan sihir, serta jumlah HP yang dipulihkan spell pemulihan."}
+{"key":"45","src":"a90a77f6fd4a184b","status":"draft","text":"Memengaruhi waktu cast dan cooldown, serta potensi damage over time, untuk weaponskill dan auto-attack. Makin tinggi nilainya, makin singkat waktunya/makin tinggi potensinya."}
+{"key":"46","src":"8038565887524e49","status":"draft","text":"Memengaruhi waktu cast dan cooldown spell. Makin tinggi nilainya, makin singkat waktunya. Juga memengaruhi potensi damage over time atau healing over time dari spell."}
+{"key":"48","src":"921cb0e5263b1e9c","status":"draft","text":"Di PvP, menggantikan pertahanan fisik dan sihir dalam menentukan damage yang diberikan pemain lain. Juga memengaruhi jumlah damage yang diberikan kepada pemain lain."}
+{"key":"57","src":"318af611f98a5eca","status":"draft","text":"Mempersingkat durasi Slow."}
+{"key":"60","src":"d41e2636e8554f0e","status":"draft","text":"Mempersingkat durasi Silence."}
+{"key":"61","src":"765259fb06153b7f","status":"draft","text":"Mempersingkat durasi Blind."}
+{"key":"62","src":"a356ce33a36eefcb","status":"draft","text":"Mempersingkat durasi Poison."}
+{"key":"63","src":"63893367e308aea7","status":"draft","text":"Mempersingkat durasi Stun."}
+{"key":"64","src":"e3a1a29d7e7216e6","status":"draft","text":"Mempersingkat durasi Sleep."}
+{"key":"65","src":"8bc91f205502de85","status":"draft","text":"Mempersingkat durasi Bind."}
+{"key":"66","src":"88c0b890d20b87ef","status":"draft","text":"Mempersingkat durasi Heavy."}
+{"key":"70","src":"f47bb10ad7fb7fdd","status":"draft","text":"Memengaruhi jumlah progress yang dicapai dalam satu langkah synthesis."}
+{"key":"71","src":"f8010f3180bc1c6f","status":"draft","text":"Memengaruhi jumlah quality yang bertambah dalam satu langkah synthesis."}
+{"key":"72","src":"cf44007c8a28ac0e","status":"draft","text":"Memengaruhi peluang berhasil mendapatkan item saat gathering."}
+{"key":"73","src":"a60b22bb962549aa","status":"draft","text":"Memengaruhi jumlah item yang didapat saat gathering sebagai Botanist atau Miner, serta ukuran ikan saat memancing atau spearfishing."}

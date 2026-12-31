@@ -1,0 +1,81 @@
+{"key":"1","src":"1b9206a6f303f546","status":"draft","text":"Menghunus atau menyarungkan senjata utamamu."}
+{"key":"2","src":"55336ee8326db60d","status":"draft","text":"Menampilkan informasi penting tentang karaktermu, termasuk atribut, perlengkapan yang dipakai, gelar, dan lainnya."}
+{"key":"3","src":"68fab1d06cd47aaa","status":"draft","text":"Melihat dan mengatur aksi dan pasif yang dimiliki karaktermu, serta memasangnya di hotbar."}
+{"key":"4","src":"f00aba66168b3275","status":"draft","text":"Menampilkan daftar semua quest, levequest, dan company mission yang sedang berjalan maupun yang sudah selesai. Dari daftar ini kamu bisa melihat tujuan dan lokasinya, serta membatalkannya."}
+{"key":"5","src":"89b3a0721008bbc6","status":"draft","text":"Menampilkan sisa waktu berbagai kegiatan, seperti quest harian allied society dan pembagian jatah levequest."}
+{"key":"6","src":"21239d0fc239776b","status":"draft","text":"Menampilkan daftar pencapaian dalam game beserta syarat untuk mendapatkannya."}
+{"key":"7","src":"cb26dbf8ca79bde2","status":"draft","text":"Menampilkan informasi item yang pernah kamu kumpulkan, serta lokasi menambang dan menebang menurut area."}
+{"key":"8","src":"8418f361401d9181","status":"draft","text":"Menampilkan daftar sasaran buruan untuk Disciple of War dan Disciple of Magic, termasuk habitat monster, jumlah yang sudah dikalahkan, dan EXP yang didapat."}
+{"key":"9","src":"4918a457386ac6ce","status":"draft","text":"Membuka jendela crafting, tempat kamu memilih item yang ingin dibuat."}
+{"key":"10","src":"f5bf949ee53fa615","status":"draft","text":"Menampilkan daftar semua crystal dan item di inventarismu. Dari daftar ini, item bisa dipakai, digunakan, dibuang, atau diurutkan."}
+{"key":"11","src":"9b53f9642ab215ee","status":"draft","text":"Menampilkan daftar item yang hanya digunakan dalam quest tertentu. Jika quest dibatalkan, semua item penting yang terkait akan dibuang."}
+{"key":"12","src":"b8147583a12e09e0","status":"draft","text":"Menampilkan daftar anggota party-mu saat ini. Dari daftar ini kamu bisa mengubah urutan anggota. Jika kamu leader, kamu juga bisa mengeluarkan pemain lain atau membubarkan party."}
+{"key":"13","src":"f9639403160b458d","status":"draft","text":"Menampilkan daftar pemain di daftar temanmu. Dari daftar ini kamu bisa mengirim pesan /tell atau mengundang pemain ke party."}
+{"key":"14","src":"29ee56c00a3d5121","status":"draft","text":"Menampilkan daftar pemain yang kamu masukkan ke daftar hitam. Karakter dan pesan mereka disembunyikan, dan mereka juga tidak bisa bertukar barang denganmu atau mengundangmu ke party."}
+{"key":"15","src":"18791b343fc0934c","status":"draft","text":"Mencari pemain lain berdasarkan nama, class, level, status online, dan lainnya."}
+{"key":"16","src":"b339a3044d489a15","status":"draft","text":"Membuka peta lokasimu saat ini. Peta memuat informasi tentang anggota party, aetheryte, toko, guild, dan tujuan quest. Peta juga bisa diperbesar, diperkecil, atau diganti dengan peta wilayah atau peta dunia."}
+{"key":"17","src":"037cf1140a007349","status":"draft","text":"Menampilkan daftar emote yang tersedia. Emote bisa digunakan langsung dari daftar atau dipasang di hotbar."}
+{"key":"18","src":"f040e3447ecaca0f","status":"draft","text":"Menandai target dengan berbagai tanda agar lebih mudah dibedakan oleh anggota party dan alliance."}
+{"key":"19","src":"6d156afe17185a08","status":"draft","text":"Mengatur pengaturan sistem, seperti grafis, suara, fungsi <if([gnum75>0],controller,gamepad)>, dan lainnya."}
+{"key":"20","src":"34c911df91c25ab4","status":"draft","text":"Menetapkan tombol keyboard untuk berbagai fungsi game agar sesuai dengan gaya bermainmu."}
+{"key":"21","src":"d465daed23c7a00a","status":"draft","text":"Membuat dan menyimpan makro berisi beberapa langkah untuk menjalankan perintah rumit dengan satu tombol. Makro bisa diberi ikon dan dipasang di hotbar agar mudah dijangkau."}
+{"key":"22","src":"41922fda5ffc662b","status":"draft","text":"Mengatur posisi, ukuran, dan tampilan semua komponen antarmuka, lalu menyimpannya sebagai templat."}
+{"key":"23","src":"78fcd3dd0159231b","status":"draft","text":"Log out dan kembali ke layar judul."}
+{"key":"24","src":"a5efe44d39be4ec5","status":"draft","text":"Log out dan keluar dari game."}
+{"key":"25","src":"7ad85d8fe2c6233a","status":"draft","text":"Menampilkan perlengkapan yang tersimpan di Peti Perlengkapan. Semua perlengkapan yang didapat otomatis masuk ke sana dan diurutkan menurut jenisnya. Dari sini perlengkapan bisa dipakai, diperbaiki, atau dikembalikan ke inventaris."}
+{"key":"27","src":"31143260a913b054","status":"draft","text":"Membuka jendela Free Company, tempat kamu bisa melihat informasi company, membaca dan meninggalkan pesan, serta menjalankan perintah company."}
+{"key":"28","src":"8e6175a594c4be71","status":"draft","text":"Menampilkan daftar semua anggota linkshell dari semua linkshell-mu."}
+{"key":"29","src":"61b605692c2c8cbc","status":"draft","text":"Menampilkan informasi tangkapanmu sebelumnya, serta lokasi memancing menurut area."}
+{"key":"30","src":"0e3b15cb963e5d3f","status":"draft","text":"Menampilkan daftar semua tutorial Bantuan Aktif yang pernah kamu lihat."}
+{"key":"31","src":"e3ded8d12ce0538d","status":"draft","text":"Menampilkan daftar quest dan duty di sekitar yang sedang tersedia."}
+{"key":"32","src":"0ccc7cdcfa49b468","status":"draft","text":"Mencari jawaban atas pertanyaan umum, melaporkan masalah, dan membaca pesan dari tim dukungan FINAL FANTASY XIV."}
+{"key":"33","src":"fabacd32c7a3f916","status":"draft","text":"Mencari dan mengikuti duty solo maupun party, seperti instanced raid dan guildhest, tanpa harus mengumpulkan party sendiri."}
+{"key":"34","src":"76152740d0fa3560","status":"draft","text":"Mengatur pengaturan karakter, seperti jenis kamera, cara memilih target, perintah hotbar, dan preferensi chat log."}
+{"key":"35","src":"72b773f6054f8793","status":"draft","text":"Langsung berpindah ke aetheryte mana pun yang sudah pernah kamu selaraskan. Biayanya ditarik saat kamu tiba."}
+{"key":"36","src":"e4c6d1ea55f570c1","status":"draft","text":"Langsung kembali ke home point-mu saat ini (atau titik awal dungeon). Tidak ada biaya aetheryte, tetapi spell ini hanya bisa digunakan sekali setiap 15 menit (waktu Bumi)."}
+{"key":"37","src":"074810146d55822c","status":"draft","text":"Menampilkan perjanjian lisensi pengguna akhir FINAL FANTASY XIV."}
+{"key":"41","src":"7b7bd52b97bea4e4","status":"draft","text":"Menampilkan rincian semua ikan yang pernah kamu tangkap, tempat menangkapnya, dan rekor pribadimu."}
+{"key":"42","src":"449b4a04d2564843","status":"draft","text":"Menampilkan informasi companion yang bisa kamu panggil, termasuk level, class, dan aksi yang tersedia."}
+{"key":"44","src":"4beed2298acac776","status":"draft","text":"Membuka jendela Housing, tempat kamu bisa melihat dan mengelola estate-mu."}
+{"key":"56","src":"0f5c39d36087ee1f","status":"draft","text":"Melihat informasi PvP karaktermu, seperti peringkat dan catatan performa, serta memasang aksi PvP di hotbar."}
+{"key":"57","src":"d446523431e4cd9e","status":"draft","text":"Mencari dan merekrut anggota party berdasarkan syarat yang ditentukan."}
+{"key":"58","src":"6c3285ee1c37b94d","status":"draft","text":"Memasang penanda untuk memandu anggota party dan alliance ke suatu tujuan."}
+{"key":"59","src":"38ec0bf6329e4afe","status":"draft","text":"Memastikan kesiapan anggota party dan/atau alliance lainnya."}
+{"key":"60","src":"c7d5ec179c6b2c1b","status":"draft","text":"Menampilkan daftar tantangan yang bisa kamu kerjakan, beserta kemajuan dan hadiahnya. Kemajuan di setiap kategori direset setiap hari <setresettime(17,2)><switch(t_wday,Minggu,Senin,Selasa,Rabu,Kamis,Jumat,Sabtu)> pukul <if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
+{"key":"61","src":"bb292b2127e8cdee","status":"draft","text":"Menampilkan informasi lengkap tentang mount yang kamu miliki."}
+{"key":"62","src":"3b3dbeb8200b7154","status":"draft","text":"Menampilkan informasi lengkap tentang minion yang kamu kumpulkan."}
+{"key":"64","src":"eabeaf8bf63070d9","status":"draft","text":"Menampilkan informasi tentang vista pemandangan."}
+{"key":"65","src":"2364a4e0f5dccb99","status":"draft","text":"Menampilkan berbagai informasi tentang Gold Saucer, termasuk MGP yang dimiliki, waktu undian Cactpot, hasil turnamen Triple Triad, isi deck pribadi, pengaturan hotbar Lord of Verminion dan Doman mahjong, serta status race chocobo."}
+{"key":"66","src":"df79392568b83843","status":"draft","text":"Menampilkan informasi semua mata uang yang dimiliki."}
+{"key":"67","src":"84de8bfa6a2e31b2","status":"draft","text":"Menampilkan informasi penyelarasan aether current."}
+{"key":"68","src":"8409df36cb3c8b0f","status":"draft","text":"Membuka menu untuk mengakses the Lodestone, situs resmi FINAL FANTASY XIV."}
+{"key":"69","src":"15552c16321dcc86","status":"draft","text":"Menampilkan informasi orchestrion roll yang dimiliki."}
+{"key":"70","src":"0f13ccea9749719d","status":"draft","text":"Memberi akses ke Hall of the Novice dan latihannya, yang mengajarkan dasar pertarungan untuk role tank, healer, dan DPS kepada Disciple of War dan Disciple of Magic baru."}
+{"key":"72","src":"ac4fe5b9477c7975","status":"draft","text":"Menantang raid tingkat tinggi terbaru. Pengaturan pencariannya memungkinkan pemain solo atau party yang belum memenuhi jumlah minimum dipertemukan dengan pemain bertujuan sama."}
+{"key":"73","src":"438d9a3e88971f00","status":"draft","text":"Mengatur dan menampilkan hitungan mundur yang terlihat oleh semua anggota party dan alliance."}
+{"key":"74","src":"0cae3e70114a5271","status":"draft","text":"Menampilkan daftar pemain yang baru-baru ini satu party denganmu. Pemain di daftar ini bisa ditambahkan ke daftar teman."}
+{"key":"75","src":"ee844d5b41671daf","status":"draft","text":"Menampilkan kecepatan gerak mount di setiap area."}
+{"key":"76","src":"d697d07a238e21b6","status":"draft","text":"Melihat rekaman duty dan mengatur Perekam Duty."}
+{"key":"77","src":"4c9d8742071e9ea4","status":"draft","text":"Menampilkan daftar semua item di Tas Pelana Chocobo-mu. Dari daftar ini, item bisa dipindahkan ke inventarismu atau inventaris retainer. Tidak bisa diakses selama mengikuti instanced duty."}
+{"key":"78","src":"71c02dfd8603ba78","status":"draft","text":"Menampilkan informasi tim PvP-mu."}
+{"key":"79","src":"f2aa6e4c5d009ff7","status":"draft","text":"Memastikan kesiapan anggota party dan/atau alliance lainnya sebelum merekam duty. Hanya bisa digunakan di dalam duty yang bisa direkam."}
+{"key":"80","src":"e19666ca21788753","status":"draft","text":"Membuat linkshell lintas world, melihat statusnya, dan mengundang pemain ke party lintas world."}
+{"key":"81","src":"27c8ca6fc9356514","status":"draft","text":"Menampilkan semua spell blue magic yang sudah dipelajari. Di sini spell bisa ditambahkan ke atau dihapus dari Aksi Aktif."}
+{"key":"82","src":"77717d81771640a1","status":"draft","text":"Membentuk party berisi sekutu NPC phantasmal untuk menantang instanced dungeon."}
+{"key":"84","src":"463a8b8b64483da8","status":"draft","text":"Menampilkan kemajuan FATE Bersama di wilayah yang memilikinya, termasuk peringkat dan jumlah FATE yang diselesaikan dengan nilai tertinggi."}
+{"key":"85","src":"84fff3d91e2413f4","status":"draft","text":"Membuat fellowship dan melihat statusnya."}
+{"key":"86","src":"e179ad8dea0701b6","status":"draft","text":"Melihat daftar fellowship yang sedang merekrut anggota dan bergabung dengannya."}
+{"key":"87","src":"7af309a2cce702d6","status":"draft","text":"Menampilkan berbagai koleksi menarik yang dikumpulkan selama petualanganmu."}
+{"key":"88","src":"eb730f8d068ec11a","status":"draft","text":"Memainkan ulang quest favoritmu pada level saat ini."}
+{"key":"89","src":"4798812829eb7d52","status":"draft","text":"Menampilkan daftar aksesori fashion yang tersedia."}
+{"key":"90","src":"3a360d33218810b9","status":"draft","text":"Menampilkan daftar situs resmi FINAL FANTASY XIV."}
+{"key":"91","src":"7ff494701acab74e","status":"draft","text":"Membentuk party berisi NPC pendukung untuk menantang instanced dungeon."}
+{"key":"92","src":"b3f199e84b20c7da","status":"draft","text":"Melihat galeri potretmu atau mengubah potret untuk setiap gear set."}
+{"key":"93","src":"d85b8d5c7b834ea3","status":"draft","text":"Mengubah tampilan dan isi profilmu untuk dibagikan ke petualang lain."}
+{"key":"94","src":"1571282938f2153a","status":"draft","text":"Mengikuti variant dungeon dan criterion dungeon, serta mengatur pengaturan dungeon. Lihat juga catatan unsur cerita yang ditemukan di variant dungeon."}
+{"key":"95","src":"ac359b24240f2d33","status":"draft","text":"Memilih jenis dan gaya aksesori wajah yang dipakai karaktermu."}
+{"key":"96","src":"2e1deb161fee6c8e","status":"draft","text":"Menampilkan daftar pemain yang kamu masukkan ke daftar bisu. Pesan dari karakter mereka akan disembunyikan."}
+{"key":"97","src":"dc25e690022e5c37","status":"draft","text":"Menampilkan daftar kata di Filter Kata. Dari daftar ini kamu bisa menambah, menghapus, atau mengubah kata yang disaring dari chat log."}
+{"key":"98","src":"c18c190a8c50ec42","status":"draft","text":"Melihat dan membuat papan strategi untuk membantu menaklukkan duty yang sulit."}
+{"key":"99","src":"af2db31f5a674731","status":"draft","text":"Menyimpan sementara pengaturan hotbar dan konfigurasi untuk digunakan di karakter lain."}
+{"key":"100","src":"2c282c0e14b78c47","status":"draft","text":"Menampilkan semua beast yang ditangkap. Di sini beast bisa dipasang ke atau dilepas dari battlehorn-mu."}

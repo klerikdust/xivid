@@ -32,6 +32,9 @@ internal static partial class Corpus
     /// <summary>Put before a draft when drafts are marked. The game's own texts use it, so its fonts have it.</summary>
     public const string DraftMark = "※ ";
 
+    /// <summary>How many texts of a row any list or quest needs, counted from the first.</summary>
+    private const int MostTexts = 5;
+
     /// <summary>The key of a quest's title. The game gives keys only to the lines inside a quest.</summary>
     private const string TitleKey = "TITLE";
 
@@ -51,6 +54,85 @@ internal static partial class Corpus
         ["AozActionTransient.Details"] = new("AozActionTransient", 0, TextKind.Spellbook, "Action") { NamesBy = "AozAction" },
         ["Addon.SkillTooltip"] = new("Addon", 0, TextKind.SkillLabel, "Addon"),
         ["ActionCategory"] = new("ActionCategory", 0, TextKind.SkillLabel, "ActionCategory"),
+        ["GeneralAction"] = new("GeneralAction", 1, TextKind.SkillDescription, "GeneralAction"),
+        ["BgcArmyActionTransient"] = new("BgcArmyActionTransient", 0, TextKind.SkillDescription, "BgcArmyAction"),
+        ["Addon.ActionsWindow"] = new("Addon", 0, TextKind.ActionsWindow, "Addon"),
+        ["ClassJobActionUICategory"] = new("ClassJobActionUICategory", 0, TextKind.ActionsWindow, "ClassJobActionUICategory"),
+        ["ClassJobActionUICategory.Details"] = new("ClassJobActionUICategory", 1, TextKind.ActionsWindow, "ClassJobActionUICategory"),
+        ["MainCommandCategory"] = new("MainCommandCategory", 0, TextKind.ActionsWindow, "MainCommandCategory"),
+        ["MainCommand"] = new("MainCommand", 1, TextKind.ActionsWindow, "MainCommand"),
+        ["ExtraCommand"] = new("ExtraCommand", 1, TextKind.ActionsWindow, "ExtraCommand"),
+        ["MainCommand.Names"] = new("MainCommand", 0, TextKind.ActionsWindow, "MainCommand"),
+        ["ExtraCommand.Names"] = new("ExtraCommand", 0, TextKind.ActionsWindow, "ExtraCommand"),
+        ["BgcArmyAction"] = new("BgcArmyAction", 0, TextKind.ActionsWindow, "BgcArmyAction"),
+        ["Perform"] = new("Perform", 1, TextKind.ActionsWindow, "Perform") { NameText = 1 },
+        ["Addon"] = Interface("Addon"),
+        ["AchievementCategory"] = Interface("AchievementCategory"),
+        ["AchievementKind"] = Interface("AchievementKind"),
+        ["AddonTransient"] = Interface("AddonTransient"),
+        ["BannerObtainHintType"] = Interface("BannerObtainHintType"),
+        ["BaseParam"] = Interface("BaseParam", 1),
+        ["CharaCardDesignCategory"] = Interface("CharaCardDesignCategory"),
+        ["CharaCardPlayStyle"] = Interface("CharaCardPlayStyle"),
+        ["ChatBubbleType"] = Interface("ChatBubbleType"),
+        ["CircleActivity"] = Interface("CircleActivity"),
+        ["ColorFilter"] = Interface("ColorFilter"),
+        ["CompanionMove"] = Interface("CompanionMove"),
+        ["CompanyAction"] = Interface("CompanyAction", 1),
+        ["ConfigKey"] = Interface("ConfigKey", 1),
+        ["ContentRoulette"] = Interface("ContentRoulette", 3),
+        ["ContentRoulette.Types"] = Interface("ContentRoulette", 4),
+        ["ContentsNote"] = Interface("ContentsNote", 1),
+        ["ContentsNoteCategory"] = Interface("ContentsNoteCategory"),
+        ["DisposalShopFilterType"] = Interface("DisposalShopFilterType"),
+        ["EmoteCategory"] = Interface("EmoteCategory"),
+        ["FCActivity"] = Interface("FCActivity"),
+        ["FCActivityCategory"] = Interface("FCActivityCategory"),
+        ["FCAuthority"] = Interface("FCAuthority"),
+        ["FCAuthorityCategory"] = Interface("FCAuthorityCategory"),
+        ["FCProfile"] = Interface("FCProfile"),
+        ["FCReputation"] = Interface("FCReputation"),
+        ["FCRights"] = Interface("FCRights", 1),
+        ["FCRights.Names"] = Interface("FCRights"),
+        ["FieldMarker"] = Interface("FieldMarker"),
+        ["FurnitureCatalogCategory"] = Interface("FurnitureCatalogCategory"),
+        ["GCShopItemCategory"] = Interface("GCShopItemCategory"),
+        ["GroupPoseStampCategory"] = Interface("GroupPoseStampCategory"),
+        ["GuidePageString"] = Interface("GuidePageString"),
+        ["GuideTitle"] = Interface("GuideTitle"),
+        ["HousingAppeal"] = Interface("HousingAppeal"),
+        ["HousingMateAuthority"] = Interface("HousingMateAuthority"),
+        ["HousingPlacement"] = Interface("HousingPlacement"),
+        ["HousingUnplacement"] = Interface("HousingUnplacement"),
+        ["HowToCategory"] = Interface("HowToCategory"),
+        ["Hud"] = Interface("Hud"),
+        ["ItemSearchCategory"] = Interface("ItemSearchCategory"),
+        ["ItemSpecialBonus"] = Interface("ItemSpecialBonus"),
+        ["ItemSpecialBonus.Sets"] = Interface("ItemSpecialBonus", 1),
+        ["ItemUICategory"] = Interface("ItemUICategory"),
+        ["JournalSection"] = Interface("JournalSection"),
+        ["LogFilter"] = Interface("LogFilter"),
+        ["Marker"] = Interface("Marker"),
+        ["MateAuthorityCategory"] = Interface("MateAuthorityCategory"),
+        ["MinionSkillType"] = Interface("MinionSkillType"),
+        ["MultipleHelp"] = Interface("MultipleHelp"),
+        ["MultipleHelpString"] = Interface("MultipleHelpString", 1),
+        ["MultipleHelpString.Titles"] = Interface("MultipleHelpString"),
+        ["NotebookDivisionCategory"] = Interface("NotebookDivisionCategory"),
+        ["OrchestrionCategory"] = Interface("OrchestrionCategory"),
+        ["PerformTransient"] = Interface("PerformTransient"),
+        ["QuestRedoChapterUITab"] = Interface("QuestRedoChapterUITab"),
+        ["TofuEditParam"] = Interface("TofuEditParam"),
+        ["TofuObjectCategory"] = Interface("TofuObjectCategory"),
+        ["TofuPreset"] = Interface("TofuPreset"),
+        ["TofuPresetCategory"] = Interface("TofuPresetCategory"),
+        ["WebGuidance"] = Interface("WebGuidance", 2),
+        ["XBMActionEffectType"] = Interface("XBMActionEffectType"),
+        ["XBMActionTarget"] = Interface("XBMActionTarget"),
+        ["XBMElement"] = Interface("XBMElement"),
+        ["XBMItemType"] = Interface("XBMItemType"),
+        ["XBMScoreBonus"] = Interface("XBMScoreBonus", 1),
+        ["LogMessage"] = Interface("LogMessage") with { Kind = TextKind.Notification },
     };
 
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web)
@@ -66,12 +148,17 @@ internal static partial class Corpus
     private sealed record Entry(string Key, string Src, LineStatus Status, string Text);
 
     /// <param name="Text">Which of a row's texts is translated.</param>
-    /// <param name="Names">The list whose first text is the name of what the text describes, in the row with the same number.</param>
-    private sealed record GameList(string Sheet, int Text, TextKind Kind, string Names)
+    /// <param name="Names">The list with the name of what the text describes, in the row with the same number. Null for texts that describe nothing.</param>
+    private sealed record GameList(string Sheet, int Text, TextKind Kind, string? Names)
     {
         /// <summary>The list whose first column gives the row in "Names", where that is not the same number.</summary>
         public string? NamesBy { get; init; }
+
+        /// <summary>Which text of the row in "Names" is the name.</summary>
+        public int NameText { get; init; }
     }
+
+    private static GameList Interface(string sheet, int text = 0) => new(sheet, text, TextKind.Interface, null);
 
     private sealed record GameText(string Sheet, uint Row, int Offset, ReadOnlySeString English)
     {
@@ -236,12 +323,17 @@ internal static partial class Corpus
         RawRow? Row(string sheet, uint id) => excel.GetSheet<RawRow>(Language.English, sheet).TryGetRow(id, out var row) ? row : null;
         string Name(uint id)
         {
+            if (from.Names is null)
+            {
+                return "";
+            }
+
             if (from.NamesBy is not null)
             {
                 id = Row(from.NamesBy, id) is { } link ? Convert.ToUInt32(link.ReadColumn(0), CultureInfo.InvariantCulture) : 0;
             }
 
-            return Row(from.Names, id) is { } row ? FirstTexts(row, from.Names)[0].English.ExtractText() : "";
+            return Row(from.Names, id) is { } row ? FirstTexts(row, from.Names)[from.NameText].English.ExtractText() : "";
         }
 
         return new Source($"{pack.Expansion} / {pack.Group} / {pack.Name} ({list})", key =>
@@ -250,9 +342,9 @@ internal static partial class Corpus
                 : null);
     }
 
-    /// <summary>The first texts of a row, as many as any list or quest needs.</summary>
+    /// <summary>The first <see cref="MostTexts"/> texts of a row.</summary>
     private static GameText[] FirstTexts(RawRow row, string sheet)
-        => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(3)
+        => [.. row.Columns.Where(column => column.Type == ExcelColumnDataType.String).Take(MostTexts)
             .Select(column => new GameText(sheet, row.RowId, column.Offset, row.ReadString((nuint)column.Offset)))];
 
     internal static string Fingerprint(ReadOnlySpan<byte> english) => Convert.ToHexStringLower(SHA256.HashData(english))[..16];
@@ -289,6 +381,6 @@ internal static partial class Corpus
     [GeneratedRegex(@"(?<=(?<!\\)<)(?:-->|[a-z0-9]+)|\b[gl](?:num|str)\d+\b")]
     private static partial Regex CodePattern();
 
-    [GeneratedRegex(@"<(?:edge)?colortype\(\d+\)>")]
+    [GeneratedRegex(@"<(?:edge)?colortype\(\w+\)>")]
     private static partial Regex ColourPattern();
 }

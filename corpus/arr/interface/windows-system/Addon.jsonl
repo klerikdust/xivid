@@ -1,0 +1,1767 @@
+{"key":"71","src":"ccacb3b1f836d007","status":"draft","text":"Tutup Log Linkshell"}
+{"key":"72","src":"651afb7564699e27","status":"draft","text":"Buka Log Linkshell"}
+{"key":"386","src":"11cee93d699034d8","status":"draft","text":"Kecepatan　<if([gnum80==0],<if([gnum78==3],\\[shift+tab\\],\\[Shift+Tab\\])>,<if([gnum106==99],D-pad,)><icon2(3)>)>"}
+{"key":"400","src":"2f5ce050588c4953","status":"draft","text":"Makro"}
+{"key":"402","src":"33a9f6343f63e4c8","status":"draft","text":"Perintah Teks"}
+{"key":"403","src":"f12e2c9be9b1c548","status":"draft","text":"Kamus"}
+{"key":"404","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"405","src":"8618d2ff298c6396","status":"draft","text":"Makro #"}
+{"key":"550","src":"fda890cca34597b2","status":"draft","text":"Tata Letak HUD"}
+{"key":"552","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"553","src":"a0e0523193e4a450","status":"draft","text":"Semua Bawaan"}
+{"key":"554","src":"c36dc083f86880f8","status":"draft","text":"Elemen UI Saat Ini"}
+{"key":"555","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"556","src":"0df6f1cad36c49da","status":"draft","text":"Tampilkan"}
+{"key":"557","src":"c6a9d318b6d6dbdc","status":"draft","text":"Transparansi Pertarungan"}
+{"key":"558","src":"360d7fc4cfccf8af","status":"draft","text":"Transparansi Target"}
+{"key":"559","src":"e276f67d34f796e8","status":"draft","text":"Tingkat Transparansi Aktif"}
+{"key":"560","src":"039911d538d66f59","status":"draft","text":"Tingkat Transparansi Pasif"}
+{"key":"561","src":"f7b31efae6cce1e7","status":"draft","text":"Ukuran Elemen"}
+{"key":"562","src":"debe627f5546f94e","status":"draft","text":"Pulihkan tata letak HUD bawaan untuk slot ini?"}
+{"key":"563","src":"b5451ca24701c9a7","status":"draft","text":"Kenangan Era Silam"}
+{"key":"564","src":"652ac6326eebb8c2","status":"draft","text":"Senjata Kuno"}
+{"key":"567","src":"f51726a7d547b9e0","status":"draft","text":"Senjata Kuno - <switch(lnum1,Curtana,Spharai,Bravura,Gae Bolg,Artemis Bow,Thyrus,Stardust Rod)> (Tahap <num(lnum2)>)"}
+{"key":"570","src":"7c01fc23531cbfdf","status":"draft","text":"Riwayat Leve"}
+{"key":"572","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"573","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"574","src":"fac977d414ea5d43","status":"draft","text":"Guildleve"}
+{"key":"575","src":"9a7bff1e4a1e16f1","status":"draft","text":"Buang item perumahan."}
+{"key":"841","src":"5303db30974e06ee","status":"draft","text":"※Jendela Bantuan Aktif bisa dinonaktifkan di Pengaturan UI, dalam Konfigurasi Karakter."}
+{"key":"842","src":"97b6ab6b03470f0e","status":"draft","text":"<icon2(9)> Tutup"}
+{"key":"843","src":"196229e392c91617","status":"draft","text":"<icon2(5)>Gulir  <icon2(9)>Tutup"}
+{"key":"845","src":"1c256b947e3c2ae3","status":"draft","text":"<icon2(19)> Pilih"}
+{"key":"846","src":"5db8a0adc779d9d3","status":"draft","text":"<icon2(8)> Konfirmasi"}
+{"key":"847","src":"a89811cd4ee85be2","status":"draft","text":"Jendela Bantuan Aktif bisa diaktifkan lagi di Pengaturan UI, dalam Konfigurasi Karakter."}
+{"key":"848","src":"9bd75a3fb14a6e1d","status":"draft","text":"Pantulkan"}
+{"key":"943","src":"6941d6a9d5afe670","status":"draft","text":"Saat item terjual, kamu dikenai pajak <num(lnum1)>% (<kilo(lnum2,\\,)>)."}
+{"key":"944","src":"3058822a86106d71","status":"draft","text":"Tidak bisa diakses dalam mode gamepad."}
+{"key":"945","src":"f63fd06762da034a","status":"draft","text":"Jual item dalam daftar?"}
+{"key":"946","src":"1a83dec1476e4620","status":"draft","text":"Dijual"}
+{"key":"947","src":"e063cbea64ad3489","status":"draft","text":"Tidak Dijual"}
+{"key":"948","src":"a2bd48d5f8a650e6","status":"draft","text":"Retainer ini belum ditugaskan<br>ke market ward mana pun."}
+{"key":"949","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
+{"key":"980","src":"fb938701310c5386","status":"draft","text":"Item ditemukan!"}
+{"key":"983","src":"eb042d0661728d48","status":"draft","text":" (ditahan penuh)"}
+{"key":"1200","src":"b2a8c8dc81e01ebd","status":"draft","text":"Konfigurasi Log"}
+{"key":"1202","src":"2616ebeba6122cb2","status":"draft","text":"Tampilan Nama di Atas Kepala"}
+{"key":"1203","src":"4dd6ff92e0d9d761","status":"draft","text":"Ukuran Huruf"}
+{"key":"1204","src":"f8325cbc1cf755a9","status":"draft","text":"Tambah keterangan waktu ke pesan log."}
+{"key":"1205","src":"94d0301f19fec009","status":"draft","text":"Putar suara saat menerima tell."}
+{"key":"1206","src":"8faad7f060a175f2","status":"draft","text":"Tampilkan rincian lengkap damage weaponskill."}
+{"key":"1207","src":"e568ac40ab336c28","status":"draft","text":"Tampilkan log saat menerima pesan di tengah cutscene."}
+{"key":"1208","src":"62d0586ccf22af78","status":"draft","text":"Ekspor log."}
+{"key":"1209","src":"c664f14eaf4ed46c","status":"draft","text":"Filter Log"}
+{"key":"1210","src":"c664f14eaf4ed46c","status":"draft","text":"Filter Log"}
+{"key":"1213","src":"1b18ebbc3f490c84","status":"draft","text":"Pertarungan"}
+{"key":"1214","src":"fe02680f247961a1","status":"draft","text":"Pengumuman"}
+{"key":"1215","src":"68971283841aecdf","status":"draft","text":"Subjek"}
+{"key":"1216","src":"62a6da8735c18e2d","status":"draft","text":"Objek"}
+{"key":"1217","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"1218","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"1219","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"1220","src":"1577c25b682edaa8","status":"draft","text":"Atur Nama"}
+{"key":"1221","src":"44f5e3fbec57be75","status":"draft","text":"Komentar"}
+{"key":"1223","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"1224","src":"85c9c1c0c8f5ca42","status":"draft","text":"Filter Baru <sec(lnum1)>"}
+{"key":"1225","src":"8cbca704dee81670","status":"draft","text":"Preset Umum"}
+{"key":"1226","src":"199d70fdba4d75b6","status":"draft","text":"Preset Pertarungan"}
+{"key":"1227","src":"08b041935798fbf6","status":"draft","text":"Kamu"}
+{"key":"1228","src":"77f43ed78d7e7837","status":"draft","text":"Anggota Party"}
+{"key":"1229","src":"cbfa026ed9f0ea54","status":"draft","text":"Anggota Alliance"}
+{"key":"1230","src":"8f7cf627722eea0c","status":"draft","text":"Pemain Lain"}
+{"key":"1231","src":"ed202bcfa67e3479","status":"draft","text":"Musuh yang Dilawan"}
+{"key":"1232","src":"709c32aa0f580db4","status":"draft","text":"Musuh yang Tidak Dilawan"}
+{"key":"1234","src":"8e00cdf71fa7cc76","status":"draft","text":"Nama Lengkap"}
+{"key":"1235","src":"603945f04ce00d1c","status":"draft","text":"Nama Belakang Disingkat"}
+{"key":"1236","src":"ac38b0f5dd89f87c","status":"draft","text":"Nama Depan Disingkat"}
+{"key":"1237","src":"314bf1e4823cbf28","status":"draft","text":"Inisial"}
+{"key":"1238","src":"b54082be3504d2af","status":"draft","text":"Waktu Lokal"}
+{"key":"1239","src":"81bfec2876b3cde3","status":"draft","text":"Waktu Server"}
+{"key":"1240","src":"790eadec7562283a","status":"draft","text":"Format 24 Jam"}
+{"key":"1241","src":"cb7622f72133eb7e","status":"draft","text":"Format 12 Jam"}
+{"key":"1242","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"1243","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"1244","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"1245","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"1246","src":"24b33eacf73c1aff","status":"draft","text":"Tipe 5"}
+{"key":"1247","src":"832b14805b86f2c5","status":"draft","text":"Tipe 6"}
+{"key":"1248","src":"623f3c5d81d841bd","status":"draft","text":"Tipe 7"}
+{"key":"1249","src":"cab5903d8f6574a7","status":"draft","text":"Tipe 8"}
+{"key":"1250","src":"a470697fe10979b9","status":"draft","text":"Tipe 9"}
+{"key":"1251","src":"24d85013db962006","status":"draft","text":"Tipe 10"}
+{"key":"1252","src":"6b53bd0c2ebb8004","status":"draft","text":"Tipe 11"}
+{"key":"1253","src":"bb7b5b6d5c278c19","status":"draft","text":"Tipe 12"}
+{"key":"1254","src":"c468560ebe9e7f36","status":"draft","text":"Tipe 13"}
+{"key":"1255","src":"581fb1eca1665862","status":"draft","text":"Tipe 14"}
+{"key":"1256","src":"50b02994f5a0adc8","status":"draft","text":"Tipe 15"}
+{"key":"1257","src":"f56e4b34a8cacdf1","status":"draft","text":"Tipe 16"}
+{"key":"1258","src":"1f2683d3a9436467","status":"draft","text":"Tipe 17"}
+{"key":"1259","src":"293be38f9d3878d3","status":"draft","text":"Tipe 18"}
+{"key":"1260","src":"2652a3fb084f1e25","status":"draft","text":"Tipe 19"}
+{"key":"1261","src":"3059c4c45e2e92a2","status":"draft","text":"Tipe 20"}
+{"key":"1262","src":"a40ab07f0cfaebe4","status":"draft","text":"Pengaturan Tampilan Nama"}
+{"key":"1263","src":"a40ab07f0cfaebe4","status":"draft","text":"Pengaturan Tampilan Nama"}
+{"key":"1264","src":"13126efa13139ba5","status":"draft","text":"Transparansi Kolom Chat"}
+{"key":"1265","src":"5a7010b3e5c131d7","status":"draft","text":"Pengaturan Balon Chat"}
+{"key":"1266","src":"5a7010b3e5c131d7","status":"draft","text":"Pengaturan Balon Chat"}
+{"key":"1270","src":"13a8989e6b8ecc9d","status":"draft","text":"Pilih satu set pengaturan bawaan."}
+{"key":"1271","src":"1fccb6df7e25ceae","status":"draft","text":"Perubahanmu belum disimpan. Lanjutkan?"}
+{"key":"1272","src":"576c87f4d4fe347d","status":"draft","text":"Hapus pengaturan filter log?"}
+{"key":"1273","src":"8d36de8ed9dbbb1b","status":"draft","text":"Centang Semua"}
+{"key":"1274","src":"6300ab6dd162674b","status":"draft","text":"Hapus Centang"}
+{"key":"1275","src":"88850e9c1ccf2713","status":"draft","text":"Preset Event"}
+{"key":"1276","src":"d6abbecf07d9dbc5","status":"draft","text":"Pet/Companion"}
+{"key":"1277","src":"b96678a0e4049a09","status":"draft","text":"Pet/Companion (Party)"}
+{"key":"1278","src":"fb63686864d7e9c7","status":"draft","text":"Pet/Companion (Alliance)"}
+{"key":"1279","src":"d4dbcb0cd55ad6c8","status":"draft","text":"Pet/Companion (Pemain Lain)"}
+{"key":"1280","src":"01e594dc089a55ab","status":"draft","text":"Aktifkan filter kata kasar."}
+{"key":"1281","src":"fa603d9f7f52cf8c","status":"draft","text":"Saat ini tidak tersedia."}
+{"key":"1282","src":"b3b5cfc0432de88c","status":"draft","text":"Warna Teks Log"}
+{"key":"1300","src":"dbb3807268a55a1e","status":"draft","text":"Pengaturan Tombol"}
+{"key":"1302","src":"49ba63e89af69e4d","status":"draft","text":"Gerakan"}
+{"key":"1303","src":"dfa4ae555e8f2e61","status":"draft","text":"Penargetan"}
+{"key":"1306","src":"46e978d0c19397c7","status":"draft","text":"Pintasan"}
+{"key":"1307","src":"6725e7bbcd28f3a8","status":"draft","text":"Sistem"}
+{"key":"1308","src":"b269dc4e81a528a4","status":"draft","text":"Perintah"}
+{"key":"1309","src":"78ec0577b744d288","status":"draft","text":"Pengaturan Tombol 1"}
+{"key":"1310","src":"fd54b835cbaecccd","status":"draft","text":"Pengaturan Tombol 2"}
+{"key":"1311","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"1312","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"1313","src":"69eafb15a459e696","status":"draft","text":"<icon2(10)> Batal Pilih"}
+{"key":"1314","src":"4721ce049250fbdf","status":"draft","text":"Tombol itu sudah dipakai untuk fungsi lain.<br>Timpa pengaturan tombol saat ini?<br>(<string(lstr1)> : <string(lstr2)>)"}
+{"key":"1315","src":"e27d53a504ba312b","status":"draft","text":"Menyiapkan pengaturan tombol.<br>Tentukan keyboard yang sedang kamu gunakan."}
+{"key":"1316","src":"f3fbcd385b92d703","status":"draft","text":"Keyboard Jepang (106/109)"}
+{"key":"1317","src":"1795b8f84f1809e4","status":"draft","text":"Keyboard Inggris (101/104)"}
+{"key":"1318","src":"e45c3df9f69e3ea3","status":"draft","text":"Keyboard Jerman (102/105)"}
+{"key":"1319","src":"2d425f2c74cc7915","status":"draft","text":"Keyboard Prancis (102/105)"}
+{"key":"1320","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
+{"key":"1321","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"1322","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"1323","src":"5e40712b86c8ab13","status":"draft","text":"Aktifkan chat langsung."}
+{"key":"1324","src":"fc589f48c269f351","status":"draft","text":"Kamu sudah memiliki item ini sebagai aksesori fashion. Kamu bisa mendapatkannya lagi secara gratis dengan berbicara kepada Calamity salvager. Lanjutkan?"}
+{"key":"1780","src":"8282106bc564cb45","status":"draft","text":"Pengaturan Subperintah"}
+{"key":"1782","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"1783","src":"713166971d730f81","status":"draft","text":"Perintah"}
+{"key":"1784","src":"ddf0b3fb1c93279c","status":"draft","text":"Tingkat Pertama"}
+{"key":"1785","src":"23dfed655c0119cb","status":"draft","text":"Tingkat Kedua"}
+{"key":"1786","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"1787","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"1788","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"1789","src":"3b646b4e07e56a69","status":"draft","text":"Pulihkan kedua tingkat ke bawaan?"}
+{"key":"1790","src":"6ae31f893114142c","status":"draft","text":"Terapkan perubahan pada tingkat?"}
+{"key":"1791","src":"acbadfca9898dcb4","status":"draft","text":"Jika kamu keluar tanpa memilih Terapkan, semua perubahan akan hilang. Lanjutkan?"}
+{"key":"1792","src":"411b47926fa58b5d","status":"draft","text":"<colortype(506)><edgecolortype(507)>Atur subperintah yang ditampilkan.<edgecolortype(0)><colortype(0)>"}
+{"key":"1793","src":"69b18faed4c31761","status":"draft","text":"Ringkas pilihan subperintahmu<br>dengan memindahkan perintah yang jarang dipakai ke tingkat kedua.<br>Untuk memindahkan subperintah ke tingkat kedua,<br>sorot di daftar tingkat pertama lalu tekan<br>tombol panah kanan."}
+{"key":"1900","src":"a0747074a99128ef","status":"draft","text":"Warna Teks Log"}
+{"key":"1902","src":"fe02680f247961a1","status":"draft","text":"Pengumuman"}
+{"key":"1903","src":"1b18ebbc3f490c84","status":"draft","text":"Pertarungan"}
+{"key":"1904","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"1905","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"1906","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"1911","src":"25521701981e1ad3","status":"draft","text":"Emote"}
+{"key":"1913","src":"2099b087116b45fa","status":"draft","text":"Pesan Sistem"}
+{"key":"1914","src":"e051eec3afc61ff5","status":"draft","text":"Pesan Sistem Pertarungan"}
+{"key":"1915","src":"851d2d1d1e181efb","status":"draft","text":"Pesan Sistem Gathering"}
+{"key":"1916","src":"935992e587dc40df","status":"draft","text":"Pesan Error"}
+{"key":"1917","src":"1795d263daac59ac","status":"draft","text":"Dialog NPC"}
+{"key":"1918","src":"27afe4bcaed397c5","status":"draft","text":"Drop Item"}
+{"key":"1919","src":"46cc8f367eea8e88","status":"draft","text":"Naik Level"}
+{"key":"1923","src":"275fa2ff290dce43","status":"draft","text":"Damage Diberikan"}
+{"key":"1924","src":"e9b940457792534c","status":"draft","text":"Serangan Meleset"}
+{"key":"1925","src":"ff8059dc6752afdd","status":"draft","text":"Aksi"}
+{"key":"1926","src":"fb8e7a1a3cb7b25d","status":"draft","text":"Item"}
+{"key":"1927","src":"44bc3799892c50fa","status":"draft","text":"Pemulihan"}
+{"key":"1928","src":"efbf647b54732709","status":"draft","text":"Efek Buff"}
+{"key":"1929","src":"541e7c76f90294b5","status":"draft","text":"Efek Debuff"}
+{"key":"1930","src":"a21ad3b5b9a45aba","status":"draft","text":"Reset warna huruf ke bawaan?"}
+{"key":"1934","src":"f403870bc42b2085","status":"draft","text":"Pengumuman Free Company"}
+{"key":"2063","src":"8db503ad80460464","status":"draft","text":"Lanjut Teks Otomatis"}
+{"key":"2064","src":"bdf2a591e3e241eb","status":"draft","text":"Terapkan ke Semua"}
+{"key":"2065","src":"3dc94f2efd3f236e","status":"draft","text":"Hanya Dialog Bersuara"}
+{"key":"2066","src":"888ec424ef95689f","status":"draft","text":"Dialog Tanpa Suara"}
+{"key":"2067","src":"e3b28aa06ba15d92","status":"draft","text":"Kecepatan Lanjut"}
+{"key":"2094","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
+{"key":"2095","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"2740","src":"7676d42affae78bb","status":"draft","text":"Lisensi Pihak Ketiga"}
+{"key":"3386","src":"49c266baaaa70981","status":"draft","text":"Cari"}
+{"key":"3387","src":"95c59792005785d0","status":"draft","text":"Masukkan kata kunci untuk mencari entri Bantuan Aktif yang sudah terbuka. Pencarian membedakan huruf besar dan kecil."}
+{"key":"3388","src":"7cff98c5f5ec9017","status":"draft","text":"Tidak ada hasil yang cocok."}
+{"key":"3389","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
+{"key":"3390","src":"6589f1da71a60d1e","status":"draft","text":"Bantuan Aktif"}
+{"key":"3562","src":"33a9f6343f63e4c8","status":"draft","text":"Perintah Teks"}
+{"key":"3743","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"3756","src":"96050444d78abc35","status":"draft","text":"Pengaturan Tata Letak HUD"}
+{"key":"3757","src":"96050444d78abc35","status":"draft","text":"Pengaturan Tata Letak HUD"}
+{"key":"3759","src":"4bc62684735683c4","status":"draft","text":"Salin pengaturan dasar ke slot baru."}
+{"key":"3760","src":"9d57ca3ab9539c1e","status":"draft","text":"Slot Dasar"}
+{"key":"3761","src":"d90d125449f25266","status":"draft","text":"Slot Baru"}
+{"key":"3762","src":"e3a67d9540e9a204","status":"draft","text":"Jalankan"}
+{"key":"3763","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"3764","src":"90e22e6db9a32685","status":"draft","text":"Jika kamu melanjutkan, perubahan yang belum disimpan akan hilang. Lanjutkan?"}
+{"key":"3765","src":"61ab15537609bebc","status":"draft","text":"Jika kamu membuka pengaturan tata letak, perubahan yang belum disimpan akan hilang. Lanjutkan?"}
+{"key":"3766","src":"ddf1704d8e7997dd","status":"draft","text":"Salin tata letak <num(lnum2)> ke slot <num(lnum1)>?"}
+{"key":"3767","src":"6725e7bbcd28f3a8","status":"draft","text":"Sistem"}
+{"key":"3768","src":"aa0055e7276639e8","status":"draft","text":"Hotbar"}
+{"key":"3769","src":"0e35f6e9742e074d","status":"draft","text":"Dasar"}
+{"key":"3980","src":"ae7eba8dc1bb50ec","status":"draft","text":"Format Screenshot"}
+{"key":"3981","src":"27ebcc47ce99571f","status":"draft","text":"PNG (Kualitas Tinggi)"}
+{"key":"3982","src":"ccae0017daae9f6b","status":"draft","text":"JPEG (Kualitas Standar)"}
+{"key":"3985","src":"fa67c5a4ceea1c13","status":"draft","text":"Konfigurasi Tombol"}
+{"key":"3986","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
+{"key":"3991","src":"85bc0f95858d7572","status":"draft","text":"Diri Sendiri"}
+{"key":"3992","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"3993","src":"dd5cdaf1dfbd5792","status":"draft","text":"NPC Lain"}
+{"key":"3994","src":"5ad26002ad2a7a70","status":"draft","text":"Musuh"}
+{"key":"3995","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"3996","src":"ac20a57bfde0bbc4","status":"draft","text":"Sembunyikan"}
+{"key":"4000","src":"a9fcf87f24898527","status":"draft","text":"Konfigurasi Sistem"}
+{"key":"4003","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"4004","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"4006","src":"5f45e588d39f6ac6","status":"draft","text":"Sebagian perubahan berlaku setelah Terapkan."}
+{"key":"4010","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"4011","src":"46124e023603420f","status":"draft","text":"Suara"}
+{"key":"4012","src":"a874fca87cdd5e4e","status":"draft","text":"Grafis"}
+{"key":"4015","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
+{"key":"4019","src":"f7a48dd11a696029","status":"draft","text":"Batasi frame rate ke 30 fps <if([gnum75==7],\\(mode TV\\),)>."}
+{"key":"4020","src":"a1fd1a872c2b3f7d","status":"draft","text":"Pengaturan Tampilan"}
+{"key":"4021","src":"3ff325cd9d8161bd","status":"draft","text":"Layar Utama"}
+{"key":"4022","src":"2cb7101f339d3d26","status":"draft","text":"※Game harus dimulai ulang."}
+{"key":"4023","src":"10ba8e4199b7806a","status":"draft","text":"Mode Layar"}
+{"key":"4024","src":"3f26603a2748fed3","status":"draft","text":"Jendela"}
+{"key":"4025","src":"285d04480ba5dcd7","status":"draft","text":"Jendela Tanpa Bingkai"}
+{"key":"4026","src":"f024d23702d28653","status":"draft","text":"Layar Penuh"}
+{"key":"4027","src":"d4055fafa3794fa8","status":"draft","text":"Resolusi"}
+{"key":"4028","src":"954f93fe1c66ae44","status":"draft","text":"Preset"}
+{"key":"4029","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"4030","src":"3019947b6daf18b0","status":"draft","text":"Lebar"}
+{"key":"4031","src":"bfe2eca401797325","status":"draft","text":"Tinggi"}
+{"key":"4033","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"4036","src":"2e59bf66c499e90c","status":"draft","text":"Batasi frame rate saat client tidak aktif."}
+{"key":"4037","src":"1793c65810f2c253","status":"draft","text":"Koreksi Gamma Mode Layar Penuh"}
+{"key":"4038","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"4039","src":"be176b0015c424b7","status":"draft","text":"Peta"}
+{"key":"4040","src":"6ba2d782cb45c511","status":"draft","text":"Pengaturan Suara"}
+{"key":"4041","src":"b90848f56eeca881","status":"draft","text":"Putar suara saat jendela tidak aktif."}
+{"key":"4042","src":"41e12bfa7996829f","status":"draft","text":"Putar musik saat menunggangi mount."}
+{"key":"4043","src":"304a445d83d59864","status":"draft","text":"Posisi Pendengaran"}
+{"key":"4044","src":"03494b0d1f803522","status":"draft","text":"Kamera"}
+{"key":"4045","src":"1405a63e8a78b85c","status":"draft","text":"Karakter"}
+{"key":"4046","src":"0b3c28ede68c89c5","status":"draft","text":"Pengaturan Volume"}
+{"key":"4047","src":"682377ad30b77f57","status":"draft","text":"Volume Utama"}
+{"key":"4049","src":"de7b57b57b05d020","status":"draft","text":"Efek Suara"}
+{"key":"4050","src":"87bf2bc08589f0bd","status":"draft","text":"Suara Karakter"}
+{"key":"4051","src":"ee44dd9352c92b75","status":"draft","text":"Suara Sistem"}
+{"key":"4052","src":"cada72b53f28c83c","status":"draft","text":"Suara Lingkungan"}
+{"key":"4053","src":"8e6d000f1e30f2ca","status":"draft","text":"Pemain Lain"}
+{"key":"4054","src":"dcdd585ea535db2d","status":"draft","text":"Refresh Rate Layar Utama"}
+{"key":"4056","src":"aced6950348bee39","status":"draft","text":"Putar suara sistem saat menunggu Pencari Duty."}
+{"key":"4057","src":"6ff58965d94ddaa7","status":"draft","text":"Tingkat Disarankan: × tidak terlihat / ◯ baru terlihat"}
+{"key":"4058","src":"bfcf9e721d92e032","status":"draft","text":"Koreksi Gamma"}
+{"key":"4060","src":"0b5de9334cbb9ac9","status":"draft","text":"Pengaturan Grafis"}
+{"key":"4061","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"4062","src":"26ad156e8ae9c56b","status":"draft","text":"Aktifkan rendering HDR untuk meningkatkan kualitas grafis."}
+{"key":"4063","src":"bace86526a96272c","status":"draft","text":"Jangan render objek yang tidak terlihat. (Occlusion Culling)"}
+{"key":"4064","src":"2fe073ad44d637d4","status":"draft","text":"Gunakan model detail rendah untuk objek yang jauh. (LOD)"}
+{"key":"4065","src":"742ebfbe060f1d25","status":"draft","text":"Cache data LOD hanya saat diperlukan. (LOD Streaming)"}
+{"key":"4066","src":"c9502b3b71a37db8","status":"draft","text":"Penghalusan Tepi (Anti-aliasing)"}
+{"key":"4067","src":"a399a8797334125e","status":"draft","text":"Kualitas Pencahayaan Transparan"}
+{"key":"4068","src":"4138afef6e9178c5","status":"draft","text":"Kualitas Rumput"}
+{"key":"4069","src":"1f5d826689374084","status":"draft","text":"Kualitas Bayangan"}
+{"key":"4070","src":"86901d71bfab46d1","status":"draft","text":"Gunakan model detail rendah untuk bayangan. (LOD)"}
+{"key":"4071","src":"2a19bdc09aa3bd9d","status":"draft","text":"Bayangan"}
+{"key":"4072","src":"15aa6073f62206e3","status":"draft","text":"Resolusi Bayangan"}
+{"key":"4073","src":"f0c3abd59575e5c3","status":"draft","text":"Cascading Bayangan"}
+{"key":"4074","src":"c2e6fdcccd12c7f0","status":"draft","text":"Pelembutan Bayangan"}
+{"key":"4075","src":"d8d88a0167799d68","status":"draft","text":"Detail Tekstur"}
+{"key":"4076","src":"794ee7c012118f94","status":"draft","text":"Filtering Tekstur"}
+{"key":"4077","src":"d59896744f6176e4","status":"draft","text":"Filtering Anisotropic"}
+{"key":"4078","src":"358511c8c09805c9","status":"draft","text":"Efek"}
+{"key":"4079","src":"6dac477475e4741a","status":"draft","text":"Gelapkan tepi layar secara alami. (Limb Darkening)"}
+{"key":"4080","src":"1bdda008277b7e1b","status":"draft","text":"Buramkan grafis di sekitar objek bergerak. (Radial Blur)"}
+{"key":"4081","src":"bd88d3616c59f6c8","status":"draft","text":"Pantulan Real-time"}
+{"key":"4083","src":"cd2cd770161c0934","status":"draft","text":"Silau"}
+{"key":"4084","src":"a5a732a2139709c5","status":"draft","text":"Cutscene Sinematik"}
+{"key":"4085","src":"a362543aec0c03f4","status":"draft","text":"Aktifkan depth of field."}
+{"key":"4086","src":"b5d20f92a2aa3a19","status":"draft","text":"Efek Pertarungan"}
+{"key":"4087","src":"85bc0f95858d7572","status":"draft","text":"Diri Sendiri"}
+{"key":"4088","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"4089","src":"8e6d000f1e30f2ca","status":"draft","text":"Pemain Lain"}
+{"key":"4090","src":"8e1aac9a43ece71d","status":"draft","text":"Pengaturan Mouse"}
+{"key":"4091","src":"a4a729dba8899f49","status":"draft","text":"Izinkan perubahan resolusi dengan menyeret mouse."}
+{"key":"4092","src":"5b11f79632121fa6","status":"draft","text":"Batasi mouse di dalam jendela game."}
+{"key":"4093","src":"460cb79c529f08d1","status":"draft","text":"Sensitivitas Kamera Mouse"}
+{"key":"4094","src":"2b1d05c7f8aa2412","status":"draft","text":"Kursor otomatis ke dialog konfirmasi."}
+{"key":"4095","src":"8cde5eda45e944b2","status":"draft","text":"Pencahayaan Karakter"}
+{"key":"4096","src":"522594d89038418b","status":"draft","text":"Batasi fps saat jauh dari keyboard."}
+{"key":"4097","src":"7d3fe470e68000c3","status":"draft","text":"Pengaturan Resolusi UI"}
+{"key":"4098","src":"58a620727b85697a","status":"draft","text":"Resolusi UI"}
+{"key":"4099","src":"2cb7101f339d3d26","status":"draft","text":"※Game harus dimulai ulang."}
+{"key":"4100","src":"ca67425335bba6af","status":"draft","text":"Pengaturan <switchplatform(1)>"}
+{"key":"4101","src":"1d7d56125714a798","status":"draft","text":"Aktifkan gamepad."}
+{"key":"4102","src":"9f8d3539c6f3b734","status":"draft","text":"Perangkat:"}
+{"key":"4103","src":"71f08a739debf5a5","status":"draft","text":"Gamepad tetap aktif saat client tidak aktif."}
+{"key":"4104","src":"df5f630e392c1ef1","status":"draft","text":"Aktifkan getaran."}
+{"key":"4105","src":"104b18803d99f1e1","status":"draft","text":"Tombol Konfirmasi/Batal"}
+{"key":"4106","src":"1e9b9913973f744c","status":"draft","text":"Balik sumbu kamera pada stick."}
+{"key":"4107","src":"6d32e18025eb4a0f","status":"draft","text":"Tipe Gamepad"}
+{"key":"4108","src":"0e437bd8dd2ec5a9","status":"draft","text":"Kustomisasi <switchplatform(1)>"}
+{"key":"4109","src":"726e53ba90636c45","status":"draft","text":"Lawan PvP"}
+{"key":"4110","src":"252526ecd4314302","status":"draft","text":"Kalibrasi"}
+{"key":"4111","src":"d7afc05438ef0874","status":"draft","text":"Aktifkan fungsi DualSense / DUALSHOCK 4."}
+{"key":"4112","src":"29f70855aa9b45b9","status":"draft","text":"<icon(8)>: Konfirmasi  /  <icon(9)>: Batal (Standar Jepang)"}
+{"key":"4113","src":"921d28d1b338973f","status":"draft","text":"<icon(8)>: Batal  /  <icon(9)>: Konfirmasi (Standar Global)"}
+{"key":"4114","src":"c82a7c5e69f002ca","status":"draft","text":"Sensitivitas Stick"}
+{"key":"4115","src":"532eaabd9574880d","status":"draft","text":"Tes"}
+{"key":"4116","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
+{"key":"4117","src":"a76e13b9839270eb","status":"draft","text":"Pulihkan"}
+{"key":"4118","src":"35b7a958196c6fab","status":"draft","text":"Perangkat Tidak Ditemukan"}
+{"key":"4119","src":"ca67425335bba6af","status":"draft","text":"Pengaturan <switchplatform(1)>"}
+{"key":"4120","src":"cd0c8355a5cbc4f2","status":"draft","text":"Pengaturan Bahasa"}
+{"key":"4121","src":"d3dfff2dda10db39","status":"draft","text":"Subtitle Cutscene"}
+{"key":"4122","src":"fa73d85a00b99298","status":"draft","text":"Audio Cutscene"}
+{"key":"4123","src":"39170f5db77beb39","status":"draft","text":"※Pada bahasa tertentu, audio mungkin tidak sesuai subtitle."}
+{"key":"4124","src":"c445a71ef8439f74","status":"draft","text":"Controller yang kompatibel bisa memakai getaran dan efek suara. <switch(gnum78,\\(<icon(63)>Fitur ini memerlukan DirectX 11.\\),,\\(<icon(63)>Fitur ini hanya tersedia di Windows.\\))>"}
+{"key":"4125","src":"19ad7ef4cd6254ea","status":"draft","text":"Resolusi Peta"}
+{"key":"4126","src":"cfa5187e5a8701a8","status":"draft","text":"Volume Efek Pemain"}
+{"key":"4127","src":"85bc0f95858d7572","status":"draft","text":"Diri Sendiri"}
+{"key":"4129","src":"8e6d000f1e30f2ca","status":"draft","text":"Pemain Lain"}
+{"key":"4150","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"4151","src":"dadbbb9327c711e4","status":"draft","text":"Sebagian"}
+{"key":"4152","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"4155","src":"eced1f2a4e05e1f7","status":"draft","text":"Fisika Gerakan"}
+{"key":"4156","src":"85bc0f95858d7572","status":"draft","text":"Diri Sendiri"}
+{"key":"4157","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"4158","src":"dd5cdaf1dfbd5792","status":"draft","text":"NPC Lain"}
+{"key":"4159","src":"5ad26002ad2a7a70","status":"draft","text":"Musuh"}
+{"key":"4160","src":"008dacb6d1e85bd8","status":"draft","text":"Penuh"}
+{"key":"4161","src":"3fee95da5ab69ebf","status":"draft","text":"Sederhana"}
+{"key":"4162","src":"ca7981b46ecf2c17","status":"draft","text":"Nonaktif"}
+{"key":"4163","src":"d4055fafa3794fa8","status":"draft","text":"Resolusi"}
+{"key":"4164","src":"83dea8f00f8d9f1a","status":"draft","text":"Aktifkan resolusi dinamis."}
+{"key":"4165","src":"2e26ab058784c250","status":"draft","text":"Mengatur tingkat resolusi secara otomatis untuk performa optimal.<br><if([gnum78==3],<icon(63)>Saat ini tidak tersedia untuk FINAL FANTASY XIV versi Mac.,※Versi Beta)>"}
+{"key":"4166","src":"fa9a91219fef887c","status":"draft","text":"Ambang Frame Rate"}
+{"key":"4168","src":"61b11bfe98d8a7ce","status":"draft","text":"Penskalaan Resolusi 3D"}
+{"key":"4169","src":"914d92a483927335","status":"draft","text":"Upscaling Grafis"}
+{"key":"4170","src":"a1fd1a872c2b3f7d","status":"draft","text":"Pengaturan Tampilan"}
+{"key":"4171","src":"6ba2d782cb45c511","status":"draft","text":"Pengaturan Suara"}
+{"key":"4172","src":"0b5de9334cbb9ac9","status":"draft","text":"Pengaturan Grafis"}
+{"key":"4173","src":"8e1aac9a43ece71d","status":"draft","text":"Pengaturan Mouse"}
+{"key":"4174","src":"16bcb85e9fd79121","status":"draft","text":"Pengaturan <switchplatform(21)>"}
+{"key":"4175","src":"cd0c8355a5cbc4f2","status":"draft","text":"Pengaturan Bahasa"}
+{"key":"4176","src":"ca67425335bba6af","status":"draft","text":"Pengaturan <switchplatform(1)>"}
+{"key":"4177","src":"afe3faac85acd8f5","status":"draft","text":"Pengaturan Lainnya"}
+{"key":"4178","src":"50c2913c53ce55a5","status":"draft","text":"Pengaturan Aksesibilitas"}
+{"key":"4179","src":"192bef7810fb5f7e","status":"draft","text":"Pengaturan Tema"}
+{"key":"4180","src":"6f982dde703586ac","status":"draft","text":"Tampilkan Bayangan"}
+{"key":"4182","src":"33a3925b62344e57","status":"draft","text":"Pulihkan Bawaan"}
+{"key":"4183","src":"192bef7810fb5f7e","status":"draft","text":"Pengaturan Tema"}
+{"key":"4186","src":"95a2f1edb08a7612","status":"draft","text":"Contoh"}
+{"key":"4187","src":"60acc53f13a5d1bf","status":"draft","text":"Gelap"}
+{"key":"4188","src":"dbcd5e7bb7a0f538","status":"draft","text":"Terang"}
+{"key":"4189","src":"342179432125e744","status":"draft","text":"Pilih skema warna yang kamu suka. Beberapa elemen UI tidak terpengaruh oleh perubahan ini.<br>※Kamu harus login ulang agar perubahan berlaku."}
+{"key":"4190","src":"601ef03f9fdf9107","status":"draft","text":"Pulihkan semua pengaturan ke bawaan?"}
+{"key":"4191","src":"073ee45fc10ede66","status":"draft","text":"Pulihkan semua pengaturan kategori ini ke bawaan?"}
+{"key":"4192","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"4193","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"4195","src":"095566a455c3f27d","status":"draft","text":"Terapkan resolusi ini?<br>Pengaturan akan dipulihkan dalam <num(lnum1)> detik."}
+{"key":"4196","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"4197","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"4200","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"4201","src":"c4ebc6d4a5832cd9","status":"draft","text":"Tinggi"}
+{"key":"4202","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"4203","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"4205","src":"66eacc32b16655b3","status":"draft","text":"Pengaturan grafis setinggi mungkin. Hanya disarankan untuk PC kelas atas."}
+{"key":"4206","src":"3cf5d9a0db098a77","status":"draft","text":"Pengaturan grafis yang dioptimalkan untuk PC yang memenuhi spesifikasi yang disarankan."}
+{"key":"4207","src":"02b82f81a288998e","status":"draft","text":"Pengaturan yang memastikan performa optimal tanpa mengorbankan kualitas grafis."}
+{"key":"4208","src":"fa8b3db48315147d","status":"draft","text":"Pengaturan telah disesuaikan."}
+{"key":"4215","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"4216","src":"021736dc48472d09","status":"draft","text":"Tampilkan Sendiri & Latar"}
+{"key":"4217","src":"5417ec6466724dfb","status":"draft","text":"Tampilkan Latar Belakang"}
+{"key":"4220","src":"5e51e949e92e4512","status":"draft","text":"Contoh tema gelap."}
+{"key":"4221","src":"1a3a67d958420de7","status":"draft","text":"Contoh tema terang."}
+{"key":"4222","src":"9475bf0f3dbbe0ad","status":"draft","text":"Contoh tema FF klasik."}
+{"key":"4223","src":"b1a59922f9aa79e6","status":"draft","text":"Contoh tema biru bening."}
+{"key":"4224","src":"d585a37ade56b57b","status":"draft","text":"Contoh tema putih bening."}
+{"key":"4225","src":"2868f27a99f73eff","status":"draft","text":"Contoh tema hijau bening."}
+{"key":"4226","src":"13f151173b9ed8d0","status":"draft","text":"Contoh tema abu-abu bening."}
+{"key":"4227","src":"c2fafa04e7092e22","status":"draft","text":"Contoh tema merah muda bening."}
+{"key":"4232","src":"60acc53f13a5d1bf","status":"draft","text":"Gelap"}
+{"key":"4233","src":"dbcd5e7bb7a0f538","status":"draft","text":"Terang"}
+{"key":"4234","src":"704714048f158ade","status":"draft","text":"FF Klasik"}
+{"key":"4235","src":"9c247030a45f71ba","status":"draft","text":"Biru Bening"}
+{"key":"4236","src":"b61f2a06e19f3d07","status":"draft","text":"Putih Bening"}
+{"key":"4237","src":"87a86d6ac0bd39a8","status":"draft","text":"Hijau Bening"}
+{"key":"4238","src":"4b2a423d271401b7","status":"draft","text":"Abu-abu Bening"}
+{"key":"4239","src":"a6058d5f66def9de","status":"draft","text":"Merah Muda Bening"}
+{"key":"4245","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"4246","src":"11eff984a9c0aa51","status":"draft","text":"Tampilkan Sendiri"}
+{"key":"4247","src":"ca7981b46ecf2c17","status":"draft","text":"Nonaktif"}
+{"key":"4250","src":"30a04fdcb6bb10b0","status":"draft","text":"Kuat"}
+{"key":"4251","src":"8d6cea2517ff74f7","status":"draft","text":"Lemah"}
+{"key":"4252","src":"ca7981b46ecf2c17","status":"draft","text":"Nonaktif"}
+{"key":"4259","src":"eaad09c2c9d01470","status":"draft","text":"ABXY (Tipe 3)"}
+{"key":"4260","src":"c36cc7417ce67714","status":"draft","text":"ABXY (Tipe 1)"}
+{"key":"4261","src":"c30494f3a3f58c04","status":"draft","text":"×○□△ (Tipe 1)"}
+{"key":"4262","src":"71c28d6c76152b2a","status":"draft","text":"×○□△ + Touch Pad (Tipe 2)"}
+{"key":"4263","src":"ff12ca099ccd2c3c","status":"draft","text":"×○□△ + Touch Pad (Tipe 3)"}
+{"key":"4264","src":"ccb4e2aa168a3190","status":"draft","text":"ABXY (Tipe 2)"}
+{"key":"4265","src":"900eced1e9dbecf7","status":"draft","text":"Ikuti Client"}
+{"key":"4266","src":"be4ee906d3efecfc","status":"draft","text":"Jepang"}
+{"key":"4267","src":"ba118bf7fc9c1aed","status":"draft","text":"Inggris"}
+{"key":"4268","src":"a659b60d246dce8d","status":"draft","text":"Jerman"}
+{"key":"4269","src":"7458199fe97a1840","status":"draft","text":"Prancis"}
+{"key":"4270","src":"900eced1e9dbecf7","status":"draft","text":"Ikuti Client"}
+{"key":"4271","src":"be4ee906d3efecfc","status":"draft","text":"Jepang"}
+{"key":"4272","src":"ba118bf7fc9c1aed","status":"draft","text":"Inggris"}
+{"key":"4273","src":"a659b60d246dce8d","status":"draft","text":"Jerman"}
+{"key":"4274","src":"7458199fe97a1840","status":"draft","text":"Prancis"}
+{"key":"4276","src":"d402ef10d054eac2","status":"draft","text":"Tertinggi"}
+{"key":"4277","src":"c4ebc6d4a5832cd9","status":"draft","text":"Tinggi"}
+{"key":"4280","src":"27ebcc47ce99571f","status":"draft","text":"PNG (Kualitas Tinggi)"}
+{"key":"4281","src":"168d9b263c1daf7d","status":"draft","text":"JPG (Kualitas Standar)"}
+{"key":"4285","src":"008dacb6d1e85bd8","status":"draft","text":"Penuh"}
+{"key":"4286","src":"aa86409ea7e147ea","status":"draft","text":"Disederhanakan"}
+{"key":"4287","src":"ca7981b46ecf2c17","status":"draft","text":"Nonaktif"}
+{"key":"4290","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"4291","src":"ac20a57bfde0bbc4","status":"draft","text":"Sembunyikan"}
+{"key":"4300","src":"9604ba0ce10c90df","status":"draft","text":"Kalibrasi"}
+{"key":"4301","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"4302","src":"76900f1bfd16c8d4","status":"draft","text":"Kembali"}
+{"key":"4303","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"4304","src":"74273989b0966e23","status":"draft","text":"Ulangi"}
+{"key":"4305","src":"e8168975ade364e8","status":"draft","text":"Tekan Kalibrasi untuk mulai."}
+{"key":"4307","src":"e6311b4643636351","status":"draft","text":"Simpan pengaturan ini?<br>(Tekan <icon(12)> + <icon(19)> untuk menyimpan.)"}
+{"key":"4308","src":"eb4b14a84036c764","status":"draft","text":"Perangkat tidak bisa ditemukan."}
+{"key":"4309","src":"28d03596d24eeb4e","status":"draft","text":"Lewati"}
+{"key":"4310","src":"70a2f71edb875f95","status":"draft","text":"Jika kamu keluar sekarang, semua perubahan akan hilang. Lanjutkan?"}
+{"key":"4312","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"4313","src":"f7b02e2d94dbf4fb","status":"draft","text":"Aktifkan POV"}
+{"key":"4314","src":"11b160704b2b2b13","status":"draft","text":"Nonaktifkan opsi ini jika kamu tidak bisa menetapkan tombol."}
+{"key":"4315","src":"04656c6fe003c7ae","status":"draft","text":"Korea"}
+{"key":"4316","src":"be4ee906d3efecfc","status":"draft","text":"Jepang"}
+{"key":"4320","src":"83ab29f1a5912fec","status":"draft","text":"<icon(20)> Miringkan stick kiri ke atas.<br>(<num(lnum1)>/24)"}
+{"key":"4321","src":"ffb0eae78717bcf2","status":"draft","text":"<icon(20)> Miringkan stick kiri ke bawah.<br>(<num(lnum1)>/24)"}
+{"key":"4322","src":"b0827b42a6820b53","status":"draft","text":"<icon(20)> Miringkan stick kiri ke kiri.<br>(<num(lnum1)>/24)"}
+{"key":"4323","src":"19cc659253a917d2","status":"draft","text":"<icon(20)> Miringkan stick kiri ke kanan.<br>(<num(lnum1)>/24)"}
+{"key":"4324","src":"af7ed137f204966a","status":"draft","text":"<icon(23)> Miringkan stick kanan ke atas.<br>(<num(lnum1)>/24)"}
+{"key":"4325","src":"a8735bcba5991ab9","status":"draft","text":"<icon(23)> Miringkan stick kanan ke bawah.<br>(<num(lnum1)>/24)"}
+{"key":"4326","src":"89cef7cb7a3ce7b5","status":"draft","text":"<icon(23)> Miringkan stick kanan ke kiri.<br>(<num(lnum1)>/24)"}
+{"key":"4327","src":"ef6bc20a36990ad8","status":"draft","text":"<icon(23)> Miringkan stick kanan ke kanan.<br>(<num(lnum1)>/24)"}
+{"key":"4328","src":"b612af278796c315","status":"draft","text":"<icon(1)> Tekan <if([gnum75>0],tombol arah,tombol d-pad)> atas.<br>(<num(lnum1)>/24)"}
+{"key":"4329","src":"abbd35ecd10a1aeb","status":"draft","text":"<icon(2)> Tekan <if([gnum75>0],tombol arah,tombol d-pad)> bawah.<br>(<num(lnum1)>/24)"}
+{"key":"4330","src":"da06669160bc3cae","status":"draft","text":"<icon(3)> Tekan <if([gnum75>0],tombol arah,tombol d-pad)> kiri.<br>(<num(lnum1)>/24)"}
+{"key":"4331","src":"2514dbd2c36f1ae4","status":"draft","text":"<icon(4)> Tekan <if([gnum75>0],tombol arah,tombol d-pad)> kanan.<br>(<num(lnum1)>/24)"}
+{"key":"4332","src":"fd3a8d0fb8e44cb1","status":"draft","text":"Tekan tombol <icon(11)>.<br>(<num(lnum1)>/24)"}
+{"key":"4333","src":"7f328c2ee11b435a","status":"draft","text":"Tekan tombol <icon(8)>.<br>(<num(lnum1)>/24)"}
+{"key":"4334","src":"97e83a4e92d329bb","status":"draft","text":"Tekan tombol <icon(9)>.<br>(<num(lnum1)>/24)"}
+{"key":"4335","src":"7ba8ffad07ce642a","status":"draft","text":"Tekan tombol <icon(10)>.<br>(<num(lnum1)>/24)"}
+{"key":"4336","src":"553fabad8931b732","status":"draft","text":"Tekan trigger <icon(12)>.<br>(<num(lnum1)>/24)"}
+{"key":"4337","src":"58f9de5102e37494","status":"draft","text":"Tekan trigger <icon(14)>.<br>(<num(lnum1)>/24)"}
+{"key":"4338","src":"8f51d94a348d9115","status":"draft","text":"Tekan trigger <icon(13)>.<br>(<num(lnum1)>/24)"}
+{"key":"4339","src":"545cd226199b89e6","status":"draft","text":"Tekan trigger <icon(15)>.<br>(<num(lnum1)>/24)"}
+{"key":"4340","src":"53a9681590b30438","status":"draft","text":"Tekan tombol <icon(19)>.<br>(<num(lnum1)>/24)"}
+{"key":"4341","src":"7a7bd14ff699ae5b","status":"draft","text":"Tekan tombol <icon(18)>.<br>(<num(lnum1)>/24)"}
+{"key":"4342","src":"b234207069bd869c","status":"draft","text":"Tekan tombol <icon(16)>.<br>(<num(lnum1)>/24)"}
+{"key":"4343","src":"ebce7a0e00fe3004","status":"draft","text":"Tekan tombol <icon(17)>.<br>(<num(lnum1)>/24)"}
+{"key":"4351","src":"bb8a72c105d33b70","status":"draft","text":"Pakai Set"}
+{"key":"4352","src":"1ae9ec49e72eb478","status":"draft","text":"Perbarui Perlengkapan"}
+{"key":"4353","src":"48b5f29c249973fa","status":"draft","text":"Ubah Nomor Set"}
+{"key":"4354","src":"1e8a955706b0d84f","status":"draft","text":"Ubah Nama Set"}
+{"key":"4355","src":"6fbe27daa96c1be2","status":"draft","text":"Hapus Set"}
+{"key":"4356","src":"970778f566fd1c7d","status":"draft","text":"Perbarui “<string(lstr1)>” dengan perlengkapan saat ini?"}
+{"key":"4357","src":"e925220f8a4af3c6","status":"draft","text":"Hapus “<string(lstr1)>”?"}
+{"key":"4358","src":"2854c617f7598ce4","status":"draft","text":"Pakai perlengkapan sebelumnya?"}
+{"key":"4360","src":"cce07fa788c97f92","status":"draft","text":"Tampilkan Set"}
+{"key":"4361","src":"b096b7767d179f02","status":"draft","text":"Main Hand yang ditentukan tidak ada di Peti Perlengkapan."}
+{"key":"4362","src":"03167411c29b5fc2","status":"draft","text":"Satu atau beberapa item tidak ada di Peti Perlengkapan."}
+{"key":"4363","src":"67a7068a8b7eddd3","status":"draft","text":"Warna satu atau beberapa item tidak sesuai dengan yang ditentukan."}
+{"key":"4364","src":"ac1b8c7f51e8af23","status":"draft","text":"Satu atau beberapa item tidak bisa dipakai."}
+{"key":"4366","src":"74f22ab314df5d29","status":"draft","text":"Cari Item yang Cocok"}
+{"key":"4367","src":"42671daf2f235469","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Cari Item yang Cocok"}
+{"key":"4368","src":"4ab9c4bbba5cc41d","status":"draft","text":"Satu atau beberapa item tidak dipasangi materia yang ditentukan."}
+{"key":"4369","src":"63473b869b372f0d","status":"draft","text":"Penampilan satu atau beberapa item tidak sesuai dengan yang ditentukan."}
+{"key":"4370","src":"9c7ab036368516a2","status":"draft","text":"Pemulihan Materia"}
+{"key":"4378","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
+{"key":"4379","src":"838ad3edb8503e70","status":"draft","text":"Cari Item"}
+{"key":"4380","src":"2ca1fc61588f3abb","status":"draft","text":"Penukaran Cracked Materia"}
+{"key":"4382","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
+{"key":"4384","src":"a3b7e66dd0afdbcc","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> yang terdaftar di gear set ini tidak ditemukan di Peti Perlengkapan. Ganti dengan <ennoun(Item,3,lnum1,1,1)> lain?"}
+{"key":"4385","src":"99bfeaf004e301ea","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> yang terdaftar di gear set ini tidak ditemukan di Peti Perlengkapan. Ganti dengan <ennoun(Item,3,lnum2,1,1)>?"}
+{"key":"4386","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"4387","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"4388","src":"273121271958ba6e","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> yang terdaftar di gear set ini tidak bisa dipakai. Ganti dengan <ennoun(Item,3,lnum2,1,1)>?"}
+{"key":"4390","src":"9c7ab036368516a2","status":"draft","text":"Pemulihan Materia"}
+{"key":"4392","src":"136fccdc52380951","status":"draft","text":"Naikkan Set"}
+{"key":"4393","src":"b7f6d3568601383e","status":"draft","text":"Turunkan Set"}
+{"key":"4394","src":"09b517a02ff1f464","status":"draft","text":"Tautkan ke Glamour Plate"}
+{"key":"4395","src":"8bd8c486c577b3da","status":"draft","text":"Ubah Tautan Glamour Plate"}
+{"key":"4396","src":"d9ebe5b260e9e69b","status":"draft","text":"Hapus Tautan Glamour Plate"}
+{"key":"4397","src":"02edffc1cf602858","status":"draft","text":"Linkshell Lintas World [1]"}
+{"key":"4398","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
+{"key":"4509","src":"f96feec2d11623c2","status":"draft","text":"Pengumuman Novice Network"}
+{"key":"4510","src":"0178b26b03ca6c56","status":"draft","text":"Pusat Bantuan"}
+{"key":"4512","src":"1cb0ba125f84c982","status":"draft","text":"Informasi"}
+{"key":"4513","src":"69752f2313b2f017","status":"draft","text":"Berita"}
+{"key":"4514","src":"98b67063cf8e584d","status":"draft","text":"Hubungi Kami"}
+{"key":"4515","src":"0e76960093379060","status":"draft","text":"Riwayat"}
+{"key":"4516","src":"fd8775cfb8f56b24","status":"draft","text":"Topik Terbaru"}
+{"key":"4517","src":"a3d458e1bd1eda06","status":"draft","text":"Pertanyaan Umum"}
+{"key":"4518","src":"5a2f54a9a86a6a52","status":"draft","text":"Cari FAQ"}
+{"key":"4519","src":"c5d523fa3d7107be","status":"draft","text":"Cari di Database"}
+{"key":"4520","src":"0da1bbf9346ca285","status":"draft","text":"Laporkan Pelecehan"}
+{"key":"4521","src":"41cd80fe92b397f4","status":"draft","text":"Jika kamu dilecehkan pemain lain, baik lewat kata-kata maupun cara bermain, kirim laporanmu di sini."}
+{"key":"4522","src":"ea9545bf3142c7cc","status":"draft","text":"Laporkan Kecurangan"}
+{"key":"4523","src":"955d708ebb6e1cdc","status":"draft","text":"Jika kamu yakin seseorang memakai program yang memberi keuntungan tidak adil, atau melihat jual beli item dengan uang asli maupun farming item dengan bot, kirim laporan di sini. Kami tidak bisa membalas laporan satu per satu."}
+{"key":"4524","src":"7c29386e24ebe7df","status":"draft","text":"Laporkan Bug"}
+{"key":"4525","src":"1114d48e30921f9d","status":"draft","text":"Jika kamu yakin menemukan bug, kirim laporan di sini. Untuk masalah gameplay, selalu periksa FAQ Lodestone dan manual online sebelum mengirim. Kami tidak bisa membalas laporan satu per satu."}
+{"key":"4526","src":"4c98fea34ff826ee","status":"draft","text":"Beri Saran"}
+{"key":"4527","src":"51ec39b399dceac2","status":"draft","text":"Kirim masukan atau saran terkait bantuan dalam game di sini. Kami tidak bisa membalas masukan dan saran satu per satu. Masukan dan saran tentang FFXIV bisa ditulis di forum resmi FFXIV General Discussion."}
+{"key":"4529","src":"27c32265325a9324","status":"draft","text":"Mengambil informasi..."}
+{"key":"4530","src":"850bc089b6a8eff9","status":"draft","text":"Kirim Laporan"}
+{"key":"4531","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"4532","src":"5f5ad4c42f8d89dc","status":"draft","text":"Pertanyaan 1: "}
+{"key":"4533","src":"0ba21b628d10ec29","status":"draft","text":"Pertanyaan 2: "}
+{"key":"4534","src":"ecd11fd9f6ba3ceb","status":"draft","text":"Judul:"}
+{"key":"4535","src":"04aca038f8e1ba4a","status":"draft","text":"Isi:"}
+{"key":"4536","src":"a6c7a84baa6750fc","status":"draft","text":"Selesai"}
+{"key":"4538","src":"5f5ad4c42f8d89dc","status":"draft","text":"Pertanyaan 1: "}
+{"key":"4539","src":"0ba21b628d10ec29","status":"draft","text":"Pertanyaan 2: "}
+{"key":"4540","src":"f6f4688ff23d50c6","status":"draft","text":"Kirim"}
+{"key":"4542","src":"c78583b48880cc07","status":"draft","text":"Tidak ada FAQ yang cocok.<br>Tekan tombol Tim Bantuan untuk mengirim pertanyaan."}
+{"key":"4543","src":"dc75bf9fe14e71e1","status":"draft","text":"Tim Bantuan"}
+{"key":"4545","src":"7d5ee9cde5f071b1","status":"draft","text":"Balasan & Pemberitahuan Terbaru"}
+{"key":"4546","src":"7d77f66274b69d29","status":"draft","text":"Tidak ada informasi yang bisa ditampilkan."}
+{"key":"4547","src":"0fcdadd25714c72a","status":"draft","text":"[Balasan] "}
+{"key":"4548","src":"676a3e389f89f335","status":"draft","text":"Pemberitahuan Pribadi"}
+{"key":"4549","src":"ea72cf288b3c3a28","status":"draft","text":"Riwayat Laporan"}
+{"key":"4550","src":"ecd11fd9f6ba3ceb","status":"draft","text":"Judul:"}
+{"key":"4551","src":"04aca038f8e1ba4a","status":"draft","text":"Isi:"}
+{"key":"4552","src":"a6c7a84baa6750fc","status":"draft","text":"Selesai"}
+{"key":"4553","src":"f6f4688ff23d50c6","status":"draft","text":"Kirim"}
+{"key":"4555","src":"7161e8fe49aadae1","status":"draft","text":"FAQ Terkait"}
+{"key":"4556","src":"41388ea6a6a0fd69","status":"draft","text":"Tidak ada pertanyaan yang bisa ditampilkan."}
+{"key":"4558","src":"0da145301196887a","status":"draft","text":"Buang pesanmu?"}
+{"key":"4560","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"4561","src":"c253f451bdd56431","status":"draft","text":"Balas"}
+{"key":"4562","src":"c253f451bdd56431","status":"draft","text":"Balas"}
+{"key":"4563","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"4860","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"4861","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"4862","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"5500","src":"df2520649a7d079f","status":"draft","text":"Buka panduan bermain Lodestone FINAL FANTASY XIV di browser bawaan?"}
+{"key":"5501","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"5502","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"5504","src":"079076d5752fc89b","status":"draft","text":"Panduan Bermain"}
+{"key":"5780","src":"9014ac957984e3f2","status":"draft","text":"Pengaturan Elemen UI"}
+{"key":"5782","src":"bffd5f8922baa69b","status":"draft","text":"Elemen Saat Ini"}
+{"key":"5784","src":"f7b31efae6cce1e7","status":"draft","text":"Ukuran Elemen"}
+{"key":"5786","src":"f86d0f55ad2aed41","status":"draft","text":"Tampilkan Elemen"}
+{"key":"5787","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"5788","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"5789","src":"c3adcb99d4dd6a1b","status":"draft","text":"Ganti Job Gauge ke Mode Sederhana"}
+{"key":"5790","src":"bb39b8b1666ee0f5","status":"draft","text":"Tampilkan Info Target secara Terpisah"}
+{"key":"5792","src":"d9a7bde4897e1628","status":"draft","text":"Pulihkan pengaturan dan posisi bawaan untuk elemen HUD saat ini?"}
+{"key":"5793","src":"85bcf41666a53691","status":"draft","text":"Buang perubahan?"}
+{"key":"5794","src":"610b7468ce69872f","status":"draft","text":"Bawaan"}
+{"key":"5795","src":"c52555caa1601511","status":"draft","text":"Info Target (HP)"}
+{"key":"5796","src":"c33fef4d20f7d3e3","status":"draft","text":"Info Target (Bar Cast)"}
+{"key":"5797","src":"816a51033dcbf9fd","status":"draft","text":"Info Target (Status)"}
+{"key":"5798","src":"a511909161e1b84f","status":"draft","text":"Tata Letak"}
+{"key":"5799","src":"2c17e49ac6d02c60","status":"draft","text":"Jadikan Satu Elemen"}
+{"key":"5800","src":"65f7eb90f1cfae00","status":"draft","text":"Pisahkan Elemen Jadi 4 Grup"}
+{"key":"5801","src":"742abb41f7c82139","status":"draft","text":"Pisahkan Elemen Jadi 3 Grup"}
+{"key":"5802","src":"4893410581d379b4","status":"draft","text":"Grup 1: Info Status (Buff)"}
+{"key":"5803","src":"d38a886b1124a0ff","status":"draft","text":"Grup 3: Info Status (Debuff)"}
+{"key":"5804","src":"2f4440988915d493","status":"draft","text":"Grup 4: Info Status (Lainnya)"}
+{"key":"5805","src":"b0894b5dc5668247","status":"draft","text":"Utamakan Buff Milik Sendiri"}
+{"key":"5806","src":"6e317dcdd1b8bf53","status":"draft","text":"Fokus dengan Gamepad"}
+{"key":"5807","src":"a511909161e1b84f","status":"draft","text":"Tata Letak"}
+{"key":"5808","src":"cf82805e3f48eea7","status":"draft","text":"Rata Kiri 20x1"}
+{"key":"5809","src":"446095f272443212","status":"draft","text":"Rata Kiri 10x2"}
+{"key":"5810","src":"6648cddc19c65d36","status":"draft","text":"Rata Kiri 7x3"}
+{"key":"5811","src":"c8a9316ff14e4ca7","status":"draft","text":"Rata Kiri 5x4"}
+{"key":"5812","src":"e92e6e4fb51f139d","status":"draft","text":"Rata Kanan 20x1"}
+{"key":"5813","src":"052d36b3da0cc53f","status":"draft","text":"Rata Kanan 10x2"}
+{"key":"5814","src":"70caffee79037c94","status":"draft","text":"Rata Kanan 7x3"}
+{"key":"5815","src":"ea587401ad66b11a","status":"draft","text":"Rata Kanan 5x4"}
+{"key":"5817","src":"08e934e9f63262fe","status":"draft","text":"Rata Kiri I"}
+{"key":"5818","src":"f6f2debd84e973c3","status":"draft","text":"Rata Kiri II"}
+{"key":"5819","src":"80fe5f9926e1211a","status":"draft","text":"Rata Kiri III"}
+{"key":"5820","src":"a1fd1a872c2b3f7d","status":"draft","text":"Pengaturan Tampilan"}
+{"key":"5821","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"5822","src":"b0894b5dc5668247","status":"draft","text":"Utamakan Buff Milik Sendiri"}
+{"key":"5823","src":"0fc6789e979fa740","status":"draft","text":"Tampilkan Buff Pemain Lain di Grup 4"}
+{"key":"5824","src":"3102ff305c1400f0","status":"draft","text":"Pengaturan Transparansi"}
+{"key":"5825","src":"0e233f10fbf3fb81","status":"draft","text":"Rata Kiri 8x1"}
+{"key":"5826","src":"b4212a9b95bfb469","status":"draft","text":"Rata Kiri 4x2"}
+{"key":"5827","src":"3dbe8351151b87a3","status":"draft","text":"Rata Kiri 3x3"}
+{"key":"5828","src":"00de6334a76b5045","status":"draft","text":"Rata Kanan 8x1"}
+{"key":"5829","src":"e65ffe9c2425ffbf","status":"draft","text":"Rata Kanan 4x2"}
+{"key":"5830","src":"dce3ce9f5ee9be68","status":"draft","text":"Rata Kanan 3x3"}
+{"key":"5831","src":"e74462a44d5e728e","status":"draft","text":"Grup 2: Info Status (Buff Bersyarat)"}
+{"key":"5904","src":"242f951e23f11c85","status":"draft","text":"Filter Warna"}
+{"key":"5906","src":"a362543aec0c03f4","status":"draft","text":"Aktifkan depth of field."}
+{"key":"5907","src":"4dc98347aece2d61","status":"draft","text":"Nilai (f/<string(lstr1)>)"}
+{"key":"5908","src":"ed428412d6d8a6fc","status":"draft","text":"Aktifkan kamera idle."}
+{"key":"5910","src":"715e7e1fdf61ae3a","status":"draft","text":"Aktifkan fokus manual."}
+{"key":"5912","src":"519b6f7ee26da3d1","status":"draft","text":"Buka Daftar Emote"}
+{"key":"5913","src":"7690467de1fa8bf7","status":"draft","text":"Nonaktifkan Penimpaan Emote"}
+{"key":"5914","src":"2497ed4a13c99b1a","status":"draft","text":"Aktifkan/Nonaktifkan Pakaian Basah (Target)"}
+{"key":"5915","src":"427d8767e84f9598","status":"draft","text":"Aktifkan/Nonaktifkan Pakaian Basah (Semua)"}
+{"key":"5916","src":"aa723c2a9eeae9cb","status":"draft","text":"Reset Pengaturan Pakaian Basah"}
+{"key":"5917","src":"9198e993c3cea93f","status":"draft","text":"Putar/Hentikan Gerakan<br>※Bisa digunakan pada target berikut:<br>　Pemain, Companion, Pet, Minion, Mount<br>※Beberapa gerakan tidak tersedia untuk pet/minion."}
+{"key":"5918","src":"f4a30aaa6a29366d","status":"draft","text":"Mulai Gerakan"}
+{"key":"5919","src":"8e5159be218bb6e5","status":"draft","text":"Reset Gerakan"}
+{"key":"5920","src":"dc150619487e30c3","status":"draft","text":"Hadap Kamera:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Lompat,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon2(11)>"}
+{"key":"5921","src":"bc83fa0831a86cad","status":"draft","text":"Nonaktifkan/Aktifkan Pencahayaan Kamera 1:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Filter Target,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon2(13)>"}
+{"key":"5922","src":"aefb3b5083fe7929","status":"draft","text":"Nonaktifkan/Aktifkan Gerakan Target:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br>#1 - Slot \\[#2\\],<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon2(15)>"}
+{"key":"5923","src":"4e6f809a1613e36d","status":"draft","text":"Nonaktifkan/Aktifkan Semua Gerakan:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br>#1 - Slot \\[#1\\],<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon2(14)>"}
+{"key":"5924","src":"bf61c30b64faac0c","status":"draft","text":"Nonaktifkan/Aktifkan Pengalih Sudut Kamera:<br>Mouse:  Klik Kiri<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Konfirmasi,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon2(8)>"}
+{"key":"5925","src":"a3802ea31ad40ec7","status":"draft","text":"Alihkan Sudut Kamera:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Ganti Tab =Maju,<string(lstr1)>)><br><switchplatform(1)>: <icon2(6)> <if([gnum106==99],D-pad,Tombol Arah)>"}
+{"key":"5926","src":"6db990406701d027","status":"draft","text":"Reset Sudut Kamera:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Hunus/Sarungkan Senjata,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon(16)><br>Kontrol Kamera:<br> ・Arah: Tombol Gerakan<br> ・Rotasi: Geser Kiri/Kanan<br><switchplatform(1)>: Stick <icon2(20)>"}
+{"key":"5927","src":"0831d3cb82dd9ec9","status":"draft","text":"Reset Sudut Kamera:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Hunus/Sarungkan Senjata,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon(16)><br>Kontrol Kamera:<br>Keyboard: Tombol Gerakan<br><switchplatform(1)>: Stick <icon2(20)>"}
+{"key":"5928","src":"6db990406701d027","status":"draft","text":"Reset Sudut Kamera:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Hunus/Sarungkan Senjata,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon(16)><br>Kontrol Kamera:<br> ・Arah: Tombol Gerakan<br> ・Rotasi: Geser Kiri/Kanan<br><switchplatform(1)>: Stick <icon2(20)>"}
+{"key":"5931","src":"556f85efa2beec52","status":"draft","text":"Rasio Aspek"}
+{"key":"5935","src":"594cc624c6e84b4b","status":"draft","text":"Jarak kamera bekerja mirip fungsi zoom. Jarak yang lebih dekat bisa menonjolkan subjek, sedangkan jarak yang lebih jauh memberi komposisi kesan perspektif yang lebih kuat."}
+{"key":"5936","src":"ca252acfaed7fd3e","status":"draft","text":"Mengatur sudut roll akan memutar kamera secara horizontal. Memiringkan gambar dengan fitur ini bisa membantu membuat komposisi yang dinamis."}
+{"key":"5940","src":"ea6f852c5014c428","status":"draft","text":"Terapkan/Hapus Status<br>※Status hanya bisa diterapkan<br>　pada pemain, companion, dan pet.<br>　Tidak bisa digabung dengan status<br>   saat ini yang memiliki efek."}
+{"key":"5941","src":"de66b203f44aa3c9","status":"draft","text":"Terapkan Status ke Semua"}
+{"key":"5943","src":"bc83fa0831a86cad","status":"draft","text":"Nonaktifkan/Aktifkan Pencahayaan Kamera 1:<br>Keyboard: <if([lstr1==gstr0],Belum Diatur<br> Bawaan: Filter Target,<string(lstr1)>)><br><switchplatform(1)>: Tombol <icon2(13)>"}
+{"key":"5944","src":"35bc1803bb4be2f3","status":"draft","text":"Terapkan Pencahayaan 2 ke Posisi Kamera"}
+{"key":"5945","src":"5ec75bcfb25f3681","status":"draft","text":"Terapkan Pencahayaan 3 ke Posisi Kamera"}
+{"key":"5946","src":"25c63132126de849","status":"draft","text":"Reset Pengaturan Pencahayaan"}
+{"key":"5947","src":"1ed294e04115bb79","status":"draft","text":"Reset Pengaturan Kecerahan"}
+{"key":"5948","src":"129593ea2826a551","status":"draft","text":"Hentikan Waktu/Cuaca"}
+{"key":"5949","src":"dbf260a946a67a60","status":"draft","text":"Aktifkan/Nonaktifkan Efek Pertarungan"}
+{"key":"5950","src":"e9d89af5042b6b1a","status":"draft","text":"Pengaturan Kamera Idle"}
+{"key":"5952","src":"8aa1a538d3bda359","status":"draft","text":"Aktifkan pergantian."}
+{"key":"5953","src":"b4e39af188fab19c","status":"draft","text":"Pergantian"}
+{"key":"5954","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"5955","src":"1dffdbc6d50a7e19","status":"draft","text":"Pengaturan Bingkai"}
+{"key":"5956","src":"395f4f420f9dbd39","status":"draft","text":"Mode Potret"}
+{"key":"5957","src":"cd5ad42007da03f3","status":"draft","text":"◆: Tidak terpengaruh pengaturan kamera.<br>★: Terpengaruh pengaturan kamera."}
+{"key":"5958","src":"25521701981e1ad3","status":"draft","text":"Emote"}
+{"key":"5959","src":"54938937028b1324","status":"draft","text":"※Hanya Diri Sendiri/Squadron"}
+{"key":"5960","src":"242f951e23f11c85","status":"draft","text":"Filter Warna"}
+{"key":"5961","src":"58af806fdb806245","status":"draft","text":"Efek Layar"}
+{"key":"5963","src":"a362543aec0c03f4","status":"draft","text":"Aktifkan depth of field."}
+{"key":"5964","src":"8e37953d23daca5f","status":"draft","text":"Nilai"}
+{"key":"5966","src":"2c447e8d05985055","status":"draft","text":"Bingkai"}
+{"key":"5967","src":"599e4a8e9cb395e2","status":"draft","text":"Akhiri pose bersama?"}
+{"key":"5968","src":"7be06535ec61f264","status":"draft","text":"Pakaian Basah"}
+{"key":"5969","src":"ddc259c6c86828e1","status":"draft","text":"Terapkan efek air pada target tertentu."}
+{"key":"5970","src":"30747f5823e00bfd","status":"draft","text":"Pengaturan Pose Bersama"}
+{"key":"5972","src":"48022fd1373dfa6a","status":"draft","text":"Posisi Kamera"}
+{"key":"5974","src":"49a97f3a1dfaadb9","status":"draft","text":"Pencahayaan 1"}
+{"key":"5975","src":"6ec4afa1269283b3","status":"draft","text":"Pencahayaan 2"}
+{"key":"5976","src":"2c9a01a3c9881979","status":"draft","text":"Pencahayaan 3"}
+{"key":"5977","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"5978","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"5979","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"5980","src":"a7745e79ab0e3ca8","status":"draft","text":"Gerakan/Subjek"}
+{"key":"5981","src":"a58e4e2db0e69ae6","status":"draft","text":"Pilih NPC yang Dihadapi"}
+{"key":"5982","src":"92e049d53b434bad","status":"draft","text":"※Keluar dari pose bersama untuk menerapkan perubahan.<br>※Perubahan tidak berlaku pada NPC tertentu."}
+{"key":"5983","src":"0577f84285ecd0b9","status":"draft","text":"Pengaturan Kamera"}
+{"key":"5984","src":"bc89e4cdc9ee20e6","status":"draft","text":"Pengaturan Layar"}
+{"key":"5985","src":"352f7b3720a59cce","status":"draft","text":"Pengaturan Pencahayaan"}
+{"key":"5986","src":"3676800cd56a15b0","status":"draft","text":"Pilih Aksi"}
+{"key":"5987","src":"cd21fa0ea019b334","status":"draft","text":"※Keluar dari pose bersama untuk menerapkan perubahan aksi pertarungan."}
+{"key":"5988","src":"f23a55ad8f1dfbcc","status":"draft","text":"※Status tidak bisa ditambah<br>　saat gerakan target nonaktif."}
+{"key":"5989","src":"56a670cdb82ac2f9","status":"draft","text":"Pengaturan Gerakan"}
+{"key":"5990","src":"49ba63e89af69e4d","status":"draft","text":"Gerakan"}
+{"key":"5991","src":"1d06319cd05bf29c","status":"draft","text":"※Tidak bisa bergerak<br>　saat emote/status<br>　tertentu."}
+{"key":"5992","src":"586f9a538fe3d959","status":"draft","text":"Jalan Maju"}
+{"key":"5993","src":"6ff1f5383c093817","status":"draft","text":"Lari Maju"}
+{"key":"5994","src":"29dff2b3797a7f3a","status":"draft","text":"Sprint Maju"}
+{"key":"5995","src":"a10e9631e113cae2","status":"draft","text":"Geser Pelan ke Kiri"}
+{"key":"5996","src":"fc87c29c338db675","status":"draft","text":"Geser Cepat ke Kiri"}
+{"key":"5997","src":"613944cfbffd812e","status":"draft","text":"Geser Pelan ke Kanan"}
+{"key":"5998","src":"9d3a3b402b4aa609","status":"draft","text":"Geser Cepat ke Kanan"}
+{"key":"5999","src":"fe2d0e6d5fb4e29d","status":"draft","text":"Jalan Mundur"}
+{"key":"6070","src":"ec92e1dc9bb3bf7b","status":"draft","text":"Simpan Pengaturan"}
+{"key":"6071","src":"0577f84285ecd0b9","status":"draft","text":"Pengaturan Kamera"}
+{"key":"6073","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"6074","src":"352f7b3720a59cce","status":"draft","text":"Pengaturan Pencahayaan"}
+{"key":"6076","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"6077","src":"e5b8e6907faa36b2","status":"draft","text":"Simpan Preferensi"}
+{"key":"6078","src":"03494b0d1f803522","status":"draft","text":"Kamera"}
+{"key":"6079","src":"07607d609f9a3592","status":"draft","text":"Pencahayaan"}
+{"key":"6080","src":"4eb4e46faf301f27","status":"draft","text":"Posisi Karakter"}
+{"key":"6081","src":"48022fd1373dfa6a","status":"draft","text":"Posisi Kamera"}
+{"key":"6140","src":"3c970309beaa1d7c","status":"draft","text":"Muat Pengaturan"}
+{"key":"6141","src":"0577f84285ecd0b9","status":"draft","text":"Pengaturan Kamera"}
+{"key":"6143","src":"8a6bdb6b18da586f","status":"draft","text":"Muat"}
+{"key":"6144","src":"352f7b3720a59cce","status":"draft","text":"Pengaturan Pencahayaan"}
+{"key":"6146","src":"8a6bdb6b18da586f","status":"draft","text":"Muat"}
+{"key":"7500","src":"86a4bfc9ca467dc7","status":"draft","text":"Konfigurasi Karakter"}
+{"key":"7502","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"7503","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"7504","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"7505","src":"5f45e588d39f6ac6","status":"draft","text":"Sebagian perubahan berlaku setelah Terapkan."}
+{"key":"7510","src":"863f574fa53e3937","status":"draft","text":"Pengaturan Kontrol"}
+{"key":"7511","src":"2042b39a60a69db1","status":"draft","text":"Pengaturan UI"}
+{"key":"7512","src":"2cabe4285d91debe","status":"draft","text":"Pengaturan Nama Tampilan"}
+{"key":"7513","src":"50e18d754339079e","status":"draft","text":"Pengaturan Hotbar"}
+{"key":"7514","src":"059bcbcc1e8d5995","status":"draft","text":"Pengaturan Jendela Log"}
+{"key":"7515","src":"c1f22014f9d054e7","status":"draft","text":"Mode Mouse"}
+{"key":"7516","src":"89ef8b1b860d6127","status":"draft","text":"Mode <switchplatform(1)>"}
+{"key":"7517","src":"e1644950595d77ee","status":"draft","text":"Pengaturan Item"}
+{"key":"7518","src":"811fe50c4ba8d336","status":"draft","text":"Pengaturan Target Otomatis"}
+{"key":"7519","src":"bfa8187698cd5a91","status":"draft","text":"Saat menjalankan serangan bertarget tanpa memilih target:"}
+{"key":"7520","src":"0ff2b020fa0fcb2c","status":"draft","text":"Pilih target otomatis sesuai prioritas."}
+{"key":"7523","src":"33a3925b62344e57","status":"draft","text":"Pulihkan Bawaan"}
+{"key":"7524","src":"c588845bbccf6bd0","status":"draft","text":"Prioritas Target Otomatis"}
+{"key":"7525","src":"7ae5eaf79143552f","status":"draft","text":"Garis Pandang"}
+{"key":"7526","src":"bc949b28ab2ff604","status":"draft","text":"Jarak Terdekat"}
+{"key":"7527","src":"4d9343d76fbdd795","status":"draft","text":"Jika mode kontrol diubah, semua perubahanmu akan hilang. Lanjutkan?"}
+{"key":"7528","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"7529","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"7530","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
+{"key":"7531","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"7532","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"7533","src":"bbf2c989311d2fd8","status":"draft","text":"Pulihkan pengaturan mode mouse ke bawaan?"}
+{"key":"7534","src":"071220329617fc94","status":"draft","text":"Pulihkan pengaturan <lower(<switchplatform(1)>)> ke bawaan?"}
+{"key":"7535","src":"601ef03f9fdf9107","status":"draft","text":"Pulihkan semua pengaturan ke bawaan?"}
+{"key":"7536","src":"073ee45fc10ede66","status":"draft","text":"Pulihkan semua pengaturan kategori ini ke bawaan?"}
+{"key":"7537","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"7538","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"7540","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"7542","src":"546ebb8eb993ea56","status":"draft","text":"Filter"}
+{"key":"7543","src":"1405a63e8a78b85c","status":"draft","text":"Karakter"}
+{"key":"7546","src":"e7b4ab021f7fb806","status":"draft","text":"Lewati cutscene perumahan."}
+{"key":"7547","src":"bb87fe11a5eb4aea","status":"draft","text":"Lewati cutscene skenario yang sudah pernah ditonton."}
+{"key":"7548","src":"3afa6ef993a3cb03","status":"draft","text":"Lewati Cutscene"}
+{"key":"7549","src":"1b1dbbe9f5f17595","status":"draft","text":"Lewati cutscene transportasi yang sudah pernah ditonton."}
+{"key":"7550","src":"7f1d95680719ddd6","status":"draft","text":"Pengaturan Gerakan"}
+{"key":"7551","src":"ef009b00eed528f7","status":"draft","text":"Tipe Standar (Berbasis Karakter)"}
+{"key":"7552","src":"94d50846506a4943","status":"draft","text":"Tipe Legacy (Berbasis Kamera)"}
+{"key":"7553","src":"f4ba4fd9af643e98","status":"draft","text":"Kontrol Kamera"}
+{"key":"7556","src":"14f25d7aef2e7973","status":"draft","text":"Kamera Orang Ketiga"}
+{"key":"7557","src":"96450d814c0fce6b","status":"draft","text":"Kamera Orang Pertama"}
+{"key":"7558","src":"7589198a08e98e6a","status":"draft","text":"Balik sumbu Y."}
+{"key":"7559","src":"791dbfa8fabfbad2","status":"draft","text":"Balik sumbu X."}
+{"key":"7560","src":"080a025786b3d273","status":"draft","text":"Penyesuaian Otomatis Kamera Tipe Standar"}
+{"key":"7561","src":"e5b533de62d82b2d","status":"draft","text":"Aktifkan penyesuaian otomatis sumbu Y."}
+{"key":"7562","src":"9ed6008ef9f33d58","status":"draft","text":"Ganti ke kamera orang pertama saat zoom penuh."}
+{"key":"7563","src":"0cf0afcde4e0d74b","status":"draft","text":"Kecepatan Kamera (Stick)"}
+{"key":"7564","src":"018900c814b23bd6","status":"draft","text":"Kecepatan Kamera (Keyboard)"}
+{"key":"7565","src":"c34d317e26e5be4f","status":"draft","text":"Sudut Kamera Orang Ketiga"}
+{"key":"7566","src":"d034c85c69022e00","status":"draft","text":"Pengaturan Mode Chat"}
+{"key":"7567","src":"5e40712b86c8ab13","status":"draft","text":"Aktifkan chat langsung."}
+{"key":"7568","src":"a877a22f59a1bece","status":"draft","text":"Penyesuaian Otomatis Kamera Orang Pertama"}
+{"key":"7569","src":"f0cd122b4a478279","status":"draft","text":"Aktifkan efek kamera saat menjalankan aksi."}
+{"key":"7570","src":"732e063901a19e33","status":"draft","text":"Pengaturan Target"}
+{"key":"7571","src":"b664c5df32accd5a","status":"draft","text":"Kunci target otomatis saat memulai auto-attack."}
+{"key":"7572","src":"c6041811a67dc8f0","status":"draft","text":"Hadap target otomatis saat menggunakan aksi."}
+{"key":"7573","src":"2492c639c12150d6","status":"draft","text":"Pengaturan Tampilan Target"}
+{"key":"7574","src":"dd2004ac53cd5b97","status":"draft","text":"Tampilkan cincin target."}
+{"key":"7575","src":"7df5244189762f7d","status":"draft","text":"Tampilkan garis target."}
+{"key":"7576","src":"961ac504539757a4","status":"draft","text":"Tampilkan garis aggro."}
+{"key":"7577","src":"900511f6e427966c","status":"draft","text":"Aktifkan target otomatis penuh."}
+{"key":"7578","src":"874b9a57a3803d9c","status":"draft","text":"Pertahankan jarak kamera."}
+{"key":"7579","src":"18e2c1eb37584690","status":"draft","text":"Pengaturan Lingkaran Target"}
+{"key":"7580","src":"f5f94e903497bc39","status":"draft","text":"Pengaturan Filter Target"}
+{"key":"7581","src":"a830691734cec752","status":"draft","text":"Aktifkan gilir target:"}
+{"key":"7582","src":"93376562bfaffaf6","status":"draft","text":"Saat senjata disarungkan."}
+{"key":"7583","src":"c8e48cdb95d33c44","status":"draft","text":"Saat senjata dihunus."}
+{"key":"7584","src":"3a312ccf7eb1cbac","status":"draft","text":"Kustomisasi Filter"}
+{"key":"7585","src":"505cea9fef502406","status":"draft","text":"Aktifkan kustomisasi."}
+{"key":"7586","src":"304380f5a60a07f2","status":"draft","text":"Aktifkan gilir <icon(12)>+<icon(11)>."}
+{"key":"7587","src":"62f7754d768a1f7e","status":"draft","text":"Aktifkan gilir <icon(12)>+<icon(8)>."}
+{"key":"7588","src":"a7a8728a85d17bc1","status":"draft","text":"Aktifkan gilir <icon(12)>+<icon(10)>."}
+{"key":"7589","src":"d81d9e8798c0b036","status":"draft","text":"Aktifkan gilir <icon(12)>+<icon(9)>."}
+{"key":"7590","src":"3b637cb66886fbd1","status":"draft","text":"Pemain Non-party"}
+{"key":"7591","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"7592","src":"644c009b36e0f28e","status":"draft","text":"Semua Musuh"}
+{"key":"7593","src":"9177c8ff9dc335c9","status":"draft","text":"Musuh yang Aggro"}
+{"key":"7594","src":"abe1d8170829f087","status":"draft","text":"NPC/Objek"}
+{"key":"7595","src":"97948dfafa91968a","status":"draft","text":"Minion"}
+{"key":"7596","src":"2b9f73681c6e8816","status":"draft","text":"Anggota Alliance"}
+{"key":"7597","src":"16485293f18dadfd","status":"draft","text":"Musuh Khusus Duty"}
+{"key":"7598","src":"f5eec2c4bc345854","status":"draft","text":"Pet/Minion"}
+{"key":"7599","src":"9cb5654b55401601","status":"draft","text":"Tanda Target"}
+{"key":"7600","src":"8074e22e47944b53","status":"draft","text":"Pengaturan Karakter"}
+{"key":"7601","src":"210602e61749c5ce","status":"draft","text":"Tampilkan penutup kepala."}
+{"key":"7602","src":"3f20bdf8bf1e6d67","status":"draft","text":"Tampilkan main hand dan off hand saat disarungkan."}
+{"key":"7603","src":"98d746d4f45e9f1d","status":"draft","text":"Nonaktifkan target ke pet dan minion saat bertarung."}
+{"key":"7604","src":"77363cc4575b2c66","status":"draft","text":"Sarungkan senjata otomatis saat tidak bertarung."}
+{"key":"7605","src":"7f85ed53a4fb4c14","status":"draft","text":"Jeda Sarung Otomatis"}
+{"key":"7606","src":"c923bd1270e869bf","status":"draft","text":"Pengaturan Inventaris"}
+{"key":"7607","src":"82198def24d96520","status":"draft","text":"Nonaktifkan putaran kamera."}
+{"key":"7608","src":"7a379f9dec620d61","status":"draft","text":"Simpan semua item yang baru didapat di Peti Perlengkapan."}
+{"key":"7609","src":"822b3c798f37cd67","status":"draft","text":"Simpan semua item yang baru dibuat di Inventaris."}
+{"key":"7610","src":"c764786d3dfc9edb","status":"draft","text":"Pengaturan Toko"}
+{"key":"7611","src":"efdc6d0e52bd3e54","status":"draft","text":"Tampilkan konfirmasi saat menjual item."}
+{"key":"7612","src":"9e40a425f60f832c","status":"draft","text":"Item yang Bisa Dipasangi Materia"}
+{"key":"7613","src":"eb870d5f3d7180a8","status":"draft","text":"Item Unik/Tidak Bisa Ditukar"}
+{"key":"7614","src":"de114ef795bd16e0","status":"draft","text":"Efek Saat Bergerak"}
+{"key":"7615","src":"81b34dba3d5d07dd","status":"draft","text":"Sendiri"}
+{"key":"7617","src":"d5158a290748511e","status":"draft","text":"Lainnya (kecuali PvP)"}
+{"key":"7618","src":"0326a1abaa50f294","status":"draft","text":"Pengaturan Efek Pertarungan"}
+{"key":"7619","src":"df08396c3d2b5af4","status":"draft","text":"Item Spiritbond"}
+{"key":"7620","src":"b8572d280d20f1e9","status":"draft","text":"Target dengan Mouse"}
+{"key":"7621","src":"660ef29ae5351046","status":"draft","text":"Aktifkan klik pada diri sendiri."}
+{"key":"7622","src":"95442cf1c4d5ec6b","status":"draft","text":"Aktifkan klik pada area kosong untuk melepas target."}
+{"key":"7623","src":"02ba5a4910266c3d","status":"draft","text":"Pengaturan Filter Klik"}
+{"key":"7624","src":"52ae0f8319cc4e9d","status":"draft","text":"Aktifkan filter klik."}
+{"key":"7625","src":"4d3edf51266e8310","status":"draft","text":"Tombol Filter Klik"}
+{"key":"7626","src":"61ddce07d2df133a","status":"draft","text":"Target Filter Klik"}
+{"key":"7627","src":"3b637cb66886fbd1","status":"draft","text":"Pemain Non-party"}
+{"key":"7628","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"7629","src":"644c009b36e0f28e","status":"draft","text":"Semua Musuh"}
+{"key":"7630","src":"9177c8ff9dc335c9","status":"draft","text":"Musuh yang Aggro"}
+{"key":"7631","src":"abe1d8170829f087","status":"draft","text":"NPC/Objek"}
+{"key":"7632","src":"97948dfafa91968a","status":"draft","text":"Minion"}
+{"key":"7634","src":"16485293f18dadfd","status":"draft","text":"Musuh Khusus Duty"}
+{"key":"7635","src":"f5eec2c4bc345854","status":"draft","text":"Pet/Minion"}
+{"key":"7636","src":"9cb5654b55401601","status":"draft","text":"Tanda Target"}
+{"key":"7637","src":"bd34d6a90731e2a8","status":"draft","text":"Aktifkan Lingkaran Target"}
+{"key":"7638","src":"f8d58ce18d7470dd","status":"draft","text":"Antarmuka Inventaris"}
+{"key":"7639","src":"803f2af76d6bdb2c","status":"draft","text":"Antarmuka Inventaris Retainer"}
+{"key":"7640","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"7641","src":"885d0ffba773206e","status":"draft","text":"Daftar Party"}
+{"key":"7644","src":"e72d5d8d0b167d21","status":"draft","text":"Diperluas"}
+{"key":"7645","src":"4e0a6bd645b3542b","status":"draft","text":"Lepas Landas Mount Terbang"}
+{"key":"7646","src":"2c8468552e33a7b9","status":"draft","text":"Otomatis: Lepas landas saat lompat"}
+{"key":"7647","src":"8bdf1db5f2bab9d7","status":"draft","text":"Manual: Lepas landas saat lompat ganda"}
+{"key":"7648","src":"d51c3447cc8f6885","status":"draft","text":"Tampilkan persentase sisa HP target."}
+{"key":"7649","src":"f9e00435a99c216a","status":"draft","text":"Tipe tampilan pintasan."}
+{"key":"7650","src":"514e2b9b6942feb4","status":"draft","text":"Informasi Karakter"}
+{"key":"7651","src":"8ed13c757befe1ad","status":"draft","text":"Tampilkan bar parameter."}
+{"key":"7652","src":"5ad010e25cb85d93","status":"draft","text":"Tampilkan bar EXP."}
+{"key":"7653","src":"b86cba992ae6529d","status":"draft","text":"Tampilkan buff & debuff."}
+{"key":"7654","src":"e9ad9cd391b9194f","status":"draft","text":"Tampilkan kisi inventaris."}
+{"key":"7655","src":"37bd1f4edc63b191","status":"draft","text":"Tampilkan daftar duty."}
+{"key":"7656","src":"2a690fd7a607ef9f","status":"draft","text":"Tampilkan peta mini."}
+{"key":"7657","src":"41e158e3fde33387","status":"draft","text":"Tampilkan gil."}
+{"key":"7658","src":"27445f6ab61d9a5c","status":"draft","text":"Target"}
+{"key":"7659","src":"1834f099e42af9c2","status":"draft","text":"Tampilkan informasi target."}
+{"key":"7660","src":"a23fdae93d5b6757","status":"draft","text":"Tampilkan daftar enmity."}
+{"key":"7661","src":"69eb9343d286abbb","status":"draft","text":"Tampilkan informasi focus target."}
+{"key":"7662","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
+{"key":"7663","src":"a4d3b53c45e1d915","status":"draft","text":"Tampilkan bantuan item."}
+{"key":"7665","src":"1a7cb67727874fdf","status":"draft","text":"Tampilkan bantuan aksi."}
+{"key":"7666","src":"e879306bb5b6027d","status":"draft","text":"Tampilkan bantuan pop-up."}
+{"key":"7667","src":"384486d5c43bcedc","status":"draft","text":"Tampilkan jendela Bantuan Aktif."}
+{"key":"7668","src":"21304abd0f630452","status":"draft","text":"Tampilkan info server."}
+{"key":"7669","src":"0061cb5d079fe2ea","status":"draft","text":"Pengaturan Peta"}
+{"key":"7670","src":"885d0ffba773206e","status":"draft","text":"Daftar Party"}
+{"key":"7671","src":"77e8dd61f33da9d4","status":"draft","text":"Tampilkan daftar party."}
+{"key":"7672","src":"a40ab07f0cfaebe4","status":"draft","text":"Pengaturan Tampilan Nama"}
+{"key":"7673","src":"e6188101f2be0802","status":"draft","text":"Sembunyikan daftar party saat sendirian."}
+{"key":"7674","src":"ff17e143ed70440a","status":"draft","text":"Tampilkan level anggota."}
+{"key":"7675","src":"a29bcb7c1baf3ef3","status":"draft","text":"Tampilkan TP anggota."}
+{"key":"7676","src":"6d031af10da7a25e","status":"draft","text":"Posisi"}
+{"key":"7677","src":"7ae2afe8ab6d9545","status":"draft","text":"Transparansi Peta"}
+{"key":"7678","src":"c04d76e8a918df24","status":"draft","text":"Ukuran Tooltip"}
+{"key":"7679","src":"edd92068105ab09d","status":"draft","text":"Tampilkan teks melayang."}
+{"key":"7680","src":"f4b9cd381f14853a","status":"draft","text":"Pengaturan Info Server"}
+{"key":"7681","src":"21304abd0f630452","status":"draft","text":"Tampilkan info server."}
+{"key":"7682","src":"37bd1f4edc63b191","status":"draft","text":"Tampilkan daftar duty."}
+{"key":"7683","src":"e90192e5d05d5485","status":"draft","text":"Tampilkan Sisa Waktu."}
+{"key":"7684","src":"e7b241aa09839ae3","status":"draft","text":"Sembunyikan daftar duty saat Sisa Waktu ditampilkan."}
+{"key":"7685","src":"bbdcffce6b58c25c","status":"draft","text":"Tipe Tampilan Ikon Status"}
+{"key":"7686","src":"05911ebbad0a9ae4","status":"draft","text":"Aktifkan terbang/selam otomatis tipe standar."}
+{"key":"7687","src":"bb978de95aa75a3c","status":"draft","text":"Pulihkan peta saat diam."}
+{"key":"7688","src":"6af091d5f7d3f867","status":"draft","text":"Tampilkan daftar alliance 1."}
+{"key":"7689","src":"70323eafa056614d","status":"draft","text":"Tampilkan daftar alliance 2."}
+{"key":"7690","src":"81b34dba3d5d07dd","status":"draft","text":"Sendiri"}
+{"key":"7691","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"7692","src":"32dfcbda15b77742","status":"draft","text":"NPC"}
+{"key":"7693","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"7694","src":"5c65e80a5ac0f826","status":"draft","text":"Daftar Alliance"}
+{"key":"7695","src":"40641cdfe484d02c","status":"draft","text":"Preset Nama Tampilan"}
+{"key":"7696","src":"c04d76e8a918df24","status":"draft","text":"Ukuran Tooltip"}
+{"key":"7697","src":"24901e6e3fe43efe","status":"draft","text":"Ukuran Teks Melayang"}
+{"key":"7698","src":"f58215569b3d6f73","status":"draft","text":"Ukuran Huruf Peta"}
+{"key":"7699","src":"2e31464bbc288219","status":"draft","text":"Tipe Jam"}
+{"key":"7700","src":"81b34dba3d5d07dd","status":"draft","text":"Sendiri"}
+{"key":"7701","src":"ea125361b042093c","status":"draft","text":"Companion"}
+{"key":"7702","src":"7dc1cd7eaff67e81","status":"draft","text":"Pet"}
+{"key":"7703","src":"2cabe4285d91debe","status":"draft","text":"Pengaturan Nama Tampilan"}
+{"key":"7704","src":"0214b4d6034bdf86","status":"draft","text":"Tipe Tampilan"}
+{"key":"7705","src":"e4b1d4864403c409","status":"draft","text":"Pengaturan Bar HP"}
+{"key":"7706","src":"f86c1a59348a0b13","status":"draft","text":"Pengaturan Tampilan Gelar"}
+{"key":"7707","src":"14eea7f813faffb5","status":"draft","text":"Tampilkan teks bantuan saat memakai perintah utama tipe cross."}
+{"key":"7708","src":"716a8e014329844e","status":"draft","text":"Tampilkan duty terdaftar di Sisa Waktu."}
+{"key":"7709","src":"d11a71563b0667f9","status":"draft","text":"Tampilkan detail pendaftaran duty di Sisa Waktu."}
+{"key":"7710","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"7711","src":"2b9f73681c6e8816","status":"draft","text":"Anggota Alliance"}
+{"key":"7712","src":"8e6d000f1e30f2ca","status":"draft","text":"Pemain Lain"}
+{"key":"7713","src":"2cabe4285d91debe","status":"draft","text":"Pengaturan Nama Tampilan"}
+{"key":"7714","src":"0214b4d6034bdf86","status":"draft","text":"Tipe Tampilan"}
+{"key":"7715","src":"e4b1d4864403c409","status":"draft","text":"Pengaturan Bar HP"}
+{"key":"7716","src":"49a1b06c0e0f4ddf","status":"draft","text":"Pengaturan Nama Tampilan Pet"}
+{"key":"7717","src":"031a4d38a1ce318f","status":"draft","text":"Pengaturan Bar HP Pet"}
+{"key":"7718","src":"f86c1a59348a0b13","status":"draft","text":"Pengaturan Tampilan Gelar"}
+{"key":"7719","src":"bd104d1b98d03227","status":"draft","text":"Teman"}
+{"key":"7720","src":"4bbef98c1a8a65ef","status":"draft","text":"Musuh yang Belum Bertarung"}
+{"key":"7721","src":"00cd89444977cafa","status":"draft","text":"Musuh yang Sedang Bertarung"}
+{"key":"7722","src":"cc7e5e381f99f107","status":"draft","text":"Musuh yang Diklaim"}
+{"key":"7723","src":"461023de57a0666e","status":"draft","text":"Musuh yang Belum Diklaim"}
+{"key":"7724","src":"32dfcbda15b77742","status":"draft","text":"NPC"}
+{"key":"7725","src":"de5236ee1561d9d4","status":"draft","text":"Objek"}
+{"key":"7726","src":"97948dfafa91968a","status":"draft","text":"Minion"}
+{"key":"7727","src":"2cabe4285d91debe","status":"draft","text":"Pengaturan Nama Tampilan"}
+{"key":"7728","src":"e4b1d4864403c409","status":"draft","text":"Pengaturan Bar HP"}
+{"key":"7729","src":"382cd16f4cff586c","status":"draft","text":"Companion Lain"}
+{"key":"7730","src":"f27284e87cc90e11","status":"draft","text":"Pet Lain"}
+{"key":"7731","src":"84824777a7675f9f","status":"draft","text":"Perabot Rumah"}
+{"key":"7732","src":"8a87229717721d43","status":"draft","text":"Kebun Rumah"}
+{"key":"7733","src":"b004c335293df693","status":"draft","text":"Pengaturan Nama Tampilan CC (PvP)"}
+{"key":"7734","src":"75ae8e2d478fbd80","status":"draft","text":"Tampilkan nama World saat ini."}
+{"key":"7738","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"7739","src":"f51ed16f4e75d4bc","status":"draft","text":"Ukuran Nama Tampilan"}
+{"key":"7740","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"7741","src":"bbedc70e985fe0b6","status":"draft","text":"Berbagi"}
+{"key":"7743","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"7745","src":"e2e4fcdb10189c95","status":"draft","text":"Pengurutan Daftar Party"}
+{"key":"7746","src":"3de1729cab04d919","status":"draft","text":"Tentukan urutan role di daftar party."}
+{"key":"7747","src":"c80b31a4a7a9e331","status":"draft","text":"Rotasi di Pratinjau Karakter"}
+{"key":"7748","src":"52146a69818b80be","status":"draft","text":"Gerakan di Pratinjau Karakter"}
+{"key":"7750","src":"846e16be9b25d01d","status":"draft","text":"Pengaturan Tampilan Hotbar"}
+{"key":"7761","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
+{"key":"7762","src":"5cfac928c6da3fcb","status":"draft","text":"Tampilkan slot kosong."}
+{"key":"7763","src":"874f979ddc31887f","status":"draft","text":"Tipe Horizontal"}
+{"key":"7764","src":"2674d7a583340cf2","status":"draft","text":"Tipe Vertikal"}
+{"key":"7765","src":"29acf434e0947df7","status":"draft","text":"Sembunyikan slot kosong."}
+{"key":"7766","src":"a46fb885e91e3f29","status":"draft","text":"Hotbar Pet"}
+{"key":"7767","src":"18fd8cf99b623d51","status":"draft","text":"Tampilkan nomor hotbar."}
+{"key":"7768","src":"0f5cc791cdad1939","status":"draft","text":"Aktifkan tombol gilir hotbar."}
+{"key":"7769","src":"5a8f7916b330abaa","status":"draft","text":"Aktifkan pemindahan dengan drag-and-drop."}
+{"key":"7770","src":"90e8700933961dc7","status":"draft","text":"Hotbar Bersama"}
+{"key":"7786","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
+{"key":"7787","src":"76e7a5c3508186ac","status":"draft","text":"Tampilkan waktu cooldown."}
+{"key":"7788","src":"6dc84915f3285ae6","status":"draft","text":"Gunakan hotbar pet untuk aksi mount dan aksesori fashion."}
+{"key":"7789","src":"37c684c5ec77f62f","status":"draft","text":"Gunakan hotbar pet."}
+{"key":"7790","src":"de322f87b5f5957b","status":"draft","text":"Pengaturan Umum"}
+{"key":"7791","src":"bf5654b41968240a","status":"draft","text":"Tampilkan bantuan hotbar."}
+{"key":"7792","src":"c37142845d0a7125","status":"draft","text":"Kontrol Cross Hotbar"}
+{"key":"7793","src":"8e685d5409b3a543","status":"draft","text":"Tahan"}
+{"key":"7794","src":"3d03a1dea561d0db","status":"draft","text":"Alihkan"}
+{"key":"7795","src":"f340b6d6edeff462","status":"draft","text":"Campuran"}
+{"key":"7796","src":"811c631f75d559cd","status":"draft","text":"Tipe Tampilan Cross Hotbar"}
+{"key":"7797","src":"4d478dab9f66bee0","status":"draft","text":"<if([gnum75>0],<icon(7)> + <icon(11)><icon(8)><icon(9)><icon(10)>,D-pad + Tombol Aksi)> / <if([gnum75>0],<icon(7)> + <icon(11)><icon(8)><icon(9)><icon(10)>,D-pad + Tombol Aksi)>"}
+{"key":"7798","src":"cc390630d091bbd4","status":"draft","text":"<if([gnum75>0],<icon(7)> + <icon(7)>,D-pad + D-pad)> / <if([gnum75>0],<icon(11)><icon(8)><icon(9)><icon(10)> + <icon(11)><icon(8)><icon(9)><icon(10)>,Tombol Aksi + Tombol Aksi)>"}
+{"key":"7799","src":"4756f8b50bf6b9ea","status":"draft","text":"Selalu tampilkan cross hotbar."}
+{"key":"7800","src":"059bcbcc1e8d5995","status":"draft","text":"Pengaturan Jendela Log"}
+{"key":"7801","src":"5802a7f01ef01a5d","status":"draft","text":"Tipe Tampilan Nama"}
+{"key":"7802","src":"4dd6ff92e0d9d761","status":"draft","text":"Ukuran Huruf"}
+{"key":"7803","src":"d091b5b09ddc7308","status":"draft","text":"Tambah stempel waktu ke pesan."}
+{"key":"7804","src":"6dcf9951bb067de6","status":"draft","text":"Pengaturan Waktu"}
+{"key":"7805","src":"0f39f68681356898","status":"draft","text":"Tampilan Waktu"}
+{"key":"7806","src":"1573a5f904fd028a","status":"draft","text":"Tampilkan nama World di log chat jika pemain ada di server lain."}
+{"key":"7807","src":"9a7723532f96f827","status":"draft","text":"Aktifkan ubah ukuran jendela log."}
+{"key":"7808","src":"b67d7b64f6ea9b9a","status":"draft","text":"Aktifkan filter kata kasar."}
+{"key":"7809","src":"b3b5cfc0432de88c","status":"draft","text":"Warna Teks Log"}
+{"key":"7810","src":"b3b5cfc0432de88c","status":"draft","text":"Warna Teks Log"}
+{"key":"7811","src":"c664f14eaf4ed46c","status":"draft","text":"Filter Log"}
+{"key":"7816","src":"057d3c2bed69143a","status":"draft","text":"Aktifkan gerak bibir saat chat."}
+{"key":"7817","src":"a89aaca92360192b","status":"draft","text":"Transparansi Jendela Log"}
+{"key":"7818","src":"3a7e1602f4a26d5a","status":"draft","text":"Pengaturan Stempel Waktu"}
+{"key":"7819","src":"83e5bc1e66d188b2","status":"draft","text":"Ukuran Huruf Kolom Chat"}
+{"key":"7822","src":"07c4ffc423824367","status":"draft","text":"Kecepatan Berbalik Karakter"}
+{"key":"7823","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"7824","src":"1b2ee0e69de01936","status":"draft","text":"Tampil Terbatas"}
+{"key":"7825","src":"4224cd05270f0fa7","status":"draft","text":"Sembunyikan"}
+{"key":"7826","src":"35f9896e9461c34e","status":"draft","text":"Menu Utama"}
+{"key":"7827","src":"684d32c85d5fc3bd","status":"draft","text":"Tipe Mode Mouse"}
+{"key":"7828","src":"6c65e8c917d253b0","status":"draft","text":"Tipe Mode <switchplatform(1)>"}
+{"key":"7829","src":"2722a328d8c9704b","status":"draft","text":"Tampilkan menu utama (hanya mode mouse)."}
+{"key":"7830","src":"38ae182e957e556c","status":"draft","text":"Tampilkan pemberitahuan."}
+{"key":"7831","src":"e491261a271a19ad","status":"draft","text":"Tampilkan limit gauge."}
+{"key":"7832","src":"0738ee00b61bc3af","status":"draft","text":"Rekomendasi"}
+{"key":"7833","src":"f84482f128847818","status":"draft","text":"Tampilkan saat login."}
+{"key":"7834","src":"15c390e59d8cc655","status":"draft","text":"Tampilkan saat pindah area."}
+{"key":"7835","src":"9a989e2998d089d5","status":"draft","text":"Pilihan Set"}
+{"key":"7836","src":"02a250df299e97f5","status":"draft","text":"Aktifkan kustomisasi untuk saat senjata disarungkan."}
+{"key":"7837","src":"a84f3447eb606f37","status":"draft","text":"Aktifkan kustomisasi untuk saat senjata dihunus."}
+{"key":"7838","src":"76a1cb9f7be05677","status":"draft","text":"Ganti hotbar otomatis saat menghunus/menyarungkan senjata."}
+{"key":"7839","src":"3b0322bd3dac05ed","status":"draft","text":"Aktifkan tautan item di jendela log."}
+{"key":"7843","src":"ee773fd2ca0d52a2","status":"draft","text":"Sertakan hotbar pet saat menggilir."}
+{"key":"7844","src":"83bd8bb622d57f6e","status":"draft","text":"Pengaturan Tampilan Hotbar Pet"}
+{"key":"7845","src":"a2cca5610b90b33b","status":"draft","text":"Saat hotbar pet tersedia di duty:"}
+{"key":"7846","src":"2285974bf6e2395a","status":"draft","text":"Tampilkan hotbar pet dan cross hotbar."}
+{"key":"7847","src":"e2797a69a6df84e1","status":"draft","text":"Hanya tampilkan cross hotbar."}
+{"key":"7848","src":"60759d627b252338","status":"draft","text":"Hanya tampilkan hotbar pet."}
+{"key":"7849","src":"77c8221a1b726b3f","status":"draft","text":"Ganti hotbar 1 dengan hotbar pet otomatis saat naik mount."}
+{"key":"7850","src":"1107ae61c975af90","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,L1,L1,L1,LB,L)>,LB)>,<switchplatform(81)>)> (<icon(12)>)"}
+{"key":"7851","src":"4cab2494b85b6e21","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,L2,L2,L2,LT,ZL)>,LT)>,<switchplatform(101)>)> (<icon(14)>)"}
+{"key":"7852","src":"f2ed7d28284c4d9f","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,L3,L3,L3,Klik Stick Kiri,Tekan Stick Kiri)>,Klik Stick Kiri)>,<switchplatform(121)>)> (<icon(16)>)"}
+{"key":"7853","src":"5b3c3f9db55707e2","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,R1,R1,R1,RB,R)>,RB)>,<switchplatform(141)>)> (<icon(13)>)"}
+{"key":"7854","src":"28aa711e95eef41c","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,R2,R2,R2,RT,ZR)>,RT)>,<switchplatform(161)>)> (<icon(15)>)"}
+{"key":"7855","src":"943352b3f3a0125a","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,R3,R3,R3,Klik Stick Kanan,Tekan Stick Kanan)>,Klik Stick Kanan)>,<switchplatform(181)>)> (<icon(17)>)"}
+{"key":"7856","src":"788865c3f21b1db8","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Stick Kiri,Stick Kiri,Stick Kiri,Stick Kiri,Stick Kiri)>,Stick Kiri)>,<switchplatform(201)>)> (<icon(20)>)"}
+{"key":"7857","src":"f6317457a456c05f","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan)>,Stick Kanan)>,<switchplatform(221)>)> (<icon(23)>)"}
+{"key":"7858","src":"b76cda16f9edd275","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Tombol START,Tombol OPTIONS,Tombol OPTIONS,Tombol MENU,Tombol +)>,Tombol START)>,<switchplatform(241)>)> (<icon(18)>)"}
+{"key":"7859","src":"edd57102e545e39c","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Tombol SELECT,Tombol Touch Pad,Tombol Touch Pad,Tombol View,Tombol -)>,Tombol BACK)>,<switchplatform(261)>)> (<icon(19)>)"}
+{"key":"7860","src":"7939f22754b80794","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Tombol △,Tombol △,Tombol △,Tombol Y,Tombol X)>,Tombol Y)>,<switchplatform(281)>)> (<icon(11)>)"}
+{"key":"7861","src":"bd98c7b03c332e3b","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Tombol ○,Tombol ○,Tombol ○,Tombol B,Tombol A)>,Tombol B)>,<switchplatform(301)>)> (<icon(8)>)"}
+{"key":"7862","src":"7e19647e10da2bc5","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Tombol ×,Tombol ×,Tombol ×,Tombol A,Tombol B)>,Tombol A)>,<switchplatform(321)>)> (<icon(9)>)"}
+{"key":"7863","src":"c1967551e130fff4","status":"draft","text":"Kustomisasi <if([gnum75==0],<if(gnum114,<switch(gnum114,Tombol □,Tombol □,Tombol □,Tombol X,Tombol Y)>,Tombol X)>,<switchplatform(341)>)> (<icon(10)>)"}
+{"key":"7866","src":"02edffc1cf602858","status":"draft","text":"Linkshell Lintas World [1]"}
+{"key":"7867","src":"93e1c2b2c6c3ecc2","status":"draft","text":"Detail Log"}
+{"key":"7868","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"7869","src":"5910288244ddb482","status":"draft","text":"Suara Notifikasi"}
+{"key":"7870","src":"bef341c289084988","status":"draft","text":"Kustomisasi Pengurutan"}
+{"key":"7871","src":"0668f4244266317d","status":"draft","text":"Kategori Item"}
+{"key":"7872","src":"93f8594cf6eddbe1","status":"draft","text":"Syarat Level"}
+{"key":"7874","src":"005a33dffca0db3a","status":"draft","text":"Jumlah Stack"}
+{"key":"7875","src":"dcb9767ec64fc7e8","status":"draft","text":"Metode Pengurutan"}
+{"key":"7876","src":"aed69a29dd678369","status":"draft","text":"Isi tab secara berurutan."}
+{"key":"7877","src":"75165f9f35cb2487","status":"draft","text":"Urutkan item ke dalam bagian menurut kategori."}
+{"key":"7878","src":"91bcf7007dc74156","status":"draft","text":"Balik kontrol stick kiri/kanan."}
+{"key":"7879","src":"21ebdf0ef2a771c8","status":"draft","text":"Balik kontrol stick atas/bawah."}
+{"key":"7880","src":"b5151f76605041cb","status":"draft","text":"Hanya tampilkan debuff yang kamu berikan pada target."}
+{"key":"7881","src":"7314c46ddf538e86","status":"draft","text":"Kontrol Tahan Diperluas (Tidak Bisa dengan Tipe Alihkan)"}
+{"key":"7882","src":"0bce54e6e0756619","status":"draft","text":"Aktifkan kontrol diperluas dengan <icon2(14)>+<icon2(15)>."}
+{"key":"7883","src":"2bdcef75fed82d34","status":"draft","text":"Tampilkan dengan: <icon2(15)>→<icon2(14)>"}
+{"key":"7884","src":"49884e6a2fae5ab5","status":"draft","text":"Tampilkan dengan: <icon2(14)>→<icon2(15)>"}
+{"key":"7885","src":"ccd91f57090588b3","status":"draft","text":"Pilih suara notifikasi saat menerima pesan."}
+{"key":"7899","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
+{"key":"7900","src":"af1d1600c67355dc","status":"draft","text":"Hanya Saat Bergerak"}
+{"key":"7901","src":"de9f057a471cdb8d","status":"draft","text":"Selalu"}
+{"key":"7902","src":"6300ef800bb88429","status":"draft","text":"Tidak Pernah"}
+{"key":"7903","src":"0ffd426767cf64fa","status":"draft","text":"Ganti hotbar 1 otomatis saat aksesori fashion dipakai."}
+{"key":"7904","src":"d938245e04342d71","status":"draft","text":"Ganti cross hotbar dengan hotbar pet otomatis."}
+{"key":"7905","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
+{"key":"7906","src":"bd104d1b98d03227","status":"draft","text":"Teman"}
+{"key":"7907","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"7908","src":"5ad26002ad2a7a70","status":"draft","text":"Musuh"}
+{"key":"7909","src":"00cd89444977cafa","status":"draft","text":"Musuh yang Sedang Bertarung"}
+{"key":"7910","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"7911","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
+{"key":"7912","src":"8a44115925ba99d4","status":"draft","text":"Posisi Waktu Cooldown"}
+{"key":"7913","src":"44523ce3f58518fb","status":"draft","text":"Tipe 1: Kiri Bawah"}
+{"key":"7914","src":"38a09f6022e37af2","status":"draft","text":"Tipe 2: Tengah"}
+{"key":"7920","src":"8e00cdf71fa7cc76","status":"draft","text":"Nama Lengkap"}
+{"key":"7921","src":"603945f04ce00d1c","status":"draft","text":"Nama Belakang Disingkat"}
+{"key":"7922","src":"ac38b0f5dd89f87c","status":"draft","text":"Nama Depan Disingkat"}
+{"key":"7923","src":"314bf1e4823cbf28","status":"draft","text":"Inisial"}
+{"key":"7925","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"7926","src":"f8f656ca696bba37","status":"draft","text":"Tampilkan Bawaan"}
+{"key":"7927","src":"d72e311c4ddaf4ac","status":"draft","text":"Minimalkan"}
+{"key":"7928","src":"ac20a57bfde0bbc4","status":"draft","text":"Sembunyikan"}
+{"key":"7929","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"7930","src":"de9f057a471cdb8d","status":"draft","text":"Selalu"}
+{"key":"7931","src":"61fccfcbb8aa5b7d","status":"draft","text":"Saat Bertarung"}
+{"key":"7932","src":"80c4fb9feac536ec","status":"draft","text":"Saat Ditargetkan"}
+{"key":"7933","src":"6300ef800bb88429","status":"draft","text":"Tidak Pernah"}
+{"key":"7934","src":"b869e05fd729ad8c","status":"draft","text":"Tidak Bertarung"}
+{"key":"7935","src":"8e00cdf71fa7cc76","status":"draft","text":"Nama Lengkap"}
+{"key":"7936","src":"603945f04ce00d1c","status":"draft","text":"Nama Belakang Disingkat"}
+{"key":"7937","src":"ac38b0f5dd89f87c","status":"draft","text":"Nama Depan Disingkat"}
+{"key":"7938","src":"314bf1e4823cbf28","status":"draft","text":"Inisial"}
+{"key":"7940","src":"de9f057a471cdb8d","status":"draft","text":"Selalu"}
+{"key":"7941","src":"61fccfcbb8aa5b7d","status":"draft","text":"Saat Bertarung"}
+{"key":"7942","src":"3d2676f6db2c7a25","status":"draft","text":"Saat HP di bawah 100%"}
+{"key":"7943","src":"6300ef800bb88429","status":"draft","text":"Tidak Pernah"}
+{"key":"7945","src":"8e00cdf71fa7cc76","status":"draft","text":"Nama Lengkap"}
+{"key":"7946","src":"603945f04ce00d1c","status":"draft","text":"Nama Belakang Disingkat"}
+{"key":"7947","src":"ac38b0f5dd89f87c","status":"draft","text":"Nama Depan Disingkat"}
+{"key":"7948","src":"314bf1e4823cbf28","status":"draft","text":"Inisial"}
+{"key":"7950","src":"b54082be3504d2af","status":"draft","text":"Waktu Lokal"}
+{"key":"7951","src":"81bfec2876b3cde3","status":"draft","text":"Waktu Server"}
+{"key":"7952","src":"91b329df5b1b779b","status":"draft","text":"Tampilkan ikon class/job di nama."}
+{"key":"7953","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"7954","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"7955","src":"790eadec7562283a","status":"draft","text":"Format 24 Jam"}
+{"key":"7956","src":"cb7622f72133eb7e","status":"draft","text":"Format 12 Jam"}
+{"key":"7957","src":"7a723bcf38ade775","status":"draft","text":"※Tampilan akan berubah sesuai duty PvP."}
+{"key":"7958","src":"fcc0ae93e5e26916","status":"draft","text":"Area Publik"}
+{"key":"7959","src":"aa8c181ac3381dcd","status":"draft","text":"Instance"}
+{"key":"7960","src":"7ba36113474621b4","status":"draft","text":"Jangan redupkan yang tidak bisa dipakai di Peti Perlengkapan."}
+{"key":"7961","src":"9066fda2dedf9c28","status":"draft","text":"Simpan item baru di slot inventaris kosong terakhir."}
+{"key":"7962","src":"9ee5454706f9a745","status":"draft","text":"Kustomisasi Subperintah"}
+{"key":"7963","src":"ed077f3d8125d60d","status":"draft","text":"Buka"}
+{"key":"7965","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"7966","src":"11eff984a9c0aa51","status":"draft","text":"Tampilkan Sendiri"}
+{"key":"7967","src":"4224cd05270f0fa7","status":"draft","text":"Sembunyikan"}
+{"key":"7968","src":"f29aad962fc991ab","status":"draft","text":"Tampilkan gelar Traveler di duty ber-instance."}
+{"key":"7969","src":"ea3d9797756d7ce2","status":"draft","text":"※Gelar Traveler berarti pemain berkunjung ke data center lain."}
+{"key":"7970","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"7971","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"7972","src":"63f74699b32eee87","status":"draft","text":"Pengaturan Anggota Party"}
+{"key":"7973","src":"55b1e6d9a43a1eb3","status":"draft","text":"Terapkan warna sesuai role."}
+{"key":"7974","src":"a491a0c99a71105b","status":"draft","text":"※Hanya berlaku untuk duty PvE."}
+{"key":"7975","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"7976","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"7977","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"7978","src":"dd332b59ea2cd817","status":"draft","text":"Diri Sendiri/Party/Alliance"}
+{"key":"7979","src":"05aa7898b60d987a","status":"draft","text":"Pemain Lain"}
+{"key":"7980","src":"ca5c2d504e1715f6","status":"draft","text":"Di Samping Kursor"}
+{"key":"7981","src":"f5f657b5e87ab086","status":"draft","text":"Tetap (Terbalik)"}
+{"key":"7982","src":"1246fc93bca00b90","status":"draft","text":"Tetap"}
+{"key":"7983","src":"cde7510e8136d3c1","status":"draft","text":"Langsung tutup"}
+{"key":"7984","src":"c2a5075657cbc412","status":"draft","text":"Tutup saat aktif"}
+{"key":"7986","src":"c85ad0990783a778","status":"draft","text":"Rata Kiri (Prioritas)"}
+{"key":"7987","src":"9806c448b00749be","status":"draft","text":"Pengaturan Musuh"}
+{"key":"7988","src":"5705385666eda529","status":"draft","text":"Tampilkan bar cast (hanya untuk bos dan musuh kuat)."}
+{"key":"7990","src":"ff5fc6b0fef1af93","status":"draft","text":"Tipe 0"}
+{"key":"7991","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"7992","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"7993","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"7994","src":"12adc67178846528","status":"draft","text":"Tipe 4"}
+{"key":"7995","src":"24b33eacf73c1aff","status":"draft","text":"Tipe 5"}
+{"key":"7996","src":"832b14805b86f2c5","status":"draft","text":"Tipe 6"}
+{"key":"7997","src":"623f3c5d81d841bd","status":"draft","text":"Tipe 7"}
+{"key":"7998","src":"cab5903d8f6574a7","status":"draft","text":"Tipe 8"}
+{"key":"7999","src":"a470697fe10979b9","status":"draft","text":"Tipe 9"}
+{"key":"8000","src":"24d85013db962006","status":"draft","text":"Tipe 10"}
+{"key":"8001","src":"6b53bd0c2ebb8004","status":"draft","text":"Tipe 11"}
+{"key":"8002","src":"bb7b5b6d5c278c19","status":"draft","text":"Tipe 12"}
+{"key":"8003","src":"c468560ebe9e7f36","status":"draft","text":"Tipe 13"}
+{"key":"8004","src":"581fb1eca1665862","status":"draft","text":"Tipe 14"}
+{"key":"8005","src":"50b02994f5a0adc8","status":"draft","text":"Tipe 15"}
+{"key":"8006","src":"f56e4b34a8cacdf1","status":"draft","text":"Tipe 16"}
+{"key":"8007","src":"1f2683d3a9436467","status":"draft","text":"Tipe 17"}
+{"key":"8008","src":"293be38f9d3878d3","status":"draft","text":"Tipe 18"}
+{"key":"8009","src":"2652a3fb084f1e25","status":"draft","text":"Tipe 19"}
+{"key":"8010","src":"3059c4c45e2e92a2","status":"draft","text":"Tipe 20"}
+{"key":"8012","src":"5a6be0c9fd281f96","status":"draft","text":"Rata Kiri (Buff)"}
+{"key":"8013","src":"dfde994b238cee98","status":"draft","text":"Rata Kiri (Debuff)"}
+{"key":"8015","src":"bc8a0b0ac1a5efe3","status":"draft","text":"Cross Hotbar 1 - Kiri"}
+{"key":"8016","src":"72e685ab372c036f","status":"draft","text":"Cross Hotbar 1 - Kanan"}
+{"key":"8017","src":"1f357aff33d23750","status":"draft","text":"Cross Hotbar 2 - Kiri"}
+{"key":"8018","src":"c775bdac6741a9e5","status":"draft","text":"Cross Hotbar 2 - Kanan"}
+{"key":"8019","src":"1417b31e12cc3c0a","status":"draft","text":"Cross Hotbar 3 - Kiri"}
+{"key":"8020","src":"fb9c1da5ae7654cb","status":"draft","text":"Cross Hotbar 3 - Kanan"}
+{"key":"8021","src":"e6b2a56aa036a5cb","status":"draft","text":"Cross Hotbar 4 - Kiri"}
+{"key":"8022","src":"79f8cbeee2c38d53","status":"draft","text":"Cross Hotbar 4 - Kanan"}
+{"key":"8023","src":"fb3491618efef3ad","status":"draft","text":"Cross Hotbar 5 - Kiri"}
+{"key":"8024","src":"dc34d6e0880adf10","status":"draft","text":"Cross Hotbar 5 - Kanan"}
+{"key":"8025","src":"9119e3a5636ee4c2","status":"draft","text":"Cross Hotbar 6 - Kiri"}
+{"key":"8026","src":"a04e2541aa1b2506","status":"draft","text":"Cross Hotbar 6 - Kanan"}
+{"key":"8027","src":"f58266685370a2cf","status":"draft","text":"Cross Hotbar 7 - Kiri"}
+{"key":"8028","src":"32980c2f8ae06e8c","status":"draft","text":"Cross Hotbar 7 - Kanan"}
+{"key":"8029","src":"1bf5164db33f767b","status":"draft","text":"Cross Hotbar 8 - Kiri"}
+{"key":"8030","src":"22ffb05d38f0ac9c","status":"draft","text":"Cross Hotbar 8 - Kanan"}
+{"key":"8031","src":"7796f35a0209e747","status":"draft","text":"Gilir Naik - Kiri"}
+{"key":"8032","src":"f518f1bb109db4b2","status":"draft","text":"Gilir Naik - Kanan"}
+{"key":"8033","src":"fffe5a7d3c6ac759","status":"draft","text":"Gilir Turun - Kiri"}
+{"key":"8034","src":"f01f54552ea05757","status":"draft","text":"Gilir Turun - Kanan"}
+{"key":"8035","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"8036","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"8037","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"8038","src":"5263293fc202649b","status":"draft","text":"Kecil"}
+{"key":"8039","src":"b2443d1a486e8939","status":"draft","text":"Terkecil"}
+{"key":"8040","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"8041","src":"2154c60d4481bd55","status":"draft","text":"Terbalik"}
+{"key":"8042","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"8043","src":"77184595bde3befc","status":"draft","text":"Naik"}
+{"key":"8044","src":"79479a6c76d8416a","status":"draft","text":"Turun"}
+{"key":"8045","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"8046","src":"77184595bde3befc","status":"draft","text":"Naik"}
+{"key":"8047","src":"79479a6c76d8416a","status":"draft","text":"Turun"}
+{"key":"8048","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"8049","src":"77184595bde3befc","status":"draft","text":"Naik"}
+{"key":"8050","src":"79479a6c76d8416a","status":"draft","text":"Turun"}
+{"key":"8055","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"8056","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"8057","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"8060","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"8061","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"8062","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"8065","src":"b4281105daf535f5","status":"draft","text":"Waktu Eorzea"}
+{"key":"8066","src":"b54082be3504d2af","status":"draft","text":"Waktu Lokal"}
+{"key":"8067","src":"81bfec2876b3cde3","status":"draft","text":"Waktu Server"}
+{"key":"8070","src":"0df6f1cad36c49da","status":"draft","text":"Tampilkan"}
+{"key":"8071","src":"ac20a57bfde0bbc4","status":"draft","text":"Sembunyikan"}
+{"key":"8075","src":"ff719eb0f26e526c","status":"draft","text":"Jumlah Duty yang Ditampilkan"}
+{"key":"8082","src":"6347655c6dd468bd","status":"draft","text":"Tampilkan tim sendiri di sisi kiri bar progres."}
+{"key":"8083","src":"8074aa261972a4a4","status":"draft","text":"Tampilkan tim sendiri di sisi kiri peta."}
+{"key":"8084","src":"f7f8519375af1231","status":"draft","text":"Tampilkan hitung mundur akhir."}
+{"key":"8085","src":"455072a1cba6cd84","status":"draft","text":"Pengaturan Nama Tampilan PvP"}
+{"key":"8086","src":"534e6b0cd6fdaed0","status":"draft","text":"Pengaturan Singkatan"}
+{"key":"8087","src":"008dacb6d1e85bd8","status":"draft","text":"Penuh"}
+{"key":"8088","src":"7c135099e83ae441","status":"draft","text":"Disingkat"}
+{"key":"8090","src":"079076d5752fc89b","status":"draft","text":"Panduan Bermain"}
+{"key":"8091","src":"2fb4dd401159d8c9","status":"draft","text":"Buka saat login."}
+{"key":"8092","src":"159dbf6980f5bb59","status":"draft","text":"Buka saat pindah area."}
+{"key":"8199","src":"6cfdb6cd749fd5aa","status":"draft","text":"Jarak Tampil Karakter"}
+{"key":"8200","src":"013451ea36274496","status":"draft","text":"Aktifkan efek permukaan basah."}
+{"key":"8201","src":"edad0ed7d373adee","status":"draft","text":"Pengaturan Speaker <switchplatform(21)>"}
+{"key":"8202","src":"6a277eb23dc9da3b","status":"draft","text":"Volume Speaker"}
+{"key":"8203","src":"77612df8122f2a2d","status":"draft","text":"Suara Speaker"}
+{"key":"8204","src":"fa8b0d76f5180a61","status":"draft","text":"Batas Tampilan"}
+{"key":"8205","src":"eb0b8106d6fcce35","status":"draft","text":"Jumlah Karakter dan Objek"}
+{"key":"8206","src":"c197c8139c3a6b4d","status":"draft","text":"Buka Jendela"}
+{"key":"8207","src":"25dd93a0dc0459e9","status":"draft","text":"Aktifkan lari otomatis <icon2(12)>+<icon2(20)>."}
+{"key":"8208","src":"1ef72057a6139db4","status":"draft","text":"Pengaturan Touch Pad"}
+{"key":"8209","src":"8438599f2c4f5638","status":"draft","text":"Gunakan touch pad sebagai mouse."}
+{"key":"8210","src":"4dc5f44b9aa2146a","status":"draft","text":"Sensitivitas Touch Pad"}
+{"key":"8211","src":"7fd7970dbfa54c8f","status":"draft","text":"Aktifkan mouse virtual."}
+{"key":"8212","src":"25c41755f91216f4","status":"draft","text":"Aktifkan kontrol touch pad diperluas."}
+{"key":"8213","src":"1c6d9631c15ab839","status":"draft","text":"Klik Kiri Touch Pad"}
+{"key":"8214","src":"8449ceeda460346c","status":"draft","text":"Klik Kanan Touch Pad"}
+{"key":"8215","src":"02749ed391ab89b9","status":"draft","text":"Pengaturan Remote Play"}
+{"key":"8216","src":"2184b5fa1ec2211f","status":"draft","text":"Input Touch Pad"}
+{"key":"8217","src":"b7058c2fc9d80894","status":"draft","text":"Aktifkan touch pad belakang."}
+{"key":"8218","src":"c1ac4490ebf5d6c0","status":"draft","text":"Aktifkan zoom jendela dengan <icon(17)>."}
+{"key":"8219","src":"82d519936a0fcd0a","status":"draft","text":"Aktifkan tempel teks dengan <icon(12)> + <icon(13)>."}
+{"key":"8220","src":"a6d34d82be72b42c","status":"draft","text":"Semua Suara Sistem"}
+{"key":"8221","src":"dd85bc71cb5dac68","status":"draft","text":"Hanya Pemberitahuan"}
+{"key":"8222","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"8224","src":"d461a493a3753877","status":"draft","text":"Otomatis"}
+{"key":"8225","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"8226","src":"c4ebc6d4a5832cd9","status":"draft","text":"Tinggi"}
+{"key":"8228","src":"f793de205ead5ac3","status":"draft","text":"Rendah"}
+{"key":"8230","src":"1d8b360466a7b8fa","status":"draft","text":"Pengaturan Layar Judul"}
+{"key":"8231","src":"e8635dca3bcd8d72","status":"draft","text":"Layar Judul Saat Game Dibuka"}
+{"key":"8232","src":"078396239ab910f4","status":"draft","text":"Progres Main Scenario"}
+{"key":"8235","src":"21fe469443dd8c9e","status":"draft","text":"Gilir Komponen HUD (Maju)"}
+{"key":"8236","src":"8361a12736e8c48e","status":"draft","text":"Gilir Komponen HUD (Mundur)"}
+{"key":"8237","src":"3996db4138ac225e","status":"draft","text":"Tidak Ditetapkan"}
+{"key":"8240","src":"11dde17d6c3e2098","status":"draft","text":"Tanpa Batas"}
+{"key":"8250","src":"2fcd7c1cd845b693","status":"draft","text":"Pengaturan Target Tanah (Mode <if([gnum75>0],Controller,Gamepad)>)"}
+{"key":"8251","src":"1a4007d8ea4bc863","status":"draft","text":"Cincin Target"}
+{"key":"8252","src":"9d808b7ce1f95413","status":"draft","text":"Kecepatan Kursor (Tak Terkunci)"}
+{"key":"8253","src":"44badc1c0e6039e8","status":"draft","text":"Sorot calon target."}
+{"key":"8254","src":"e3a267709cc82eb7","status":"draft","text":"Jeda Animasi Idle"}
+{"key":"8255","src":"cddf40697854def2","status":"draft","text":"Aktifkan cross hotbar."}
+{"key":"8256","src":"5d3f9ff25c6e7106","status":"draft","text":"Tampilkan pesan error cooldown."}
+{"key":"8257","src":"0d58220d2f0836e9","status":"draft","text":"Acak animasi berdiri idle."}
+{"key":"8258","src":"f791bb9efd4c049b","status":"draft","text":"Tampilkan pesan error saat aksi gagal."}
+{"key":"8259","src":"f95bcd30f11b6c52","status":"draft","text":"Tampilkan pesan error ketinggian."}
+{"key":"8260","src":"8d7bbcea31d7fefb","status":"draft","text":"Terkunci ke Kursor"}
+{"key":"8261","src":"bb9bdd3b906b92b3","status":"draft","text":"Tak Terkunci (<icon2(13)>+<icon2(20)> untuk Geser)"}
+{"key":"8263","src":"660277e67919492b","status":"draft","text":"Ganti lingkaran target menjadi pilihan target."}
+{"key":"8264","src":"6562782519bac24a","status":"draft","text":"Aktifkan pilihan target terdekat dari kursor mouse."}
+{"key":"8265","src":"f288738f604233a7","status":"draft","text":"Absolut"}
+{"key":"8266","src":"8e99cd986fa2ec26","status":"draft","text":"Relatif"}
+{"key":"8267","src":"668cd84626abc121","status":"draft","text":"Batasi gerakan cincin ke jarak target."}
+{"key":"8268","src":"093a975190511f7e","status":"draft","text":"Tekan aksi dua kali untuk menjalankan."}
+{"key":"8269","src":"b5388d9b00d4f363","status":"draft","text":"Jalankan aksi tanpa mode GT."}
+{"key":"8271","src":"8976c5581a6c97e8","status":"draft","text":"Standar: Mainkan game dalam HD."}
+{"key":"8272","src":"e7da582feb3da027","status":"draft","text":"Ukuran UI Bawaan"}
+{"key":"8273","src":"0bbc8130e0ea66fc","status":"draft","text":"Terapkan Semua"}
+{"key":"8274","src":"9f4d9bc10196db4f","status":"draft","text":"Atur ukuran semua komponen UI?"}
+{"key":"8275","src":"9a5207536fe6fe38","status":"draft","text":"Terapkan ke Semua Komponen UI"}
+{"key":"8276","src":"6ece45b30c657a91","status":"draft","text":"Ukuran Bawaan"}
+{"key":"8278","src":"18c7610b661480ec","status":"draft","text":"Ukuran Antarmuka Pengguna"}
+{"key":"8281","src":"89e1a451b5571933","status":"draft","text":"Perbesar UI sistem."}
+{"key":"8283","src":"1f56fe424dc1730e","status":"draft","text":"Cadangan Konfigurasi Sistem"}
+{"key":"8284","src":"34d5e1f1d6237e5f","status":"draft","text":"Beri tahu setelah waktu tertentu sejak pencadangan terakhir."}
+{"key":"8285","src":"4c97bd94ee088cf8","status":"draft","text":"Pengaturan AFK Otomatis"}
+{"key":"8286","src":"0cdab234eb6c57ff","status":"draft","text":"Waktu Sebelum AFK Otomatis"}
+{"key":"8287","src":"c05fadee86251c45","status":"draft","text":"Folder Screenshot"}
+{"key":"8288","src":"d3a69a4769930a47","status":"draft","text":"Ubah Folder"}
+{"key":"8290","src":"ca7981b46ecf2c17","status":"draft","text":"Nonaktif"}
+{"key":"8295","src":"311ed5c6e40b4ae5","status":"draft","text":"Tentukan path folder tujuan.<br><colortype(500)><edgecolortype(501)>Hanya untuk pengguna mahir.<edgecolortype(0)><colortype(0)>"}
+{"key":"8296","src":"8d217d01d5878922","status":"draft","text":"Ganti ke kamera idle saat AFK otomatis aktif."}
+{"key":"8297","src":"53a459fe51c64c6d","status":"draft","text":"Pengaturan Pose Bersama/Kamera Idle"}
+{"key":"8298","src":"be1c0634714f133c","status":"draft","text":"Ganti status online ke Mode Kamera selama aktif."}
+{"key":"8390","src":"450caa51658ba879","status":"draft","text":"Linkshell Lintas World [2]"}
+{"key":"8391","src":"3bdb7a5932cfa2e6","status":"draft","text":"Linkshell Lintas World [3]"}
+{"key":"8392","src":"c076d8f33ce7043a","status":"draft","text":"Linkshell Lintas World [4]"}
+{"key":"8393","src":"973df94c95f8da9b","status":"draft","text":"Linkshell Lintas World [5]"}
+{"key":"8394","src":"84441b6b59fcf2fc","status":"draft","text":"Linkshell Lintas World [6]"}
+{"key":"8395","src":"f6fc00908d973955","status":"draft","text":"Linkshell Lintas World [7]"}
+{"key":"8396","src":"4768e59136b53599","status":"draft","text":"Linkshell Lintas World [8]"}
+{"key":"8397","src":"b52f1119f861e01c","status":"draft","text":"Emote ke Diri Sendiri"}
+{"key":"8400","src":"c66040eea66240ec","status":"draft","text":"Peringatan Visual"}
+{"key":"8401","src":"d1ffc513799dfe71","status":"draft","text":"Aktifkan peringatan visual."}
+{"key":"8402","src":"1af851907331c0ed","status":"draft","text":"Ukuran"}
+{"key":"8403","src":"8b773803e66e0fc2","status":"draft","text":"Transparansi"}
+{"key":"8404","src":"00e5110e5131a4f5","status":"draft","text":"Pengaturan Filter Warna"}
+{"key":"8405","src":"fdd6b589e9fadc00","status":"draft","text":"Aktifkan Filter Warna"}
+{"key":"8406","src":"5de74a81b192304c","status":"draft","text":"Rentang"}
+{"key":"8407","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
+{"key":"8408","src":"f863527f4a050824","status":"draft","text":"Tipe 1 (Protanopia)"}
+{"key":"8409","src":"18aafd95f2ba6cf1","status":"draft","text":"Tipe 2 (Deuteranopia)"}
+{"key":"8410","src":"1fe4f4378d911030","status":"draft","text":"Tipe 3 (Tritanopia)"}
+{"key":"8411","src":"3696dc24da23590e","status":"draft","text":"Karakter Tampil di Area Perumahan"}
+{"key":"8667","src":"931219d2170d631c","status":"draft","text":"Kursor Hardware: Kustom FFXIV"}
+{"key":"8668","src":"adf5dc7e56923a09","status":"draft","text":"Kursor Hardware: Standar OS"}
+{"key":"8669","src":"ec7eb3cb8126d976","status":"draft","text":"Kursor Software"}
+{"key":"8670","src":"346abcaebffa1853","status":"draft","text":"Pengaturan Fungsi Mouse Diperluas"}
+{"key":"8671","src":"ae2e14a3de66064b","status":"draft","text":"Aktifkan fungsi mouse diperluas.<if([gnum75==0], \\(Kursor Mouse Software\\),)>"}
+{"key":"8672","src":"c6817004cc73cda0","status":"draft","text":"Aktifkan pelacakan."}
+{"key":"8673","src":"c85d2656deef0988","status":"draft","text":"Ukuran Kursor Mouse"}
+{"key":"8675","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"8676","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"8679","src":"cd2cd770161c0934","status":"draft","text":"Silau"}
+{"key":"8680","src":"0c8979ecc72e962c","status":"draft","text":"Refraksi Air"}
+{"key":"8681","src":"f3fb72f6609b376d","status":"draft","text":"Aktifkan interaksi rumput dinamis."}
+{"key":"8682","src":"18b53847619d39eb","status":"draft","text":"Gunakan model sederhana untuk bayangan objek jauh. (LOD)"}
+{"key":"8683","src":"79ff27de83e57b52","status":"draft","text":"Resolusi Tekstur"}
+{"key":"8684","src":"2cb7101f339d3d26","status":"draft","text":"※Game harus dimulai ulang."}
+{"key":"8685","src":"442aded87a55aa8c","status":"draft","text":"Performa"}
+{"key":"8687","src":"de7b57b57b05d020","status":"draft","text":"Efek Suara"}
+{"key":"8688","src":"87bf2bc08589f0bd","status":"draft","text":"Suara Karakter"}
+{"key":"8689","src":"ee44dd9352c92b75","status":"draft","text":"Suara Sistem"}
+{"key":"8690","src":"cada72b53f28c83c","status":"draft","text":"Suara Lingkungan"}
+{"key":"8715","src":"34b9ef8ef6579b0e","status":"draft","text":"Pengaturan UI Resolusi Tinggi"}
+{"key":"8716","src":"f37b7f62070b8760","status":"draft","text":"Memperbesar UI agar jelas di layar resolusi tinggi."}
+{"key":"8717","src":"8650922d09f6f22c","status":"draft","text":"100% (HD) - Standar "}
+{"key":"8718","src":"1267d61b79c26e4f","status":"draft","text":"150% (Full HD) - 1728x972 atau lebih tinggi"}
+{"key":"8719","src":"1815c5c9be830355","status":"draft","text":"200% (WQHD) - 2304x1296 atau lebih tinggi"}
+{"key":"8720","src":"49440ecc955c2712","status":"draft","text":"300% (4K) - 3456x1944 atau lebih tinggi"}
+{"key":"8722","src":"95794924e7e5869f","status":"draft","text":"Kualitas Gambar"}
+{"key":"8723","src":"c4ebc6d4a5832cd9","status":"draft","text":"Tinggi"}
+{"key":"8732","src":"442aded87a55aa8c","status":"draft","text":"Performa"}
+{"key":"8733","src":"cdc7efda6dd508ad","status":"draft","text":"Aktifkan musik pertarungan normal."}
+{"key":"8734","src":"71739fd44c06857c","status":"draft","text":"Aktifkan BGM negara<-->kota di area perumahan."}
+{"key":"8738","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"8739","src":"34c4dbfc933d6517","status":"draft","text":"Penguat Bass"}
+{"key":"8740","src":"3bd0bffffffcc20c","status":"draft","text":"Penguat Treble"}
+{"key":"8741","src":"44e758c6f9d77850","status":"draft","text":"Penguat Vokal"}
+{"key":"8744","src":"c85d2656deef0988","status":"draft","text":"Ukuran Kursor Mouse"}
+{"key":"8746","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"8747","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"8748","src":"34bceb1e03ceb622","status":"draft","text":"Resolusi Layar"}
+{"key":"8749","src":"d1c6d9e775e34916","status":"draft","text":"Full HD: Meningkatkan frame rate"}
+{"key":"8750","src":"24cb65f5225240b3","status":"draft","text":"WQHD<if([gnum75==4], \\(Upscaling 4K\\): Pilihan standar/seimbang,)><if([gnum106==99],: Pilihan standar/seimbang,)>"}
+{"key":"8751","src":"0c3aef238a7819a8","status":"draft","text":"4K<if([gnum75==4],: Meningkatkan kualitas gambar,)><if([gnum75==5],: Meningkatkan kualitas gambar,)><if([gnum75==6],: <icon(63)>Tersedia di Xbox Series X,)>"}
+{"key":"8752","src":"18c7610b661480ec","status":"draft","text":"Ukuran Antarmuka Pengguna"}
+{"key":"8754","src":"39efdd2fe471ffe7","status":"draft","text":"150% (disarankan Full HD)"}
+{"key":"8755","src":"496791dde27b4796","status":"draft","text":"200% (disarankan WQHD, hanya tersedia di WQHD atau lebih tinggi)"}
+{"key":"8756","src":"1e1d67e35feb8f66","status":"draft","text":"300% (<if([gnum75==4],Hanya tersedia di resolusi 4K,)><if([gnum75==5],Hanya tersedia di resolusi 4K,)><if([gnum75==6],<icon(63)>Tersedia di Xbox Series X,)>)"}
+{"key":"8757","src":"89e1a451b5571933","status":"draft","text":"Perbesar UI sistem."}
+{"key":"8758","src":"21d31bfa04e3d588","status":"draft","text":"※ Hanya memperbesar elemen UI tertentu yang terkait sistem."}
+{"key":"8759","src":"1442f9e375341707","status":"draft","text":"Pengaturan DualSense/DUALSHOCK 4 <switch(gnum78,\\(<icon(63)>Perlu DirectX 11.\\),,\\(<icon(63)>Perlu Windows.\\))>"}
+{"key":"8760","src":"a07c5f0d2e2d9506","status":"draft","text":"Audio Spasial <switch(gnum78,\\(<icon(63)>Perlu DirectX 11 untuk mengaktifkan fitur ini.\\),,\\(<icon(63)>Fitur ini hanya tersedia di Windows.\\))>"}
+{"key":"8761","src":"f8482b115657503c","status":"draft","text":"Aktifkan Immerse Spatial Audio"}
+{"key":"10219","src":"40817903241ecb86","status":"draft","text":"Aktifkan mode edit."}
+{"key":"10220","src":"cce5169595a565db","status":"draft","text":"Tampilkan panduan kontrol."}
+{"key":"10221","src":"552b24a91d3af650","status":"draft","text":"Pengaturan Tampil Otomatis Hotbar Pet"}
+{"key":"10222","src":"a18300294c5d93f8","status":"draft","text":"Tampilkan hotbar pet dan hotbar 1."}
+{"key":"10223","src":"60759d627b252338","status":"draft","text":"Hanya tampilkan hotbar pet."}
+{"key":"10224","src":"1403910a57fc9466","status":"draft","text":"Hanya tampilkan hotbar 1."}
+{"key":"10225","src":"fb4dcfaec458000f","status":"draft","text":"Sembunyikan daftar duty selama duty ber-instance."}
+{"key":"10226","src":"ddc35f413813ced5","status":"draft","text":"Pengaturan Urutan Role"}
+{"key":"10227","src":"c0bf75bd78bf9572","status":"draft","text":"Ubah"}
+{"key":"10228","src":"40bc4f5b64e48a8f","status":"draft","text":"Atur visor secara manual (hanya perlengkapan tertentu)."}
+{"key":"10229","src":"60bb893266939fb0","status":"draft","text":"Sembunyikan daftar duty selama duty tanpa instance."}
+{"key":"10230","src":"05837a5804c83068","status":"draft","text":"Pengaturan PvE"}
+{"key":"10231","src":"d2d282ecb45bc3b9","status":"draft","text":"Pengaturan PvP"}
+{"key":"10232","src":"a2528dcdfc5e812d","status":"draft","text":"Aktifkan Pengaturan PvP"}
+{"key":"10233","src":"2a96350b8297ba88","status":"draft","text":"Aktifkan WXHB dengan ketuk ganda <icon2(14)> dan <icon2(15)> bersamaan."}
+{"key":"10234","src":"b4bee66944b85bc3","status":"draft","text":"Hanya aktifkan tombol aksi."}
+{"key":"10235","src":"971838b0402296c5","status":"draft","text":"Aktifkan <if([gnum106==99],D-pad,tombol arah)> dan tombol aksi."}
+{"key":"10236","src":"8cd2b65a0a813dd1","status":"draft","text":"Tampilkan: Kiri/ketuk ganda <icon2(14)>"}
+{"key":"10237","src":"c6bfc23557542d52","status":"draft","text":"Tampilkan: Kanan/ketuk ganda <icon2(15)>"}
+{"key":"10238","src":"0aa7015d22b79350","status":"draft","text":"Batas waktu input WXHB:"}
+{"key":"10239","src":"b173f7d722367594","status":"draft","text":"Selalu tampilkan WXHB."}
+{"key":"10240","src":"2147c4ce4874daf5","status":"draft","text":"Tempatkan WXHB terpisah dari XHB."}
+{"key":"10241","src":"86133440b7509f90","status":"draft","text":"(Atur posisi di layar Tata Letak HUD)"}
+{"key":"10242","src":"eea00d95a85784cc","status":"draft","text":"Pengaturan Tampilan W Cross Hotbar"}
+{"key":"10243","src":"44b28938f3a8a934","status":"draft","text":"Kembali ke XHB setelah input WXHB."}
+{"key":"10244","src":"4c15cfd669ecb022","status":"draft","text":"Transparansi Cross Hotbar"}
+{"key":"10245","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
+{"key":"10246","src":"cc8989bc2e5490a8","status":"draft","text":"Set Aktif"}
+{"key":"10247","src":"0e968a2fd61a2f3c","status":"draft","text":"Set Nonaktif"}
+{"key":"10248","src":"0631a24bf0678ddb","status":"draft","text":"Aktifkan alih teks NQ dan HQ."}
+{"key":"10249","src":"97595d029050ca90","status":"draft","text":"Tombol Alih (<icon2(14)> di <lower(<switchplatform(1)>)>)"}
+{"key":"10250","src":"b8b0f3d870d9cd3b","status":"draft","text":"Aktifkan alih teks bantuan."}
+{"key":"10251","src":"32990201704d1a90","status":"draft","text":"Tombol Alih (<icon2(15)> di <lower(<switchplatform(1)>)>)"}
+{"key":"10255","src":"6ab69d91ec9bfe46","status":"draft","text":"Transparansi XHB saat tidak digunakan:"}
+{"key":"10256","src":"2616ebeba6122cb2","status":"draft","text":"Tampilan Nama di Atas Kepala"}
+{"key":"10257","src":"8e00cdf71fa7cc76","status":"draft","text":"Nama Lengkap"}
+{"key":"10258","src":"603945f04ce00d1c","status":"draft","text":"Nama Belakang Disingkat"}
+{"key":"10259","src":"ac38b0f5dd89f87c","status":"draft","text":"Nama Depan Disingkat"}
+{"key":"10260","src":"314bf1e4823cbf28","status":"draft","text":"Inisial"}
+{"key":"10261","src":"b56409526dff30d6","status":"draft","text":"Terapkan Pengaturan Nama Tampilan"}
+{"key":"10268","src":"eee040c8a7bb8c89","status":"draft","text":"Tampilkan teks pop-up."}
+{"key":"10269","src":"88c1fdd8051acc38","status":"draft","text":"Ukuran Teks Pop-up"}
+{"key":"10270","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"10271","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"10273","src":"a7eca7d380ff58b2","status":"draft","text":"Tampilkan Bar Cast"}
+{"key":"10274","src":"031ca793dcd1bbe2","status":"draft","text":"Aktifkan pintasan yang bisa digeser."}
+{"key":"10275","src":"5d7afe117980e941","status":"draft","text":"Pengaturan Nama Tampilan Companion"}
+{"key":"10276","src":"439ff992a948a0de","status":"draft","text":"Pengaturan Bar HP Companion"}
+{"key":"10277","src":"c2e3ac9171f19089","status":"draft","text":"Tampilkan Panduan Main Scenario."}
+{"key":"10278","src":"509f72b83769938b","status":"draft","text":"Sembunyikan saat semua quest selesai."}
+{"key":"10279","src":"ba67b0d1e0fee79e","status":"draft","text":"Aktifkan input aksi duty."}
+{"key":"10280","src":"fe4c81675d6ff13c","status":"draft","text":"Jumlah Maksimum Ikon Status"}
+{"key":"10287","src":"970ecb34e5134b2b","status":"draft","text":"Informasi Target"}
+{"key":"10288","src":"d9b79704aa5bab11","status":"draft","text":"Tipe Target: Targetkan Musuh Terdekat"}
+{"key":"10289","src":"81958cbbea9013d1","status":"draft","text":"Tipe 1: Abaikan Kedalaman"}
+{"key":"10290","src":"3df9f4c4b70fa0bc","status":"draft","text":"Tipe 2: Kerucut"}
+{"key":"10291","src":"b305acbc7c27700e","status":"draft","text":"Pengaturan Kamera Event"}
+{"key":"10292","src":"56c8acf05844cb49","status":"draft","text":"Lihat target saat berbicara."}
+{"key":"10293","src":"b50a27057834687c","status":"draft","text":"Pengaturan Roda Mouse"}
+{"key":"10294","src":"a40022dee0c9a00d","status":"draft","text":"Gulir Naik"}
+{"key":"10295","src":"7dc8b920c5384918","status":"draft","text":"Gulir Turun"}
+{"key":"10296","src":"8da6f33d02533a8d","status":"draft","text":"Gulir Naik (+<if([gnum78==3],control,Ctrl)>)"}
+{"key":"10297","src":"458e3527b9902337","status":"draft","text":"Gulir Turun (+<if([gnum78==3],control,Ctrl)>)"}
+{"key":"10298","src":"30540d4a3bd540bf","status":"draft","text":"Gulir Naik (+<if([gnum78==3],option,Alt)>)"}
+{"key":"10299","src":"886abdd2eeb08cd0","status":"draft","text":"Gulir Turun (+<if([gnum78==3],option,Alt)>)"}
+{"key":"10300","src":"f868e5e3f91ee8f3","status":"draft","text":"Gulir Naik (+<if([gnum78==3],shift,Shift)>)"}
+{"key":"10301","src":"dd8de82cd8dd9b1c","status":"draft","text":"Gulir Turun (+<if([gnum78==3],shift,Shift)>)"}
+{"key":"10302","src":"3996db4138ac225e","status":"draft","text":"Tidak Ditetapkan"}
+{"key":"10303","src":"d04b9e743cabd23e","status":"draft","text":"Perbesar Zoom Kamera"}
+{"key":"10304","src":"b58f71f2fda1ca4d","status":"draft","text":"Perkecil Zoom Kamera"}
+{"key":"10305","src":"405eef1799877a78","status":"draft","text":"Gilir Musuh (Terdekat ke Terjauh)"}
+{"key":"10306","src":"10f66c7af3e574b8","status":"draft","text":"Gilir Musuh (Terjauh ke Terdekat)"}
+{"key":"10307","src":"4b0d2101ae668cec","status":"draft","text":"Gulir naik di Daftar Party"}
+{"key":"10308","src":"06eef4cec560baa6","status":"draft","text":"Gulir turun di Daftar Party"}
+{"key":"10309","src":"89cb4c76c3150c60","status":"draft","text":"Gulir naik di Daftar Enmity"}
+{"key":"10310","src":"d05eb00ba30f98e2","status":"draft","text":"Gulir turun di Daftar Enmity"}
+{"key":"10311","src":"e9c93eaf4c204477","status":"draft","text":"Gilir Daftar Alliance (Maju)"}
+{"key":"10312","src":"dd2be78b8c560264","status":"draft","text":"Gilir Daftar Alliance (Mundur)"}
+{"key":"10313","src":"74cf2bc63fe12220","status":"draft","text":"Pencapaian"}
+{"key":"10314","src":"d13704667a511688","status":"draft","text":"Tampilkan pencapaian yang hampir selesai saat login."}
+{"key":"10315","src":"d204361339f3eca5","status":"draft","text":"Buka Semua"}
+{"key":"10316","src":"c0543778cedc2155","status":"draft","text":"Sesuai Pengaturan Bahasa"}
+{"key":"10317","src":"790eadec7562283a","status":"draft","text":"Format 24 Jam"}
+{"key":"10318","src":"cb7622f72133eb7e","status":"draft","text":"Format 12 Jam"}
+{"key":"10319","src":"72fef2621b2e6194","status":"draft","text":"Buka Semua (Tidak Tersedia di DX9)"}
+{"key":"10320","src":"696241b3c7439e0f","status":"draft","text":"Buka Semua (Tidak Tersedia di Mac)"}
+{"key":"10321","src":"76987049492ca83a","status":"draft","text":"Tampilkan potret karakter di widget dialog pertarungan."}
+{"key":"10322","src":"057d8bd7fb722fed","status":"draft","text":"Potret Instan"}
+{"key":"10323","src":"1904ab5f751b276c","status":"draft","text":"Tampilkan potret anggota party di awal duty."}
+{"key":"10324","src":"0d1c0e74ac60a998","status":"draft","text":"Tampilkan potret di jendela player commendation."}
+{"key":"10325","src":"e92c55f89f237555","status":"draft","text":"Tampilkan notifikasi potret party."}
+{"key":"10326","src":"45ae9d42faca3a09","status":"draft","text":"Nonaktifkan klik kanan untuk memilih pemain."}
+{"key":"10327","src":"8da3128fb4816c99","status":"draft","text":"Nonaktifkan klik kanan untuk memilih NPC saat bertarung."}
+{"key":"10328","src":"0cd27992a5ddbd02","status":"draft","text":"Tampilkan sisa waktu efek status."}
+{"key":"10329","src":"5728e36eeddae6fe","status":"draft","text":"Nonaktifkan klik kanan untuk memilih minion."}
+{"key":"10330","src":"2adad5c639faa05e","status":"draft","text":"Pengaturan Progres Quest"}
+{"key":"10331","src":"3ee403f451f4699b","status":"draft","text":"Sembunyikan pemain sekitar saat dekat dengan NPC quest."}
+{"key":"10332","src":"7998b23617299c27","status":"draft","text":"Sembunyikan juga anggota party dan teman di sekitar."}
+{"key":"10333","src":"2870071f0bde5300","status":"draft","text":"Sembunyikan pemain sekitar saat berinteraksi dengan NPC quest."}
+{"key":"10334","src":"7998b23617299c27","status":"draft","text":"Sembunyikan juga anggota party dan teman di sekitar."}
+{"key":"10335","src":"8b876ba90ba155f9","status":"draft","text":"Aktifkan kemiringan saat bergerak."}
+{"key":"10336","src":"20f73de270d33663","status":"draft","text":"Aktifkan kemiringan saat naik mount darat."}
+{"key":"10337","src":"6b3d18c8994619e9","status":"draft","text":"Aktifkan kemiringan saat naik mount terbang/renang."}
+{"key":"11130","src":"010dd7b94f5f3d31","status":"draft","text":"Individu"}
+{"key":"11131","src":"e3c4b39d6d501347","status":"draft","text":"Bersama"}
+{"key":"11457","src":"6a0cea12eecfa2c4","status":"draft","text":"Editor Alarm"}
+{"key":"11459","src":"547fc2ea687cf292","status":"draft","text":"Tambah Alarm"}
+{"key":"11461","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
+{"key":"11462","src":"2e31464bbc288219","status":"draft","text":"Tipe Jam"}
+{"key":"11463","src":"bf8674291329e6aa","status":"draft","text":" Waktu Lokal"}
+{"key":"11464","src":"71399e56f90a157d","status":"draft","text":" Waktu Server"}
+{"key":"11465","src":"638138acee1a80d3","status":"draft","text":" Waktu Eorzea"}
+{"key":"11466","src":"b6b7a0065808a62e","status":"draft","text":"Ulangi"}
+{"key":"11467","src":"ca7981b46ecf2c17","status":"draft","text":"Nonaktif"}
+{"key":"11468","src":"7665483fb5a52f4d","status":"draft","text":"Setiap Jam (Waktu Bumi)"}
+{"key":"11469","src":"a01156bbd538a3de","status":"draft","text":"Setiap Hari (Waktu Eorzea)"}
+{"key":"11470","src":"33b93476cf597a33","status":"draft","text":"Waktu"}
+{"key":"11471","src":"e16a1586f7ca3834","status":"draft","text":"Jam (<num(lnum1)>-<num(lnum2)>)"}
+{"key":"11472","src":"d2d5090d644e01d0","status":"draft","text":"Menit (0-59)"}
+{"key":"11473","src":"59f783881121c57a","status":"draft","text":"Pengingat (Menit)"}
+{"key":"11474","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"11475","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"11477","src":"dd4de8821a2fd233","status":"draft","text":"Salin Perintah Teks"}
+{"key":"11479","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
+{"key":"11480","src":"307ca831175b1556","status":"draft","text":"Tidak ada alarm yang disetel."}
+{"key":"11481","src":"a6443a9dce1cf787","status":"draft","text":"<icon(104)><string(lstr3)><br>Waktu <settime(lnum1)> <if([lnum2==0],<num(t_hour)>:<sec(t_min)>,<if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:<sec(t_min)> <if([t_hour>=12],p.m.,a.m.)>)>"}
+{"key":"12730","src":"bb4944978c052b0f","status":"draft","text":"Pengaturan Log Channel"}
+{"key":"12732","src":"b3b5cfc0432de88c","status":"draft","text":"Warna Teks Log"}
+{"key":"12733","src":"4478aaa259f8f87b","status":"draft","text":"Suara Notifikasi"}
+{"key":"12734","src":"c16714d72c603c3a","status":"draft","text":"Tampilkan Tab"}
+{"key":"12735","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"12736","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"12737","src":"7bfe8894030d39a8","status":"draft","text":"Warna tampilan teks"}
+{"key":"13057","src":"e377b97e171e9705","status":"draft","text":"Sinkronkan Party"}
+{"key":"13058","src":"935f133d1448797a","status":"draft","text":"Metronommu sinkron dengan anggota party lainnya. Hentikan metronom?<br><br><colortype(508)><edgecolortype(509)>※Jika metronom dihentikan, notifikasi akan dikirim ke anggota party lainnya.<edgecolortype(0)><colortype(0)>"}
+{"key":"13059","src":"65c9ef705e0990b1","status":"draft","text":"<icon(14)>/<icon(15)>＋<icon(16)>/<icon(17)> Ganti Nada"}
+{"key":"13061","src":"1e57d53bc988f8aa","status":"draft","text":"Ketukan per Birama (2 - 7)"}
+{"key":"13062","src":"5bd2fc3473812160","status":"draft","text":"Beri aksen di setiap birama."}
+{"key":"13063","src":"ca59308f47fff112","status":"draft","text":"Aktifkan hitungan awal."}
+{"key":"13064","src":"df6f84d912188b4b","status":"draft","text":"Efek suara hanya saat hitungan"}
+{"key":"13067","src":"cc487d0abc68db4c","status":"draft","text":"Tipe Pemutaran"}
+{"key":"13068","src":"d6f7605524f2f015","status":"draft","text":"Hanya Sendiri"}
+{"key":"13069","src":"919f500fd7ddfcdc","status":"draft","text":"Semua Anggota"}
+{"key":"13070","src":"5d42e735c633216f","status":"draft","text":"Cek kesiapan dimulai.<br>Setelah semua anggota party siap, hitungan awal akan dimulai."}
+{"key":"13071","src":"b72598c2d8f010a3","status":"draft","text":"Pengaturan BPM (30 - 200)"}
+{"key":"13072","src":"1e57d53bc988f8aa","status":"draft","text":"Ketukan per Birama (2 - 7)"}
+{"key":"13073","src":"e9e5263faa37c74e","status":"draft","text":"Masuk mode ansambel."}
+{"key":"13074","src":"914c7da2a558273c","status":"draft","text":"Saat mode ansambel aktif, permainan semua anggota party akan terdengar serempak oleh pemain di sekitar, tetapi bagi yang bermain akan ada jeda antara input dan suara yang terdengar, sesuai tipe pemutaran.<br>Jika memilih “Hanya Sendiri”, kamu hanya mendengar alat musikmu sendiri, sedangkan “Semua Anggota” memainkan alat musik semua anggota dengan jeda yang lebih lama."}
+{"key":"13075","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
+{"key":"13076","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"13077","src":"fb445456708e1b8c","status":"draft","text":"Bantuan Pertunjukan"}
+{"key":"13080","src":"a541f6868ea97daf","status":"draft","text":"Cek kesiapan mode ansambel telah dimulai.<br>Ikut ansambel?<br>※Setelah semua anggota party siap, hitungan awal akan dimulai."}
+{"key":"13083","src":"ebf940f2b3eaa86c","status":"draft","text":"Birama"}
+{"key":"13085","src":"d54aee45af44043c","status":"draft","text":"Mode Ansambel"}
+{"key":"13092","src":"ebf940f2b3eaa86c","status":"draft","text":"Birama"}
+{"key":"13094","src":"bdc854d13712a365","status":"draft","text":"Gunakan metronom."}
+{"key":"13095","src":"e9e187b558f42bc5","status":"draft","text":"Kecepatan: <float(lnum1,10,.)>"}
+{"key":"13096","src":"09b538d1d0faee75","status":"draft","text":"Mulai"}
+{"key":"13097","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"13138","src":"41a4c99b9994a1c0","status":"draft","text":"Pose Bersama"}
+{"key":"13139","src":"f2ba476a2d27127b","status":"draft","text":"Sendiri atau bersama teman, mode ini bisa dipakai untuk berpose sambil terus mengulang emote atau aksi terakhirmu. Atur kamera, pencahayaan, dan filter warna untuk foto yang sempurna!"}
+{"key":"13140","src":"5408f6de5fe2b437","status":"draft","text":"Pengaturan Tampilan Karakter"}
+{"key":"13141","src":"36d638746e570845","status":"draft","text":"Karakter yang Dikendalikan"}
+{"key":"13142","src":"f72e64f8aeeec07f","status":"draft","text":"Karakter Tak Dikendalikan"}
+{"key":"13143","src":"85bc0f95858d7572","status":"draft","text":"Diri Sendiri"}
+{"key":"13144","src":"6a388b594a473f5f","status":"draft","text":"Minion Pemain"}
+{"key":"13145","src":"21d017c40a91c157","status":"draft","text":"Pemain"}
+{"key":"13150","src":"21d017c40a91c157","status":"draft","text":"Pemain"}
+{"key":"13154","src":"f7d1a6cc0de4fa83","status":"draft","text":"NPC (termasuk musuh tertentu)"}
+{"key":"13155","src":"940203c96194d183","status":"draft","text":"Musuh (termasuk NPC tertentu)"}
+{"key":"13156","src":"8cde5eda45e944b2","status":"draft","text":"Pencahayaan Karakter"}
+{"key":"13157","src":"d0c640db5dc0f468","status":"draft","text":"Atur kecerahan manual"}
+{"key":"13158","src":"3d7c1fb2a6122cea","status":"draft","text":"Objek (hanya efek tertentu)"}
+{"key":"13159","src":"494ca78f7374e46f","status":"draft","text":"Kustom"}
+{"key":"13160","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
+{"key":"13161","src":"95595d5acf6fedb4","status":"draft","text":"Sembunyikan Semua"}
+{"key":"13162","src":"d6f7605524f2f015","status":"draft","text":"Hanya Sendiri"}
+{"key":"13163","src":"97e5e770b7bc4dba","status":"draft","text":"Hanya Diri Sendiri dan NPC"}
+{"key":"13164","src":"64886b4431261e23","status":"draft","text":"Hanya Karakter yang Dikendalikan"}
+{"key":"13165","src":"652e7e426296f3f9","status":"draft","text":"Hanya Karakter Tak Dikendalikan"}
+{"key":"13166","src":"d267c3699ceae3e7","status":"draft","text":"Hanya Pemain"}
+{"key":"13167","src":"db7f8334c7c8c337","status":"draft","text":"Hanya Companion, Pet, dan Minion"}
+{"key":"13168","src":"e815f790a996f13b","status":"draft","text":"Hanya NPC"}
+{"key":"13169","src":"92c33e2ec763bbc3","status":"draft","text":"Hanya Musuh"}
+{"key":"13170","src":"99331c2994f4360d","status":"draft","text":"Atur Tampil/Sembunyi"}
+{"key":"13171","src":"d87f92064d3c0571","status":"draft","text":"Miringkan Kamera"}
+{"key":"13172","src":"7070113d7126c02f","status":"draft","text":"Geser Kamera"}
+{"key":"13173","src":"5b50921969e00c0d","status":"draft","text":"Putar Kamera"}
+{"key":"13174","src":"d0acb8fd5f779c00","status":"draft","text":"Reset Kamera"}
+{"key":"13175","src":"23f0e9100dca575c","status":"draft","text":"Hentikan Semua Gerakan"}
+{"key":"13176","src":"e6f8cee35be0f8ea","status":"draft","text":"Hentikan Gerakan Target"}
+{"key":"13177","src":"b4b24cc185aab4c0","status":"draft","text":"Hadap Kamera"}
+{"key":"13178","src":"e96c2a29943dd3c5","status":"draft","text":"Ubah Fokus Kamera"}
+{"key":"13179","src":"8ee5064eebe02afe","status":"draft","text":"Pencahayaan Kamera 1"}
+{"key":"14000","src":"abbbe7bcd06fc1b9","status":"draft","text":"Mode Stiker"}
+{"key":"14001","src":"e694b5adfc3d2b38","status":"draft","text":"Ganti ke “Mode Stiker” dan hias<br>layarmu dengan stiker."}
+{"key":"14002","src":"4601ec083f2b2fcb","status":"draft","text":"Ikuti Kamera:<br>Pandangan karakter akan mengikuti gerakan kamera."}
+{"key":"14003","src":"19c8ad94d1b6b5fa","status":"draft","text":"Ulangi Gerakan: Aktif<br>Gerakan yang direkam akan diulang dalam selang waktu tertentu."}
+{"key":"14004","src":"d8992cbde3a7b9a4","status":"draft","text":"Gerakan Bibir"}
+{"key":"14005","src":"8a73958625e47505","status":"draft","text":"Mengalihkan gerakan bibir karakter yang dipilih."}
+{"key":"14006","src":"b29b9caa3aede328","status":"draft","text":"Alihkan Gerakan Bibir (Karakter yang dipilih)"}
+{"key":"14007","src":"d22b9b3779374d41","status":"draft","text":"Alihkan Gerakan Bibir (Semua)"}
+{"key":"14008","src":"c2aafe4323997f7c","status":"draft","text":"Reset Gerakan Bibir"}
+{"key":"14009","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"14010","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"14011","src":"e420a20c372897b1","status":"draft","text":"Tipe 3"}
+{"key":"14012","src":"b1056aaf5d8c2fe6","status":"draft","text":"Ulangi Gerakan: Nonaktif<br>Kembali ke posisi idle setelah gerakan yang dipilih selesai."}
+{"key":"14013","src":"6388edb9f5281455","status":"draft","text":"Zoom (Jarak Kamera)"}
+{"key":"14014","src":"fa7dffe217deeae0","status":"draft","text":"Sudut Kemiringan"}
+{"key":"14015","src":"f6f207761ca724f8","status":"draft","text":"Aberasi Kromatik"}
+{"key":"14016","src":"6d3cb7667595b748","status":"draft","text":"Pratinjau Potret"}
+{"key":"14017","src":"395f4f420f9dbd39","status":"draft","text":"Mode Potret"}
+{"key":"14018","src":"57ad967953b209f2","status":"draft","text":"Pengaturan Efek"}
+{"key":"14019","src":"de322f87b5f5957b","status":"draft","text":"Pengaturan Umum"}
+{"key":"14020","src":"863f574fa53e3937","status":"draft","text":"Pengaturan Kontrol"}
+{"key":"14021","src":"810c44021c80403d","status":"draft","text":"Hadap Kamera Saat Diaktifkan"}
+{"key":"14022","src":"6b9adc3cdf1978b7","status":"draft","text":"Aktifkan Koreksi Kemiringan"}
+{"key":"14023","src":"2297e1406d3645b3","status":"draft","text":"Pengaturan Mode Potret"}
+{"key":"14024","src":"e7b46c2b5307d493","status":"draft","text":"Rotasi Layar"}
+{"key":"14025","src":"1e8977c24ee39b44","status":"draft","text":"Putar Kiri"}
+{"key":"14026","src":"d2f1321248875601","status":"draft","text":"Putar Kanan"}
+{"key":"14027","src":"11bdd5a3da6f8064","status":"draft","text":"Intensitas Filter"}
+{"key":"14028","src":"a074e4809d6488b9","status":"draft","text":"Aberasi kromatik adalah distorsi warna yang bisa terjadi saat cahaya melewati lensa. Efek ini menambahkan pinggiran merah, biru, dan hijau yang mencolok di sekitar objek dan karakter di dekat tepi layar."}
+{"key":"14029","src":"bf6d8c9a95f9120c","status":"draft","text":"Lihat pratinjau bingkai komposisi kamera yang digunakan dalam mode potret."}
+{"key":"14030","src":"7491f1f5e0f9d71e","status":"draft","text":"Masuk mode potret dan putar kamera sembilan puluh derajat.<br>* Screenshot harus diambil secara manual."}
+{"key":"14031","src":"35acb7804ae8d13c","status":"draft","text":"Hapus Batas Rasio Aspek"}
+{"key":"14032","src":"7726b5929ebefe60","status":"draft","text":"Alihkan Panduan Kontrol"}
+{"key":"14033","src":"a837c69e23a519b8","status":"draft","text":"Pengaturan Mata"}
+{"key":"14034","src":"7bdffa5b4e88905c","status":"draft","text":"Aktifkan Penyesuaian Kelopak"}
+{"key":"14035","src":"3a241b81a3aee7a9","status":"draft","text":"Gerak Kelopak Mata (Bawaan: 25)"}
+{"key":"14036","src":"58eb9032e3bb83f0","status":"draft","text":"Kiri"}
+{"key":"14037","src":"883361d5d682a157","status":"draft","text":"Kanan"}
+{"key":"14038","src":"aa8d653c0bb7a2c5","status":"draft","text":"Fokus Lembut"}
+{"key":"14050","src":"abbbe7bcd06fc1b9","status":"draft","text":"Mode Stiker"}
+{"key":"14051","src":"a35abcd6dac9a2e5","status":"draft","text":"Ikon"}
+{"key":"14052","src":"71988c4d8e0803ba","status":"draft","text":"Teks"}
+{"key":"14054","src":"1509f561f2416598","status":"draft","text":"Simpan"}
+{"key":"14055","src":"0be57f3e2869a9e5","status":"draft","text":"Nama Karakter"}
+{"key":"14056","src":"018fbd2ca50db0e6","status":"draft","text":"Tanggal/Waktu"}
+{"key":"14057","src":"e6672983128cdeb2","status":"draft","text":"24 Jam"}
+{"key":"14058","src":"b9fe75ee523778f0","status":"draft","text":"12 Jam"}
+{"key":"14059","src":"793a3fac8257a9dc","status":"draft","text":"Nama Area"}
+{"key":"14060","src":"f163172de6584da0","status":"draft","text":"Nama Duty"}
+{"key":"14063","src":"1af851907331c0ed","status":"draft","text":"Ukuran"}
+{"key":"14064","src":"1968034b13f84d0c","status":"draft","text":"Sudut"}
+{"key":"14065","src":"8b773803e66e0fc2","status":"draft","text":"Transparansi"}
+{"key":"14066","src":"4c676fed9d68e20f","status":"draft","text":"Ukuran Teks"}
+{"key":"14070","src":"d995849bdf4f8670","status":"draft","text":"Pewarnaan Teks"}
+{"key":"14071","src":"3d867f457fe03079","status":"draft","text":"Tipe 1"}
+{"key":"14072","src":"b0a1389ebe5ed237","status":"draft","text":"Tipe 2"}
+{"key":"14073","src":"754cea95f6a50ac9","status":"draft","text":"Simpan/Muat Set Stiker dan Bingkai"}
+{"key":"14074","src":"7bb5bf753e0dd431","status":"draft","text":"Balik Horizontal"}
+{"key":"14075","src":"06d6fcadf22e2572","status":"draft","text":"Balik Vertikal"}
+{"key":"14077","src":"123ed86e3d20bb92","status":"draft","text":"Masukkan nama untuk slot yang dipilih."}
+{"key":"14078","src":"b4759839933682f4","status":"draft","text":"Tidak ada stiker yang digunakan."}
+{"key":"14079","src":"c3ebb45422cc5cd4","status":"draft","text":"Edit Stiker"}
+{"key":"14080","src":"58f36b23954f3fb8","status":"draft","text":"Tempel Stiker"}
+{"key":"14081","src":"1359626e7b696434","status":"draft","text":"Naikkan"}
+{"key":"14082","src":"b58330ac25057a44","status":"draft","text":"Turunkan"}
+{"key":"14083","src":"db60f7a96f1add89","status":"draft","text":"Pindah ke Atas"}
+{"key":"14084","src":"89abfab031348d0a","status":"draft","text":"Pindah ke Bawah"}
+{"key":"14085","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
+{"key":"14086","src":"ef85afa1b92c08c4","status":"draft","text":"Hapus Semua"}
+{"key":"14087","src":"91c2bb944ba88945","status":"draft","text":"Timpa dan Simpan"}
+{"key":"14088","src":"1301998acd8c646c","status":"draft","text":"Ubah Nama"}
+{"key":"14089","src":"17a671efb00e0c42","status":"draft","text":"Hapus Slot"}
+{"key":"14090","src":"1359626e7b696434","status":"draft","text":"Naikkan"}
+{"key":"14091","src":"b58330ac25057a44","status":"draft","text":"Turunkan"}
+{"key":"14092","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
+{"key":"14093","src":"df5e08308a70ff83","status":"draft","text":"Semua progres saat ini akan dibuang.<br>Lanjutkan?"}
+{"key":"14094","src":"e9e87321a4c4d154","status":"draft","text":"<if([gnum80==0], Pindahkan Stiker   Ubah Ukuran Stiker  <if([lstr2==gstr0],<if([lstr3==gstr0],,<string(lstr3)> Putar Stiker)>,<if([lstr3==gstr0],<string(lstr2)> Putar Stiker,<string(lstr2)><string(lstr3)> Putar Stiker)>)>  <if([lstr1==gstr0],,<string(lstr1)> Alihkan Tampilan Pengaturan)>,<icon2(20)> Pindahkan Stiker  <icon2(24)> Ubah Ukuran Stiker  <icon2(14)><icon2(15)> Putar Stiker  <icon2(11)> Alihkan Tampilan Pengaturan)>"}
+{"key":"14095","src":"0be57f3e2869a9e5","status":"draft","text":"Nama Karakter"}
+{"key":"14096","src":"018fbd2ca50db0e6","status":"draft","text":"Tanggal/Waktu"}
+{"key":"14097","src":"793a3fac8257a9dc","status":"draft","text":"Nama Area"}
+{"key":"14098","src":"f163172de6584da0","status":"draft","text":"Nama Duty"}
+{"key":"14100","src":"561f60795aef8cba","status":"draft","text":"Hapus semua stiker yang ada di layar?"}
+{"key":"14101","src":"e21f935f11d7e966","status":"draft","text":"Salin"}
+{"key":"14102","src":"2d7c6bd8a5283b8d","status":"draft","text":"Perataan Bawaan"}
+{"key":"14103","src":"58eb9032e3bb83f0","status":"draft","text":"Kiri"}
+{"key":"14104","src":"d946067427e930a1","status":"draft","text":"Tengah"}
+{"key":"14105","src":"883361d5d682a157","status":"draft","text":"Kanan"}
+{"key":"14106","src":"416636ff8ceb9ccf","status":"draft","text":"Tampilkan Home World"}
+{"key":"14107","src":"ab3603fb4d689db2","status":"draft","text":"Gelar (hanya jika gelar dipasang)"}
+{"key":"14109","src":"a795d20bc352609c","status":"draft","text":"Tampilkan Level"}
+{"key":"14110","src":"117c132e939b9f65","status":"draft","text":"Koordinat"}
+{"key":"14111","src":"8dfc77ab4089e09d","status":"draft","text":"Hak Cipta"}
+{"key":"15488","src":"10f517fb7f483622","status":"draft","text":"Transfer Pengaturan Hotbar"}
+{"key":"15490","src":"4228ebba720e5105","status":"draft","text":"Dengan mengganti job ke <sheet(ClassJob,lnum1,0)>, kamu bisa membawa pengaturan hotbar dan cross hotbar dari <sheet(ClassJob,<sheet(ClassJob,lnum1,29)>,0)>."}
+{"key":"15492","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"15493","src":"6884d959d003d3bf","status":"draft","text":"Karena aksi dari <sheet(ClassJob,<sheet(ClassJob,lnum1,29)>,0)> juga bisa digunakan saat bermain sebagai <sheet(ClassJob,lnum1,0)>, transfer pengaturan ini membuatmu bisa langsung bermain dengan cara yang serupa.<br><br>Opsi ini disarankan bagi yang belum atau baru sedikit berpengalaman dengan <sheet(ClassJob,lnum1,0)>.<br><br>Jika kamu perlu waktu untuk berpikir, jendela ini akan terbuka lagi saat kamu mengganti job ke <sheet(ClassJob,lnum1,0)> berikutnya.<br>※Jendela ini tidak akan tampil lagi setelah kamu melanjutkan quest job."}
+{"key":"15494","src":"400ed65d3150aae9","status":"draft","text":"Lanjutkan tanpa mentransfer pengaturan hotbar?"}
+{"key":"15495","src":"26b83994dca8b4b4","status":"draft","text":"Tunggu"}
+{"key":"15496","src":"0e570ca6fabe24f9","status":"draft","text":"Asal"}
+{"key":"15497","src":"293d404a500f5f9a","status":"draft","text":"Tujuan"}
+{"key":"15498","src":"3e99d49e11738b88","status":"draft","text":"Transfer Hotbar dan Cross Hotbar"}
+{"key":"15800","src":"c8eacd9aa8a1c7b3","status":"draft","text":"Pengaturan Tampilan Nama di Log Chat"}
+{"key":"15802","src":"de322f87b5f5957b","status":"draft","text":"Pengaturan Umum"}
+{"key":"15803","src":"5802a7f01ef01a5d","status":"draft","text":"Tipe Tampilan Nama"}
+{"key":"15804","src":"4adca745410917a3","status":"draft","text":"Tampilkan nama World pemain dari World lain."}
+{"key":"15805","src":"5732bc79b78a2ddd","status":"draft","text":"※Jika opsi ini tidak tersedia, ikon <icon(88)> akan ditampilkan."}
+{"key":"15806","src":"b353068ca6d399b2","status":"draft","text":"Pengaturan Chat Party dan Alliance"}
+{"key":"15807","src":"04a692ac5cd23c02","status":"draft","text":"Pengaturan Ikon Class/Job dan Role"}
+{"key":"15808","src":"9560a54b035e122a","status":"draft","text":"Tampilkan ikon class, job, dan role di log chat."}
+{"key":"15811","src":"c6835390251d0974","status":"draft","text":"Jangan tampilkan."}
+{"key":"15812","src":"adbbd37d207b4a73","status":"draft","text":"Pengaturan Nama Class/Job"}
+{"key":"15813","src":"b019398d85241742","status":"draft","text":"Tampilkan singkatan class/job."}
+{"key":"15814","src":"10ed55261a35166c","status":"draft","text":"Pengaturan Warna Role"}
+{"key":"15815","src":"0ba0766755d78821","status":"draft","text":"Terapkan warna sesuai role pemain."}
+{"key":"15816","src":"bafebcfec3f5bd76","status":"draft","text":"Terapkan ke semua informasi karakter."}
+{"key":"15817","src":"da368127c652014a","status":"draft","text":"Terapkan ke nama class/job saja."}
+{"key":"15818","src":"e1d112e5b22dd85d","status":"draft","text":"Jangan terapkan."}
+{"key":"15822","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
+{"key":"15823","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"15824","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"15825","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"16280","src":"22d4f6088b718aa4","status":"draft","text":"Pengaturan Lanjutan"}
+{"key":"16281","src":"46124e023603420f","status":"draft","text":"Suara"}
+{"key":"16282","src":"8e80b2b4b22af3a7","status":"draft","text":"Lonceng"}
+{"key":"16283","src":"a4d782b91ff34512","status":"draft","text":"Bisa digunakan sebagai perintah teks atau disimpan sebagai makro."}
+{"key":"16284","src":"747d3e68250bd0f3","status":"draft","text":"Bisukan suara selama di duty."}
+{"key":"16700","src":"ad99e81adbfb97dc","status":"draft","text":"Tutup panel setelah menjalankan aksi."}
+{"key":"16702","src":"4fa8269f9de3c15b","status":"draft","text":"Buka panel yang terakhir digunakan."}
+{"key":"16704","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
+{"key":"16705","src":"6ecc3df6bffdd06c","status":"draft","text":"Pindahkan"}
+{"key":"16706","src":"0a48c115f0b01fdb","status":"draft","text":"Tambah ke Hotbar"}
+{"key":"16707","src":"cff2b9778bfcaf97","status":"draft","text":"Tambah Tab ke Hotbar"}
+{"key":"16708","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
+{"key":"16709","src":"817dd4f319c81051","status":"draft","text":"Buka panel di posisi kursor mouse."}
+{"key":"16710","src":"086c5e8e95fbd571","status":"draft","text":"Jadikan Ikon Panel Perintah"}
+{"key":"16711","src":"4c959855763aec10","status":"draft","text":"Tampilkan bantuan Panel Perintah."}
+{"key":"16712","src":"5c1f0ebdae7cda4e","status":"draft","text":"Rona Panel Perintah"}
+{"key":"16713","src":"1aeba248fb793b55","status":"draft","text":"Pintasan Panel Perintah"}
+{"key":"16714","src":"81d66d6dded20cb6","status":"draft","text":"Nonaktifkan geser di dalam Panel Perintah."}
+{"key":"17110","src":"5a7010b3e5c131d7","status":"draft","text":"Pengaturan Balon Chat"}
+{"key":"17112","src":"0c0638389fae8447","status":"draft","text":"Pengaturan Khusus Mode"}
+{"key":"17113","src":"de322f87b5f5957b","status":"draft","text":"Pengaturan Umum"}
+{"key":"17114","src":"c67484a1085d5d76","status":"draft","text":"Aktifkan balon chat."}
+{"key":"17115","src":"000124ca8d39462b","status":"draft","text":"Jika opsi ini aktif, sebagian pesan chat akan ditampilkan di atas kepala karakter masing-masing."}
+{"key":"17116","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
+{"key":"17117","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"17118","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
+{"key":"17119","src":"bc7bc9104fbf1f2c","status":"draft","text":"Pengaturan Dasar"}
+{"key":"17120","src":"99823b07079b1893","status":"draft","text":"Jumlah Tampilan Maksimum"}
+{"key":"17121","src":"910ee045ac502810","status":"draft","text":"Tampilkan pesanmu sendiri."}
+{"key":"17122","src":"01a4b00e70617018","status":"draft","text":"Tampilkan saat bertarung."}
+{"key":"17123","src":"d60a7fbe270d7db4","status":"draft","text":"Ukuran Balon Chat"}
+{"key":"17125","src":"ab80540d98d27456","status":"draft","text":"Besar"}
+{"key":"17126","src":"66c9ab177708cbc6","status":"draft","text":"Maksimum"}
+{"key":"17127","src":"f6f50c2015d1e40c","status":"draft","text":"Pengaturan Tampilan Khusus Duty"}
+{"key":"17128","src":"c1e5b866c3c85eb2","status":"draft","text":"Duty PvP Skala Besar (Frontline dan Rival Wings)"}
+{"key":"17130","src":"500431d12ba15b3b","status":"draft","text":"Pilih pengaturan yang ingin dipulihkan ke bawaan."}
+{"key":"17131","src":"c37cf2d2935adee3","status":"draft","text":"Semua perubahan yang belum disimpan akan hilang. Lanjutkan?"}
+{"key":"17132","src":"cff52a4833fcc00c","status":"draft","text":"Pengaturan Tampilan Khusus Mode."}
+{"key":"17133","src":"2735961f925631ca","status":"draft","text":"Pengaturan Warna Teks dan Latar Belakang Khusus Mode."}
+{"key":"17134","src":"f77270ae11a7af82","status":"draft","text":"Pengaturan Umum."}
+{"key":"17135","src":"534db8d4c97acf61","status":"draft","text":"Format Balon Chat"}
+{"key":"17300","src":"5a03996e7e23d95a","status":"draft","text":"Berbagi Konfigurasi"}
+{"key":"17302","src":"acb27e823329873d","status":"draft","text":"Fitur ini memungkinkanmu mengunggah pengaturan hotbar dan konfigurasi karakter yang sedang login ke server sebagai data simpanan sementara. Kamu lalu bisa mengunduh dan menerapkannya ke karakter lain, misalnya karakter siap pakai di acara konvensi, sehingga kamu bisa bermain di mana saja dengan pengaturan biasamu."}
+{"key":"17303","src":"3bc1de5a0466b2f8","status":"draft","text":"Untuk mencadangkan pengaturan game secara rutin, gunakan fungsi pencadangan server di layar Pilih Karakter."}
+{"key":"17304","src":"0f8aa241232fc4a8","status":"draft","text":"Konfirmasi Data Bersama"}
+{"key":"17305","src":"2ce62aaa2717787e","status":"draft","text":"Unggah Pengaturan"}
+{"key":"17306","src":"49e8f3a70fc4a11d","status":"draft","text":"Unduh/Terapkan Pengaturan"}
+{"key":"17307","src":"dbcd94240f7e972f","status":"draft","text":"Buka bagian pencadangan server di manual game."}
+{"key":"17308","src":"aae9bd0cd8e9dac8","status":"draft","text":"Konfirmasi detail data bersama dan kode berbagi."}
+{"key":"17309","src":"8f36cc1c1bb41e61","status":"draft","text":"Unggah pengaturan karaktermu saat ini dan simpan sebagai data bersama."}
+{"key":"17310","src":"a0727d6338b596d7","status":"draft","text":"Unduh data bersama dan terapkan pengaturannya ke karaktermu saat ini."}
+{"key":"17311","src":"6b38cd9d2125d5b9","status":"draft","text":"Tidak bisa terhubung ke server. Coba lagi nanti."}
+{"key":"17312","src":"ef008664d0406885","status":"draft","text":"Data bersama tidak ditemukan."}
+{"key":"17313","src":"68fb9c658c33f3dd","status":"draft","text":"Waktu proses habis. Permintaan tidak bisa diselesaikan.<br>Buka kembali jendela berbagi konfigurasi dan coba lagi."}
+{"key":"17314","src":"17ff795fce9de4ad","status":"draft","text":"Gagal mengambil data bersama. Coba lagi nanti."}
+{"key":"17315","src":"90e5622fb465bd8e","status":"draft","text":"Detail Data Bersama"}
+{"key":"17317","src":"e6a96a9e21ec975b","status":"draft","text":"Jendela ini menampilkan detail pengaturan yang sudah diunggah dari karaktermu saat ini. Di sini kamu bisa melihat kode akses data bersama ini dan komentar yang ditulis saat mengunggah.<br>Perhatikan tanggal dan waktu kedaluwarsa data simpananmu.<br>※Data bersama tidak menampilkan nama karaktermu ke pemain lain."}
+{"key":"17318","src":"e85955c2f9fead45","status":"draft","text":"Kamu juga bisa memakai Companion App untuk mengonfirmasi detail data bersama dan kode berbagi, serta memperpanjang masa berlaku data simpanan."}
+{"key":"17319","src":"f3e82ac197278c0b","status":"draft","text":"Tanggal Unggah"}
+{"key":"17320","src":"2ae8bb8dc4eecd7d","status":"draft","text":"Tanggal Kedaluwarsa Data Simpanan"}
+{"key":"17321","src":"bf7d3ae3a30c754f","status":"draft","text":"Kode Berbagi"}
+{"key":"17322","src":"e281f4fd9a3838c7","status":"draft","text":"Komentar Unggahan"}
+{"key":"17323","src":"ca81bc0f50daa860","status":"draft","text":"Salin Kode"}
+{"key":"17324","src":"0e91fab6ae2e0229","status":"draft","text":"Hapus Data"}
+{"key":"17325","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
+{"key":"17326","src":"0dbfac4cb6655c40","status":"draft","text":"Hapus data bersama?"}
+{"key":"17327","src":"e052617122482e47","status":"draft","text":"Data bersama dihapus."}
+{"key":"17328","src":"bcdd6b752b99e05f","status":"draft","text":"Tidak bisa menghapus data bersama. Coba lagi nanti."}
+{"key":"17330","src":"0d4491f7ca053d97","status":"draft","text":"Unggah Data Bersama"}
+{"key":"17332","src":"c6f8dbf165c724d0","status":"draft","text":"Pengaturan berikut dari karaktermu saat ini akan diunggah sebagai data bersama."}
+{"key":"17333","src":"fda890cca34597b2","status":"draft","text":"Tata Letak HUD"}
+{"key":"17334","src":"aa0055e7276639e8","status":"draft","text":"Hotbar"}
+{"key":"17335","src":"a569c06aed23653b","status":"draft","text":"Gear Set"}
+{"key":"17336","src":"fd5c452f54a49e56","status":"draft","text":"Data Lain-lain"}
+{"key":"17337","src":"b4d60a7bc2c11769","status":"draft","text":"Makro Individu"}
+{"key":"17338","src":"c0a71d5720647e1e","status":"draft","text":"Makro Bersama"}
+{"key":"17339","src":"86a4bfc9ca467dc7","status":"draft","text":"Konfigurasi Karakter"}
+{"key":"17340","src":"4b5c8bd8ec0d855e","status":"draft","text":"Konfigurasi Sistem (Sebagian)"}
+{"key":"17341","src":"d4a4fba31a681f2a","status":"draft","text":"Masukkan komentar data konfigurasi bersama."}
+{"key":"17342","src":"32d75ea64be67983","status":"draft","text":"Komentar ini bisa dibaca orang lain.<br>Jangan sertakan informasi pribadi."}
+{"key":"17343","src":"e699a875eb1bd493","status":"draft","text":"Unggah Data"}
+{"key":"17344","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"17345","src":"b613d48f906e133d","status":"draft","text":"Menghubungkan ke server..."}
+{"key":"17346","src":"4e9a6a423dea8c2a","status":"draft","text":"Membuat data bersama..."}
+{"key":"17347","src":"86c31cf41e2ccd33","status":"draft","text":"Mengunggah data..."}
+{"key":"17348","src":"30cec86a68e019d5","status":"draft","text":"Unggah data pengaturan?"}
+{"key":"17349","src":"dab99daf02e6ea7f","status":"draft","text":"Data pengaturan diunggah."}
+{"key":"17350","src":"99c45c31e92df275","status":"draft","text":"Tidak bisa mengunggah data pengaturan. Coba lagi nanti."}
+{"key":"17351","src":"56125130eea4026c","status":"draft","text":"Memverifikasi data bersama..."}
+{"key":"17352","src":"99c45c31e92df275","status":"draft","text":"Tidak bisa mengunggah data pengaturan. Coba lagi nanti."}
+{"key":"17360","src":"8b2f33d6da6c009a","status":"draft","text":"Unduh Data Bersama"}
+{"key":"17362","src":"06df763a2d035d66","status":"draft","text":"Masukkan kode data bersama yang ingin diterapkan ke karaktermu saat ini."}
+{"key":"17363","src":"70858529e53df54d","status":"draft","text":"Kode Berbagi (16 karakter)"}
+{"key":"17364","src":"f3380f7b44bd70af","status":"draft","text":"Tempel"}
+{"key":"17365","src":"0f8aa241232fc4a8","status":"draft","text":"Konfirmasi Data Bersama"}
+{"key":"17366","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"17367","src":"be12acc6ada59483","status":"draft","text":"Mencari data bersama..."}
+{"key":"17368","src":"977d0c771503030e","status":"draft","text":"Data bersama tidak ditemukan. Pastikan kodenya benar."}
+{"key":"17369","src":"6b38cd9d2125d5b9","status":"draft","text":"Tidak bisa terhubung ke server. Coba lagi nanti."}
+{"key":"17370","src":"0f85edcec09ce127","status":"draft","text":"Tidak bisa menyelesaikan pencarian. Coba lagi nanti."}
+{"key":"17380","src":"8b2f33d6da6c009a","status":"draft","text":"Unduh Data Bersama"}
+{"key":"17382","src":"6bb8bb981f207211","status":"draft","text":"Data bersama yang sesuai dengan kode ditemukan."}
+{"key":"17383","src":"f3e82ac197278c0b","status":"draft","text":"Tanggal Unggah"}
+{"key":"17384","src":"2ae8bb8dc4eecd7d","status":"draft","text":"Tanggal Kedaluwarsa Data Simpanan"}
+{"key":"17385","src":"e281f4fd9a3838c7","status":"draft","text":"Komentar Unggahan"}
+{"key":"17386","src":"626789338295e449","status":"draft","text":"Pilih pengaturan yang ingin diterapkan."}
+{"key":"17387","src":"0bbc8130e0ea66fc","status":"draft","text":"Terapkan Semua"}
+{"key":"17388","src":"fda890cca34597b2","status":"draft","text":"Tata Letak HUD"}
+{"key":"17389","src":"aa0055e7276639e8","status":"draft","text":"Hotbar"}
+{"key":"17390","src":"a569c06aed23653b","status":"draft","text":"Gear Set"}
+{"key":"17391","src":"fd5c452f54a49e56","status":"draft","text":"Data Lain-lain"}
+{"key":"17392","src":"b4d60a7bc2c11769","status":"draft","text":"Makro Individu"}
+{"key":"17393","src":"c0a71d5720647e1e","status":"draft","text":"Makro Bersama"}
+{"key":"17394","src":"86a4bfc9ca467dc7","status":"draft","text":"Konfigurasi Karakter"}
+{"key":"17395","src":"4b5c8bd8ec0d855e","status":"draft","text":"Konfigurasi Sistem (Sebagian)"}
+{"key":"17396","src":"1e19063a51b29bde","status":"draft","text":"Peringatan! Konfigurasi karaktermu saat ini akan ditimpa oleh pengaturan data bersama."}
+{"key":"17397","src":"cb90d3d701b8c958","status":"draft","text":"Terapkan Data Bersama"}
+{"key":"17398","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
+{"key":"102523","src":"e5662582ec7fa4f0","status":"draft","text":"Situs Resmi"}
+{"key":"102525","src":"56a4cd99c0247b1c","status":"draft","text":"Daftar situs resmi FINAL FANTASY XIV."}
+{"key":"102526","src":"743bca43351255c9","status":"draft","text":"Berita & Komunitas"}
+{"key":"102527","src":"055bc89108c6e7aa","status":"draft","text":"Panduan Bermain & Informasi"}
+{"key":"102529","src":"92a5506182e97757","status":"draft","text":"Untuk berita terbaru dan informasi lengkap tentang karakter, item, quest, dan lainnya: "}
+{"key":"102533","src":"ef7c228146d2ce52","status":"draft","text":"Untuk informasi perekrutan free company atau linkshell. Temukan sekutu untuk menemani petualanganmu:"}
+{"key":"102537","src":"11bb951d8abb1a8c","status":"draft","text":"Pelajari atau ulangi dasar-dasar agar kamu mudah maju dalam game:"}
+{"key":"102541","src":"2290f26edff5bffe","status":"draft","text":"Pelajari cara menyesuaikan UI dan elemen game lainnya sesuai seleramu:"}
+{"key":"102545","src":"5cc7dae35c6b8ef6","status":"draft","text":"Lihat detail pembaruan game terbaru dan sebelumnya:"}
+{"key":"102547","src":"584aa47f13d6261a","status":"draft","text":"Kunjungi Situs"}
