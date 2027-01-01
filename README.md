@@ -1,46 +1,33 @@
 > [!WARNING]
 > **AI-assisted plugin, with human review & supervision. Translations are still drafts.**
 
-<p align="center">
-  <img src="src/Xivid.Plugin/images/icon.png" width="160" alt="ikon plugin xivid">
-</p>
-
-<h1 align="center">xivid</h1>
-
+<h1 align="center">
+  <img src="src/Xivid.Plugin/images/icon.png" width="128" alt="ikon plugin xivid"><br>
+  xivid
+</h1>
 <p align="center">ffxiv rasa wakanda dengan kearifan lokal</p>
 
-## gimana cara pasangnya?
+### cara memasang
 
-jalanin game lewat [xivlauncher](https://goatcorp.github.io/) pake dalamud aktif.
+butuh [xivlauncher](https://goatcorp.github.io/) dengan dalamud aktif.
 
-1. di dalam game; ketik `/xlsettings`, lalu buka tab **experimental**.
-2. di bagian **custom plugin repositories** tempel alamat ini di baris kosong, klik **+**, lalu simpan:
-
+1. di dalam game, ketik `/xlsettings`, lalu buka tab **experimental**.
+2. tempel alamat ini di **custom plugin repositories**, klik **+**, lalu simpan:
    ```
    https://github.com/klerikdust/xivid/releases/latest/download/repo.json
    ```
+3. ketik `/xlplugins`, cari **xivid**, lalu klik **install**.
+4. ketik `/xivid` untuk membuka pengaturannya.
 
-3. ketik `/xlplugins` terus cari **xivid**, lalu klik **install**.
+### progres terjemahan
 
-setelah terinstall, ketik `/xivid` buat buka pengaturannya.
+sekitar **47%** dari seluruh teks game, semuanya masih draf. nama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris.
 
-## apa aja yg dicover?
+- **selesai:** a realm reborn, heavensward
+- **baru sebagian kecil:** stormblood, shadowbringers, endwalker, dawntrail
 
-sekitar **47%** dari seluruh teks game udah diterjemahin. semuanya masih berupa draf.
+### kredit
 
-**selesai:** a realm reborn dan heavensward.
+terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher), yang mesin pengganti teksnya diadaptasi untuk xivid.
 
-**baru sebagian kecil:** stormblood, shadowbringers, endwalker, dawntrail, dan evercold (soon). yang sudah ada terutama skill dan efek.
-
-nama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris.
-
-## kredit
-
-terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher) dari proyek [ffxiv en español](https://ffxivspanish.carrd.co/). mesin pengganti teks xivid diadaptasi dari karya mereka (v0.7.5, agpl-3.0-only) dan telah dimodifikasi sejak 29 desember 2026.
-
-## lisensi
-
-[agpl-3.0-only](LICENSE)
-
-copyright (c) 2027 klerikdust<br>
-copyright (c) 2027 jade arkadian and contributors (bagian yang diadaptasi)
+<sub>[catatan teknis](docs/first-build-spec.md) · [panduan gaya](docs/style-guide.md) · [lisensi agpl-3.0-only](LICENSE)</sub>
