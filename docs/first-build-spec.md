@@ -129,9 +129,9 @@ The descriptions of its duties, its effects and the skills of its jobs were ther
 
 Later expansions also have quests that start in Ishgard. These 36 are translated too, 3,102 lines in six packs under `corpus/sb`, `corpus/shb` and `corpus/dt`: the job quests of machinists, dark knights, astrologians, samurai, red mages and gunbreakers that begin there, the Skysteel tools, the later quests of the Firmament, and the tank role quests of Dawntrail.
 
-The same is true of the lands of Stormblood. The 39 later quests that start there are translated too, 4,278 lines under `corpus/shb`, `corpus/ew` and `corpus/dt`: the Sorrow of Werlyt, the opening of Save the Queen, the last samurai quest, the role quests of Endwalker in Ala Mhigo and Doma and of Dawntrail in Kugane and Gyr Abania, and single quests of the main story, Myths of the Realm, the variant dungeons, pictomancers and the sidequests of the Lochs. The voiced cutscenes of these quests are not included.
+The same is true of the lands of Stormblood. The 39 later quests that start there are translated too, 4,278 lines under `corpus/shb`, `corpus/ew` and `corpus/dt`: the Sorrow of Werlyt, the opening of Save the Queen, the last samurai quest, the role quests of Endwalker in Ala Mhigo and Doma and of Dawntrail in Kugane and Gyr Abania, and single quests of the main story, Myths of the Realm, the variant dungeons, pictomancers and the sidequests of the Lochs. Five of these quests have voiced cutscenes; their subtitles are in two packs of their own, 308 lines.
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 297,632 lines in 263 packs.
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 297,940 lines in 265 packs.
 
 Not included:
 
