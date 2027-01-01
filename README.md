@@ -1,35 +1,40 @@
-# xivid
+<p align="center">
+  <img src="src/Xivid.Plugin/images/icon.png" width="160" alt="ikon plugin xivid">
+</p>
 
-Plugin Dalamud yang menampilkan teks FINAL FANTASY XIV dalam Bahasa Indonesia.
+<h1 align="center">xivid</h1>
 
-## Instalasi
+<p align="center">ffxiv rasa wakanda dengan kearifan lokal</p>
 
-Butuh [XIVLauncher](https://goatcorp.github.io/) dengan Dalamud aktif.
+## cara memasang
 
-1. Ketik `/xlsettings` di dalam game, lalu buka tab **Experimental**.
-2. Tempel alamat ini di **Custom Plugin Repositories**, klik **+**, lalu simpan:
+kamu perlu menjalankan game lewat [xivlauncher](https://goatcorp.github.io/) dengan dalamud aktif.
+
+1. di dalam game, ketik `/xlsettings`, lalu buka tab **experimental**.
+2. di bagian **custom plugin repositories**, tempel alamat ini di baris kosong, klik **+**, lalu simpan:
 
    ```
    https://github.com/klerikdust/xivid/releases/latest/download/repo.json
    ```
 
-3. Ketik `/xlplugins`, cari **xivid**, lalu klik **Install**.
-4. Ketik `/xivid` untuk mengatur bagian teks yang diterjemahkan.
+3. ketik `/xlplugins`, cari **xivid**, lalu klik **install**.
 
-## Progres
+setelah terpasang, ketik `/xivid` untuk membuka pengaturannya.
 
-Sekitar **47%** dari seluruh teks game sudah diterjemahkan, semuanya masih draf.
+## progres terjemahan
 
-| Ekspansi | Status |
-|---|---|
-| A Realm Reborn | Selesai |
-| Heavensward | Selesai |
-| Stormblood, Shadowbringers, Endwalker, Dawntrail | Baru skill, efek, dan sebagian kecil teks lain |
+sekitar **47%** dari seluruh teks game sudah diterjemahkan. semuanya masih berupa draf.
 
-Nama skill, item, dan sejenisnya sengaja tetap dalam bahasa Inggris.
+**selesai:** a realm reborn dan heavensward.
 
-## Kredit
+**baru sebagian kecil:** stormblood, shadowbringers, endwalker, dan dawntrail. yang sudah ada terutama skill dan efek.
 
-Terima kasih kepada **Arka** ([Jade Arkadian](https://github.com/JadeArkadian)) dan para kontributor [FFXIV-Spanish-Patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher). Mesin pengganti teks xivid diadaptasi dari sana.
+nama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris.
 
-Lisensi: [AGPL-3.0-only](LICENSE)
+## kredit
+
+terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher). mesin pengganti teks xivid diadaptasi dari karya mereka.
+
+---
+
+untuk developer: cara kerjanya ada di [catatan teknis](docs/first-build-spec.md), dan gaya terjemahannya di [panduan gaya](docs/style-guide.md) (keduanya dalam bahasa inggris). lisensi: [agpl-3.0-only](LICENSE).
