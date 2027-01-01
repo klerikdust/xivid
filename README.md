@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!DISCLAIMER]
 > **AI-assisted plugin, with human review & supervision. Translations are still drafts.**
 
 <p align="center">
@@ -9,35 +9,41 @@
 
 <p align="center">ffxiv rasa wakanda dengan kearifan lokal</p>
 
-## cara memasang
+> [!DISCLAIMER]
+> **AI-assisted plugin, with human review & supervision. Translations are still drafts.**
 
-kamu perlu menjalankan game lewat [xivlauncher](https://goatcorp.github.io/) dengan dalamud aktif.
+## gimana cara pasangnya?
 
-1. di dalam game, ketik `/xlsettings`, lalu buka tab **experimental**.
-2. di bagian **custom plugin repositories**, tempel alamat ini di baris kosong, klik **+**, lalu simpan:
+jalanin game lewat [xivlauncher](https://goatcorp.github.io/) pake dalamud aktif.
+
+1. di dalam game; ketik `/xlsettings`, lalu buka tab **experimental**.
+2. di bagian **custom plugin repositories** tempel alamat ini di baris kosong, klik **+**, lalu simpan:
 
    ```
    https://github.com/klerikdust/xivid/releases/latest/download/repo.json
    ```
 
-3. ketik `/xlplugins`, cari **xivid**, lalu klik **install**.
+3. ketik `/xlplugins` terus cari **xivid**, lalu klik **install**.
 
-setelah terpasang, ketik `/xivid` untuk membuka pengaturannya.
+setelah terinstall, ketik `/xivid` buat buka pengaturannya.
 
-## progres terjemahan
+## apa aja yg dicover?
 
-sekitar **47%** dari seluruh teks game sudah diterjemahkan. semuanya masih berupa draf.
+sekitar **47%** dari seluruh teks game udah diterjemahin. semuanya masih berupa draf.
 
 **selesai:** a realm reborn dan heavensward.
 
-**baru sebagian kecil:** stormblood, shadowbringers, endwalker, dan dawntrail. yang sudah ada terutama skill dan efek.
+**baru sebagian kecil:** stormblood, shadowbringers, endwalker, dawntrail, dan evercold (soon). yang sudah ada terutama skill dan efek.
 
 nama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris.
 
 ## kredit
 
-terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher). mesin pengganti teks xivid diadaptasi dari karya mereka.
+terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher) dari proyek [ffxiv en español](https://ffxivspanish.carrd.co/). mesin pengganti teks xivid diadaptasi dari karya mereka (v0.7.5, agpl-3.0-only) dan telah dimodifikasi sejak 29 desember 2026.
 
----
+## lisensi
 
-untuk developer: cara kerjanya ada di [catatan teknis](docs/first-build-spec.md), dan gaya terjemahannya di [panduan gaya](docs/style-guide.md) (keduanya dalam bahasa inggris). lisensi: [agpl-3.0-only](LICENSE).
+[agpl-3.0-only](LICENSE)
+
+copyright (c) 2027 klerikdust<br>
+copyright (c) 2027 jade arkadian and contributors (bagian yang diadaptasi)
