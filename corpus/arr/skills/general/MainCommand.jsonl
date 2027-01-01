@@ -1,5 +1,5 @@
 {"key":"1","src":"1b9206a6f303f546","status":"draft","text":"Menghunus atau menyarungkan weapon utamamu."}
-{"key":"2","src":"55336ee8326db60d","status":"draft","text":"Menampilkan informasi penting tentang karaktermu, termasuk atribut, perlengkapan yang dipakai, gelar, dan lainnya."}
+{"key":"2","src":"55336ee8326db60d","status":"draft","text":"Menampilkan informasi penting tentang karaktermu, termasuk atribut, perlengkapan yang dipakai, title, dan lainnya."}
 {"key":"3","src":"68fab1d06cd47aaa","status":"draft","text":"Melihat dan mengatur skill dan pasif yang dimiliki karaktermu, serta memasangnya di hotbar."}
 {"key":"4","src":"f00aba66168b3275","status":"draft","text":"Menampilkan daftar semua quest, levequest, dan company mission yang sedang berjalan maupun yang sudah selesai. Dari daftar ini kamu bisa melihat tujuan dan lokasinya, serta membatalkannya."}
 {"key":"5","src":"89b3a0721008bbc6","status":"draft","text":"Menampilkan sisa waktu berbagai kegiatan, seperti quest harian allied society dan pembagian jatah levequest."}
@@ -7,7 +7,7 @@
 {"key":"7","src":"cb26dbf8ca79bde2","status":"draft","text":"Menampilkan informasi item yang pernah kamu kumpulkan, serta lokasi menambang dan menebang menurut area."}
 {"key":"8","src":"8418f361401d9181","status":"draft","text":"Menampilkan daftar sasaran buruan untuk Disciple of War dan Disciple of Magic, termasuk habitat monster, jumlah yang sudah dikalahkan, dan EXP yang didapat."}
 {"key":"9","src":"4918a457386ac6ce","status":"draft","text":"Membuka jendela crafting, tempat kamu memilih item yang ingin dibuat."}
-{"key":"10","src":"f5bf949ee53fa615","status":"draft","text":"Menampilkan daftar semua crystal dan item di inventarismu. Dari daftar ini, item bisa dipakai, digunakan, dibuang, atau diurutkan."}
+{"key":"10","src":"f5bf949ee53fa615","status":"draft","text":"Menampilkan daftar semua crystal dan item di inventory-mu. Dari daftar ini, item bisa dipakai, digunakan, dibuang, atau diurutkan."}
 {"key":"11","src":"9b53f9642ab215ee","status":"draft","text":"Menampilkan daftar item yang hanya digunakan dalam quest tertentu. Jika quest dibatalkan, semua item penting yang terkait akan dibuang."}
 {"key":"12","src":"b8147583a12e09e0","status":"draft","text":"Menampilkan daftar anggota party-mu saat ini. Dari daftar ini kamu bisa mengubah urutan anggota. Jika kamu leader, kamu juga bisa mengeluarkan pemain lain atau membubarkan party."}
 {"key":"13","src":"f9639403160b458d","status":"draft","text":"Menampilkan daftar pemain di daftar temanmu. Dari daftar ini kamu bisa mengirim pesan /tell atau mengundang pemain ke party."}
@@ -22,7 +22,7 @@
 {"key":"22","src":"41922fda5ffc662b","status":"draft","text":"Mengatur posisi, ukuran, dan tampilan semua komponen antarmuka, lalu menyimpannya sebagai templat."}
 {"key":"23","src":"78fcd3dd0159231b","status":"draft","text":"Log out dan kembali ke layar judul."}
 {"key":"24","src":"a5efe44d39be4ec5","status":"draft","text":"Log out dan keluar dari game."}
-{"key":"25","src":"7ad85d8fe2c6233a","status":"draft","text":"Menampilkan perlengkapan yang tersimpan di Armoury Chest. Semua perlengkapan yang didapat otomatis masuk ke sana dan diurutkan menurut jenisnya. Dari sini perlengkapan bisa dipakai, diperbaiki, atau dikembalikan ke inventaris."}
+{"key":"25","src":"7ad85d8fe2c6233a","status":"draft","text":"Menampilkan perlengkapan yang tersimpan di Armoury Chest. Semua perlengkapan yang didapat otomatis masuk ke sana dan diurutkan menurut jenisnya. Dari sini perlengkapan bisa dipakai, diperbaiki, atau dikembalikan ke inventory."}
 {"key":"27","src":"31143260a913b054","status":"draft","text":"Membuka jendela Free Company, tempat kamu bisa melihat informasi company, membaca dan meninggalkan pesan, serta menjalankan perintah company."}
 {"key":"28","src":"8e6175a594c4be71","status":"draft","text":"Menampilkan daftar semua anggota linkshell dari semua linkshell-mu."}
 {"key":"29","src":"61b605692c2c8cbc","status":"draft","text":"Menampilkan informasi tangkapanmu sebelumnya, serta lokasi memancing menurut area."}
@@ -56,7 +56,7 @@
 {"key":"74","src":"0cae3e70114a5271","status":"draft","text":"Menampilkan daftar pemain yang baru-baru ini satu party denganmu. Pemain di daftar ini bisa ditambahkan ke daftar teman."}
 {"key":"75","src":"ee844d5b41671daf","status":"draft","text":"Menampilkan kecepatan gerak mount di setiap area."}
 {"key":"76","src":"d697d07a238e21b6","status":"draft","text":"Melihat rekaman duty dan mengatur Duty Recorder."}
-{"key":"77","src":"4c9d8742071e9ea4","status":"draft","text":"Menampilkan daftar semua item di Chocobo Saddlebag-mu. Dari daftar ini, item bisa dipindahkan ke inventarismu atau inventaris retainer. Tidak bisa diakses selama mengikuti instanced duty."}
+{"key":"77","src":"4c9d8742071e9ea4","status":"draft","text":"Menampilkan daftar semua item di Chocobo Saddlebag-mu. Dari daftar ini, item bisa dipindahkan ke inventory-mu atau inventory retainer. Tidak bisa diakses selama mengikuti instanced duty."}
 {"key":"78","src":"71c02dfd8603ba78","status":"draft","text":"Menampilkan informasi tim PvP-mu."}
 {"key":"79","src":"f2aa6e4c5d009ff7","status":"draft","text":"Memastikan kesiapan anggota party dan/atau alliance lainnya sebelum merekam duty. Hanya bisa digunakan di dalam duty yang bisa direkam."}
 {"key":"80","src":"e19666ca21788753","status":"draft","text":"Membuat linkshell lintas world, melihat statusnya, dan mengundang pemain ke party lintas world."}

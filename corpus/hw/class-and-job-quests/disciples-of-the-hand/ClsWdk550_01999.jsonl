@@ -7,7 +7,7 @@
 {"key":"TEXT_CLSWDK550_01999_TODO_00","src":"a1a560b484218b30","status":"draft","text":"Bicara dengan Orthodox monastic di aetheryte plaza di Ishgard."}
 {"key":"TEXT_CLSWDK550_01999_TODO_01","src":"72b64264a3729e93","status":"draft","text":"<if([lnum1<lnum2],Buat dark chestnut rod <sheet(Addon,9,0)>,Antarkan dark chestnut rod <sheet(Addon,9,0)> kepada Orthodox monastic)>."}
 {"key":"TEXT_CLSWDK550_01999_TODO_02","src":"473cc9d5118a9029","status":"draft","text":"Lapor kepada Barthovieu."}
-{"key":"TEXT_CLSWDK550_01999_BARTHOVIEU_000_000","src":"3ea8ec615435609d","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Hasilnya tidak... Yah, gelar kesatria itu belum kudapat."}
+{"key":"TEXT_CLSWDK550_01999_BARTHOVIEU_000_000","src":"3ea8ec615435609d","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Hasilnya tidak... Yah, title kesatria itu belum kudapat."}
 {"key":"TEXT_CLSWDK550_01999_BARTHOVIEU_000_001","src":"ea4ea78812a39ae1","status":"draft","text":"Bukan salah busurmu. Berani taruhan, busur itu sanggup menembuskan panah ke tubuh naga terbesar sekalipun. Tapi pemanahnya juga harus tepat."}
 {"key":"TEXT_CLSWDK550_01999_BARTHOVIEU_000_002","src":"acef0db130c5ff24","status":"draft","text":"Sayangnya, kurasa aku bukan pemanah itu. Kutunggu saat yang pas, lalu kulepas panah sekuat tenaga...dan Nguruvilu mengelak dengan mudahnya. Aku cuma membuat naga itu marah. Dan amarahnya mengerikan."}
 {"key":"TEXT_CLSWDK550_01999_BARTHOVIEU_000_003","src":"62823334a00addf7","status":"draft","text":"\\<menghela napas> Mestinya aku sudah mati. Sungguh mukjizat imam itu lewat tepat pada waktunya."}

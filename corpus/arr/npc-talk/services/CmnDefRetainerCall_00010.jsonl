@@ -153,8 +153,8 @@
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_TITLE","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih salah satu."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_INVENTORY","src":"e8491a15fcad7459","status":"draft","text":"Titipkan atau ambil item."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_GIL","src":"33721c02b013f846","status":"draft","text":"Titipkan atau ambil gil."}
-{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_MARKET_FROM_PLAYER","src":"5f57899c6b0c4e47","status":"draft","text":"Jual item dari inventarismu di market."}
-{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_MARKET_FROM_RETAINER","src":"1387311b4eca921f","status":"draft","text":"Jual item dari inventaris retainer di market."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_MARKET_FROM_PLAYER","src":"5f57899c6b0c4e47","status":"draft","text":"Jual item dari inventory-mu di market."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_MARKET_FROM_RETAINER","src":"1387311b4eca921f","status":"draft","text":"Jual item dari inventory retainer di market."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_SELLHISTORY","src":"4d78915635e2673d","status":"draft","text":"Lihat riwayat penjualan."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_MENU_CLOSE","src":"1efaa595217945da","status":"draft","text":"Keluar."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_DEFAULT_TALK","src":"64501d82531053ba","status":"draft","text":"Kamu belum mendapat izin untuk mempekerjakan retainer."}
@@ -365,12 +365,12 @@
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_SECOND_CLASS_2","src":"1626ce78ab345fe8","status":"draft","text":"Retainer-mu harus memakai weapon utama untuk bisa menjalankan venture."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_RESET_1","src":"c6ab19e0cb2cefc9","status":"draft","text":"Kalau ingin menetapkan class lain bagi retainer-mu, reset dulu class-nya yang sekarang."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_CLASS_RESET_2","src":"02609f7be64f78d3","status":"draft","text":"Kalau perlu, suruh retainer-mu pulang dan lepas semua perlengkapannya untuk melanjutkan."}
-{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_EQUIP_1","src":"21354895618e928f","status":"draft","text":"Kamu bisa memasangkan item apa pun di inventaris atau Armoury Chest-mu pada retainer-mu, asalkan dia memenuhi syaratnya."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_EQUIP_1","src":"21354895618e928f","status":"draft","text":"Kamu bisa memasangkan item apa pun di inventory atau Armoury Chest-mu pada retainer-mu, asalkan dia memenuhi syaratnya."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_EQUIP_2","src":"cd7edc5fdf3f1f76","status":"draft","text":"Pasangkan weapon utama pada retainer-mu untuk melanjutkan."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_WEAPON_1","src":"66590ac168eb0869","status":"draft","text":"Kamu memasangkan weapon utama pada <string(lstr1)>!"}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_WEAPON_2","src":"abe9f4f927bd6876","status":"draft","text":"Retainer-mu kini siap menjalankan venture."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_TUTORIAL_FIRST_WEAPON_3","src":"2f7a4ef20463d889","status":"draft","text":"Pilih <colortype(500)><edgecolortype(501)>Berikan venture<edgecolortype(0)><colortype(0)> di menu retainer untuk melanjutkan."}
-{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_1","src":"a2a43fcf8bb6c8f8","status":"draft","text":"Kamu tidak punya venture di inventarismu, jadi retainer-mu tidak bisa diberi venture."}
+{"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_1","src":"a2a43fcf8bb6c8f8","status":"draft","text":"Kamu tidak punya venture di inventory-mu, jadi retainer-mu tidak bisa diberi venture."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_2","src":"657369836d05ee62","status":"draft","text":"Venture bisa didapat dengan berbagai cara, seperti menukar company seal, memenuhi tujuan leve, dan menyelesaikan quest allied society."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_ABOUT_RETAINER_TIP_3","src":"c47b8851d199413d","status":"draft","text":"Kalau punya venture promissory note, kamu bisa menukarnya dengan venture lewat Calamity salvager atau retainer."}
 {"key":"TEXT_CMNDEFRETAINERCALL_00010_CLASS_EXPLAIN_START","src":"662bd200e052f296","status":"draft","text":"Seperti yang mungkin kamu ingat, venture yang bisa dijalankan retainer-mu ditentukan oleh class-nya."}

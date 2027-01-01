@@ -17,6 +17,6 @@
 {"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_SYSTEM_000_063","src":"b4546a127eb2a108","status":"draft","text":"Hanya pemilik undangan yang boleh masuk, jadi jangan sampai undanganmu hilang."}
 {"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_HALL00017_000_080","src":"fd4a072e1cd6cf4c","status":"draft","text":"Upacara bisa saja ditunda karena keadaan yang tak terduga."}
 {"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_HALL00017_000_081","src":"9b4ddd1b6bc7809d","status":"draft","text":"Kalau itu terjadi, tuan rumah harus menjadwalkan ulang upacaranya dan mengirim undangan baru."}
-{"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_SYSTEM_000_082","src":"99efcf1caa283ea1","status":"draft","text":"Saat upacara ditunda, undanganmu otomatis dihapus dari inventaris."}
+{"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_SYSTEM_000_082","src":"99efcf1caa283ea1","status":"draft","text":"Saat upacara ditunda, undanganmu otomatis dihapus dari inventory."}
 {"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_SYSTEM_000_083","src":"5e9ec32353cbcd39","status":"draft","text":"Tunggulah kabar dari tuan rumah tentang tanggal dan waktu yang baru."}
 {"key":"TEXT_REGFSTETERNALCEREMONYGUIDEHALL_00017_HALL00017_000_500","src":"fce2a47e4dff1f74","status":"draft","text":"Baiklah, <if(gnum4,Nona,Tuan)>. Saya siap membantu kalau Anda memerlukan saya."}

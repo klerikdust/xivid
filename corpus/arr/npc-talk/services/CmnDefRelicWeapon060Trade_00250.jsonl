@@ -4,7 +4,7 @@
 {"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_MENU_CHOICES","src":"d09b179a8d458b8b","status":"draft","text":"Bangunkan <if([lnum1==9491],<sheet(Item,9491,9)> dan <sheet(Item,9500,9)>,<sheet(Item,lnum1,9)>)>?"}
 {"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_MENU_CANCEL","src":"903ea500e7ccf842","status":"draft","text":"Tidak ada."}
 {"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_JALZAHN_000_030","src":"579bb3bfa72ddd2c","status":"draft","text":"Di mana Zodiac Weapon Anda? Kesadaran di dalamnya tidak bisa kita bangunkan kalau weapon-nya tidak Anda bawa."}
-{"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_SYSTEM_000_031","src":"c506c176413a67cd","status":"draft","text":"Pastikan Zodiac Weapon yang ingin kamu bangunkan ada di Armoury Chest atau inventarismu sebelum berbicara dengan Jalzahn."}
+{"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_SYSTEM_000_031","src":"c506c176413a67cd","status":"draft","text":"Pastikan Zodiac Weapon yang ingin kamu bangunkan ada di Armoury Chest atau inventory-mu sebelum berbicara dengan Jalzahn."}
 {"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_JALZAHN_000_050","src":"da9c8f34edab9546","status":"draft","text":"Tampaknya resonansi jiwa Zodiac Weapon Anda dengan mahatma masih kurang, dan kesadaran di dalamnya masih terlelap."}
 {"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_SYSTEM_000_051","src":"8b6488aa7902320b","status":"draft","text":"Zodiac Weapon-mu tidak bisa dibangunkan sebelum resonansi jiwanya penuh dengan kedua belas jenis mahatma."}
 {"key":"TEXT_CMNDEFRELICWEAPON060TRADE_00250_JALZAHN_000_060","src":"9ed8ff4229c9d57e","status":"draft","text":"Kita sedang berusaha menciptakan weapon yang tiada duanya. Bermimpilah sesuka hati, tetapi pahlawan terhebat sekalipun tak bisa memiliki lebih dari satu."}

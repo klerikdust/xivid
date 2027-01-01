@@ -1,8 +1,8 @@
 {"key":"29","src":"43cf9844a63d346c","status":"draft","text":"Jumlah pesan dengan lampiran sudah mencapai batas.<br>Kamu tidak akan menerima kiriman baru dari teman sebelum mengambil item-itemmu."}
 {"key":"30","src":"8c22b346da92af7c","status":"draft","text":"<head(<if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)>)> tidak bisa trade saat ini."}
 {"key":"31","src":"01930779ba88d19b","status":"draft","text":"Item itu tidak bisa di-trade."}
-{"key":"39","src":"fbeb60f3b845b877","status":"draft","text":"Trade gagal. Ruang inventaris tidak cukup."}
-{"key":"40","src":"68e644a53f62bfc4","status":"draft","text":"Trade gagal. Ruang inventaris <if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)> tidak cukup."}
+{"key":"39","src":"fbeb60f3b845b877","status":"draft","text":"Trade gagal. Ruang inventory tidak cukup."}
+{"key":"40","src":"68e644a53f62bfc4","status":"draft","text":"Trade gagal. Ruang inventory <if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)> tidak cukup."}
 {"key":"41","src":"693f4c230aad3f88","status":"draft","text":"Hanya item dengan kondisi sempurna yang bisa di-trade."}
 {"key":"42","src":"38ea66eb54dfc066","status":"draft","text":"Trade gagal. Kamu sudah punya salah satu item unik yang ditawarkan."}
 {"key":"43","src":"a54b6ef6acfd39c9","status":"draft","text":"Trade gagal. <head(<if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)>)> sudah punya salah satu item unik yang ditawarkan."}
@@ -18,7 +18,7 @@
 {"key":"56","src":"64d7dea44ed219bd","status":"draft","text":"Tidak bisa memulai trade. Pemain itu ada di daftar blacklist-mu."}
 {"key":"57","src":"098a74b1ea57337d","status":"draft","text":"Tidak bisa mengundang ke party. Pemain itu ada di daftar blacklist-mu."}
 {"key":"58","src":"c3376572234f66c9","status":"draft","text":"Tidak bisa mengundang ke linkshell. Pemain itu ada di daftar blacklist-mu."}
-{"key":"59","src":"f80275a7c4d54296","status":"draft","text":"Tersisa <num(lnum1)> slot di inventarismu."}
+{"key":"59","src":"f80275a7c4d54296","status":"draft","text":"Tersisa <num(lnum1)> slot di inventory-mu."}
 {"key":"86","src":"a874c95b24ad0afc","status":"draft","text":"Tidak bisa menerima permintaan pemasangan materia. Pemain itu ada di daftar blacklist-mu."}
 {"key":"87","src":"391bdd524f2a1521","status":"draft","text":"Tidak bisa menerima permintaan pemasangan materia. Kamu bukan Disciple of the Land."}
 {"key":"89","src":"04aba0ee6c0a5d62","status":"draft","text":"Daftar karakter tidak bisa diperbarui. Coba data center lain, atau coba lagi nanti."}
@@ -100,14 +100,14 @@
 {"key":"376","src":"0647d10198c51e6a","status":"draft","text":"Tidak bisa menghapus surat."}
 {"key":"377","src":"449e1d0b7dafea86","status":"draft","text":"Tidak bisa menghapus surat. Masih ada lampiran."}
 {"key":"378","src":"5c375c6467b87514","status":"draft","text":"Tidak bisa menghapus surat. Masih ada gil yang dilampirkan."}
-{"key":"379","src":"3b18342d5a47f4c3","status":"draft","text":"Tidak bisa menerima lampiran. Inventaris penuh."}
+{"key":"379","src":"3b18342d5a47f4c3","status":"draft","text":"Tidak bisa menerima lampiran. Inventory penuh."}
 {"key":"380","src":"70132778225e0bd3","status":"draft","text":"Tidak bisa menerima gil yang dilampirkan."}
-{"key":"381","src":"472e7f34bedca571","status":"draft","text":"Tidak bisa menerima lampiran. Ruang inventarismu tidak cukup, atau item ini hanya boleh dimiliki satu."}
+{"key":"381","src":"472e7f34bedca571","status":"draft","text":"Tidak bisa menerima lampiran. Ruang inventory-mu tidak cukup, atau item ini hanya boleh dimiliki satu."}
 {"key":"382","src":"7a4ee4f9d8c044f7","status":"draft","text":"Tidak bisa mengirim surat. Kamu tidak punya teman dari Home World yang sama."}
 {"key":"385","src":"7531b8d84815842e","status":"draft","text":"Pencarian market tidak bisa dijalankan."}
 {"key":"386","src":"e2198792c7937ca4","status":"draft","text":"Tidak bisa membeli di market."}
 {"key":"387","src":"07367ffbc0a80a2e","status":"draft","text":"Tidak bisa membeli di market. Tunggu sebentar, lalu coba lagi."}
-{"key":"388","src":"52d8d337bae309e5","status":"draft","text":"Tidak bisa membeli di market. Inventaris penuh."}
+{"key":"388","src":"52d8d337bae309e5","status":"draft","text":"Tidak bisa membeli di market. Inventory penuh."}
 {"key":"389","src":"9ee8dc925d3a3665","status":"draft","text":"Tidak bisa membeli di market. Setiap item unik hanya boleh dimiliki satu."}
 {"key":"390","src":"0d5a2bfc40878fc7","status":"draft","text":"Transaksi market tidak bisa diselesaikan."}
 {"key":"391","src":"a8980244bef32af1","status":"draft","text":"Transaksi market tidak bisa diselesaikan. Tunggu sebentar, lalu coba lagi."}
@@ -137,7 +137,7 @@
 {"key":"457","src":"8ad331a9aa0e9e14","status":"draft","text":"Perintah tidak bisa dijalankan karena kesalahan tak terduga."}
 {"key":"458","src":"ef96c3b12d009b47","status":"draft","text":"Perintah itu tidak ada."}
 {"key":"459","src":"47eb9f90e0818bdb","status":"draft","text":"Rank GM-mu terlalu rendah untuk menjalankan perintah itu."}
-{"key":"460","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
+{"key":"460","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventory-mu penuh."}
 {"key":"461","src":"a8740cbc5368cb43","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Kamu sudah punya item unik itu."}
 {"key":"462","src":"01e9b4a1397d74f0","status":"draft","text":"Retainer-mu tidak bisa didaftarkan di negara<-->kota itu."}
 {"key":"463","src":"5c5edba9e87becff","status":"draft","text":"Retainer-mu sudah terdaftar untuk menjual item di negara<-->kota itu."}
@@ -208,9 +208,9 @@
 {"key":"614","src":"ab29e4defaf0b6cb","status":"draft","text":"Item tidak bisa digunakan. Level target terlalu tinggi."}
 {"key":"620","src":"4688de44bd2adec2","status":"draft","text":"Hanya item dengan kondisi 100% atau lebih yang bisa disimpan."}
 {"key":"621","src":"50849581189a2f61","status":"draft","text":"Setiap item hanya bisa disimpan satu."}
-{"key":"622","src":"c97911c534fe27e6","status":"draft","text":"Ruang inventaris tidak cukup. Item tidak bisa diambil."}
+{"key":"622","src":"c97911c534fe27e6","status":"draft","text":"Ruang inventory tidak cukup. Item tidak bisa diambil."}
 {"key":"623","src":"652c88788d8ea2c3","status":"draft","text":"Item tidak bisa diambil. Setiap item unik hanya boleh dimiliki satu."}
-{"key":"627","src":"ba0830076f66388d","status":"draft","text":"Ruang inventaris tidak cukup. Item tidak bisa diambil kembali."}
+{"key":"627","src":"ba0830076f66388d","status":"draft","text":"Ruang inventory tidak cukup. Item tidak bisa diambil kembali."}
 {"key":"628","src":"904cf178c4fd6c38","status":"draft","text":"Item tidak bisa diambil kembali. Setiap item unik hanya boleh dimiliki satu."}
 {"key":"629","src":"da03a0142e4f8088","status":"draft","text":"Perlengkapan yang sedang dipakai tidak bisa disimpan."}
 {"key":"633","src":"94526ca7b272a515","status":"draft","text":"Kamu sedang diserang. Logout dibatalkan."}
@@ -442,7 +442,7 @@
 {"key":"998","src":"698f58518fed88ff","status":"draft","text":"Kamu tidak memenuhi syarat level untuk duty yang ditentukan."}
 {"key":"999","src":"9b6f684342171055","status":"draft","text":"Pemain yang akan dikeluarkan sudah tidak ada di instance. Vote pengeluaran ditolak."}
 {"key":"1021","src":"d0b6572ea0844541","status":"draft","text":"Skill tidak bisa digunakan. Karakter itu sudah tidak ada."}
-{"key":"1025","src":"63053f0e7a2f18b6","status":"draft","text":"Mengambil item dari inventaris. Tunggu sebentar."}
+{"key":"1025","src":"63053f0e7a2f18b6","status":"draft","text":"Mengambil item dari inventory. Tunggu sebentar."}
 {"key":"1026","src":"01a816da6db63ece","status":"draft","text":"Pendaftaran perekrutan party tidak bisa diselesaikan. Ada anggota party yang bukan dari tim PvP yang sama."}
 {"key":"1027","src":"ee27b3b76daae73d","status":"draft","text":"Pendaftaran perekrutan party tidak bisa diselesaikan. Kamu tidak tergabung dalam tim PvP."}
 {"key":"1028","src":"7eeb304b2848a12b","status":"draft","text":"Tidak bisa bergabung dengan party. Kamu tidak tergabung dalam tim PvP."}
@@ -459,9 +459,9 @@
 {"key":"1046","src":"26d41aa2fb494612","status":"draft","text":"Tidak bisa memecah batu lagi di titik ini."}
 {"key":"1047","src":"93e11bab24c7faef","status":"draft","text":"Tidak bisa menebang lagi di titik ini."}
 {"key":"1048","src":"a0db85f0acc52076","status":"draft","text":"Tidak bisa memanen lagi di titik ini."}
-{"key":"1057","src":"24317c6eab8b7c91","status":"draft","text":"Tidak bisa gathering. Ruang inventaris tidak cukup."}
+{"key":"1057","src":"24317c6eab8b7c91","status":"draft","text":"Tidak bisa gathering. Ruang inventory tidak cukup."}
 {"key":"1062","src":"597bda8de6883808","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi. Percobaan dihentikan."}
-{"key":"1081","src":"c223fdee1164bd7a","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventaris tidak cukup."}
+{"key":"1081","src":"c223fdee1164bd7a","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventory tidak cukup."}
 {"key":"1087","src":"3a69d28cdab7f4a7","status":"draft","text":"Lokasi mature tree atau lush vegetation tidak bisa ditentukan saat <sheet(Status,lnum1,0)> tidak aktif."}
 {"key":"1088","src":"14b23fb3d336fdda","status":"draft","text":"Tidak bisa memecah batu. Alat off hand yang sesuai belum dipakai."}
 {"key":"1089","src":"350f6051760efd46","status":"draft","text":"Tidak bisa memanen. Alat off hand yang sesuai belum dipakai."}
@@ -478,7 +478,7 @@
 {"key":"1124","src":"65fc49fa91511355","status":"draft","text":"Kamu merasakan sesuatu berenang di bawah sana, tetapi harus mempelajari <sheet(Trait,lnum1,0)> dulu sebelum bisa mencoba menangkapnya."}
 {"key":"1128","src":"6d98dd14e70f34dd","status":"draft","text":"Skill itu tidak bisa digunakan saat ini."}
 {"key":"1131","src":"ecff46d65793eada","status":"draft","text":"Status merugikan membuatmu tidak bisa crafting."}
-{"key":"1134","src":"c66282537276b97b","status":"draft","text":"Tidak bisa crafting. Ruang inventaris tidak cukup."}
+{"key":"1134","src":"c66282537276b97b","status":"draft","text":"Tidak bisa crafting. Ruang inventory tidak cukup."}
 {"key":"1135","src":"8e0085e2807bff95","status":"draft","text":"Tidak bisa crafting. Class saat ini bukan Carpenter."}
 {"key":"1136","src":"fd7198f57953c38b","status":"draft","text":"Tidak bisa crafting. Class saat ini bukan Blacksmith."}
 {"key":"1137","src":"005b4293d6382473","status":"draft","text":"Tidak bisa crafting. Class saat ini bukan Armorer."}
@@ -505,18 +505,18 @@
 {"key":"1218","src":"486e6410e48cc795","status":"draft","text":"Permintaan pemasangan materia dibatalkan. Class <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> tidak lagi sesuai."}
 {"key":"1219","src":"01ab5c110f743a43","status":"draft","text":"Permintaan pemasangan materia dibatalkan. Class-mu tidak lagi sesuai."}
 {"key":"1220","src":"2b55bf25853dddbc","status":"draft","text":"<head(<if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)>)> tidak bisa meminta pemasangan materia saat ini."}
-{"key":"1221","src":"85e64bf678fcfde9","status":"draft","text":"Bahan yang diperlukan tidak ada di inventarismu."}
+{"key":"1221","src":"85e64bf678fcfde9","status":"draft","text":"Bahan yang diperlukan tidak ada di inventory-mu."}
 {"key":"1222","src":"41e1fcf279fbf6e3","status":"draft","text":"Tidak bisa crafting. Kamu tidak punya bahan yang diperlukan."}
-{"key":"1223","src":"2a67e6f1d12cf60a","status":"draft","text":"Tidak bisa crafting. Ruang inventarismu tidak cukup."}
+{"key":"1223","src":"2a67e6f1d12cf60a","status":"draft","text":"Tidak bisa crafting. Ruang inventory-mu tidak cukup."}
 {"key":"1224","src":"df51b2adc437538f","status":"draft","text":"Tidak bisa crafting. Big Brother merasa sudah waktunya kamu istirahat."}
-{"key":"1225","src":"437d2773c14555c0","status":"draft","text":"Ruang inventarismu tidak cukup. Ada item jadi yang dibuang."}
+{"key":"1225","src":"437d2773c14555c0","status":"draft","text":"Ruang inventory-mu tidak cukup. Ada item jadi yang dibuang."}
 {"key":"1226","src":"513ce6426e8f9e28","status":"draft","text":"<head(<if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)>)> tidak bisa memasang materia saat ini."}
 {"key":"1227","src":"a29988266c6bbf0b","status":"draft","text":"Kamu sudah mempelajari resep di buku ini."}
 {"key":"1229","src":"46c634d749e807f7","status":"draft","text":"Level <sheet(ClassJob,lnum1,0)>-mu tidak cukup tinggi untuk mempelajari resep di buku ini."}
-{"key":"1234","src":"a31871db085f477e","status":"draft","text":"<if([gstr1==gstr2],Inventarismu,Inventaris <if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> penuh."}
+{"key":"1234","src":"a31871db085f477e","status":"draft","text":"<if([gstr1==gstr2],Inventory-mu,Inventory <if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> penuh."}
 {"key":"1235","src":"16b8b74ddc6dd738","status":"draft","text":"Tidak bisa didapat. <head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> sudah punya item unik itu."}
 {"key":"1239","src":"fffcd0bea2670148","status":"draft","text":"Kamu tidak bisa roll untuk item itu. Lihat jurnalmu untuk detailnya."}
-{"key":"1240","src":"ad6c76f616a994f7","status":"draft","text":"Ruang inventaris tidak cukup."}
+{"key":"1240","src":"ad6c76f616a994f7","status":"draft","text":"Ruang inventory tidak cukup."}
 {"key":"1241","src":"3086c5c4d17cf050","status":"draft","text":"Tidak bisa didapat. Kamu sudah punya item unik itu."}
 {"key":"1242","src":"e2fc00309d7c1de6","status":"draft","text":"Item itu tidak bisa dipakai oleh rasmu."}
 {"key":"1243","src":"2b9892af7fbf998c","status":"draft","text":"Item itu tidak bisa dipakai karakter <if([gstr1==gstr2],pria,wanita)>."}
@@ -544,8 +544,8 @@
 {"key":"1279","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"1284","src":"8d0ec71e68dce1fd","status":"draft","text":"Tidak bisa menjalankan Quick Synthesis. Craftsmanship dan/atau Control terlalu rendah."}
 {"key":"1285","src":"fe604c4d27dc62b9","status":"draft","text":"Gerakan tidak bisa diterapkan pada target yang dipilih."}
-{"key":"1288","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
-{"key":"1289","src":"99378f33d9250a26","status":"draft","text":"Tidak bisa mendapatkan <num(lnum2)> <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
+{"key":"1288","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventory-mu penuh."}
+{"key":"1289","src":"99378f33d9250a26","status":"draft","text":"Tidak bisa mendapatkan <num(lnum2)> <ennoun(Item,3,lnum1,1,1)>. Inventory-mu penuh."}
 {"key":"1290","src":"a20b4215a860aed0","status":"draft","text":"Weapon dihunus/disarungkan. Perintah dibatalkan."}
 {"key":"1292","src":"3034a916da82164e","status":"draft","text":"Tidak bisa memasang tanda target. Leader party berada di area lain."}
 {"key":"1293","src":"7b0a3143fc3ab495","status":"draft","text":"Tidak bisa memasang tanda target."}
@@ -633,7 +633,7 @@
 {"key":"1435","src":"c6aac98ed5c0f3a8","status":"draft","text":"Tidak bisa bergabung sebagai party lintas world."}
 {"key":"1436","src":"19100737d4417771","status":"draft","text":"Tidak bisa memulai perekrutan party. Ada anggota party yang sedang sibuk."}
 {"key":"1437","src":"d63729d7605aef9f","status":"draft","text":"Tidak bisa memulai perekrutan party. Susunan party berubah."}
-{"key":"1453","src":"05bf0643d4b6b821","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini."}
+{"key":"1453","src":"05bf0643d4b6b821","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventory saat ini."}
 {"key":"1456","src":"9bb39858d628949d","status":"draft","text":"Skill tidak bisa digunakan pada fase ini."}
 {"key":"1466","src":"e40599ed9f61d97d","status":"draft","text":"Untuk ikut serta dalam FATE ini, tekan tombol Gabung FATE di daftar duty."}
 {"key":"1467","src":"e40599ed9f61d97d","status":"draft","text":"Untuk ikut serta dalam FATE ini, tekan tombol Gabung FATE di daftar duty."}
@@ -641,7 +641,7 @@
 {"key":"1469","src":"56bb0ea980ac6160","status":"draft","text":"Aetheromatic clipper tidak bisa digunakan. Bulu yak ini sudah cukup pendek untuk saat ini."}
 {"key":"1470","src":"38af572913ede3ee","status":"draft","text":"Tidak bisa dijalankan. Tidak ada skill yang diatur."}
 {"key":"1471","src":"9a44b6765cee5322","status":"draft","text":"Tidak bisa dijalankan. Tidak ada skill tambahan yang diatur."}
-{"key":"1473","src":"df43b4cfca842b2c","status":"draft","text":"Ruang inventaris tidak cukup. Item tidak bisa diambil."}
+{"key":"1473","src":"df43b4cfca842b2c","status":"draft","text":"Ruang inventory tidak cukup. Item tidak bisa diambil."}
 {"key":"1476","src":"d552bead07234268","status":"draft","text":"Tidak bisa roll. Kamu sudah punya item berikut:<br><sheet(Item,lnum1,9)>"}
 {"key":"1477","src":"608326672a40675a","status":"draft","text":"Tidak bisa teleport. Kamu belum menyelaraskan diri dengan tujuan Aethernet itu."}
 {"key":"1478","src":"d344515a736c19ed","status":"draft","text":"Tidak bisa teleport. Lokasi yang dipilih adalah lokasimu saat ini."}
@@ -650,8 +650,8 @@
 {"key":"1481","src":"8bc643ce91599750","status":"draft","text":"Grade atau jumlah dark matter yang dibutuhkan tidak cukup."}
 {"key":"1482","src":"c87c0bdc4c53c19f","status":"draft","text":"Level pemain yang dipilih tidak cukup tinggi untuk melakukan perbaikan."}
 {"key":"1485","src":"a6bf26b39614e4ff","status":"draft","text":"Nama panggilan memuat kata yang dilarang."}
-{"key":"1494","src":"fca3ff290a0b0961","status":"draft","text":"Ruang inventaris tidak cukup. Tidak bisa mendapatkan hadiah Moogle Treasure Trove."}
-{"key":"1496","src":"df43b4cfca842b2c","status":"draft","text":"Ruang inventaris tidak cukup. Item tidak bisa diambil."}
+{"key":"1494","src":"fca3ff290a0b0961","status":"draft","text":"Ruang inventory tidak cukup. Tidak bisa mendapatkan hadiah Moogle Treasure Trove."}
+{"key":"1496","src":"df43b4cfca842b2c","status":"draft","text":"Ruang inventory tidak cukup. Item tidak bisa diambil."}
 {"key":"1497","src":"c594b31692a1facf","status":"draft","text":"Tidak bisa mendapatkan hadiah Moogle Treasure Trove."}
 {"key":"1499","src":"c594b31692a1facf","status":"draft","text":"Tidak bisa mendapatkan hadiah Moogle Treasure Trove."}
 {"key":"1526","src":"6a60ae00ad77681a","status":"draft","text":"Dibutuhkan party berisi <num(lnum4)> Disciple of War atau Magic level <num(lnum3)> ke atas untuk menantang <if([lnum2==0],quest battle ini,<sheet(InstanceContent,lnum2,3)>)>."}
@@ -711,7 +711,7 @@
 {"key":"1674","src":"7e2de6f36a313800","status":"draft","text":"Tidak bisa menyimpan ke riwayat. Daftar penuh."}
 {"key":"1676","src":"e0f14b0fd595b1e8","status":"draft","text":"Tidak bisa menghapus lokasi dari riwayat."}
 {"key":"1677","src":"88b41c2e9fa35e4b","status":"draft","text":"Tidak bisa digunakan. Syarat tidak terpenuhi."}
-{"key":"1681","src":"1f2052de8ee9a9ba","status":"draft","text":"Transaksi tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"1681","src":"1f2052de8ee9a9ba","status":"draft","text":"Transaksi tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"1682","src":"80ff72ff558a8e86","status":"draft","text":"Transaksi tidak bisa diselesaikan. Gil tidak cukup."}
 {"key":"1683","src":"b952da48e30d481c","status":"draft","text":"Transaksi tidak bisa diselesaikan. Kamu hanya bisa membawa satu item itu."}
 {"key":"1684","src":"7a528890a8235f1b","status":"draft","text":"Terjadi kesalahan saat transaksi."}
@@ -724,15 +724,15 @@
 {"key":"1697","src":"ba5db49bd1fdde73","status":"draft","text":"Event dibatalkan. Kamu tidak bisa membawa item lagi."}
 {"key":"1698","src":"aad248ad5b4b1311","status":"draft","text":"Tidak bisa menerima <ennoun(Item,3,lnum1,1,1)>. Kamu hanya bisa membawa satu item ini."}
 {"key":"1699","src":"2d775a0e2d8a8e06","status":"draft","text":"Data yang sedang berjalan tidak bisa dihapus dalam keadaanmu saat ini."}
-{"key":"1767","src":"33b440ed8d6b0e21","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventaris tidak cukup."}
-{"key":"1770","src":"ad6c76f616a994f7","status":"draft","text":"Ruang inventaris tidak cukup."}
+{"key":"1767","src":"33b440ed8d6b0e21","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventory tidak cukup."}
+{"key":"1770","src":"ad6c76f616a994f7","status":"draft","text":"Ruang inventory tidak cukup."}
 {"key":"1772","src":"4ef81f4c0c66cb68","status":"draft","text":"Tidak bisa menampilkan saat sedang terikat duty."}
 {"key":"1773","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"1775","src":"cc610eeef0ce1d17","status":"draft","text":"Pengiriman tidak diterima lagi minggu ini."}
 {"key":"1776","src":"0f4ae830ef937559","status":"draft","text":"Kamu tidak punya item yang diminta."}
 {"key":"1777","src":"26d5bbb5b9a606e9","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu sudah menjanjikan pengiriman kepada klien lain."}
 {"key":"1778","src":"5b59ea321f84eef0","status":"draft","text":"Hanya <switch(lnum2,Disciple of the Hand,miner atau botanist,fisher)> level <num(lnum1)> ke atas yang bisa melakukan pengiriman."}
-{"key":"1780","src":"1f2052de8ee9a9ba","status":"draft","text":"Transaksi tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"1780","src":"1f2052de8ee9a9ba","status":"draft","text":"Transaksi tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"1781","src":"0843a82cd426b5e8","status":"draft","text":"Transaksi tidak bisa diselesaikan. Seal tidak cukup."}
 {"key":"1782","src":"b952da48e30d481c","status":"draft","text":"Transaksi tidak bisa diselesaikan. Kamu hanya bisa membawa satu item itu."}
 {"key":"1784","src":"41be0126270e4a23","status":"draft","text":"Transaksi tidak bisa diselesaikan. Rank tidak cukup."}
@@ -753,9 +753,9 @@
 {"key":"1867","src":"7ffa952110cd2160","status":"draft","text":"Tidak bisa menyimpan item."}
 {"key":"1868","src":"7c7903a63437c2c6","status":"draft","text":"Tidak bisa mengambil item."}
 {"key":"1869","src":"8587fe22219679ed","status":"draft","text":"Tidak bisa menyimpan item. Tumpukan item di peti sudah penuh."}
-{"key":"1870","src":"cab7b933fbc409d6","status":"draft","text":"Tidak bisa mengambil item. Tumpukan item di inventarismu sudah penuh."}
+{"key":"1870","src":"cab7b933fbc409d6","status":"draft","text":"Tidak bisa mengambil item. Tumpukan item di inventory-mu sudah penuh."}
 {"key":"1871","src":"bb84ab806577104a","status":"draft","text":"Peti company tidak bisa menampung gil lagi."}
-{"key":"1872","src":"7d6760c24583b8e1","status":"draft","text":"Inventarismu penuh."}
+{"key":"1872","src":"7d6760c24583b8e1","status":"draft","text":"Inventory-mu penuh."}
 {"key":"1873","src":"9b3485431b704b3c","status":"draft","text":"Tidak bisa menyimpan item. Pemain lain sedang menggunakan peti ini."}
 {"key":"1874","src":"e9d3a16bacb21013","status":"draft","text":"Tidak bisa mengambil item. Pemain lain sedang menggunakan peti ini."}
 {"key":"1875","src":"5746a4b58f8af43a","status":"draft","text":"Gagal mengubah nama kompartemen."}
@@ -788,7 +788,7 @@
 {"key":"1934","src":"68ab4c86598bf0a0","status":"draft","text":"Screenshot gagal. Ruang penyimpanan tidak cukup."}
 {"key":"1935","src":"3ec71df9e1a012eb","status":"draft","text":"Tidak bisa mengambil screenshot sekarang."}
 {"key":"1939","src":"7ce1da4aa5ab8fe1","status":"draft","text":"Penukaran tidak bisa diselesaikan. Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
-{"key":"1940","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"1940","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"1941","src":"d78fd5ccac06cc99","status":"draft","text":"Penukaran tidak bisa diselesaikan. Item tidak cukup."}
 {"key":"1942","src":"9212920900705976","status":"draft","text":"Penukaran tidak bisa diselesaikan. <ennoun(Item,3,lnum1,1,1)> tidak cukup."}
 {"key":"1943","src":"761e640224698996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Kamu hanya bisa punya satu item itu."}
@@ -806,7 +806,7 @@
 {"key":"1961","src":"ff471d0c93bbfe69","status":"draft","text":"Data New Game+ yang sedang berjalan dihapus karena ada pembaruan pada quest “<sheet(QuestRedoChapterUI,lnum1,8)>”. "}
 {"key":"1962","src":"a61798acb3c83454","status":"draft","text":"Tidak bisa membaca <italic(1)>Tales of Adventure<italic(0)>. Data ekspansi <sheet(ExVersion,lnum1,0)> harus terpasang dan terdaftar."}
 {"key":"1963","src":"4bd82f4e77912d8d","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)> selama pemeliharaan fitur. Kunjungi Lodestone untuk detailnya."}
-{"key":"1964","src":"6d97ed67cd00baa0","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)>. Ruang inventaris tidak cukup."}
+{"key":"1964","src":"6d97ed67cd00baa0","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)>. Ruang inventory tidak cukup."}
 {"key":"1965","src":"6df320c09ec83879","status":"draft","text":"Item tidak bisa digunakan. Kamu bukan Disciple of War atau Magic (tidak termasuk limited job)."}
 {"key":"1967","src":"fe6f1d463835b720","status":"draft","text":"Duty ini tidak bisa dibuka di free trial."}
 {"key":"1971","src":"da5ee55f7693f440","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)>. Data karakter sudah melampaui efeknya."}
@@ -979,13 +979,13 @@
 {"key":"3317","src":"443e919437dd5318","status":"draft","text":"Tidak bisa membangun. Ukuran estate hall dan plot tanah tidak cocok."}
 {"key":"3318","src":"2c3bebc8f5b8f6c3","status":"draft","text":"Tidak bisa membangun. Estate hall saat ini harus dibongkar dulu."}
 {"key":"3319","src":"02ec9c34d520167d","status":"draft","text":"Tidak bisa membongkar estate hall. Semua furnitur dan perabot harus disingkirkan dulu."}
-{"key":"3320","src":"f766b59ca44f8a63","status":"draft","text":"Tidak bisa menyingkirkan. Ruang inventaris tidak cukup."}
+{"key":"3320","src":"f766b59ca44f8a63","status":"draft","text":"Tidak bisa menyingkirkan. Ruang inventory tidak cukup."}
 {"key":"3321","src":"442b94c62618f4e5","status":"draft","text":"Perintah tidak bisa dijalankan. Belum ada estate hall yang dibangun di tanah ini."}
 {"key":"3322","src":"0e714683c60d2a0c","status":"draft","text":"Tidak bisa menerapkan perubahan. Estate hall sudah dibongkar."}
 {"key":"3323","src":"0a12348ae51bb8d2","status":"draft","text":"Perintah tidak bisa dijalankan. Pemain lain sedang mengedit tata letak."}
 {"key":"3324","src":"6f05478dde3a8d95","status":"draft","text":"Tidak bisa menempatkan item."}
 {"key":"3325","src":"c182851a767ce278","status":"draft","text":"Kamu tidak bisa menempatkan item lagi."}
-{"key":"3326","src":"f766b59ca44f8a63","status":"draft","text":"Tidak bisa menyingkirkan. Ruang inventaris tidak cukup."}
+{"key":"3326","src":"f766b59ca44f8a63","status":"draft","text":"Tidak bisa menyingkirkan. Ruang inventory tidak cukup."}
 {"key":"3327","src":"b6fc242807f9fce2","status":"draft","text":"Perintah tidak bisa dijalankan. Perabot sedang digunakan."}
 {"key":"3328","src":"e3b8caaf7c5608c7","status":"draft","text":"Tidak bisa menerapkan perubahan. Perabot sedang digunakan."}
 {"key":"3329","src":"9165ae337eb5d293","status":"draft","text":"Tidak bisa menerapkan perubahan. Item itu sudah disingkirkan pemain lain."}
@@ -1066,9 +1066,9 @@
 {"key":"3485","src":"93e685287dd27a2c","status":"draft","text":"Apartemen tidak bisa dikosongkan. Semua perabot di gudang harus dikeluarkan dulu."}
 {"key":"3486","src":"d9335fae599a4570","status":"draft","text":"Perabot itu tidak bisa disimpan di gudang."}
 {"key":"3489","src":"c3948cbf41ab0729","status":"draft","text":"Ruang gudang tidak cukup. Item tidak bisa disimpan."}
-{"key":"3490","src":"21f39c8e0aa3aac2","status":"draft","text":"Ruang inventaris tidak cukup. Item tidak bisa diambil."}
+{"key":"3490","src":"21f39c8e0aa3aac2","status":"draft","text":"Ruang inventory tidak cukup. Item tidak bisa diambil."}
 {"key":"3493","src":"9f5dc3d37fe776ae","status":"draft","text":"Perintah tidak bisa dijalankan. Belum ada desain yang diterapkan pada partisi kosong."}
-{"key":"3494","src":"d600efcbbe1962d2","status":"draft","text":"Tidak bisa menerapkan perubahan. Ruang inventaris tidak cukup."}
+{"key":"3494","src":"d600efcbbe1962d2","status":"draft","text":"Tidak bisa menerapkan perubahan. Ruang inventory tidak cukup."}
 {"key":"3495","src":"b125da133e50c538","status":"draft","text":"Tidak bisa pindah. Kamu harus menunggu setidaknya 5 menit sebelum pindah kediaman lagi."}
 {"key":"3496","src":"d7b21ba9a5a53c63","status":"draft","text":"Penjualan plot kepada perorangan sedang dihentikan sementara."}
 {"key":"3497","src":"31cd6fe34526fb94","status":"draft","text":"Undian dan pembelian plot tidak tersedia. Kamu tidak bisa membeli tanah lagi karena ada karakter di akun layanan ini yang sudah memiliki tanah di World ini."}
@@ -1090,7 +1090,7 @@
 {"key":"3570","src":"5fe959502a01499b","status":"draft","text":"Tidak bisa spearfishing lagi di titik ini."}
 {"key":"3574","src":"714ece314ab50d04","status":"draft","text":"Tidak bisa spearfishing. Alat off hand yang sesuai belum dipakai."}
 {"key":"3575","src":"ad363cc379e72bdc","status":"draft","text":"Tidak bisa spearfishing. Class-mu bukan fisher."}
-{"key":"3584","src":"a1e6eb57981ab63f","status":"draft","text":"Tidak bisa spearfishing. Ruang inventaris tidak cukup."}
+{"key":"3584","src":"a1e6eb57981ab63f","status":"draft","text":"Tidak bisa spearfishing. Ruang inventory tidak cukup."}
 {"key":"3589","src":"3ca93e42cd6b2850","status":"draft","text":"Tidak bisa spearfishing sebelum memilih gig head."}
 {"key":"3597","src":"9c693b2feb598cae","status":"draft","text":"Gig head tidak bisa diganti saat ini."}
 {"key":"3718","src":"294444b32a625a2b","status":"draft","text":"Tidak bisa memulai duty sebagai Disciple of the Land atau the Hand, atau saat berada di party."}
@@ -1125,7 +1125,7 @@
 {"key":"3793","src":"94c4cfdd12d68a11","status":"draft","text":"Tidak bisa menjawab cek kesiapan."}
 {"key":"3795","src":"b65fa1bddba1c090","status":"draft","text":"Tidak bisa memulai cek kesiapan saat bertarung."}
 {"key":"3797","src":"9faf18f895d4f3ff","status":"draft","text":"Pencapaian ini tidak bisa ditampilkan."}
-{"key":"3801","src":"e446ff6f6693c4f8","status":"draft","text":"Inventaris retainer tidak bisa diurutkan. Panggil retainer-mu dulu."}
+{"key":"3801","src":"e446ff6f6693c4f8","status":"draft","text":"Inventory retainer tidak bisa diurutkan. Panggil retainer-mu dulu."}
 {"key":"3802","src":"948b848b0ae889e8","status":"draft","text":"“<string(lstr3)>” membutuhkan <string(lstr2)> yang valid."}
 {"key":"3803","src":"b321719a9a0d2858","status":"draft","text":"“<string(lstr3)>” bukan <string(lstr2)> yang valid."}
 {"key":"3804","src":"52c1042058f847fd","status":"draft","text":"<head(<string(lstr1)>)> sudah dipasang sebagai skill tambahan."}
@@ -1158,7 +1158,7 @@
 {"key":"3842","src":"137408254bc419b8","status":"draft","text":"Perintah tidak bisa dijalankan. Syarat “<string(lstr1)>” belum terpenuhi."}
 {"key":"3843","src":"3d44d345667ffc7f","status":"draft","text":"Perintah tidak bisa dijalankan di luar area PvP."}
 {"key":"3844","src":"6f4e43da6962828a","status":"draft","text":"Skill itu tidak bisa didapatkan karena pilihannya bertumpukan."}
-{"key":"3848","src":"b7f4a76e47397afc","status":"draft","text":"Gelar itu tidak bisa digunakan."}
+{"key":"3848","src":"b7f4a76e47397afc","status":"draft","text":"Title itu tidak bisa digunakan."}
 {"key":"3868","src":"a6aa5c1583cd9940","status":"draft","text":"Nomor glamour plate salah."}
 {"key":"3872","src":"adf88a5224097dd4","status":"draft","text":"Tidak bisa mengirim /tell. Penerima tidak berada di duty yang sama."}
 {"key":"3873","src":"039bb0175a9ad6c1","status":"draft","text":"/tell tidak bisa dikirim lewat perintah teks di duty ini."}
@@ -1213,11 +1213,11 @@
 {"key":"3969","src":"e3105e67ecfb2258","status":"draft","text":"Chemistry yang tidak aktif akan hilang saat misi baru dimulai."}
 {"key":"3971","src":"78ae7829d91e0e75","status":"draft","text":"Transaksi tidak bisa diselesaikan. Kamu tidak bisa membawa lebih dari satu item yang tidak bisa diperdagangkan ini."}
 {"key":"3972","src":"e99a7c5bbdfcb569","status":"draft","text":"Tidak bisa memulai misi. Kamu harus mengakhiri perekrutan party dulu."}
-{"key":"3974","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"3974","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"3975","src":"a7c8da9bf1c11227","status":"draft","text":"Penukaran tidak bisa diselesaikan. Anemos crystal tidak cukup."}
 {"key":"3976","src":"a60864883b7d410c","status":"draft","text":"Penukaran tidak bisa diselesaikan. Item yang tidak bisa diperdagangkan ini hanya bisa dibawa satu."}
 {"key":"3977","src":"761e640224698996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Kamu hanya bisa punya satu item itu."}
-{"key":"3978","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"3978","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"3979","src":"8ec01456bbba0ac6","status":"draft","text":"Penukaran tidak bisa diselesaikan. Kamu sudah mengambil item itu."}
 {"key":"3982","src":"8549fe00a88c1955","status":"draft","text":"Identifikasi tidak bisa dimulai. Kamu tidak punya logogram."}
 {"key":"3983","src":"7b01db46ca061a2b","status":"draft","text":"Identifikasi tidak bisa diselesaikan. Ruang tidak cukup."}
@@ -1269,7 +1269,7 @@
 {"key":"4070","src":"9938f8d42adddbbb","status":"draft","text":"Terjadi masalah tak terduga. Perintah free company tidak bisa diselesaikan."}
 {"key":"4071","src":"ea7b63db0d0c4945","status":"draft","text":"Kamu tidak punya izin untuk mengoperasikan aetherial wheel stand."}
 {"key":"4073","src":"1d2fac8af50138cf","status":"draft","text":"Roda yang terpasang sudah primed dan tidak bisa dilepas dengan cara ini."}
-{"key":"4075","src":"82ac2cdc4d625cb9","status":"draft","text":"Roda yang sudah primed tidak bisa dilepas. Inventaris penuh."}
+{"key":"4075","src":"82ac2cdc4d625cb9","status":"draft","text":"Roda yang sudah primed tidak bisa dilepas. Inventory penuh."}
 {"key":"4079","src":"01c425f81fa10df4","status":"draft","text":"Aetherial wheel stand hanya bisa dipasang di aula utama estate free company."}
 {"key":"4080","src":"66ef346e380a9f05","status":"draft","text":"Wheel stand tidak bisa dilepas selama masih ada aetherial wheel yang terpasang."}
 {"key":"4085","src":"f09191457575fa7c","status":"draft","text":"Kamu tidak punya izin untuk membangun atau menghapus company workshop."}
@@ -1291,7 +1291,7 @@
 {"key":"4118","src":"d14f4c29e4e468ce","status":"draft","text":"Item tidak bisa disumbangkan. Level-mu terlalu rendah."}
 {"key":"4121","src":"7d40461f63bbb04c","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu belum mempelajari emote itu."}
 {"key":"4122","src":"db3b990eb407b640","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu harus menjadi Disciple of the Hand."}
-{"key":"4129","src":"d7bd3ea4a0962e5d","status":"draft","text":"Item tidak bisa diambil. Ruang inventaris tidak cukup."}
+{"key":"4129","src":"d7bd3ea4a0962e5d","status":"draft","text":"Item tidak bisa diambil. Ruang inventory tidak cukup."}
 {"key":"4133","src":"f6c806dee911027e","status":"draft","text":"Perintah tidak bisa dijalankan. Prototipe itu sudah dibuat."}
 {"key":"4134","src":"8acc8b3e9ca52b50","status":"draft","text":"Perintah tidak bisa dijalankan. Bahanmu tidak cukup untuk membuat prototipe."}
 {"key":"4136","src":"c5aaf65b372bf787","status":"draft","text":"Kamu tidak punya izin untuk mendaftarkan atau membongkar airship atau submersible company."}
@@ -1303,16 +1303,16 @@
 {"key":"4142","src":"9b47bdee741da9b8","status":"draft","text":"Perintah tidak bisa dijalankan. Anggota company lain sedang mengakses airship itu."}
 {"key":"4143","src":"31edb390ab0bfc1c","status":"draft","text":"Kapal tidak bisa didaftarkan. Jumlah <ennoun(Item,3,lnum1,1,1)> tidak cukup."}
 {"key":"4144","src":"d03aac8699626fe2","status":"draft","text":"Kapal tidak bisa didaftarkan. Ada syarat yang belum terpenuhi."}
-{"key":"4149","src":"5d50c7167dfb26e6","status":"draft","text":"Kapal tidak bisa dibongkar. Ruang inventaris tidak cukup."}
+{"key":"4149","src":"5d50c7167dfb26e6","status":"draft","text":"Kapal tidak bisa dibongkar. Ruang inventory tidak cukup."}
 {"key":"4152","src":"9a5b06be8c9f0c6f","status":"draft","text":"Sudah waktunya berhenti."}
 {"key":"4153","src":"9a5b06be8c9f0c6f","status":"draft","text":"Sudah waktunya berhenti."}
 {"key":"4154","src":"c6937aaf237070bf","status":"draft","text":"Kapal tidak bisa diberangkatkan. Bahan bakar tidak cukup."}
 {"key":"4155","src":"14049078df0f2903","status":"draft","text":"Airship tidak bisa diberangkatkan. Rank tidak cukup."}
 {"key":"4156","src":"893a437e24458c2f","status":"draft","text":"Kapal tidak bisa diberangkatkan. Tujuan berada di luar jangkauan maksimum kapal."}
 {"key":"4157","src":"f8471d005202741a","status":"draft","text":"Kapal tidak bisa diberangkatkan. Nilai <sheet(AirshipExplorationParamType,lnum1,0)> kapal harus minimal <num(lnum2)>."}
-{"key":"4160","src":"4b238f9344d444dc","status":"draft","text":"Item hasil ekstraksi tidak bisa diambil. Ruang inventaris/inventaris crystal tidak cukup."}
+{"key":"4160","src":"4b238f9344d444dc","status":"draft","text":"Item hasil ekstraksi tidak bisa diambil. Ruang inventory/inventory crystal tidak cukup."}
 {"key":"4166","src":"3f69d2e3154827b6","status":"draft","text":"Transaksi tidak bisa diselesaikan. Rank company tidak cukup."}
-{"key":"4167","src":"1f2052de8ee9a9ba","status":"draft","text":"Transaksi tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"4167","src":"1f2052de8ee9a9ba","status":"draft","text":"Transaksi tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"4169","src":"6fbb1418b8490c14","status":"draft","text":"Komponen kapal tidak bisa diperbaiki tanpa <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"4170","src":"49b9198a0dce795d","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> belum perlu diperbaiki."}
 {"key":"4171","src":"b6813387426a1e37","status":"draft","text":"Aula utama tidak bisa dihapus sebelum company workshop dihapus."}
@@ -1358,7 +1358,7 @@
 {"key":"4250","src":"71b0a4e9e812ae2f","status":"draft","text":"Hanya materia yang bisa ditransmutasi."}
 {"key":"4251","src":"91da9f421f34bea4","status":"draft","text":"Kamu tidak bisa mentransmutasi lebih dari lima materia sekaligus."}
 {"key":"4252","src":"dcaa98523497e3f2","status":"draft","text":"Tidak bisa transmutasi."}
-{"key":"4253","src":"62c6e0ac8bdf1ad7","status":"draft","text":"Tidak bisa transmutasi. Inventaris penuh."}
+{"key":"4253","src":"62c6e0ac8bdf1ad7","status":"draft","text":"Tidak bisa transmutasi. Inventory penuh."}
 {"key":"4254","src":"3e4b9d900069fc45","status":"draft","text":"Tidak bisa transmutasi. Kamu harus memilih lima materia."}
 {"key":"4255","src":"7c635a6f83e28e81","status":"draft","text":"Kamu sudah memilih materia ini."}
 {"key":"4257","src":"d08bedbc3e0805ff","status":"draft","text":"Hadiah tidak bisa diambil saat terikat duty."}
@@ -1415,14 +1415,14 @@
 {"key":"4318","src":"57727bdf033f1315","status":"draft","text":"Glamour dari plate <num(lnum1)> tidak bisa digunakan."}
 {"key":"4319","src":"3cb1d03b689acd06","status":"draft","text":"Perintah tidak bisa dijalankan saat desynthesis."}
 {"key":"4320","src":"fd08a7b8c64f7b90","status":"draft","text":"Tidak bisa desynthesis. Level <sheet(ClassJob,lnum1,0)>-mu tidak cukup."}
-{"key":"4338","src":"88120b7377fe131a","status":"draft","text":"Venture tidak bisa diselesaikan. Butuh dua slot inventaris kosong."}
+{"key":"4338","src":"88120b7377fe131a","status":"draft","text":"Venture tidak bisa diselesaikan. Butuh dua slot inventory kosong."}
 {"key":"4339","src":"6235632f11f971a3","status":"draft","text":"Venture tidak bisa dimulai atau diselesaikan. Mungkin sudah waktunya beristirahat."}
 {"key":"4340","src":"dfefb37c4f31cda5","status":"draft","text":"Lepas semua item retainer-mu selain weapon utamanya."}
-{"key":"4351","src":"7d25e11bebc590d0","status":"draft","text":"Undangan Bonding Ceremony tidak bisa dibuat. Inventaris penuh."}
+{"key":"4351","src":"7d25e11bebc590d0","status":"draft","text":"Undangan Bonding Ceremony tidak bisa dibuat. Inventory penuh."}
 {"key":"4352","src":"36e063886d354791","status":"draft","text":"Tidak bisa membuat undangan Bonding Ceremony lagi."}
 {"key":"4369","src":"e004b81b5ad66373","status":"draft","text":"Pengaturan yang kamu pilih tidak sama dengan pilihan pasanganmu. Coba lagi."}
 {"key":"4374","src":"1158c1285ec520dd","status":"draft","text":"Kamu tidak diberi akses ke Ivory Chapel dan akan dikeluarkan dari tempat ini."}
-{"key":"4375","src":"61d8360193365d74","status":"draft","text":"Ruang inventarismu atau pasanganmu tidak cukup, atau promise wristlet belum dipakai. Quest tidak bisa dilanjutkan. Jadwalkan ulang upacara untuk lain hari."}
+{"key":"4375","src":"61d8360193365d74","status":"draft","text":"Ruang inventory-mu atau pasanganmu tidak cukup, atau promise wristlet belum dipakai. Quest tidak bisa dilanjutkan. Jadwalkan ulang upacara untuk lain hari."}
 {"key":"4377","src":"09b55026c7a1fb0a","status":"draft","text":"Upacara tidak berakhir dengan semestinya. Tamu tidak bisa menerima special bomboniere."}
 {"key":"4378","src":"c7efa3d398b74e4c","status":"draft","text":"Glamour plate <num(lnum1)> tidak bisa diterapkan sepenuhnya.<br>Mungkin ada item yang kategorinya tidak cocok atau tidak sesuai dengan ras dan jenis kelamin karakter."}
 {"key":"4379","src":"5e30745a8061d6c0","status":"draft","text":"Perintah tidak bisa dijalankan saat melakukan aetherial reduction."}
@@ -1442,11 +1442,11 @@
 {"key":"4418","src":"9f6ffe02a080c8f6","status":"draft","text":"Kamu gagal menerima bill. Coba lagi nanti."}
 {"key":"4430","src":"5bcf6fc772d036f3","status":"draft","text":"Kamu sudah menerima mark bill itu."}
 {"key":"4431","src":"e70717e7696abd48","status":"draft","text":"Kamu sudah mengalahkan mark itu."}
-{"key":"4441","src":"33b440ed8d6b0e21","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventaris tidak cukup."}
-{"key":"4443","src":"d498158b63fa45fc","status":"draft","text":"Quick desynthesis dibatalkan. Ruang inventaris tidak cukup."}
+{"key":"4441","src":"33b440ed8d6b0e21","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventory tidak cukup."}
+{"key":"4443","src":"d498158b63fa45fc","status":"draft","text":"Quick desynthesis dibatalkan. Ruang inventory tidak cukup."}
 {"key":"4455","src":"204096b8474e9d7d","status":"draft","text":"Kamu tidak memenuhi syarat level untuk aetherial reduction."}
 {"key":"4456","src":"aea6fa015f19f56e","status":"draft","text":"Striking dummy tidak bisa dipanggil di lokasi ini."}
-{"key":"4457","src":"0b3de48492c82f81","status":"draft","text":"Pendaftaran dibatalkan. Tugas Harian Leveling tidak tersedia jika kurang dari dua duty memenuhi syarat yang kamu pilih.<br>Ubah pengaturan Duty Finder-mu, lalu coba lagi."}
+{"key":"4457","src":"0b3de48492c82f81","status":"draft","text":"Pendaftaran dibatalkan. Duty Roulette: Leveling tidak tersedia jika kurang dari dua duty memenuhi syarat yang kamu pilih.<br>Ubah pengaturan Duty Finder-mu, lalu coba lagi."}
 {"key":"4458","src":"ed0a646a0a973f19","status":"draft","text":"Penugasan venture dibatalkan karena masalah prosedur."}
 {"key":"4460","src":"5312e33bbb0eefcc","status":"draft","text":"Kamu belum dilatih memelihara chocobo."}
 {"key":"4461","src":"9ce20c50601fa6a5","status":"draft","text":"Kamu bukan anggota free company pemilik kandang ini."}
@@ -1471,7 +1471,7 @@
 {"key":"4487","src":"23f8948479306dc8","status":"draft","text":"<head(<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>)> sedang beristirahat."}
 {"key":"4488","src":"730e454b8a18f6a5","status":"draft","text":"Chocobo tidak bisa dilatih. <head(<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>)> tidak bisa mendapat EXP lagi."}
 {"key":"4490","src":"cdb8574c9a6dd3df","status":"draft","text":"Kamu gagal naik boncengan."}
-{"key":"4493","src":"84f8bd45053c2f92","status":"draft","text":"Tidak ada pakan chocobo di inventarismu."}
+{"key":"4493","src":"84f8bd45053c2f92","status":"draft","text":"Tidak ada pakan chocobo di inventory-mu."}
 {"key":"4494","src":"0db1becc26c101ea","status":"draft","text":"<head(<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>)> tampaknya sedang tidak ingin makan."}
 {"key":"4501","src":"caeddfb81e42daca","status":"draft","text":"Tidak bisa menambah minion lagi ke favoritmu."}
 {"key":"4503","src":"f61a0d27a39acab9","status":"draft","text":"Tidak bisa menambah mount lagi ke favoritmu."}
@@ -1481,11 +1481,11 @@
 {"key":"4512","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"4515","src":"c8c2dcbf2e669d1d","status":"draft","text":"Kamu tidak bisa memeriksa kenang-kenangan ini."}
 {"key":"4520","src":"8695948f6f346337","status":"draft","text":"Gil tidak cukup."}
-{"key":"4521","src":"00484d9fb73fb99b","status":"draft","text":"Pembelian tidak bisa diselesaikan. Inventaris penuh."}
+{"key":"4521","src":"00484d9fb73fb99b","status":"draft","text":"Pembelian tidak bisa diselesaikan. Inventory penuh."}
 {"key":"4522","src":"8c08e968c364af62","status":"draft","text":"Perlengkapan ini tidak bisa dipilih."}
 {"key":"4523","src":"34e8e0b1047fb683","status":"draft","text":"Pembelian tidak bisa diselesaikan. Item sudah tidak dijual."}
 {"key":"4525","src":"913ee39fe1dec41f","status":"draft","text":"Pembelian tidak bisa diselesaikan. Item adalah bagian dari satu set."}
-{"key":"4526","src":"f2b5be9e4b6b9de6","status":"draft","text":"Kapasitas inventaris retainer sudah penuh."}
+{"key":"4526","src":"f2b5be9e4b6b9de6","status":"draft","text":"Kapasitas inventory retainer sudah penuh."}
 {"key":"4527","src":"b43281a5499168db","status":"draft","text":"Item itu tidak bisa dipasang pada manekin. Syarat class, ras, atau jenis kelamin tidak terpenuhi."}
 {"key":"4530","src":"e5ac35315f71521a","status":"draft","text":"Tidak bisa dibuka karena tab ini diatur untuk log channel lain."}
 {"key":"4531","src":"0afab18ac3e935a5","status":"draft","text":"Pengaturan Log Channel ditutup karena menu Character Configuration dibuka."}
@@ -1497,7 +1497,7 @@
 {"key":"4543","src":"a8afabd8f5e2d7e9","status":"draft","text":"Tautan potret dan gear set dilepas. Gear set telah diedit."}
 {"key":"4544","src":"e9598d03dedd2b6b","status":"draft","text":"Tautan potret dan gear set dilepas. Potret tidak ditemukan."}
 {"key":"4545","src":"4c3373a5f8d75666","status":"draft","text":"Tidak ada item yang bisa diperiksa."}
-{"key":"4546","src":"e93433f81a2b2e35","status":"draft","text":"Pemeriksaan butuh setidaknya <num(lnum1)> ruang kosong lagi di inventarismu."}
+{"key":"4546","src":"e93433f81a2b2e35","status":"draft","text":"Pemeriksaan butuh setidaknya <num(lnum1)> ruang kosong lagi di inventory-mu."}
 {"key":"4572","src":"3bbc3b6b7ebed328","status":"draft","text":"Tidak bisa memasuki instance. Kamu tidak terhubung dari warnet."}
 {"key":"4573","src":"0802e6bd06fcb8a1","status":"draft","text":"Tidak bisa memasuki instance. Ada anggota party yang tidak terhubung dari warnet."}
 {"key":"4575","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
@@ -1507,7 +1507,7 @@
 {"key":"4584","src":"ff9f3cfb1c4cb5ef","status":"draft","text":"Hasil edit dibuang."}
 {"key":"4585","src":"83b13426f980abc8","status":"draft","text":"Tidak bisa mendapatkan item. Item unik itu sudah dimiliki atau dipakai retainer-mu, atau sedang dijual di market board."}
 {"key":"4586","src":"fbe6aaf05d6e468b","status":"draft","text":"Tidak bisa mendapatkan item. Kamu sudah punya item unik yang dipakai retainer-mu."}
-{"key":"4588","src":"44f5007c78590338","status":"draft","text":"Item tidak bisa dititipkan. Inventaris retainer-mu penuh."}
+{"key":"4588","src":"44f5007c78590338","status":"draft","text":"Item tidak bisa dititipkan. Inventory retainer-mu penuh."}
 {"key":"4589","src":"f0cab9f0b7e7b709","status":"draft","text":"Pemindahan item dibatalkan."}
 {"key":"4600","src":"5545bff118f26705","status":"draft","text":"Tidak bisa mengundang. Pemain itu bukan party leader."}
 {"key":"4601","src":"f2335c1b4e471fdf","status":"draft","text":"Tidak bisa mengundang. Party belum penuh."}
@@ -1534,7 +1534,7 @@
 {"key":"4646","src":"3338a3a97233d37a","status":"draft","text":"<head(<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>)> sedang beristirahat di kandang chocobo pribadimu."}
 {"key":"4647","src":"837505c1744396d0","status":"draft","text":"Tidak bisa memberi makan chocobo-mu. Warna bulu belum bisa diubah saat ini."}
 {"key":"4657","src":"8d16feffa38a3cef","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)> saat ini."}
-{"key":"4658","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
+{"key":"4658","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventory-mu penuh."}
 {"key":"4678","src":"b451b10c5efd3da7","status":"draft","text":"Tidak bisa mendaftar. Minimum IL tidak tersedia untuk duty ini."}
 {"key":"4683","src":"ce34b67321f13dde","status":"draft","text":"Tidak bisa mendaftar. Duty belum diselesaikan."}
 {"key":"4684","src":"642012631003359a","status":"draft","text":"Tidak bisa mendaftar. Hadiah mingguan sudah diambil."}
@@ -1556,7 +1556,7 @@
 {"key":"4723","src":"73dc258069b462f0","status":"draft","text":"Tidak bisa ikut pertandingan Triple Triad dengan deck yang belum lengkap."}
 {"key":"4724","src":"ca2994da2e682966","status":"draft","text":"Deck yang dipilih tidak bisa digunakan. Deck acak akan dipakai."}
 {"key":"4731","src":"66f5d63a3931ccc0","status":"draft","text":"Pendaftaran pertandingan dibatalkan."}
-{"key":"4733","src":"bb924059caaaa424","status":"draft","text":"Ruang inventaris tidak cukup. Pendaftaran pertandingan dibatalkan."}
+{"key":"4733","src":"bb924059caaaa424","status":"draft","text":"Ruang inventory tidak cukup. Pendaftaran pertandingan dibatalkan."}
 {"key":"4734","src":"c6fea958dfe129b7","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> tidak bisa bermain Triple Triad saat ini."}
 {"key":"4736","src":"b7c26576f89a98b3","status":"draft","text":"Pendaftaran pertandingan akan dibatalkan bila kamu terlalu jauh dari lawanmu."}
 {"key":"4740","src":"ca62e32e1f4ef802","status":"draft","text":"Semua pertandingan turnamen ini sudah selesai."}
@@ -1659,7 +1659,7 @@
 {"key":"5254","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"5258","src":"97a14148b4eecda6","status":"draft","text":"Tidak bisa memulai hitung mundur saat bertarung."}
 {"key":"5259","src":"701d8c3ef44e98f6","status":"draft","text":"Tidak bisa memulai hitung mundur."}
-{"key":"5265","src":"1902e5ae671034fe","status":"draft","text":"Tidak bisa digunakan. Item yang akan didapat melebihi kapasitas inventaris."}
+{"key":"5265","src":"1902e5ae671034fe","status":"draft","text":"Tidak bisa digunakan. Item yang akan didapat melebihi kapasitas inventory."}
 {"key":"5266","src":"c681195fd610f856","status":"draft","text":"Tidak bisa digunakan. Sebagian item mungkin tidak bisa didapat saat ini."}
 {"key":"5269","src":"2e3481c960d63209","status":"draft","text":"Tidak bisa digunakan. Kamu harus berada di area tempat item ini bisa didapat."}
 {"key":"5271","src":"d7bdfbc5691d24c7","status":"draft","text":"Kamu tidak bisa membuat <colortype(506)><edgecolortype(507)>treated crystal sand<edgecolortype(0)><colortype(0)> lagi sebelum mengalokasikan yang sudah kamu punya."}
@@ -1667,7 +1667,7 @@
 {"key":"5276","src":"f29a6985a8a61c26","status":"draft","text":"Tidak bisa membuat <colortype(506)><edgecolortype(507)>treated crystal sand<edgecolortype(0)><colortype(0)> lagi."}
 {"key":"5277","src":"1f46e80d3da5896a","status":"draft","text":"Tidak bisa mengalokasikan ulang atribut. <ennoun(Item,3,lnum1,1,1)> tidak cukup."}
 {"key":"5282","src":"d78fd5ccac06cc99","status":"draft","text":"Penukaran tidak bisa diselesaikan. Item tidak cukup."}
-{"key":"5283","src":"6b51b71a2e625658","status":"draft","text":"Penukaran tidak bisa diselesaikan. Inventaris penuh."}
+{"key":"5283","src":"6b51b71a2e625658","status":"draft","text":"Penukaran tidak bisa diselesaikan. Inventory penuh."}
 {"key":"5284","src":"e71767da0a8f1c29","status":"draft","text":"Tidak bisa menampilkan. <head(<ennoun(Item,3,lnum1,1,1)>)> harus dipakai."}
 {"key":"5285","src":"36531a82aa66718a","status":"draft","text":"Tidak bisa menampilkan. <head(<ennoun(Item,3,lnum1,1,1)>)> dan <ennoun(Item,3,lnum2,1,1)> harus dipakai."}
 {"key":"5287","src":"03be4406a7951b1a","status":"draft","text":"Quest yang dipilih belum diterima atau belum diselesaikan."}
@@ -1683,7 +1683,7 @@
 {"key":"5522","src":"eb650479e4b3acaf","status":"draft","text":"Tidak bisa memakai daftar lepas di lokasi memancing yang belum ditemukan."}
 {"key":"5527","src":"9bab545d474dc370","status":"draft","text":"Daftar lepas hanya bisa dipakai di lokasi memancing yang ikannya tercatat di panduan ikan."}
 {"key":"5529","src":"190bdb4bfd0a53b9","status":"draft","text":"Kamu tidak memenuhi syarat untuk mengambil item ini."}
-{"key":"5530","src":"d7265f96c8dfeedf","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Ruang inventaris tidak cukup."}
+{"key":"5530","src":"d7265f96c8dfeedf","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Ruang inventory tidak cukup."}
 {"key":"5532","src":"d559bdc144d5332b","status":"draft","text":"Skill tidak bisa digunakan. Stack <colortype(506)><edgecolortype(507)><sheet(Status,2778,0)><edgecolortype(0)><colortype(0)> tidak cukup."}
 {"key":"5534","src":"bc928eb742e2189c","status":"draft","text":"Tidak bisa meninggalkan spearfishing saat menggunakan skill."}
 {"key":"5537","src":"5189863bef41ce2c","status":"draft","text":"Tidak bisa menangkap ikan besar. <colortype(500)><edgecolortype(501)>Perception<edgecolortype(0)><colortype(0)> tidak cukup."}
@@ -1916,7 +1916,7 @@
 {"key":"7120","src":"098fb8c915c74080","status":"draft","text":"Tidak bisa membuka peta utama di dalam deep dungeon."}
 {"key":"7121","src":"908edd968d6d2a80","status":"draft","text":"Perintah tidak bisa dijalankan. Tidak ada data simpanan."}
 {"key":"7122","src":"33668ea6edf01dc2","status":"draft","text":"Tidak bisa mengonversi data simpanan matched party."}
-{"key":"7123","src":"33b440ed8d6b0e21","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventaris tidak cukup."}
+{"key":"7123","src":"33b440ed8d6b0e21","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventory tidak cukup."}
 {"key":"7132","src":"6cf35c19c663354d","status":"draft","text":"Ikan ini terlalu besar untuk akuarium ini."}
 {"key":"7134","src":"e9e58070bf5e86fb","status":"draft","text":"Tidak bisa menambah ikan ke akuarium. Akuarium penuh."}
 {"key":"7135","src":"7c0ea3dd9c6b8644","status":"draft","text":"Tidak bisa mengubah mode putar. Lagu sedang diputar di luar playlist."}
@@ -1955,7 +1955,7 @@
 {"key":"7281","src":"cce3239e53ae53f7","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu hanya bisa membawa satu item itu."}
 {"key":"7282","src":"977d3c82335eb99b","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> belum membuka duty ini."}
 {"key":"7283","src":"d709790b911d1cd8","status":"draft","text":"Tidak bisa mengonversi. Data simpanan sudah mencapai lantai yang memerlukan fixed party."}
-{"key":"7284","src":"f3c3ea8b9674b2f5","status":"draft","text":"Perintah tidak bisa dijalankan. Inventaris penuh."}
+{"key":"7284","src":"f3c3ea8b9674b2f5","status":"draft","text":"Perintah tidak bisa dijalankan. Inventory penuh."}
 {"key":"7289","src":"d1d1642007ad3142","status":"draft","text":"Perintah tidak bisa dijalankan. Data simpanan ini memuat catatan percobaan yang gagal."}
 {"key":"7291","src":"b6623344c603bd8f","status":"draft","text":"Persembahan sakramentalmu belum cukup untuk memanggil Eminent Grief."}
 {"key":"7292","src":"cf11d569e8b2e121","status":"draft","text":"Kamu tidak punya persembahan ini lagi."}
@@ -2013,9 +2013,9 @@
 {"key":"7428","src":"a708a073d335105e","status":"draft","text":"Duel dibatalkan."}
 {"key":"7429","src":"62f3fca3ac585ca6","status":"draft","text":"<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> tidak bisa berduel saat ini."}
 {"key":"7434","src":"9d7142ff5b40a35e","status":"draft","text":"Tidak bisa membuka lockbox. Item tidak cukup."}
-{"key":"7435","src":"ce76a585a4727a40","status":"draft","text":"Tidak bisa membuka lockbox. Ruang inventaris tidak cukup."}
+{"key":"7435","src":"ce76a585a4727a40","status":"draft","text":"Tidak bisa membuka lockbox. Ruang inventory tidak cukup."}
 {"key":"7436","src":"52b29aec0bf99342","status":"draft","text":"Tidak bisa memulai identifikasi. Resistance rank tidak cukup."}
-{"key":"7437","src":"0e3545efda97cf90","status":"draft","text":"Perintah tidak bisa dijalankan. Ruang inventaris tidak cukup."}
+{"key":"7437","src":"0e3545efda97cf90","status":"draft","text":"Perintah tidak bisa dijalankan. Ruang inventory tidak cukup."}
 {"key":"7440","src":"c166c78796611c5f","status":"draft","text":"Kata sandi salah. Tidak bisa ikut perekrutan."}
 {"key":"7442","src":"c166c78796611c5f","status":"draft","text":"Kata sandi salah. Tidak bisa ikut perekrutan."}
 {"key":"7443","src":"6e8e4e7694520897","status":"draft","text":"Tidak bisa bergabung dengan party. Perekrut sedang offline."}
@@ -2256,7 +2256,7 @@
 {"key":"7964","src":"c5ccba0a9a92cb76","status":"draft","text":"MP tidak cukup."}
 {"key":"7965","src":"b3fd1dc1bbcfcf64","status":"draft","text":"Tidak bisa dijalankan saat giliran musuh."}
 {"key":"7969","src":"cd783f4afa91d429","status":"draft","text":"Coba lagi tidak bisa dipilih jika belum ada segel di jurnal atau semua duty sudah selesai."}
-{"key":"7970","src":"3fa1b52ecb411b89","status":"draft","text":"Hadiah tidak bisa diterima. Inventaris penuh."}
+{"key":"7970","src":"3fa1b52ecb411b89","status":"draft","text":"Hadiah tidak bisa diterima. Inventory penuh."}
 {"key":"7971","src":"46283e9e4acbe057","status":"draft","text":"Item unik yang sudah dimiliki tidak bisa diterima."}
 {"key":"7973","src":"6aa2596f7194f527","status":"draft","text":"Second Chance tidak bisa dijalankan. Poin tidak cukup."}
 {"key":"7974","src":"0ef9b1927260f1e6","status":"draft","text":"Acak tidak bisa dijalankan. Syarat tidak terpenuhi."}
@@ -2275,7 +2275,7 @@
 {"key":"9030","src":"d79c6fe83272fd75","status":"draft","text":"Tidak bisa membuat tim PvP. Ada anggota party yang berasal dari data center lain."}
 {"key":"9031","src":"8bdb1602638f29f2","status":"draft","text":"Tidak bisa mengonfirmasi pembuatan tim PvP saat berada di luar Home Data Center-mu."}
 {"key":"9061","src":"25dac7520477bbe8","status":"draft","text":"Elemental level-mu jauh di bawah yang disarankan untuk pertarungan ini. Kontribusimu tidak akan dinilai sebesar biasanya."}
-{"key":"9062","src":"d5af44f4001c10b1","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventaris tidak cukup. "}
+{"key":"9062","src":"d5af44f4001c10b1","status":"draft","text":"Tidak bisa mendapatkan item. Ruang inventory tidak cukup. "}
 {"key":"9065","src":"a1e9b97876d4d446","status":"draft","text":"Magia aether tidak cukup. "}
 {"key":"9066","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"9072","src":"ef4ac265d315763f","status":"draft","text":"Logos action tidak bisa digunakan saat mengoperasikan manipulator."}
@@ -2350,7 +2350,7 @@
 {"key":"9388","src":"5c67d10fb802215f","status":"draft","text":"Tidak bisa menambah blue magic lagi ke skill aktif."}
 {"key":"9389","src":"245226414b895d9f","status":"draft","text":"Tidak bisa menambah skill PvP tambahan lagi."}
 {"key":"9394","src":"568e4e32885b3988","status":"draft","text":"Bombard sudah mencapai tingkat mudah terbakar maksimum!"}
-{"key":"9396","src":"6d97ed67cd00baa0","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)>. Ruang inventaris tidak cukup."}
+{"key":"9396","src":"6d97ed67cd00baa0","status":"draft","text":"Tidak bisa menggunakan <ennoun(Item,3,lnum1,1,1)>. Ruang inventory tidak cukup."}
 {"key":"9401","src":"9bc983c214feee3b","status":"draft","text":"Fitur ini hanya tersedia untuk karakter yang berada di Home World-nya."}
 {"key":"9402","src":"c0d5ac2c8a3c5bcb","status":"draft","text":"Fitur itu hanya bisa digunakan dengan karakter yang sedang berada di Home World-nya."}
 {"key":"9403","src":"c0d5ac2c8a3c5bcb","status":"draft","text":"Fitur itu hanya bisa digunakan dengan karakter yang sedang berada di Home World-nya."}
@@ -2573,9 +2573,9 @@
 {"key":"10752","src":"1352be2329b84355","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"10753","src":"901e50128a20916a","status":"draft","text":"Tidak bisa gathering. <head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
 {"key":"10754","src":"fb55774d08b56eb8","status":"draft","text":"Tidak bisa crafting. <head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi."}
-{"key":"10755","src":"8223dba77b49aa81","status":"draft","text":"Tidak bisa didapat. Kamu tidak bisa membawa item lagi di inventarismu."}
-{"key":"10756","src":"9796b909c2675490","status":"draft","text":"Tidak bisa gathering. Kamu tidak bisa membawa item lagi di inventarismu."}
-{"key":"10757","src":"1e66edd916645781","status":"draft","text":"Tidak bisa crafting. Kamu tidak bisa membawa item lagi di inventarismu."}
+{"key":"10755","src":"8223dba77b49aa81","status":"draft","text":"Tidak bisa didapat. Kamu tidak bisa membawa item lagi di inventory-mu."}
+{"key":"10756","src":"9796b909c2675490","status":"draft","text":"Tidak bisa gathering. Kamu tidak bisa membawa item lagi di inventory-mu."}
+{"key":"10757","src":"1e66edd916645781","status":"draft","text":"Tidak bisa crafting. Kamu tidak bisa membawa item lagi di inventory-mu."}
 {"key":"10759","src":"60828f4cda69a783","status":"draft","text":"Kamu tidak punya umpan yang cocok untuk lokasi ini."}
 {"key":"10761","src":"1d4e3dba16ee7d84","status":"draft","text":"Duty action tidak bisa digunakan dengan resep crafting ini."}
 {"key":"10762","src":"38b46ed2ff6e473a","status":"draft","text":"Misi tidak bisa diterima saat menjalani mech ops."}
@@ -2596,8 +2596,8 @@
 {"key":"10821","src":"28e65b6d519dfb7a","status":"draft","text":"Kamu dipindahkan karena perubahan lingkungan."}
 {"key":"10832","src":"d91e802b9578e251","status":"draft","text":"Lamaran pilot tidak bisa dikirim. Kamu harus menjadi Disciple of the Hand atau Land."}
 {"key":"10833","src":"5a27c4c3b46e255f","status":"draft","text":"Kamu harus menyelesaikan quest tertentu untuk berpartisipasi."}
-{"key":"10834","src":"8bbc5a7654e7911d","status":"draft","text":"Tidak bisa melamar. Inventarismu penuh."}
-{"key":"10839","src":"49e5709c319df0d9","status":"draft","text":"Inventarismu penuh. Kamu mungkin tidak bisa menerima semua hadiah."}
+{"key":"10834","src":"8bbc5a7654e7911d","status":"draft","text":"Tidak bisa melamar. Inventory-mu penuh."}
+{"key":"10839","src":"49e5709c319df0d9","status":"draft","text":"Inventory-mu penuh. Kamu mungkin tidak bisa menerima semua hadiah."}
 {"key":"10844","src":"8757222e384cc526","status":"draft","text":"Duty action akan dipasang ke hotbar-mu saat bergabung dengan mech op ini. Pilih Join Event untuk melanjutkan."}
 {"key":"10846","src":"9bbbf9e92c186e69","status":"draft","text":"Tidak bisa berpartisipasi. Kamu harus menjadi Disciple of the Hand atau Land."}
 {"key":"10847","src":"5a27c4c3b46e255f","status":"draft","text":"Kamu harus menyelesaikan quest tertentu untuk berpartisipasi."}
@@ -2615,7 +2615,7 @@
 {"key":"10896","src":"f79732471ae0efb1","status":"draft","text":"Ini bukan mini rover yang kamu cari. Cari <ennoun(EObj,3,lnum1,1,1)> di tempat lain."}
 {"key":"10897","src":"4370be989495c43d","status":"draft","text":"Tidak bisa pindah ke area instance. Kamu sudah berada di dalam instance."}
 {"key":"10898","src":"111f6d703b60ae47","status":"draft","text":"Entri ini hanya bisa dilihat di area tempatnya dicatat."}
-{"key":"10899","src":"d7265f96c8dfeedf","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Ruang inventaris tidak cukup."}
+{"key":"10899","src":"d7265f96c8dfeedf","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Ruang inventory tidak cukup."}
 {"key":"10905","src":"83640898fb8ab9dc","status":"draft","text":"Gaya interior hanya bisa diubah dari halaman estate-mu."}
 {"key":"10909","src":"2517c00b987778bb","status":"draft","text":"Perubahan tidak bisa diterapkan. Ruang penyimpanan tidak cukup."}
 {"key":"10929","src":"7c0f20d6dd995a2d","status":"draft","text":"Cari <ennoun(EObj,3,lnum1,1,1)> dan ambil baterainya."}
@@ -2654,15 +2654,15 @@
 {"key":"11166","src":"74516e04b690df9b","status":"draft","text":"Kamu berpindah area. Area sebelumnya tidak bisa diakses lagi."}
 {"key":"11167","src":"16321f486ccaa9f0","status":"draft","text":"Pendaftaran duty-mu ditarik. Kamu terpilih sebagai pilot."}
 {"key":"11170","src":"d549b09e73552637","status":"draft","text":"Gagal pindah ke area instance."}
-{"key":"11181","src":"34fbb3b18e28e698","status":"draft","text":"Misi tidak bisa dimulai. Inventarismu penuh."}
-{"key":"11182","src":"dcc345465a57ebd5","status":"draft","text":"Misi tidak bisa dilaporkan. Inventarismu penuh."}
+{"key":"11181","src":"34fbb3b18e28e698","status":"draft","text":"Misi tidak bisa dimulai. Inventory-mu penuh."}
+{"key":"11182","src":"dcc345465a57ebd5","status":"draft","text":"Misi tidak bisa dilaporkan. Inventory-mu penuh."}
 {"key":"11183","src":"db49f27537691124","status":"draft","text":"Tidak bisa digunakan. Kamu harus berada di area cosmic exploration terbaru."}
 {"key":"11184","src":"ff9340a7971c9f78","status":"draft","text":"Lokasi saat ini tidak bisa dipilih sebagai tujuan."}
 {"key":"11192","src":"536679343d09e961","status":"draft","text":"Kamu harus kembali ke Home World-mu untuk pergi ke area cosmic exploration."}
 {"key":"11230","src":"cd6b6ef2858c5073","status":"draft","text":"Job/class saat ini tidak berlaku."}
 {"key":"11252","src":"4c58b35df1224c5e","status":"draft","text":"Dahan indahmu sudah ada di sisimu dan memberimu pertolongan.<br>Jangan serakah."}
 {"key":"11257","src":"0067aed9a8c18962","status":"draft","text":"Peti ini terkunci rapat. Kamu tidak punya item atau wewenang yang dibutuhkan untuk membukanya."}
-{"key":"11258","src":"69d1eac953eedd5d","status":"draft","text":"Peti harta tidak bisa dibuka. Inventarismu penuh."}
+{"key":"11258","src":"69d1eac953eedd5d","status":"draft","text":"Peti harta tidak bisa dibuka. Inventory-mu penuh."}
 {"key":"11284","src":"cf303a5b65e5e117","status":"draft","text":"Tidak bisa mengonversi. Data simpanan saat ini memuat catatan percobaan yang gagal."}
 {"key":"11289","src":"dabf30fb8346db48","status":"draft","text":"Tidak bisa dijadikan ikon."}
 {"key":"11290","src":"628ae8fdb674e466","status":"draft","text":"Tidak ada perlengkapan yang bisa diperbaiki."}
@@ -2682,15 +2682,15 @@
 {"key":"11403","src":"c0692ca9afac2ab5","status":"draft","text":"Familiar-mu tidak bisa makan pakan lagi. Rasa kenyangnya sudah maksimum."}
 {"key":"11404","src":"29ac0641ecd50ef4","status":"draft","text":"Familiar-mu tidak mau makan <ennoun(XBMItem,3,lnum1,1,1)> lagi."}
 {"key":"11405","src":"abeb941d8c133bcb","status":"draft","text":"Pilihanmu bukan pakan yang cocok untuk <switch(lnum2,beastkin,vilekin,cloudkin,seedkin,wavekin,scalekin,soulkin,ashkin)>..."}
-{"key":"11409","src":"2d13a72b766257af","status":"draft","text":"Tidak bisa membeli <ennoun(XBMItem,3,lnum1,1,1)>. Inventarismu penuh."}
-{"key":"11410","src":"19a3c4557a201907","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Kosongkan ruang di inventarismu atau lewatkan item ini."}
-{"key":"11411","src":"37fe632744b53ed2","status":"draft","text":"Kamu sudah punya <ennoun(XBMItem,3,lnum1,1,1)> dan tidak bisa memiliki duplikat. Kosongkan ruang di inventarismu atau lewatkan item ini."}
-{"key":"11412","src":"ae55bec6b3db8d21","status":"draft","text":"Kamu tidak bisa membawa crucible item lagi. Kosongkan ruang di inventarismu atau lewatkan item ini."}
-{"key":"11413","src":"6f0da978096e7cdc","status":"draft","text":"Kamu tidak bisa membawa beast gear atau crucible item lagi. Kosongkan ruang di inventarismu atau lewatkan item ini."}
+{"key":"11409","src":"2d13a72b766257af","status":"draft","text":"Tidak bisa membeli <ennoun(XBMItem,3,lnum1,1,1)>. Inventory-mu penuh."}
+{"key":"11410","src":"19a3c4557a201907","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Kosongkan ruang di inventory-mu atau lewatkan item ini."}
+{"key":"11411","src":"37fe632744b53ed2","status":"draft","text":"Kamu sudah punya <ennoun(XBMItem,3,lnum1,1,1)> dan tidak bisa memiliki duplikat. Kosongkan ruang di inventory-mu atau lewatkan item ini."}
+{"key":"11412","src":"ae55bec6b3db8d21","status":"draft","text":"Kamu tidak bisa membawa crucible item lagi. Kosongkan ruang di inventory-mu atau lewatkan item ini."}
+{"key":"11413","src":"6f0da978096e7cdc","status":"draft","text":"Kamu tidak bisa membawa beast gear atau crucible item lagi. Kosongkan ruang di inventory-mu atau lewatkan item ini."}
 {"key":"11418","src":"7affad8d83c5f226","status":"draft","text":"Kamu sudah punya <ennoun(XBMItem,3,lnum1,1,1)> dan tidak bisa memiliki duplikat. Pilih item lain."}
-{"key":"11419","src":"01608285b233f659","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Pilih item lain atau kosongkan ruang di inventarismu."}
-{"key":"11420","src":"7ccfa16185aa2aa5","status":"draft","text":"Kamu tidak bisa membawa crucible item lagi. Pilih item lain atau kosongkan ruang di inventarismu."}
-{"key":"11421","src":"270b3dd2fd46259d","status":"draft","text":"Kamu tidak bisa membawa beast gear atau crucible item lagi. Pilih item lain atau kosongkan ruang di inventarismu."}
+{"key":"11419","src":"01608285b233f659","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Pilih item lain atau kosongkan ruang di inventory-mu."}
+{"key":"11420","src":"7ccfa16185aa2aa5","status":"draft","text":"Kamu tidak bisa membawa crucible item lagi. Pilih item lain atau kosongkan ruang di inventory-mu."}
+{"key":"11421","src":"270b3dd2fd46259d","status":"draft","text":"Kamu tidak bisa membawa beast gear atau crucible item lagi. Pilih item lain atau kosongkan ruang di inventory-mu."}
 {"key":"11424","src":"53c52b9c8c5db939","status":"draft","text":"Perkemahan ini hanya bisa menampung <num(lnum1)> familiar."}
 {"key":"11433","src":"de1846cb5b87b935","status":"draft","text":"Familiar-mu, <sheet(Pet,<sheet(XBMPet,lnum1,0)>,0)>, tidak lapar dan mengabaikan tawaran pakan."}
 {"key":"11434","src":"0741d076556280a4","status":"draft","text":"Familiar-mu, <sheet(Pet,<sheet(XBMPet,lnum1,0)>,0)>, ingin makanan yang bervariasi. Ia tidak mau makan <ennoun(XBMItem,3,lnum2,1,1)> lagi."}
@@ -2729,7 +2729,7 @@
 {"key":"11569","src":"3d31cdd732896b6b","status":"draft","text":"Log out dibatalkan. Pendaftaran duty gagal dibatalkan."}
 {"key":"11581","src":"a7c967fb7a23a8fa","status":"draft","text":"Kondisi duty berubah. Mencari anggota baru."}
 {"key":"11593","src":"599ff5b364295460","status":"draft","text":"Gunakan formula diffuser."}
-{"key":"11597","src":"23061942f1ab1a0f","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Kamu tidak bisa membawa item lagi di inventarismu."}
+{"key":"11597","src":"23061942f1ab1a0f","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Kamu tidak bisa membawa item lagi di inventory-mu."}
 {"key":"11600","src":"b128460837adada9","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)> lagi karena batas maksimum sudah tercapai."}
 {"key":"11603","src":"b128460837adada9","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)> lagi karena batas maksimum sudah tercapai."}
 {"key":"11614","src":"da615308601a7207","status":"draft","text":"Fitur tidak tersedia dengan susunan job saat ini."}

@@ -10,7 +10,7 @@
 {"key":"TEXT_CLSFSH101_01110_SISIPU_000_004","src":"f3a57c31174145fd","status":"draft","text":"Pergilah ke tepi sungai Nym di Middle La Noscea. Di sanalah dia menanti, sang princess trout. Taklukkan sang putri, dan pulanglah kemari sebagai <if(gnum4,pemenang,lelaki sejati)>."}
 {"key":"TEXT_CLSFSH101_01110_SISIPU_000_005","src":"b4e7e76a71e9a4ab","status":"draft","text":"Sang Tuan Putri menyukai crayfish ball."}
 {"key":"TEXT_CLSFSH101_01110_SYSTEM_000_006","src":"d61b050db93c2b36","status":"draft","text":"Perlengkapan tertentu menambah <colortype(500)><edgecolortype(501)>perception<edgecolortype(0)><colortype(0)> milikmu. Makin tinggi perception, makin besar peluang menangkap ikan yang lebih besar."}
-{"key":"TEXT_CLSFSH101_01110_SYSTEM_000_007","src":"778ce2c5bab1f0eb","status":"draft","text":"Ukuran ikan bisa berbeda-beda saat ditangkap, tetapi semua ikan sejenis menjadi item yang sama begitu masuk ke inventaris."}
+{"key":"TEXT_CLSFSH101_01110_SYSTEM_000_007","src":"778ce2c5bab1f0eb","status":"draft","text":"Ukuran ikan bisa berbeda-beda saat ditangkap, tetapi semua ikan sejenis menjadi item yang sama begitu masuk ke inventory."}
 {"key":"TEXT_CLSFSH101_01110_SISIPU_000_010","src":"369c12bcff9d23eb","status":"draft","text":"Princess trout ada di Nym River, <split(<string(gstr1)>, ,1)>. Jangan lupa bawa crayfish ball-mu!"}
 {"key":"TEXT_CLSFSH101_01110_SISIPU_000_011","src":"175ccb3e8a4d4cfd","status":"draft","text":"Tergantung sudut pandangnya, kau baru saja menyelamatkan sang putri, atau menculiknya..."}
 {"key":"TEXT_CLSFSH101_01110_WAWALAGO_000_012","src":"0e5a56ba751fbe68","status":"draft","text":"Putri yang apik, asri, dan anggun! Akan kita panggang jadi pesta pora yang pantas untuk para paduka!"}

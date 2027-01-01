@@ -834,7 +834,7 @@
 {"key":"7651","src":"8ed13c757befe1ad","status":"draft","text":"Tampilkan bar parameter."}
 {"key":"7652","src":"5ad010e25cb85d93","status":"draft","text":"Tampilkan bar EXP."}
 {"key":"7653","src":"b86cba992ae6529d","status":"draft","text":"Tampilkan buff & debuff."}
-{"key":"7654","src":"e9ad9cd391b9194f","status":"draft","text":"Tampilkan kisi inventaris."}
+{"key":"7654","src":"e9ad9cd391b9194f","status":"draft","text":"Tampilkan kisi inventory."}
 {"key":"7655","src":"37bd1f4edc63b191","status":"draft","text":"Tampilkan daftar duty."}
 {"key":"7656","src":"2a690fd7a607ef9f","status":"draft","text":"Tampilkan peta mini."}
 {"key":"7657","src":"41e158e3fde33387","status":"draft","text":"Tampilkan gil."}
@@ -885,7 +885,7 @@
 {"key":"7703","src":"2cabe4285d91debe","status":"draft","text":"Pengaturan Nama Tampilan"}
 {"key":"7704","src":"0214b4d6034bdf86","status":"draft","text":"Tipe Tampilan"}
 {"key":"7705","src":"e4b1d4864403c409","status":"draft","text":"Pengaturan Bar HP"}
-{"key":"7706","src":"f86c1a59348a0b13","status":"draft","text":"Pengaturan Tampilan Gelar"}
+{"key":"7706","src":"f86c1a59348a0b13","status":"draft","text":"Pengaturan Tampilan Title"}
 {"key":"7707","src":"14eea7f813faffb5","status":"draft","text":"Tampilkan teks bantuan saat memakai perintah utama tipe cross."}
 {"key":"7708","src":"716a8e014329844e","status":"draft","text":"Tampilkan duty terdaftar di Timers."}
 {"key":"7709","src":"d11a71563b0667f9","status":"draft","text":"Tampilkan detail pendaftaran duty di Timers."}
@@ -897,7 +897,7 @@
 {"key":"7715","src":"e4b1d4864403c409","status":"draft","text":"Pengaturan Bar HP"}
 {"key":"7716","src":"49a1b06c0e0f4ddf","status":"draft","text":"Pengaturan Nama Tampilan Pet"}
 {"key":"7717","src":"031a4d38a1ce318f","status":"draft","text":"Pengaturan Bar HP Pet"}
-{"key":"7718","src":"f86c1a59348a0b13","status":"draft","text":"Pengaturan Tampilan Gelar"}
+{"key":"7718","src":"f86c1a59348a0b13","status":"draft","text":"Pengaturan Tampilan Title"}
 {"key":"7719","src":"bd104d1b98d03227","status":"draft","text":"Teman"}
 {"key":"7720","src":"4bbef98c1a8a65ef","status":"draft","text":"Musuh yang Belum Bertarung"}
 {"key":"7721","src":"00cd89444977cafa","status":"draft","text":"Musuh yang Sedang Bertarung"}
@@ -1075,14 +1075,14 @@
 {"key":"7958","src":"fcc0ae93e5e26916","status":"draft","text":"Area Publik"}
 {"key":"7959","src":"aa8c181ac3381dcd","status":"draft","text":"Instance"}
 {"key":"7960","src":"7ba36113474621b4","status":"draft","text":"Jangan redupkan yang tidak bisa dipakai di Armoury Chest."}
-{"key":"7961","src":"9066fda2dedf9c28","status":"draft","text":"Simpan item baru di slot inventaris kosong terakhir."}
+{"key":"7961","src":"9066fda2dedf9c28","status":"draft","text":"Simpan item baru di slot inventory kosong terakhir."}
 {"key":"7962","src":"9ee5454706f9a745","status":"draft","text":"Kustomisasi Subperintah"}
 {"key":"7963","src":"ed077f3d8125d60d","status":"draft","text":"Buka"}
 {"key":"7965","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
 {"key":"7966","src":"11eff984a9c0aa51","status":"draft","text":"Tampilkan Sendiri"}
 {"key":"7967","src":"4224cd05270f0fa7","status":"draft","text":"Sembunyikan"}
-{"key":"7968","src":"f29aad962fc991ab","status":"draft","text":"Tampilkan gelar Traveler di duty ber-instance."}
-{"key":"7969","src":"ea3d9797756d7ce2","status":"draft","text":"※Gelar Traveler berarti pemain berkunjung ke data center lain."}
+{"key":"7968","src":"f29aad962fc991ab","status":"draft","text":"Tampilkan title Traveler di duty ber-instance."}
+{"key":"7969","src":"ea3d9797756d7ce2","status":"draft","text":"※Title Traveler berarti pemain berkunjung ke data center lain."}
 {"key":"7970","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"7971","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
 {"key":"7972","src":"63f74699b32eee87","status":"draft","text":"Pengaturan Anggota Party"}
@@ -1608,7 +1608,7 @@
 {"key":"14104","src":"d946067427e930a1","status":"draft","text":"Tengah"}
 {"key":"14105","src":"883361d5d682a157","status":"draft","text":"Kanan"}
 {"key":"14106","src":"416636ff8ceb9ccf","status":"draft","text":"Tampilkan Home World"}
-{"key":"14107","src":"ab3603fb4d689db2","status":"draft","text":"Gelar (hanya jika gelar dipasang)"}
+{"key":"14107","src":"ab3603fb4d689db2","status":"draft","text":"Title (hanya jika title dipasang)"}
 {"key":"14109","src":"a795d20bc352609c","status":"draft","text":"Tampilkan Level"}
 {"key":"14110","src":"117c132e939b9f65","status":"draft","text":"Koordinat"}
 {"key":"14111","src":"8dfc77ab4089e09d","status":"draft","text":"Hak Cipta"}

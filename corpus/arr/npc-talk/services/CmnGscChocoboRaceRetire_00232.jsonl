@@ -13,7 +13,7 @@
 {"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_002_03","src":"995693049f726b15","status":"draft","text":"Kalau ingin mengatur pengawinan, Anda perlu menunjukkannya kepada Katering di Moogle's Gift Mounts."}
 {"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_RETIRE_003_01","src":"c1857b2b01ea9807","status":"draft","text":"Baiklah. Anda tidak perlu memikirkan yang satu ini lagi."}
 {"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_001_01","src":"9193fd55b59e46b9","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, tapi tangan Anda sepertinya sedang penuh. Mungkin sebaiknya Anda bereskan barang bawaan dulu sebelum membicarakan hal ini dengan saya."}
-{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_001_02","src":"596da69c7b32e5a8","status":"draft","text":"Kamu tidak bisa memensiunkan chocobo tanpa ruang di inventaris untuk menyimpan retired chocobo registration form."}
+{"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_001_02","src":"596da69c7b32e5a8","status":"draft","text":"Kamu tidak bisa memensiunkan chocobo tanpa ruang di inventory untuk menyimpan retired chocobo registration form."}
 {"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_TALK_ACTOR","src":"805a9460c6564aae","status":"draft","text":"Kalau itu keinginan Anda, <if(gnum4,Nona,Tuan)>, akan saya laksanakan."}
 {"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_002_01","src":"5371107eee4a156f","status":"draft","text":"Aneh sekali. Tadi Anda bilang ingin memensiunkan chocobo, bukan? Tapi menurut catatan saya, Anda tidak punya chocobo balap yang terdaftar."}
 {"key":"TEXT_CMNGSCCHOCOBORACERETIRE_00232_ERROR_002_02","src":"c915b8b05f05eaf2","status":"draft","text":"Hanya chocobo balap terdaftar dengan rank 40 atau lebih yang bisa dipensiunkan."}

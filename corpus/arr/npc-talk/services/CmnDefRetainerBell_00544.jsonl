@@ -15,7 +15,7 @@
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_NO_CURRENT_TASK","src":"a7c57e22558dfbb1","status":"draft","text":"Retainer-mu belum diberi venture."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_RECOMMEND_JOB_CHANGE","src":"0c6b0d49a1a30931","status":"draft","text":"Retainer-mu sudah layak dilatih dalam tradisi yang lebih tinggi. Pilih <colortype(500)><edgecolortype(501)>Tetapkan job retainer<edgecolortype(0)><colortype(0)> untuk melanjutkan."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_SUGGEST_JOB_CHANGE","src":"63756e416ea18f0b","status":"draft","text":"Untuk melatih retainer-mu dalam tradisi yang lebih tinggi, pilih <colortype(500)><edgecolortype(501)>Tetapkan job retainer<edgecolortype(0)><colortype(0)>."}
-{"key":"TEXT_CMNDEFRETAINERBELL_00544_SUGGEST_JOB_SCROLL","src":"0473e31a403c9651","status":"draft","text":"Untuk menetapkan job retainer-mu, kamu harus membeli <ennoun(Item,3,lnum1,1,1)> dari retainer vocate dan membawanya di inventarismu."}
+{"key":"TEXT_CMNDEFRETAINERBELL_00544_SUGGEST_JOB_SCROLL","src":"0473e31a403c9651","status":"draft","text":"Untuk menetapkan job retainer-mu, kamu harus membeli <ennoun(Item,3,lnum1,1,1)> dari retainer vocate dan membawanya di inventory-mu."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_JOB_ERROR_EQUIPMENT","src":"09be2325ea3a3195","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum semua perlengkapannya dilepas."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_JOB_ERROR_NEED_RETAINER_LEVEL","src":"3fe0b3c63853a4c3","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum dia mencapai level <num(lnum2)>."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_JOB_ERROR_NEED_PLAYER_LEVEL","src":"fd9a623b37444bcf","status":"draft","text":"Job <sheet(ClassJob,lnum1,0)> tidak bisa ditetapkan bagi retainer-mu sebelum kamu mencapai level <num(lnum2)> sebagai <if([lnum1==10],<sheet(ClassJob,lnum1,0)>,<if([lnum1==14],<sheet(ClassJob,lnum1,0)>,<if([lnum1==5],<sheet(ClassJob,lnum1,0)>,<if([lnum1==26],<sheet(ClassJob,lnum1,0)>,<if([lnum1==33],<sheet(ClassJob,lnum1,0)>,<sheet(ClassJob,lnum1,0)>)>)>)>)>)>."}
@@ -51,7 +51,7 @@
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_RESET_CLASS_QUESTION","src":"c3a0189557eb1904","status":"draft","text":"Kamu akan mereset class/job retainer-mu. Proses ini tidak bisa dibatalkan, dan seluruh kemajuannya akan hilang selamanya. Kamu yakin ingin melanjutkan?"}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ASK_RETURN_WITH_BUYBACK","src":"9d8958bc33d6f8e8","status":"draft","text":"Setelah disuruh pulang, retainer-mu tidak bisa lagi memproses pembelian kembali item. Kamu yakin ingin melanjutkan?"}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_CURRENCY_CHANGE1","src":"be69ea2abf584e6d","status":"draft","text":"Venture promissory note tidak bisa langsung dipakai dan harus ditukar menjadi venture dulu. Jumlah venture milikmu ditampilkan di jendela Currency."}
-{"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_RETAINER_TIP_1","src":"a2a43fcf8bb6c8f8","status":"draft","text":"Kamu tidak punya venture di inventarismu, jadi retainer-mu tidak bisa diberi venture."}
+{"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_RETAINER_TIP_1","src":"a2a43fcf8bb6c8f8","status":"draft","text":"Kamu tidak punya venture di inventory-mu, jadi retainer-mu tidak bisa diberi venture."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_RETAINER_TIP_2","src":"657369836d05ee62","status":"draft","text":"Venture bisa didapat dengan berbagai cara, seperti menukar company seal, memenuhi tujuan leve, dan menyelesaikan quest allied society."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_RETAINER_TIP_3","src":"475d433ca3c312ad","status":"draft","text":"Kalau punya venture promissory note, kamu bisa menukarnya menjadi venture pada Calamity salvager."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TASK_CATEGORY_FORTUNE","src":"ec16aa682164fbf1","status":"draft","text":"Eksplorasi Cepat."}
@@ -72,7 +72,7 @@
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_SECOND_CLASS_2","src":"1626ce78ab345fe8","status":"draft","text":"Retainer-mu harus memakai weapon utama untuk bisa menjalankan venture."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_CLASS_RESET_1","src":"c6ab19e0cb2cefc9","status":"draft","text":"Kalau ingin menetapkan class lain bagi retainer-mu, reset dulu class-nya yang sekarang."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_CLASS_RESET_2","src":"02609f7be64f78d3","status":"draft","text":"Kalau perlu, suruh retainer-mu pulang dan lepas semua perlengkapannya untuk melanjutkan."}
-{"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_EQUIP_1","src":"21354895618e928f","status":"draft","text":"Kamu bisa memasangkan item apa pun di inventaris atau Armoury Chest-mu pada retainer-mu, asalkan dia memenuhi syaratnya."}
+{"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_EQUIP_1","src":"21354895618e928f","status":"draft","text":"Kamu bisa memasangkan item apa pun di inventory atau Armoury Chest-mu pada retainer-mu, asalkan dia memenuhi syaratnya."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_EQUIP_2","src":"cd7edc5fdf3f1f76","status":"draft","text":"Pasangkan weapon utama pada retainer-mu untuk melanjutkan."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_FIRST_WEAPON_1","src":"66590ac168eb0869","status":"draft","text":"Kamu memasangkan weapon utama pada <string(lstr1)>!"}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_TUTORIAL_FIRST_WEAPON_2","src":"abe9f4f927bd6876","status":"draft","text":"Retainer-mu kini siap menjalankan venture."}
@@ -101,7 +101,7 @@
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_FORTUNE_TASK_3","src":"dc01bf397ea90fd0","status":"draft","text":"Selain itu, EXP yang diterima retainer-mu setelah menyelesaikan venture eksplorasi cepat ditentukan oleh level-nya."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_FORTUNE_TASK_4","src":"d28ca927d3a8aa75","status":"draft","text":"Meski hasil venture ini mustahil ditebak, manfaatnya jangan diremehkan."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_MIRAGEPRISM_1","src":"b648898acac0bd25","status":"draft","text":"Glamour bisa dipasang pada perlengkapan yang dipakai atau disimpan retainer-mu."}
-{"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_MIRAGEPRISM_2","src":"62bd2caf4052a23b","status":"draft","text":"Selain itu, perlengkapan yang dipakai atau disimpan retainer-mu bisa digunakan sebagai glamour untuk perlengkapan yang kamu pakai atau yang ada di inventarismu."}
+{"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_MIRAGEPRISM_2","src":"62bd2caf4052a23b","status":"draft","text":"Selain itu, perlengkapan yang dipakai atau disimpan retainer-mu bisa digunakan sebagai glamour untuk perlengkapan yang kamu pakai atau yang ada di inventory-mu."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_MIRAGEPRISM_3","src":"03ee10ef810dfc29","status":"draft","text":"Setiap perlengkapan yang ingin diberi glamour memerlukan satu glamour prism."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ABOUT_EQUIPPAINT_1","src":"fc5af0d5d8112d8c","status":"draft","text":"Dye bisa digunakan untuk mengubah warna perlengkapan yang dipakai atau disimpan retainer-mu."}
 {"key":"TEXT_CMNDEFRETAINERBELL_00544_ENTER_HYURAN_MALE_TYPE1","src":"11513380b19bb731","status":"draft","text":"Saya datang, <if(gnum4,Nyonya,Tuan)>."}

@@ -98,7 +98,7 @@
 {"key":"440","src":"55d93ef4912108a1","status":"draft","text":"Editor Surat"}
 {"key":"443","src":"f6f4688ff23d50c6","status":"draft","text":"Kirim"}
 {"key":"445","src":"6ccaa6415b5ee449","status":"draft","text":"Isi"}
-{"key":"447","src":"dd08d1e618944f00","status":"draft","text":"Buang surat ini dan kembalikan item atau gil yang dilampirkan ke inventarismu?"}
+{"key":"447","src":"dd08d1e618944f00","status":"draft","text":"Buang surat ini dan kembalikan item atau gil yang dilampirkan ke inventory-mu?"}
 {"key":"449","src":"acb58528b9bd722d","status":"draft","text":"<icon2(10)> Prioritaskan di Daftar Duty <icon2(24)> Gulir"}
 {"key":"484","src":"111db27221a8d73a","status":"draft","text":"Harga jual <kilo(lnum1,\\,)> gil <if(lnum2,,　Dilarang di Market)>"}
 {"key":"486","src":"b2439bcb8dee14b6","status":"draft","text":"Hasil"}
@@ -335,7 +335,7 @@
 {"key":"1467","src":"fc0104ce7a205a68","status":"draft","text":"<string(lstr1)> <colortype(500)><edgecolortype(501)>[Nonaktif]<edgecolortype(0)><colortype(0)> "}
 {"key":"1468","src":"62337b917370743f","status":"draft","text":"<string(lstr1)> <colortype(502)><edgecolortype(503)>[Aktif]<edgecolortype(0)><colortype(0)> "}
 {"key":"1478","src":"8a3ddfe136243c4d","status":"draft","text":"Selalu Buat sebagai Collectable"}
-{"key":"1479","src":"c3645d6d5c90ae2b","status":"draft","text":"Gelar yang Dimiliki"}
+{"key":"1479","src":"c3645d6d5c90ae2b","status":"draft","text":"Title yang Dimiliki"}
 {"key":"1500","src":"48f53675638557dc","status":"draft","text":"Paket Upacara"}
 {"key":"1502","src":"f56f48985540c323","status":"draft","text":"Gaya Upacara"}
 {"key":"1503","src":"5270859a9e5244b4","status":"draft","text":"Dekorasi Kapel"}
@@ -599,8 +599,8 @@
 {"key":"2377","src":"6e7074706715691d","status":"draft","text":"Retainer: <string(lstr1)><br>Venture: <num(lnum2)><br>Pilih opsi."}
 {"key":"2378","src":"28f3687a01bb94b2","status":"draft","text":"Titipkan atau ambil item. (Slot terisi: <kilo(lnum1,\\,)>)"}
 {"key":"2379","src":"580cfaac6bbf4585","status":"draft","text":"Titipkan atau ambil gil. (Gil dititipkan: <kilo(lnum1,\\,)>)"}
-{"key":"2380","src":"ee736361328f3a7e","status":"draft","text":"<if([lnum1==0],,<icon(63)>)>Jual item dari inventarismu di market."}
-{"key":"2381","src":"ecfd81680803d2a4","status":"draft","text":"<if([lnum1==0],,<icon(63)>)>Jual item dari inventaris retainer di market."}
+{"key":"2380","src":"ee736361328f3a7e","status":"draft","text":"<if([lnum1==0],,<icon(63)>)>Jual item dari inventory-mu di market."}
+{"key":"2381","src":"ecfd81680803d2a4","status":"draft","text":"<if([lnum1==0],,<icon(63)>)>Jual item dari inventory retainer di market."}
 {"key":"2382","src":"4d78915635e2673d","status":"draft","text":"Lihat riwayat penjualan."}
 {"key":"2383","src":"1efaa595217945da","status":"draft","text":"Keluar."}
 {"key":"2384","src":"4118b484c7128a51","status":"draft","text":"Lihat laporan venture. (Selesai pada <settime(lnum1)><if([gnum77==3],<num(t_day)>/<num(t_mon)>,<num(t_mon)>/<num(t_day)>)> <num(t_hour)>:<sec(t_min)>)"}
@@ -794,7 +794,7 @@
 {"key":"3342","src":"29d9a4d039786f76","status":"draft","text":"<icon2(12)>+<icon(17)> Aktifkan/Nonaktifkan Kursor"}
 {"key":"3343","src":"b216aa897269aec5","status":"draft","text":"MODE TARGET AREA"}
 {"key":"3344","src":"bff15faaf003d52e","status":"draft","text":"<icon2(13)>+<icon2(20)> Pindahkan Ring <icon2(13)>＋<icon(16)> Reset Posisi Ring"}
-{"key":"3357","src":"dc9bb538442d99d7","status":"draft","text":"Gelar: <string(lstr1)>"}
+{"key":"3357","src":"dc9bb538442d99d7","status":"draft","text":"Title: <string(lstr1)>"}
 {"key":"3358","src":"982ee79a0a6aa1a8","status":"draft","text":"Terkait"}
 {"key":"3359","src":"7e7d333f6c1ff02a","status":"draft","text":"Lima Terakhir"}
 {"key":"3360","src":"84f7a245f8266461","status":"draft","text":"Pencapaian Terbuka"}
@@ -808,7 +808,7 @@
 {"key":"3375","src":"f96509635638a902","status":"draft","text":"Menampilkan hingga 30 pencapaian yang tercatat di Daftar Pantauan."}
 {"key":"3378","src":"b6ba64cceb577e6b","status":"draft","text":"Filter pencapaian yang selesai."}
 {"key":"3379","src":"b904bfe35a6bc0f6","status":"draft","text":"Filter pencapaian yang belum selesai."}
-{"key":"3380","src":"55ecbb8a4a46924c","status":"draft","text":"Filter pencapaian berhadiah gelar."}
+{"key":"3380","src":"55ecbb8a4a46924c","status":"draft","text":"Filter pencapaian berhadiah title."}
 {"key":"3381","src":"ca77bb06083e2ea0","status":"draft","text":"Filter pencapaian berhadiah item lain-lain."}
 {"key":"3383","src":"5ee6d30d902f3ab4","status":"draft","text":"Tidak ada pencapaian yang bisa ditampilkan."}
 {"key":"3393","src":"89ef8b1b860d6127","status":"draft","text":"Mode <switchplatform(1)>"}
@@ -980,7 +980,7 @@
 {"key":"3847","src":"38eff7a2ebb4fee0","status":"draft","text":"Umpan & Peralatan Khusus"}
 {"key":"3850","src":"40c974a26c627fb9","status":"draft","text":"Umpan & Peralatan"}
 {"key":"3861","src":"204096b8474e9d7d","status":"draft","text":"Level-mu tidak memenuhi syarat untuk aetherial reduction."}
-{"key":"3865","src":"6af43ce0e7f09ef5","status":"draft","text":"Pilih “Otomatis” untuk melakukan aetherial reduction pada semua sisa item yang sama di inventarismu (tersisa <num(lnum1)>)."}
+{"key":"3865","src":"6af43ce0e7f09ef5","status":"draft","text":"Pilih “Otomatis” untuk melakukan aetherial reduction pada semua sisa item yang sama di inventory-mu (tersisa <num(lnum1)>)."}
 {"key":"3866","src":"d461a493a3753877","status":"draft","text":"Otomatis"}
 {"key":"3868","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"3869","src":"d17d84a604994b72","status":"draft","text":"Keluar"}
@@ -1102,7 +1102,7 @@
 {"key":"4608","src":"8556bddd71130b52","status":"draft","text":"Tenggat Tantangan"}
 {"key":"4610","src":"af277c7887446f2e","status":"draft","text":"Pengambilan Item"}
 {"key":"4614","src":"7fe50fb52957e9ed","status":"draft","text":"Tidak ada item yang bisa diambil."}
-{"key":"4615","src":"7c47091069a0c884","status":"draft","text":"Slot kosong di inventaris: <num(lnum1)>"}
+{"key":"4615","src":"7c47091069a0c884","status":"draft","text":"Slot kosong di inventory: <num(lnum1)>"}
 {"key":"4616","src":"dee4a2acf7c1c18f","status":"draft","text":"Item yang disimpan: <num(lnum1)>"}
 {"key":"4617","src":"6a9e6b392aebff4e","status":"draft","text":"Tampilkan Semua Item"}
 {"key":"4618","src":"041eda75e7faf523","status":"draft","text":"Sembunyikan Item Gear Set"}
@@ -1707,7 +1707,7 @@
 {"key":"6748","src":"822bab8d41bca8d7","status":"draft","text":"Jumlah"}
 {"key":"6749","src":"67a9ddc88315001d","status":"draft","text":"Sedang Dipajang"}
 {"key":"6750","src":"67e1bca0889ba21c","status":"draft","text":"Tidak Ada"}
-{"key":"6751","src":"62d2fa2b026ccf07","status":"draft","text":"Tidak ada bunga di inventarismu."}
+{"key":"6751","src":"62d2fa2b026ccf07","status":"draft","text":"Tidak ada bunga di inventory-mu."}
 {"key":"6752","src":"24bee371c6cb287f","status":"draft","text":"Taruh <ennoun(Item,3,lnum1,1,1)> di vas?"}
 {"key":"6753","src":"c34c9d04b16c5132","status":"draft","text":"<colortype(506)><edgecolortype(507)>Item yang kamu pilih sama dengan yang sudah dipajang.<edgecolortype(0)><colortype(0)><br><br>Buang item berikut dan ganti dengan yang lain?"}
 {"key":"6755","src":"b539353c702ed407","status":"draft","text":"Buang item berikut dan ganti dengan <ennoun(Item,3,lnum1,1,1)>?"}
@@ -2010,7 +2010,7 @@
 {"key":"8471","src":"c5604c88f1d85adb","status":"draft","text":"<colortype(506)><edgecolortype(507)>Tim PvP<edgecolortype(0)><colortype(0)> sendiri kini bisa dibentuk! Lihat <colortype(506)><edgecolortype(507)>papan pembentukan tim<edgecolortype(0)><colortype(0)> di <colortype(506)><edgecolortype(507)>Wolves' Den Pier<edgecolortype(0)><colortype(0)> untuk mengetahui lebih lanjut!"}
 {"key":"8472","src":"85a19f0bd7833e1e","status":"draft","text":"<colortype(506)><edgecolortype(507)>Pembatasan<edgecolortype(0)><colortype(0)> sementara berikut<br>berlaku untuk pembelian tanah selanjutnya:<br><br>・Semua pembelian tanah baru hanya untuk <colortype(506)><edgecolortype(507)>free company<edgecolortype(0)><colortype(0)>.<br>・Pemain hanya boleh memiliki satu estate pribadi dan satu estate free company per <colortype(506)><edgecolortype(507)>World<edgecolortype(0)><colortype(0)> per <colortype(506)><edgecolortype(507)>akun layanan<edgecolortype(0)><colortype(0)>.<br>・Free company dengan kurang dari <colortype(506)><edgecolortype(507)>empat anggota<edgecolortype(0)><colortype(0)> tidak bisa membeli tanah.<br><br>Plot yang dilepas pemiliknya<br>tidak bisa dibeli untuk sementara waktu."}
 {"key":"8473","src":"3df4fed3c5e01f99","status":"draft","text":"<colortype(506)><edgecolortype(507)>Buku Pesan<edgecolortype(0)><colortype(0)> kini ada di semua estate dan apartemen. Tamu bisa meninggalkan pesan pribadi, juga memberi <colortype(506)><edgecolortype(507)>suka<edgecolortype(0)><colortype(0)> pada estate itu."}
-{"key":"8474","src":"004bbf0d6fb3ebba","status":"draft","text":"Duty berikut telah ditambahkan<br>ke Duty Finder di bagian “Gold Saucer”:<br><br>Balap Chocobo<br><colortype(506)><edgecolortype(507)>Balap Chocobo: Acak<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Tranquil Paths<edgecolortype(0)><colortype(0)><br><br>Balap Chocobo (Anggota Party)<br><colortype(506)><edgecolortype(507)>Balap Chocobo: Acak<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Tranquil Paths<edgecolortype(0)><colortype(0)><br>"}
+{"key":"8474","src":"004bbf0d6fb3ebba","status":"draft","text":"Duty berikut telah ditambahkan<br>ke Duty Finder di bagian “Gold Saucer”:<br><br>Balap Chocobo<br><colortype(506)><edgecolortype(507)>Chocobo Race: Random<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Chocobo Race: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Chocobo Race: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Chocobo Race: Tranquil Paths<edgecolortype(0)><colortype(0)><br><br>Balap Chocobo (Anggota Party)<br><colortype(506)><edgecolortype(507)>Chocobo Race: Random<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Chocobo Race: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Chocobo Race: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Chocobo Race: Tranquil Paths<edgecolortype(0)><colortype(0)><br>"}
 {"key":"8475","src":"8560ba3520f551c3","status":"draft","text":"Gold Saucer Active Time Event baru<br>“Leap of Faith” kini tersedia!<br><br>Seiring penambahan ini, jadwal GATE<br>telah diperbarui. Bicaralah dengan<br>petugas Gold Saucer di Entrance Square<br>untuk detailnya. "}
 {"key":"8476","src":"15536a7bdfd4edf5","status":"draft","text":"<colortype(506)><edgecolortype(507)>Manekin<edgecolortype(0)><colortype(0)> kini tersedia untuk semua hunian dan bisa dibeli dari pedagang area perumahan, pelayan estate, hokonin, atau housekeeping node. Manekin bisa dipakai untuk memajang perlengkapan, juga menjualnya kepada calon pembeli.<br><br><colortype(506)><edgecolortype(507)>Tag<edgecolortype(0)><colortype(0)> kini bisa dipasang pada semua hunian dan dilihat di:<br><br>Profil Estate<br>Layar Pilih Ward<br>Layar Pilih Kamar Pribadi<br>Layar Pilih Kamar Apartemen"}
 {"key":"8477","src":"af4becc00bd060b7","status":"draft","text":"Setelah mencapai tingkat kepuasan maksimum dengan <colortype(506)><edgecolortype(507)>Zhloe Aliapoh<edgecolortype(0)><colortype(0)>, kamu kini bisa menerapkan glamour pada penjaga toko muda itu."}
@@ -3640,7 +3640,7 @@
 {"key":"13520","src":"62eb6bce3e2dfba7","status":"draft","text":"Hasil penjualan semua item yang sedang dijual retainer-mu akan melebihi batas gil retainer. Semua kelebihan gil akan hilang.<br>Lanjutkan?<br><br>Total penjualan retainer: <string(lstr1)><br>"}
 {"key":"13521","src":"5e7c7758a2a9e897","status":"draft","text":"Hasil penjualan semua item yang sedang dijual retainer-mu akan melebihi batas gil retainer. Semua kelebihan gil akan hilang.<br>Lanjutkan?<br><br>Gil retainer saat ini: <kilo(lnum1,\\,)><br>"}
 {"key":"13522","src":"f5faa5da2f059cf0","status":"draft","text":"Titipkan Duplikat"}
-{"key":"13523","src":"a8803ab63202a11d","status":"draft","text":"Item di inventarismu yang sama dengan milik retainer bisa dititipkan sekaligus.<br><br><colortype(506)><edgecolortype(507)>※Hanya untuk item yang bisa ditumpuk.<br>※Hapus centang item yang tidak ingin dititipkan.<br>※Menitipkan banyak jenis item mungkin butuh waktu.<edgecolortype(0)><colortype(0)>"}
+{"key":"13523","src":"a8803ab63202a11d","status":"draft","text":"Item di inventory-mu yang sama dengan milik retainer bisa dititipkan sekaligus.<br><br><colortype(506)><edgecolortype(507)>※Hanya untuk item yang bisa ditumpuk.<br>※Hapus centang item yang tidak ingin dititipkan.<br>※Menitipkan banyak jenis item mungkin butuh waktu.<edgecolortype(0)><colortype(0)>"}
 {"key":"13524","src":"ef359874814630d0","status":"draft","text":"Jenis Item: <num(lnum1)>"}
 {"key":"13525","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"13526","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
@@ -3648,7 +3648,7 @@
 {"key":"13528","src":"bc15c596f8609a4e","status":"draft","text":"Item berhasil dititipkan."}
 {"key":"13529","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"13530","src":"32fd144c1f4b399d","status":"draft","text":"Tutup Jendela"}
-{"key":"13531","src":"ac3d13647c568c5f","status":"draft","text":"Item di inventarismu yang sama dengan milik retainer bisa dititipkan sekaligus."}
+{"key":"13531","src":"ac3d13647c568c5f","status":"draft","text":"Item di inventory-mu yang sama dengan milik retainer bisa dititipkan sekaligus."}
 {"key":"13533","src":"5d04067e47a03a03","status":"draft","text":"(<icon(172)>Belum diselesaikan)"}
 {"key":"13550","src":"5263293fc202649b","status":"draft","text":"Kecil"}
 {"key":"13551","src":"608a19005c320dc4","status":"draft","text":"Jarang Muncul"}
@@ -3883,7 +3883,7 @@
 {"key":"13986","src":"3af6cfe20a4ba827","status":"draft","text":"Critical engagement membutuhkan bala bantuan!"}
 {"key":"13987","src":"8404d7c1b51d78ce","status":"draft","text":"Pasukan berkumpul untuk critical engagement!"}
 {"key":"13989","src":"a081eac61be4559c","status":"draft","text":"Halaman <num(lnum1)>/<num(lnum2)>"}
-{"key":"14119","src":"7e8cd2056da73a7f","status":"draft","text":"Gelar"}
+{"key":"14119","src":"7e8cd2056da73a7f","status":"draft","text":"Title"}
 {"key":"14121","src":"117c132e939b9f65","status":"draft","text":"Koordinat"}
 {"key":"14122","src":"8dfc77ab4089e09d","status":"draft","text":"Hak Cipta"}
 {"key":"14150","src":"ad5ea6aae7ca18f5","status":"draft","text":"Integritas"}
@@ -4052,8 +4052,8 @@
 {"key":"14801","src":"b76a4be638958662","status":"draft","text":"Masuki <sheet(ContentFinderCondition,lnum1,43)> dengan party berisi NPC"}
 {"key":"14860","src":"977a451f7bf1aab4","status":"draft","text":"Level Series: "}
 {"key":"14862","src":"16add49d491da4e6","status":"draft","text":"Berikutnya: <if([lnum2>0],<num(lnum1)>/<num(lnum2)>,<-->/<-->)>"}
-{"key":"14864","src":"f4fdc6d93ca43da3","status":"draft","text":"Performa Pertandingan Santai"}
-{"key":"14865","src":"da1c3be84d5c4886","status":"draft","text":"Performa Pertandingan Ranked"}
+{"key":"14864","src":"f4fdc6d93ca43da3","status":"draft","text":"Performa Casual Match"}
+{"key":"14865","src":"da1c3be84d5c4886","status":"draft","text":"Performa Ranked Match"}
 {"key":"14866","src":"04405eb5bd11af73","status":"draft","text":"Malmstone Series"}
 {"key":"14867","src":"67fa386e550e34fe","status":"draft","text":"Kemenangan:"}
 {"key":"14870","src":"6c6a2e386afb60fa","status":"draft","text":"Astra menang!"}
@@ -4357,10 +4357,10 @@
 {"key":"15516","src":"9fdec3f5f59f6d97","status":"draft","text":"Pasang Glamour Perabot"}
 {"key":"15517","src":"4930ce3b5efb80e3","status":"draft","text":"Warnai Glamour Perabot"}
 {"key":"15518","src":"95dffb2a518e713c","status":"draft","text":"Pratinjau Glamour Perabot"}
-{"key":"15519","src":"23967d55d9bfcfca","status":"draft","text":"Pasang item terpilih sebagai glamour?<br><colortype(506)><edgecolortype(507)>※Perabot terpilih akan terikat padamu dan tetap berada di inventarismu.<edgecolortype(0)><colortype(0)>"}
-{"key":"15520","src":"e8d292cd370d4149","status":"draft","text":"Item yang ingin kamu pasang sudah terdaftar sebagai glamour. Jika glamour ini tetap dipasang dari inventarismu, perabot terpilih akan terikat padamu. Lanjutkan?<br><colortype(506)><edgecolortype(507)>※Perabot terpilih akan tetap berada di inventarismu.<edgecolortype(0)><colortype(0)>"}
+{"key":"15519","src":"23967d55d9bfcfca","status":"draft","text":"Pasang item terpilih sebagai glamour?<br><colortype(506)><edgecolortype(507)>※Perabot terpilih akan terikat padamu dan tetap berada di inventory-mu.<edgecolortype(0)><colortype(0)>"}
+{"key":"15520","src":"e8d292cd370d4149","status":"draft","text":"Item yang ingin kamu pasang sudah terdaftar sebagai glamour. Jika glamour ini tetap dipasang dari inventory-mu, perabot terpilih akan terikat padamu. Lanjutkan?<br><colortype(506)><edgecolortype(507)>※Perabot terpilih akan tetap berada di inventory-mu.<edgecolortype(0)><colortype(0)>"}
 {"key":"15521","src":"cd618841e721243a","status":"draft","text":"Daftarkan ke Daftar Glamour"}
-{"key":"15522","src":"c3ff38b9b7a6a22e","status":"draft","text":"Gunakan <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> untuk mendaftarkan item terpilih sebagai glamour?<br><br>Glamour terdaftar bisa dipasang sebanyak yang kamu mau dari daftar Glamour Terdaftar.<br><colortype(506)><edgecolortype(507)>※Pengaturan warna tidak akan didaftarkan.<br>※Perabot terpilih akan terikat padamu dan tetap berada di inventarismu.<edgecolortype(0)><colortype(0)>"}
+{"key":"15522","src":"c3ff38b9b7a6a22e","status":"draft","text":"Gunakan <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> untuk mendaftarkan item terpilih sebagai glamour?<br><br>Glamour terdaftar bisa dipasang sebanyak yang kamu mau dari daftar Glamour Terdaftar.<br><colortype(506)><edgecolortype(507)>※Pengaturan warna tidak akan didaftarkan.<br>※Perabot terpilih akan terikat padamu dan tetap berada di inventory-mu.<edgecolortype(0)><colortype(0)>"}
 {"key":"15523","src":"cd2ca2e678a124bf","status":"draft","text":"Perabot ini belum terdaftar sebagai glamour. Tetap dilepas?<br><br><colortype(506)><edgecolortype(507)>※Dengan mendaftarkan item ini memakai island prism, kamu bisa memasangnya sebanyak yang kamu mau lewat daftar Glamour Terdaftar.<edgecolortype(0)><colortype(0)>"}
 {"key":"15524","src":"4335c3f3df2ad355","status":"draft","text":"※Tidak bisa digunakan di island sanctuary."}
 {"key":"15528","src":"02604dfb7c0c36f3","status":"draft","text":"Glamour Terdaftar"}
@@ -4380,7 +4380,7 @@
 {"key":"15546","src":"0df2d497917d57cd","status":"draft","text":"Siklus Saat Ini"}
 {"key":"15547","src":"9fe71af9cde59b04","status":"draft","text":"Season Saat Ini"}
 {"key":"15548","src":"bbfee0c173703f32","status":"draft","text":"Semua Season"}
-{"key":"15549","src":"caa3304d87713d2d","status":"draft","text":"Aktifkan fungsi ini untuk menampilkan ikon peringatan di islekeep's index dan agenda workshop saat bahan untuk kerajinan yang diproduksi pada periode terpilih tidak cukup.<br><br>Selain itu, dialog peringatan akan muncul jika membangun, membuat item, atau mengirim kerajinan bakal membuat inventarismu kekurangan bahan. <br><br> <colortype(506)><edgecolortype(507)>※Dialog peringatan tidak muncul jika bahanmu memang sudah kurang sebelum melakukan tindakan di atas.<edgecolortype(0)><colortype(0)>"}
+{"key":"15549","src":"caa3304d87713d2d","status":"draft","text":"Aktifkan fungsi ini untuk menampilkan ikon peringatan di islekeep's index dan agenda workshop saat bahan untuk kerajinan yang diproduksi pada periode terpilih tidak cukup.<br><br>Selain itu, dialog peringatan akan muncul jika membangun, membuat item, atau mengirim kerajinan bakal membuat inventory-mu kekurangan bahan. <br><br> <colortype(506)><edgecolortype(507)>※Dialog peringatan tidak muncul jika bahanmu memang sudah kurang sebelum melakukan tindakan di atas.<edgecolortype(0)><colortype(0)>"}
 {"key":"15550","src":"bec69036aa27e7fa","status":"draft","text":"Urutkan"}
 {"key":"15551","src":"8dde6244730e4ba1","status":"draft","text":"Menurut Urutan Isleventory"}
 {"key":"15552","src":"64564983d6aa2b07","status":"draft","text":"Menurut Kekurangan"}
@@ -5035,13 +5035,13 @@
 {"key":"17217","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
 {"key":"17218","src":"a0db2347e5f684c0","status":"draft","text":"Pengaturan Command Panel"}
 {"key":"17220","src":"29a81ac537d74f7c","status":"draft","text":"Perbaiki Semua Inventory"}
-{"key":"17221","src":"14604d46630b794a","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventaris, Armoury Chest, dan yang sedang dipakai, dengan bahan berikut?<br><br><string(lstr1)>"}
+{"key":"17221","src":"14604d46630b794a","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventory, Armoury Chest, dan yang sedang dipakai, dengan bahan berikut?<br><br><string(lstr1)>"}
 {"key":"17222","src":"d0a3edb6601845ff","status":"draft","text":"Progres Perbaikan"}
 {"key":"17224","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
 {"key":"17226","src":"7cce7124538c24e4","status":"draft","text":"Perbaikan selesai."}
 {"key":"17227","src":"6231b079381cbeeb","status":"draft","text":"Batalkan Perbaikan"}
 {"key":"17228","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"17229","src":"ad233d1c239f0988","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventaris, Armoury Chest, dan yang sedang dipakai, dengan biaya <kilo(lnum1,\\,)> gil?"}
+{"key":"17229","src":"ad233d1c239f0988","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventory, Armoury Chest, dan yang sedang dipakai, dengan biaya <kilo(lnum1,\\,)> gil?"}
 {"key":"17250","src":"1ec175f2e00b25f0","status":"draft","text":"Phantom job baru tersedia di Occult Crescent: South Horn.<br>Item baru juga bisa dibeli dari Expedition Antiquarian.<br>Selain itu, menyelaraskan diri dengan semua Aethernet shard di Tuliyollal kini membuka phantom village sebagai tujuan Aethernet."}
 {"key":"17254","src":"d2452caeb75280a1","status":"draft","text":"Prioritas Forked Tower"}
 {"key":"17399","src":"96a2febc385a91b8","status":"draft","text":"Mengunduh data bersama..."}

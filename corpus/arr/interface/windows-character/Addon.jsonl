@@ -32,7 +32,7 @@
 {"key":"766","src":"216e8ad404a69fb3","status":"draft","text":"<icon2(23)> Geser  <icon2(11)> Ganti Area  <icon2(12)>+<icon2(23)> Zoom  <icon2(13)> Alihkan Peta"}
 {"key":"767","src":"f691485ed4d24553","status":"draft","text":"<icon2(23)> Geser  <icon2(11)> Ganti Lantai  <icon2(12)>+<icon2(23)> Zoom  <icon2(13)> Alihkan Peta"}
 {"key":"769","src":"3a2e7cc7c8b34156","status":"draft","text":"Belum ada gear set dipilih."}
-{"key":"790","src":"7e8cd2056da73a7f","status":"draft","text":"Gelar"}
+{"key":"790","src":"7e8cd2056da73a7f","status":"draft","text":"Title"}
 {"key":"793","src":"9965c0d3da5de694","status":"draft","text":"Ras/Klan/Gender"}
 {"key":"794","src":"7d77a1d3369fb8ed","status":"draft","text":"Negara-Kota"}
 {"key":"795","src":"6152d8f06eb03a18","status":"draft","text":"Hari Lahir"}
@@ -71,14 +71,14 @@
 {"key":"1383","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
 {"key":"1384","src":"bab4c75d0722c872","status":"draft","text":"Rings"}
 {"key":"1386","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
-{"key":"1480","src":"3b23a123fa009f7f","status":"draft","text":"Gelar"}
-{"key":"1482","src":"8f8f352caa28e08d","status":"draft","text":"Gelar Saat Ini"}
-{"key":"1483","src":"3b23a123fa009f7f","status":"draft","text":"Gelar"}
+{"key":"1480","src":"3b23a123fa009f7f","status":"draft","text":"Title"}
+{"key":"1482","src":"8f8f352caa28e08d","status":"draft","text":"Title Saat Ini"}
+{"key":"1483","src":"3b23a123fa009f7f","status":"draft","text":"Title"}
 {"key":"1484","src":"293523c3bf5bf430","status":"draft","text":"Pencapaian"}
 {"key":"1485","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
 {"key":"1488","src":"3cd4243f8b33fb48","status":"draft","text":"Pengaturan belum diterapkan.<br>Buang perubahan?"}
-{"key":"1489","src":"8c9de544bae3a5c2","status":"draft","text":"Jadikan Gelar"}
-{"key":"1490","src":"703f366129a3046c","status":"draft","text":"Lepas Gelar"}
+{"key":"1489","src":"8c9de544bae3a5c2","status":"draft","text":"Jadikan Title"}
+{"key":"1490","src":"703f366129a3046c","status":"draft","text":"Lepas Title"}
 {"key":"1491","src":"5de7b70415e9736f","status":"draft","text":"Lihat Achievements"}
 {"key":"1492","src":"774bd99466034369","status":"draft","text":"Urutkan per Nama"}
 {"key":"1493","src":"b348f0b6b2e6d0bd","status":"draft","text":"Urutkan per Kategori"}
@@ -382,8 +382,8 @@
 {"key":"12235","src":"6b27a97151bbf20f","status":"draft","text":"Neck"}
 {"key":"12236","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
 {"key":"12237","src":"bab4c75d0722c872","status":"draft","text":"Rings"}
-{"key":"12240","src":"72973d4093cb2c93","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini. Panggil retainer lagi untuk hasil terbaru."}
-{"key":"12241","src":"af8a7461de512a0f","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini. Buka lagi untuk hasil terbaru."}
+{"key":"12240","src":"72973d4093cb2c93","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventory saat ini. Panggil retainer lagi untuk hasil terbaru."}
+{"key":"12241","src":"af8a7461de512a0f","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventory saat ini. Buka lagi untuk hasil terbaru."}
 {"key":"12242","src":"16f6dd1840fd5e71","status":"draft","text":"Menampilkan hasil terbaru."}
 {"key":"12244","src":"83137c4135804963","status":"draft","text":"Beberapa hasil pencarian perlu kamu periksa sendiri. Hasil bertanda <colortype(508)><edgecolortype(509)>?<edgecolortype(0)><colortype(0)> didasarkan pada informasi saat terakhir diakses. Untuk hasil terbaru, akses lagi menu yang bersangkutan."}
 {"key":"12246","src":"b354991afa88932b","status":"draft","text":"Skill Aktif"}
@@ -525,7 +525,7 @@
 {"key":"13972","src":"97948dfafa91968a","status":"draft","text":"Minion"}
 {"key":"13973","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
 {"key":"13974","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
-{"key":"13975","src":"3b23a123fa009f7f","status":"draft","text":"Gelar"}
+{"key":"13975","src":"3b23a123fa009f7f","status":"draft","text":"Title"}
 {"key":"13976","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"13977","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"13998","src":"0a1c6ad39818c356","status":"draft","text":"Hampir Selesai"}
@@ -649,7 +649,7 @@
 {"key":"14946","src":"e6ca9d0036c8414d","status":"draft","text":"Party Members"}
 {"key":"15005","src":"fec2ac0f4cf167e3","status":"draft","text":"Edit Profil"}
 {"key":"15007","src":"0249cbf2875e62e1","status":"draft","text":"Class/Job Favorit"}
-{"key":"15008","src":"28504d16f5053ae7","status":"draft","text":"Gelar Favorit"}
+{"key":"15008","src":"28504d16f5053ae7","status":"draft","text":"Title Favorit"}
 {"key":"15009","src":"66aa791d8664309f","status":"draft","text":"Gaya Bermain"}
 {"key":"15010","src":"4a5e18b6746f3590","status":"draft","text":"Jam Aktif"}
 {"key":"15011","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
@@ -701,7 +701,7 @@
 {"key":"15063","src":"d6ebf1f9b7d7fc50","status":"draft","text":"Hanya Teman"}
 {"key":"15065","src":"423ca3abe6590543","status":"draft","text":"Pengaturan ini menentukan siapa yang boleh melihat Adventurer Plate-mu.<br><br>“Semua Orang” memberi akses kepada semua pemain, sedangkan “Hanya Teman” membatasi akses untuk pemain di daftar temanmu. Jika kamu memilih “Tidak Seorang Pun”, hanya kamu yang bisa melihat plate-mu."}
 {"key":"15066","src":"a14dc0974f887e83","status":"draft","text":"Pilih class/job favorit. Pilihanmu akan tampil di Adventurer Plate-mu."}
-{"key":"15067","src":"cc10438381a37f7f","status":"draft","text":"Pilih gelar favorit. Pilihanmu akan tampil di Adventurer Plate-mu."}
+{"key":"15067","src":"cc10438381a37f7f","status":"draft","text":"Pilih title favorit. Pilihanmu akan tampil di Adventurer Plate-mu."}
 {"key":"15068","src":"fac7e9bf288332f8","status":"draft","text":"Pilih jenis permainan favoritmu. Maksimal 6 pilihan."}
 {"key":"15070","src":"6f4b602bb52984dc","status":"draft","text":"Hari Kerja"}
 {"key":"15071","src":"93dcf1d1d25ef25b","status":"draft","text":"Akhir Pekan"}
@@ -778,21 +778,21 @@
 {"key":"17625","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"17626","src":"9972d7f69604bf8c","status":"draft","text":"Pilih <ennoun(XBMItem,3,lnum1,1,1)>?"}
 {"key":"17627","src":"ae2ead6f2ad08361","status":"draft","text":"<colortype(508)><edgecolortype(509)>Tidak bisa menerima <ennoun(XBMItem,3,lnum1,1,1)>. Kamu tidak boleh memiliki beast gear yang sama.<edgecolortype(0)><colortype(0)>"}
-{"key":"17628","src":"b918ab12e37be04f","status":"draft","text":"Kamu tidak bisa membawa item Crucible lagi. Untuk menerima <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu item dari inventarismu."}
-{"key":"17629","src":"10ae2a7cc311e5ee","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Untuk menerima <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu beast gear dari inventarismu."}
+{"key":"17628","src":"b918ab12e37be04f","status":"draft","text":"Kamu tidak bisa membawa item Crucible lagi. Untuk menerima <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu item dari inventory-mu."}
+{"key":"17629","src":"10ae2a7cc311e5ee","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Untuk menerima <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu beast gear dari inventory-mu."}
 {"key":"17630","src":"ae67535dc8c70fb3","status":"draft","text":"Item Crucible Terpilih"}
 {"key":"17631","src":"dfb84e57bc0a5b20","status":"draft","text":"Beast Gear Terpilih"}
 {"key":"17632","src":"8f5e7e63eb418637","status":"draft","text":"Buang <ennoun(XBMItem,3,lnum1,1,1)> milikmu untuk ditukar dengan <ennoun(XBMItem,3,lnum2,1,1)>?"}
 {"key":"17633","src":"dd064f860c9f0337","status":"draft","text":"Tutup peti tanpa menerima item?<br><colortype(506)><edgecolortype(507)>Peti harta tidak bisa dibuka lagi setelah ditutup.<edgecolortype(0)><colortype(0)>"}
 {"key":"17634","src":"4c629e5d131d7b23","status":"draft","text":"Kabur"}
 {"key":"17635","src":"d00aae6b7fbf77a4","status":"draft","text":"Toko"}
-{"key":"17637","src":"5af8e42efd7ca9b4","status":"draft","text":"Di toko yang ganjil ini, beragam item sementara dipajang. Pilih yang ingin kamu beli, atau jual dari inventarismu."}
+{"key":"17637","src":"5af8e42efd7ca9b4","status":"draft","text":"Di toko yang ganjil ini, beragam item sementara dipajang. Pilih yang ingin kamu beli, atau jual dari inventory-mu."}
 {"key":"17638","src":"e5034ed7bfc9f992","status":"draft","text":"Diskon!"}
 {"key":"17639","src":"97291b97279181a3","status":"draft","text":"Terbeli."}
 {"key":"17640","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"17641","src":"5668bbf7bf7f5809","status":"draft","text":"Beli <ennoun(XBMItem,3,lnum1,1,1)>?"}
 {"key":"17642","src":"6692234d70957a0a","status":"draft","text":"<colortype(508)><edgecolortype(509)>Tidak bisa membeli <ennoun(XBMItem,3,lnum1,1,1)>. Kamu tidak boleh memiliki beast gear yang sama.<edgecolortype(0)><colortype(0)>"}
-{"key":"17643","src":"eea7c8c36ce35929","status":"draft","text":"Kamu tidak bisa membawa item Crucible lagi. Untuk membeli <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu item dari inventarismu."}
+{"key":"17643","src":"eea7c8c36ce35929","status":"draft","text":"Kamu tidak bisa membawa item Crucible lagi. Untuk membeli <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu item dari inventory-mu."}
 {"key":"17644","src":"025a89e290a937fb","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Untuk membeli <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu beast gear lain."}
 {"key":"17645","src":"ae67535dc8c70fb3","status":"draft","text":"Item Crucible Terpilih"}
 {"key":"17646","src":"dfb84e57bc0a5b20","status":"draft","text":"Beast Gear Terpilih"}
@@ -822,10 +822,10 @@
 {"key":"17674","src":"e0353f6d340dcce0","status":"draft","text":"Kamu akan menerima:<if([lnum1>0],<br>・ <kilo(lnum1,\\,)> Territory Token,)><if([lnum2>0],<br>・ <sheet(XBMItem,lnum2,11)>,)><if([lnum3>0],<br>・ <sheet(XBMItem,lnum3,11)>,)><if([lnum4>0],<br>・ <sheet(XBMItem,lnum4,11)>,)><if([lnum5>0],<br>・ <sheet(XBMItem,lnum5,11)>,)><br>Lanjutkan?"}
 {"key":"17675","src":"d5d891c6685073df","status":"draft","text":"Ambil <kilo(lnum1,\\,)> territory token?"}
 {"key":"17676","src":"47ce7fc7b2dc5cf9","status":"draft","text":"Masih ada loot yang belum diambil. Tinggalkan?"}
-{"key":"17677","src":"29873108d7ee8d01","status":"draft","text":"Tidak bisa mengambil semua.<br><if([lnum1>0],<colortype(506)><edgecolortype(507)>※Inventaris item Crucible akan melebihi kapasitas.<edgecolortype(0)><colortype(0)><br>,)><if([lnum2>0],<colortype(506)><edgecolortype(507)>※Kamu akan menerima beast gear yang sama.<edgecolortype(0)><colortype(0)><br>,)><if([lnum3>0],<colortype(506)><edgecolortype(507)>※Inventaris beast gear akan melebihi kapasitas.<edgecolortype(0)><colortype(0)><br>,)>Pilih loot satu per satu."}
+{"key":"17677","src":"29873108d7ee8d01","status":"draft","text":"Tidak bisa mengambil semua.<br><if([lnum1>0],<colortype(506)><edgecolortype(507)>※Inventory item Crucible akan melebihi kapasitas.<edgecolortype(0)><colortype(0)><br>,)><if([lnum2>0],<colortype(506)><edgecolortype(507)>※Kamu akan menerima beast gear yang sama.<edgecolortype(0)><colortype(0)><br>,)><if([lnum3>0],<colortype(506)><edgecolortype(507)>※Inventory beast gear akan melebihi kapasitas.<edgecolortype(0)><colortype(0)><br>,)>Pilih loot satu per satu."}
 {"key":"17678","src":"69add2bf5601392d","status":"draft","text":"Ambil <ennoun(XBMItem,3,lnum1,1,1)>?"}
 {"key":"17679","src":"4ecc1b09ddb5ada9","status":"draft","text":"<colortype(508)><edgecolortype(509)>Tidak bisa mengambil <ennoun(XBMItem,3,lnum1,1,1)>. Kamu tidak boleh memiliki beast gear yang sama.<edgecolortype(0)><colortype(0)>"}
-{"key":"17680","src":"8119a70925f197a2","status":"draft","text":"Kamu tidak bisa membawa item Crucible lagi. Untuk mengambil <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu item dari inventarismu."}
+{"key":"17680","src":"8119a70925f197a2","status":"draft","text":"Kamu tidak bisa membawa item Crucible lagi. Untuk mengambil <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu item dari inventory-mu."}
 {"key":"17681","src":"ae67535dc8c70fb3","status":"draft","text":"Item Crucible Terpilih"}
 {"key":"17682","src":"2d6b86f6172abf26","status":"draft","text":"Kamu tidak bisa membawa beast gear lagi. Untuk mengambil <ennoun(XBMItem,3,lnum1,1,1)>, buang dulu satu beast gear lain."}
 {"key":"17683","src":"dfb84e57bc0a5b20","status":"draft","text":"Beast Gear Terpilih"}

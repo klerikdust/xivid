@@ -281,7 +281,7 @@ The story of a spell is told with a wink, in the voice of someone who collects m
 
 ## Actions & Traits window
 
-A tab has room for 172 pixels in the game's large font, about 16 letters. The names of main commands and extras, and the titles of their windows, stay in English: Inventory, Armoury Chest, Achievements, Duty Finder. So do the headings of the main menu and the tabs of Actions & Traits. What is inside them, such as commands, group headings, settings and descriptions, is Indonesian. A description that names a menu uses the English name: *Buka Duty Finder dari bagian Duty di menu utama*. As a common word it is Indonesian: *inventaris penuh*, *peta mini*, *potret*. These lines hold the English text in the corpus, so that the names are English on a client in any language. The names of general actions such as Sprint stay in English, because macros look them up by name. So do the terms players use for crafting and gathering (progress, quality, durability, collectable, soul crystal).
+A tab has room for 172 pixels in the game's large font, about 16 letters. The names of main commands and extras, and the titles of their windows, stay in English: Inventory, Armoury Chest, Achievements, Duty Finder. So do the headings of the main menu and the tabs of Actions & Traits. What is inside them, such as commands, group headings, settings and descriptions, is Indonesian. A description that names a menu uses the English name: *Buka Duty Finder dari bagian Duty di menu utama*. As a common word it is Indonesian: *peta mini*, *potret*; but inventory is always *inventory* (*inventory-mu penuh*). These lines hold the English text in the corpus, so that the names are English on a client in any language. The names of general actions such as Sprint stay in English, because macros look them up by name. So do the terms players use for crafting and gathering (progress, quality, durability, collectable, soul crystal).
 
 | English | Indonesian |
 |---|---|
@@ -332,6 +332,7 @@ A tab has room for 172 pixels in the game's large font, about 16 letters. The na
 | outfit, facewear | setelan, aksesori wajah |
 | types of gear, as a label: Head, Body, Hands, Legs, Feet, Ring, Shield, Armor, Accessories, Gladiator's Arm, Carpenter's Primary Tool | unchanged |
 | headgear | headgear |
+| title (of a player or a person) | title, everywhere: *title-mu*, *ber-title*, *Title Favorit*; never *gelar*, except *menggelar* (to hold an event) |
 | gear, armor in a sentence | perlengkapan, zirah |
 | weapon, arms | weapon, everywhere, also in dialogue, journals and quest titles: *weapon-mu*, *weapon relik*, *angkat weapon*, *pandai weapon*, *weapon api* (firearm), *ber-weapon* (armed), *memberi weapon kepada* (to arm); never *senjata* |
 | gender | gender on screens, jenis kelamin in talk |
@@ -382,17 +383,17 @@ A command is a verb without "me-", as on a button.
 | simulacrum | tiruan |
 | fiend, foe, comrades | makhluk jahat, musuh, rekan-rekan |
 | cave | gua |
-| Duty Roulette | Tugas Harian: "Tugas Harian: Leveling" |
-| Daily Challenge | PvP: "PvP: Frontline" |
-| Main Scenario | Skenario Utama, in a sentence "skenario utama" |
-| Alliance Raid, Chaotic Alliance Raid | Raid Aliansi, Raid Aliansi Chaotic, in a sentence "raid aliansi" |
+| Duty Roulette and the name of each roulette: Duty Roulette: High-level Dungeons, Main Scenario, Alliance Raids, Chocobo Race: Random, Casual Match | unchanged |
+| Daily Challenge: Frontline | unchanged |
+| Main Scenario, except as a roulette | Skenario Utama, in a sentence "skenario utama" |
+| Alliance Raid, Chaotic Alliance Raid, except as a roulette | Raid Aliansi, Raid Aliansi Chaotic, in a sentence "raid aliansi" |
 | quest battle, dungeon, trial, raid | unchanged; Raid Normal, Raid Savage, Raid Ultimate, Trial High-end |
 | level sync, item level sync | sinkron level, sinkron item level |
 | Explorer Mode, Silence Echo, World Visit | Mode Penjelajah, Echo Senyap, Kunjungan World |
 | Unrestricted Party, Minimum IL, Greed Only, Lootmaster | unchanged |
-| Limited Leveling Roulette | Tugas Harian Leveling Terbatas |
+| Limited Leveling Roulette | unchanged |
 | adventurer in need | Role Dibutuhkan |
-| casual, ranked, custom match | pertandingan santai, ranked, kustom |
+| casual, ranked, custom match in a sentence | pertandingan santai, ranked, kustom |
 
 ## Talk outside quests, cutscenes and shouts
 

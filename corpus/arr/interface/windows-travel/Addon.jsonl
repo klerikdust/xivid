@@ -18,7 +18,7 @@
 {"key":"8485","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
 {"key":"8486","src":"ad85b000c4e384a2","status":"draft","text":"Ishgard dan Sekitarnya"}
 {"key":"8487","src":"0e76960093379060","status":"draft","text":"Riwayat"}
-{"key":"8490","src":"47d93b0569d1f1e2","status":"draft","text":"Saat berada di kamar penginapan, kamu kini bisa memakai glamour dengan item yang bukan hanya dari inventaris, tapi juga yang disimpan di glamour dresser atau armoire.<br><br>Masuklah ke kamar pribadi, dan ganti gayamu dengan nyaman!"}
+{"key":"8490","src":"47d93b0569d1f1e2","status":"draft","text":"Saat berada di kamar penginapan, kamu kini bisa memakai glamour dengan item yang bukan hanya dari inventory, tapi juga yang disimpan di glamour dresser atau armoire.<br><br>Masuklah ke kamar pribadi, dan ganti gayamu dengan nyaman!"}
 {"key":"8491","src":"df9a9ab0c1685ef7","status":"draft","text":"Preferensi Tab"}
 {"key":"8493","src":"deef229ca349a89a","status":"draft","text":"Hapus Tujuan Terdaftar"}
 {"key":"8494","src":"bc34280b4d600b21","status":"draft","text":"Hapus <ennoun(PlaceName,3,<sheet(Aetheryte,lnum1,8)>,1,1)> sebagai tujuan <switch(lnum2,gratis security token,<if([gnum78==99],gratis PlayStation®Plus,gratis khusus platform)>,<if([gnum75==7],gratis Nintendo Switch Online,gratis khusus platform)>,favorit)>?"}

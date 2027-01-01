@@ -175,7 +175,7 @@
 {"key":"782","src":"80f891f4943474ce","status":"draft","text":"  Right Finger: <sheet(Item,lnum1,9)>"}
 {"key":"783","src":"d8ac6e09c0ba61f4","status":"draft","text":"  Left Finger: <sheet(Item,lnum1,9)>"}
 {"key":"788","src":"b2f1df41e54834e0","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dimasukkan ke Armoury Chest-mu."}
-{"key":"789","src":"945bf98877baa2b3","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditambahkan ke inventarismu."}
+{"key":"789","src":"945bf98877baa2b3","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditambahkan ke inventory-mu."}
 {"key":"794","src":"8ca4b51de5f6e20e","status":"draft","text":"Kamu mewarnai <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"795","src":"1e706efa6a7ce4e5","status":"draft","text":"Kamu menghapus warna dari <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"801","src":"12b3f1a3e924fd13","status":"draft","text":"Perubahan disimpan."}
@@ -477,18 +477,18 @@
 {"key":"1428","src":"3436e7d6e550182b","status":"draft","text":"Pencapaian dihapus dari daftar pantauanmu. <num(lnum1)>/<num(lnum2)>"}
 {"key":"1430","src":"c4adb246aad0037b","status":"draft","text":"Anggota party yang memegang guildleve untuk “<sheet(Leve,lnum1,0)>” menghilang. Duty dibatalkan."}
 {"key":"1431","src":"9bde61009fb3ebac","status":"draft","text":"“<sheet(Leve,lnum1,0)>” dibatalkan."}
-{"key":"1438","src":"7288849b08a2857d","status":"draft","text":"<kilo(lnum1,\\,)> crystal ditemukan di inventarismu."}
-{"key":"1439","src":"aa075eb50a715829","status":"draft","text":"<kilo(lnum3,\\,)> crystal ditemukan di inventaris <string(lstr1)>.<if([lnum4>0], =Kontrak ditangguhkan,)>"}
+{"key":"1438","src":"7288849b08a2857d","status":"draft","text":"<kilo(lnum1,\\,)> crystal ditemukan di inventory-mu."}
+{"key":"1439","src":"aa075eb50a715829","status":"draft","text":"<kilo(lnum3,\\,)> crystal ditemukan di inventory <string(lstr1)>.<if([lnum4>0], =Kontrak ditangguhkan,)>"}
 {"key":"1440","src":"73f15ff7b2af7a7f","status":"draft","text":"Mencari <ennoun(Item,3,lnum1,1,1)>..."}
 {"key":"1441","src":"b55e9c690768f713","status":"draft","text":"Total: <num(lnum1)> item ditemukan."}
 {"key":"1442","src":"32b55cc60c89785d","status":"draft","text":"Item tidak ditemukan."}
 {"key":"1443","src":"1495dc5bd5a72080","status":"draft","text":"Sedang dipakai di slot <string(lstr1)>."}
 {"key":"1444","src":"de85577c1a825dc3","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di bagian <string(lstr1)> pada Armoury Chest-mu."}
-{"key":"1445","src":"0b050b157abd97a4","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di tab <switch(lnum1,1,2,3,4,5,6,7,8,9,10)> inventarismu."}
-{"key":"1446","src":"65cc38e6ca11c9a6","status":"draft","text":"<kilo(lnum3,\\,)> item ditemukan di tab <switch(lnum2,1,2,3,4,5,6,7,8,9,10)> inventaris <string(lstr1)>.<if([lnum4>0], \\(Kontrak ditangguhkan\\),)>"}
+{"key":"1445","src":"0b050b157abd97a4","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di tab <switch(lnum1,1,2,3,4,5,6,7,8,9,10)> inventory-mu."}
+{"key":"1446","src":"65cc38e6ca11c9a6","status":"draft","text":"<kilo(lnum3,\\,)> item ditemukan di tab <switch(lnum2,1,2,3,4,5,6,7,8,9,10)> inventory <string(lstr1)>.<if([lnum4>0], \\(Kontrak ditangguhkan\\),)>"}
 {"key":"1447","src":"27f201c9e402b908","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di bagian <string(lstr1)> armoire."}
 {"key":"1448","src":"bb4db2433773c7bd","status":"draft","text":"Sedang dipakai di slot <string(lstr2)> oleh <string(lstr1)>.<if([lnum4>0], =Kontrak ditangguhkan,)>"}
-{"key":"1449","src":"1b77ab8103bf1457","status":"draft","text":"Inventaris crystal tidak bisa dicek di versi saat ini."}
+{"key":"1449","src":"1b77ab8103bf1457","status":"draft","text":"Inventory crystal tidak bisa dicek di versi saat ini."}
 {"key":"1450","src":"20377cb2e05ce615","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di tab <switch(lnum1,1,2,3,4,5,6,7,8,9,10)> tas pelanamu.<if([lnum3>0], =Kontrak ditangguhkan,)>"}
 {"key":"1451","src":"cf659e4e4602822f","status":"draft","text":"<kilo(lnum1,\\,)> item ditemukan di tas pelana."}
 {"key":"1452","src":"cf8f51451cfc5ab6","status":"draft","text":"<kilo(lnum1,\\,)> item ditemukan di Glamour Dresser."}
@@ -693,7 +693,7 @@
 {"key":"1855","src":"cf7e4f486801f191","status":"draft","text":"<kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,1,1)> diambil dari peti company."}
 {"key":"1856","src":"3fbc3a37dbef154c","status":"draft","text":"<kilo(lnum1,\\,)> gil diambil dari peti company."}
 {"key":"1857","src":"92b543b51c3a0f2a","status":"draft","text":"Nama kompartemen peti company [<num(lnum1)>] diubah menjadi “<sheet(FCChestName,lnum2,0)>”."}
-{"key":"1858","src":"edc2aa48fb30aeda","status":"draft","text":"Item yang tidak bisa ditumpuk dikembalikan ke inventarismu."}
+{"key":"1858","src":"edc2aa48fb30aeda","status":"draft","text":"Item yang tidak bisa ditumpuk dikembalikan ke inventory-mu."}
 {"key":"1859","src":"12f5fdd22a1e18a0","status":"draft","text":"Item yang tidak bisa ditumpuk dikembalikan ke peti company."}
 {"key":"1881","src":"a5d381b8e4a82cd6","status":"draft","text":"“<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>” telah dibubarkan."}
 {"key":"1882","src":"55f4f52e7df6ee83","status":"draft","text":"Company-mu kini berikrar setia kepada <sheet(GrandCompany,lnum1,0)>."}
@@ -983,7 +983,7 @@
 {"key":"2243","src":"22e161abfdcd435f","status":"draft","text":"Pintu tersegel terbuka."}
 {"key":"2244","src":"6f0ad04ec17fb84c","status":"draft","text":"Bonus <if([lnum1>0],<kilo(lnum1,\\,)> EXP dan ,)><kilo(lnum2,\\,)> gil diberikan karena mengisi role yang dibutuhkan."}
 {"key":"2245","src":"149982e40e319ecc","status":"draft","text":"Tidak bisa digunakan. Kamu harus mengaktifkan Allagan teleporter lain dulu."}
-{"key":"2246","src":"6009527e4311784e","status":"draft","text":"Bonus <if([lnum1>0],<kilo(lnum1,\\,)> EXP dan ,)><kilo(lnum2,\\,)> gil diberikan karena mengikuti Tugas Harian."}
+{"key":"2246","src":"6009527e4311784e","status":"draft","text":"Bonus <if([lnum1>0],<kilo(lnum1,\\,)> EXP dan ,)><kilo(lnum2,\\,)> gil diberikan karena mengikuti Duty Roulette."}
 {"key":"2247","src":"e938ba63f1919509","status":"draft","text":"Pengubah elemen kini bisa dioperasikan!"}
 {"key":"2248","src":"1f9a8169cdb20a74","status":"draft","text":"Decaying gourmand menandai mangsanya!"}
 {"key":"2249","src":"b5ee7b348899b5cc","status":"draft","text":"Decaying gourmand mulai melahap mangsanya!"}
@@ -1919,7 +1919,7 @@
 {"key":"3478","src":"2b4518965f3cf14b","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> memindahkan estate free company ke plot <num(lnum3)>, ward <num(lnum2)>, <ennoun(PlaceName,3,lnum1,1,1)>."}
 {"key":"3479","src":"fb9005e1ad5b7443","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> memindahkan estate bersama ke plot <num(lnum3)>, ward <num(lnum2)>, <ennoun(PlaceName,3,lnum1,1,1)>."}
 {"key":"3487","src":"4f4d94fd93652249","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dipindahkan ke gudangmu."}
-{"key":"3488","src":"c5cfa8fdb4893d90","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dipindahkan ke inventarismu."}
+{"key":"3488","src":"c5cfa8fdb4893d90","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dipindahkan ke inventory-mu."}
 {"key":"3491","src":"05a357c6ef891389","status":"draft","text":"Kamu menerapkan desain <ennoun(Item,3,lnum1,1,1)> pada partisi kosong."}
 {"key":"3492","src":"93109be5d8625a0d","status":"draft","text":"Desain dihapus dari partisi."}
 {"key":"3501","src":"6c3766041686c94f","status":"draft","text":"Kamu merasakan <ennoun(GatheringPointName,3,lnum1,1,1)> level <num(lnum2)> di arah <string(lstr3)>."}
@@ -2112,12 +2112,12 @@
 {"key":"3734","src":"210fe16f59596aca","status":"draft","text":"Anima di dalam <ennoun(Item,3,lnum1,1,1)> makin tangguh berkat kondensasi aether."}
 {"key":"3735","src":"21d53337ec6fcc44","status":"draft","text":"Anima di dalam <ennoun(Item,3,lnum1,1,1)> hampir tak tergoyahkan berkat kondensasi aether."}
 {"key":"3736","src":"e854287e67e062e2","status":"draft","text":"Penukaran tidak bisa diselesaikan. <head(<ennoun(Item,3,lnum1,1,1)>)> sedang dipakai."}
-{"key":"3737","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventaris tidak cukup."}
+{"key":"3737","src":"30fe0c925346d996","status":"draft","text":"Penukaran tidak bisa diselesaikan. Ruang inventory tidak cukup."}
 {"key":"3738","src":"a2fad1d2b3ae4510","status":"draft","text":"Penukaran tidak bisa diselesaikan. Salah satu dari <ennoun(Item,3,lnum1,1,1)> atau <ennoun(Item,3,lnum2,1,1)> sedang dipakai."}
 {"key":"3739","src":"43155d89d2d845a3","status":"draft","text":"Penukaran tidak bisa diselesaikan. Kamu hanya bisa punya satu <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"3740","src":"d4cbd11458b64891","status":"draft","text":"Penukaran tidak bisa diselesaikan. Kamu hanya bisa punya satu <ennoun(Item,3,lnum1,1,1)> atau <ennoun(Item,3,lnum2,1,1)>."}
 {"key":"3741","src":"187e25000ef6d308","status":"draft","text":"Crystal tidak bisa ditempa. Vitiated aether tidak cukup."}
-{"key":"3742","src":"1d2e413c459f760c","status":"draft","text":"Crystal tidak bisa ditempa. Ruang inventaris tidak cukup. "}
+{"key":"3742","src":"1d2e413c459f760c","status":"draft","text":"Crystal tidak bisa ditempa. Ruang inventory tidak cukup. "}
 {"key":"3743","src":"4fcd23194c0cee86","status":"draft","text":"Dengan bantuan crystal forge, kamu mengubah vitiated aether yang terkumpul di kettle menjadi <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>."}
 {"key":"3745","src":"0e65d168aceeaa60","status":"draft","text":"Kamu mendapat <num(lnum2)> <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"3750","src":"b8dff32d444f209d","status":"draft","text":"Kamu mengeluarkan <ennoun(Item,3,lnum1,1,1)> dari botol dan menguraikan misterinya.<br>Kamu mendapat <ennoun(EventItem,3,lnum2,1,1)>!"}
@@ -2161,8 +2161,8 @@
 {"key":"3840","src":"8062f44ac54a57ee","status":"draft","text":"<string(lstr1)> berikutnya yang dipanggil akan tampil dengan glamour <string(lstr2)>."}
 {"key":"3841","src":"9c03220826869cb5","status":"draft","text":"<string(lstr1)> berikutnya yang dipanggil akan tampil tanpa glamour."}
 {"key":"3845","src":"e58353eac5f269a6","status":"draft","text":"Pesan log untuk emote <if([lnum1==1],diaktifkan,dinonaktifkan)>."}
-{"key":"3846","src":"6fd18014259a4e41","status":"draft","text":"Gelar diubah menjadi <string(lstr1)>."}
-{"key":"3847","src":"7e815375541bd4ef","status":"draft","text":"Gelar dilepas."}
+{"key":"3846","src":"6fd18014259a4e41","status":"draft","text":"Title diubah menjadi <string(lstr1)>."}
+{"key":"3847","src":"7e815375541bd4ef","status":"draft","text":"Title dilepas."}
 {"key":"3849","src":"fb2d734bafe91d29","status":"draft","text":"Ukuran Demi-Bahamut diatur ke <switch(lnum1,S,M,L)>."}
 {"key":"3850","src":"8b47f23c16e92bd0","status":"draft","text":"Volume utama diatur ke <num(lnum1)>."}
 {"key":"3851","src":"791260f2b45a217f","status":"draft","text":"Volume BGM diatur ke <num(lnum1)>."}
@@ -2234,8 +2234,8 @@
 {"key":"3968","src":"bff4d469c2d854e0","status":"draft","text":"Glamour diterapkan pada perlengkapan <ennoun(ENpcResident,3,lnum1,1,1)>."}
 {"key":"3970","src":"de3c60b1fd6548c4","status":"draft","text":"Kamu mendapat <num(lnum1)> <ennoun(Item,3,lnum2,1,1)>."}
 {"key":"3973","src":"13823b9499403af3","status":"draft","text":"Item baru kini tersedia di butik Kasumi."}
-{"key":"3980","src":"9491930485e95a3d","status":"draft","text":"<num(lnum2)> <ennoun(Item,3,lnum1,1,1)> ditukar dengan <num(lnum4)> <ennoun(Item,3,lnum3,1,1)>.<br><head(<ennoun(Item,3,lnum3,1,1)>)> dibuang karena ruang inventaris tidak cukup."}
-{"key":"3981","src":"f5e4974031e33c77","status":"draft","text":"<num(lnum2)> <ennoun(Item,3,lnum1,1,1)> ditukar dengan <num(lnum4)> <ennoun(Item,3,lnum3,1,1)>.<br>Hanya <num(lnum5)> yang masuk ke inventaris karena ruang tidak cukup."}
+{"key":"3980","src":"9491930485e95a3d","status":"draft","text":"<num(lnum2)> <ennoun(Item,3,lnum1,1,1)> ditukar dengan <num(lnum4)> <ennoun(Item,3,lnum3,1,1)>.<br><head(<ennoun(Item,3,lnum3,1,1)>)> dibuang karena ruang inventory tidak cukup."}
+{"key":"3981","src":"f5e4974031e33c77","status":"draft","text":"<num(lnum2)> <ennoun(Item,3,lnum1,1,1)> ditukar dengan <num(lnum4)> <ennoun(Item,3,lnum3,1,1)>.<br>Hanya <num(lnum5)> yang masuk ke inventory karena ruang tidak cukup."}
 {"key":"3985","src":"dd36483168afdfbc","status":"draft","text":"Kamu mengumpulkan lima stempel dan mendapat kupo voucher!"}
 {"key":"3986","src":"faa7cd0b08db470b","status":"draft","text":"Kamu mendapat <num(lnum2)> poin skyward <sheet(ClassJob,lnum1,0)>."}
 {"key":"3987","src":"042c106ae66ebf85","status":"draft","text":"Kamu mendapat <if([lnum1==1],<ennoun(Item,3,lnum2,1,1)>,<kilo(lnum1,\\,)><if([lnum3==0],,\\(+<num(lnum3)>%\\))> <ennoun(Item,3,lnum2,1,1)>)>."}
@@ -2294,7 +2294,7 @@
 {"key":"4123","src":"1091355ec27c82c3","status":"draft","text":"Kamu tiba di sebuah pemandangan, tetapi pemandangan ini hanya bisa dicatat pada cuaca dan waktu tertentu."}
 {"key":"4126","src":"f9e24f8fd8799d85","status":"draft","text":"Ada <switch(lnum2,kemajuan,kemajuan besar,kemajuan luar biasa)> pada <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"4127","src":"a1d350447d44234a","status":"draft","text":"Ada <switch(lnum2,kemajuan,kemajuan besar,kemajuan luar biasa)> dalam penyelesaian <ennoun(Item,3,lnum1,1,1)>."}
-{"key":"4130","src":"964e37adb44e6aff","status":"draft","text":"Kamu mengambil <ennoun(Item,3,lnum1,1,1)> dari workshop dan memasukkannya ke inventarismu."}
+{"key":"4130","src":"964e37adb44e6aff","status":"draft","text":"Kamu mengambil <ennoun(Item,3,lnum1,1,1)> dari workshop dan memasukkannya ke inventory-mu."}
 {"key":"4131","src":"1afdb07ea1b0f10c","status":"draft","text":"Proyek company dihentikan."}
 {"key":"4135","src":"ca367d86223dac1b","status":"draft","text":"<head(<sheet(CompanyCraftDraft,lnum1,0)>)> dibuat.<br>Resep baru ditambahkan ke log crafting company."}
 {"key":"4145","src":"856d94a52f17d5b1","status":"draft","text":"Airship company No. <num(lnum2)> - <italic(1)><string(lstr1)><italic(0)> didaftarkan."}
@@ -2400,7 +2400,7 @@
 {"key":"4367","src":"4a1b6fd3e3da704e","status":"draft","text":"Perintah diterima. Melanjutkan ke tahap upacara berikutnya."}
 {"key":"4368","src":"dc0d480ed0b5eaf5","status":"draft","text":"Pengaturan upacara diterima. Menunggu pilihan pasanganmu..."}
 {"key":"4370","src":"b928faf77132ce19","status":"draft","text":"Pengaturan upacara <pcname(lnum1)> diterima."}
-{"key":"4371","src":"410172bff1b73ded","status":"draft","text":"Upacara tidak bisa diselesaikan. Ada peserta yang tidak hadir atau inventarisnya penuh. Jadwalkan ulang untuk lain hari."}
+{"key":"4371","src":"410172bff1b73ded","status":"draft","text":"Upacara tidak bisa diselesaikan. Ada peserta yang tidak hadir atau inventory-nya penuh. Jadwalkan ulang untuk lain hari."}
 {"key":"4372","src":"c4f296eddec5e883","status":"draft","text":"Perubahan dibatalkan."}
 {"key":"4373","src":"a27ecbdc16e6beda","status":"draft","text":"Upacara akan berakhir setelah kedua mempelai membunyikan eternity bell, atau setelah waktu tertentu."}
 {"key":"4376","src":"a3d1bea84336817f","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> menukar <ennoun(Item,3,lnum1,1,1)> dengan <ennoun(Item,3,lnum2,1,1)>."}
@@ -2420,11 +2420,11 @@
 {"key":"4403","src":"1fcf6bb8cb2f0131","status":"draft","text":"Catatan penyelesaian FATE ditambahkan untuk <ennoun(Item,3,lnum1,1,1)> - <sheet(BaseParam,lnum2,1)> +<num(lnum3)>."}
 {"key":"4404","src":"020c8fd83a9c115c","status":"draft","text":"Catatan penyelesaian leve ditambahkan untuk <ennoun(Item,3,lnum1,1,1)> - <sheet(BaseParam,lnum2,1)> +<num(lnum3)>."}
 {"key":"4405","src":"6c61916cd69c367e","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> hancur menjadi debu."}
-{"key":"4406","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
+{"key":"4406","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventory-mu penuh."}
 {"key":"4411","src":"a0ab20d8f0277a96","status":"draft","text":"Hunt mark <ennoun(BNpcName,3,lnum2,1,1)> dikalahkan! (<num(lnum3)>/<num(lnum4)>)"}
 {"key":"4412","src":"4054b87a7c6ed72d","status":"draft","text":"Tujuan <ennoun(Item,3,lnum1,1,1)> selesai!"}
 {"key":"4413","src":"042c106ae66ebf85","status":"draft","text":"Kamu mendapat <if([lnum1==1],<ennoun(Item,3,lnum2,1,1)>,<kilo(lnum1,\\,)><if([lnum3==0],,\\(+<num(lnum3)>%\\))> <ennoun(Item,3,lnum2,1,1)>)>."}
-{"key":"4415","src":"7b995c0ab7f167c2","status":"draft","text":"Kamu mendapat <ennoun(EventItem,3,lnum1,1,1)>.<br>Detail mark bisa dilihat kapan saja dengan menggunakan bill di tab Item Penting pada inventarismu."}
+{"key":"4415","src":"7b995c0ab7f167c2","status":"draft","text":"Kamu mendapat <ennoun(EventItem,3,lnum1,1,1)>.<br>Detail mark bisa dilihat kapan saja dengan menggunakan bill di tab Item Penting pada inventory-mu."}
 {"key":"4416","src":"c4766c481e72b812","status":"draft","text":"Kamu menghancurkan <ennoun(EventItem,3,lnum1,1,1)> dan membatalkan perburuan."}
 {"key":"4419","src":"b6a86aa664dfd8e4","status":"draft","text":"Perlengkapan retainer-mu cukup baik untuk mendapatkan hadiah yang lebih besar!"}
 {"key":"4420","src":"5e09891327e04f39","status":"draft","text":"<head(<ennoun(PlaceName,3,lnum2,1,1)>)> telah dikuasai <sheet(GrandCompany,lnum1,0)>!"}
@@ -2489,10 +2489,10 @@
 {"key":"4519","src":"5ddaab19af57b1c7","status":"draft","text":"Jumlah item di dalam peti akan dikurangi karena ada anggota party yang tidak berhak menerima semua hadiah."}
 {"key":"4524","src":"1f8985fa6578e213","status":"draft","text":"Item dilepas dari manekin."}
 {"key":"4528","src":"c3c541ad0d7e1ee4","status":"draft","text":"<head(<string(lstr1)>)> mendapat EXP dari venture yang ditugaskan lewat Companion App."}
-{"key":"4529","src":"b6a4edd6dc7405fb","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dikeluarkan dari <if([lnum3==0],inventaris,Armoury Chest)> dan disimpan sebagai glamour outfit <headall(<ennoun(Item,3,lnum2,1,1)>)>."}
+{"key":"4529","src":"b6a4edd6dc7405fb","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dikeluarkan dari <if([lnum3==0],inventory,Armoury Chest)> dan disimpan sebagai glamour outfit <headall(<ennoun(Item,3,lnum2,1,1)>)>."}
 {"key":"4533","src":"9f26443d33b9f1b1","status":"draft","text":"Pengaturan diperbarui."}
 {"key":"4534","src":"07d5092eb2a83930","status":"draft","text":"Proyeksi <ennoun(Item,3,lnum1,1,1)> ditambahkan ke glamour dresser-mu."}
-{"key":"4535","src":"9e91b82916e03c6e","status":"draft","text":"Sebagian <ennoun(Item,3,lnum1,1,1)> dikembalikan ke inventarismu."}
+{"key":"4535","src":"9e91b82916e03c6e","status":"draft","text":"Sebagian <ennoun(Item,3,lnum1,1,1)> dikembalikan ke inventory-mu."}
 {"key":"4547","src":"f1a6fa0b22db1ae7","status":"draft","text":"Potret ditautkan ke gear set."}
 {"key":"4548","src":"ffccb0cc08ca9b6e","status":"draft","text":"Tautan diperbarui."}
 {"key":"4549","src":"ff8ad17f05d7dc97","status":"draft","text":"Tautan potret ke gear set dilepas."}
@@ -2706,7 +2706,7 @@
 {"key":"5275","src":"5fdc85bdd458a2d1","status":"draft","text":"Atribut quickened anima telah dibagi ulang."}
 {"key":"5280","src":"32565e0d5876a2cd","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"5281","src":"02bdaebbf12a3877","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <num(lnum2)> <ennoun(Item,3,lnum1,1,1)>."}
-{"key":"5291","src":"ecc0167427d940e9","status":"draft","text":"Inventaris tidak cukup. <if([lnum2==1],<head(<ennoun(Item,3,lnum1,1,1)>)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> dimasukkan ke daftar loot."}
+{"key":"5291","src":"ecc0167427d940e9","status":"draft","text":"Inventory tidak cukup. <if([lnum2==1],<head(<ennoun(Item,3,lnum1,1,1)>)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> dimasukkan ke daftar loot."}
 {"key":"5295","src":"3a06720a52cbc02f","status":"draft","text":"Profil diperbarui."}
 {"key":"5296","src":"92f925bcaa4f3da0","status":"draft","text":"Kamu memasuki area PvP.<br>Jika kamu memakai soul crystal, pasif dan hotbar-mu<br>otomatis diganti ke versi PvP."}
 {"key":"5297","src":"4d0ad9ec393232f3","status":"draft","text":"Perubahan yang belum disimpan telah dihapus."}
@@ -2999,7 +2999,7 @@
 {"key":"5660","src":"3069e6ae63e7a95f","status":"draft","text":"Jumlah linkshell lintas world-mu melebihi yang bisa ditampilkan.<br>Pilih “Cross-world Linkshells” di menu Social untuk mengaturnya."}
 {"key":"5670","src":"bbac35d56cfe94d8","status":"draft","text":"Isi terbaru tas pelana chocobo-mu mungkin belum tampil. Buka tas pelana chocobo-mu untuk mengatasinya."}
 {"key":"5671","src":"d43e74f260641a55","status":"draft","text":"Isi terbaru glamour dresser-mu mungkin belum tampil. Buka glamour dresser-mu untuk mengatasinya."}
-{"key":"5672","src":"1f21afe209597cb8","status":"draft","text":"Isi terbaru inventaris retainer mungkin belum tampil. Panggil retainer-mu untuk mengatasinya."}
+{"key":"5672","src":"1f21afe209597cb8","status":"draft","text":"Isi terbaru inventory retainer mungkin belum tampil. Panggil retainer-mu untuk mengatasinya."}
 {"key":"5691","src":"cf8029787e2083d4","status":"draft","text":"<num(lnum1)> hasil ditemukan."}
 {"key":"5692","src":"3a66e2d9d70c0619","status":"draft","text":" <num(lnum1)> hasil ditemukan. <num(lnum2)> ditampilkan."}
 {"key":"5693","src":"7f406b7e22b165ba","status":"draft","text":"Tidak ada item yang cocok."}
@@ -3024,7 +3024,7 @@
 {"key":"5780","src":"afcfd60db5584252","status":"draft","text":"Pengaturan mata uang disimpan."}
 {"key":"5781","src":"31f02c30c39d54d9","status":"draft","text":"Perubahan dibuang."}
 {"key":"5782","src":"250ea6339e751d9a","status":"draft","text":"Selesaikan <num(lnum3)> kali lagi untuk memenuhi <if([lnum1==0],tujuan mingguan,<if([lnum1==1],tantangan minimog,tantangan ultimog)>)>."}
-{"key":"5785","src":"70ed8791e780edb7","status":"draft","text":"Pengaturan gelar disimpan."}
+{"key":"5785","src":"70ed8791e780edb7","status":"draft","text":"Pengaturan title disimpan."}
 {"key":"5786","src":"31f02c30c39d54d9","status":"draft","text":"Perubahan dibuang."}
 {"key":"5787","src":"8c27062f168c5088","status":"draft","text":"Kamu mencoba <ennoun(Glasses,3,lnum1,1,1)>."}
 {"key":"5790","src":"ae493e21cd43411d","status":"draft","text":"Pengaturan disimpan."}
@@ -3139,7 +3139,7 @@
 {"key":"7025","src":"9d9344ea1ed3f2b5","status":"draft","text":"Novice - Kamu bergabung dengan Novice Network."}
 {"key":"7026","src":"f6d6f5f11ff1112b","status":"draft","text":"Novice - Tidak ada input terdeteksi. Kamu keluar dari Novice Network."}
 {"key":"7027","src":"4b5fcd0cc2bcc84e","status":"draft","text":"Novice - Kamu bergabung dengan Novice Network.<br>Saat ini ada <num(lnum1)> <icon(78)>mentor (maks. 100) dan <num(lnum2)> <icon(77)>new adventurer/<icon(95)>returner (maks. 412) yang ikut.<br><br>Gunakan Player Search untuk menemukan new adventurer/returner dan mengundang mereka ke network.<br>Tidak ada batasan bahasa di channel ini."}
-{"key":"7028","src":"032282acb350d1d9","status":"draft","text":"Selamat! Kamu telah membuktikan pengetahuanmu tentang petualangan dan tidak perlu lagi menyandang gelar new adventurer!"}
+{"key":"7028","src":"032282acb350d1d9","status":"draft","text":"Selamat! Kamu telah membuktikan pengetahuanmu tentang petualangan dan tidak perlu lagi menyandang title new adventurer!"}
 {"key":"7029","src":"787558e22655fd5d","status":"draft","text":"Status New Adventurer/Returner dihapus. Sekarang kamu seorang mentor."}
 {"key":"7030","src":"e58a1971aa106496","status":"draft","text":"Novice - Kamu keluar dari Novice Network."}
 {"key":"7033","src":"9cd19481ea52223f","status":"draft","text":"Kamu mengundang <string(lstr1)> ke Novice Network."}
@@ -4529,7 +4529,7 @@
 {"key":"10819","src":"0ad0606ff787534d","status":"draft","text":"Stellar mission tersedia lewat exotablet-mu. Jangan lupa ambil bagian dalam misi cosmic exploration."}
 {"key":"10820","src":"5b1bd3f84887b09e","status":"draft","text":"Pekerjaan proyek akan segera berakhir. Cepat selesaikan tugasmu saat ini."}
 {"key":"10822","src":"4d1e82df8f3c79f6","status":"draft","text":"Batas waktu habis."}
-{"key":"10823","src":"7d6760c24583b8e1","status":"draft","text":"Inventarismu penuh."}
+{"key":"10823","src":"7d6760c24583b8e1","status":"draft","text":"Inventory-mu penuh."}
 {"key":"10824","src":"f3357a5af15a3a9f","status":"draft","text":"Kamu tidak punya umpan."}
 {"key":"10825","src":"92f1726ab93b2fda","status":"draft","text":"Tidak ada lagi titik gathering yang bisa kamu temukan di lokasi ini."}
 {"key":"10826","src":"674b1c36cf06f592","status":"draft","text":"Kamu kehabisan bahan crafting."}
@@ -5027,7 +5027,7 @@
 {"key":"11592","src":"7f2a7375a8220365","status":"draft","text":"Kamu merasakan angin kencang mendekat..."}
 {"key":"11594","src":"ddcc84818e71edf8","status":"draft","text":"Phantom hydra mengumpulkan energi..."}
 {"key":"11595","src":"5b340aaa10f99dbd","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>."}
-{"key":"11596","src":"77a95c6079a0ce92","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <num(lnum3)> dari <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> karena inventaris penuh."}
+{"key":"11596","src":"77a95c6079a0ce92","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <num(lnum3)> dari <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> karena inventory penuh."}
 {"key":"11598","src":"59ca09bf0d979150","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <kilo(lnum1,\\,)><if([lnum2==0],, \\(+<num(lnum2)>%\\))> MGP."}
 {"key":"11599","src":"edab0fcda7930d49","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <num(lnum3)> dari <kilo(lnum1,\\,)><if([lnum2==0],, \\(+<num(lnum2)>%\\))> MGP dan tidak bisa membawa lebih banyak lagi."}
 {"key":"11601","src":"924be8c86d5f16eb","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <num(lnum2)> <ennoun(Item,3,lnum1,1,1)>."}

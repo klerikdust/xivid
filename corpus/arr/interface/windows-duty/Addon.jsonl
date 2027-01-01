@@ -290,7 +290,7 @@
 {"key":"8602","src":"9e801c8e209f7c7e","status":"draft","text":"Levequest"}
 {"key":"8603","src":"1e125d82d167967d","status":"draft","text":"Hunting Log"}
 {"key":"8604","src":"84f8d54e92e6bfe6","status":"draft","text":"Hunting Log (GC)"}
-{"key":"8605","src":"8bc0ab302d205fed","status":"draft","text":"Tugas Harian"}
+{"key":"8605","src":"8bc0ab302d205fed","status":"draft","text":"Duty Roulette"}
 {"key":"8606","src":"1ffd33d0a7ff9a7d","status":"draft","text":"Guildhest"}
 {"key":"8607","src":"97e12692f9dcb892","status":"draft","text":"Dungeon"}
 {"key":"8608","src":"9d3e674e1c363b5f","status":"draft","text":"Trial"}
@@ -483,9 +483,9 @@
 {"key":"10177","src":"84b2348aca8f0db4","status":"draft","text":"Peserta Saat Ini:<br><num(lnum1)> mentor/<num(lnum2)> new adventurer/returner"}
 {"key":"10178","src":"d6b6b86eec9488a4","status":"draft","text":"Data tidak bisa diambil."}
 {"key":"10179","src":"6b4d6fc1d5b7070b","status":"draft","text":"Undang ke Novice Network"}
-{"key":"10180","src":"5937e3be17bf7241","status":"draft","text":"Kamu sekarang bisa menerima sertifikasi mentor.<br><br>Sebagai mentor, kamu diharapkan aktif melakukan hal berikut:<br><colortype(506)><edgecolortype(507)>1. Memberi saran bermain kepada new adventurer dan pemain lain.<br>2. Menjadi teladan dalam etika bermain.<br>3. Mengundang new adventurer ke Novice Network dan menjawab pertanyaan mereka di channel chat.<edgecolortype(0)><colortype(0)><br><br>Dengan sertifikasi mentor, kamu mendapat akses ke Novice Network dan Tugas Harian: Mentor, serta bonus EXP saat satu party dengan new adventurer.<br><br><colortype(500)><edgecolortype(501)>※Mentor bisa ikut di Novice Network apa pun status online-nya. Kamu juga bisa mendaftar Tugas Harian: Mentor, tetapi statusmu otomatis berubah menjadi “Mentor” setelah masuk instance.<br>※Perilaku mentor yang tidak pantas bisa dilaporkan.<edgecolortype(0)><colortype(0)>"}
+{"key":"10180","src":"5937e3be17bf7241","status":"draft","text":"Kamu sekarang bisa menerima sertifikasi mentor.<br><br>Sebagai mentor, kamu diharapkan aktif melakukan hal berikut:<br><colortype(506)><edgecolortype(507)>1. Memberi saran bermain kepada new adventurer dan pemain lain.<br>2. Menjadi teladan dalam etika bermain.<br>3. Mengundang new adventurer ke Novice Network dan menjawab pertanyaan mereka di channel chat.<edgecolortype(0)><colortype(0)><br><br>Dengan sertifikasi mentor, kamu mendapat akses ke Novice Network dan Duty Roulette: Mentor, serta bonus EXP saat satu party dengan new adventurer.<br><br><colortype(500)><edgecolortype(501)>※Mentor bisa ikut di Novice Network apa pun status online-nya. Kamu juga bisa mendaftar Duty Roulette: Mentor, tetapi statusmu otomatis berubah menjadi “Mentor” setelah masuk instance.<br>※Perilaku mentor yang tidak pantas bisa dilaporkan.<edgecolortype(0)><colortype(0)>"}
 {"key":"10181","src":"c5b10e33bd367bc8","status":"draft","text":"Setujui ketentuan dan jadi mentor."}
-{"key":"10182","src":"17f32c826c04b093","status":"draft","text":"Batalkan semua sertifikasi mentormu saat ini?<br>Dengan melepas status mentor, kamu kehilangan akses ke Novice Network dan Tugas Harian: Mentor, serta bonus EXP yang didapat saat satu party dengan new adventurer.<br><br><colortype(506)><edgecolortype(507)>Sertifikasi mentor tidak tersedia selama 30 hari setelah pembatalan.<edgecolortype(0)><colortype(0)>"}
+{"key":"10182","src":"17f32c826c04b093","status":"draft","text":"Batalkan semua sertifikasi mentormu saat ini?<br>Dengan melepas status mentor, kamu kehilangan akses ke Novice Network dan Duty Roulette: Mentor, serta bonus EXP yang didapat saat satu party dengan new adventurer.<br><br><colortype(506)><edgecolortype(507)>Sertifikasi mentor tidak tersedia selama 30 hari setelah pembatalan.<edgecolortype(0)><colortype(0)>"}
 {"key":"10183","src":"bbdf7f451add2e1e","status":"draft","text":"Setujui ketentuan dan lepas status mentor."}
 {"key":"10186","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
 {"key":"10187","src":"2525b6557d49d656","status":"draft","text":"Status online-mu akan diatur menjadi “Mentor”.<br>Pemain lain bisa mengenalimu sebagai mentor selama pengaturan ini aktif.<br><br>Sebagai mentor, kamu diharapkan aktif melakukan hal berikut:<br><colortype(506)><edgecolortype(507)>1. Memberi saran bermain kepada new adventurer dan pemain lain.<br>2. Menjadi teladan dalam etika bermain.<br>3. Mengundang new adventurer ke Novice Network dan menjawab pertanyaan mereka di channel chat.<edgecolortype(0)><colortype(0)><br><br><colortype(500)><edgecolortype(501)>※Perilaku mentor yang tidak pantas bisa dilaporkan.<edgecolortype(0)><colortype(0)>"}
@@ -610,8 +610,8 @@
 {"key":"13018","src":"0cde3b7980d5b802","status":"draft","text":"5: Selesaikan salah satu quest role melee DPS atau ranged DPS level <num(lnum1)>."}
 {"key":"13025","src":"73a77a9170324bc3","status":"draft","text":"Jangan tampilkan lagi."}
 {"key":"13026","src":"ad8457de7de2a3b3","status":"draft","text":"Peringatan: Jika sertifikasi mentor tidak diperpanjang selama periode perpanjangan, status mentormu dicabut dan kamu kehilangan akses ke fitur dan bonus khusus mentor. Pastikan memperpanjangnya tepat waktu."}
-{"key":"13030","src":"7b6d433bd2c838e7","status":"draft","text":"Tugas Harian Leveling Terbatas"}
-{"key":"13031","src":"a741a97835524862","status":"draft","text":"Batasi Tugas Harian ke duty dengan kesulitan yang sesuai level anggota party.<br><br>Duty yang dipilih berada dalam rentang delapan level dari anggota party berlevel terendah. Misalnya, jika level karakter terendah di party adalah 70, duty level 63 sampai 70 yang akan dipilih.<br><br>Syarat berikut harus dipenuhi untuk mengaktifkan opsi ini:<br>・Party memenuhi jumlah anggota minimum.<br>・Party memenuhi syarat masuk untuk dua duty atau lebih.<br><br><colortype(508)><edgecolortype(509)>※Hanya pengaturan leader party yang berlaku.<edgecolortype(0)><colortype(0)>"}
+{"key":"13030","src":"7b6d433bd2c838e7","status":"draft","text":"Limited Leveling Roulette"}
+{"key":"13031","src":"a741a97835524862","status":"draft","text":"Batasi Duty Roulette ke duty dengan kesulitan yang sesuai level anggota party.<br><br>Duty yang dipilih berada dalam rentang delapan level dari anggota party berlevel terendah. Misalnya, jika level karakter terendah di party adalah 70, duty level 63 sampai 70 yang akan dipilih.<br><br>Syarat berikut harus dipenuhi untuk mengaktifkan opsi ini:<br>・Party memenuhi jumlah anggota minimum.<br>・Party memenuhi syarat masuk untuk dua duty atau lebih.<br><br><colortype(508)><edgecolortype(509)>※Hanya pengaturan leader party yang berlaku.<edgecolortype(0)><colortype(0)>"}
 {"key":"13032","src":"d62dc71e56c947d1","status":"draft","text":"Panggil Striking Dummy"}
 {"key":"13033","src":"029f03b1b95284e2","status":"draft","text":"Singkirkan Striking Dummy"}
 {"key":"13038","src":"9e47728be59ce5ab","status":"draft","text":"Mode Penjelajah"}
@@ -740,7 +740,7 @@
 {"key":"102445","src":"e2b0e503c95a5026","status":"draft","text":"Mulai “<sheet(Fate,lnum1,0)>”?"}
 {"key":"102551","src":"1a2ea94fb72771ed","status":"draft","text":"Vote Pengeluaran"}
 {"key":"102578","src":"ba45e4fd5860c577","status":"draft","text":"Mundur dari duty lewat tombol Mundur atau membiarkan waktu habis akan membuatmu terkena penalti sementara, sehingga kamu tidak bisa mendaftar duty.<br>Lanjutkan?"}
-{"key":"102580","src":"8bc0ab302d205fed","status":"draft","text":"Tugas Harian"}
+{"key":"102580","src":"8bc0ab302d205fed","status":"draft","text":"Duty Roulette"}
 {"key":"102581","src":"bf3357ebba5179a2","status":"draft","text":"Role Dibutuhkan (<string(lstr1)>)"}
 {"key":"102582","src":"89572dfbad3dcfe4","status":"draft","text":"<colortype(500)><edgecolortype(501)>Item sudah diterima<edgecolortype(0)><colortype(0)>"}
 {"key":"102583","src":"fb6a1a4154dbdfb2","status":"draft","text":"Khusus <if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)> pemain<br> (<num(lnum2)> tank, <num(lnum3)> healer, <num(lnum4)> DPS)"}

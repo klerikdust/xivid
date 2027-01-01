@@ -100,7 +100,7 @@
 {"key":"2587","src":"b2c8f392ec1e9772","status":"draft","text":"Keluar Company"}
 {"key":"2588","src":"9d60841e0a7891df","status":"draft","text":"Periksa"}
 {"key":"2589","src":"ad9bd9ed6fc3aab7","status":"draft","text":"Master company tidak bisa keluar dari company."}
-{"key":"2592","src":"7e8cd2056da73a7f","status":"draft","text":"Gelar"}
+{"key":"2592","src":"7e8cd2056da73a7f","status":"draft","text":"Title"}
 {"key":"2593","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
 {"key":"2594","src":"8843dc012b8f49ba","status":"draft","text":"Rank ini tidak punya hak apa pun."}
 {"key":"2595","src":"0e2a58bf537ffe61","status":"draft","text":"Pengaturan Izin"}
@@ -310,7 +310,7 @@
 {"key":"6220","src":"c92f13888dd278b4","status":"draft","text":"Aktifkan/nonaktifkan grid snap."}
 {"key":"6221","src":"48ba013b2b194850","status":"draft","text":"Pindahkan objek yang dipilih."}
 {"key":"6222","src":"cfa01e54819acc4c","status":"draft","text":"Putar objek yang dipilih."}
-{"key":"6223","src":"bdf2e28c5a3bee17","status":"draft","text":"Masukkan objek yang dipilih ke inventaris."}
+{"key":"6223","src":"bdf2e28c5a3bee17","status":"draft","text":"Masukkan objek yang dipilih ke inventory."}
 {"key":"6224","src":"7764ac1578cfd35e","status":"draft","text":"Masukkan item yang dipilih ke gudang."}
 {"key":"6225","src":"7c9ef8a8be6b3169","status":"draft","text":"Lepas objek yang dipilih."}
 {"key":"6227","src":"70b608fe71528110","status":"draft","text":"Aktifkan Grid Snap"}
@@ -379,8 +379,8 @@
 {"key":"6304","src":"dc982304fe7bb375","status":"draft","text":"Bongkar Estate Hall"}
 {"key":"6305","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"6306","src":"d08af307ce97037f","status":"draft","text":"Tampilkan Bantuan"}
-{"key":"6307","src":"30dd76fe4be96348","status":"draft","text":"Komponen yang sudah dilepas tidak bisa dijual lagi.<br><colortype(508)><edgecolortype(509)>Item juga bisa hilang karena hal berikut:<br>  - Item dilepas oleh pemain lain<br>  - Kamu keluar atau dikeluarkan dari<br>  free company<br>  - Estate tidak lagi dibagikan<br>  - Estate dibongkar<edgecolortype(0)><colortype(0)><br><br>Komponen eksterior estate bisa dilepas kapan saja<br>dan dikembalikan ke inventarismu.<br>Memasang komponen eksterior baru akan otomatis<br>melepas komponen yang ada dan mengembalikannya<br>ke inventarismu juga.<br><br>Pilih “Konfirmasi” untuk menetapkan semua perubahan."}
-{"key":"6308","src":"c21e1f2e2b8c48a4","status":"draft","text":"Komponen yang sudah dilepas tidak bisa dijual lagi.<br><colortype(508)><edgecolortype(509)>Item juga bisa hilang karena hal berikut:<br>  - Item dilepas oleh pemain lain<br>  - Kamu keluar atau dikeluarkan dari<br>  free company<br>  - Estate tidak lagi dibagikan<br>  - Estate dibongkar<edgecolortype(0)><colortype(0)><br>Ini termasuk item yang dibeli di online store atau ditukar dengan kode promosi.<br><br>Perabot interior estate bisa dilepas kapan saja<br>dan dikembalikan ke inventarismu.<br><br>Pilih “Konfirmasi” untuk menetapkan semua perubahan."}
+{"key":"6307","src":"30dd76fe4be96348","status":"draft","text":"Komponen yang sudah dilepas tidak bisa dijual lagi.<br><colortype(508)><edgecolortype(509)>Item juga bisa hilang karena hal berikut:<br>  - Item dilepas oleh pemain lain<br>  - Kamu keluar atau dikeluarkan dari<br>  free company<br>  - Estate tidak lagi dibagikan<br>  - Estate dibongkar<edgecolortype(0)><colortype(0)><br><br>Komponen eksterior estate bisa dilepas kapan saja<br>dan dikembalikan ke inventory-mu.<br>Memasang komponen eksterior baru akan otomatis<br>melepas komponen yang ada dan mengembalikannya<br>ke inventory-mu juga.<br><br>Pilih “Konfirmasi” untuk menetapkan semua perubahan."}
+{"key":"6308","src":"c21e1f2e2b8c48a4","status":"draft","text":"Komponen yang sudah dilepas tidak bisa dijual lagi.<br><colortype(508)><edgecolortype(509)>Item juga bisa hilang karena hal berikut:<br>  - Item dilepas oleh pemain lain<br>  - Kamu keluar atau dikeluarkan dari<br>  free company<br>  - Estate tidak lagi dibagikan<br>  - Estate dibongkar<edgecolortype(0)><colortype(0)><br>Ini termasuk item yang dibeli di online store atau ditukar dengan kode promosi.<br><br>Perabot interior estate bisa dilepas kapan saja<br>dan dikembalikan ke inventory-mu.<br><br>Pilih “Konfirmasi” untuk menetapkan semua perubahan."}
 {"key":"6310","src":"7768906820e76a96","status":"draft","text":"Izin Bangunan"}
 {"key":"6312","src":"46c2813f1f284227","status":"draft","text":"Kamu akan membangun <sheet(HousingPreset,lnum1,0)>. Yakin ingin melanjutkan?"}
 {"key":"6313","src":"12ff21ddd61399c2","status":"draft","text":"Saat estate hall dibongkar, hanya izin bangunan yang bisa diselamatkan. Yakin ingin melanjutkan?"}

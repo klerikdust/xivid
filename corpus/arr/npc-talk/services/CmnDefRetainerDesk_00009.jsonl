@@ -171,7 +171,7 @@
 {"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_SCROLL_TRADE","src":"a519924fc6937caa","status":"draft","text":"Tukar 40 venture dengan <ennoun(Item,3,lnum1,1,1)>?"}
 {"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_SCROLL_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"TEXT_CMNDEFRETAINERDESK_00009_ASK_SCROLL_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
-{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_FULL_BAG","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
+{"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_FULL_BAG","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventory-mu penuh."}
 {"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_SHORTAGE_COIN","src":"b48e3abe9d7f312a","status":"draft","text":"Tidak bisa membeli <ennoun(Item,3,lnum1,1,1)>. Venture-mu tidak cukup."}
 {"key":"TEXT_CMNDEFRETAINERDESK_00009_SCROLL_SHORTAGE_EXCHANGE_GUIDE","src":"475d433ca3c312ad","status":"draft","text":"Kalau kamu punya venture promissory note, kamu bisa menukarnya dengan venture lewat Calamity salvager."}
 {"key":"TEXT_CMNDEFRETAINERDESK_00009_TRADE_TALK_01","src":"ae853f4301141580","status":"draft","text":"Kamu menukar 40 venture dengan <ennoun(Item,3,lnum1,1,1)>."}

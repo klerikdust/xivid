@@ -5,7 +5,7 @@
 {"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
 {"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_JALZAHN_000_030","src":"b724ffd72c866750","status":"draft","text":"Jadi? Saya tidak bisa mulai kalau Anda tidak meminjamkan weapon-nya."}
-{"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_SYSTEM_000_031","src":"2c8bbaf6972e2dca","status":"draft","text":"Pastikan relik yang ingin diperkuat ada di Armoury Chest atau inventaris sebelum kamu berbicara dengan Jalzahn."}
+{"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_SYSTEM_000_031","src":"2c8bbaf6972e2dca","status":"draft","text":"Pastikan relik yang ingin diperkuat ada di Armoury Chest atau inventory sebelum kamu berbicara dengan Jalzahn."}
 {"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_JALZAHN_000_040","src":"4323cd6f09da2bfe","status":"draft","text":"Hm, relik ini tampaknya belum dilapisi soulglaze. Kalau ingin memperkuatnya, bilang saja, dan akan saya tuntaskan."}
 {"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_SYSTEM_000_041","src":"4c2a2e5c33527e08","status":"draft","text":"Kalau ingin melapisi <ennoun(Item,3,lnum1,1,1)> dengan soulglaze, bicaralah dengan Jalzahn sambil memakai weapon itu, lalu pilih <colortype(500)><edgecolortype(501)>Pelapisan Soulglaze Weapon Relik Novus<edgecolortype(0)><colortype(0)>."}
 {"key":"TEXT_CMNDEFRELICWEAPON040TRADE_00208_JALZAHN_000_050","src":"8b301f6dd834f3a3","status":"draft","text":"Hm, sayangnya masih terlalu dini untuk melepas soulglaze-nya. Perjalanan Anda masih agak panjang sebelum energi jiwa di dalam relik ini selaras sepenuhnya."}

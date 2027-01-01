@@ -12,7 +12,7 @@
 {"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_RET_TALK_00","src":"83ce99a804f5bec6","status":"draft","text":"Operasinya berhasil! Ini hadiahmu, dan jangan dengarkan siapa pun yang bilang kau tidak pantas menerimanya."}
 {"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_RET_SUCCESS_SYSTEM_TALK_00","src":"0ccf5ba8f1f66e24","status":"draft","text":"Kamu akan keluar dari instance setelah semua anggota party mengambil hadiahnya."}
 {"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_RET_FAIL_TALK_00","src":"f4550a4b657a62c2","status":"draft","text":"Wah, wah. Sepertinya tasmu penuh."}
-{"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_RET_FAIL_SYSTEM_TALK_00","src":"f38a539517e36895","status":"draft","text":"Kosongkan ruang di inventarismu, lalu bicara lagi dengan battlewarden untuk menerima hadiahmu."}
+{"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_RET_FAIL_SYSTEM_TALK_00","src":"f38a539517e36895","status":"draft","text":"Kosongkan ruang di inventory-mu, lalu bicara lagi dengan battlewarden untuk menerima hadiahmu."}
 {"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_AFTER_RWD_TALK_00","src":"3b5b8c138d4608ff","status":"draft","text":"Tidak lihat aku sibuk mengurus rekan-rekanmu? Aku tak punya waktu mengobrol."}
 {"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_AFTER_RWD_MENU_TITLE","src":"291ec007248af931","status":"draft","text":"Pergi tanpa party-mu?"}
 {"key":"TEXT_CMNBHTREWARDLV020ST0003_00025_AFTER_RWD_MENU_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}

@@ -2,7 +2,7 @@
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_001","src":"aba580e8fd4412ea","status":"draft","text":"Saya sangat menantikan hari ketika Anda memerlukan bantuan saya."}
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_010","src":"e38243b8ac583662","status":"draft","text":"Selamat siang, <if(gnum4,Nona,Tuan yang budiman)>. Semoga Anda dan kekasih Anda selalu sehat."}
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_011","src":"a3746e66d3d5ca97","status":"draft","text":"Seperti yang mungkin Anda ketahui, tugas saya mengawasi pembaruan janji pasangan yang telah mendaftarkan hari jadinya di Sanctum of the Twelve. Kalau Anda memerlukan bantuan saya, jangan sungkan untuk meminta."}
-{"key":"TEXT_CTSETCREWEDDING_00531_SYSTEM_000_012","src":"2f243fa0493e7ff7","status":"draft","text":"Untuk mendaftarkan hari jadimu, kamu dan pasanganmu harus berada dalam satu party dengan eternity ring kalian di inventaris."}
+{"key":"TEXT_CTSETCREWEDDING_00531_SYSTEM_000_012","src":"2f243fa0493e7ff7","status":"draft","text":"Untuk mendaftarkan hari jadimu, kamu dan pasanganmu harus berada dalam satu party dengan eternity ring kalian di inventory."}
 {"key":"TEXT_CTSETCREWEDDING_00531_Q1_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
 {"key":"TEXT_CTSETCREWEDDING_00531_A1_000_000","src":"cda0ffaa1fa634b4","status":"draft","text":"Daftarkan hari jadimu."}
 {"key":"TEXT_CTSETCREWEDDING_00531_A1_000_001","src":"523d43215a80e431","status":"draft","text":"Tanyakan tentang hari jadi di Sanctum."}
@@ -17,7 +17,7 @@
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_030","src":"2ea90d833dacd2dc","status":"draft","text":"Entah yang pertama atau yang kelima puluh, hari jadi sebuah ikatan abadi adalah tonggak yang penting."}
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_031","src":"fec44b688fb46687","status":"draft","text":"Dan untuk merayakan peristiwa seagung itu, kami percaya setiap pasangan berbahagia yang melangkah di aula Sanctum pantas menghidupkan kembali hari indah saat mereka mengikrarkan kesetiaan."}
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_032","src":"abdd388cf08ddc23","status":"draft","text":"Tentu saja, upacaranya tidak harus <italic(1)>persis<italic(0)> seperti dahulu. Semua sarana kami siap Anda gunakan, supaya upacaranya bisa sesederhana atau semewah yang Anda inginkan."}
-{"key":"TEXT_CTSETCREWEDDING_00531_SYSTEM_000_033","src":"2f243fa0493e7ff7","status":"draft","text":"Untuk mendaftarkan hari jadimu, kamu dan pasanganmu harus berada dalam satu party dengan eternity ring kalian di inventaris."}
+{"key":"TEXT_CTSETCREWEDDING_00531_SYSTEM_000_033","src":"2f243fa0493e7ff7","status":"draft","text":"Untuk mendaftarkan hari jadimu, kamu dan pasanganmu harus berada dalam satu party dengan eternity ring kalian di inventory."}
 {"key":"TEXT_CTSETCREWEDDING_00531_SYSTEM_000_034","src":"215bceddef339c4b","status":"draft","text":"Kalau mendaftar, kamu bisa merayakan hari jadimu pada atau setelah tanggal yang terukir di eternity ring-mu."}
 {"key":"TEXT_CTSETCREWEDDING_00531_HAWUBAJIHRI_000_041","src":"c571255229477b2f","status":"draft","text":"Selamat siang, <if(gnum4,Nona,Tuan yang budiman)>. Semoga Anda dan kekasih Anda selalu sehat. Apakah Anda memerlukan bantuan saya?"}
 {"key":"TEXT_CTSETCREWEDDING_00531_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}

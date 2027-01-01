@@ -408,7 +408,7 @@
 {"key":"847","src":"d6eafe8235910042","status":"draft","text":"Unduh"}
 {"key":"848","src":"865e89de78d94c74","status":"draft","text":"Unggah"}
 {"key":"851","src":"38a2540754512a3e","status":"draft","text":"Simpan cadangan pengaturan sistem lokal seperti UI, suara, makro, dan lainnya ke server.<br>※Resolusi layar, kualitas grafis, perangkat input, dan pengaturan lain yang bergantung pada lingkungan bermain saat ini tidak akan disimpan."}
-{"key":"852","src":"71ca84e6d6234a3c","status":"draft","text":"Simpan cadangan pengaturan karakter lokal, tata letak HUD, hotbar, gear set, dan lainnya ke server.<br>※Pengaturan urutan item dan data lokasi inventaris tidak akan disimpan.<if([gnum78==99],<br>※Untuk remote play\\, hanya ukuran dan tata letak HUD yang disimpan.,)>"}
+{"key":"852","src":"71ca84e6d6234a3c","status":"draft","text":"Simpan cadangan pengaturan karakter lokal, tata letak HUD, hotbar, gear set, dan lainnya ke server.<br>※Pengaturan urutan item dan data lokasi inventory tidak akan disimpan.<if([gnum78==99],<br>※Untuk remote play\\, hanya ukuran dan tata letak HUD yang disimpan.,)>"}
 {"key":"855","src":"a227b6ad9390a15c","status":"draft","text":"Fitur ini tidak tersedia di free trial."}
 {"key":"856","src":"37795c19a4d8cbbc","status":"draft","text":"Server sedang sangat padat. Coba lagi nanti."}
 {"key":"857","src":"d6eafe8235910042","status":"draft","text":"Unduh"}
