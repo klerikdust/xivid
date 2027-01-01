@@ -1,3 +1,6 @@
+> [!WARNING]
+> **AI-assisted plugin, with human review & supervision. Translations are still drafts.**
+
 <p align="center">
   <img src="src/Xivid.Plugin/images/icon.png" width="160" alt="ikon plugin xivid">
 </p>
