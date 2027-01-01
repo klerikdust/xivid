@@ -241,7 +241,7 @@
 {"key":"3911","src":"a8cb993868e3bcad","status":"draft","text":"Efektivitas skill brazen meningkat. Peluang skill meticulous tidak mengurangi integrity juga meningkat."}
 {"key":"3912","src":"23a02740e7c28873","status":"draft","text":"Tekad memenuhi hati dan damage yang diberikan meningkat."}
 {"key":"3914","src":"6a858e4f24afa1b2","status":"draft","text":"Damage yang diberikan meningkat dan HP pulih secara bertahap."}
-{"key":"3915","src":"da55cd44cc767648","status":"draft","text":"Senjata telah dilumuri racun dengan penuh cinta."}
+{"key":"3915","src":"da55cd44cc767648","status":"draft","text":"Weapon telah dilumuri racun dengan penuh cinta."}
 {"key":"3917","src":"d9bcd435e51a709f","status":"draft","text":"Jantung sedikit berdebar karena mulai menyukai Honey B. Lovely. Menerima damage berkala."}
 {"key":"3918","src":"c6fc6ba18a887f8b","status":"draft","text":"Jantung berdebar karena tertarik pada Honey B. Lovely. Menerima damage berkala."}
 {"key":"3919","src":"f5a9ddd7c1295e47","status":"draft","text":"Jantung berdebar kencang karena cinta mati pada Honey B. Lovely. Menerima damage berkala."}
@@ -261,7 +261,7 @@
 {"key":"3934","src":"6092d4a0ed5e50d3","status":"draft","text":"Diracuni oleh Honey B. Lovely. Ledakan akan terpicu saat efek ini habis."}
 {"key":"3935","src":"1323b98993f7cbb9","status":"draft","text":"Resistansi Poison berkurang drastis."}
 {"key":"3936","src":"6f8678c4b27720f8","status":"draft","text":"Diperkuat oleh daya hidup drone."}
-{"key":"3937","src":"cd28cc8f20ebbcc8","status":"draft","text":"Senjata telah dilumuri racun berferomon dengan penuh cinta."}
+{"key":"3937","src":"cd28cc8f20ebbcc8","status":"draft","text":"Weapon telah dilumuri racun berferomon dengan penuh cinta."}
 {"key":"3938","src":"a3b3091896b5600c","status":"draft","text":"Sudut efek serangan berputar berikutnya akan menjadi tiga kali lipat."}
 {"key":"3939","src":"4f956ea904121888","status":"draft","text":"Sudut efek serangan berputar berikutnya akan menjadi lima kali lipat."}
 {"key":"3940","src":"d8083e4677281c6f","status":"draft","text":"Racun menyebar ke seluruh tubuh, dan akan melumpuhkan setelah waktu tertentu."}
@@ -602,7 +602,7 @@
 {"key":"4336","src":"1a06ea822b8fd030","status":"draft","text":"Menjadi sasaran serangan yang datang. Akan dihantam rune axe saat efek ini habis."}
 {"key":"4337","src":"1a06ea822b8fd030","status":"draft","text":"Menjadi sasaran serangan yang datang. Akan dihantam rune axe saat efek ini habis."}
 {"key":"4338","src":"9c55dd5dfc5566fd","status":"draft","text":"Menjadi sasaran serangan yang datang. Akan dihantam holy lance saat efek ini habis."}
-{"key":"4339","src":"84d9f4d5eb64d71c","status":"draft","text":"Melepaskan seluruh kekuatan senjata."}
+{"key":"4339","src":"84d9f4d5eb64d71c","status":"draft","text":"Melepaskan seluruh kekuatan weapon."}
 {"key":"4340","src":"ec7b0161becd8cbf","status":"draft","text":"Tidak bisa bergerak."}
 {"key":"4341","src":"d9a9a566950fbc32","status":"draft","text":"Kecepatan gerak berkurang."}
 {"key":"4342","src":"06fbed2238de5f88","status":"draft","text":"Kutukan harta curian telah bekerja."}
@@ -712,7 +712,7 @@
 {"key":"4455","src":"81f6a2a8d3801eca","status":"draft","text":"Resistansi elemen api meningkat."}
 {"key":"4456","src":"d2d49be41462c809","status":"draft","text":"Resistansi elemen petir berkurang drastis."}
 {"key":"4457","src":"7327a6ef4f873e9f","status":"draft","text":"Gagal mencuri aether lezat membangkitkan amarah murni yang empuk."}
-{"key":"4458","src":"1d3940841b35cf4e","status":"draft","text":"Memanfaatkan senjata untuk meningkatkan potensi serangan."}
+{"key":"4458","src":"1d3940841b35cf4e","status":"draft","text":"Memanfaatkan weapon untuk meningkatkan potensi serangan."}
 {"key":"4459","src":"4639be42782f238f","status":"draft","text":"Siap memainkan sisi yang dipilih."}
 {"key":"4460","src":"cc5d801f42fe6558","status":"draft","text":"Terbakar Disco Infernal dan dihukum untuk berpose keren saat efek ini habis. Berpose di luar lampu sorot akan menimbulkan damage."}
 {"key":"4461","src":"47b6725a55ddd0f4","status":"draft","text":"Terbakar Disco Infernal dan dihukum untuk berpose keren saat efek ini habis. Bila tidak berdiri sendirian di bawah lampu sorot saat berpose, kamu akan menerima damage."}
@@ -1125,7 +1125,7 @@
 {"key":"5316","src":"dfea9c0489690468","status":"draft","text":"Kebal terhadap sebagian besar serangan sihir untuk satu serangan."}
 {"key":"5317","src":"53bf59c77a12c5a1","status":"draft","text":"Berubah menjadi katak yang sangat ajaib, tetapi tetap saja tidak bisa menggunakan skill."}
 {"key":"5318","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
-{"key":"5319","src":"dc59868af8def34c","status":"draft","text":"Manuver senjata yang sangat efektif menangkal damage."}
+{"key":"5319","src":"dc59868af8def34c","status":"draft","text":"Manuver weapon yang sangat efektif menangkal damage."}
 {"key":"5320","src":"9afcc529b1fc39af","status":"draft","text":"Kulit yang membatu menyerap damage."}
 {"key":"5321","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"5322","src":"5b21ae93c03410c5","status":"draft","text":"Kelemahan elemen telah terungkap. Damage dari skill phantom elemen api meningkat."}
@@ -1235,10 +1235,10 @@
 {"key":"5500","src":"0a3b257d9f1d1c25","status":"draft","text":"Menerima damage berkala elemen es."}
 {"key":"5501","src":"b773040d0f75b364","status":"draft","text":"Menerima damage berkala."}
 {"key":"5531","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
-{"key":"5532","src":"55df7de919ab4a0a","status":"draft","text":"Memegang bell dari persediaan senjata tersegel."}
-{"key":"5533","src":"f4c452c69ff69f92","status":"draft","text":"Memegang blade dari persediaan senjata tersegel."}
-{"key":"5534","src":"fa5427eb7485d82a","status":"draft","text":"Memegang bow dari persediaan senjata tersegel."}
-{"key":"5535","src":"c1944dd3964522c2","status":"draft","text":"Memegang harp dari persediaan senjata tersegel."}
+{"key":"5532","src":"55df7de919ab4a0a","status":"draft","text":"Memegang bell dari persediaan weapon tersegel."}
+{"key":"5533","src":"f4c452c69ff69f92","status":"draft","text":"Memegang blade dari persediaan weapon tersegel."}
+{"key":"5534","src":"fa5427eb7485d82a","status":"draft","text":"Memegang bow dari persediaan weapon tersegel."}
+{"key":"5535","src":"c1944dd3964522c2","status":"draft","text":"Memegang harp dari persediaan weapon tersegel."}
 {"key":"5536","src":"c00feff6c0204905","status":"draft","text":"Damage yang diterima dari <colortype(500)><edgecolortype(501)>Sullen Gaze<edgecolortype(0)><colortype(0)> meningkat."}
 {"key":"5537","src":"4c2b89f09f7c2e15","status":"draft","text":"Damage yang diterima dari <colortype(500)><edgecolortype(501)>Ireful Gaze<edgecolortype(0)><colortype(0)> meningkat."}
 {"key":"5541","src":"1a06897b57a8956c","status":"draft","text":"Terluka secara fisik dan menerima damage tambahan dari <colortype(500)><edgecolortype(501)>White Antilight<edgecolortype(0)><colortype(0)>."}

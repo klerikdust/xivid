@@ -9,7 +9,7 @@
 {"key":"TEXT_HEAVNA103_01582_TODO_02","src":"9864d28a6a2116dd","status":"draft","text":"Bicara dengan Alphinaud."}
 {"key":"TEXT_HEAVNA103_01582_BUTLER01582_000_000","src":"13a3b6c2b5edb635","status":"draft","text":"Adapun tujuan kita berikutnya..."}
 {"key":"TEXT_HEAVNA103_01582_ALPHINAUD_000_001","src":"42dd5864ee1a4f28","status":"draft","text":"Mungkin sebaiknya kita putuskan bersama. Ada apa lagi di sekitar sini?"}
-{"key":"TEXT_HEAVNA103_01582_BUTLER01582_000_002","src":"ddf7d41da9d2b8cd","status":"draft","text":"Di sebelah barat ada Skysteel Manufactory, tempat para insinyur kami merancang dan membuat senjata untuk melawan naga. Holy Stables, tempat chocobo dilatih untuk perang, juga ada di arah sana."}
+{"key":"TEXT_HEAVNA103_01582_BUTLER01582_000_002","src":"ddf7d41da9d2b8cd","status":"draft","text":"Di sebelah barat ada Skysteel Manufactory, tempat para insinyur kami merancang dan membuat weapon untuk melawan naga. Holy Stables, tempat chocobo dilatih untuk perang, juga ada di arah sana."}
 {"key":"TEXT_HEAVNA103_01582_BUTLER01582_000_003","src":"ecf176fd122c1436","status":"draft","text":"Di sebelah timur laut ada Congregation of Our Knights Most Heavenly, sedangkan di tenggara...yah... Sebaiknya Anda menghindari daerah itu."}
 {"key":"TEXT_HEAVNA103_01582_ALPHINAUD_000_004","src":"5a275dd7c5f6e174","status":"draft","text":"Kenapa begitu?"}
 {"key":"TEXT_HEAVNA103_01582_BUTLER01582_000_005","src":"bf45db52e102a89d","status":"draft","text":"Saya...saya khawatir para kesatria kami tak bisa menjamin keselamatan Anda di tingkat paling bawah, Tuan Alphinaud..."}
@@ -59,7 +59,7 @@
 {"key":"TEXT_HEAVNA103_01582_HONOROIT_000_046","src":"547e2b02d56ff011","status":"draft","text":"Ah, mohon jangan hiraukan saya, <if(gnum4,Nona,Tuan)>."}
 {"key":"TEXT_HEAVNA103_01582_EDMONT_000_050","src":"695a2d47cfc61376","status":"draft","text":"Jadi, Tuan Alphinaud─apakah Ishgard sesuai dengan harapan Anda?"}
 {"key":"TEXT_HEAVNA103_01582_ALPHINAUD_000_051","src":"8b35ca5d35adf0c1","status":"draft","text":"Bayanganku tak ada apa-apanya dibandingkan kenyataannya. Di setiap langkah kurasakan beratnya sejarah seribu tahun...dan ketika langkah itu membawaku melewati bekas amukan wyvern di Foundation, aku mengerti betapa mudahnya sejarah itu berakhir dengan tragedi."}
-{"key":"TEXT_HEAVNA103_01582_EDMONT_000_052","src":"690f0d031fa9954c","status":"draft","text":"Serangan itu menghancurkan─korbannya...tak terkatakan. Para wyvern tidak pandang bulu. Laki-laki dan perempuan tak bersenjata...bahkan anak-anak pun tidak diampuni."}
+{"key":"TEXT_HEAVNA103_01582_EDMONT_000_052","src":"690f0d031fa9954c","status":"draft","text":"Serangan itu menghancurkan─korbannya...tak terkatakan. Para wyvern tidak pandang bulu. Laki-laki dan perempuan tak ber-weapon...bahkan anak-anak pun tidak diampuni."}
 {"key":"TEXT_HEAVNA103_01582_EDMONT_000_053","src":"bdac30cf4239041a","status":"draft","text":"Ser Aymeric telah memerintahkan para kesatrianya memperkuat pertahanan, dan setiap keluarga bangsawan diminta membantu semampunya. Banyak yang harus dikerjakan, tapi sayangnya kami kekurangan tenaga."}
 {"key":"TEXT_HEAVNA103_01582_ALPHINAUD_000_054","src":"db14d81a455be92a","status":"draft","text":"Mungkin kami bisa membantu, Tuanku? Setelah semua yang Anda lakukan untuk kami, kami menyambut setiap kesempatan membalas kebaikan Anda."}
 {"key":"TEXT_HEAVNA103_01582_EDMONT_000_055","src":"c68aa083f25383fd","status":"draft","text":"Itu...tawaran yang sangat murah hati, Tuan Alphinaud."}

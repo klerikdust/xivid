@@ -1,6 +1,6 @@
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_SEASONREWARD2_000_000","src":"399df4da904718b1","status":"draft","text":"Ah, ini baru serigala haus darah, <if(gnum4,ratu,raja)> kawanan! Kalau kau membawa Wolf Collar-mu, biar kulepas dari leher kekarmu itu dan kutukar dengan hadiah."}
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_MENU_000_000","src":"4b6fd35afd659ca5","status":"draft","text":"Apa yang mau kamu lakukan?"}
-{"key":"TEXT_REGSEAPVPSEASONTICKET_00438_MENU_000_001","src":"0bc0b1f16c3497c2","status":"draft","text":"Tukar dengan senjata. (10 collar)"}
+{"key":"TEXT_REGSEAPVPSEASONTICKET_00438_MENU_000_001","src":"0bc0b1f16c3497c2","status":"draft","text":"Tukar dengan weapon. (10 collar)"}
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_MENU_000_002","src":"e2395f0b67492a15","status":"draft","text":"Tukar dengan Wolf Marks. (1 collar)"}
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_MENU_000_003","src":"a18ce59607c327cb","status":"draft","text":"Tanya tentang Wolf Collar."}
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_MENU_000_004","src":"d62d5a38472fbd70","status":"draft","text":"Pergi."}
@@ -12,4 +12,4 @@
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_SYSTEM_002_000","src":"5edd6cbcdb88170e","status":"draft","text":"Transaksi dibatalkan."}
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_SEASONREWARD2_003_000","src":"10be4396dbcf9fa1","status":"draft","text":"Wolf Collar itu bukti kehebatanmu. Dibagikan di akhir season Feast, berdasarkan rating-mu."}
 {"key":"TEXT_REGSEAPVPSEASONTICKET_00438_SEASONREWARD2_003_001","src":"bb69eea9f5361c90","status":"draft","text":"Jumlah collar yang kaudapat tergantung tier-mu di akhir season. Makin tinggi tier-nya, makin banyak dapatnya. Jadi keluarkan cakar dan taringmu, lalu cabik dan koyak jalanmu menuju kejayaan!"}
-{"key":"TEXT_REGSEAPVPSEASONTICKET_00438_SEASONREWARD2_003_002","src":"97431e29b52c0e7c","status":"draft","text":"Ingat, Wolf Collar bukan cuma pajangan. Di sini kau bisa menukarnya dengan Wolf Marks dan senjata. Collar-mu kurang untuk barang yang kauincar? Jadilah lapar, dan rebut lebih banyak di season depan."}
+{"key":"TEXT_REGSEAPVPSEASONTICKET_00438_SEASONREWARD2_003_002","src":"97431e29b52c0e7c","status":"draft","text":"Ingat, Wolf Collar bukan cuma pajangan. Di sini kau bisa menukarnya dengan Wolf Marks dan weapon. Collar-mu kurang untuk barang yang kauincar? Jadilah lapar, dan rebut lebih banyak di season depan."}

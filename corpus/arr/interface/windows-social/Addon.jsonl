@@ -1,7 +1,7 @@
 {"key":"292","src":"ef02d5ab1198620f","status":"draft","text":"Syarat Pencarian"}
 {"key":"296","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
 {"key":"299","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
-{"key":"300","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
+{"key":"300","src":"3094851745d4be7e","status":"draft","text":"Blacklist"}
 {"key":"302","src":"9fd728c66c9a256b","status":"draft","text":"Tambah"}
 {"key":"303","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"304","src":"b6bd25f93b9af49c","status":"draft","text":"Daftar ini kosong."}
@@ -23,18 +23,18 @@
 {"key":"345","src":"9fd728c66c9a256b","status":"draft","text":"Tambah"}
 {"key":"346","src":"c1c1009d3f37ec05","status":"draft","text":"Perbarui"}
 {"key":"347","src":"19cad59cc37af75a","status":"draft","text":"Tambah Pemain ke Daftar Blacklist"}
-{"key":"348","src":"c27003879357b961","status":"draft","text":"Tambah Pemain ke Daftar Teman"}
+{"key":"348","src":"c27003879357b961","status":"draft","text":"Tambah Pemain ke Friend List"}
 {"key":"349","src":"4280e4ad57cbcfcf","status":"draft","text":"Taruh pemain online paling atas."}
-{"key":"410","src":"b8f8c8667761fdd0","status":"draft","text":"Linkshell"}
+{"key":"410","src":"b8f8c8667761fdd0","status":"draft","text":"Linkshells"}
 {"key":"412","src":"6f202f54a7b2d8fe","status":"draft","text":"Daftar"}
 {"key":"413","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"416","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
 {"key":"418","src":"e556285552ae2ec9","status":"draft","text":"Bhs."}
-{"key":"780","src":"25521701981e1ad3","status":"draft","text":"Emote"}
-{"key":"960","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
-{"key":"961","src":"ce64ffc939bf162d","status":"draft","text":"Daftar Teman"}
-{"key":"962","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
-{"key":"963","src":"4438d1ae0c587770","status":"draft","text":"Cari Pemain"}
+{"key":"780","src":"25521701981e1ad3","status":"draft","text":"Emotes"}
+{"key":"960","src":"e6ca9d0036c8414d","status":"draft","text":"Party Members"}
+{"key":"961","src":"ce64ffc939bf162d","status":"draft","text":"Friend List"}
+{"key":"962","src":"3094851745d4be7e","status":"draft","text":"Blacklist"}
+{"key":"963","src":"4438d1ae0c587770","status":"draft","text":"Player Search"}
 {"key":"966","src":"34d56a9f6ce84bfb","status":"draft","text":"<icon2(8)><icon2(10)> Subperintah  <icon2(11)> Tambah ke Daftar Blacklist"}
 {"key":"1165","src":"0e76960093379060","status":"draft","text":"Riwayat"}
 {"key":"1166","src":"7a1f2a83aca9a081","status":"draft","text":"Favorit"}
@@ -73,12 +73,12 @@
 {"key":"2112","src":"4a415c2fe8279e53","status":"draft","text":"Pasang Perabot"}
 {"key":"2113","src":"776ab306df531dc1","status":"draft","text":"Pasang/Angkat Perabot"}
 {"key":"2118","src":"e584cb030e28409d","status":"draft","text":"Perumahan II"}
-{"key":"2120","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"2120","src":"76f5ad6722c4fc79","status":"draft","text":"Housing"}
 {"key":"2121","src":"5a6dda27a23badd1","status":"draft","text":"Perumahan tidak tersedia."}
 {"key":"2554","src":"e22820fcf5cd90e3","status":"draft","text":"Topik"}
 {"key":"2555","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
 {"key":"2557","src":"38da1505ca837328","status":"draft","text":"Aktivitas"}
-{"key":"2559","src":"43b7c75d56f02a88","status":"draft","text":"Jurnal"}
+{"key":"2559","src":"43b7c75d56f02a88","status":"draft","text":"Journal"}
 {"key":"2560","src":"d5d0a30b517e3bea","status":"draft","text":"Kalender"}
 {"key":"2561","src":"22b99db15e3d67ce","status":"draft","text":"Serikat"}
 {"key":"2562","src":"f1a921b46cf0ba9f","status":"draft","text":"<sheet(GrandCompany,lnum1,0)><br> <colortype(lnum3)>\\<Reputasi: <sheet(FCReputation,lnum2,4)>><colortype(0)>"}
@@ -141,7 +141,7 @@
 {"key":"2642","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"2643","src":"8fdac69c6fe9cdbc","status":"draft","text":"Dibekukan"}
 {"key":"2646","src":"a0b2af5c741021c8","status":"draft","text":"Tidak ada slogan."}
-{"key":"2647","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"2647","src":"76f5ad6722c4fc79","status":"draft","text":"Housing"}
 {"key":"2648","src":"5a6dda27a23badd1","status":"draft","text":"Perumahan tidak tersedia."}
 {"key":"2649","src":"2e9ff4038b4d652b","status":"draft","text":"Tentukan rank anggota ini."}
 {"key":"2650","src":"744ae3270196100a","status":"draft","text":"Kenaikan/Penurunan Rank"}
@@ -267,7 +267,7 @@
 {"key":"3694","src":"e9ad19d05e22822b","status":"draft","text":"Pengambilan Barang Estate"}
 {"key":"3696","src":"68376c71298eef5d","status":"draft","text":"Ambil <ennoun(Item,3,lnum1,1,1)>?"}
 {"key":"3697","src":"c9bef9d78c92d588","status":"draft","text":"Tidak ada item yang bisa diambil."}
-{"key":"3698","src":"d8e7b869e0fc7a84","status":"draft","text":"Slot Inventaris Kosong: <num(lnum1)>"}
+{"key":"3698","src":"d8e7b869e0fc7a84","status":"draft","text":"Slot Inventory Kosong: <num(lnum1)>"}
 {"key":"3699","src":"4e0a4062b8b04a0d","status":"draft","text":"Item Dimiliki: <num(lnum1)>"}
 {"key":"4130","src":"16eaa0cc3e582c74","status":"draft","text":"Papan Company"}
 {"key":"4131","src":"9f8a6824be2da2c8","status":"draft","text":"Aktivitas Terbaru"}
@@ -601,20 +601,20 @@
 {"key":"11730","src":"e7299f6e56eab8c0","status":"draft","text":"Rank Tim"}
 {"key":"11731","src":"698291cac2ed8203","status":"draft","text":"Rank tim ditentukan oleh rating tim saat ini.<br>Rank naik dan turun mengikuti rating tim."}
 {"key":"11732","src":"c15527b19b99ad57","status":"draft","text":"Season"}
-{"key":"11733","src":"dc4754fc0f7c32ae","status":"draft","text":"“Season” adalah jangka waktu tertentu saat pertandingan PvP resmi<br>untuk tim dan solo diadakan. Hanya pertandingan ranked yang diikuti<br>selama season yang memengaruhi rating PvP kamu.<br>Tim dengan peringkat tertinggi di akhir season mendapat<br>hadiah khusus.<br>Rating dan peringkat tim direset di akhir setiap season.<br>Jadwal season dan informasi peringkat bisa dilihat di<br><colortype(500)><edgecolortype(501)>Tim PvP<edgecolortype(0)><colortype(0)> pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>."}
+{"key":"11733","src":"dc4754fc0f7c32ae","status":"draft","text":"“Season” adalah jangka waktu tertentu saat pertandingan PvP resmi<br>untuk tim dan solo diadakan. Hanya pertandingan ranked yang diikuti<br>selama season yang memengaruhi rating PvP kamu.<br>Tim dengan peringkat tertinggi di akhir season mendapat<br>hadiah khusus.<br>Rating dan peringkat tim direset di akhir setiap season.<br>Jadwal season dan informasi peringkat bisa dilihat di<br><colortype(500)><edgecolortype(501)>PvP Team<edgecolortype(0)><colortype(0)> pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>."}
 {"key":"11734","src":"6bcbac8f213922ae","status":"draft","text":"Pengelolaan Tim"}
-{"key":"11735","src":"cc901d6b28136412","status":"draft","text":"Informasi tim, termasuk status anggota saat ini, bisa dilihat<br>di <colortype(500)><edgecolortype(501)>Tim PvP<edgecolortype(0)><colortype(0)> pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>."}
+{"key":"11735","src":"cc901d6b28136412","status":"draft","text":"Informasi tim, termasuk status anggota saat ini, bisa dilihat<br>di <colortype(500)><edgecolortype(501)>PvP Team<edgecolortype(0)><colortype(0)> pada <colortype(500)><edgecolortype(501)>menu utama<edgecolortype(0)><colortype(0)>."}
 {"key":"11736","src":"7972047e0aa3de6e","status":"draft","text":"Mengundang Pemain"}
 {"key":"11737","src":"9ee4a4ea3a88e367","status":"draft","text":"Untuk mengundang pemain ke tim PvP, jadikan dia target lalu pilih<br><colortype(500)><edgecolortype(501)>Undang ke Tim PvP<edgecolortype(0)><colortype(0)> dari subperintah. Pemain itu akan bergabung<br>dengan tim setelah menyetujui undangan. Untuk mengundang pemain<br>dari World lain ke tim PvP kamu, kamu harus lebih dulu berada<br>dalam party lintas world bersamanya.<br><br>Anggota tim PvP dikeluarkan dengan cara yang sama seperti<br>mengundang, tetapi pilih <colortype(500)><edgecolortype(501)>Keluarkan dari Tim PvP<edgecolortype(0)><colortype(0)> dari<br>subperintah setelah pemain itu menjadi target.<br><br><colortype(506)><edgecolortype(507)>* Hanya leader atau subleader tim PvP yang bisa mengundang dan mengeluarkan anggota.<edgecolortype(0)><colortype(0)>"}
 {"key":"11738","src":"c84a82cbd1cb2c6a","status":"draft","text":"Izin Anggota"}
-{"key":"11739","src":"9d85e6e206ecf203","status":"draft","text":"Beberapa tindakan tim, seperti mengubah nama tim atau memperbarui<br>lambang tim, memerlukan izin. Izin ini hanya diberikan<br>kepada leader dan subleader tim. Subleader tim bisa<br>ditunjuk oleh leader lewat subperintah di daftar anggota pada<br>jendela Tim PvP."}
+{"key":"11739","src":"9d85e6e206ecf203","status":"draft","text":"Beberapa tindakan tim, seperti mengubah nama tim atau memperbarui<br>lambang tim, memerlukan izin. Izin ini hanya diberikan<br>kepada leader dan subleader tim. Subleader tim bisa<br>ditunjuk oleh leader lewat subperintah di daftar anggota pada<br>jendela PvP Team."}
 {"key":"11740","src":"dab31d143ba716c6","status":"draft","text":"Membubarkan/Keluar dari Tim"}
-{"key":"11741","src":"99bd15d952fd847c","status":"draft","text":"Untuk membubarkan tim, leader harus lebih dulu memilih <colortype(500)><edgecolortype(501)>Bubarkan<br>Tim<edgecolortype(0)><colortype(0)> di bagian <colortype(500)><edgecolortype(501)>Status<edgecolortype(0)><colortype(0)> pada jendela Tim PvP. Lebih dari separuh<br>anggota tim lalu harus menyetujui pembubaran sebelum<br>dijalankan.<br><br>Untuk keluar dari tim PvP, anggota harus memilih <colortype(500)><edgecolortype(501)>Keluar dari Tim<edgecolortype(0)><colortype(0)>, juga<br>di bagian <colortype(500)><edgecolortype(501)>Status<edgecolortype(0)><colortype(0)> pada jendela Tim PvP. Setelah keluar,<br>anggota itu tidak lagi punya akses ke fungsi<br>yang terkait dengan tim PvP lamanya."}
+{"key":"11741","src":"99bd15d952fd847c","status":"draft","text":"Untuk membubarkan tim, leader harus lebih dulu memilih <colortype(500)><edgecolortype(501)>Bubarkan<br>Tim<edgecolortype(0)><colortype(0)> di bagian <colortype(500)><edgecolortype(501)>Status<edgecolortype(0)><colortype(0)> pada jendela PvP Team. Lebih dari separuh<br>anggota tim lalu harus menyetujui pembubaran sebelum<br>dijalankan.<br><br>Untuk keluar dari tim PvP, anggota harus memilih <colortype(500)><edgecolortype(501)>Keluar dari Tim<edgecolortype(0)><colortype(0)>, juga<br>di bagian <colortype(500)><edgecolortype(501)>Status<edgecolortype(0)><colortype(0)> pada jendela PvP Team. Setelah keluar,<br>anggota itu tidak lagi punya akses ke fungsi<br>yang terkait dengan tim PvP lamanya."}
 {"key":"11742","src":"8452936d44386b11","status":"draft","text":"Pengalihan Leader Otomatis"}
 {"key":"11743","src":"545092d8e0b65a09","status":"draft","text":"Jika leader tidak online selama lebih dari 90 hari (termasuk jika<br>karakternya dihapus), subleader tim PvP akan otomatis<br>dijadikan leader. Jika tim tidak punya<br>subleader, posisi leader akan diberikan kepada<br>anggota yang paling dulu bergabung dengan tim."}
 {"key":"11744","src":"4d0f49bd321aec63","status":"draft","text":"Pembubaran Otomatis"}
 {"key":"11745","src":"7cb444161956e883","status":"draft","text":"Tim PvP akan otomatis dibubarkan jika tidak ada anggota yang login selama lebih dari 90 hari (waktu Bumi)."}
-{"key":"11750","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
+{"key":"11750","src":"8a807ef4bb41f5c4","status":"draft","text":"PvP Team"}
 {"key":"11754","src":"2941539348e482e4","status":"draft","text":"Rating Terbaik"}
 {"key":"11755","src":"953f25e89d079d77","status":"draft","text":"Tier Terbaik"}
 {"key":"11756","src":"928cb4dde428ef98","status":"draft","text":"Anggota: Online <num(lnum1)>/Total <num(lnum2)>"}
@@ -669,7 +669,7 @@
 {"key":"11822","src":"3ca9f87cc16b6cba","status":"draft","text":"Keluar dari tim akan mereset jumlah pertandingan individu. Hanya leader tim yang bisa membubarkan tim."}
 {"key":"11823","src":"761e248383a4a9de","status":"draft","text":"※Tim PvP akan otomatis dibubarkan jika tidak ada anggota yang login selama lebih dari 90 hari (waktu Bumi)."}
 {"key":"11889","src":"6c0e90cff7e23f24","status":"draft","text":"Periode Pendaftaran"}
-{"key":"12110","src":"403d847a4d04308b","status":"draft","text":"Linkshell Lintas World"}
+{"key":"12110","src":"403d847a4d04308b","status":"draft","text":"Cross-world Linkshells"}
 {"key":"12112","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"12115","src":"d806eefbe30c0d09","status":"draft","text":"<colortype(506)><edgecolortype(507)>Linkshell dengan kurang dari 2 anggota akan otomatis dibubarkan jika tidak ada anggota baru dalam 24 jam (waktu Bumi).<br>(<if([lnum3>0],Waktu habis. Linkshell akan segera dibubarkan.,Sisa Waktu:<if([lnum1>0], <num(lnum1)>h,)><if([lnum2==0],<if([lnum1==0], Kurang dari 1m,)>, <num(lnum2)>m)>)>)<edgecolortype(0)><colortype(0)>"}
 {"key":"12116","src":"acb077ad95dc8199","status":"draft","text":"Perbarui daftar anggota."}
@@ -731,7 +731,7 @@
 {"key":"12189","src":"5d9bf7c32239d844","status":"draft","text":"<colortype(506)><edgecolortype(507)>Batas CWLS aktif terlampaui. Sebagian CWLS kini nonaktif.<edgecolortype(0)><colortype(0)>"}
 {"key":"12190","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"12193","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
-{"key":"12800","src":"d29df442024c8da6","status":"draft","text":"Fellowship"}
+{"key":"12800","src":"d29df442024c8da6","status":"draft","text":"Fellowships"}
 {"key":"12802","src":"b9eeb29d219c6d94","status":"draft","text":"Buat Fellowship"}
 {"key":"12803","src":"20f14d0ca3dbf895","status":"draft","text":"Kamu tidak tergabung di fellowship mana pun."}
 {"key":"12804","src":"78c9d9f6ace0e9b8","status":"draft","text":"Mencari..."}
@@ -739,7 +739,7 @@
 {"key":"12806","src":"6e142c24f2b673c9","status":"draft","text":"Tanda baca berikut boleh digunakan:<br><colortype(508)><edgecolortype(509)>'<nbsp>. , : ; ! ? & - _<edgecolortype(0)><colortype(0)><br>• Spasi/garis bawah ganda tidak boleh digunakan.<br>• Nama tidak boleh diawali atau diakhiri spasi.<br>• Nama tidak boleh hanya terdiri dari tanda baca."}
 {"key":"12807","src":"17b7d6e37699e963","status":"draft","text":"Salin Nama Fellowship"}
 {"key":"12808","src":"70a2f71edb875f95","status":"draft","text":"Jika kamu keluar sekarang, semua perubahan akan hilang. Lanjutkan?"}
-{"key":"12809","src":"d29df442024c8da6","status":"draft","text":"Fellowship"}
+{"key":"12809","src":"d29df442024c8da6","status":"draft","text":"Fellowships"}
 {"key":"12811","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
 {"key":"12812","src":"f96d9861b002d746","status":"draft","text":"Papan Pesan"}
 {"key":"12813","src":"1044a4c056d0d685","status":"draft","text":"Anggota"}
@@ -750,7 +750,7 @@
 {"key":"12819","src":"439f17bb397f5730","status":"draft","text":"Ubah Nama Fellowship"}
 {"key":"12820","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
 {"key":"12821","src":"eb814be3ca3b78c0","status":"draft","text":"Utama"}
-{"key":"12824","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
+{"key":"12824","src":"3094851745d4be7e","status":"draft","text":"Blacklist"}
 {"key":"12825","src":"34e108c0896d0158","status":"draft","text":"Tampilan"}
 {"key":"12826","src":"475513d36619321b","status":"draft","text":"Bubarkan Fellowship"}
 {"key":"12827","src":"f2a9142052ab7a95","status":"draft","text":"Bubarkan"}
@@ -834,7 +834,7 @@
 {"key":"12930","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"12931","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"12932","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"12933","src":"8becd1d0694c30b6","status":"draft","text":"Pencari Fellowship"}
+{"key":"12933","src":"8becd1d0694c30b6","status":"draft","text":"Fellowship Finder"}
 {"key":"12935","src":"9159df8cf289fa4c","status":"draft","text":"Nama Fellowship"}
 {"key":"12936","src":"4d0076e6b4c71059","status":"draft","text":"Aktivitas"}
 {"key":"12937","src":"b25031e25d454b7d","status":"draft","text":"Perekrut"}
@@ -882,7 +882,7 @@
 {"key":"12992","src":"b79cac926e0b2e34","status":"draft","text":"Bantuan"}
 {"key":"12993","src":"6f12a288275d63d1","status":"draft","text":"Bantuan Fellowship"}
 {"key":"12995","src":"6f12a288275d63d1","status":"draft","text":"Bantuan Fellowship"}
-{"key":"12997","src":"43700c6beea1e5b5","status":"draft","text":"Bantuan Pencari Fellowship"}
+{"key":"12997","src":"43700c6beea1e5b5","status":"draft","text":"Bantuan Fellowship Finder"}
 {"key":"13300","src":"6fc0be64ae3be5b9","status":"draft","text":"Hapus <string(lstr1)> dari daftar blacklist fellowship?"}
 {"key":"13301","src":"1f8145b03fab7225","status":"draft","text":"Keluarkan <string(lstr1)> dari fellowship?"}
 {"key":"13302","src":"82c1010a906802aa","status":"draft","text":"Jadikan <string(lstr1)> master fellowship?"}
@@ -946,30 +946,30 @@
 {"key":"14834","src":"09f2cea9d21f10a1","status":"draft","text":"Hapus dari Daftar Mute"}
 {"key":"14835","src":"1c05bc0b33cf9510","status":"draft","text":"<string(lstr1)> akan didaftarkan ke daftar mute. Pesan dari karakter ini tidak akan ditampilkan lagi.<br><colortype(506)><edgecolortype(507)>※Daftar mute hanya disimpan secara lokal.<br>※Untuk menyembunyikan model karakter ini selain pesannya, tambahkan ke daftar blacklist.<edgecolortype(0)><colortype(0)>"}
 {"key":"14836","src":"f6f068808ca6528d","status":"draft","text":"Hapus <string(lstr1)> dari daftar mute?"}
-{"key":"14837","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Mute"}
+{"key":"14837","src":"af8854ce17d2e57c","status":"draft","text":"Mute List"}
 {"key":"14839","src":"0541b20cd4266fe5","status":"draft","text":"Pesan dari karakter di daftar mute tidak akan ditampilkan."}
 {"key":"14840","src":"baaca6bf81062f78","status":"draft","text":"Pesan dari karakter di daftar blacklist tidak akan ditampilkan. Model karakternya juga akan disembunyikan."}
 {"key":"15094","src":"7fc3b69fdfd8f461","status":"draft","text":"Edit Komentar Pencarian"}
-{"key":"16062","src":"e0f4c5b4bb7d1522","status":"draft","text":"Editor Filter Kata"}
+{"key":"16062","src":"e0f4c5b4bb7d1522","status":"draft","text":"Editor Term Filter"}
 {"key":"16064","src":"8f29c7a73b56da83","status":"draft","text":"Kata yang Difilter"}
 {"key":"16066","src":"ca5d2912327dee37","status":"draft","text":"Log Chat yang Difilter"}
 {"key":"16067","src":"bb7234ec12451361","status":"draft","text":"Daftarkan"}
 {"key":"16068","src":"c1c1009d3f37ec05","status":"draft","text":"Perbarui"}
 {"key":"16069","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"16070","src":"f258b6aabeb28cb1","status":"draft","text":"Daftar Filter Kata"}
+{"key":"16070","src":"f258b6aabeb28cb1","status":"draft","text":"Daftar Term Filter"}
 {"key":"16072","src":"9c2a7a534a2874e5","status":"draft","text":"Sembunyikan pesan yang berisi kata pilihanmu."}
-{"key":"16073","src":"4f57b6c100d34eba","status":"draft","text":"Hapus Filter Kata"}
+{"key":"16073","src":"4f57b6c100d34eba","status":"draft","text":"Hapus Term Filter"}
 {"key":"16074","src":"34df8f29306f3761","status":"draft","text":"Menerapkan filter ke: <string(lstr1)>"}
-{"key":"16075","src":"2c6b960047271b76","status":"draft","text":"Aktifkan Filter Kata"}
-{"key":"16076","src":"12d81646ca5a1313","status":"draft","text":"Pengaturan Filter Kata"}
-{"key":"16077","src":"12d81646ca5a1313","status":"draft","text":"Pengaturan Filter Kata"}
+{"key":"16075","src":"2c6b960047271b76","status":"draft","text":"Aktifkan Term Filter"}
+{"key":"16076","src":"12d81646ca5a1313","status":"draft","text":"Pengaturan Term Filter"}
+{"key":"16077","src":"12d81646ca5a1313","status":"draft","text":"Pengaturan Term Filter"}
 {"key":"16079","src":"4b5d1ebfce54b8ad","status":"draft","text":"Tampilan Log Chat saat Filter Diterapkan"}
 {"key":"16080","src":"1fd2462cd45c1e26","status":"draft","text":"Tampilkan nomor filter kata yang berlaku."}
 {"key":"16081","src":"fce6efc6bf843b3d","status":"draft","text":"Sembunyikan seluruh pesan yang terkena."}
 {"key":"16082","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"16083","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"16084","src":"5db4e27b5427bd94","status":"draft","text":"“<string(lstr2)>” akan dihapus dari Daftar Filter Kata. Lanjutkan?"}
-{"key":"16085","src":"1fbc0a2ed6a786d7","status":"draft","text":"(Pesan tidak bisa ditampilkan karena Filter Kata <num(lnum1)>.)"}
+{"key":"16084","src":"5db4e27b5427bd94","status":"draft","text":"“<string(lstr2)>” akan dihapus dari Daftar Term Filter. Lanjutkan?"}
+{"key":"16085","src":"1fbc0a2ed6a786d7","status":"draft","text":"(Pesan tidak bisa ditampilkan karena Term Filter <num(lnum1)>.)"}
 {"key":"16086","src":"f4f493b843f6e9b6","status":"draft","text":"Daftarkan Kata yang Difilter"}
 {"key":"16087","src":"751a23ae20cdab02","status":"draft","text":"Edit Kata yang Difilter"}
 {"key":"16100","src":"7bfdee809babf9e6","status":"draft","text":"Atur resolusi aset UI.<br>Beberapa widget HUD, jendela, atau ikon skill bisa berubah sesuai pengaturan yang dipilih.<br>※Game harus dimulai ulang sebelum perubahan diterapkan.<br><br>Standar<br>Render aset UI dengan pengaturan resolusi HD atau Full HD.<br><br>Tinggi<br>Render aset UI dengan pengaturan resolusi WQHD atau 4K."}
@@ -1068,7 +1068,7 @@
 {"key":"16423","src":"44fe298d190e096c","status":"draft","text":"Gaya yang dipilih sedang digunakan."}
 {"key":"16424","src":"6572818170ed14bc","status":"draft","text":"Ubah interior ke <string(lstr1)>.<br><colortype(506)><edgecolortype(507)>※Semua perabot yang terpasang akan dipindahkan ke penyimpanan.<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>※Perubahan gaya interior mungkin perlu waktu sampai selesai.<edgecolortype(0)><colortype(0)>"}
 {"key":"16425","src":"a04dd6fbbd002d71","status":"draft","text":"Status Desain"}
-{"key":"102450","src":"59285755195f3bcd","status":"draft","text":"Profil PvP"}
+{"key":"102450","src":"59285755195f3bcd","status":"draft","text":"PvP Profile"}
 {"key":"102637","src":"9d3cab2b5efed4ea","status":"draft","text":"Fokus"}
 {"key":"102638","src":"d60b8785cdcd0bad","status":"draft","text":"Mencari"}
 {"key":"102639","src":"92340695899bd2d8","status":"draft","text":"Aktif"}

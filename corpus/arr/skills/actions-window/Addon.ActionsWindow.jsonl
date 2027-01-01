@@ -1,18 +1,18 @@
-{"key":"680","src":"eda38f24b06e4e59","status":"draft","text":"Skill & Pasif"}
-{"key":"683","src":"ff8059dc6752afdd","status":"draft","text":"Skill"}
-{"key":"685","src":"e0ab4adb01b26f98","status":"draft","text":"Pasif"}
-{"key":"686","src":"59e1bd8060ffe8b9","status":"draft","text":"Role Gatherer"}
-{"key":"687","src":"c910d474dcd724bf","status":"draft","text":"Umum"}
+{"key":"680","src":"eda38f24b06e4e59","status":"draft","text":"Actions & Traits"}
+{"key":"683","src":"ff8059dc6752afdd","status":"draft","text":"Actions"}
+{"key":"685","src":"e0ab4adb01b26f98","status":"draft","text":"Traits"}
+{"key":"686","src":"59e1bd8060ffe8b9","status":"draft","text":"Gatherer Role"}
+{"key":"687","src":"c910d474dcd724bf","status":"draft","text":"General"}
 {"key":"692","src":"2df538df1eaf321a","status":"draft","text":"<head(<sheet(ActStr,lnum1,0)>)><br><if(lnum2,Lv. <num(lnum2)> ,)>MP: Semua"}
-{"key":"4904","src":"c56ebcdc0d063fb0","status":"draft","text":"Perintah Utama"}
-{"key":"8572","src":"30385237387ab082","status":"draft","text":"Ekstra"}
+{"key":"4904","src":"c56ebcdc0d063fb0","status":"draft","text":"Main Commands"}
+{"key":"8572","src":"30385237387ab082","status":"draft","text":"Extras"}
 {"key":"8575","src":"14736a2eb9f4159f","status":"draft","text":"Role"}
 {"key":"8577","src":"99b27f29fd2a68d9","status":"draft","text":"Class/job-mu saat ini tidak bisa memakai skill ini sebagai skill role. Hapus lewat submenu."}
 {"key":"8578","src":"772809873af6b3fa","status":"draft","text":"Tampilkan keterangan job gauge."}
 {"key":"8585","src":"1dadb3284b8b3582","status":"draft","text":"Companion"}
 {"key":"8586","src":"2b8f7592d572f3b1","status":"draft","text":"Squadron"}
-{"key":"8587","src":"b7e8acdd522e6190","status":"draft","text":"Perintah"}
-{"key":"8590","src":"442aded87a55aa8c","status":"draft","text":"Pertunjukan"}
+{"key":"8587","src":"b7e8acdd522e6190","status":"draft","text":"Orders"}
+{"key":"8590","src":"442aded87a55aa8c","status":"draft","text":"Performance"}
 {"key":"8592","src":"8f0d1b30eba57426","status":"draft","text":"Pet"}
 {"key":"8594","src":"e4de1616f58383ce","status":"draft","text":"Daftar skill yang bisa dipasang di hotbar."}
 {"key":"8596","src":"6a7056ead943c5ae","status":"draft","text":"Daftar skill yang tidak bisa dipasang di hotbar."}
@@ -38,4 +38,4 @@
 {"key":"15790","src":"e4de1616f58383ce","status":"draft","text":"Daftar skill yang bisa dipasang di hotbar."}
 {"key":"15791","src":"e4de1616f58383ce","status":"draft","text":"Daftar skill yang bisa dipasang di hotbar."}
 {"key":"15792","src":"d00b2117106009b9","status":"draft","text":"Untuk mencegah salah tekan akibat tombol ditekan berkali-kali, cooldown akan terpicu saat perubahan skill terjadi."}
-{"key":"15793","src":"387590666d20f8b3","status":"draft","text":"Duty"}
+{"key":"15793","src":"387590666d20f8b3","status":"draft","text":"Duties"}

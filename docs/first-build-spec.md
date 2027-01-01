@@ -97,7 +97,7 @@ What stays English there: names, cries without words, notes of the developers, a
 
 Later expansions also have quests that start in Ishgard. These 36 are translated too, 3,102 lines in six packs under `corpus/sb`, `corpus/shb` and `corpus/dt`: the job quests of machinists, dark knights, astrologians, samurai, red mages and gunbreakers that begin there, the Skysteel tools, the later quests of the Firmament, and the tank role quests of Dawntrail.
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 238,176 lines in 211 packs.
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 238,179 lines in 211 packs.
 
 Not included:
 

@@ -1,4 +1,4 @@
-{"key":"1","src":"e09e32dfd0eede16","status":"draft","text":"Menyerang target secara otomatis dengan jeda yang ditentukan oleh senjatamu."}
+{"key":"1","src":"e09e32dfd0eede16","status":"draft","text":"Menyerang target secara otomatis dengan jeda yang ditentukan oleh weapon-mu."}
 {"key":"2","src":"33528dadafb22583","status":"draft","text":"Melompat dari tanah atau pijakan lain dengan menekuk lalu meluruskan kaki sekuat tenaga."}
 {"key":"3","src":"8502b2cf9f47bd91","status":"draft","text":"Menggunakan energi yang terkumpul di limit gauge party untuk melancarkan teknik tempur yang dahsyat. Tekniknya ditentukan oleh <colortype(500)><edgecolortype(501)>role<edgecolortype(0)><colortype(0)> anggota party yang memulainya.<br>Tank: Memperkuat pertahanan party (area efek: 50y).<br>Melee: Menyerang satu target.<br>Ranged: Menyerang semua target dalam garis lurus (jarak: 30y).<br>Caster: Menyerang semua target dalam area (8y/10y/15y).<br>Healer: Memulihkan HP. Raise pada level 3 (area efek: 50y).<br>※Jika target tidak terkena Weakness saat di-Raise, target bangkit tanpa Weakness. Jika target terkena Weakness saat di-Raise, durasi Weakness diulang dari awal."}
 {"key":"4","src":"91abc474530030d1","status":"draft","text":"Meningkatkan kecepatan gerak.<br><colortype(504)><edgecolortype(505)>Durasi: <edgecolortype(0)><colortype(0)>10 detik (20 detik di luar pertarungan)<br>※Tidak bisa digunakan dalam PvP."}
@@ -8,8 +8,8 @@
 {"key":"8","src":"a1e01dfa88db0fae","status":"draft","text":"Langsung kembali ke home point-mu saat ini."}
 {"key":"9","src":"b98be4a6e61c751d","status":"draft","text":"Memanggil mount secara acak."}
 {"key":"10","src":"32cc5d4fe5ecb0b3","status":"draft","text":"Memanggil minion secara acak."}
-{"key":"12","src":"19c0fec0074482a2","status":"draft","text":"Memasang materia pada senjata dan armor."}
-{"key":"13","src":"90eeceaedf3d0bb3","status":"draft","text":"Memasang materia pada senjata dan armor. Materia juga bisa dipasang pada item yang slotnya sudah habis, tetapi belum tentu berhasil."}
+{"key":"12","src":"19c0fec0074482a2","status":"draft","text":"Memasang materia pada weapon dan armor."}
+{"key":"13","src":"90eeceaedf3d0bb3","status":"draft","text":"Memasang materia pada weapon dan armor. Materia juga bisa dipasang pada item yang slotnya sudah habis, tetapi belum tentu berhasil."}
 {"key":"14","src":"9c0018b49afdd1b6","status":"draft","text":"Mengekstrak aether dari item yang spiritbond-nya sudah penuh, lalu mengkristalkan sisanya menjadi zat pekat yang disebut “materia”."}
 {"key":"15","src":"aceb1f6fa23fbc88","status":"draft","text":"Mewarnai perlengkapan dengan dye."}
 {"key":"16","src":"65c431d421b40d4b","status":"draft","text":"Memilih musuh di sekitar secara berurutan maju."}
@@ -39,5 +39,5 @@
 {"key":"40","src":"1b70c6414200fb1b","status":"draft","text":"Memilih target dengan tanda lingkaran."}
 {"key":"41","src":"f87463a577639fcb","status":"draft","text":"Memilih target dengan tanda plus."}
 {"key":"42","src":"7ff57edb8d3a1128","status":"draft","text":"Memilih target dengan tanda segitiga."}
-{"key":"43","src":"de5759fdc02de305","status":"draft","text":"Menampilkan Papan Strategi berikutnya."}
-{"key":"44","src":"3f05474516d86bd4","status":"draft","text":"Menampilkan Papan Strategi sebelumnya."}
+{"key":"43","src":"de5759fdc02de305","status":"draft","text":"Menampilkan Strategy Board berikutnya."}
+{"key":"44","src":"3f05474516d86bd4","status":"draft","text":"Menampilkan Strategy Board sebelumnya."}

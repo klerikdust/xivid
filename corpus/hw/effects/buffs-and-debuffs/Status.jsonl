@@ -128,11 +128,11 @@
 {"key":"855","src":"780d11f676ddec28","status":"draft","text":"Damage fisik yang diberikan meningkat."}
 {"key":"856","src":"00d02f81d1bfd765","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Slug Shot<edgecolortype(0)><colortype(0)> berikutnya meningkat."}
 {"key":"857","src":"2896e1a6d006b9bb","status":"draft","text":"Potensi <colortype(500)><edgecolortype(501)>Clean Shot<edgecolortype(0)><colortype(0)> berikutnya meningkat."}
-{"key":"858","src":"e65d2ea7c9452b7f","status":"draft","text":"Gauss barrel terpasang pada senjata api, yang meningkatkan daya serang tetapi menambahkan waktu cast pada weaponskill machinist."}
+{"key":"858","src":"e65d2ea7c9452b7f","status":"draft","text":"Gauss barrel terpasang pada weapon api, yang meningkatkan daya serang tetapi menambahkan waktu cast pada weaponskill machinist."}
 {"key":"859","src":"87309a46dd2f48e3","status":"draft","text":"Damage sihir yang diberikan berkurang."}
 {"key":"860","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
 {"key":"861","src":"66417774d39e5ac2","status":"draft","text":"Damage terakumulasi setiap kali weaponskill dari machinist yang memberikan efek ini mengenai target."}
-{"key":"862","src":"68ae24df40b0994c","status":"draft","text":"Senjata api terisi amunisi khusus."}
+{"key":"862","src":"68ae24df40b0994c","status":"draft","text":"Weapon api terisi amunisi khusus."}
 {"key":"863","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"864","src":"2f0c8ba1c741520e","status":"draft","text":"Damage yang diterima berkurang."}
 {"key":"865","src":"eca4cf091e05967a","status":"draft","text":"Damage yang diberikan meningkat, tetapi semua weaponskill archer dan bard memerlukan waktu cast."}
@@ -368,7 +368,7 @@
 {"key":"1114","src":"af491a8ca2c0b0d3","status":"draft","text":"Kecepatan gerak dan pemulihan HP dari sihir penyembuhan berkurang."}
 {"key":"1115","src":"a09a6be025783a08","status":"draft","text":"Berubah menjadi zombi saat hitungan mencapai nol atau saat KO. KO tidak menghapus efek ini."}
 {"key":"1116","src":"1a0a2e81b021199a","status":"draft","text":"Waktu cast dan cooldown weaponskill, waktu cast dan cooldown spell, serta jeda auto-attack berkurang."}
-{"key":"1117","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat senjata tusuk mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"1117","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat weapon tusuk mengucurkan darah dan menimbulkan damage berkala."}
 {"key":"1118","src":"eb305f57c6b8bc91","status":"draft","text":"Menaiki benda bergerak."}
 {"key":"1119","src":"994e67780788ee85","status":"draft","text":"Waktu terhenti."}
 {"key":"1120","src":"6b1d2e7696116175","status":"draft","text":"Kamu dihukum karena pencemaran nama baik."}

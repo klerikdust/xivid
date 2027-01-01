@@ -3,7 +3,7 @@
   <PropertyGroup>
     <!-- A release takes its version from the tag instead. See scripts/release.ps1. -->
     <Version>0.1.0.0</Version>
-    <Authors>nabil</Authors>
+    <Authors>klerikdust</Authors>
     <AssemblyName>Xivid</AssemblyName>
     <RootNamespace>Xivid</RootNamespace>
     <PackageProjectUrl>https://github.com/klerikdust/xivid</PackageProjectUrl>

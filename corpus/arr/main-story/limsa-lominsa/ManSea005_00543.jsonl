@@ -19,7 +19,7 @@
 {"key":"TEXT_MANSEA005_00543_STAELWYRN_000_17","src":"b987b438659483ff","status":"draft","text":"Kusarankan kau mulai dengan memeriksa Seasong Grotto. Kalau laporannya benar, tamu tak diundang kita bersarang di sana."}
 {"key":"TEXT_MANSEA005_00543_STAELWYRN_000_18","src":"9ff8d2123f443bbf","status":"draft","text":"Tapi hati-hati, <split(<string(gstr1)>, ,2)>─aku tak tahu pasti bajingan macam apa yang kita hadapi. Kalau mereka <italic(1)>memang<italic(0)> penculiknya...yah, pokoknya waspadalah."}
 {"key":"TEXT_MANSEA005_00543_SYSTEM_000_30","src":"ca5aad58d8bcbf56","status":"draft","text":"Kamu akan memasuki pertempuran instance. Pertempuran instance hanya terjadi dalam quest dan misi tertentu."}
-{"key":"TEXT_MANSEA005_00543_SYSTEM_000_31","src":"cb5ea54298587f6a","status":"draft","text":"Luangkan waktu untuk membaca informasi di jendela Bantuan Aktif sebelum menjawab panggilan tugas."}
+{"key":"TEXT_MANSEA005_00543_SYSTEM_000_31","src":"cb5ea54298587f6a","status":"draft","text":"Luangkan waktu untuk membaca informasi di jendela Active Help sebelum menjawab panggilan tugas."}
 {"key":"TEXT_MANSEA005_00543_Q1_000_1","src":"922fc8eae721c99e","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“Pengintai di Gua”?"}
 {"key":"TEXT_MANSEA005_00543_A1_000_1","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"TEXT_MANSEA005_00543_A1_000_2","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

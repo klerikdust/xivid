@@ -6,14 +6,14 @@
 {"key":"TEXT_MANFST408_00522_TODO_00","src":"ada8f8d99f39f5f3","status":"draft","text":"Bicara dengan Bartholomew di Royal Promenade."}
 {"key":"TEXT_MANFST408_00522_TODO_01","src":"c0bc32b73870b0fe","status":"draft","text":"Bicara dengan Minfilia di Waking Sands."}
 {"key":"TEXT_MANFST408_00522_MINFILIA_000_000","src":"9884cfcdef8eb40d","status":"draft","text":"Kabar buruk, <split(<string(gstr1)>, ,1)>. Rupanya berita tentang Ultima Weapon sudah sampai ke telinga para pemimpin Aliansi...dalam bentuk ultimatum. Mereka berkumpul di Fragrant Chamber, dan saat ini juga sedang merundingkan jawabannya."}
-{"key":"TEXT_MANFST408_00522_MINFILIA_000_001","src":"315911cac95e8f45","status":"draft","text":"Dalam keadaan terjepit begini, aku khawatir mereka akan memilih meletakkan senjata, karena mengira penyerahan diri akan menghindarkan rakyat mereka dari penderitaan. Padahal kenyataannya justru sebaliknya."}
+{"key":"TEXT_MANFST408_00522_MINFILIA_000_001","src":"315911cac95e8f45","status":"draft","text":"Dalam keadaan terjepit begini, aku khawatir mereka akan memilih meletakkan weapon, karena mengira penyerahan diri akan menghindarkan rakyat mereka dari penderitaan. Padahal kenyataannya justru sebaliknya."}
 {"key":"TEXT_MANFST408_00522_MINFILIA_000_002","src":"20fc0a685325b40f","status":"draft","text":"Tawaran Black Wolf akan menghancurkan Eorzea, bukan menyelamatkannya, dan para pemimpin harus tahu itu. Mari kita bergegas menemui mereka, <split(<string(gstr1)>, ,1)>, dan memastikan mereka tidak bertindak tanpa memahami akibatnya."}
 {"key":"TEXT_MANFST408_00522_BARTHOLOMEW_000_010","src":"767082bdeb54f910","status":"draft","text":"Sidang para pemimpin Aliansi sedang berlangsung di Fragrant Chamber. Saya mohon Anda menjauh dari pintu, <if(gnum4,Nona,Tuan)>."}
 {"key":"TEXT_MANFST408_00522_BARTHOLOMEW_000_011","src":"8e1beed405ac2b77","status":"draft","text":"...Maaf? Anda datang mewakili <italic(1)>Scions of the Seventh Dawn<italic(0)>!? Beribu ampun, <if(gnum4,Nona,Tuanku)>! Tentu saja Anda boleh masuk!"}
 {"key":"TEXT_MANFST408_00522_000010_RAUBAHN","src":"eee02d2c23a470d5","status":"draft","text":"Bah! Dari tadi kita hanya berputar-putar."}
 {"key":"TEXT_MANFST408_00522_000020_MERLWYB","src":"294d8ac0ecaedefa","status":"draft","text":"Tuntutan Van Baelsar sudah jelas..."}
 {"key":"TEXT_MANFST408_00522_000030_KANESENNA","src":"47ca1dae9b86c9f1","status":"draft","text":"Sayangnya, pikiran kita tidak."}
-{"key":"TEXT_MANFST408_00522_000040_RAUBAHN","src":"4760e9c923e33c62","status":"draft","text":"Aku tak pernah lari dari pertarungan. Tapi kalau senjata mereka memang sehebat yang mereka katakan..."}
+{"key":"TEXT_MANFST408_00522_000040_RAUBAHN","src":"4760e9c923e33c62","status":"draft","text":"Aku tak pernah lari dari pertarungan. Tapi kalau weapon mereka memang sehebat yang mereka katakan..."}
 {"key":"TEXT_MANFST408_00522_000050_KANESENNA","src":"53975fc866f60101","status":"draft","text":"Sudah lima tahun berlalu sejak Calamity, dan rakyat kita baru saja mulai menata kembali hidupnya."}
 {"key":"TEXT_MANFST408_00522_000060_KANESENNA","src":"b13829a71530b52c","status":"draft","text":"Sampaikah hati kita meminta mereka mempertaruhkan sedikit yang masih tersisa? Saya ingin menghindarkan mereka dari pedihnya pertikaian lagi."}
 {"key":"TEXT_MANFST408_00522_000070_KANESENNA","src":"985bf1ee39af64e5","status":"draft","text":"Saya katakan pertikaian, walau kata itu mengandaikan dua kekuatan yang berhadapan. Kalau gabungan tiga primal saja tak mampu menahan teror baru Garlemald..."}
@@ -69,7 +69,7 @@
 {"key":"TEXT_MANFST408_00522_000610_MERLWYB","src":"cc2d176a6f90a189","status":"draft","text":"Biar orang Garlean datang. Kekuatan Limsa Lominsa yang bersatu akan menyambut mereka!"}
 {"key":"TEXT_MANFST408_00522_000620_NANAMOULNAMO","src":"bac22a45919d0147","status":"draft","text":"Kalau negeri kita hendak bebas dari selubung kegelapan ini, biarlah itu terjadi dengan tangan kita sendiri!"}
 {"key":"TEXT_MANFST408_00522_000630_LEADERS","src":"ab35d779a72b5bb3","status":"draft","text":"(-Leaders-)Demi Eorzea!"}
-{"key":"TEXT_MANFST408_00522_000640_KANESENNA","src":"e6144d26d3af3ec8","status":"draft","text":"Kita perlu memikirkan bagaimana senjata itu mungkin dikerahkan terhadap kita."}
+{"key":"TEXT_MANFST408_00522_000640_KANESENNA","src":"e6144d26d3af3ec8","status":"draft","text":"Kita perlu memikirkan bagaimana weapon itu mungkin dikerahkan terhadap kita."}
 {"key":"TEXT_MANFST408_00522_000650_MERLWYB","src":"eb2a8da804e01710","status":"draft","text":"Maelstrom akan mengamankan titik-titik strategis di sepanjang pesisir."}
 {"key":"TEXT_MANFST408_00522_000660_RAUBAHN","src":"15ba3ad3bbb6cbf0","status":"draft","text":"Sementara itu, Flames akan ditempatkan di..."}
 {"key":"TEXT_MANFST408_00522_000670_NANAMOULNAMO","src":"ecb36747879cce14","status":"draft","text":"Tenanglah, sahabat-sahabatku. Kalian telah mengusir keraguan kami."}

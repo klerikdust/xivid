@@ -18,7 +18,7 @@
 {"key":"TEXT_SUBLAK003_00100_YOUZAN_000_000","src":"011980410da7e12b","status":"draft","text":"Kak <split(<string(gstr1)>, ,1)>, Koharu sudah menemukan tersangka kita!"}
 {"key":"TEXT_SUBLAK003_00100_YOUZAN_000_001","src":"01d62b42434dcf6f","status":"draft","text":"Kereta mereka diparkir di dekat gerbang tenggara. Ayo, kita selidiki. Tapi jangan berisik─jangan sampai mereka tahu kita sudah curiga."}
 {"key":"TEXT_SUBLAK003_00100_KOHARU_000_010","src":"d124677b62202162","status":"draft","text":"Sudah kubilang aku bakal menemukan mereka!"}
-{"key":"TEXT_SUBLAK003_00100_SHIUN_000_015","src":"54a75506107dfe9e","status":"draft","text":"Kalau mereka bersenjata gimana? Bukannya <italic(1)>kita<italic(0)> juga harus punya senjata?"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_015","src":"54a75506107dfe9e","status":"draft","text":"Kalau mereka ber-weapon gimana? Bukannya <italic(1)>kita<italic(0)> juga harus punya weapon?"}
 {"key":"TEXT_SUBLAK003_00100_ROKKA_000_020","src":"c840f17b2253ac1b","status":"draft","text":"Aku nggak ngerti kenapa Koharu menganggap ini seru. Kita kan harusnya membersihkan nama kita?"}
 {"key":"TEXT_SUBLAK003_00100_KOHARU_000_030","src":"33325c0d9db5082a","status":"draft","text":"Tuh, kan? Tuh, kan? Itu Lalafell yang kita cari!"}
 {"key":"TEXT_SUBLAK003_00100_SHIUN_000_031","src":"64fe8a2dade118b3","status":"draft","text":"Tapi gimana cara membuktikan mereka pelakunya? Dari sini, kayaknya mereka nggak bawa grimoire-nya. Jangan-jangan disembunyikan di kereta?"}
@@ -27,10 +27,10 @@
 {"key":"TEXT_SUBLAK003_00100_ROKKA_000_034","src":"6525feddb93873d2","status":"draft","text":"Sudah dengar soal toko Rowena? Katanya ada yang mencuri grimoire dari sana!"}
 {"key":"TEXT_SUBLAK003_00100_YOUZAN_000_035","src":"96eb1bf1d3e9f031","status":"draft","text":"Itu sih kabar basi! Kayaknya mereka malah sudah berhenti mencari pencurinya. \\<menghela napas> Sayang banget. Padahal aku mau grimoire itu buatku sendiri."}
 {"key":"TEXT_SUBLAK003_00100_ROKKA_000_036","src":"e6e8cb0d8a4ed590","status":"draft","text":"Kenapa? Karena di dalamnya ada letak harta─"}
-{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_037","src":"0b1f1718eb21a67e","status":"draft","text":"Ssst! Kau mau <italic(1)>semua orang<italic(0)> tahu soal emas dan permata yang terkubur itu!? Terus senjatanya gimana, hah?"}
-{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_038","src":"4616e2fe60fcc0a4","status":"draft","text":"Katanya senjata itu lebih kuat dari punya Kekaisaran! Aku sudah susah payah mencari tahu kalau harta karunnya ada di Camp Revenant's Toll, tapi sekarang nggak bakal <italic(1)>pernah<italic(0)> ketemu..."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_037","src":"0b1f1718eb21a67e","status":"draft","text":"Ssst! Kau mau <italic(1)>semua orang<italic(0)> tahu soal emas dan permata yang terkubur itu!? Terus weapon-nya gimana, hah?"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_038","src":"4616e2fe60fcc0a4","status":"draft","text":"Katanya weapon itu lebih kuat dari punya Kekaisaran! Aku sudah susah payah mencari tahu kalau harta karunnya ada di Camp Revenant's Toll, tapi sekarang nggak bakal <italic(1)>pernah<italic(0)> ketemu..."}
 {"key":"TEXT_SUBLAK003_00100_ROKKA_000_039","src":"bc932e9134d948dc","status":"draft","text":"Yah, memang nggak bakal, kalau tanpa grimoire-nya. Jadi kenapa nggak menyerah saja selagi sempat?"}
-{"key":"TEXT_SUBLAK003_00100_WAWATON_000_040","src":"cf5c9bb800b75356","status":"draft","text":"Kaudengar itu? Kata bocah itu, ada emas, perak, dan senjata di kemah tua itu! Ohoho, bayangkan betapa senangnya bos mendengar ini! Ayo, cepat!"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_040","src":"cf5c9bb800b75356","status":"draft","text":"Kaudengar itu? Kata bocah itu, ada emas, perak, dan weapon di kemah tua itu! Ohoho, bayangkan betapa senangnya bos mendengar ini! Ayo, cepat!"}
 {"key":"TEXT_SUBLAK003_00100_LILINA_000_041","src":"cc8b0773e235bd5b","status":"draft","text":"Aku bangun! Aku ba... Hah? Kau pergi ke mana?"}
 {"key":"TEXT_SUBLAK003_00100_WAWATON_000_042","src":"5f2f77dbb625bc4c","status":"draft","text":"Ayo bergerak, Adikku! Buang-buang waktu saja!"}
 {"key":"TEXT_SUBLAK003_00100_LILINA_000_043","src":"25c10be270162eac","status":"draft","text":"T-Tunggu! Aku nggak bisa lari secepat kau!"}
@@ -42,8 +42,8 @@
 {"key":"TEXT_SUBLAK003_00100_SHIUN_000_055","src":"828dc60b6addd814","status":"draft","text":"Kami jago menyelinap tanpa ketahuan, tapi nggak di tengah kota juga! Kalau nggak hati-hati banget, nanti Pak Slafborn melihat kami..."}
 {"key":"TEXT_SUBLAK003_00100_ROKKA_000_060","src":"0edb522d368d000f","status":"draft","text":"Seru ya, melihat Koharu dan Yozan kerja sama?"}
 {"key":"TEXT_SUBLAK003_00100_YOUZAN_000_070","src":"39eac6ab955df0c8","status":"draft","text":"Kuharap mereka menyerah baik-baik. Tapi kalau nggak, Kakak yang harus membereskan mereka, Kak <split(<string(gstr1)>, ,1)>."}
-{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_071","src":"467861ec84a3c313","status":"draft","text":"Emas, permata, senjata... Semua tersembunyi di tempat rongsokan ini, tempat yang takkan pernah terpikir oleh siapa pun."}
-{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_072","src":"ac63c8773332dd32","status":"draft","text":"Kurasa akan kuambil semuanya. Garlemald meluluhlantakkan tanah airku, maka akan kupakai kekayaan itu untuk membangunnya kembali. Dan senjatanya, oh, akan kupakai untuk menjadikan dunia ini milikku!"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_071","src":"467861ec84a3c313","status":"draft","text":"Emas, permata, weapon... Semua tersembunyi di tempat rongsokan ini, tempat yang takkan pernah terpikir oleh siapa pun."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_072","src":"ac63c8773332dd32","status":"draft","text":"Kurasa akan kuambil semuanya. Garlemald meluluhlantakkan tanah airku, maka akan kupakai kekayaan itu untuk membangunnya kembali. Dan weapon-nya, oh, akan kupakai untuk menjadikan dunia ini milikku!"}
 {"key":"TEXT_SUBLAK003_00100_BABARA_000_073","src":"ed4fe127e0ca5fe0","status":"draft","text":"Dari segala rahasia kuno yang kukira tersimpan dalam grimoire ini, letak harta karun bukan salah satunya..."}
 {"key":"TEXT_SUBLAK003_00100_GAGARUA_000_074","src":"39e0e03b738743bb","status":"draft","text":"Yah, ini cuma soal tahu harus melihat ke mana. Katakan─bagaimana membacanya? Ada sandinya? Atau harus pakai semacam mantra?"}
 {"key":"TEXT_SUBLAK003_00100_WAWATON_000_075","src":"0825d9082ac01257","status":"draft","text":"Eh... Pertanyaan bagus! Begitu aku tahu jawabannya, pasti langsung kuberi tahu!"}
@@ -70,7 +70,7 @@
 {"key":"TEXT_SUBLAK003_00100_GAGARUA_000_140","src":"a3e97d57c12733e9","status":"draft","text":"Demi the Twelve, dari mana bocah-bocah itu mendapat pelindung sesakti ini!?"}
 {"key":"TEXT_SUBLAK003_00100_BABARA_000_141","src":"f599802191055c3c","status":"draft","text":"Rasanya aku pernah melihat orang ini... Tunggu! Cepat, semuanya, kemari!"}
 {"key":"TEXT_SUBLAK003_00100_BABARA_000_142","src":"c09f1d19b6ecd640","status":"draft","text":"Pantas saja kita kalah telak─itu <string(gstr1)>, pahlawan para Scion!"}
-{"key":"TEXT_SUBLAK003_00100_WAWATON_000_143","src":"27bde6e3a8c19b71","status":"draft","text":"Maksudmu, orang yang sudah menghajar segerombolan primal, dan meremukkan senjata kekaisaran...ehm, Ultimatum Weapon itu, sampai berkeping-keping!?"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_143","src":"27bde6e3a8c19b71","status":"draft","text":"Maksudmu, orang yang sudah menghajar segerombolan primal, dan meremukkan weapon kekaisaran...ehm, Ultimatum Weapon itu, sampai berkeping-keping!?"}
 {"key":"TEXT_SUBLAK003_00100_GAGARUA_000_144","src":"d017a4ef83cf8677","status":"draft","text":"Jasa-jasanya, dan kenapa dia bersama anak-anak itu, kita bahas nanti, Wawaton! Babara, Lilina, lakukan seperti yang sudah kita latih!"}
 {"key":"TEXT_SUBLAK003_00100_GAGARUA_000_145","src":"bdc771d334ba0c09","status":"draft","text":"Ehem... Salam, Scion! Ya, kami tahu betul siapa kau. Tapi dengarlah─kau takkan menambahkan nama <italic(1)>kami<italic(0)> ke daftar musuhmu yang tumbang! Kalian siap, kawan-kawan?"}
 {"key":"TEXT_SUBLAK003_00100_GAGARUA_000_146","src":"9ca93e93739e4451","status":"draft","text":"Seperti para leluhur kami, kami menguasai seekor binatang bersayap, yang kekuatannya begitu dahsyat hingga sanggup membelah primal dan membuat orang gagah merengek-rengek! Wahai Valefor yang perkasa, kami memanggilmu dengan doa─turunlah dari langit, dan musnahkan musuh kami!"}

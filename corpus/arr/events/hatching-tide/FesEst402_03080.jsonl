@@ -41,7 +41,7 @@
 {"key":"TEXT_FESEST402_03080_SILVAIRRE_000_058","src":"987f9401597c6b6f","status":"draft","text":"Aku tak peduli pada telur konyolmu! Bersukarialah seperti orang bodoh kalau kau mau, tapi aku harus memimpin latihan. Selamat <if([gnum11<12],<if([gnum11<4],malam,siang)>,<if([gnum11<17],siang,malam)>)>!"}
 {"key":"TEXT_FESEST402_03080_LEIHALIAPOH_000_059","src":"6c63439fab344e89","status":"draft","text":"Ah, Silvairre, kukira kebiasaanmu itu sudah hilang. Kau <italic(1)>masih saja<italic(0)> menutup mulut setiap kali berbohong..."}
 {"key":"TEXT_FESEST402_03080_LEIHALIAPOH_100_059","src":"fe5e7c4ae8620a6e","status":"draft","text":"Haruskah dia selalu berlagak jadi penggerutu? Untung kebohongannya gampang ketahuan..."}
-{"key":"TEXT_FESEST402_03080_LEIHALIAPOH_000_060","src":"499ad7177be66ba2","status":"draft","text":"Dia sendiri yang minta dijahili. Coba kita lihat apa dalihnya nanti kalau telur ini kutaruh di peti senjatanya!"}
+{"key":"TEXT_FESEST402_03080_LEIHALIAPOH_000_060","src":"499ad7177be66ba2","status":"draft","text":"Dia sendiri yang minta dijahili. Coba kita lihat apa dalihnya nanti kalau telur ini kutaruh di peti weapon-nya!"}
 {"key":"TEXT_FESEST402_03080_YWAIN_000_070","src":"ecca7dae79d03bab","status":"draft","text":"Oho, rupanya kutemukan keranjang Hatching<-->tide! Lagi pula tak ada siapa-siapa di sini, dan sayang kalau dibiarkan tak bertuan..."}
 {"key":"TEXT_FESEST402_03080_NICOLIAUX_000_071","src":"4f1f2039665fcbfb","status":"draft","text":"Wah, hampir saja!"}
 {"key":"TEXT_FESEST402_03080_YWAIN_000_072","src":"7d09e7811112637e","status":"draft","text":"Hati-hati, Nak.<br>Kau mengincar telur ini, ya? Yah, aku takkan tega merampas hadiah yang dicari-cari seorang anak..."}

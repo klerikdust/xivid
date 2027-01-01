@@ -7,7 +7,7 @@
 {"key":"2051","src":"2b9f73681c6e8816","status":"draft","text":"Anggota Alliance"}
 {"key":"2053","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
 {"key":"2055","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"2201","src":"8dbede6e7a350950","status":"draft","text":"Pencari Party"}
+{"key":"2201","src":"8dbede6e7a350950","status":"draft","text":"Party Finder"}
 {"key":"2203","src":"a9204d2d071fc635","status":"draft","text":"Rekrut Anggota"}
 {"key":"2204","src":"074bd2a36c35624d","status":"draft","text":"Kriteria Perekrutan"}
 {"key":"2205","src":"b44fc52cafea086d","status":"draft","text":"Cari Party"}
@@ -55,7 +55,7 @@
 {"key":"2260","src":"6b69fc439aa8f6f6","status":"draft","text":"Tidak ada hasil untuk kriteria pencarian saat ini."}
 {"key":"2261","src":"610c8ac9602685cd","status":"draft","text":"<icon(103)>Bisa Direkam"}
 {"key":"2263","src":"6b69fc439aa8f6f6","status":"draft","text":"Tidak ada hasil untuk kriteria pencarian saat ini."}
-{"key":"2264","src":"6030f7cf46405c69","status":"draft","text":"Teruskan info Pencari Party."}
+{"key":"2264","src":"6030f7cf46405c69","status":"draft","text":"Teruskan info Party Finder."}
 {"key":"2265","src":"6f5b0d40e90a40b8","status":"draft","text":"Mencari Party (<string(lstr1)>)<if(lnum2,, <icon(88)>)>"}
 {"key":"2267","src":"cf11ff7c31a52551","status":"draft","text":"Status Selesai"}
 {"key":"2268","src":"2b505597daa736f1","status":"draft","text":"Apa Saja"}
@@ -83,9 +83,9 @@
 {"key":"2299","src":"511a99db000ac6c1","status":"draft","text":"Perbarui Hasil Pencarian"}
 {"key":"2300","src":"15acaf4fae8832f1","status":"draft","text":"Hapus batasan role untuk semua slot tersisa."}
 {"key":"2302","src":"0a21f1a19bb21487","status":"draft","text":"Jadikan class/job saat ini role yang dicari."}
-{"key":"7131","src":"e127f7ce70eb53d5","status":"draft","text":"Penanda Lokasi"}
+{"key":"7131","src":"e127f7ce70eb53d5","status":"draft","text":"Waymarks"}
 {"key":"7133","src":"8d9348b4f6adb880","status":"draft","text":"SLOT"}
-{"key":"8130","src":"4d2ab3a1c036794f","status":"draft","text":"Cek Kesiapan"}
+{"key":"8130","src":"4d2ab3a1c036794f","status":"draft","text":"Ready Check"}
 {"key":"8132","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"8876","src":"85277c0928f1c3a8","status":"draft","text":"Menampilkan hitung mundur yang terlihat oleh semua anggota party dan alliance."}
 {"key":"8877","src":"f00040d1f983d0b3","status":"draft","text":"Tentukan lama hitung mundur (5-30 detik)."}
@@ -112,7 +112,7 @@
 {"key":"10914","src":"ca9c622030d0f9e1","status":"draft","text":"Buka Pencarian Nama Perekrut"}
 {"key":"10915","src":"0980d2fc0c6d82aa","status":"draft","text":"Area Pencarian"}
 {"key":"10918","src":"2cd13792ac9e707c","status":"draft","text":"Jumlah hasil pencarian lanjutan akan muncul secara berkala di log. Party privat tidak dihitung."}
-{"key":"10919","src":"88a13eff8742acaf","status":"draft","text":"Saring hasil pencarian menurut tujuan party, syarat ikut serta, gaya bermain, pengaturan Pencari Duty, dan aturan loot."}
+{"key":"10919","src":"88a13eff8742acaf","status":"draft","text":"Saring hasil pencarian menurut tujuan party, syarat ikut serta, gaya bermain, pengaturan Duty Finder, dan aturan loot."}
 {"key":"10920","src":"c3a6dfb2e62fdd01","status":"draft","text":"Urutkan naik/turun. (Maksimal 50 hasil ditampilkan)"}
 {"key":"10921","src":"59f1a46f04327996","status":"draft","text":"Lokasi Saat Ini: <string(lstr1)>"}
 {"key":"10922","src":"73718f7f7006687a","status":"draft","text":"Batas Waktu: <num(lnum1)>m"}
@@ -127,12 +127,12 @@
 {"key":"10932","src":"97d4be8960698f97","status":"draft","text":"Syarat"}
 {"key":"10933","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
 {"key":"10934","src":"47258bc0bdbc2c15","status":"draft","text":"Duty Selesai"}
-{"key":"10935","src":"de25c2b881e65d22","status":"draft","text":"Pengaturan Pencari Duty"}
-{"key":"10938","src":"831685bec90ba9d2","status":"draft","text":"<colortype(506)><edgecolortype(507)>※Pengaturan di sini hanya untuk ditampilkan. Untuk mengubah pengaturan yang sebenarnya, buka Pencari Duty.<edgecolortype(0)><colortype(0)>"}
+{"key":"10935","src":"de25c2b881e65d22","status":"draft","text":"Pengaturan Duty Finder"}
+{"key":"10938","src":"831685bec90ba9d2","status":"draft","text":"<colortype(506)><edgecolortype(507)>※Pengaturan di sini hanya untuk ditampilkan. Untuk mengubah pengaturan yang sebenarnya, buka Duty Finder.<edgecolortype(0)><colortype(0)>"}
 {"key":"10949","src":"13c134bcc0974e02","status":"draft","text":"Duty Selesai (Hadiah Mingguan Tersedia)"}
 {"key":"10950","src":"9eb2203754ade5bb","status":"draft","text":"Ambil status online teman di World lain."}
 {"key":"11060","src":"aad3ee93e2ccec2c","status":"draft","text":"Aturan Loot"}
-{"key":"11064","src":"831685bec90ba9d2","status":"draft","text":"<colortype(506)><edgecolortype(507)>※Pengaturan di sini hanya untuk ditampilkan. Untuk mengubah pengaturan yang sebenarnya, buka Pencari Duty.<edgecolortype(0)><colortype(0)>"}
+{"key":"11064","src":"831685bec90ba9d2","status":"draft","text":"<colortype(506)><edgecolortype(507)>※Pengaturan di sini hanya untuk ditampilkan. Untuk mengubah pengaturan yang sebenarnya, buka Duty Finder.<edgecolortype(0)><colortype(0)>"}
 {"key":"11065","src":"a4fe65264ef7dbb3","status":"draft","text":"Bahasa"}
 {"key":"11067","src":"ec5818a637888520","status":"draft","text":"Hapus semua data pencarian?"}
 {"key":"11068","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
@@ -149,8 +149,8 @@
 {"key":"11080","src":"5c9ed7a3a5f1708e","status":"draft","text":"Gaya Bermain: Pemula/pertama kali diterima"}
 {"key":"11081","src":"1d3ec050a22ec5e0","status":"draft","text":"Syarat: Tidak Ada"}
 {"key":"11082","src":"c5ff352518ad4b70","status":"draft","text":"Syarat: Duty Selesai"}
-{"key":"11083","src":"3d637545da280f6b","status":"draft","text":"Pengaturan Pencari Duty: Unrestricted Party"}
-{"key":"11084","src":"566024bc08e13e05","status":"draft","text":"Pengaturan Pencari Duty: Minimum IL"}
+{"key":"11083","src":"3d637545da280f6b","status":"draft","text":"Pengaturan Duty Finder: Unrestricted Party"}
+{"key":"11084","src":"566024bc08e13e05","status":"draft","text":"Pengaturan Duty Finder: Minimum IL"}
 {"key":"11085","src":"d350501d09e9ce79","status":"draft","text":"Aturan Loot: Tidak Ada"}
 {"key":"11086","src":"bbfddd4fd3c32017","status":"draft","text":"Aturan Loot: Greed Only"}
 {"key":"11087","src":"4c9186e110817852","status":"draft","text":"Aturan Loot: Lootmaster"}
@@ -170,9 +170,9 @@
 {"key":"11120","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"11121","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"11122","src":"0d8732126db1d5cd","status":"draft","text":"Alihkan mode tampilan daftar."}
-{"key":"11123","src":"d1f210621b03eae9","status":"draft","text":"Buka Pengaturan Tampilan Pencari Party."}
+{"key":"11123","src":"d1f210621b03eae9","status":"draft","text":"Buka Pengaturan Tampilan Party Finder."}
 {"key":"11124","src":"01d4a2d04087c9be","status":"draft","text":"Tampilkan perekrut di daftar blacklist."}
-{"key":"11125","src":"f88c4cefd9e5f9d3","status":"draft","text":"Pengaturan Tampilan Pencari Party"}
+{"key":"11125","src":"f88c4cefd9e5f9d3","status":"draft","text":"Pengaturan Tampilan Party Finder"}
 {"key":"11127","src":"a1fd1a872c2b3f7d","status":"draft","text":"Pengaturan Tampilan"}
 {"key":"11128","src":"1ccdaaf52ee7a7c0","status":"draft","text":"Tampilkan duty terkunci."}
 {"key":"11167","src":"4f3ed5185dce2043","status":"draft","text":"Belum Selesai"}
@@ -193,12 +193,12 @@
 {"key":"13737","src":"be6e6683b537de46","status":"draft","text":"Ganti Mode Chat"}
 {"key":"13738","src":"6543e96e177e5bce","status":"draft","text":"Gabungkan Tab"}
 {"key":"13739","src":"c93450a065210873","status":"draft","text":"<if([gnum80==0],Klik: Konfirmasi, <icon2(7)>: Pilih <icon2(8)>: Konfirmasi)>"}
-{"key":"14500","src":"89bdd72f66b4e06d","status":"draft","text":"Daftar Papan Strategi"}
-{"key":"14502","src":"93ef471492f72eb1","status":"draft","text":"Tampilkan bantuan Papan Strategi."}
+{"key":"14500","src":"89bdd72f66b4e06d","status":"draft","text":"Daftar Strategy Board"}
+{"key":"14502","src":"93ef471492f72eb1","status":"draft","text":"Tampilkan bantuan Strategy Board."}
 {"key":"14504","src":"df3e5d7d3f8e6878","status":"draft","text":"Strategi Baru"}
-{"key":"14508","src":"1b9075acaffd21ff","status":"draft","text":"Edit Papan Strategi"}
+{"key":"14508","src":"1b9075acaffd21ff","status":"draft","text":"Edit Strategy Board"}
 {"key":"14509","src":"d1c3e0ddba44fdd4","status":"draft","text":"Bagikan ke Party"}
-{"key":"14510","src":"504a52abd11d1319","status":"draft","text":"Tinjau Papan Strategi"}
+{"key":"14510","src":"504a52abd11d1319","status":"draft","text":"Tinjau Strategy Board"}
 {"key":"14511","src":"3064d79a295cefe4","status":"draft","text":"Ganti Nama"}
 {"key":"14513","src":"db60f7a96f1add89","status":"draft","text":"Pindah ke Atas"}
 {"key":"14514","src":"1359626e7b696434","status":"draft","text":"Naikkan"}
@@ -207,7 +207,7 @@
 {"key":"14517","src":"e2d0a54968ead24e","status":"draft","text":"Hapus"}
 {"key":"14519","src":"f6a3470144578a0c","status":"draft","text":"Masukkan judul baru."}
 {"key":"14521","src":"e925220f8a4af3c6","status":"draft","text":"Hapus “<string(lstr1)>”?"}
-{"key":"14522","src":"458ea50b259bf796","status":"draft","text":"Editor Papan Strategi"}
+{"key":"14522","src":"458ea50b259bf796","status":"draft","text":"Editor Strategy Board"}
 {"key":"14524","src":"ae231b8ab97c1240","status":"draft","text":"Tambah Objek"}
 {"key":"14527","src":"d768e9609edbb89b","status":"draft","text":"Edit Real-time"}
 {"key":"14528","src":"a8283ade31856f71","status":"draft","text":"Urungkan"}
@@ -216,14 +216,14 @@
 {"key":"14531","src":"511fe50ac094e656","status":"draft","text":"Aktifkan/Nonaktifkan Snap ke Grid"}
 {"key":"14532","src":"d14b9329df38dbaf","status":"draft","text":"Aktifkan/Nonaktifkan Snap ke Objek"}
 {"key":"14533","src":"2c18155ff3488eda","status":"draft","text":"Lihat Lapisan Objek"}
-{"key":"14536","src":"1c1b6e6e925de1d9","status":"draft","text":"Preset Papan Strategi"}
+{"key":"14536","src":"1c1b6e6e925de1d9","status":"draft","text":"Preset Strategy Board"}
 {"key":"14538","src":"2cf98a5fcd8423ab","status":"draft","text":"<if([gnum80==0], Geser  Ubah Ukuran Objek  Subperintah <if([lstr1==gstr0],<if([lstr2==gstr0],,<string(lstr2)> Putar)>,<if([lstr2==gstr0],<string(lstr1)> Putar,<string(lstr1)><string(lstr2)> Putar)>)>,<icon2(20)> Geser Kursor <icon2(11)> Pilih Objek <icon2(10)> Subperintah)>"}
 {"key":"14539","src":"0cba13de705ac936","status":"draft","text":"<if([gnum80==0], Letakkan  Ubah Ukuran Objek  Subperintah <if([lstr1==gstr0],<if([lstr2==gstr0],,<string(lstr2)> Putar)>,<if([lstr2==gstr0],<string(lstr1)> Putar,<string(lstr1)><string(lstr2)> Putar)>)>,<icon2(20)> Geser <icon2(24)> Ubah Ukuran Objek <icon2(10)> Subperintah <icon2(12)><icon2(13)> Putar)>"}
 {"key":"14540","src":"2c18155ff3488eda","status":"draft","text":"Lihat Lapisan Objek"}
 {"key":"14541","src":"b6f6f3ad07b3c05f","status":"draft","text":"Atur"}
 {"key":"14542","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"14543","src":"1182e5555a2107c8","status":"draft","text":"Daftar Objek"}
-{"key":"14545","src":"aebbabb741a0c82d","status":"draft","text":"Papan Strategi"}
+{"key":"14545","src":"aebbabb741a0c82d","status":"draft","text":"Strategy Board"}
 {"key":"14546","src":"bbedc70e985fe0b6","status":"draft","text":"Berbagi"}
 {"key":"14547","src":"735c469aef3a0617","status":"draft","text":"Berbagi Real-time"}
 {"key":"14548","src":"b42dd367ffd2b89e","status":"draft","text":"Papan strategi sedang dibagikan oleh pemain di daftar blacklist-mu. Tetap lihat papan strategi ini?"}
@@ -244,9 +244,9 @@
 {"key":"14564","src":"055e8ddb9b3929e2","status":"draft","text":"Hapus Objek"}
 {"key":"14565","src":"5fe4138ca39229fa","status":"draft","text":"Kembali ke Daftar"}
 {"key":"14566","src":"1509f561f2416598","status":"draft","text":"Simpan"}
-{"key":"14567","src":"be5315d1e6220139","status":"draft","text":"Perkecil Papan Strategi"}
-{"key":"14568","src":"93ea03f97f6749b6","status":"draft","text":"Perbesar Papan Strategi"}
-{"key":"14569","src":"ae8208f430c5e7b9","status":"draft","text":"Pengaturan Papan Strategi"}
+{"key":"14567","src":"be5315d1e6220139","status":"draft","text":"Perkecil Strategy Board"}
+{"key":"14568","src":"93ea03f97f6749b6","status":"draft","text":"Perbesar Strategy Board"}
+{"key":"14569","src":"ae8208f430c5e7b9","status":"draft","text":"Pengaturan Strategy Board"}
 {"key":"14570","src":"a3932ad8cccb3f2b","status":"draft","text":"Daftar Tersimpan"}
 {"key":"14571","src":"c5ddddbc976660e7","status":"draft","text":"Daftar Dibagikan"}
 {"key":"14572","src":"eba10c4bc7125833","status":"draft","text":"Lihat Daftar Tersimpan"}
@@ -256,7 +256,7 @@
 {"key":"14576","src":"c7e287342c64e920","status":"draft","text":"<if([gnum80==0], Geser  Subperintah <if([lstr1==gstr0],<if([lstr2==gstr0],,<string(lstr2)> Putar)>,<if([lstr2==gstr0],<string(lstr1)> Putar,<string(lstr1)><string(lstr2)> Putar)>)>,<icon2(20)> Geser Kursor <icon2(11)> Pilih Objek <icon2(10)> Subperintah)>"}
 {"key":"14577","src":"c9a7c93ec76924a5","status":"draft","text":"<if([gnum80==0], Geser  Subperintah, <icon2(20)> Geser Kursor <icon2(11)> Pilih Objek <icon2(10)> Subperintah)>"}
 {"key":"14578","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
-{"key":"14579","src":"aebbabb741a0c82d","status":"draft","text":"Papan Strategi"}
+{"key":"14579","src":"aebbabb741a0c82d","status":"draft","text":"Strategy Board"}
 {"key":"14592","src":"4b09a25fb8951ebb","status":"draft","text":"Batalkan Pilihan Objek"}
 {"key":"14596","src":"7bb5bf753e0dd431","status":"draft","text":"Balik Horizontal"}
 {"key":"14597","src":"06d6fcadf22e2572","status":"draft","text":"Balik Vertikal"}
@@ -287,23 +287,23 @@
 {"key":"16510","src":"abf2f4902fdcf557","status":"draft","text":"Ubah Parameter"}
 {"key":"16511","src":"cb051a2c0afacfb4","status":"draft","text":"<if(lnum1,Kunci,Buka Kunci)> Objek"}
 {"key":"16514","src":"d71922513e6198ec","status":"draft","text":"Parameter Objek"}
-{"key":"16516","src":"69b1b5f4864c66cb","status":"draft","text":"Simpan Papan Strategi"}
+{"key":"16516","src":"69b1b5f4864c66cb","status":"draft","text":"Simpan Strategy Board"}
 {"key":"16518","src":"dbef4eb026b42923","status":"draft","text":"Folder Tujuan"}
-{"key":"16519","src":"91eac31cf6e806ab","status":"draft","text":"Nama Papan Strategi"}
+{"key":"16519","src":"91eac31cf6e806ab","status":"draft","text":"Nama Strategy Board"}
 {"key":"16520","src":"1e81699bb5114fae","status":"draft","text":"Lapisan Objek"}
 {"key":"16522","src":"ea2b8a878841df59","status":"draft","text":"Latar Belakang"}
 {"key":"16524","src":"6b73191a0a4b6742","status":"draft","text":"Warna"}
 {"key":"16525","src":"df3e5d7d3f8e6878","status":"draft","text":"Strategi Baru"}
-{"key":"16527","src":"93e1c9cd6a7473da","status":"draft","text":"Papan Strategi Preset"}
-{"key":"16528","src":"9ff1dd4721b34ed1","status":"draft","text":"Papan Strategi Kosong"}
-{"key":"16529","src":"15e86e7e890211b9","status":"draft","text":"Papan Strategi Kode Berbagi"}
+{"key":"16527","src":"93e1c9cd6a7473da","status":"draft","text":"Strategy Board Preset"}
+{"key":"16528","src":"9ff1dd4721b34ed1","status":"draft","text":"Strategy Board Kosong"}
+{"key":"16529","src":"15e86e7e890211b9","status":"draft","text":"Strategy Board Kode Berbagi"}
 {"key":"16530","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"16531","src":"df3e5d7d3f8e6878","status":"draft","text":"Strategi Baru"}
 {"key":"16532","src":"b6b7279516a11532","status":"draft","text":"Buat Folder Baru"}
 {"key":"16533","src":"9562e4f3fde92162","status":"draft","text":"Alihkan Tampilan"}
 {"key":"16535","src":"29887a5ff9846ccc","status":"draft","text":"Bagikan"}
 {"key":"16536","src":"160f5fd810912f3c","status":"draft","text":"Tinjau Strategi"}
-{"key":"16537","src":"ae8208f430c5e7b9","status":"draft","text":"Pengaturan Papan Strategi"}
+{"key":"16537","src":"ae8208f430c5e7b9","status":"draft","text":"Pengaturan Strategy Board"}
 {"key":"16539","src":"af1243ce5978661d","status":"draft","text":"Belum ada pengaturan yang dipilih."}
 {"key":"16542","src":"b2d7c72ba343a2ef","status":"draft","text":"Pindah ke Folder"}
 {"key":"16543","src":"20f109a5f022f654","status":"draft","text":"Buat Kode Berbagi"}
@@ -320,7 +320,7 @@
 {"key":"17082","src":"2a6a6b6077aa24c4","status":"draft","text":"Buat Grup"}
 {"key":"17083","src":"e5dea42d9c1eb60a","status":"draft","text":"(Tidak Ada)"}
 {"key":"17084","src":"b6b7279516a11532","status":"draft","text":"Buat Folder Baru"}
-{"key":"17085","src":"ae8208f430c5e7b9","status":"draft","text":"Pengaturan Papan Strategi"}
+{"key":"17085","src":"ae8208f430c5e7b9","status":"draft","text":"Pengaturan Strategy Board"}
 {"key":"17087","src":"4c7ad9a9d9396b2e","status":"draft","text":"Tipe Tampilan Ikon DPS"}
 {"key":"17088","src":"ad6a950b4620d66f","status":"draft","text":"Disatukan"}
 {"key":"17089","src":"726c1269604d059f","status":"draft","text":"Dipisah"}
@@ -331,7 +331,7 @@
 {"key":"17515","src":"2cff9baabf56ca00","status":"draft","text":"Impor"}
 {"key":"17516","src":"761c31431a6487bb","status":"draft","text":"Pembuatan Kode Berbagi"}
 {"key":"17518","src":"6c64b7f48cd936dd","status":"draft","text":"Gunakan kode ini untuk membagikan papan strategimu."}
-{"key":"17519","src":"91eac31cf6e806ab","status":"draft","text":"Nama Papan Strategi"}
+{"key":"17519","src":"91eac31cf6e806ab","status":"draft","text":"Nama Strategy Board"}
 {"key":"17520","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"17522","src":"fa8f2b6c07fb514c","status":"draft","text":"Salin ke Clipboard"}
 {"key":"17523","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}

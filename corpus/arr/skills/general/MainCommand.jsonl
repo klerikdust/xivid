@@ -1,4 +1,4 @@
-{"key":"1","src":"1b9206a6f303f546","status":"draft","text":"Menghunus atau menyarungkan senjata utamamu."}
+{"key":"1","src":"1b9206a6f303f546","status":"draft","text":"Menghunus atau menyarungkan weapon utamamu."}
 {"key":"2","src":"55336ee8326db60d","status":"draft","text":"Menampilkan informasi penting tentang karaktermu, termasuk atribut, perlengkapan yang dipakai, gelar, dan lainnya."}
 {"key":"3","src":"68fab1d06cd47aaa","status":"draft","text":"Melihat dan mengatur skill dan pasif yang dimiliki karaktermu, serta memasangnya di hotbar."}
 {"key":"4","src":"f00aba66168b3275","status":"draft","text":"Menampilkan daftar semua quest, levequest, dan company mission yang sedang berjalan maupun yang sudah selesai. Dari daftar ini kamu bisa melihat tujuan dan lokasinya, serta membatalkannya."}
@@ -22,11 +22,11 @@
 {"key":"22","src":"41922fda5ffc662b","status":"draft","text":"Mengatur posisi, ukuran, dan tampilan semua komponen antarmuka, lalu menyimpannya sebagai templat."}
 {"key":"23","src":"78fcd3dd0159231b","status":"draft","text":"Log out dan kembali ke layar judul."}
 {"key":"24","src":"a5efe44d39be4ec5","status":"draft","text":"Log out dan keluar dari game."}
-{"key":"25","src":"7ad85d8fe2c6233a","status":"draft","text":"Menampilkan perlengkapan yang tersimpan di Peti Perlengkapan. Semua perlengkapan yang didapat otomatis masuk ke sana dan diurutkan menurut jenisnya. Dari sini perlengkapan bisa dipakai, diperbaiki, atau dikembalikan ke inventaris."}
+{"key":"25","src":"7ad85d8fe2c6233a","status":"draft","text":"Menampilkan perlengkapan yang tersimpan di Armoury Chest. Semua perlengkapan yang didapat otomatis masuk ke sana dan diurutkan menurut jenisnya. Dari sini perlengkapan bisa dipakai, diperbaiki, atau dikembalikan ke inventaris."}
 {"key":"27","src":"31143260a913b054","status":"draft","text":"Membuka jendela Free Company, tempat kamu bisa melihat informasi company, membaca dan meninggalkan pesan, serta menjalankan perintah company."}
 {"key":"28","src":"8e6175a594c4be71","status":"draft","text":"Menampilkan daftar semua anggota linkshell dari semua linkshell-mu."}
 {"key":"29","src":"61b605692c2c8cbc","status":"draft","text":"Menampilkan informasi tangkapanmu sebelumnya, serta lokasi memancing menurut area."}
-{"key":"30","src":"0e3b15cb963e5d3f","status":"draft","text":"Menampilkan daftar semua tutorial Bantuan Aktif yang pernah kamu lihat."}
+{"key":"30","src":"0e3b15cb963e5d3f","status":"draft","text":"Menampilkan daftar semua tutorial Active Help yang pernah kamu lihat."}
 {"key":"31","src":"e3ded8d12ce0538d","status":"draft","text":"Menampilkan daftar quest dan duty di sekitar yang sedang tersedia."}
 {"key":"32","src":"0ccc7cdcfa49b468","status":"draft","text":"Mencari jawaban atas pertanyaan umum, melaporkan masalah, dan membaca pesan dari tim dukungan FINAL FANTASY XIV."}
 {"key":"33","src":"fabacd32c7a3f916","status":"draft","text":"Mencari dan mengikuti duty solo maupun party, seperti instanced raid dan guildhest, tanpa harus mengumpulkan party sendiri."}
@@ -55,14 +55,14 @@
 {"key":"73","src":"438d9a3e88971f00","status":"draft","text":"Mengatur dan menampilkan hitungan mundur yang terlihat oleh semua anggota party dan alliance."}
 {"key":"74","src":"0cae3e70114a5271","status":"draft","text":"Menampilkan daftar pemain yang baru-baru ini satu party denganmu. Pemain di daftar ini bisa ditambahkan ke daftar teman."}
 {"key":"75","src":"ee844d5b41671daf","status":"draft","text":"Menampilkan kecepatan gerak mount di setiap area."}
-{"key":"76","src":"d697d07a238e21b6","status":"draft","text":"Melihat rekaman duty dan mengatur Perekam Duty."}
-{"key":"77","src":"4c9d8742071e9ea4","status":"draft","text":"Menampilkan daftar semua item di Tas Pelana Chocobo-mu. Dari daftar ini, item bisa dipindahkan ke inventarismu atau inventaris retainer. Tidak bisa diakses selama mengikuti instanced duty."}
+{"key":"76","src":"d697d07a238e21b6","status":"draft","text":"Melihat rekaman duty dan mengatur Duty Recorder."}
+{"key":"77","src":"4c9d8742071e9ea4","status":"draft","text":"Menampilkan daftar semua item di Chocobo Saddlebag-mu. Dari daftar ini, item bisa dipindahkan ke inventarismu atau inventaris retainer. Tidak bisa diakses selama mengikuti instanced duty."}
 {"key":"78","src":"71c02dfd8603ba78","status":"draft","text":"Menampilkan informasi tim PvP-mu."}
 {"key":"79","src":"f2aa6e4c5d009ff7","status":"draft","text":"Memastikan kesiapan anggota party dan/atau alliance lainnya sebelum merekam duty. Hanya bisa digunakan di dalam duty yang bisa direkam."}
 {"key":"80","src":"e19666ca21788753","status":"draft","text":"Membuat linkshell lintas world, melihat statusnya, dan mengundang pemain ke party lintas world."}
 {"key":"81","src":"27c8ca6fc9356514","status":"draft","text":"Menampilkan semua spell blue magic yang sudah dipelajari. Di sini spell bisa ditambahkan ke atau dihapus dari Skill Aktif."}
 {"key":"82","src":"77717d81771640a1","status":"draft","text":"Membentuk party berisi sekutu NPC phantasmal untuk menantang instanced dungeon."}
-{"key":"84","src":"463a8b8b64483da8","status":"draft","text":"Menampilkan kemajuan FATE Bersama di wilayah yang memilikinya, termasuk peringkat dan jumlah FATE yang diselesaikan dengan nilai tertinggi."}
+{"key":"84","src":"463a8b8b64483da8","status":"draft","text":"Menampilkan kemajuan Shared FATE di wilayah yang memilikinya, termasuk peringkat dan jumlah FATE yang diselesaikan dengan nilai tertinggi."}
 {"key":"85","src":"84fff3d91e2413f4","status":"draft","text":"Membuat fellowship dan melihat statusnya."}
 {"key":"86","src":"e179ad8dea0701b6","status":"draft","text":"Melihat daftar fellowship yang sedang merekrut anggota dan bergabung dengannya."}
 {"key":"87","src":"7af309a2cce702d6","status":"draft","text":"Menampilkan berbagai koleksi menarik yang dikumpulkan selama petualanganmu."}
@@ -75,7 +75,7 @@
 {"key":"94","src":"1571282938f2153a","status":"draft","text":"Mengikuti variant dungeon dan criterion dungeon, serta mengatur pengaturan dungeon. Lihat juga catatan unsur cerita yang ditemukan di variant dungeon."}
 {"key":"95","src":"ac359b24240f2d33","status":"draft","text":"Memilih jenis dan gaya aksesori wajah yang dipakai karaktermu."}
 {"key":"96","src":"2e1deb161fee6c8e","status":"draft","text":"Menampilkan daftar pemain yang kamu masukkan ke daftar mute. Pesan dari karakter mereka akan disembunyikan."}
-{"key":"97","src":"dc25e690022e5c37","status":"draft","text":"Menampilkan daftar kata di Filter Kata. Dari daftar ini kamu bisa menambah, menghapus, atau mengubah kata yang disaring dari chat log."}
+{"key":"97","src":"dc25e690022e5c37","status":"draft","text":"Menampilkan daftar kata di Term Filter. Dari daftar ini kamu bisa menambah, menghapus, atau mengubah kata yang disaring dari chat log."}
 {"key":"98","src":"c18c190a8c50ec42","status":"draft","text":"Melihat dan membuat papan strategi untuk membantu menaklukkan duty yang sulit."}
 {"key":"99","src":"af2db31f5a674731","status":"draft","text":"Menyimpan sementara pengaturan hotbar dan konfigurasi untuk digunakan di karakter lain."}
 {"key":"100","src":"2c282c0e14b78c47","status":"draft","text":"Menampilkan semua beast yang ditangkap. Di sini beast bisa dipasang ke atau dilepas dari battlehorn-mu."}

@@ -92,7 +92,7 @@
 {"key":"1268","src":"cc883b60e0445f2c","status":"draft","text":"Mengikuti event dalam game."}
 {"key":"1269","src":"88eb34d8b1be63e4","status":"draft","text":"Hukuman dijatuhkan untuk setiap skill, auto-attack, atau gerakan setelah status berakhir."}
 {"key":"1270","src":"bc20f63da10fbd97","status":"draft","text":"Air bergolak mengepungmu. Kamu akan menerima damage parah bila bergerak saat efek berakhir."}
-{"key":"1271","src":"63596d9a2c99a9e1","status":"draft","text":"Menahan dorongan senjata lain dengan senjatamu."}
+{"key":"1271","src":"63596d9a2c99a9e1","status":"draft","text":"Menahan dorongan weapon lain dengan weapon-mu."}
 {"key":"1272","src":"59e1ca437af2b5e1","status":"draft","text":"Resistansi tebasan berkurang drastis."}
 {"key":"1273","src":"361a347f715cee27","status":"draft","text":"Tubuhmu perlahan tenggelam. Terkubur berarti KO."}
 {"key":"1274","src":"a242259b9fd0e20d","status":"draft","text":"Kamu dihukum karena gagal dalam ujian Bardam. 2 stack akan membuatmu tidak bisa bergerak."}
@@ -286,7 +286,7 @@
 {"key":"1463","src":"1fca3326c51786ae","status":"draft","text":"Menerima berkat para elemental Eureka. Damage yang diberikan meningkat dan HP pulih secara bertahap."}
 {"key":"1464","src":"6252aa9cc0b95c6e","status":"draft","text":"Waktu penjelajahan yang diberikan di Eureka hampir habis."}
 {"key":"1465","src":"06e526d05ce826e6","status":"draft","text":"Terbakar gairah tempur, sehingga damage yang diberikan dan potensi skill pemulihan HP meningkat. Efek ditiadakan saat mengemudikan warmachina."}
-{"key":"1466","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat senjata tusuk mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"1466","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat weapon tusuk mengucurkan darah dan menimbulkan damage berkala."}
 {"key":"1467","src":"3f32d2f64c854840","status":"draft","text":"Membawa sekaleng cat kuning."}
 {"key":"1468","src":"31a497e2e5398db6","status":"draft","text":"Membawa sekaleng cat biru muda."}
 {"key":"1469","src":"0bbc276e4596bf9c","status":"draft","text":"Membawa sekaleng cat hitam."}
@@ -573,7 +573,7 @@
 {"key":"1752","src":"8cbd4770a39e2455","status":"draft","text":"Unsur aether condong ke es."}
 {"key":"1753","src":"14863c12ccdbfd34","status":"draft","text":"Damage yang diterima meningkat bila mereka yang terikat ritual darah terpisah."}
 {"key":"1754","src":"9aa3bb0eba9175b6","status":"draft","text":"Bermandikan aether yang selaras untuk menempuh arus tidak stabil."}
-{"key":"1755","src":"1d52a72a38e5c673","status":"draft","text":"Pengaruh senjata tempaan Eureka membuat kebangkitan dengan cara tertentu mustahil."}
+{"key":"1755","src":"1d52a72a38e5c673","status":"draft","text":"Pengaruh weapon tempaan Eureka membuat kebangkitan dengan cara tertentu mustahil."}
 {"key":"1756","src":"fd6bf3f27b73e12d","status":"draft","text":"Sebidang tanah telah diberi perlindungan para elemental, yang mengurangi damage yang diterima semua orang di dalamnya."}
 {"key":"1757","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan skill."}
 {"key":"1758","src":"61fc1ddd294ecd6a","status":"draft","text":"Tubuhmu terbungkus es, sehingga tidak bisa bertindak dan menerima damage berkala."}
@@ -631,4 +631,4 @@
 {"key":"1810","src":"25d0418441111e76","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Dark Fire III<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
 {"key":"1811","src":"f4a2bca6beb3adc9","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Hell Wind<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
 {"key":"1812","src":"a4bdf1642fbcbfcd","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Shadoweye<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
-{"key":"1813","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat senjata tebas mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"1813","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat weapon tebas mengucurkan darah dan menimbulkan damage berkala."}

@@ -66,16 +66,16 @@
 {"key":"8602","src":"245eb88f7492c9a4","status":"draft","text":"Kalahkan Harmachis"}
 {"key":"8603","src":"4921edea5ffb3f77","status":"draft","text":"Kalahkan semua lawan"}
 {"key":"8604","src":"992b57d4b22a9b96","status":"draft","text":"Kalahkan Ascian Prime"}
-{"key":"8605","src":"c86b20f590422976","status":"draft","text":"Penyusup terdeteksi. Melepaskan senjata biologis."}
-{"key":"8606","src":"865465a38901dde3","status":"draft","text":"Melepaskan senjata biologis tambahan.<br>Seluruh personel harap menuju pintu keluar terdekat dengan tenang."}
-{"key":"8607","src":"c86b20f590422976","status":"draft","text":"Penyusup terdeteksi. Melepaskan senjata biologis."}
-{"key":"8608","src":"865465a38901dde3","status":"draft","text":"Melepaskan senjata biologis tambahan.<br>Seluruh personel harap menuju pintu keluar terdekat dengan tenang."}
+{"key":"8605","src":"c86b20f590422976","status":"draft","text":"Penyusup terdeteksi. Melepaskan weapon biologis."}
+{"key":"8606","src":"865465a38901dde3","status":"draft","text":"Melepaskan weapon biologis tambahan.<br>Seluruh personel harap menuju pintu keluar terdekat dengan tenang."}
+{"key":"8607","src":"c86b20f590422976","status":"draft","text":"Penyusup terdeteksi. Melepaskan weapon biologis."}
+{"key":"8608","src":"865465a38901dde3","status":"draft","text":"Melepaskan weapon biologis tambahan.<br>Seluruh personel harap menuju pintu keluar terdekat dengan tenang."}
 {"key":"8609","src":"4e969ae7a94a53f8","status":"draft","text":"Baru saja kubereskan gerombolan sampah itu..."}
 {"key":"8610","src":"e62149b36307e61d","status":"draft","text":"Mari kita tuntaskan ini, ya?"}
 {"key":"8611","src":"accf7257ac14f15b","status":"draft","text":"Turret, maju!"}
 {"key":"8612","src":"ae499696e1df969d","status":"draft","text":"Nama besarmu memang pantas.<br>Baiklah, mari kita coba cara lain."}
 {"key":"8613","src":"18a9714c6da4bafb","status":"draft","text":"Kali ini kalian menang...tapi kita akan bertemu lagi."}
-{"key":"8614","src":"4289186a449d7efa","status":"draft","text":"Mengaktifkan Harmachis.<br>Memulai penilaian senjata biologis."}
+{"key":"8614","src":"4289186a449d7efa","status":"draft","text":"Mengaktifkan Harmachis.<br>Memulai penilaian weapon biologis."}
 {"key":"8615","src":"f36247675a8ff310","status":"draft","text":"Mengaktifkan mode anti-cobra."}
 {"key":"8616","src":"c22faa446d8a02ae","status":"draft","text":"Pengujian anti-cobra selesai."}
 {"key":"8617","src":"59cc11865663e948","status":"draft","text":"Mengaktifkan mode anti-naga."}
@@ -242,7 +242,7 @@
 {"key":"10436","src":"f5763e7cce495703","status":"draft","text":"Kuatlah, <split(<string(gstr1)>, ,1)>, kuatlah! Sekarang kesempatanmu!"}
 {"key":"10437","src":"9ab1beda5f8cde2b","status":"draft","text":"Tumbangkan dia! Demi kejayaan Ishgard!"}
 {"key":"10438","src":"fcabad7cb2ebef78","status":"draft","text":"Ya, baiklah... Ambil kemenanganmu. Kau pantas mendapatkannya."}
-{"key":"10600","src":"00c2478ef7259a74","status":"draft","text":"Protokol tempur dimulai ulang... Semua senjata bebas digunakan... Kekuatan mematikan diizinkan!"}
+{"key":"10600","src":"00c2478ef7259a74","status":"draft","text":"Protokol tempur dimulai ulang... Semua weapon bebas digunakan... Kekuatan mematikan diizinkan!"}
 {"key":"10601","src":"723f402a4d4d0947","status":"draft","text":"Memulai protokol tempur baru... Menyiapkan tautan... Mulai sinkronisasi!"}
 {"key":"10602","src":"9f4f346505b01fb7","status":"draft","text":"Memulai protokol tempur baru... Capai wujud akhir!"}
 {"key":"10603","src":"f2876c95348a24cd","status":"draft","text":"Memulai protokol tempur baru... Mulai penghakiman terakhir!"}
@@ -277,7 +277,7 @@
 {"key":"12316","src":"bef473758171fd60","status":"draft","text":"Cepat! Ikat mereka dengan rantai besi! Dan awas langkahmu!"}
 {"key":"12317","src":"9633c2aa963594f9","status":"draft","text":"Maaf, Kak. Aku nggak sanggup mengimbangi..."}
 {"key":"12318","src":"a70de5dd58c5b248","status":"draft","text":"Knights of the Barracuda, ke posisi masing-masing!"}
-{"key":"12319","src":"9575f201b48c5e4c","status":"draft","text":"Anda tentu pernah mendengar kisah kemahiran kami bersenjata, petualang. Kini Anda akan menyaksikannya sendiri."}
+{"key":"12319","src":"9575f201b48c5e4c","status":"draft","text":"Anda tentu pernah mendengar kisah kemahiran kami memakai weapon, petualang. Kini Anda akan menyaksikannya sendiri."}
 {"key":"12320","src":"b52f37a641d0120b","status":"draft","text":"Demi tujuh neraka... Berani-beraninya saya membanggakan kemahiran <italic(1)>kami<italic(0)>..."}
 {"key":"12321","src":"20088090d1fcc1fe","status":"draft","text":"Sudah lama saya menantikan kesempatan ini, <if([gnum52>0],<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>,<if([gnum53>0],<split(<string(gstr1)>, ,1)>,<split(<string(gstr1)>, ,1)>)>)>!"}
 {"key":"12322","src":"2a234b0b7c778574","status":"draft","text":"Saya harap Anda tidak berbelas kasihan! Hadapi saya sebagai lawan yang setara!"}
@@ -339,7 +339,7 @@
 {"key":"12507","src":"70f579846f6ed505","status":"draft","text":"Tak bisa...bernapas..."}
 {"key":"12508","src":"64041871c84e7f3b","status":"draft","text":"Nona Krile!"}
 {"key":"12509","src":"37ba26ca215b0a92","status":"draft","text":"Cepat! Masuk ke dalam pelindung!"}
-{"key":"12510","src":"f3284bce3e23d164","status":"draft","text":"Pembatas senjataku ada bukan tanpa alasan...<br>Tapi aku takkan kalah darimu lagi!"}
+{"key":"12510","src":"f3284bce3e23d164","status":"draft","text":"Pembatas weapon-ku ada bukan tanpa alasan...<br>Tapi aku takkan kalah darimu lagi!"}
 {"key":"12511","src":"2eafee0860167403","status":"draft","text":"Magitek melipatgandakan ilmu pedangku sepuluh kali!<br>Kau tak punya harapan menang!"}
 {"key":"12512","src":"edfcba5a9dd2c811","status":"draft","text":"Maafkan aku... Kukira aku lebih kuat..."}
 {"key":"12513","src":"2d670228c30ac58c","status":"draft","text":"Penglihatanku meredup...<br>Ke manakah gerangan perginya sang Cahaya...?"}

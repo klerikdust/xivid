@@ -25,7 +25,7 @@
 {"key":"TEXT_FESGSC702_04728_KIPIHJAKKYA_000_021","src":"53ee408abcb5026d","status":"draft","text":"Aku tak sabar mendengar kisah Gold Saucer dari pendirinya langsung!"}
 {"key":"TEXT_FESGSC702_04728_KIPIHJAKKYA_000_022","src":"3cb8bb31cac27615","status":"draft","text":"Kalau ada tempat yang ingin kamu lihat dulu, bilang saja kepada Tuan Godbert─aku tidak akan keberatan."}
 {"key":"TEXT_FESGSC702_04728_OLLIER_000_023","src":"c470da977c6ec542","status":"draft","text":"Apakah wawancara Anda sudah selesai, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>? Setahu saya, Lord Manderville berniat memulai turnya dari aetheryte plaza."}
-{"key":"TEXT_FESGSC702_04728_SYSTEM_100_023","src":"ed5877c778acac27","status":"draft","text":"Beberapa adegan berikut tidak bisa dilewati. Sebaiknya batalkan dulu pendaftaran Pencari Duty yang masih menunggu."}
+{"key":"TEXT_FESGSC702_04728_SYSTEM_100_023","src":"ed5877c778acac27","status":"draft","text":"Beberapa adegan berikut tidak bisa dilewati. Sebaiknya batalkan dulu pendaftaran Duty Finder yang masih menunggu."}
 {"key":"TEXT_FESGSC702_04728_Q1_100_000","src":"3bc2c1a4ea510b4b","status":"draft","text":"Mulai tur?"}
 {"key":"TEXT_FESGSC702_04728_GODBERT_000_024","src":"77b2f4e48d0c37ed","status":"draft","text":"Izinkan saya menyambut Anda sekali lagi di Gold Saucer! Saya, Godbert Manderville, sepenuhnya siap melayani Anda. Katakan saja ke mana Anda ingin pergi, dan saya sendiri yang akan mengantar!"}
 {"key":"TEXT_FESGSC702_04728_Q1_000_000","src":"66fd3e2d245e8da1","status":"draft","text":"Mau pergi ke mana?"}

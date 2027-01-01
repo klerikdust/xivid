@@ -1,8 +1,8 @@
 {
-  "Author": "nabil",
+  "Author": "klerikdust",
   "Name": "xivid",
-  "Punchline": "Atmosfer Eorzea dengan kearifan lokal.",
-  "Description": "Shows FINAL FANTASY XIV's text in Bahasa Indonesia. Every part of the text can be switched on and off.",
+  "Punchline": "ffxiv rasa wakanda dengan kearifan lokal",
+  "Description": "ffxiv rasa wakanda dengan kearifan lokal.\n\nselesai: a realm reborn, heavensward\nbaru sebagian kecil: stormblood, shadowbringers, endwalker, dawntrail\n\nnama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris. ketik /xivid untuk membuka pengaturannya.\n\nAI-assisted plugin, with human review & supervision. Translations are still drafts.",
   "RepoUrl": "https://github.com/klerikdust/xivid",
   "IconUrl": "https://raw.githubusercontent.com/klerikdust/xivid/master/src/Xivid.Plugin/images/icon.png",
   "ApplicableVersion": "any",

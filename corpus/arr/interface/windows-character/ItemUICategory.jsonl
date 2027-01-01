@@ -1,46 +1,46 @@
-{"key":"1","src":"85dc6fc6e8e92c8d","status":"draft","text":"Senjata Pugilist"}
-{"key":"2","src":"3e7ac832ae880597","status":"draft","text":"Senjata Gladiator"}
-{"key":"3","src":"5626a97706c9c953","status":"draft","text":"Senjata Marauder"}
-{"key":"4","src":"f5fb7666fe64c951","status":"draft","text":"Senjata Archer"}
-{"key":"5","src":"343ae08770f4f74e","status":"draft","text":"Senjata Lancer"}
-{"key":"6","src":"4f935abf1f118960","status":"draft","text":"Senjata Thaumaturge Satu Tangan"}
-{"key":"7","src":"5aa36d768844a85f","status":"draft","text":"Senjata Thaumaturge Dua Tangan"}
-{"key":"8","src":"4a5d0b32f77e8e2c","status":"draft","text":"Senjata Conjurer Satu Tangan"}
-{"key":"9","src":"82b387e40180e42f","status":"draft","text":"Senjata Conjurer Dua Tangan"}
-{"key":"10","src":"70063edeceda5880","status":"draft","text":"Grimoire Arcanist"}
-{"key":"11","src":"480d4be7d61fe52b","status":"draft","text":"Perisai"}
-{"key":"12","src":"ec5a4300608fe779","status":"draft","text":"Alat Utama Carpenter"}
-{"key":"13","src":"4f96b66f3aa8dd13","status":"draft","text":"Alat Sekunder Carpenter"}
-{"key":"14","src":"fdf11fd0f63b32cf","status":"draft","text":"Alat Utama Blacksmith"}
-{"key":"15","src":"99b61825422d1e02","status":"draft","text":"Alat Sekunder Blacksmith"}
-{"key":"16","src":"16c0a3ffc91964d1","status":"draft","text":"Alat Utama Armorer"}
-{"key":"17","src":"602b3b80b6636592","status":"draft","text":"Alat Sekunder Armorer"}
-{"key":"18","src":"36f0766671f8c03c","status":"draft","text":"Alat Utama Goldsmith"}
-{"key":"19","src":"71e9a323adabc6e9","status":"draft","text":"Alat Sekunder Goldsmith"}
-{"key":"20","src":"9c43706081e9b19a","status":"draft","text":"Alat Utama Leatherworker"}
-{"key":"21","src":"7d3701c5b903e024","status":"draft","text":"Alat Sekunder Leatherworker"}
-{"key":"22","src":"82b145a18c4ef655","status":"draft","text":"Alat Utama Weaver"}
-{"key":"23","src":"5fe0e230b9f8629a","status":"draft","text":"Alat Sekunder Weaver"}
-{"key":"24","src":"d4def6e767283768","status":"draft","text":"Alat Utama Alchemist"}
-{"key":"25","src":"83ff5a2778664f00","status":"draft","text":"Alat Sekunder Alchemist"}
-{"key":"26","src":"3e0a125adeaf8f26","status":"draft","text":"Alat Utama Culinarian"}
-{"key":"27","src":"6f87202b1e1da11b","status":"draft","text":"Alat Sekunder Culinarian"}
-{"key":"28","src":"0a30ae1c976cf2e4","status":"draft","text":"Alat Utama Miner"}
-{"key":"29","src":"227a1db046418db5","status":"draft","text":"Alat Sekunder Miner"}
-{"key":"30","src":"0631e498b10b4d0b","status":"draft","text":"Alat Utama Botanist"}
-{"key":"31","src":"d48ef17a06bb6e4a","status":"draft","text":"Alat Sekunder Botanist"}
-{"key":"32","src":"201355715db96cdb","status":"draft","text":"Alat Utama Fisher"}
+{"key":"1","src":"85dc6fc6e8e92c8d","status":"draft","text":"Pugilist's Arm"}
+{"key":"2","src":"3e7ac832ae880597","status":"draft","text":"Gladiator's Arm"}
+{"key":"3","src":"5626a97706c9c953","status":"draft","text":"Marauder's Arm"}
+{"key":"4","src":"f5fb7666fe64c951","status":"draft","text":"Archer's Arm"}
+{"key":"5","src":"343ae08770f4f74e","status":"draft","text":"Lancer's Arm"}
+{"key":"6","src":"4f935abf1f118960","status":"draft","text":"One<-->handed Thaumaturge's Arm"}
+{"key":"7","src":"5aa36d768844a85f","status":"draft","text":"Two<-->handed Thaumaturge's Arm"}
+{"key":"8","src":"4a5d0b32f77e8e2c","status":"draft","text":"One<-->handed Conjurer's Arm"}
+{"key":"9","src":"82b387e40180e42f","status":"draft","text":"Two<-->handed Conjurer's Arm"}
+{"key":"10","src":"70063edeceda5880","status":"draft","text":"Arcanist's Grimoire"}
+{"key":"11","src":"480d4be7d61fe52b","status":"draft","text":"Shield"}
+{"key":"12","src":"ec5a4300608fe779","status":"draft","text":"Carpenter's Primary Tool"}
+{"key":"13","src":"4f96b66f3aa8dd13","status":"draft","text":"Carpenter's Secondary Tool"}
+{"key":"14","src":"fdf11fd0f63b32cf","status":"draft","text":"Blacksmith's Primary Tool"}
+{"key":"15","src":"99b61825422d1e02","status":"draft","text":"Blacksmith's Secondary Tool"}
+{"key":"16","src":"16c0a3ffc91964d1","status":"draft","text":"Armorer's Primary Tool"}
+{"key":"17","src":"602b3b80b6636592","status":"draft","text":"Armorer's Secondary Tool"}
+{"key":"18","src":"36f0766671f8c03c","status":"draft","text":"Goldsmith's Primary Tool"}
+{"key":"19","src":"71e9a323adabc6e9","status":"draft","text":"Goldsmith's Secondary Tool"}
+{"key":"20","src":"9c43706081e9b19a","status":"draft","text":"Leatherworker's Primary Tool"}
+{"key":"21","src":"7d3701c5b903e024","status":"draft","text":"Leatherworker's Secondary Tool"}
+{"key":"22","src":"82b145a18c4ef655","status":"draft","text":"Weaver's Primary Tool"}
+{"key":"23","src":"5fe0e230b9f8629a","status":"draft","text":"Weaver's Secondary Tool"}
+{"key":"24","src":"d4def6e767283768","status":"draft","text":"Alchemist's Primary Tool"}
+{"key":"25","src":"83ff5a2778664f00","status":"draft","text":"Alchemist's Secondary Tool"}
+{"key":"26","src":"3e0a125adeaf8f26","status":"draft","text":"Culinarian's Primary Tool"}
+{"key":"27","src":"6f87202b1e1da11b","status":"draft","text":"Culinarian's Secondary Tool"}
+{"key":"28","src":"0a30ae1c976cf2e4","status":"draft","text":"Miner's Primary Tool"}
+{"key":"29","src":"227a1db046418db5","status":"draft","text":"Miner's Secondary Tool"}
+{"key":"30","src":"0631e498b10b4d0b","status":"draft","text":"Botanist's Primary Tool"}
+{"key":"31","src":"d48ef17a06bb6e4a","status":"draft","text":"Botanist's Secondary Tool"}
+{"key":"32","src":"201355715db96cdb","status":"draft","text":"Fisher's Primary Tool"}
 {"key":"33","src":"317ba8945fe2369e","status":"draft","text":"Umpan Pancing"}
-{"key":"34","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"35","src":"6ccaa6415b5ee449","status":"draft","text":"Badan"}
-{"key":"36","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"37","src":"6b7204778686145f","status":"draft","text":"Tangan"}
-{"key":"38","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
+{"key":"34","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"35","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"36","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"37","src":"6b7204778686145f","status":"draft","text":"Hands"}
+{"key":"38","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
 {"key":"39","src":"6a88635754a9875b","status":"draft","text":"Tidak Bisa Didapat"}
-{"key":"40","src":"6a88445bbf65f756","status":"draft","text":"Kalung"}
-{"key":"41","src":"a532e980ae2f48eb","status":"draft","text":"Anting"}
-{"key":"42","src":"a9a8bed2fc5b6067","status":"draft","text":"Gelang"}
-{"key":"43","src":"b3f952e8b6787ce0","status":"draft","text":"Cincin"}
+{"key":"40","src":"6a88445bbf65f756","status":"draft","text":"Necklace"}
+{"key":"41","src":"a532e980ae2f48eb","status":"draft","text":"Earrings"}
+{"key":"42","src":"a9a8bed2fc5b6067","status":"draft","text":"Bracelets"}
+{"key":"43","src":"b3f952e8b6787ce0","status":"draft","text":"Ring"}
 {"key":"44","src":"c4d3d42ed3a4f2ba","status":"draft","text":"Obat"}
 {"key":"45","src":"c4c5ed008b8696b9","status":"draft","text":"Bahan Masakan"}
 {"key":"46","src":"c3940d7d61c8703b","status":"draft","text":"Makanan"}
@@ -75,33 +75,33 @@
 {"key":"79","src":"3d53c2e3eca60d66","status":"draft","text":"Perabot Dinding"}
 {"key":"80","src":"27e297ae8472e0e4","status":"draft","text":"Karpet"}
 {"key":"82","src":"0fe4b0b97e9425fd","status":"draft","text":"Berkebun"}
-{"key":"84","src":"f2fcf8f8e9a601e8","status":"draft","text":"Senjata Rogue"}
+{"key":"84","src":"f2fcf8f8e9a601e8","status":"draft","text":"Rogue's Arm"}
 {"key":"85","src":"985ed577a25369be","status":"draft","text":"Lain-lain Musiman"}
 {"key":"86","src":"41f6a1217fed3377","status":"draft","text":"Kartu Triple Triad"}
-{"key":"87","src":"209431bd3eff9bcf","status":"draft","text":"Senjata Dark Knight"}
-{"key":"88","src":"fdaad689bc7ef00f","status":"draft","text":"Senjata Machinist"}
-{"key":"89","src":"d4951907c06b2ebb","status":"draft","text":"Senjata Astrologian"}
+{"key":"87","src":"209431bd3eff9bcf","status":"draft","text":"Dark Knight's Arm"}
+{"key":"88","src":"fdaad689bc7ef00f","status":"draft","text":"Machinist's Arm"}
+{"key":"89","src":"d4951907c06b2ebb","status":"draft","text":"Astrologian's Arm"}
 {"key":"90","src":"16afdac46fbca82b","status":"draft","text":"Lambung Airship"}
 {"key":"91","src":"6609a647d55b7aab","status":"draft","text":"Tali-temali Airship"}
 {"key":"92","src":"731d84c86f25a37f","status":"draft","text":"Geladak Buritan Airship"}
 {"key":"93","src":"0d6b112ca006be37","status":"draft","text":"Geladak Haluan Airship"}
 {"key":"94","src":"c1807be705d68c53","status":"draft","text":"Gulungan Orchestrion"}
 {"key":"95","src":"3c080b85b195f820","status":"draft","text":"Lukisan"}
-{"key":"96","src":"c56fafcdd2b47a40","status":"draft","text":"Senjata Samurai"}
-{"key":"97","src":"1e62c6d71aa7cfc1","status":"draft","text":"Senjata Red Mage"}
-{"key":"98","src":"045ad5bee76e7b26","status":"draft","text":"Senjata Scholar"}
-{"key":"99","src":"5f4a8d96a12165ab","status":"draft","text":"Alat Sekunder Fisher"}
+{"key":"96","src":"c56fafcdd2b47a40","status":"draft","text":"Samurai's Arm"}
+{"key":"97","src":"1e62c6d71aa7cfc1","status":"draft","text":"Red Mage's Arm"}
+{"key":"98","src":"045ad5bee76e7b26","status":"draft","text":"Scholar's Arm"}
+{"key":"99","src":"5f4a8d96a12165ab","status":"draft","text":"Fisher's Secondary Tool"}
 {"key":"100","src":"3ac1a9ec4fa7a9fa","status":"draft","text":"Mata Uang"}
 {"key":"101","src":"76e81410daa3f2c0","status":"draft","text":"Lambung Submersible"}
 {"key":"102","src":"58d23c6de331fb45","status":"draft","text":"Buritan Submersible"}
 {"key":"103","src":"f0a30995fd487f40","status":"draft","text":"Haluan Submersible"}
 {"key":"104","src":"f4ea7800d40eda54","status":"draft","text":"Anjungan Submersible"}
-{"key":"105","src":"801a20c3be194710","status":"draft","text":"Senjata Blue Mage"}
-{"key":"106","src":"f2543d236551e557","status":"draft","text":"Senjata Gunbreaker"}
-{"key":"107","src":"4ff65da123f4a0a6","status":"draft","text":"Senjata Dancer"}
-{"key":"108","src":"fdc1759f20f6dde4","status":"draft","text":"Senjata Reaper"}
-{"key":"109","src":"77bee8d7286b4375","status":"draft","text":"Senjata Sage"}
-{"key":"110","src":"b50c7fd73db86063","status":"draft","text":"Senjata Viper"}
-{"key":"111","src":"3ba4377eba50bc16","status":"draft","text":"Senjata Pictomancer"}
+{"key":"105","src":"801a20c3be194710","status":"draft","text":"Blue Mage's Arm"}
+{"key":"106","src":"f2543d236551e557","status":"draft","text":"Gunbreaker's Arm"}
+{"key":"107","src":"4ff65da123f4a0a6","status":"draft","text":"Dancer's Arm"}
+{"key":"108","src":"fdc1759f20f6dde4","status":"draft","text":"Reaper's Arm"}
+{"key":"109","src":"77bee8d7286b4375","status":"draft","text":"Sage's Arm"}
+{"key":"110","src":"b50c7fd73db86063","status":"draft","text":"Viper's Arm"}
+{"key":"111","src":"3ba4377eba50bc16","status":"draft","text":"Pictomancer's Arm"}
 {"key":"112","src":"5a43bbe284b06359","status":"draft","text":"Setelan"}
-{"key":"113","src":"269a101c4f1149ca","status":"draft","text":"Senjata Beastmaster"}
+{"key":"113","src":"269a101c4f1149ca","status":"draft","text":"Beastmaster's Arm"}

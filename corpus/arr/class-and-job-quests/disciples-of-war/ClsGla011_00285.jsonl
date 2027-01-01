@@ -1,7 +1,7 @@
 {"key":"TITLE","src":"7eea9a03b5b4b8be","status":"draft","text":"Jalan Gladiator"}
 {"key":"TEXT_CLSGLA011_00285_SEQ_00","src":"625cd066755a5d76","status":"draft","text":"Lulutsu ingin kamu menegaskan kembali keinginanmu untuk bergabung dengan Gladiators' Guild."}
 {"key":"TEXT_CLSGLA011_00285_SEQ_01","src":"1263265fd3b093cd","status":"draft","text":"Lulutsu menyuruhmu menemui First Sword Mylla. Persetujuannya wajib kamu dapatkan kalau ingin bergabung dengan guild."}
-{"key":"TEXT_CLSGLA011_00285_SEQ_02","src":"f2e296e1c8ce997a","status":"draft","text":"Yakin bahwa kamu cukup kuat untuk hidup dengan pedang, sang ketua guild memberimu sebilah senjata usang. Pakai pedang itu, lalu bicara lagi dengannya untuk memulai latihanmu."}
+{"key":"TEXT_CLSGLA011_00285_SEQ_02","src":"f2e296e1c8ce997a","status":"draft","text":"Yakin bahwa kamu cukup kuat untuk hidup dengan pedang, sang ketua guild memberimu sebilah weapon usang. Pakai pedang itu, lalu bicara lagi dengannya untuk memulai latihanmu."}
 {"key":"TEXT_CLSGLA011_00285_TODO_00","src":"8dd88fa9b7b57c16","status":"draft","text":"Bicara dengan First Sword Mylla."}
 {"key":"TEXT_CLSGLA011_00285_LULUTSU_000_1","src":"1d102b41adc66936","status":"draft","text":"Jadi, bagaimana? Maukah Anda menjulang di atas orang kebanyakan dan mengukir nama dalam legenda, atau pasrah menjadi orang biasa dan mati tanpa dikenal?"}
 {"key":"TEXT_CLSGLA011_00285_LULUTSU_000_2","src":"70dd96570488ee04","status":"draft","text":"Oh, jadi pilihannya mati tanpa dikenal..."}
@@ -10,8 +10,8 @@
 {"key":"TEXT_CLSGLA011_00285_LULUTSU_000_5","src":"53952abfb19583ea","status":"draft","text":"Nah, sebelum pendaftaran Anda dianggap sah, Anda harus menghadap First Sword Mylla. Temui beliau dan dapatkan persetujuannya."}
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_10","src":"3a57ed8faa266b80","status":"draft","text":"Ya, aku sudah dengar suara Lulutsu. Jadi kau <string(gstr1)>. Nama yang bagus dan gagah."}
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_11","src":"72a5c3919791b95c","status":"draft","text":"Atas nama Gladiators' Guild, kuucapkan selamat datang. Aku Mylla, ketua guild di sini."}
-{"key":"TEXT_CLSGLA011_00285_MYLLA_000_12","src":"85c7445e0387aab6","status":"draft","text":"Jadi, kau ingin mempelajari seni kami. Tentu kau punya alasan memilih pedang di antara semua senjata. Mungkin kaukira pedang paling mudah dipelajari."}
-{"key":"TEXT_CLSGLA011_00285_MYLLA_000_15","src":"2ef97df9d418a31c","status":"draft","text":"Pedang memang senjata yang sederhana. Tapi memainkannya dengan baik sama sekali tidak sederhana."}
+{"key":"TEXT_CLSGLA011_00285_MYLLA_000_12","src":"85c7445e0387aab6","status":"draft","text":"Jadi, kau ingin mempelajari seni kami. Tentu kau punya alasan memilih pedang di antara semua weapon. Mungkin kaukira pedang paling mudah dipelajari."}
+{"key":"TEXT_CLSGLA011_00285_MYLLA_000_15","src":"2ef97df9d418a31c","status":"draft","text":"Pedang memang weapon yang sederhana. Tapi memainkannya dengan baik sama sekali tidak sederhana."}
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_16","src":"59281abb35356ae2","status":"draft","text":"Untuk setiap jawara Coliseum yang lahir dari guild ini, ada tak terhitung banyaknya murid mengecewakan yang gagal meraih kejayaan."}
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_17","src":"9342b8bf32ef4810","status":"draft","text":"Camkan itu sebelum menjawab, <split(<string(gstr1)>, ,1)>, sebab pertanyaan ini tidak kuajukan dengan enteng: cukup kuatkah kau untuk hidup dengan pedang dan─jika memang takdirmu─mati karenanya?"}
 {"key":"TEXT_CLSGLA011_00285_Q2_000_1","src":"d5bf1622d4d19be4","status":"draft","text":"Cukup kuatkah kamu untuk hidup dengan pedang?"}
@@ -21,6 +21,6 @@
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_22","src":"4aae44030b123e8b","status":"draft","text":"Kalau begitu, selamat datang di rumah barumu, gladiator!"}
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_23","src":"b2c6656b25e15fb1","status":"draft","text":"Ambil pedang ini. Banyak yang serupa dengannya, tapi yang satu ini sekarang milikmu."}
 {"key":"TEXT_CLSGLA011_00285_MYLLA_000_24","src":"406f2245a7443c27","status":"draft","text":"Anggap saja hadiah, kalau kau mau. Sekarang sandang di pinggangmu seperti aku, dan tunjukkan bahwa kau siap mulai berlatih!"}
-{"key":"TEXT_CLSGLA011_00285_SYSTEM_000_30","src":"0c4b53edc6a5b266","status":"draft","text":"Class baru telah terbuka! Kamu bisa berganti ke class ini kapan saja dengan memakai senjata yang kamu terima dari quest ini."}
-{"key":"TEXT_CLSGLA011_00285_SYSTEM_000_31","src":"1814089b1a704aef","status":"draft","text":"Saat berganti class, <colortype(500)><edgecolortype(501)>gear set<edgecolortype(0)><colortype(0)> memungkinkanmu mendaftarkan dan menyimpan perlengkapan. Dengan begitu, kamu bisa langsung berganti class tanpa harus memasang senjata dan perlengkapan satu per satu."}
-{"key":"TEXT_CLSGLA011_00285_SYSTEM_000_32","src":"c4e8a4bd90c399f0","status":"draft","text":"Tombol untuk membuka Gear Set ada di bagian atas jendela <colortype(500)><edgecolortype(501)>Karakter<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_CLSGLA011_00285_SYSTEM_000_30","src":"0c4b53edc6a5b266","status":"draft","text":"Class baru telah terbuka! Kamu bisa berganti ke class ini kapan saja dengan memakai weapon yang kamu terima dari quest ini."}
+{"key":"TEXT_CLSGLA011_00285_SYSTEM_000_31","src":"1814089b1a704aef","status":"draft","text":"Saat berganti class, <colortype(500)><edgecolortype(501)>gear set<edgecolortype(0)><colortype(0)> memungkinkanmu mendaftarkan dan menyimpan perlengkapan. Dengan begitu, kamu bisa langsung berganti class tanpa harus memasang weapon dan perlengkapan satu per satu."}
+{"key":"TEXT_CLSGLA011_00285_SYSTEM_000_32","src":"c4e8a4bd90c399f0","status":"draft","text":"Tombol untuk membuka Gear Set ada di bagian atas jendela <colortype(500)><edgecolortype(501)>Character<edgecolortype(0)><colortype(0)>."}

@@ -8,7 +8,7 @@
 {"key":"18","src":"9ee0ca3e24d60ea0","status":"draft","text":"Lompat"}
 {"key":"19","src":"69f39df7d5ab5722","status":"draft","text":"Alihkan Lari/Jalan"}
 {"key":"20","src":"797d67dc98b9a3bc","status":"draft","text":"Aktifkan/Nonaktifkan Lari Otomatis"}
-{"key":"21","src":"f27dfe7127ed6c34","status":"draft","text":"Hunus/Sarungkan Senjata"}
+{"key":"21","src":"f27dfe7127ed6c34","status":"draft","text":"Hunus/Sarungkan Weapon"}
 {"key":"22","src":"5376858e5910404d","status":"draft","text":"Kunci Kamera pada Target"}
 {"key":"23","src":"9ee66da72178633b","status":"draft","text":"Terbang/Menyelam - Turun"}
 {"key":"24","src":"10f5b5c3139a0003","status":"draft","text":"Terbang/Menyelam - Naik"}
@@ -28,8 +28,8 @@
 {"key":"62","src":"09faca71dfd234af","status":"draft","text":"Miringkan Kamera ke Atas"}
 {"key":"63","src":"2c1e6ed50fd1f0c5","status":"draft","text":"Miringkan Kamera ke Bawah"}
 {"key":"64","src":"b4b24cc185aab4c0","status":"draft","text":"Hadap Kamera"}
-{"key":"65","src":"41a4c99b9994a1c0","status":"draft","text":"Pose Bersama"}
-{"key":"66","src":"28d62255bc5f5ba9","status":"draft","text":"Ganti ke Kamera Idle"}
+{"key":"65","src":"41a4c99b9994a1c0","status":"draft","text":"Group Pose"}
+{"key":"66","src":"28d62255bc5f5ba9","status":"draft","text":"Ganti ke Idling Camera"}
 {"key":"103","src":"d9425a059d55bcce","status":"draft","text":"Gilir Musuh (Terdekat ke Terjauh)"}
 {"key":"104","src":"b15258dd2be77123","status":"draft","text":"Gilir Musuh (Terjauh ke Terdekat)"}
 {"key":"105","src":"5ec7aebaf97b4914","status":"draft","text":"Targetkan Anggota 1 di Daftar Party"}
@@ -137,7 +137,7 @@
 {"key":"223","src":"9d3bb365ad735b57","status":"draft","text":"Gilir Hotbar (Turun)"}
 {"key":"224","src":"95ec096b387e852f","status":"draft","text":"Ambil Screenshot"}
 {"key":"225","src":"58f2a4fbd38aba6e","status":"draft","text":"Alihkan Mode Tampilan UI"}
-{"key":"226","src":"ba688aac43174e63","status":"draft","text":"Buka Mode Tata Letak HUD"}
+{"key":"226","src":"ba688aac43174e63","status":"draft","text":"Buka Mode HUD Layout"}
 {"key":"227","src":"117a78cb7e8bb083","status":"draft","text":"Gilir Komponen HUD (Maju)"}
 {"key":"228","src":"97a0fe58089145dc","status":"draft","text":"Gilir Komponen HUD (Mundur)"}
 {"key":"229","src":"d6fdf44bf34b783a","status":"draft","text":"Filter Target"}
@@ -157,51 +157,51 @@
 {"key":"243","src":"7904a802f557914e","status":"draft","text":"Sonar Mouse"}
 {"key":"244","src":"cf850c07ec01631a","status":"draft","text":"Bisukan Volume Utama"}
 {"key":"245","src":"bbeffea24c45497a","status":"draft","text":"Tombol Umum Duty"}
-{"key":"246","src":"a55ac23717ef5f37","status":"draft","text":"Ganti ke Tata Letak HUD 1"}
-{"key":"247","src":"910682eb9c659594","status":"draft","text":"Ganti ke Tata Letak HUD 2"}
-{"key":"248","src":"be95a862f476e47d","status":"draft","text":"Ganti ke Tata Letak HUD 3"}
-{"key":"249","src":"fa1df17ec999a4b3","status":"draft","text":"Ganti ke Tata Letak HUD 4"}
+{"key":"246","src":"a55ac23717ef5f37","status":"draft","text":"Ganti ke HUD Layout 1"}
+{"key":"247","src":"910682eb9c659594","status":"draft","text":"Ganti ke HUD Layout 2"}
+{"key":"248","src":"be95a862f476e47d","status":"draft","text":"Ganti ke HUD Layout 3"}
+{"key":"249","src":"fa1df17ec999a4b3","status":"draft","text":"Ganti ke HUD Layout 4"}
 {"key":"251","src":"1405a63e8a78b85c","status":"draft","text":"Karakter"}
 {"key":"252","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
-{"key":"253","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
+{"key":"253","src":"c00a0ec37fe95916","status":"draft","text":"Armoury Chest"}
 {"key":"254","src":"8df14bfcec32ee3a","status":"draft","text":"Item Penting"}
 {"key":"255","src":"119e66d117ae8f0c","status":"draft","text":"Peta"}
-{"key":"256","src":"eda38f24b06e4e59","status":"draft","text":"Skill & Pasif"}
+{"key":"256","src":"eda38f24b06e4e59","status":"draft","text":"Actions & Traits"}
 {"key":"257","src":"25521701981e1ad3","status":"draft","text":"Emote"}
-{"key":"258","src":"1a459d497dbff12e","status":"draft","text":"Panduan Mount"}
-{"key":"259","src":"02a60b9a5a38c331","status":"draft","text":"Panduan Minion"}
-{"key":"260","src":"59285755195f3bcd","status":"draft","text":"Profil PvP"}
+{"key":"258","src":"1a459d497dbff12e","status":"draft","text":"Mount Guide"}
+{"key":"259","src":"02a60b9a5a38c331","status":"draft","text":"Minion Guide"}
+{"key":"260","src":"59285755195f3bcd","status":"draft","text":"PvP Profile"}
 {"key":"261","src":"f1b7505afa5c9e2b","status":"draft","text":"Sosial"}
 {"key":"262","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
-{"key":"263","src":"ce64ffc939bf162d","status":"draft","text":"Daftar Teman"}
+{"key":"263","src":"ce64ffc939bf162d","status":"draft","text":"Friend List"}
 {"key":"264","src":"3094851745d4be7e","status":"draft","text":"Daftar Blacklist"}
-{"key":"265","src":"4438d1ae0c587770","status":"draft","text":"Cari Pemain"}
-{"key":"266","src":"8dbede6e7a350950","status":"draft","text":"Pencari Party"}
+{"key":"265","src":"4438d1ae0c587770","status":"draft","text":"Player Search"}
+{"key":"266","src":"8dbede6e7a350950","status":"draft","text":"Party Finder"}
 {"key":"267","src":"4d2ab3a1c036794f","status":"draft","text":"Cek Kesiapan"}
 {"key":"269","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
 {"key":"270","src":"b8f8c8667761fdd0","status":"draft","text":"Linkshell"}
-{"key":"271","src":"1bbfa146b4348471","status":"draft","text":"Pencari Duty"}
+{"key":"271","src":"1bbfa146b4348471","status":"draft","text":"Duty Finder"}
 {"key":"272","src":"cca94c56deb8a862","status":"draft","text":"Sisa Waktu"}
 {"key":"273","src":"43b7c75d56f02a88","status":"draft","text":"Jurnal"}
-{"key":"274","src":"071304bd5e8ff404","status":"draft","text":"Log Crafting"}
-{"key":"275","src":"56ea9ed1b3e4af07","status":"draft","text":"Log Gathering"}
-{"key":"276","src":"1e125d82d167967d","status":"draft","text":"Log Perburuan"}
-{"key":"277","src":"ec8747ccbdacadc1","status":"draft","text":"Log Memancing"}
-{"key":"278","src":"1ce6a630d3fc2539","status":"draft","text":"Panduan Ikan"}
-{"key":"279","src":"0bc9a3cc8391bf15","status":"draft","text":"Log Tantangan"}
-{"key":"280","src":"08f976f12cce860e","status":"draft","text":"Log Pemandangan"}
+{"key":"274","src":"071304bd5e8ff404","status":"draft","text":"Crafting Log"}
+{"key":"275","src":"56ea9ed1b3e4af07","status":"draft","text":"Gathering Log"}
+{"key":"276","src":"1e125d82d167967d","status":"draft","text":"Hunting Log"}
+{"key":"277","src":"ec8747ccbdacadc1","status":"draft","text":"Fishing Log"}
+{"key":"278","src":"1ce6a630d3fc2539","status":"draft","text":"Fish Guide"}
+{"key":"279","src":"0bc9a3cc8391bf15","status":"draft","text":"Challenge Log"}
+{"key":"280","src":"08f976f12cce860e","status":"draft","text":"Sightseeing Log"}
 {"key":"281","src":"9cb5654b55401601","status":"draft","text":"Tanda Target"}
 {"key":"282","src":"e127f7ce70eb53d5","status":"draft","text":"Penanda Lokasi"}
 {"key":"283","src":"ea125361b042093c","status":"draft","text":"Companion"}
 {"key":"284","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
 {"key":"286","src":"74cf2bc63fe12220","status":"draft","text":"Pencapaian"}
 {"key":"287","src":"653d9e6f68c5edc9","status":"draft","text":"Menu Sistem"}
-{"key":"288","src":"6589f1da71a60d1e","status":"draft","text":"Bantuan Aktif"}
+{"key":"288","src":"6589f1da71a60d1e","status":"draft","text":"Active Help"}
 {"key":"289","src":"0738ee00b61bc3af","status":"draft","text":"Rekomendasi"}
 {"key":"290","src":"2f5ce050588c4953","status":"draft","text":"Makro"}
-{"key":"291","src":"0178b26b03ca6c56","status":"draft","text":"Pusat Bantuan"}
-{"key":"292","src":"86a4bfc9ca467dc7","status":"draft","text":"Konfigurasi Karakter"}
-{"key":"293","src":"a9fcf87f24898527","status":"draft","text":"Konfigurasi Sistem"}
+{"key":"291","src":"0178b26b03ca6c56","status":"draft","text":"Support Desk"}
+{"key":"292","src":"86a4bfc9ca467dc7","status":"draft","text":"Character Configuration"}
+{"key":"293","src":"a9fcf87f24898527","status":"draft","text":"System Configuration"}
 {"key":"294","src":"1c71082035e72450","status":"draft","text":"Warna Log"}
 {"key":"295","src":"fa67c5a4ceea1c13","status":"draft","text":"Konfigurasi Tombol"}
 {"key":"297","src":"ecbc6dc3c607e2e3","status":"draft","text":"Aether Current"}
@@ -245,35 +245,35 @@
 {"key":"472","src":"00181170517fcab3","status":"draft","text":"<icon(23)> <if([gnum75==0],<if(gnum114,<switch(gnum114,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan)>,Stick Kanan)>,<switchplatform(221)>)> ke Bawah"}
 {"key":"473","src":"40ae25e63907d467","status":"draft","text":"<icon(23)> <if([gnum75==0],<if(gnum114,<switch(gnum114,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan)>,Stick Kanan)>,<switchplatform(221)>)> ke Kiri"}
 {"key":"474","src":"93954e478bca90e7","status":"draft","text":"<icon(23)> <if([gnum75==0],<if(gnum114,<switch(gnum114,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan,Stick Kanan)>,Stick Kanan)>,<switchplatform(221)>)> ke Kanan"}
-{"key":"490","src":"079076d5752fc89b","status":"draft","text":"Panduan Bermain"}
+{"key":"490","src":"079076d5752fc89b","status":"draft","text":"Playguide"}
 {"key":"491","src":"9ee5454706f9a745","status":"draft","text":"Kustomisasi Subperintah"}
 {"key":"492","src":"df78539c9a3ebbf1","status":"draft","text":"Daftar Novice Network"}
-{"key":"494","src":"0588cafcd5f32ebd","status":"draft","text":"Daftar Orchestrion"}
-{"key":"495","src":"16b65781cef44cd7","status":"draft","text":"Pencari Raid"}
+{"key":"494","src":"0588cafcd5f32ebd","status":"draft","text":"Orchestrion List"}
+{"key":"495","src":"16b65781cef44cd7","status":"draft","text":"Raid Finder"}
 {"key":"496","src":"a9b7f3f14fe39274","status":"draft","text":"Hitung Mundur"}
 {"key":"497","src":"46f948e2f570788b","status":"draft","text":"Daftar Kontak"}
 {"key":"498","src":"2880f7254b673fb9","status":"draft","text":"Kecepatan Mount"}
-{"key":"499","src":"0a24778717a58fd0","status":"draft","text":"Tas Pelana Chocobo"}
-{"key":"500","src":"3f1bdce676668f5c","status":"draft","text":"Perekam Duty"}
+{"key":"499","src":"0a24778717a58fd0","status":"draft","text":"Chocobo Saddlebag"}
+{"key":"500","src":"3f1bdce676668f5c","status":"draft","text":"Duty Recorder"}
 {"key":"501","src":"68234863345fa6ad","status":"draft","text":"Cek Kesiapan Rekaman"}
 {"key":"502","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
 {"key":"503","src":"5c9dc87eb227c05b","status":"draft","text":"Linkshell Lintas World"}
 {"key":"504","src":"f700e2fb472853e1","status":"draft","text":"Alarm"}
-{"key":"505","src":"f46eecdc2088083b","status":"draft","text":"Buku Spell Blue Magic"}
-{"key":"507","src":"3a8e126fd6dcf4e9","status":"draft","text":"FATE Bersama"}
-{"key":"509","src":"8becd1d0694c30b6","status":"draft","text":"Pencari Fellowship"}
+{"key":"505","src":"f46eecdc2088083b","status":"draft","text":"Blue Magic Spellbook"}
+{"key":"507","src":"3a8e126fd6dcf4e9","status":"draft","text":"Shared FATE"}
+{"key":"509","src":"8becd1d0694c30b6","status":"draft","text":"Fellowship Finder"}
 {"key":"510","src":"7b790708ff1b1713","status":"draft","text":"Koleksi"}
 {"key":"512","src":"db13e66c3f82fc5b","status":"draft","text":"Aksesori Fashion"}
 {"key":"513","src":"e5662582ec7fa4f0","status":"draft","text":"Situs Resmi"}
 {"key":"514","src":"16bd26d05ee0aa48","status":"draft","text":"Potret"}
-{"key":"515","src":"ff652496e088805f","status":"draft","text":"Dukungan Duty"}
-{"key":"517","src":"5f357d5ef3f5988f","status":"draft","text":"Pencari Dungeon V&C"}
+{"key":"515","src":"ff652496e088805f","status":"draft","text":"Duty Support"}
+{"key":"517","src":"5f357d5ef3f5988f","status":"draft","text":"V&C Dungeon Finder"}
 {"key":"518","src":"af854ac129ca6190","status":"draft","text":"Aksesori Wajah"}
 {"key":"519","src":"af8854ce17d2e57c","status":"draft","text":"Daftar Mute"}
-{"key":"520","src":"97f77366a00f0963","status":"draft","text":"Filter Kata"}
-{"key":"521","src":"280347a9519d1928","status":"draft","text":"Panel Perintah"}
-{"key":"522","src":"aebbabb741a0c82d","status":"draft","text":"Papan Strategi"}
-{"key":"523","src":"6589849f818a3131","status":"draft","text":"Bestiari Master"}
+{"key":"520","src":"97f77366a00f0963","status":"draft","text":"Term Filter"}
+{"key":"521","src":"280347a9519d1928","status":"draft","text":"Command Panel"}
+{"key":"522","src":"aebbabb741a0c82d","status":"draft","text":"Strategy Board"}
+{"key":"523","src":"6589849f818a3131","status":"draft","text":"Master's Bestiary"}
 {"key":"550","src":"85a33982ef9b451e","status":"draft","text":"Ganti Sementara Mode Chat ke Novice Network"}
 {"key":"551","src":"795b0923c23f330a","status":"draft","text":"Ganti Mode Chat ke Novice Network"}
 {"key":"552","src":"3fe43f0d4084424e","status":"draft","text":"Ganti Sementara Mode Chat ke Tim PvP"}

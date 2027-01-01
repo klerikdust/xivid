@@ -255,9 +255,9 @@
 {"key":"2076","src":"fdcc32a27f7bb760","status":"draft","text":"Damage yang diberikan dan potensi semua skill pemulihan HP berkurang."}
 {"key":"2077","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
 {"key":"2078","src":"7636ac62d13abcf8","status":"draft","text":"Damage yang diterima meningkat."}
-{"key":"2079","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat senjata tebas mengucurkan darah dan menimbulkan damage berkala."}
-{"key":"2080","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat senjata tusuk mengucurkan darah dan menimbulkan damage berkala."}
-{"key":"2081","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat senjata tumpul menimbulkan damage berkala."}
+{"key":"2079","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat weapon tebas mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"2080","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat weapon tusuk mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"2081","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat weapon tumpul menimbulkan damage berkala."}
 {"key":"2082","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
 {"key":"2083","src":"0a3b257d9f1d1c25","status":"draft","text":"Menerima damage berkala elemen es."}
 {"key":"2084","src":"6af8b9c2a05a956c","status":"draft","text":"Menerima damage berkala elemen angin."}
@@ -279,7 +279,7 @@
 {"key":"2100","src":"c98bf1daa1fd2277","status":"draft","text":"Gravitasi di sekitarmu sangat tidak stabil dan akan pecah saat efek ini habis, yang memberikan damage tanpa elemen pada semua yang ada dalam jangkauan."}
 {"key":"2101","src":"c144dda64b882030","status":"draft","text":"Damage yang diberikan berkurang."}
 {"key":"2102","src":"f3048aade3c9c2e1","status":"draft","text":"Pemulihan HP berkurang."}
-{"key":"2103","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat senjata tumpul menimbulkan damage berkala."}
+{"key":"2103","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat weapon tumpul menimbulkan damage berkala."}
 {"key":"2104","src":"2459a587e17f483f","status":"draft","text":"Racun menimbulkan damage berkala."}
 {"key":"2105","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
 {"key":"2106","src":"f47e2a73ac45e082","status":"draft","text":"Target yang ditentukan untuk <colortype(500)><edgecolortype(501)>Flare<edgecolortype(0)><colortype(0)>, yang akan aktif saat efek ini habis."}
@@ -686,15 +686,15 @@
 {"key":"2533","src":"cb0d2945dca27cbf","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat, dan mengurangi damage yang diberikan. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
 {"key":"2534","src":"a1c08a443bb5c2c4","status":"draft","text":"Menunjukkan tanda bahwa ajal mungkin sudah dekat. Terlalu banyak stack akan menimbulkan <colortype(506)><edgecolortype(507)>Doom<edgecolortype(0)><colortype(0)>."}
 {"key":"2535","src":"aeb6b33a53b726b7","status":"draft","text":"Gelombang hitam berdenyut di depanmu dan gelombang putih di belakangmu, yang menimbulkan damage besar bila terkena serangan warna sebaliknya."}
-{"key":"2537","src":"1880dc5258d1d01a","status":"draft","text":"Senjata diperkuat.<br><br>Akan memberikan efek <colortype(506)><edgecolortype(507)>Stronger Together<edgecolortype(0)><colortype(0)> bila Hansel dan Gretel saling mendekat."}
+{"key":"2537","src":"1880dc5258d1d01a","status":"draft","text":"Weapon diperkuat.<br><br>Akan memberikan efek <colortype(506)><edgecolortype(507)>Stronger Together<edgecolortype(0)><colortype(0)> bila Hansel dan Gretel saling mendekat."}
 {"key":"2538","src":"6d9daba498b630da","status":"draft","text":"Perisai diperkuat, sehingga damage yang diterima berkurang. Serangan dari samping dan belakang dibalikkan ke penyerangnya.<br><br>Akan memberikan efek <colortype(506)><edgecolortype(507)>Stronger Together<edgecolortype(0)><colortype(0)> bila Hansel dan Gretel saling mendekat."}
-{"key":"2539","src":"c786a43e8ae20a78","status":"draft","text":"Kedekatan Hansel dan Gretel memperkuat senjata dan perisai mereka, sehingga damage yang diterima berkurang. Serangan dari samping dan belakang dibalikkan ke penyerangnya."}
+{"key":"2539","src":"c786a43e8ae20a78","status":"draft","text":"Kedekatan Hansel dan Gretel memperkuat weapon dan perisai mereka, sehingga damage yang diterima berkurang. Serangan dari samping dan belakang dibalikkan ke penyerangnya."}
 {"key":"2540","src":"cc3327dbcddede53","status":"draft","text":"Makin dingin setiap saat. Berhenti bergerak sebelum efek ini habis akan menimbulkan <colortype(506)><edgecolortype(507)>Deep Freeze<edgecolortype(0)><colortype(0)>."}
 {"key":"2541","src":"8502672f2ed723c7","status":"draft","text":"Mulai digerogoti kenajisan. Pada hitungan 0, kamu dilanda ketakutan dan berusaha menjauhi target."}
 {"key":"2542","src":"5855e28381361ae4","status":"draft","text":"Ketakutan akan kenajisan membuatmu tidak bisa bertindak, dan kamu berusaha menjauhi target."}
 {"key":"2543","src":"bb34fb8fa1501102","status":"draft","text":"Berubah menjadi lendir tanpa tulang yang tidak bisa melompat atau menggunakan skill. Kecepatan gerak berkurang."}
 {"key":"2545","src":"16eb9524f0ed4a8b","status":"draft","text":"Ditantang bertarung satu lawan satu. Damage dari serangan pertama lawan akan berkurang, tetapi bila tidak menerima serangan darinya sebelum efek ini habis, kamu akan KO."}
-{"key":"2547","src":"ad5343d34d317b84","status":"draft","text":"Bersenjatakan kapak berapi. Efek tambahan diberikan pada auto-attack."}
+{"key":"2547","src":"ad5343d34d317b84","status":"draft","text":"Ber-weapon kapak berapi. Efek tambahan diberikan pada auto-attack."}
 {"key":"2548","src":"3aa30a9e9f141f8f","status":"draft","text":"Wujud jasmani telah berubah."}
 {"key":"2549","src":"0d07a999bd20b8cf","status":"draft","text":"Gunberd terisi amunisi khusus."}
 {"key":"2550","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}

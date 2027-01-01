@@ -281,27 +281,24 @@ The story of a spell is told with a wink, in the voice of someone who collects m
 
 ## Actions & Traits window
 
-A tab has room for 172 pixels in the game's large font, about 16 letters. The names of main commands and extras are translated, and a description uses the same name as the command (Inventaris, Perekam Duty, Panel Perintah). A name may be 169 pixels wide in the small font, as wide as the longest English one. The names of general actions such as Sprint stay in English, because macros look them up by name. So do the terms players use for crafting and gathering (progress, quality, durability, collectable, soul crystal).
+A tab has room for 172 pixels in the game's large font, about 16 letters. The names of main commands and extras, and the titles of their windows, stay in English: Inventory, Armoury Chest, Achievements, Duty Finder. So do the headings of the main menu and the tabs of Actions & Traits. What is inside them, such as commands, group headings, settings and descriptions, is Indonesian. A description that names a menu uses the English name: *Buka Duty Finder dari bagian Duty di menu utama*. As a common word it is Indonesian: *inventaris penuh*, *peta mini*, *potret*. These lines hold the English text in the corpus, so that the names are English on a client in any language. The names of general actions such as Sprint stay in English, because macros look them up by name. So do the terms players use for crafting and gathering (progress, quality, durability, collectable, soul crystal).
 
 | English | Indonesian |
 |---|---|
-| Actions & Traits | Skill & Pasif |
+| Actions & Traits (the title) | unchanged |
 | Role, Class, Job, Pet, Companion, Squadron, Specialist, Spearfishing | unchanged |
 | Weaponskills, Spells, Abilities, Duties | Weaponskill, Spell, Ability, Duty |
-| General, Extras, Other | Umum, Ekstra, Lainnya |
-| Main Commands, Orders, Performance | Perintah Utama, Perintah, Pertunjukan |
+| tabs: Actions, Traits, General, Gatherer Role, Duties, Main Commands, Extras, Orders, Performance | unchanged |
+| Other (a group) | Lainnya |
 | Upgrades | Peningkatan |
 | recast timer | cooldown |
-| User Macros, Inventory, Journal, Map | Makro, Inventaris, Jurnal, Peta |
-| ... Log | Log ...: Log Perburuan, Log Crafting, Log Tantangan |
-| ... Finder | Pencari ...: Pencari Duty, Pencari Party, Pencari Raid |
-| ... Guide | Panduan ...: Panduan Mount, Panduan Ikan |
-| Friend List, Blacklist, Mute List | Daftar Teman, Daftar Blacklist, Daftar Mute |
+| names of main commands: User Macros, Inventory, Journal, Map, ... Log, ... Finder, ... Guide, Friend List | unchanged |
+| Blacklist, Mute List | unchanged as titles; in commands and sentences Daftar Blacklist, Daftar Mute |
 | muted (a character), muted (sound) | di-mute, dibisukan |
-| ... Configuration | Konfigurasi ...: Konfigurasi Sistem, Konfigurasi Karakter |
+| System Configuration, Character Configuration | unchanged |
 | fashion accessory, facewear | aksesori fashion, aksesori wajah |
 | Free Company, Linkshell, Fellowship, Gold Saucer, Hall of the Novice, New Game+, Trust | unchanged |
-| Character, Logs, Travel, Social, System | Karakter, Log, Perjalanan, Sosial, Sistem |
+| Character, Logs, Travel, Social, System (headings of the main menu) | unchanged |
 
 ## Other windows and notifications
 
@@ -326,13 +323,17 @@ A tab has room for 172 pixels in the game's large font, about 16 letters. The na
 | application, recruitment | lamaran, perekrutan |
 | crest, furnishing, fixture, storeroom | lambang, perabot, komponen, gudang |
 | company chest, saddlebag, treasure coffer | peti company, tas pelana, peti harta |
-| waymark, strategy board, share code | penanda lokasi, papan strategi, kode berbagi |
+| waymark, share code | penanda lokasi, kode berbagi |
 | minimap, treasure map | peta mini, peta harta |
 | relic (the weapons) | relik; in the name of an item it stays |
 | squadron chemistry, mission affinity | kekompakan, kecocokan misi |
 | entrust duplicates, item request, gil transfer | titipkan duplikat, permintaan item, kirim gil |
 | tactical points, tactical rating | poin taktis |
 | outfit, facewear | setelan, aksesori wajah |
+| types of gear, as a label: Head, Body, Hands, Legs, Feet, Ring, Shield, Armor, Accessories, Gladiator's Arm, Carpenter's Primary Tool | unchanged |
+| headgear | headgear |
+| gear, armor in a sentence | perlengkapan, zirah |
+| weapon, arms | weapon, everywhere, also in dialogue, journals and quest titles: *weapon-mu*, *weapon relik*, *angkat weapon*, *pandai weapon*, *weapon api* (firearm), *ber-weapon* (armed), *memberi weapon kepada* (to arm); never *senjata* |
 | gender | gender on screens, jenis kelamin in talk |
 | portrait, frame, accent | potret, bingkai, aksen |
 | unconscious, incapacitated | KO |
@@ -446,7 +447,7 @@ A command is a verb without "me-", as on a button.
 | 30m, 15s, 24 hours (in a description) | 30 menit, 15 detik, 24 jam |
 | cured hide, log, plank | kulit yang sudah disamak, gelondongan, papan |
 | in the riviera, glade, oasis style | bergaya riviera, glade, oasis |
-| set of armor, attire, arms, accessories | satu set zirah, pakaian, senjata, aksesori |
+| set of armor, attire, arms, accessories | satu set zirah, pakaian, weapon, aksesori |
 | suited for fending, slaying, aiming, healing, casting | untuk fending, slaying, aiming, healing, casting |
 | banded chest | peti berikat besi |
 | horn, whistle, flute (that call a mount) | terompet tanduk, peluit, seruling |
@@ -469,7 +470,7 @@ A command is a verb without "me-", as on a button.
 
 ## Shops, tutorials, commands and the battle log
 
-- A shop's menu names what it sells: *Beli X*, *Penukaran X*. Weapons, tools, gear, accessories are *Senjata*, *Alat*, *Perlengkapan*, *Aksesori*. (DoW), (DoM), (DoL), (DoH), Lv. and IL stay.
+- A shop's menu names what it sells: *Beli X*, *Penukaran X*. Weapons, tools, gear, accessories are *Weapon*, *Alat*, *Perlengkapan*, *Aksesori*. (DoW), (DoM), (DoL), (DoH), Lv. and IL stay.
 - A tutorial calls a window by the name it has on screen.
 - **Text commands.** What the player types never changes: the command, its subcommands, placeholders such as `\<t>`, *on* and *off*. Only what stands for the player's own words is translated: *[pesan]*. The headings are PENGGUNAAN, ALIAS, Subcommand, Contoh.
 - **Battle log.** The game puts in names or "kamu" itself, so each line works with both: `<if(…,Kamu,…)>`. "damage", "Critical!" and "Direct hit!" stay English.
@@ -482,7 +483,7 @@ A command is a verb without "me-", as on a button.
 | Actions, status effects, gauges, items, jobs, places, characters, organisations | unchanged | Matches the interface, macros and guides |
 | Calamity, Echo, Ascian, primal, aether, beast tribe, elemental, Seventh Umbral Era | unchanged | World terms that players look up |
 | quest, level, guild | unchanged | Already normal among Indonesian players |
-| duty list, map and other interface labels | unchanged, except where that window is translated: "daftar duty", "Pencari Duty" | They must match what is on screen |
+| duty list, map and other interface labels | names of menus unchanged ("Duty Finder"), the rest as the window shows it: "daftar duty" | They must match what is on screen |
 | adventurer | petualang | |
 | city-state | negara-kota | |
 | pirate | bajak laut | |

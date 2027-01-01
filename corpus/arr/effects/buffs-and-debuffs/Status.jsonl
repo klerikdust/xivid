@@ -260,9 +260,9 @@
 {"key":"261","src":"49bd0b9ec138e602","status":"draft","text":"CP pulih 8 setelah setiap langkah."}
 {"key":"262","src":"3c8f936d9249332c","status":"draft","text":"Peluang berhasil skill naik 30%."}
 {"key":"263","src":"ef2093a7fd7a892e","status":"draft","text":"Damage yang diberikan meningkat."}
-{"key":"264","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat senjata tebas mengucurkan darah dan menimbulkan damage berkala."}
-{"key":"265","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat senjata tusuk mengucurkan darah dan menimbulkan damage berkala."}
-{"key":"266","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat senjata tumpul menimbulkan damage berkala."}
+{"key":"264","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat weapon tebas mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"265","src":"d71a692b3658f22c","status":"draft","text":"Luka akibat weapon tusuk mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"266","src":"396c1a56dfd604dc","status":"draft","text":"Luka akibat weapon tumpul menimbulkan damage berkala."}
 {"key":"267","src":"06829ee3f985de32","status":"draft","text":"Menerima damage berkala elemen api."}
 {"key":"268","src":"0a3b257d9f1d1c25","status":"draft","text":"Menerima damage berkala elemen es."}
 {"key":"269","src":"6af8b9c2a05a956c","status":"draft","text":"Menerima damage berkala elemen angin."}
@@ -562,7 +562,7 @@
 {"key":"567","src":"3f0594b2b6b175a8","status":"draft","text":"Kamu perlahan tenggelam, dan kecepatan gerakmu turun makin dalam kamu terbenam. Terkubur berarti KO."}
 {"key":"568","src":"d4bacae4e4c13ff9","status":"draft","text":"Indra yang tajam menaikkan peluang menemukan ikan langka yang hanya muncul dalam kondisi khusus."}
 {"key":"569","src":"90029a7947d35459","status":"draft","text":"Lendir kental menghambat gerakan dan menimbulkan damage berkala."}
-{"key":"570","src":"9b207f3ed0335667","status":"draft","text":"Damage dari senjata api meningkat."}
+{"key":"570","src":"9b207f3ed0335667","status":"draft","text":"Damage dari weapon api meningkat."}
 {"key":"571","src":"544035ec6d5478b4","status":"draft","text":"Kegelapan yang merayap menurunkan akurasi."}
 {"key":"572","src":"ac9962c1913ed7f8","status":"draft","text":"Resistansi tebasan berkurang."}
 {"key":"573","src":"cdc95fadaf3f7443","status":"draft","text":"Resistansi hantaman berkurang."}
@@ -614,7 +614,7 @@
 {"key":"621","src":"4f807ab9b4ca91dc","status":"draft","text":"Resistansi elemen api berkurang."}
 {"key":"622","src":"31e4ca3d4e52c2db","status":"draft","text":"Paru-paru dipenuhi gas berbahaya dan akan menyemburkan uap beracun bila terkena Rot Gas lagi."}
 {"key":"623","src":"663b6543a548ed78","status":"draft","text":"Kecepatan gerak dan HP yang pulih dari sihir penyembuhan berkurang."}
-{"key":"624","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat senjata tebas mengucurkan darah dan menimbulkan damage berkala."}
+{"key":"624","src":"fa72d3f0cd67c065","status":"draft","text":"Luka akibat weapon tebas mengucurkan darah dan menimbulkan damage berkala."}
 {"key":"625","src":"67a83d892b08b8c0","status":"draft","text":"Tidak bisa bergerak atau menggunakan skill."}
 {"key":"626","src":"a272f28609138d85","status":"draft","text":"Tidak bisa menggunakan skill."}
 {"key":"627","src":"ffc12fb431903c2a","status":"draft","text":"Alat Allagan yang ampuh membatasi kekuatan."}

@@ -14,7 +14,7 @@
 {"key":"TEXT_GAIUSE101_01175_TATARU_000_002","src":"75d776b4f80ea16d","status":"draft","text":"\\<menghela napas> Sekarang aku mengerti kenapa Nona tidak mau menemuinya."}
 {"key":"TEXT_GAIUSE101_01175_MINFILIA_000_003","src":"f6f221615a57abda","status":"draft","text":"Kerjamu bagus, Tataru. Tolong beri tahu para penjaga, kita tidak menerima tamu lagi <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> ini."}
 {"key":"TEXT_GAIUSE101_01175_TATARU_000_004","src":"3a535bc605d8e73f","status":"draft","text":"Terima kasih, Nona!"}
-{"key":"TEXT_GAIUSE101_01175_MINFILIA_000_005","src":"26dbadd354a8d0e6","status":"draft","text":"Sejak kita mengalahkan Gaius van Baelsar dan menghancurkan senjata pamungkasnya, mata seluruh dunia mengikuti setiap langkah kita, nyaris tanpa berkedip."}
+{"key":"TEXT_GAIUSE101_01175_MINFILIA_000_005","src":"26dbadd354a8d0e6","status":"draft","text":"Sejak kita mengalahkan Gaius van Baelsar dan menghancurkan weapon pamungkasnya, mata seluruh dunia mengikuti setiap langkah kita, nyaris tanpa berkedip."}
 {"key":"TEXT_GAIUSE101_01175_MINFILIA_000_006","src":"42a376f216ef55a3","status":"draft","text":"Dulu kita bekerja diam-diam─kawan bisa dihitung dengan jari, lawan ada di mana-mana. Sekarang kita dikepung para dermawan, yang satu lebih bersemangat daripada yang lain untuk menawarkan dukungan penuh."}
 {"key":"TEXT_GAIUSE101_01175_MINFILIA_000_007","src":"46b2dcfe9cc9be6d","status":"draft","text":"Rezeki melimpah yang malah memusingkan..."}
 {"key":"TEXT_GAIUSE101_01175_MINFILIA_000_008","src":"9906b12fb3135f0b","status":"draft","text":"Tentu saja, setiap janji dukungan ada harganya."}

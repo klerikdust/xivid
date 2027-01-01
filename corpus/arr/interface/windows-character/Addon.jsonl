@@ -1,4 +1,4 @@
-{"key":"230","src":"1405a63e8a78b85c","status":"draft","text":"Karakter"}
+{"key":"230","src":"1405a63e8a78b85c","status":"draft","text":"Character"}
 {"key":"492","src":"67bcb5484e24045a","status":"draft","text":"Bonus"}
 {"key":"494","src":"3a727530791838c2","status":"draft","text":"Unik"}
 {"key":"495","src":"eea1dc4084c2f5d6","status":"draft","text":"Non-Trade"}
@@ -9,24 +9,24 @@
 {"key":"501","src":"035e7922c850100d","status":"draft","text":"Item Dasar"}
 {"key":"517","src":"445a8d6c1d854860","status":"draft","text":"Tidak Bisa Diekstrak"}
 {"key":"518","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
-{"key":"520","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"520","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"524","src":"b502b407719d0563","status":"draft","text":"Crystal"}
 {"key":"525","src":"be44133ed57f9e44","status":"draft","text":"Kesulitan"}
 {"key":"526","src":"d09252c46a7b55e6","status":"draft","text":"Batalkan"}
-{"key":"528","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"528","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"530","src":"2ec1e28159466f2a","status":"draft","text":"Jual"}
 {"key":"533","src":"dcacff68ba349e0c","status":"draft","text":"Ambil berapa dari stack?"}
-{"key":"536","src":"8df14bfcec32ee3a","status":"draft","text":"Item Penting"}
+{"key":"536","src":"8df14bfcec32ee3a","status":"draft","text":"Key Items"}
 {"key":"538","src":"885fd3041d12884b","status":"draft","text":"Pakai"}
-{"key":"539","src":"53649cacf2611f56","status":"draft","text":"Buka Peti Perlengkapan"}
-{"key":"544","src":"8df14bfcec32ee3a","status":"draft","text":"Item Penting"}
-{"key":"749","src":"dbc12ea1a8f44940","status":"draft","text":"Cincin Kanan"}
-{"key":"750","src":"3a3780eaf4a4b1fa","status":"draft","text":"Cincin Kiri"}
+{"key":"539","src":"53649cacf2611f56","status":"draft","text":"Buka Armoury Chest"}
+{"key":"544","src":"8df14bfcec32ee3a","status":"draft","text":"Key Items"}
+{"key":"749","src":"dbc12ea1a8f44940","status":"draft","text":"Right Ring"}
+{"key":"750","src":"3a3780eaf4a4b1fa","status":"draft","text":"Left Ring"}
 {"key":"757","src":"885fd3041d12884b","status":"draft","text":"Pakai"}
 {"key":"758","src":"4b0ed88f7d99420f","status":"draft","text":"Atribut"}
 {"key":"759","src":"d696a35bdd1883da","status":"draft","text":"Profil"}
 {"key":"760","src":"e341f9fc552ca8e1","status":"draft","text":"Class/Job"}
-{"key":"761","src":"3ac1a9ec4fa7a9fa","status":"draft","text":"Mata Uang"}
+{"key":"761","src":"3ac1a9ec4fa7a9fa","status":"draft","text":"Currency"}
 {"key":"763","src":"8d50116def9ab1ee","status":"draft","text":"<icon2(10)> Subperintah"}
 {"key":"764","src":"f5f424712c0744ae","status":"draft","text":"Daftar Gear Set"}
 {"key":"766","src":"216e8ad404a69fb3","status":"draft","text":"<icon2(23)> Geser  <icon2(11)> Ganti Area  <icon2(12)>+<icon2(23)> Zoom  <icon2(13)> Alihkan Peta"}
@@ -39,7 +39,7 @@
 {"key":"796","src":"1d228f258f494c8a","status":"draft","text":"Dewa Pelindung"}
 {"key":"880","src":"71b1c74c486a5dcf","status":"draft","text":"Tas Pelana"}
 {"key":"881","src":"4f4353499e38da57","status":"draft","text":"Tambah Semua ke Tas Pelana"}
-{"key":"882","src":"0a24778717a58fd0","status":"draft","text":"Tas Pelana Chocobo"}
+{"key":"882","src":"0a24778717a58fd0","status":"draft","text":"Chocobo Saddlebag"}
 {"key":"884","src":"f6f675f7ea3fe693","status":"draft","text":"Tas Pelana Kiri"}
 {"key":"885","src":"070641bb026eda1e","status":"draft","text":"Tas Pelana Kanan"}
 {"key":"886","src":"811f1fdfbc7d0499","status":"draft","text":"Tambah ke Tas Pelana"}
@@ -47,7 +47,7 @@
 {"key":"888","src":"b52c3323d85e4b1f","status":"draft","text":"Keluarkan dari Tas Pelana"}
 {"key":"889","src":"39d83d43ceabb2a2","status":"draft","text":"Berapa yang ingin kamu keluarkan?"}
 {"key":"890","src":"f6759bfccae08f3d","status":"draft","text":"Berapa yang ingin kamu tambahkan?"}
-{"key":"891","src":"0a24778717a58fd0","status":"draft","text":"Tas Pelana Chocobo"}
+{"key":"891","src":"0a24778717a58fd0","status":"draft","text":"Chocobo Saddlebag"}
 {"key":"892","src":"725f620312611259","status":"draft","text":"Pilih item untuk ditambahkan ke tas pelana."}
 {"key":"896","src":"dbeac0bbbcdeee75","status":"draft","text":"Glamour tidak tersedia karena batasan perlengkapan."}
 {"key":"897","src":"dbeac0bbbcdeee75","status":"draft","text":"Glamour tidak tersedia karena batasan perlengkapan."}
@@ -59,18 +59,18 @@
 {"key":"905","src":"107da73ee5c762e5","status":"draft","text":"Belum bergabung dengan free company."}
 {"key":"994","src":"28ee6d0269c88754","status":"draft","text":"Katalis"}
 {"key":"995","src":"434608bec63a1a0e","status":"draft","text":"Perbaikan Cepat"}
-{"key":"1370","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
-{"key":"1375","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"1376","src":"6ccaa6415b5ee449","status":"draft","text":"Badan"}
-{"key":"1377","src":"6b7204778686145f","status":"draft","text":"Tangan"}
-{"key":"1378","src":"8470df662662ad9a","status":"draft","text":"Pinggang"}
-{"key":"1379","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"1380","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
-{"key":"1381","src":"6b27a97151bbf20f","status":"draft","text":"Leher"}
-{"key":"1382","src":"3b72ff6687702060","status":"draft","text":"Telinga"}
-{"key":"1383","src":"535856a3f59103ab","status":"draft","text":"Pergelangan"}
-{"key":"1384","src":"bab4c75d0722c872","status":"draft","text":"Cincin"}
-{"key":"1386","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"1370","src":"c00a0ec37fe95916","status":"draft","text":"Armoury Chest"}
+{"key":"1375","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"1376","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"1377","src":"6b7204778686145f","status":"draft","text":"Hands"}
+{"key":"1378","src":"8470df662662ad9a","status":"draft","text":"Waist"}
+{"key":"1379","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"1380","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
+{"key":"1381","src":"6b27a97151bbf20f","status":"draft","text":"Neck"}
+{"key":"1382","src":"3b72ff6687702060","status":"draft","text":"Ears"}
+{"key":"1383","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
+{"key":"1384","src":"bab4c75d0722c872","status":"draft","text":"Rings"}
+{"key":"1386","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"1480","src":"3b23a123fa009f7f","status":"draft","text":"Gelar"}
 {"key":"1482","src":"8f8f352caa28e08d","status":"draft","text":"Gelar Saat Ini"}
 {"key":"1483","src":"3b23a123fa009f7f","status":"draft","text":"Gelar"}
@@ -79,7 +79,7 @@
 {"key":"1488","src":"3cd4243f8b33fb48","status":"draft","text":"Pengaturan belum diterapkan.<br>Buang perubahan?"}
 {"key":"1489","src":"8c9de544bae3a5c2","status":"draft","text":"Jadikan Gelar"}
 {"key":"1490","src":"703f366129a3046c","status":"draft","text":"Lepas Gelar"}
-{"key":"1491","src":"5de7b70415e9736f","status":"draft","text":"Lihat Pencapaian"}
+{"key":"1491","src":"5de7b70415e9736f","status":"draft","text":"Lihat Achievements"}
 {"key":"1492","src":"774bd99466034369","status":"draft","text":"Urutkan per Nama"}
 {"key":"1493","src":"b348f0b6b2e6d0bd","status":"draft","text":"Urutkan per Kategori"}
 {"key":"1495","src":"9772cef89e03bebc","status":"draft","text":"Urutkan per ID"}
@@ -97,8 +97,8 @@
 {"key":"3190","src":"baff7a3e7cba61cc","status":"draft","text":"Perlengkapan yang Disarankan"}
 {"key":"3191","src":"baff7a3e7cba61cc","status":"draft","text":"Perlengkapan yang Disarankan"}
 {"key":"3193","src":"885fd3041d12884b","status":"draft","text":"Pakai"}
-{"key":"3194","src":"a3a70395967282e6","status":"draft","text":"Perlengkapan yang cocok untuk <sheet(ClassJob,lnum1,0)> telah dipakai dari Peti Perlengkapan."}
-{"key":"3195","src":"ad3118e97dad4a16","status":"draft","text":"Peti Perlengkapan tidak berisi perlengkapan yang cocok untuk <sheet(ClassJob,lnum1,0)>."}
+{"key":"3194","src":"a3a70395967282e6","status":"draft","text":"Perlengkapan yang cocok untuk <sheet(ClassJob,lnum1,0)> telah dipakai dari Armoury Chest."}
+{"key":"3195","src":"ad3118e97dad4a16","status":"draft","text":"Armoury Chest tidak berisi perlengkapan yang cocok untuk <sheet(ClassJob,lnum1,0)>."}
 {"key":"3196","src":"e0d1b68224bf0b31","status":"draft","text":"Saat Ini"}
 {"key":"3197","src":"d70604e843046137","status":"draft","text":"Disarankan"}
 {"key":"3198","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
@@ -120,18 +120,18 @@
 {"key":"3253","src":"b0a4414c4c0f6056","status":"draft","text":"Hantaman"}
 {"key":"3254","src":"f9b700ee2306c4ca","status":"draft","text":"Properti Mental"}
 {"key":"3258","src":"6700c445a1ac485b","status":"draft","text":"Properti PvP"}
-{"key":"3267","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan senjata."}
-{"key":"3268","src":"9a04d6585dad2c1b","status":"draft","text":"Sembunyikan/tampilkan senjata main hand dan off hand saat disarungkan."}
-{"key":"3269","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan penutup kepala."}
+{"key":"3267","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan weapon."}
+{"key":"3268","src":"9a04d6585dad2c1b","status":"draft","text":"Sembunyikan/tampilkan weapon main hand dan off hand saat disarungkan."}
+{"key":"3269","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan headgear."}
 {"key":"3270","src":"bd8c1e8178fc0482","status":"draft","text":"Reset tampilan."}
 {"key":"3271","src":"dfab048b1e328da0","status":"draft","text":"Aktifkan/nonaktifkan mode tampilan karakter (khusus <lower(<switchplatform(1)>)>)."}
 {"key":"3272","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
 {"key":"3273","src":"b77f1280b5ce4770","status":"draft","text":"Rerata Item Level"}
-{"key":"3274","src":"38a4badf0f7c114d","status":"draft","text":"Rerata level semua perlengkapan yang kamu pakai. Makin tinggi nilainya, makin sulit tantangan yang bisa kamu ikuti lewat Pencari Duty."}
+{"key":"3274","src":"38a4badf0f7c114d","status":"draft","text":"Rerata level semua perlengkapan yang kamu pakai. Makin tinggi nilainya, makin sulit tantangan yang bisa kamu ikuti lewat Duty Finder."}
 {"key":"3275","src":"e2b5bf1c6f4e0967","status":"draft","text":"Skill Desynthesis"}
 {"key":"3276","src":"e2b5bf1c6f4e0967","status":"draft","text":"Skill Desynthesis"}
 {"key":"3279","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"3350","src":"74cf2bc63fe12220","status":"draft","text":"Pencapaian"}
+{"key":"3350","src":"74cf2bc63fe12220","status":"draft","text":"Achievements"}
 {"key":"3352","src":"1f10f008e2cc2cea","status":"draft","text":"Total Poin"}
 {"key":"3353","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
 {"key":"3354","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
@@ -146,7 +146,7 @@
 {"key":"3651","src":"ecd2a7221fca03e2","status":"draft","text":"Item Penting & Crystal"}
 {"key":"3652","src":"df76a90eaa1c8ecf","status":"draft","text":"Item 1-100"}
 {"key":"3653","src":"c61c18d3e9504339","status":"draft","text":"Item 101-175 & Crystal"}
-{"key":"3660","src":"3ac1a9ec4fa7a9fa","status":"draft","text":"Mata Uang"}
+{"key":"3660","src":"3ac1a9ec4fa7a9fa","status":"draft","text":"Currency"}
 {"key":"3662","src":"309955e00850b8af","status":"draft","text":"Umum"}
 {"key":"3663","src":"1b18ebbc3f490c84","status":"draft","text":"Pertarungan"}
 {"key":"3664","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
@@ -162,15 +162,15 @@
 {"key":"4148","src":"cd937f73167fc82a","status":"draft","text":"Kamu belum menyimpan gear set."}
 {"key":"4735","src":"fc6e4a408d56be96","status":"draft","text":"Keluar"}
 {"key":"4940","src":"e25f536c1a4ac2e4","status":"draft","text":"Penampil Gear Set"}
-{"key":"4942","src":"b0d603c00ff90a27","status":"draft","text":"Item yang cocok tidak ditemukan di Peti Perlengkapan."}
+{"key":"4942","src":"b0d603c00ff90a27","status":"draft","text":"Item yang cocok tidak ditemukan di Armoury Chest."}
 {"key":"4943","src":"843e76fb338b28f8","status":"draft","text":"Item dengan warna berbeda telah dipakai."}
 {"key":"4944","src":"1138c7903f8caa03","status":"draft","text":"Kamu tidak bisa memakai item ini."}
 {"key":"4945","src":"4b88b005ff0d0995","status":"draft","text":"Item dengan materia berbeda telah dipakai."}
 {"key":"4946","src":"2825ed08207718ac","status":"draft","text":"Item dengan penampilan berbeda telah dipakai."}
 {"key":"4947","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
-{"key":"4950","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"4952","src":"6ccaa6415b5ee449","status":"draft","text":"Badan"}
-{"key":"4954","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
+{"key":"4950","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"4952","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"4954","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
 {"key":"4962","src":"33b93476cf597a33","status":"draft","text":"Waktu"}
 {"key":"4963","src":"759c226246309ebb","status":"draft","text":"Panggil"}
 {"key":"4965","src":"713166971d730f81","status":"draft","text":"Perintah"}
@@ -180,9 +180,9 @@
 {"key":"4987","src":"51abc6a74011d7e3","status":"draft","text":"Warna Saat Ini"}
 {"key":"4988","src":"99a0f737b16ad151","status":"draft","text":"Pakan Favorit"}
 {"key":"4990","src":"759c226246309ebb","status":"draft","text":"Panggil"}
-{"key":"4991","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"4992","src":"6ccaa6415b5ee449","status":"draft","text":"Badan"}
-{"key":"4993","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
+{"key":"4991","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"4992","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"4993","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
 {"key":"4994","src":"55d4b36c4e73aca0","status":"draft","text":"Tidak ada perlengkapan."}
 {"key":"4995","src":"6fd7cac6d7913ae5","status":"draft","text":"Naik/Turun Mount"}
 {"key":"4996","src":"3907fa7f80722a6f","status":"draft","text":"Penampilan"}
@@ -207,7 +207,7 @@
 {"key":"5769","src":"57b5e2fc1bba18bb","status":"draft","text":"Rotasi"}
 {"key":"5770","src":"21b111cbfe6e8fca","status":"draft","text":"Bawaan"}
 {"key":"5771","src":"82f6a71a13d02374","status":"draft","text":"Mata uang di atas tampil di HUD secara bawaan. Klik kanan ikon mata uang untuk berganti ke mata uang lain dalam rotasimu. Urutan tampilnya bisa diubah dengan panah di kanan setiap slot rotasi."}
-{"key":"8300","src":"1a459d497dbff12e","status":"draft","text":"Panduan Mount"}
+{"key":"8300","src":"1a459d497dbff12e","status":"draft","text":"Mount Guide"}
 {"key":"8304","src":"3d03a1dea561d0db","status":"draft","text":"Alihkan"}
 {"key":"8305","src":"6fb57238b0d5d07a","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(8)> Panggil"}
 {"key":"8306","src":"52531c1f30d010e6","status":"draft","text":"<icon2(11)> Ganti Daftar"}
@@ -219,9 +219,9 @@
 {"key":"8314","src":"995e8fbd3ed75967","status":"draft","text":"Darat"}
 {"key":"8315","src":"558f73a8ce35afdf","status":"draft","text":"Udara"}
 {"key":"8316","src":"edf8d3f1781f32f0","status":"draft","text":"Perilaku"}
-{"key":"8317","src":"02a60b9a5a38c331","status":"draft","text":"Panduan Minion"}
-{"key":"8351","src":"928426ee577986cb","status":"draft","text":"Cari di Panduan Minion. Maksimal 30 hasil ditampilkan."}
-{"key":"8352","src":"d1e703765a1703b9","status":"draft","text":"Cari di Panduan Mount. Maksimal 30 hasil ditampilkan."}
+{"key":"8317","src":"02a60b9a5a38c331","status":"draft","text":"Minion Guide"}
+{"key":"8351","src":"928426ee577986cb","status":"draft","text":"Cari di Minion Guide. Maksimal 30 hasil ditampilkan."}
+{"key":"8352","src":"d1e703765a1703b9","status":"draft","text":"Cari di Mount Guide. Maksimal 30 hasil ditampilkan."}
 {"key":"8354","src":"6d3aec6b0ad5a3cf","status":"draft","text":"Sertakan Isi Teks"}
 {"key":"8355","src":"49c266baaaa70981","status":"draft","text":"Cari"}
 {"key":"8356","src":"6d3aec6b0ad5a3cf","status":"draft","text":"Sertakan Isi Teks"}
@@ -347,7 +347,7 @@
 {"key":"9869","src":"9372d5d38b01228c","status":"draft","text":"Suara Saat Ini"}
 {"key":"9871","src":"43f1a7efbac14a48","status":"draft","text":"Pilih Karakter"}
 {"key":"9979","src":"0a489d848c5a5652","status":"draft","text":"Hadiah"}
-{"key":"10352","src":"3cb954aedf9d05d2","status":"draft","text":"Buka Panduan Minion."}
+{"key":"10352","src":"3cb954aedf9d05d2","status":"draft","text":"Buka Minion Guide."}
 {"key":"10353","src":"16aec78d17532f01","status":"draft","text":"Medal: <kilo(lnum1,\\,)>"}
 {"key":"10354","src":"16aec78d17532f01","status":"draft","text":"Medal: <kilo(lnum1,\\,)>"}
 {"key":"10355","src":"cdb34bce5b263e8e","status":"draft","text":"Area FATE Legendary Medal"}
@@ -360,11 +360,11 @@
 {"key":"12200","src":"c61f36b7f238806e","status":"draft","text":"Daftar Pencarian Item"}
 {"key":"12207","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
 {"key":"12208","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
-{"key":"12209","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
-{"key":"12210","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
+{"key":"12209","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
+{"key":"12210","src":"c00a0ec37fe95916","status":"draft","text":"Armoury Chest"}
 {"key":"12211","src":"c4dc8a3877a429eb","status":"draft","text":"Dipakai"}
 {"key":"12212","src":"71b1c74c486a5dcf","status":"draft","text":"Tas Pelana"}
-{"key":"12213","src":"1746b763ac4cf9ae","status":"draft","text":"Inventaris Retainer"}
+{"key":"12213","src":"1746b763ac4cf9ae","status":"draft","text":"Inventory Retainer"}
 {"key":"12218","src":"a424e33d90931d1e","status":"draft","text":"Terkunci"}
 {"key":"12220","src":"d20a598a2393a539","status":"draft","text":"Terbuka lewat Quest"}
 {"key":"12221","src":"451de8f9bf6059b3","status":"draft","text":"Terbuka setelah Dipanggil Sekali"}
@@ -372,16 +372,16 @@
 {"key":"12223","src":"9399d35d96cc740a","status":"draft","text":"Tidak Bisa Diakses"}
 {"key":"12224","src":"e824a53754e8cb4f","status":"draft","text":"Blok: <if([lnum1>0], \\[1\\],)><if([lnum2>0], \\[2\\],)><if([lnum3>0], \\[3\\],)><if([lnum4>0], \\[4\\],)><if([lnum5>0], \\[5\\],)><if([lnum6>0], \\[Crystal\\],)><if([lnum7>0], <string(lstr8)>,)>"}
 {"key":"12225","src":"c35a32498593d760","status":"draft","text":"Tas: <if([lnum1>0], \\[1\\],)><if([lnum2>0], \\[2\\],)>"}
-{"key":"12228","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"12229","src":"6ccaa6415b5ee449","status":"draft","text":"Badan"}
-{"key":"12230","src":"6b7204778686145f","status":"draft","text":"Tangan"}
-{"key":"12231","src":"8470df662662ad9a","status":"draft","text":"Pinggang"}
-{"key":"12232","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"12233","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
-{"key":"12234","src":"3b72ff6687702060","status":"draft","text":"Telinga"}
-{"key":"12235","src":"6b27a97151bbf20f","status":"draft","text":"Leher"}
-{"key":"12236","src":"535856a3f59103ab","status":"draft","text":"Pergelangan"}
-{"key":"12237","src":"bab4c75d0722c872","status":"draft","text":"Cincin"}
+{"key":"12228","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"12229","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"12230","src":"6b7204778686145f","status":"draft","text":"Hands"}
+{"key":"12231","src":"8470df662662ad9a","status":"draft","text":"Waist"}
+{"key":"12232","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"12233","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
+{"key":"12234","src":"3b72ff6687702060","status":"draft","text":"Ears"}
+{"key":"12235","src":"6b27a97151bbf20f","status":"draft","text":"Neck"}
+{"key":"12236","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
+{"key":"12237","src":"bab4c75d0722c872","status":"draft","text":"Rings"}
 {"key":"12240","src":"72973d4093cb2c93","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini. Panggil retainer lagi untuk hasil terbaru."}
 {"key":"12241","src":"af8a7461de512a0f","status":"draft","text":"Hasil mungkin tidak sesuai dengan isi inventaris saat ini. Buka lagi untuk hasil terbaru."}
 {"key":"12242","src":"16f6dd1840fd5e71","status":"draft","text":"Menampilkan hasil terbaru."}
@@ -390,7 +390,7 @@
 {"key":"12247","src":"c6c094bc0054f9cb","status":"draft","text":"Kosong"}
 {"key":"12248","src":"8b77f84bcbecb92e","status":"draft","text":"Muat Set Aktif"}
 {"key":"12249","src":"757040c25fac647e","status":"draft","text":"Simpan Set Aktif"}
-{"key":"12250","src":"f46eecdc2088083b","status":"draft","text":"Buku Spell Blue Magic"}
+{"key":"12250","src":"f46eecdc2088083b","status":"draft","text":"Blue Magic Spellbook"}
 {"key":"12251","src":"19455ed7fccc4bc2","status":"draft","text":"Centang skill yang ingin kamu tambahkan ke set aktif."}
 {"key":"12252","src":"ce5e08c20e04db95","status":"draft","text":"Detail Spell"}
 {"key":"12254","src":"07761b9f276a3fb1","status":"draft","text":"Simpan skill ke “<string(lstr1)>”? "}
@@ -456,7 +456,7 @@
 {"key":"12467","src":"0034b0f3afde974f","status":"draft","text":"Daftar Bonus"}
 {"key":"12468","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"12469","src":"d09574256ea7ace2","status":"draft","text":"Selesai!"}
-{"key":"12470","src":"f46eecdc2088083b","status":"draft","text":"Buku Spell Blue Magic"}
+{"key":"12470","src":"f46eecdc2088083b","status":"draft","text":"Blue Magic Spellbook"}
 {"key":"12471","src":"0033fa91959b76c7","status":"draft","text":"Log Blue Mage"}
 {"key":"12475","src":"d646225f686319b2","status":"draft","text":"Interupsi"}
 {"key":"12481","src":"20316bb340fdaf49","status":"draft","text":"Damage Tetap/Death"}
@@ -512,7 +512,7 @@
 {"key":"13134","src":"2dd34124cf2bb40b","status":"draft","text":"Cari Party yang Merekrut"}
 {"key":"13135","src":"f63582a519cb555f","status":"draft","text":"Sedang Merekrut"}
 {"key":"13136","src":"dcd1d5223f73b3a9","status":"draft","text":"Nama"}
-{"key":"13671","src":"db13e66c3f82fc5b","status":"draft","text":"Aksesori Fashion"}
+{"key":"13671","src":"db13e66c3f82fc5b","status":"draft","text":"Fashion Accessories"}
 {"key":"13675","src":"e896611dd4474b59","status":"draft","text":"Aksesori Fashion"}
 {"key":"13676","src":"6a307ea75f72feee","status":"draft","text":"Pilih aksesori."}
 {"key":"13965","src":"d70604e843046137","status":"draft","text":"Disarankan"}
@@ -532,7 +532,7 @@
 {"key":"13999","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
 {"key":"14420","src":"317cb3a7efadd989","status":"draft","text":"Acak"}
 {"key":"14421","src":"d09574256ea7ace2","status":"draft","text":"Selesai!"}
-{"key":"14650","src":"16bd26d05ee0aa48","status":"draft","text":"Potret"}
+{"key":"14650","src":"16bd26d05ee0aa48","status":"draft","text":"Portraits"}
 {"key":"14653","src":"b39cb24477b8d0e0","status":"draft","text":"Opsi Karakter"}
 {"key":"14654","src":"d058893e553d380f","status":"draft","text":"Opsi Desain"}
 {"key":"14658","src":"61c59d552fd2bd3b","status":"draft","text":"Tampilkan Adventurer Plate"}
@@ -560,7 +560,7 @@
 {"key":"14680","src":"16995eeab2dd1992","status":"draft","text":"Masukkan judul baru untuk potret ini."}
 {"key":"14681","src":"673ca07e145eb7a3","status":"draft","text":"Edit Potret"}
 {"key":"14684","src":"0072e6b934945d5b","status":"draft","text":"Desain"}
-{"key":"14685","src":"1405a63e8a78b85c","status":"draft","text":"Karakter"}
+{"key":"14685","src":"1405a63e8a78b85c","status":"draft","text":"Character"}
 {"key":"14687","src":"ea2b8a878841df59","status":"draft","text":"Latar Belakang"}
 {"key":"14688","src":"d0b50e064a4f8d94","status":"draft","text":"Bingkai"}
 {"key":"14689","src":"a5c6fb18c9af89b2","status":"draft","text":"Aksen"}
@@ -595,7 +595,7 @@
 {"key":"14719","src":"15d44d1ff3334302","status":"draft","text":"Sudah Didapat"}
 {"key":"14720","src":"21abba83f3dd4187","status":"draft","text":"Belum Didapat"}
 {"key":"14721","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
-{"key":"14722","src":"25521701981e1ad3","status":"draft","text":"Emote"}
+{"key":"14722","src":"25521701981e1ad3","status":"draft","text":"Emotes"}
 {"key":"14723","src":"839b48ecebe8ae46","status":"draft","text":"Skill Job"}
 {"key":"14724","src":"f97e9da0e3b879f0","status":"draft","text":"Lainnya"}
 {"key":"14725","src":"994bf569bc11ea60","status":"draft","text":"Gunakan sebagai Potret Instan"}
@@ -606,7 +606,7 @@
 {"key":"14730","src":"a6a7c3d36f09ed24","status":"draft","text":"<if([gnum80==0], Miringkan Kamera   Posisikan Karakter  Zoom,<icon2(23)> Miringkan Kamera  <icon2(20)> Posisikan Karakter  <icon2(12)>＋<icon2(24)> Zoom  <icon2(11)> Hadap Kamera  <icon2(13)> Jeda Gerakan)>"}
 {"key":"14731","src":"4fe4b7298a594385","status":"draft","text":"Reset Pencahayaan Sekitar"}
 {"key":"14732","src":"d2f0db9b6274b263","status":"draft","text":"Reset Pencahayaan Terarah"}
-{"key":"14734","src":"1967e03d9f4cd199","status":"draft","text":"Fitur potret menyediakan beragam pose, gerakan, dan opsi bingkai untuk menyusun potret karaktermu yang sempurna.<br><br>Kamu bisa membuat potret berbeda untuk setiap gear set, yang ditampilkan di awal konten kompetitif tertentu seperti pertandingan PvP Crystalline Conflict atau Doman mahjong.<br><br>Informasi selengkapnya ada di panduan potret, yang bisa dibuka dari jendela Potret."}
+{"key":"14734","src":"1967e03d9f4cd199","status":"draft","text":"Fitur potret menyediakan beragam pose, gerakan, dan opsi bingkai untuk menyusun potret karaktermu yang sempurna.<br><br>Kamu bisa membuat potret berbeda untuk setiap gear set, yang ditampilkan di awal konten kompetitif tertentu seperti pertandingan PvP Crystalline Conflict atau Doman mahjong.<br><br>Informasi selengkapnya ada di panduan potret, yang bisa dibuka dari jendela Portraits."}
 {"key":"14735","src":"2180d8dfbf84d6aa","status":"draft","text":"Perlengkapan di potret instan tidak sesuai dengan susunan gear set saat ini."}
 {"key":"14736","src":"091acd09709232c1","status":"draft","text":"Jika diedit, potret akan berubah mengikuti perlengkapanmu saat ini. Lanjutkan?"}
 {"key":"14737","src":"6ad1ec57d0944b93","status":"draft","text":"Data glamour plate tidak bisa diambil. Kamu harus berada di kota atau sanctuary untuk mengedit atau menampilkan potret gear set yang terhubung dengan glamour plate."}
@@ -632,7 +632,7 @@
 {"key":"14759","src":"4492c38c0986a1a2","status":"draft","text":"Impor Pengaturan dari Adventurer Plate"}
 {"key":"14760","src":"a81bbee64a92e772","status":"draft","text":"Semua pengaturan potret Adventurer Plate akan disalin dan diimpor.<br><br>※Pose yang tidak cocok dengan class/job akan kembali ke bawaan."}
 {"key":"14762","src":"cd937f73167fc82a","status":"draft","text":"Kamu belum menyimpan gear set."}
-{"key":"14763","src":"a770fe62af94ca3c","status":"draft","text":"Ada perbedaan tampilan pada perlengkapan yang sedang dipakai. Agar potret pilihanmu tampil dengan benar, pastikan penampilan item dalam kategori berikut sesuai dengan gear set dan glamour plate yang terdaftar:<if(lnum1,<br>Main Hand,)><if(lnum2,<br>Off Hand,)><if(lnum3,<br>Kepala,)><if(lnum4,<br>Badan,)><if(lnum5,<br>Tangan,)><if(lnum7,<br>Kaki,)><if(lnum8,<br>Alas Kaki,)><if(lnum9,<br>Telinga,)><if(lnum10,<br>Leher,)><if(lnum11,<br>Pergelangan,)><if(lnum12,<br>Cincin Kanan,)><if(lnum13,<br>Cincin Kiri,)><if(lnum14,<br>Soul Crystal,)><if(lnum15,<br>Aksesori Wajah,)>"}
+{"key":"14763","src":"a770fe62af94ca3c","status":"draft","text":"Ada perbedaan tampilan pada perlengkapan yang sedang dipakai. Agar potret pilihanmu tampil dengan benar, pastikan penampilan item dalam kategori berikut sesuai dengan gear set dan glamour plate yang terdaftar:<if(lnum1,<br>Main Hand,)><if(lnum2,<br>Off Hand,)><if(lnum3,<br>Head,)><if(lnum4,<br>Body,)><if(lnum5,<br>Hands,)><if(lnum7,<br>Legs,)><if(lnum8,<br>Feet,)><if(lnum9,<br>Ears,)><if(lnum10,<br>Neck,)><if(lnum11,<br>Wrists,)><if(lnum12,<br>Right Ring,)><if(lnum13,<br>Left Ring,)><if(lnum14,<br>Soul Crystal,)><if(lnum15,<br>Facewear,)>"}
 {"key":"14764","src":"d104d00a9ebbff29","status":"draft","text":"Pratinjau Pembaruan Potret"}
 {"key":"14765","src":"e0554218e2ad0e30","status":"draft","text":"Perlengkapan saat ini tidak cocok dengan data potret instan.<br>Perbarui data potret instan dengan perlengkapan yang sedang dipakai?"}
 {"key":"14766","src":"e368a67a292d6aa6","status":"draft","text":"Jangan tampilkan pratinjau lagi."}
@@ -646,7 +646,7 @@
 {"key":"14855","src":"0d0a8c6df3ace225","status":"draft","text":"Konsep"}
 {"key":"14856","src":"b494938243b23c10","status":"draft","text":"Mengambil data..."}
 {"key":"14903","src":"a24e5611fdda2a4a","status":"draft","text":"Data petarung tidak bisa diambil."}
-{"key":"14946","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"14946","src":"e6ca9d0036c8414d","status":"draft","text":"Party Members"}
 {"key":"15005","src":"fec2ac0f4cf167e3","status":"draft","text":"Edit Profil"}
 {"key":"15007","src":"0249cbf2875e62e1","status":"draft","text":"Class/Job Favorit"}
 {"key":"15008","src":"28504d16f5053ae7","status":"draft","text":"Gelar Favorit"}
@@ -731,7 +731,7 @@
 {"key":"15473","src":"0795c41a01d91bd7","status":"draft","text":"Ratakan potret ke bagian bawah jendela."}
 {"key":"16034","src":"45d51e0afc1bc9f0","status":"draft","text":"Menampilkan glamour yang diterapkan."}
 {"key":"16035","src":"120cfe6978ffbe85","status":"draft","text":"Glamour"}
-{"key":"16051","src":"af854ac129ca6190","status":"draft","text":"Aksesori Wajah"}
+{"key":"16051","src":"af854ac129ca6190","status":"draft","text":"Facewear"}
 {"key":"16053","src":"7e744141b40ea550","status":"draft","text":"Gaya"}
 {"key":"16054","src":"6b73191a0a4b6742","status":"draft","text":"Warna"}
 {"key":"17050","src":"2fdfc0d1db4ceb32","status":"draft","text":"Jatah Quest Harian"}
@@ -839,7 +839,7 @@
 {"key":"17696","src":"6400c84820666bbc","status":"draft","text":"Gunakan <ennoun(XBMItem,3,lnum1,1,1)> pada siapa?"}
 {"key":"17697","src":"ebbb4e180a85c2a1","status":"draft","text":"Gunakan <ennoun(XBMItem,3,lnum1,1,1)> untuk membangkitkan <sheet(Pet,<sheet(XBMPet,lnum2,0)>,0)> milikmu?"}
 {"key":"17698","src":"a668022aed26067d","status":"draft","text":"Kata Kunci"}
-{"key":"17700","src":"6589849f818a3131","status":"draft","text":"Bestiari Master"}
+{"key":"17700","src":"6589849f818a3131","status":"draft","text":"Master's Bestiary"}
 {"key":"17703","src":"e4675b87f9c8f71c","status":"draft","text":"Beast Ditaklukkan"}
 {"key":"17705","src":"0709ebb98fdb9fba","status":"draft","text":"Atur Battlehorn"}
 {"key":"17706","src":"7c5fdf993f761a92","status":"draft","text":"Pasang ke Battlehorn Pertama"}
@@ -877,9 +877,9 @@
 {"key":"17776","src":"30953f4a3df50661","status":"draft","text":"Mode Crucible"}
 {"key":"17777","src":"cf85ae623f727cd6","status":"draft","text":"Mode Crucible Saat Ini:"}
 {"key":"17778","src":"37069cb99ba3a472","status":"draft","text":"Menampilkan progres hingga saat data dijeda."}
-{"key":"17779","src":"6589849f818a3131","status":"draft","text":"Bestiari Master"}
+{"key":"17779","src":"6589849f818a3131","status":"draft","text":"Master's Bestiary"}
 {"key":"17780","src":"81af777fec78c0fd","status":"draft","text":"Keluarkan dari Tim"}
-{"key":"17781","src":"d925f961d154ed10","status":"draft","text":"Lihat Bestiari Master"}
+{"key":"17781","src":"d925f961d154ed10","status":"draft","text":"Lihat Master's Bestiary"}
 {"key":"17782","src":"1c6a6e2f6b50e8a3","status":"draft","text":"Susunan Tim"}
 {"key":"17784","src":"550e5c3a1a4039a1","status":"draft","text":"Tambah ke Tim"}
 {"key":"17785","src":"67bcb5484e24045a","status":"draft","text":"Bonus"}

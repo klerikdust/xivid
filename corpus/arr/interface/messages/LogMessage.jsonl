@@ -136,7 +136,7 @@
 {"key":"673","src":"9c5839d7be81751d","status":"draft","text":"Kamu melampirkan <kilo(lnum1,\\,)> gil ke surat."}
 {"key":"674","src":"825584ac8c84ed50","status":"draft","text":"Mendapatkan kembali <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>."}
 {"key":"675","src":"a2d7275026d63d84","status":"draft","text":"<kilo(lnum1,\\,)> gil dikembalikan."}
-{"key":"687","src":"590e8a76ecc798d8","status":"draft","text":"Pertanyaanmu ke Pusat Bantuan sudah dijawab. Untuk melihat balasannya, buka <colortype(500)><edgecolortype(501)>Balasan & Pemberitahuan Terbaru<edgecolortype(0)><colortype(0)> di tab <colortype(500)><edgecolortype(501)>Informasi<edgecolortype(0)><colortype(0)> pada Pusat Bantuan."}
+{"key":"687","src":"590e8a76ecc798d8","status":"draft","text":"Pertanyaanmu ke Support Desk sudah dijawab. Untuk melihat balasannya, buka <colortype(500)><edgecolortype(501)>Balasan & Pemberitahuan Terbaru<edgecolortype(0)><colortype(0)> di tab <colortype(500)><edgecolortype(501)>Informasi<edgecolortype(0)><colortype(0)> pada Support Desk."}
 {"key":"698","src":"a95c836bfced99c3","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditambahkan ke gear set."}
 {"key":"699","src":"df912baacdad8149","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dihapus dari gear set."}
 {"key":"700","src":"e634e8e8d9db4eb8","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dipakai."}
@@ -163,18 +163,18 @@
 {"key":"758","src":"9a47e8cb30086fcd","status":"draft","text":"Perlengkapan sebelumnya dipulihkan."}
 {"key":"761","src":"d8f1c8731e42c57a","status":"draft","text":"<string(lstr1)> dipakai, tetapi ada perlengkapan yang tidak ditemukan."}
 {"key":"764","src":"d28b267aa7b42470","status":"draft","text":"Perlengkapan sebelumnya dipulihkan, tetapi ada item yang tidak ditemukan."}
-{"key":"773","src":"39361e032c7fc5e1","status":"draft","text":"  Kepala: <sheet(Item,lnum1,9)>"}
-{"key":"774","src":"bccbe022c2d39580","status":"draft","text":"  Badan: <sheet(Item,lnum1,9)>"}
-{"key":"775","src":"1309c061ce8fec0f","status":"draft","text":"  Tangan: <sheet(Item,lnum1,9)>"}
-{"key":"776","src":"24dea16ca637944b","status":"draft","text":"  Pinggang: <sheet(Item,lnum1,9)>"}
-{"key":"777","src":"2c359c66237e20fe","status":"draft","text":"  Kaki: <sheet(Item,lnum1,9)>"}
-{"key":"778","src":"d79b134032f76f41","status":"draft","text":"  Alas Kaki: <sheet(Item,lnum1,9)>"}
-{"key":"779","src":"375b9ad3e160f16d","status":"draft","text":"  Telinga: <sheet(Item,lnum1,9)>"}
-{"key":"780","src":"31a8f6ec2e8dc74f","status":"draft","text":"  Leher: <sheet(Item,lnum1,9)>"}
-{"key":"781","src":"9514b5a01387a12c","status":"draft","text":"  Pergelangan: <sheet(Item,lnum1,9)>"}
-{"key":"782","src":"80f891f4943474ce","status":"draft","text":"  Jari Kanan: <sheet(Item,lnum1,9)>"}
-{"key":"783","src":"d8ac6e09c0ba61f4","status":"draft","text":"  Jari Kiri: <sheet(Item,lnum1,9)>"}
-{"key":"788","src":"b2f1df41e54834e0","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dimasukkan ke Peti Perlengkapanmu."}
+{"key":"773","src":"39361e032c7fc5e1","status":"draft","text":"  Head: <sheet(Item,lnum1,9)>"}
+{"key":"774","src":"bccbe022c2d39580","status":"draft","text":"  Body: <sheet(Item,lnum1,9)>"}
+{"key":"775","src":"1309c061ce8fec0f","status":"draft","text":"  Hands: <sheet(Item,lnum1,9)>"}
+{"key":"776","src":"24dea16ca637944b","status":"draft","text":"  Waist: <sheet(Item,lnum1,9)>"}
+{"key":"777","src":"2c359c66237e20fe","status":"draft","text":"  Legs: <sheet(Item,lnum1,9)>"}
+{"key":"778","src":"d79b134032f76f41","status":"draft","text":"  Feet: <sheet(Item,lnum1,9)>"}
+{"key":"779","src":"375b9ad3e160f16d","status":"draft","text":"  Ears: <sheet(Item,lnum1,9)>"}
+{"key":"780","src":"31a8f6ec2e8dc74f","status":"draft","text":"  Neck: <sheet(Item,lnum1,9)>"}
+{"key":"781","src":"9514b5a01387a12c","status":"draft","text":"  Wrists: <sheet(Item,lnum1,9)>"}
+{"key":"782","src":"80f891f4943474ce","status":"draft","text":"  Right Finger: <sheet(Item,lnum1,9)>"}
+{"key":"783","src":"d8ac6e09c0ba61f4","status":"draft","text":"  Left Finger: <sheet(Item,lnum1,9)>"}
+{"key":"788","src":"b2f1df41e54834e0","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dimasukkan ke Armoury Chest-mu."}
 {"key":"789","src":"945bf98877baa2b3","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> ditambahkan ke inventarismu."}
 {"key":"794","src":"8ca4b51de5f6e20e","status":"draft","text":"Kamu mewarnai <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"795","src":"1e706efa6a7ce4e5","status":"draft","text":"Kamu menghapus warna dari <ennoun(Item,3,lnum1,1,1)>."}
@@ -401,7 +401,7 @@
 {"key":"1245","src":"f3c5e85478715c73","status":"draft","text":"Peti harta ini kosong."}
 {"key":"1248","src":"1b09e651cb7446f5","status":"draft","text":"Dapatkan dulu <ennoun(Item,3,lnum1,1,1)> untuk memeriksanya."}
 {"key":"1254","src":"fa45e4720f6f61f0","status":"draft","text":"<if([lnum2==1],<head(<ennoun(Item,3,lnum1,1,1)>)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> ditambahkan ke daftar loot.<if([lnum3==1], \\(Bonus waktu terbatas aktif!\\),)>"}
-{"key":"1256","src":"56a2ddd814799e33","status":"draft","text":"Memasuki Pose Bersama. Gunakan perintah berikut untuk membuka menu pengaturan:<br><if([gnum80>0],<icon2(10)>\\, <string(lstr1)> \\(lari otomatis\\)\\, <string(lstr2)> \\(subperintah\\),<string(lstr1)> \\(lari otomatis\\)\\, <string(lstr2)> \\(subperintah\\)\\, <icon2(10)>)>"}
+{"key":"1256","src":"56a2ddd814799e33","status":"draft","text":"Memasuki Group Pose. Gunakan perintah berikut untuk membuka menu pengaturan:<br><if([gnum80>0],<icon2(10)>\\, <string(lstr1)> \\(lari otomatis\\)\\, <string(lstr2)> \\(subperintah\\),<string(lstr1)> \\(lari otomatis\\)\\, <string(lstr2)> \\(subperintah\\)\\, <icon2(10)>)>"}
 {"key":"1257","src":"56cfb8c55046c00a","status":"draft","text":"Tidak bisa mendapatkan gil."}
 {"key":"1258","src":"91d18d6d80595eb6","status":"draft","text":"Kamu mendapat <kilo(lnum1,\\,)> gil."}
 {"key":"1259","src":"6d56c8b0731c959e","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <if([lnum2<=1],<ennoun(EventItem,3,lnum1,1,1)>,<num(lnum2)> <ennoun(EventItem,3,lnum1,1,1)>)>."}
@@ -416,8 +416,8 @@
 {"key":"1281","src":"5371af6812246e81","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> berganti ke <sheet(ClassJob,lnum1,0)> (specialist)."}
 {"key":"1282","src":"32565e0d5876a2cd","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mendapat <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"1283","src":"a955ebe96f9a0682","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> mengembalikan <ennoun(Item,3,lnum1,1,1)>."}
-{"key":"1286","src":"172f4e0e74afedaf","status":"draft","text":"Entri Bantuan Aktif <colortype(571)><edgecolortype(572)><sheet(HowTo,lnum1,0)><edgecolortype(0)><colortype(0)> ditambahkan di kategori <colortype(571)><edgecolortype(572)><sheet(HowToCategory,lnum2,0)><edgecolortype(0)><colortype(0)>."}
-{"key":"1287","src":"7bd9c94469ae4d41","status":"draft","text":"Entri Bantuan Aktif <colortype(571)><edgecolortype(572)><sheet(HowTo,lnum1,0)><edgecolortype(0)><colortype(0)> ditambahkan."}
+{"key":"1286","src":"172f4e0e74afedaf","status":"draft","text":"Entri Active Help <colortype(571)><edgecolortype(572)><sheet(HowTo,lnum1,0)><edgecolortype(0)><colortype(0)> ditambahkan di kategori <colortype(571)><edgecolortype(572)><sheet(HowToCategory,lnum2,0)><edgecolortype(0)><colortype(0)>."}
+{"key":"1287","src":"7bd9c94469ae4d41","status":"draft","text":"Entri Active Help <colortype(571)><edgecolortype(572)><sheet(HowTo,lnum1,0)><edgecolortype(0)><colortype(0)> ditambahkan."}
 {"key":"1291","src":"272d0d72258867cd","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> menandai <if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)> sebagai “<string(lstr1)>”."}
 {"key":"1300","src":"bea83a213eebae32","status":"draft","text":"Kamu mendapat <kilo(lnum2,\\,)><if([lnum3==0],,\\(+<num(lnum3)>%\\))> <if([lnum1==1],Storm,<if([lnum1==2],Serpent,Flame)>)> Seal."}
 {"key":"1304","src":"35bd347b529c5a25","status":"draft","text":"Loot diterima. Kamu tidak bisa mendapatkan loot lagi sampai reset."}
@@ -483,7 +483,7 @@
 {"key":"1441","src":"b55e9c690768f713","status":"draft","text":"Total: <num(lnum1)> item ditemukan."}
 {"key":"1442","src":"32b55cc60c89785d","status":"draft","text":"Item tidak ditemukan."}
 {"key":"1443","src":"1495dc5bd5a72080","status":"draft","text":"Sedang dipakai di slot <string(lstr1)>."}
-{"key":"1444","src":"de85577c1a825dc3","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di bagian <string(lstr1)> pada Peti Perlengkapanmu."}
+{"key":"1444","src":"de85577c1a825dc3","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di bagian <string(lstr1)> pada Armoury Chest-mu."}
 {"key":"1445","src":"0b050b157abd97a4","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di tab <switch(lnum1,1,2,3,4,5,6,7,8,9,10)> inventarismu."}
 {"key":"1446","src":"65cc38e6ca11c9a6","status":"draft","text":"<kilo(lnum3,\\,)> item ditemukan di tab <switch(lnum2,1,2,3,4,5,6,7,8,9,10)> inventaris <string(lstr1)>.<if([lnum4>0], \\(Kontrak ditangguhkan\\),)>"}
 {"key":"1447","src":"27f201c9e402b908","status":"draft","text":"<kilo(lnum2,\\,)> item ditemukan di bagian <string(lstr1)> armoire."}
@@ -503,8 +503,8 @@
 {"key":"1463","src":"094f20dd79d942b3","status":"draft","text":"Kamu menemukan mainan keberuntungan! Cepat antarkan ke maskot."}
 {"key":"1464","src":"83df166308cf0545","status":"draft","text":"Sepertinya ini kotak hadiah yang salah..."}
 {"key":"1465","src":"0fe62e2285bb2096","status":"draft","text":"Ambil hadiah dari <ennoun(BNpcName,3,lnum1,1,1)> dan berikan kepada <if([lnum1==10080],para perajin,<if([lnum1==10081],para pedagang,anak-anak)>)>."}
-{"key":"1474","src":"5861108ae2eb4b61","status":"draft","text":"Progress anima weapon tidak bisa dilihat karena perubahan sistem. Bagikan ulang poin atribut yang dialokasikan ke senjatamu."}
-{"key":"1475","src":"8153c73ebe1675df","status":"draft","text":"Karena perubahan sistem, poin atribut yang dialokasikan ke senjatamu harus dibagikan ulang."}
+{"key":"1474","src":"5861108ae2eb4b61","status":"draft","text":"Progress anima weapon tidak bisa dilihat karena perubahan sistem. Bagikan ulang poin atribut yang dialokasikan ke weapon-mu."}
+{"key":"1475","src":"8153c73ebe1675df","status":"draft","text":"Karena perubahan sistem, poin atribut yang dialokasikan ke weapon-mu harus dibagikan ulang."}
 {"key":"1483","src":"12b3f1a3e924fd13","status":"draft","text":"Perubahan disimpan."}
 {"key":"1484","src":"31f02c30c39d54d9","status":"draft","text":"Perubahan dibuang."}
 {"key":"1486","src":"286d75140287dbdd","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> menerima kembali <if([lnum2<=1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>."}
@@ -1435,7 +1435,7 @@
 {"key":"2746","src":"ec72877ad6c22116","status":"draft","text":"Kamu memasuki benteng yang runtuh."}
 {"key":"2747","src":"60aec1387100c990","status":"draft","text":"Bayangan berkumpul di lantai."}
 {"key":"2748","src":"6130ab13b14211dc","status":"draft","text":"Perpanjangan waktu!"}
-{"key":"2749","src":"ecee2f91b4aa4158","status":"draft","text":"Kamu pindah ke gudang senjata."}
+{"key":"2749","src":"ecee2f91b4aa4158","status":"draft","text":"Kamu pindah ke gudang weapon."}
 {"key":"2750","src":"21501e243d397697","status":"draft","text":"Kamu pindah ke atap benteng."}
 {"key":"2751","src":"8ab54f318792700e","status":"draft","text":"Perpindahan diaktifkan."}
 {"key":"2752","src":"23d5d9ea6173e1fa","status":"draft","text":"Void crystal mulai bersinar."}
@@ -1645,7 +1645,7 @@
 {"key":"2967","src":"e72e5153d05c4245","status":"draft","text":"Midgardsormr sekali lagi menarik aether di sekitarnya..."}
 {"key":"2968","src":"c67f98c5d708ead4","status":"draft","text":"Rawat luka Hien!"}
 {"key":"2969","src":"403814bb74dcce7b","status":"draft","text":"Nullchu menemukan santapan berikutnya!"}
-{"key":"2970","src":"64699d8da83c24df","status":"draft","text":"Gunakan <colortype(500)><edgecolortype(501)>Omega Jammer<edgecolortype(0)><colortype(0)> untuk menghancurkan persenjataan tambahan Omega."}
+{"key":"2970","src":"64699d8da83c24df","status":"draft","text":"Gunakan <colortype(500)><edgecolortype(501)>Omega Jammer<edgecolortype(0)><colortype(0)> untuk menghancurkan weapon tambahan Omega."}
 {"key":"2971","src":"e3a71ec8d7fcb493","status":"draft","text":"Hanya dengan melampaui batas diri seorang petarung bisa bertahan dari Delta Attack!"}
 {"key":"2972","src":"9ceb5ebf83873092","status":"draft","text":"Putuskan aliran data dan jaga keutuhan memori!"}
 {"key":"2973","src":"8bc595add4d7f89b","status":"draft","text":"Scales of the Father menjadi luar biasa keras!"}
@@ -2084,16 +2084,16 @@
 {"key":"3696","src":"ba58352426c42293","status":"draft","text":"Pikiranmu menemukan kejernihan dan menuntun bilahmu."}
 {"key":"3697","src":"42e396516fdbdc5d","status":"draft","text":"Kamu mendapat salah satu bagian ninja garb."}
 {"key":"3698","src":"f4760b6c648d2288","status":"draft","text":"Dengan pengabdian penuh pada tugasmu, kamu membangkitkan teknik baru."}
-{"key":"3701","src":"c3afb4b817f45741","status":"draft","text":"Daftar Rekomendasi kini tersedia."}
-{"key":"3702","src":"af73e4057926f485","status":"draft","text":"Duty reguler baru ditambahkan ke Pencari Duty."}
+{"key":"3701","src":"c3afb4b817f45741","status":"draft","text":"Daftar Recommendations kini tersedia."}
+{"key":"3702","src":"af73e4057926f485","status":"draft","text":"Duty reguler baru ditambahkan ke Duty Finder."}
 {"key":"3703","src":"e38991cfb1d4cdd2","status":"draft","text":"Kamu kehilangan orang yang kamu kawal. Duty gagal."}
-{"key":"3704","src":"42d78908a53f863f","status":"draft","text":"Pencari Party terbuka."}
+{"key":"3704","src":"42d78908a53f863f","status":"draft","text":"Party Finder terbuka."}
 {"key":"3705","src":"df67d8e99d39332f","status":"draft","text":"Aesthetician kini tersedia."}
 {"key":"3706","src":"2276a53248de66c6","status":"draft","text":"Kamu kini bisa teleport ke distrik perumahan."}
 {"key":"3707","src":"9459c1fdf01d7db2","status":"draft","text":"Mini-game The Slide I+XIV kini tersedia."}
 {"key":"3708","src":"9b8c008e8ed588c7","status":"draft","text":"Mini-game Parley kini tersedia."}
 {"key":"3709","src":"98edbd72d1e7fb4f","status":"draft","text":"Kamu kini bisa menerima mark bill dari papan Hunt."}
-{"key":"3710","src":"414d013ceafe2ffd","status":"draft","text":"Duty reguler baru ditambahkan ke Pencari Duty.<br>Pilihan Stone, Sky, Sea juga diperbarui."}
+{"key":"3710","src":"414d013ceafe2ffd","status":"draft","text":"Duty reguler baru ditambahkan ke Duty Finder.<br>Pilihan Stone, Sky, Sea juga diperbarui."}
 {"key":"3711","src":"d98996c47e734efb","status":"draft","text":"Kamu menyelaraskan diri dengan aether current.<br>Selain yang ada di lapangan, ada juga aether current yang hanya bisa didapat lewat main quest dan side quest.<br>Status penyelarasanmu bisa dilihat di Aether Currents pada menu utama."}
 {"key":"3712","src":"9ad2949edbc7c326","status":"draft","text":"Kompas mendeteksi aether current sekitar <num(lnum2)> yalm di arah <switch(lnum1,utara,timur laut,timur,tenggara,selatan,barat daya,barat,barat laut,utara)>."}
 {"key":"3713","src":"4c36908ba9ceb11f","status":"draft","text":"Kamu sudah menyelaraskan diri dengan aether current di <ennoun(PlaceName,3,lnum1,1,1)>."}
@@ -2101,8 +2101,8 @@
 {"key":"3715","src":"68f4df89b7b84b20","status":"draft","text":"Berkat penyelarasan dengan aether current, kamu makin memahami gerakan angin di area ini!"}
 {"key":"3716","src":"9ad64ac0ce8fd332","status":"draft","text":"Kamu membuang <ennoun(EventItem,3,lnum1,1,1)>."}
 {"key":"3717","src":"e33e114fd23c840b","status":"draft","text":"Mini-game Concentration kini tersedia."}
-{"key":"3726","src":"c2e88d60806e1ca9","status":"draft","text":"Duty high-end baru ditambahkan ke Pencari Raid."}
-{"key":"3727","src":"64f966d3c334f2d1","status":"draft","text":"Duty high-end baru ditambahkan ke Pencari Raid.<br>Pilihan Stone, Sky, Sea juga diperbarui."}
+{"key":"3726","src":"c2e88d60806e1ca9","status":"draft","text":"Duty high-end baru ditambahkan ke Raid Finder."}
+{"key":"3727","src":"64f966d3c334f2d1","status":"draft","text":"Duty high-end baru ditambahkan ke Raid Finder.<br>Pilihan Stone, Sky, Sea juga diperbarui."}
 {"key":"3728","src":"2a20f4efc965916d","status":"draft","text":"Anima di dalam <ennoun(Item,3,lnum1,1,1)> menunjukkan tanda samar kondensasi aether."}
 {"key":"3729","src":"6d5333e499e11f83","status":"draft","text":"Anima di dalam <ennoun(Item,3,lnum1,1,1)> menunjukkan sedikit tanda kondensasi aether."}
 {"key":"3730","src":"a276ec4b2058602b","status":"draft","text":"Anima di dalam <ennoun(Item,3,lnum1,1,1)> makin bertenaga berkat kondensasi aether."}
@@ -2245,7 +2245,7 @@
 {"key":"3991","src":"e962ccb6a35d20e4","status":"draft","text":"Misi terputus. Biayamu sudah dikembalikan."}
 {"key":"3992","src":"63e5d5bc329ec0e1","status":"draft","text":"Kamu mempelajari emote <colortype(500)><edgecolortype(501)>Squats<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Push-ups<edgecolortype(0)><colortype(0)>, <colortype(500)><edgecolortype(501)>Sit-ups<edgecolortype(0)><colortype(0)>, dan <colortype(500)><edgecolortype(501)>Breath Control<edgecolortype(0)><colortype(0)>!"}
 {"key":"3994","src":"9e1231734329e791","status":"draft","text":"Tidak bisa memulai misi. Kamu sedang terkena penalti karena keluar dari duty sebelumnya. Biayamu dikembalikan."}
-{"key":"3995","src":"d5e400d6274b8da8","status":"draft","text":"Tidak bisa memulai misi saat menggunakan Pencari Duty. Biayamu dikembalikan."}
+{"key":"3995","src":"d5e400d6274b8da8","status":"draft","text":"Tidak bisa memulai misi saat menggunakan Duty Finder. Biayamu dikembalikan."}
 {"key":"3998","src":"be2e222f22387d51","status":"draft","text":"Pemeriksaan sumber daya selesai!"}
 {"key":"4015","src":"bbe6118167f2fd1e","status":"draft","text":"Kamu menanam benih di petak <switch(lnum2,ke-1,ke-2,ke-3,ke-4,ke-5,ke-6,ke-7,ke-8,ke-9,ke-10)>, garden patch <switch(lnum1,ke-1,ke-2,ke-3,ke-4,ke-5,ke-6,ke-7,ke-8,ke-9,ke-10)>."}
 {"key":"4016","src":"9355fb95df9ed7f0","status":"draft","text":"Kamu memupuk tanaman."}
@@ -2313,8 +2313,8 @@
 {"key":"4168","src":"fbd5764d970b1b33","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> diperbaiki."}
 {"key":"4172","src":"8f0ee415008eda7e","status":"draft","text":"Kecerahan ruangan diatur ke <num(lnum1)>."}
 {"key":"4174","src":"fb0c1760489210cb","status":"draft","text":"Resep baru ditambahkan ke log crafting company."}
-{"key":"4175","src":"9ba3085980d638a7","status":"draft","text":"Senjata retainer estate-mu kini ditampilkan."}
-{"key":"4176","src":"bc90b66a38a16d08","status":"draft","text":"Senjata retainer estate-mu kini disembunyikan."}
+{"key":"4175","src":"9ba3085980d638a7","status":"draft","text":"Weapon retainer estate-mu kini ditampilkan."}
+{"key":"4176","src":"bc90b66a38a16d08","status":"draft","text":"Weapon retainer estate-mu kini disembunyikan."}
 {"key":"4177","src":"7dad6c62c3b22f89","status":"draft","text":"Pose retainer estate-mu diubah."}
 {"key":"4179","src":"ab0d5b2c1b9e66ed","status":"draft","text":"Rute baru ke Diadem (Hard) telah dipetakan!"}
 {"key":"4180","src":"380f67443639228a","status":"draft","text":"<head(<if([gstr1==gstr2],kamu,<if(gnum7,<ennoun(ObjStr,3,gnum7,1,1)>,gstr2)>)>)> memetakan rute baru menuju the Diadem (Hard)!"}
@@ -2429,7 +2429,7 @@
 {"key":"4419","src":"b6a86aa664dfd8e4","status":"draft","text":"Perlengkapan retainer-mu cukup baik untuk mendapatkan hadiah yang lebih besar!"}
 {"key":"4420","src":"5e09891327e04f39","status":"draft","text":"<head(<ennoun(PlaceName,3,lnum2,1,1)>)> telah dikuasai <sheet(GrandCompany,lnum1,0)>!"}
 {"key":"4421","src":"9df34167b9e9c601","status":"draft","text":"<head(<ennoun(PlaceName,3,lnum1,1,1)>)> tidak lagi dikuasai."}
-{"key":"4422","src":"3a187e82f5fd97b8","status":"draft","text":"Sistem pemindah persenjataan Heliodrome telah aktif!"}
+{"key":"4422","src":"3a187e82f5fd97b8","status":"draft","text":"Sistem pemindah weapon Heliodrome telah aktif!"}
 {"key":"4423","src":"5d30817401dff8c2","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum2,1,1)>)> dikalahkan oleh <sheet(GrandCompany,lnum1,0)>!"}
 {"key":"4424","src":"cba70343e456f50c","status":"draft","text":"Karena setiap Grand Company hanya mengirim <if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)> party ke pertempuran ini, jumlah pos yang bisa dikuasai dikurangi menjadi tiga."}
 {"key":"4425","src":"c0694ab9b65ee99b","status":"draft","text":"<sheet(Status,lnum2,0)> merasuki seorang anggota <sheet(GrandCompany,lnum1,0)>!"}
@@ -2489,17 +2489,17 @@
 {"key":"4519","src":"5ddaab19af57b1c7","status":"draft","text":"Jumlah item di dalam peti akan dikurangi karena ada anggota party yang tidak berhak menerima semua hadiah."}
 {"key":"4524","src":"1f8985fa6578e213","status":"draft","text":"Item dilepas dari manekin."}
 {"key":"4528","src":"c3c541ad0d7e1ee4","status":"draft","text":"<head(<string(lstr1)>)> mendapat EXP dari venture yang ditugaskan lewat Companion App."}
-{"key":"4529","src":"b6a4edd6dc7405fb","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dikeluarkan dari <if([lnum3==0],inventaris,Peti Perlengkapan)> dan disimpan sebagai glamour outfit <headall(<ennoun(Item,3,lnum2,1,1)>)>."}
+{"key":"4529","src":"b6a4edd6dc7405fb","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> dikeluarkan dari <if([lnum3==0],inventaris,Armoury Chest)> dan disimpan sebagai glamour outfit <headall(<ennoun(Item,3,lnum2,1,1)>)>."}
 {"key":"4533","src":"9f26443d33b9f1b1","status":"draft","text":"Pengaturan diperbarui."}
 {"key":"4534","src":"07d5092eb2a83930","status":"draft","text":"Proyeksi <ennoun(Item,3,lnum1,1,1)> ditambahkan ke glamour dresser-mu."}
 {"key":"4535","src":"9e91b82916e03c6e","status":"draft","text":"Sebagian <ennoun(Item,3,lnum1,1,1)> dikembalikan ke inventarismu."}
 {"key":"4547","src":"f1a6fa0b22db1ae7","status":"draft","text":"Potret ditautkan ke gear set."}
 {"key":"4548","src":"ffccb0cc08ca9b6e","status":"draft","text":"Tautan diperbarui."}
 {"key":"4549","src":"ff8ad17f05d7dc97","status":"draft","text":"Tautan potret ke gear set dilepas."}
-{"key":"4550","src":"2afdfd07d63a3e5a","status":"draft","text":"Duty reguler baru ditambahkan ke Pencari Duty dan Dukungan Duty."}
-{"key":"4551","src":"7b103ff37a938bf6","status":"draft","text":"Duty reguler baru ditambahkan ke Pencari Duty dan Dukungan Duty.<br>Pilihan Stone, Sky, Sea juga diperbarui."}
-{"key":"4552","src":"91be129cd7a8f520","status":"draft","text":"Variant dungeon baru ditambahkan ke Pencari Dungeon V&C."}
-{"key":"4553","src":"d80d50c4032651d1","status":"draft","text":"Criterion dungeon baru ditambahkan ke Pencari Dungeon V&C."}
+{"key":"4550","src":"2afdfd07d63a3e5a","status":"draft","text":"Duty reguler baru ditambahkan ke Duty Finder dan Duty Support."}
+{"key":"4551","src":"7b103ff37a938bf6","status":"draft","text":"Duty reguler baru ditambahkan ke Duty Finder dan Duty Support.<br>Pilihan Stone, Sky, Sea juga diperbarui."}
+{"key":"4552","src":"91be129cd7a8f520","status":"draft","text":"Variant dungeon baru ditambahkan ke V&C Dungeon Finder."}
+{"key":"4553","src":"d80d50c4032651d1","status":"draft","text":"Criterion dungeon baru ditambahkan ke V&C Dungeon Finder."}
 {"key":"4558","src":"0763386acb0c6e6c","status":"draft","text":"Upayamu memulihkan sedikit kestabilan Lakeland."}
 {"key":"4559","src":"34f4c7990ad42403","status":"draft","text":"Upayamu membuat Lakeland makin stabil."}
 {"key":"4560","src":"4f43ce52e48f433e","status":"draft","text":"Usahamu memulihkan sedikit kestabilan di Kholusia."}
@@ -2528,7 +2528,7 @@
 {"key":"4618","src":"ca43250758b48bea","status":"draft","text":"Kamu diundang ke alliance oleh <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>."}
 {"key":"4619","src":"a1428bb94870712a","status":"draft","text":"Kamu bergabung dengan alliance <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>."}
 {"key":"4620","src":"b4555493985b6353","status":"draft","text":"Alliance dibatalkan."}
-{"key":"4623","src":"66ee1856ba5c200d","status":"draft","text":"Alliance terbentuk. Pencari Duty siap."}
+{"key":"4623","src":"66ee1856ba5c200d","status":"draft","text":"Alliance terbentuk. Duty Finder siap."}
 {"key":"4642","src":"503da2db11b81afe","status":"draft","text":"Bulu chocobo-mu akan kembali ke warna kuning aslinya.<br>Rawat companion-mu sekali lagi untuk melihat perubahannya."}
 {"key":"4643","src":"7a372e19c84d7273","status":"draft","text":"Warna bulu <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> siap diubah dalam 6 jam."}
 {"key":"4644","src":"568016beff512c13","status":"draft","text":"Warna bulu <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> siap diubah dalam <if([lnum1>0],<num(lnum1)> jam<if([lnum2>0], <num(lnum2)> menit,)>,<if([lnum2>0],<num(lnum2)> menit,kurang dari 1 menit)>)>."}
@@ -2610,7 +2610,7 @@
 {"key":"4797","src":"867ce880fa0b3c43","status":"draft","text":"Training manual baru kini bisa ditukar di tack & feed trader."}
 {"key":"4798","src":"23c9b35489be95a9","status":"draft","text":"Kamu mendapat bonus MGP karena menyelesaikan Chocobo Challenge ini untuk pertama kali."}
 {"key":"4827","src":"8ee6fb212d581c6c","status":"draft","text":"Verminion Challenge berikutnya sudah terbuka!"}
-{"key":"4828","src":"ce133652c67ecf80","status":"draft","text":"Pertandingan dan turnamen kini tersedia di Pencari Duty pada bagian Gold Saucer!"}
+{"key":"4828","src":"ce133652c67ecf80","status":"draft","text":"Pertandingan dan turnamen kini tersedia di Duty Finder pada bagian Gold Saucer!"}
 {"key":"4829","src":"6893d0b2a1bdd2ff","status":"draft","text":"<sound(0,64)>Pilih minion awalmu!"}
 {"key":"4830","src":"b4816c3ae606f61d","status":"draft","text":"Kamu menghancurkan Arcana Stone <switch(lnum1,A,B,C)>!"}
 {"key":"4831","src":"d889eac88b4d8fa4","status":"draft","text":"Arcana Stone <switch(lnum1,A,B,C)> hancur..."}
@@ -2794,7 +2794,7 @@
 {"key":"5389","src":"b346470322effcc5","status":"draft","text":"Kamu menemukan kalung kulit dari guard beast yang tewas!"}
 {"key":"5390","src":"4eb0c5060d5b9754","status":"draft","text":"Sarkofagus Mhachi itu tampaknya disegel dengan sihir..."}
 {"key":"5392","src":"30296d49f01758bf","status":"draft","text":"<sheet(ENpcResident,lnum1,0)> <switch(lnum2,menerima barang antaranmu,menerima barang antaranmu dengan gembira)>."}
-{"key":"5393","src":"08f315db2372ed41","status":"draft","text":"Iola kini menganggapmu “<switch(lnum1,Penyambung Hidup Iron Bellows,Permata Tersembunyi Iron Bellows,Kartu As Iron Bellows,Senjata Terhebat Iron Bellows)>.”"}
+{"key":"5393","src":"08f315db2372ed41","status":"draft","text":"Iola kini menganggapmu “<switch(lnum1,Penyambung Hidup Iron Bellows,Permata Tersembunyi Iron Bellows,Kartu As Iron Bellows,Weapon Terhebat Iron Bellows)>.”"}
 {"key":"5394","src":"c486c36b96db2314","status":"draft","text":"Thiuna kini menganggapmu “<switch(lnum1,Pendukung Kenangan Berharga,Pemulih Kenangan Berharga,Penjaga Kenangan Berharga,Penyelamat Kenangan Berharga)>.”"}
 {"key":"5395","src":"5235e793ce323edd","status":"draft","text":"Bethric kini menganggapmu “<switch(lnum1,Penggemar Amaro,Pencinta Amaro,Ahli Amaro,Sahabat Amaro)>.”"}
 {"key":"5396","src":"4e77bee565ab0ca6","status":"draft","text":"Qeshi-Rae kini menganggapmu <switch(lnum1,“Pencari Samiel.”,“Pengejar Samiel.”,“Penyingkap Samiel.”,“Pelindung Samiel.”)>"}
@@ -2996,7 +2996,7 @@
 {"key":"5651","src":"1d9e2766e54562d2","status":"draft","text":"Fellowship “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>” dibubarkan."}
 {"key":"5653","src":"065f85230e1ec1ad","status":"draft","text":"Nama fellowship disalin ke clipboard."}
 {"key":"5659","src":"a3a5f51fc659f8cd","status":"draft","text":"Jumlah fellowship-mu melebihi yang bisa ditampilkan.<br>Keluar dari fellowship yang tidak aktif kamu ikuti agar ada tempat di daftar."}
-{"key":"5660","src":"3069e6ae63e7a95f","status":"draft","text":"Jumlah linkshell lintas world-mu melebihi yang bisa ditampilkan.<br>Pilih “Linkshell Lintas World” di menu Sosial untuk mengaturnya."}
+{"key":"5660","src":"3069e6ae63e7a95f","status":"draft","text":"Jumlah linkshell lintas world-mu melebihi yang bisa ditampilkan.<br>Pilih “Cross-world Linkshells” di menu Social untuk mengaturnya."}
 {"key":"5670","src":"bbac35d56cfe94d8","status":"draft","text":"Isi terbaru tas pelana chocobo-mu mungkin belum tampil. Buka tas pelana chocobo-mu untuk mengatasinya."}
 {"key":"5671","src":"d43e74f260641a55","status":"draft","text":"Isi terbaru glamour dresser-mu mungkin belum tampil. Buka glamour dresser-mu untuk mengatasinya."}
 {"key":"5672","src":"1f21afe209597cb8","status":"draft","text":"Isi terbaru inventaris retainer mungkin belum tampil. Panggil retainer-mu untuk mengatasinya."}
@@ -3102,7 +3102,7 @@
 {"key":"6109","src":"0091ab7c5e67698e","status":"draft","text":"Desain interior <string(lstr1)> diubah."}
 {"key":"6114","src":"b23fa857e3f62464","status":"draft","text":"Dipindahkan ke luar. Desain interior estate hall telah diubah."}
 {"key":"6115","src":"82972777cdae1daa","status":"draft","text":"SSAO <switch(lnum1,diterapkan pada,dihapus dari)> perabotmu."}
-{"key":"6116","src":"11cf740d1772bcbc","status":"draft","text":"Karena sudah lama tidak kamu masuki, estate-mu mungkin dijadwalkan untuk dibongkar.<br>Periksa tab Estate pada Sisa Waktu di menu Duty."}
+{"key":"6116","src":"11cf740d1772bcbc","status":"draft","text":"Karena sudah lama tidak kamu masuki, estate-mu mungkin dijadwalkan untuk dibongkar.<br>Periksa tab Estate pada Timers di menu Duty."}
 {"key":"6117","src":"f4e0cd961efccf2b","status":"draft","text":"Perubahan interior estate disimpan."}
 {"key":"6118","src":"3fe04016f8712164","status":"draft","text":"Kamar #<num(lnum1)> telah dibongkar. Semua barang bisa diambil dari resident caretaker."}
 {"key":"6120","src":"5f445a7606a982e8","status":"draft","text":"Dipindahkan ke luar. Ada perubahan pada estate."}
@@ -3138,7 +3138,7 @@
 {"key":"7021","src":"151350e0e8a89188","status":"draft","text":"Tidak bisa bergabung lagi dengan Novice Network. Kamu harus menunggu 30 menit dulu (waktu Bumi)."}
 {"key":"7025","src":"9d9344ea1ed3f2b5","status":"draft","text":"Novice - Kamu bergabung dengan Novice Network."}
 {"key":"7026","src":"f6d6f5f11ff1112b","status":"draft","text":"Novice - Tidak ada input terdeteksi. Kamu keluar dari Novice Network."}
-{"key":"7027","src":"4b5fcd0cc2bcc84e","status":"draft","text":"Novice - Kamu bergabung dengan Novice Network.<br>Saat ini ada <num(lnum1)> <icon(78)>mentor (maks. 100) dan <num(lnum2)> <icon(77)>new adventurer/<icon(95)>returner (maks. 412) yang ikut.<br><br>Gunakan Cari Pemain untuk menemukan new adventurer/returner dan mengundang mereka ke network.<br>Tidak ada batasan bahasa di channel ini."}
+{"key":"7027","src":"4b5fcd0cc2bcc84e","status":"draft","text":"Novice - Kamu bergabung dengan Novice Network.<br>Saat ini ada <num(lnum1)> <icon(78)>mentor (maks. 100) dan <num(lnum2)> <icon(77)>new adventurer/<icon(95)>returner (maks. 412) yang ikut.<br><br>Gunakan Player Search untuk menemukan new adventurer/returner dan mengundang mereka ke network.<br>Tidak ada batasan bahasa di channel ini."}
 {"key":"7028","src":"032282acb350d1d9","status":"draft","text":"Selamat! Kamu telah membuktikan pengetahuanmu tentang petualangan dan tidak perlu lagi menyandang gelar new adventurer!"}
 {"key":"7029","src":"787558e22655fd5d","status":"draft","text":"Status New Adventurer/Returner dihapus. Sekarang kamu seorang mentor."}
 {"key":"7030","src":"e58a1971aa106496","status":"draft","text":"Novice - Kamu keluar dari Novice Network."}
@@ -3236,11 +3236,11 @@
 {"key":"7347","src":"31cab192452a12a4","status":"draft","text":"Permintaan tanding ulang disetujui semua peserta. Pertandingan dimulai."}
 {"key":"7348","src":"e5c03119791bd460","status":"draft","text":"Ada peserta yang meninggalkan pertandingan. Tanding ulang dibatalkan."}
 {"key":"7380","src":"2443adcdfdb0d173","status":"draft","text":"Laporan tentang tindakan mencurigakan <string(lstr1)> terkirim.<br>Laporan ini tidak akan dibalas."}
-{"key":"7381","src":"e872c528cc3bb3a4","status":"draft","text":"Kamu dilaporkan pemain lain karena<br>ikut kegiatan RMT, dan akses log chat-mu<br>telah dibatasi. Bila menurutmu ini<br>keliru, gunakan fitur Laporkan Pelecehan<br>di Pusat Bantuan."}
+{"key":"7381","src":"e872c528cc3bb3a4","status":"draft","text":"Kamu dilaporkan pemain lain karena<br>ikut kegiatan RMT, dan akses log chat-mu<br>telah dibatasi. Bila menurutmu ini<br>keliru, gunakan fitur Laporkan Pelecehan<br>di Support Desk."}
 {"key":"7393","src":"b86f280d73a80698","status":"draft","text":"■Tujuan"}
 {"key":"7395","src":"dc02da8cc8c7a7a2","status":"draft","text":"■Komentar"}
 {"key":"7396","src":"bb237bc41cf631b3","status":"draft","text":"<if([lnum1>0],<string(lstr2)>,Tidak Ada)>"}
-{"key":"7397","src":"7404482d1021e305","status":"draft","text":"■Pengaturan Pencari Duty"}
+{"key":"7397","src":"7404482d1021e305","status":"draft","text":"■Pengaturan Duty Finder"}
 {"key":"7398","src":"c26735616e623bc2","status":"draft","text":"Perekrutan party berakhir. Duty yang bersangkutan sudah tidak tersedia."}
 {"key":"7400","src":"15372b5ca4f30adb","status":"draft","text":"Kamu menantang <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> berduel."}
 {"key":"7401","src":"7f7c23f1e7773e1a","status":"draft","text":"<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> menolak tantangan duelmu dengan sopan."}
@@ -3261,12 +3261,12 @@
 {"key":"7452","src":"388d53fd3985021a","status":"draft","text":"Perekrutan party berakhir. Semua tempat sudah terisi."}
 {"key":"7455","src":"95f03010f28793bb","status":"draft","text":"Kamu bergabung dengan party <string(lstr1)> untuk <string(lstr3)>."}
 {"key":"7456","src":"4413998add9bc8c1","status":"draft","text":"Kamu bergabung dengan party <string(lstr1)> untuk <string(lstr2)>."}
-{"key":"7464","src":"1b3a1a14e520f3c6","status":"draft","text":"Alliance Pencari Party terbentuk. Spell dan skill untuk seluruh party akan bekerja secara berbeda."}
-{"key":"7465","src":"51c5d600e35845ff","status":"draft","text":"Kamu bergabung dengan alliance Pencari Party. Spell dan skill untuk seluruh party akan bekerja secara berbeda."}
+{"key":"7464","src":"1b3a1a14e520f3c6","status":"draft","text":"Alliance Party Finder terbentuk. Spell dan skill untuk seluruh party akan bekerja secara berbeda."}
+{"key":"7465","src":"51c5d600e35845ff","status":"draft","text":"Kamu bergabung dengan alliance Party Finder. Spell dan skill untuk seluruh party akan bekerja secara berbeda."}
 {"key":"7466","src":"558859446b11f4c7","status":"draft","text":"Kamu bergabung dengan alliance <string(lstr1)> untuk <string(lstr3)>."}
 {"key":"7467","src":"68faf80272ea0b39","status":"draft","text":"Kamu bergabung dengan alliance <string(lstr1)> untuk <string(lstr2)>."}
-{"key":"7468","src":"c27bd090a7267f9a","status":"draft","text":"<sound(0,71)>Kamu membubarkan alliance Pencari Party."}
-{"key":"7469","src":"75f68d0c8352a363","status":"draft","text":"<sound(0,71)> Alliance Pencari Party dibubarkan."}
+{"key":"7468","src":"c27bd090a7267f9a","status":"draft","text":"<sound(0,71)>Kamu membubarkan alliance Party Finder."}
+{"key":"7469","src":"75f68d0c8352a363","status":"draft","text":"<sound(0,71)> Alliance Party Finder dibubarkan."}
 {"key":"7473","src":"c22de0a4fd7edcd4","status":"draft","text":"Kamu bergabung dengan alliance. Gunakan channel chat alliance untuk berbicara dengan anggota alliance lain."}
 {"key":"7474","src":"d6ce79bde273a7b1","status":"draft","text":"Party sekarang berstatus lintas world. Undangan dibatalkan."}
 {"key":"7481","src":"8c6c628050925eb6","status":"draft","text":"Kamu mendaftar dalam party. Keanggotaan Grand Company diabaikan dalam matchmaking Frontline."}
@@ -3545,10 +3545,10 @@
 {"key":"9472","src":"85a1623714e25d99","status":"draft","text":"Skill aktif dan slot hotbar blue magic dimuat dari <string(lstr1)>."}
 {"key":"9482","src":"240af525f24097b6","status":"draft","text":"Kamu harus memilih atribut untuk ketiga slot."}
 {"key":"9483","src":"52b1091690cecf85","status":"draft","text":"Kamu tidak bisa memilih atribut yang sama untuk beberapa slot."}
-{"key":"9484","src":"f9344df7bd66c8b3","status":"draft","text":"Atribut senjata tidak berubah dari nilai asalnya."}
+{"key":"9484","src":"f9344df7bd66c8b3","status":"draft","text":"Atribut weapon tidak berubah dari nilai asalnya."}
 {"key":"9486","src":"240af525f24097b6","status":"draft","text":"Kamu harus memilih atribut untuk ketiga slot."}
 {"key":"9487","src":"52b1091690cecf85","status":"draft","text":"Kamu tidak bisa memilih atribut yang sama untuk beberapa slot."}
-{"key":"9488","src":"f9344df7bd66c8b3","status":"draft","text":"Atribut senjata tidak berubah dari nilai asalnya."}
+{"key":"9488","src":"f9344df7bd66c8b3","status":"draft","text":"Atribut weapon tidak berubah dari nilai asalnya."}
 {"key":"9489","src":"156f5cb4988b10fc","status":"draft","text":"Kamu menggunakan <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>. (Sisa: <num(lnum3)>)"}
 {"key":"9490","src":"843b71f94d755983","status":"draft","text":"Wuk Lamat mendapat kekuatan dari tekadnya!"}
 {"key":"9491","src":"27b0717500c0ec82","status":"draft","text":"Wuk Lamat mendapat kekuatan untuk melampaui batasnya!"}
@@ -3726,7 +3726,7 @@
 {"key":"9694","src":"782fb8c1b05252fe","status":"draft","text":"Peluru masuk ke dalam silinder!"}
 {"key":"9695","src":"8c77315869ebcce9","status":"draft","text":"Whoopee cushion berserakan di lantai..."}
 {"key":"9696","src":"53769b5e39a03807","status":"draft","text":"“<head(<sheet(VVDNotebookContents,lnum1,2)>)>” ditambahkan ke Aloalo Conservation Record."}
-{"key":"9697","src":"d048784145002c39","status":"draft","text":"Kekuatan arcane berkumpul di senjata Index..."}
+{"key":"9697","src":"d048784145002c39","status":"draft","text":"Kekuatan arcane berkumpul di weapon Index..."}
 {"key":"9698","src":"b525ca1ff40903a4","status":"draft","text":"Amalgam terbelah menjadi beberapa bagian."}
 {"key":"9699","src":"88c43dcbfdd5fda4","status":"draft","text":"Amalgam kembali utuh."}
 {"key":"9700","src":"daacaac30a63eb27","status":"draft","text":"Sumbu yang menyala muncul!"}
@@ -3849,10 +3849,10 @@
 {"key":"9861","src":"3cd5dc626266750a","status":"draft","text":"Tidak dipakai. Laporkan jika muncul."}
 {"key":"9862","src":"a0ec0a4f438f7b6b","status":"draft","text":"Gunakan Swift Deception dan menyusuplah ke depot perbekalan."}
 {"key":"9863","src":"27e8ff32d34f384c","status":"draft","text":"Gunakan Silent Takedown untuk melumpuhkan para tempered."}
-{"key":"9864","src":"16a5a28073974059","status":"draft","text":"Pasang bahan peledak pada senjata magitek yang tidak aktif."}
+{"key":"9864","src":"16a5a28073974059","status":"draft","text":"Pasang bahan peledak pada weapon magitek yang tidak aktif."}
 {"key":"9865","src":"b02ac1ca15777155","status":"draft","text":"Nonaktifkan medan magitek untuk masuk lebih jauh ke depot perbekalan."}
 {"key":"9866","src":"56cc490095d65cde","status":"draft","text":"Gunakan Bewilderment Bomb untuk membuat anjing penjaga stun!"}
-{"key":"9867","src":"16a5a28073974059","status":"draft","text":"Pasang bahan peledak pada senjata magitek yang tidak aktif."}
+{"key":"9867","src":"16a5a28073974059","status":"draft","text":"Pasang bahan peledak pada weapon magitek yang tidak aktif."}
 {"key":"9868","src":"cf0e839a4a5d6f41","status":"draft","text":"Kamu berhasil melumpuhkan magitek otomatis!"}
 {"key":"9869","src":"d4603ed5a01888bf","status":"draft","text":"Tentara kekaisaran yang tempered makin menyadari penyusupanmu!"}
 {"key":"9870","src":"02e795388dd13b82","status":"draft","text":"Kamu berhasil menghindari perhatian pasukan musuh...untuk saat ini."}
@@ -4471,7 +4471,7 @@
 {"key":"10683","src":"afda19d6cc614dca","status":"draft","text":"Pintu ini tersegel rapat..."}
 {"key":"10684","src":"e0acdec2bc21053f","status":"draft","text":"Susunan occult cylinder telah diubah."}
 {"key":"10685","src":"ee65973260383205","status":"draft","text":"Aetherial sphere tampaknya bereaksi terhadap serangan elemen..."}
-{"key":"10686","src":"631f9cd208d958af","status":"draft","text":"Sistem pemindah persenjataan Heliodrome telah nonaktif."}
+{"key":"10686","src":"631f9cd208d958af","status":"draft","text":"Sistem pemindah weapon Heliodrome telah nonaktif."}
 {"key":"10687","src":"cd29dbbc615533f3","status":"draft","text":"Panel pemindah personel aktif!"}
 {"key":"10688","src":"22af0a7b6cb16889","status":"draft","text":"Panel pemindah personel tidak aktif."}
 {"key":"10689","src":"5deef9dc35bd2225","status":"draft","text":"Interceptor node bisa diserang!"}
@@ -4886,7 +4886,7 @@
 {"key":"11375","src":"01f06859847db20c","status":"draft","text":"<italic(1)>Namun pemandangan itu tidak menggoyahkan sang pengawal, yang tetap berdiri teguh dan gagah berani.<italic(0)>"}
 {"key":"11376","src":"2252b33befc0fa86","status":"draft","text":"<italic(1)>Maka dimulailah pertarungan─pertarungan yang mempertaruhkan kekayaan tak ternilai.<italic(0)>"}
 {"key":"11377","src":"040f60e5149fb32c","status":"draft","text":"<italic(1)>Di dasar istana kuno itu, mereka bertemu musuh yang tiada duanya.<italic(0)>"}
-{"key":"11378","src":"eaba3dc009fa811e","status":"draft","text":"<italic(1)>Sang pengawal menyiapkan senjatanya, tak sabar membuktikan bahwa nama besarnya memang benar.<italic(0)>"}
+{"key":"11378","src":"eaba3dc009fa811e","status":"draft","text":"<italic(1)>Sang pengawal menyiapkan weapon-nya, tak sabar membuktikan bahwa nama besarnya memang benar.<italic(0)>"}
 {"key":"11379","src":"d0befa539b076238","status":"draft","text":"Drone pengintai menemukan artefak!"}
 {"key":"11383","src":"557bbe761c739f44","status":"draft","text":"Penaksiran artefak selesai!"}
 {"key":"11384","src":"73c403bd6512f538","status":"draft","text":"<italic(1)>Meski musuh mereka telah kalah, perjalanan mereka masih jauh dari selesai.<italic(0)>"}
@@ -4898,7 +4898,7 @@
 {"key":"11390","src":"d06acc397638f0d5","status":"draft","text":"Folder “<string(lstr1)>” disimpan."}
 {"key":"11391","src":"1079fc8e76555302","status":"draft","text":"Papan strategi “<string(lstr1)>” dipindahkan<if([lnum3==0],, ke folder “<string(lstr2)>”)>."}
 {"key":"11392","src":"4fde07794361a7cb","status":"draft","text":"Papan strategi “<string(lstr1)>” disimpan<if([lnum3==0],, ke folder “<string(lstr2)>”)>."}
-{"key":"11400","src":"0648e397d2e9cdb9","status":"draft","text":"Pakta berhasil dijalin! “<head(<sheet(Pet,lnum1,0)>)>” ditambahkan ke Bestiari Master."}
+{"key":"11400","src":"0648e397d2e9cdb9","status":"draft","text":"Pakta berhasil dijalin! “<head(<sheet(Pet,lnum1,0)>)>” ditambahkan ke Master's Bestiary."}
 {"key":"11406","src":"7cbb7b5ae74d834a","status":"draft","text":"Kamu membeli <ennoun(XBMItem,3,lnum1,1,1)> seharga <kilo(lnum2,\\,)> territory token."}
 {"key":"11407","src":"59d7b96f0d496a22","status":"draft","text":"Kamu membayar <kilo(lnum2,\\,)> territory token untuk <ennoun(XBMItem,3,lnum1,1,1)> dan memberikannya kepada <sheet(Pet,<sheet(XBMPet,lnum3,0)>,0)> milikmu."}
 {"key":"11408","src":"aca02eabf60e523f","status":"draft","text":"Familiar <sheet(Pet,<sheet(XBMPet,lnum1,0)>,0)> memulihkan <kilo(lnum2,\\,)> HP dengan beristirahat di perkemahan."}
@@ -4984,7 +4984,7 @@
 {"key":"11538","src":"d233ae9fdec892e8","status":"draft","text":"Knowledge level-mu telah berubah..."}
 {"key":"11539","src":"48d7f0535bd359af","status":"draft","text":"<if([lnum1==0],Team Astra,Team Umbra)> membuat jembatan!"}
 {"key":"11540","src":"48d7f0535bd359af","status":"draft","text":"<if([lnum1==0],Team Astra,Team Umbra)> membuat jembatan!"}
-{"key":"11541","src":"521dabe038e5f88e","status":"draft","text":"“<sheet(DescriptionString,1175,0,26)>” ditambahkan ke panduan Log Pemandangan."}
+{"key":"11541","src":"521dabe038e5f88e","status":"draft","text":"“<sheet(DescriptionString,1175,0,26)>” ditambahkan ke panduan Sightseeing Log."}
 {"key":"11542","src":"039d0efb0026a021","status":"draft","text":"Gunakan Molting Python untuk lepas dari ikatanmu!"}
 {"key":"11543","src":"0c4c47d58d632896","status":"draft","text":"Kamu kini bisa menerima misi tool mastery sebagai <sheet(ClassJob,lnum1,0)>."}
 {"key":"11544","src":"77d0228e557fa6b7","status":"draft","text":"Target skor diperbarui. Misi ini sekarang bisa dilaporkan kapan saja."}

@@ -31,7 +31,7 @@
 {"key":"16","src":"78c0372c4d7ed771","status":"draft","text":"Penyerbuan Benteng"}
 {"key":"16.1","src":"8b68ccd355ab4dc1","status":"draft","text":"Temui pasukan Aliansi dan ikutlah dalam serangan dari berbagai arah ke <switch(lnum1,U'Ghamaro Mines,Natalan,Zahar'ak)>."}
 {"key":"17","src":"8da5018d0601d553","status":"draft","text":"Penertiban Pasar Gelap"}
-{"key":"17.1","src":"49fe312379123942","status":"draft","text":"Intelijen mengungkap rencana penjualan senjata di pasar gelap. Pergilah ke koordinat yang diberikan, dan tangkap semua yang terlibat dalam transaksi."}
+{"key":"17.1","src":"49fe312379123942","status":"draft","text":"Intelijen mengungkap rencana penjualan weapon di pasar gelap. Pergilah ke koordinat yang diberikan, dan tangkap semua yang terlibat dalam transaksi."}
 {"key":"18","src":"aef8084a1a32a846","status":"draft","text":"Pengintaian Kekaisaran"}
 {"key":"18.1","src":"a6b8d2581213e002","status":"draft","text":"Intai garnisun <switch(lnum1,Castrum Occidens,Castrum Centri,Castrum Meridianum)> dan laporkan jumlah serta kegiatan musuh."}
 {"key":"19","src":"35d299c92dd6fe8d","status":"draft","text":"Pengejaran Tentara Kekaisaran"}
@@ -49,7 +49,7 @@
 {"key":"25","src":"82774a3907566599","status":"draft","text":"Pengintaian Primal"}
 {"key":"25.1","src":"20cd04fb1d4133d9","status":"draft","text":"Operasi gabungan bersama Scions of the Seventh Dawn disiapkan untuk mengintai tanda-tanda pemanggilan oleh <switch(lnum1,kobold,Ixal,Amalj'aa)>. Temui <switch(lnum1,Slafswys,Dariustel,Alianne)> dan lakukan apa yang diminta sekutu kita."}
 {"key":"26","src":"21c0599cf38a931d","status":"draft","text":"Latihan Antimagitek"}
-{"key":"26.1","src":"96135bbe1c9e6e5a","status":"draft","text":"Latihan dengan senjata magitek hasil rampasan telah dijadwalkan. Kita diundang untuk ikut serta dan menyumbang pada pengembangan taktik antimagitek."}
+{"key":"26.1","src":"96135bbe1c9e6e5a","status":"draft","text":"Latihan dengan weapon magitek hasil rampasan telah dijadwalkan. Kita diundang untuk ikut serta dan menyumbang pada pengembangan taktik antimagitek."}
 {"key":"27","src":"484600a2b017c577","status":"draft","text":"Menyusup dan Menyelamatkan"}
 {"key":"27.1","src":"3094f47ad461170b","status":"draft","text":"Warga sipil diculik oleh <switch(lnum1,Serpent Reavers,kaum Ixal,Flamefangs)>. Menyusuplah ke benteng musuh dan bebaskan para tawanan sebelum mereka dijadikan budak."}
 {"key":"28","src":"dd85e9b5da331c53","status":"draft","text":"Penumpasan Gerombolan"}
@@ -61,7 +61,7 @@
 {"key":"31","src":"5dfed9005d94ae88","status":"draft","text":"Penghancuran Zirah Magitek"}
 {"key":"31.1","src":"6de312ac85e236b2","status":"draft","text":"Sebuah zirah magitek terbengkalai mengamuk tak terkendali. Bergegaslah ke lokasi dan berkoordinasilah dengan perwira yang bertugas untuk menghancurkan mesin itu."}
 {"key":"32","src":"d1f7bdf4168632b3","status":"draft","text":"Uji Coba di Tanah Orang"}
-{"key":"32.1","src":"c0a82f6b89b3d176","status":"draft","text":"Antek-antek Illuminati yang lancang menguji senjata di wilayah kedaulatan kita. Hadapi mereka dan akhiri percobaan tanpa izin itu."}
+{"key":"32.1","src":"c0a82f6b89b3d176","status":"draft","text":"Antek-antek Illuminati yang lancang menguji weapon di wilayah kedaulatan kita. Hadapi mereka dan akhiri percobaan tanpa izin itu."}
 {"key":"33","src":"f77b2e9825ad1168","status":"draft","text":"Awas Perwira Gadungan"}
 {"key":"33.1","src":"26e11ae9cad1239b","status":"draft","text":"Seorang pria kasar meneror warga sambil menyamar sebagai serpent sergeant. Demi kehormatan Aliansi, temukan dan tangkap si gadungan."}
 {"key":"34","src":"8c949a76f6ac661c","status":"draft","text":"Misi Khusus: Serangan Pasukan Zeni"}

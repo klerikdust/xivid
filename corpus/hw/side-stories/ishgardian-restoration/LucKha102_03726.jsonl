@@ -21,7 +21,7 @@
 {"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_013","src":"5c5ba5858581930d","status":"draft","text":"Akan saya panggil para pemohon satu per satu kalau Anda sudah siap. Katakan saja."}
 {"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_015","src":"f07a983f3a1864ab","status":"draft","text":"Terima kasih sudah meluangkan waktu mencari tuanku."}
 {"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_020","src":"e84a3f1dd43afec6","status":"draft","text":"Apakah Anda siap menerima para pemohon, <if(gnum4,Nona,Tuan)>?"}
-{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_021","src":"d8487a76b9260a18","status":"draft","text":"Berbicara dengan para pemohon akan memakan waktu beberapa menit. Sebaiknya batalkan dulu pendaftaran Pencari Duty yang masih menunggu."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_021","src":"d8487a76b9260a18","status":"draft","text":"Berbicara dengan para pemohon akan memakan waktu beberapa menit. Sebaiknya batalkan dulu pendaftaran Duty Finder yang masih menunggu."}
 {"key":"TEXT_LUCKHA102_03726_Q1_000_000","src":"b64406970deb082b","status":"draft","text":"Mulai menerima para pemohon?"}
 {"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_022","src":"f2c963da75013057","status":"draft","text":"Hm? Francel pergi lagi, ya? Akhir-akhir ini anak itu nggak ada istirahatnya, sibuk membantu orang pindahan."}
 {"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_023","src":"cf20472977be55b4","status":"draft","text":"Yah, aku mau bicara dengannya soal pekerjaan besar yang sebentar lagi datang. Kami butuh tambahan orang."}

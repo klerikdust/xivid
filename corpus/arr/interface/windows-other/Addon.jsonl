@@ -8,7 +8,7 @@
 {"key":"13","src":"7458199fe97a1840","status":"draft","text":"Prancis"}
 {"key":"14","src":"d560cfcd35da0812","status":"draft","text":"Tionghoa Sederhana"}
 {"key":"39","src":"f3050937ff6eefb9","status":"draft","text":"Beberapa menit lalu"}
-{"key":"145","src":"cca94c56deb8a862","status":"draft","text":"Sisa Waktu"}
+{"key":"145","src":"cca94c56deb8a862","status":"draft","text":"Timers"}
 {"key":"147","src":"d8ad63e9e5476087","status":"draft","text":"Jatah Leve Berikutnya"}
 {"key":"170","src":"eef6f6d468d537fb","status":"draft","text":"Undangan Party"}
 {"key":"171","src":"7a0a74e31095578f","status":"draft","text":"Permintaan Teman"}
@@ -122,7 +122,7 @@
 {"key":"588","src":"88d4037533ef3634","status":"draft","text":"Kamu tidak bisa menerima levequest lagi."}
 {"key":"590","src":"9e801c8e209f7c7e","status":"draft","text":"Levequest"}
 {"key":"592","src":"7c01fc23531cbfdf","status":"draft","text":"Riwayat Leve"}
-{"key":"593","src":"43b7c75d56f02a88","status":"draft","text":"Jurnal"}
+{"key":"593","src":"43b7c75d56f02a88","status":"draft","text":"Journal"}
 {"key":"597","src":"a17d8c66cc79a03b","status":"draft","text":"Faksi"}
 {"key":"598","src":"9e801c8e209f7c7e","status":"draft","text":"Levequest"}
 {"key":"599","src":"36767cc95d6f451a","status":"draft","text":"Jatah"}
@@ -142,17 +142,17 @@
 {"key":"624","src":"b764cdc0eab71374","status":"draft","text":"Tidak Diketahui"}
 {"key":"627","src":"7e6fefff0f0aeb6c","status":"draft","text":"Tersembunyi"}
 {"key":"628","src":"291d2a97565f2e9c","status":"draft","text":"Langka"}
-{"key":"630","src":"ed332d000db1d2be","status":"draft","text":"Log Gathering （<string(lstr1)>）"}
+{"key":"630","src":"ed332d000db1d2be","status":"draft","text":"Gathering Log （<string(lstr1)>）"}
 {"key":"631","src":"c664f14eaf4ed46c","status":"draft","text":"Filter Log"}
 {"key":"633","src":"576ac2e7fc1ca699","status":"draft","text":"Target Fokus"}
 {"key":"639","src":"164546a9c5481480","status":"draft","text":"Ambil"}
 {"key":"640","src":"0c7be8d0bb204258","status":"draft","text":"Ambil"}
-{"key":"641","src":"8a807ef4bb41f5c4","status":"draft","text":"Tim PvP"}
+{"key":"641","src":"8a807ef4bb41f5c4","status":"draft","text":"PvP Team"}
 {"key":"643","src":"1d4405675ab4ce41","status":"draft","text":"Akhiri Pembuatan"}
 {"key":"649","src":"e647eeda187f43b9","status":"draft","text":"<colortype(504)><edgecolortype(505)>Selesai<edgecolortype(0)><colortype(0)>"}
 {"key":"657","src":"d9fd14131798d328","status":"draft","text":"Masukkan nama tab baru."}
 {"key":"658","src":"73234e25eb99767f","status":"draft","text":"Hapus tab?"}
-{"key":"670","src":"be176b0015c424b7","status":"draft","text":"Peta"}
+{"key":"670","src":"be176b0015c424b7","status":"draft","text":"Map"}
 {"key":"679","src":"546af687278a3d3b","status":"draft","text":"<icon2(10)> Pasang ke Hotbar  <icon2(8)> Jalankan Skill"}
 {"key":"694","src":"cf9e27205a9ff1ac","status":"draft","text":"<sheet(ActStr,lnum1,0)><br><if(lnum2,Lv. <num(lnum2)> ,)>TP: Semua"}
 {"key":"727","src":"2114d93a1f137381","status":"draft","text":" (<num(lnum1)>% ditahan)"}
@@ -160,20 +160,20 @@
 {"key":"729","src":"a4bf5a7c08b9c79d","status":"draft","text":" (<num(lnum1)>% ditangkis)"}
 {"key":"734","src":"7d77a1d3369fb8ed","status":"draft","text":"Negara-Kota"}
 {"key":"737","src":"e4e1f0c316829e03","status":"draft","text":"Hari ke-<switch(lnum3,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32)>, <switch(lnum2,1st Astral,1st Umbral,2nd Astral,2nd Umbral,3rd Astral,3rd Umbral,4th Astral,4th Umbral,5th Astral,5th Umbral,6th Astral,6th Umbral)> Moon"}
-{"key":"740","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"741","src":"6ccaa6415b5ee449","status":"draft","text":"Isi"}
-{"key":"742","src":"6b7204778686145f","status":"draft","text":"Tangan"}
-{"key":"743","src":"8470df662662ad9a","status":"draft","text":"Pinggang"}
-{"key":"744","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"745","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
-{"key":"746","src":"3b72ff6687702060","status":"draft","text":"Telinga"}
-{"key":"747","src":"6b27a97151bbf20f","status":"draft","text":"Leher"}
-{"key":"748","src":"535856a3f59103ab","status":"draft","text":"Pergelangan"}
-{"key":"752","src":"14a74d958f57d0b9","status":"draft","text":"Senjata Lempar"}
-{"key":"753","src":"32a290321d5b34cc","status":"draft","text":"Kaus Dalam"}
-{"key":"754","src":"1b76734908654390","status":"draft","text":"Celana Dalam"}
+{"key":"740","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"741","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"742","src":"6b7204778686145f","status":"draft","text":"Hands"}
+{"key":"743","src":"8470df662662ad9a","status":"draft","text":"Waist"}
+{"key":"744","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"745","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
+{"key":"746","src":"3b72ff6687702060","status":"draft","text":"Ears"}
+{"key":"747","src":"6b27a97151bbf20f","status":"draft","text":"Neck"}
+{"key":"748","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
+{"key":"752","src":"14a74d958f57d0b9","status":"draft","text":"Throwing Weapon"}
+{"key":"753","src":"32a290321d5b34cc","status":"draft","text":"Undershirt"}
+{"key":"754","src":"1b76734908654390","status":"draft","text":"Undergarment"}
 {"key":"755","src":"723db359d4fd110a","status":"draft","text":"Skor Perlengkapan"}
-{"key":"770","src":"9cb5654b55401601","status":"draft","text":"Tanda Target"}
+{"key":"770","src":"9cb5654b55401601","status":"draft","text":"Signs"}
 {"key":"775","src":"3a30b2d3a311df69","status":"draft","text":"Perlengkapan"}
 {"key":"776","src":"378d83808237a445","status":"draft","text":"Peti"}
 {"key":"778","src":"885fd3041d12884b","status":"draft","text":"Pakai"}
@@ -189,7 +189,7 @@
 {"key":"850","src":"1c007c29d3af4fc5","status":"draft","text":"Perbaikan"}
 {"key":"852","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
 {"key":"853","src":"9491fee91fbcccd2","status":"draft","text":"<head(<string(lstr1)>)> (dipakai)"}
-{"key":"854","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"854","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"855","src":"670f605f5dacc297","status":"draft","text":"Perbaiki Semua"}
 {"key":"857","src":"204a5eb2cd28bcfd","status":"draft","text":"Biaya"}
 {"key":"861","src":"f88a6175dbbe368d","status":"draft","text":"Perbaiki semua item yang ditampilkan dengan <kilo(lnum1,\\,)> gil?"}
@@ -246,7 +246,7 @@
 {"key":"1049","src":"84c024981dc5a204","status":"draft","text":"Hadiah Cabang"}
 {"key":"1051","src":"132d124d6bb3d811","status":"draft","text":"Terputus"}
 {"key":"1052","src":"511dc9efd53c88fd","status":"draft","text":"Meminta Tanda Tangan"}
-{"key":"1059","src":"6725e7bbcd28f3a8","status":"draft","text":"Sistem"}
+{"key":"1059","src":"6725e7bbcd28f3a8","status":"draft","text":"System"}
 {"key":"1061","src":"aefa38ac07374969","status":"draft","text":"Komponen: <num(lnum1)>"}
 {"key":"1068","src":"b9a25d0616f63ac7","status":"draft","text":"Fungsi Komponen"}
 {"key":"1069","src":"eb98d87459f997d8","status":"draft","text":"Bonus Perlengkapan"}
@@ -260,7 +260,7 @@
 {"key":"1097","src":"df78539c9a3ebbf1","status":"draft","text":"Daftar Novice Network"}
 {"key":"1098","src":"a76db465837292bd","status":"draft","text":"Gabung Novice Network"}
 {"key":"1099","src":"db036987adc4f536","status":"draft","text":"Terputus!"}
-{"key":"1105","src":"02c7007ddc79f4a6","status":"draft","text":"Kamu mendapat balasan dari Pusat Bantuan.<br>Buka Pusat Bantuan di menu utama untuk melihatnya."}
+{"key":"1105","src":"02c7007ddc79f4a6","status":"draft","text":"Kamu mendapat balasan dari Support Desk.<br>Buka Support Desk di menu utama untuk melihatnya."}
 {"key":"1106","src":"623ada8e25251ed9","status":"draft","text":"Kamu mendapat surat dari GM.<br>Kunjungi moogle pengantar untuk menerima dan membacanya."}
 {"key":"1107","src":"bb11ecd0f097b357","status":"draft","text":"Kamu mendapat surat baru.<br>Kembalilah ke Home World-mu dan kunjungi moogle pengantar untuk menerima dan membacanya."}
 {"key":"1110","src":"576ac2e7fc1ca699","status":"draft","text":"Target Fokus"}
@@ -317,13 +317,13 @@
 {"key":"1348","src":"53507b1f94fe6dee","status":"draft","text":"Ability Balap Didapat"}
 {"key":"1350","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
 {"key":"1391","src":"c4dc8a3877a429eb","status":"draft","text":"Dipakai"}
-{"key":"1392","src":"db34d2363e24ea60","status":"draft","text":"Peti Perlengkapan (Main Hand/Off Hand)"}
-{"key":"1393","src":"4b8e8342716ecdef","status":"draft","text":"Peti Perlengkapan (Kepala/Badan/Tangan)"}
-{"key":"1394","src":"b5f36d60bd917b99","status":"draft","text":"Peti Perlengkapan (Kaki/Alas Kaki)"}
-{"key":"1395","src":"ae3d267702015816","status":"draft","text":"Peti Perlengkapan (Leher/Telinga)"}
-{"key":"1396","src":"a9cd9167bc876ad0","status":"draft","text":"Peti Perlengkapan (Pergelangan/Cincin)"}
-{"key":"1397","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
-{"key":"1398","src":"74548fe109d4c235","status":"draft","text":"Peti Perlengkapan (Off Hand/Kepala/Badan)"}
+{"key":"1392","src":"db34d2363e24ea60","status":"draft","text":"Armoury Chest (Main Hand/Off Hand)"}
+{"key":"1393","src":"4b8e8342716ecdef","status":"draft","text":"Armoury Chest (Head/Body/Hands)"}
+{"key":"1394","src":"b5f36d60bd917b99","status":"draft","text":"Armoury Chest (Legs/Feet)"}
+{"key":"1395","src":"ae3d267702015816","status":"draft","text":"Armoury Chest (Neck/Ears)"}
+{"key":"1396","src":"a9cd9167bc876ad0","status":"draft","text":"Armoury Chest (Wrists/Ring)"}
+{"key":"1397","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
+{"key":"1398","src":"74548fe109d4c235","status":"draft","text":"Armoury Chest (Off Hand/Head/Body)"}
 {"key":"1399","src":"27c7f052106009c5","status":"draft","text":"Tampilkan panduan kustomisasi ansambel."}
 {"key":"1454","src":"4e198fee71b414a8","status":"draft","text":"(Maks. <num(lnum1)>％)"}
 {"key":"1457","src":"39bb722018ba95a9","status":"draft","text":"Keausan"}
@@ -399,8 +399,8 @@
 {"key":"1614","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"1628","src":"81e3dc7a3a459f59","status":"draft","text":"<icon(105)> [Atas]"}
 {"key":"1629","src":"8e4bc7ac3cf5f68f","status":"draft","text":"<icon(106)> [Bawah]"}
-{"key":"1657","src":"aa99c36ceb1aab85","status":"draft","text":"Inventaris: Perlengkapan/Item"}
-{"key":"1658","src":"000051be55b362da","status":"draft","text":"Inventaris: Perumahan"}
+{"key":"1657","src":"aa99c36ceb1aab85","status":"draft","text":"Inventory: Perlengkapan/Item"}
+{"key":"1658","src":"000051be55b362da","status":"draft","text":"Inventory: Perumahan"}
 {"key":"1659","src":"17d6c9a1a4b953f9","status":"draft","text":"Bisa Didesynthesis: <if([lnum1>0],<num(lnum2)>.00 \\(<head(<sheet(ClassJob,lnum1,0)>)>\\),Tidak)>"}
 {"key":"1668","src":"c6399b5e9f8046ac","status":"draft","text":"Grup <num(lnum1)>"}
 {"key":"1669","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
@@ -413,7 +413,7 @@
 {"key":"1677","src":"bec69036aa27e7fa","status":"draft","text":"Urutkan"}
 {"key":"1700","src":"c728c8eb5cf5cbbd","status":"draft","text":"Cari Resep"}
 {"key":"1701","src":"0e76960093379060","status":"draft","text":"Riwayat"}
-{"key":"1721","src":"13ba99510aba2537","status":"draft","text":"Status Inventaris"}
+{"key":"1721","src":"13ba99510aba2537","status":"draft","text":"Status Inventory"}
 {"key":"1725","src":"914004f2dd7f2ae0","status":"draft","text":"Segarkan Pohon Resep"}
 {"key":"1726","src":"574381a8515c6ff0","status":"draft","text":"Segarkan Daftar Bahan Mentah"}
 {"key":"1729","src":"3eeb4e2a245186e2","status":"draft","text":"Peluang mendapat item langka meningkat."}
@@ -485,7 +485,7 @@
 {"key":"1962","src":"3a2780753932d128","status":"draft","text":"Saat ini kamu tidak bisa memakai item ini.<br>Lanjutkan transaksi?"}
 {"key":"1963","src":"9820bb4fc01e94fb","status":"draft","text":"Beli <num(lnum2)> <ennoun(Item,3,lnum1,1,1)> seharga <kilo(lnum3,\\,)> gil<if([lnum4>0], \\(<kilo(lnum4,\\,)> termasuk biaya\\),)>?"}
 {"key":"1964","src":"49982bad18b4b00f","status":"draft","text":"Beli <ennoun(Item,3,lnum1,1,1)> seharga <kilo(lnum3,\\,)> gil<if([lnum4>0], \\(<kilo(lnum4,\\,)> termasuk biaya\\),)>?"}
-{"key":"1965","src":"a592855d0508d161","status":"draft","text":"Zirah"}
+{"key":"1965","src":"a592855d0508d161","status":"draft","text":"Armor"}
 {"key":"1966","src":"fb8e7a1a3cb7b25d","status":"draft","text":"Item"}
 {"key":"1967","src":"49c266baaaa70981","status":"draft","text":"Cari"}
 {"key":"1970","src":"0e76960093379060","status":"draft","text":"Riwayat"}
@@ -509,7 +509,7 @@
 {"key":"1991","src":"102ad81d5515570f","status":"draft","text":"<head(<if(lnum1,<if([lnum1<=10],<switch(lnum1,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum1)>)>,<num(lnum1)>)>)> materia terpasang"}
 {"key":"1997","src":"8a5ffdbdb33b78a8","status":"draft","text":"Tunggu sebentar, lalu cari lagi."}
 {"key":"1998","src":"8a5ffdbdb33b78a8","status":"draft","text":"Tunggu sebentar, lalu cari lagi."}
-{"key":"1999","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"1999","src":"76f5ad6722c4fc79","status":"draft","text":"Housing"}
 {"key":"2043","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
 {"key":"2060","src":"b5228901a2b6254c","status":"draft","text":"Selesaikan tugas rank <num(lnum1)>"}
 {"key":"2061","src":"7a2537515c5ce380","status":"draft","text":"Capai rank <if(lnum4,<switch(lnum2,<sheet(GCRankLimsaFemaleText,lnum3,0)>,<sheet(GCRankGridaniaFemaleText,lnum3,0)>,<sheet(GCRankUldahFemaleText,lnum3,0)>)>,<switch(lnum2,<sheet(GCRankLimsaMaleText,lnum3,0)>,<sheet(GCRankGridaniaMaleText,lnum3,0)>,<sheet(GCRankUldahMaleText,lnum3,0)>)>)> ke atas"}
@@ -533,7 +533,7 @@
 {"key":"2096","src":"c3e4c45d15ec77ba","status":"draft","text":"Tutup jendela dan buang perubahan?"}
 {"key":"2097","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"2098","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
-{"key":"2100","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"2100","src":"76f5ad6722c4fc79","status":"draft","text":"Housing"}
 {"key":"2130","src":"102dc0b888cf153e","status":"draft","text":"Hanya Simpan Uang"}
 {"key":"2131","src":"f4aa3cb9a4089537","status":"draft","text":"Hanya Ambil Uang"}
 {"key":"2132","src":"f52cc51406d6ba95","status":"draft","text":"Hanya Lihat"}
@@ -636,19 +636,19 @@
 {"key":"2419","src":"c573f291477b8d98","status":"draft","text":"Simpan/Hapus Setelan"}
 {"key":"2420","src":"00d0a185ea409806","status":"draft","text":"Kamar Pas"}
 {"key":"2422","src":"859d94a6fe1f5f81","status":"draft","text":"Tampilkan Perlengkapan"}
-{"key":"2423","src":"ee9374225aae96ed","status":"draft","text":"Tampilkan Penutup Kepala"}
-{"key":"2424","src":"9c5e7093be73215d","status":"draft","text":"Tampilkan Senjata Disarungkan"}
-{"key":"2425","src":"0d2e106796611878","status":"draft","text":"Sarungkan/Hunus Senjata"}
+{"key":"2423","src":"ee9374225aae96ed","status":"draft","text":"Tampilkan Headgear"}
+{"key":"2424","src":"9c5e7093be73215d","status":"draft","text":"Tampilkan Weapon Disarungkan"}
+{"key":"2425","src":"0d2e106796611878","status":"draft","text":"Sarungkan/Hunus Weapon"}
 {"key":"2427","src":"31b632add321ad28","status":"draft","text":"Item ini tidak bisa dipakai<br>oleh ras dan/atau gendermu."}
 {"key":"2428","src":"4b8a81b69e8a883b","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Tukar"}
 {"key":"2429","src":"b1fdf14cb78d107c","status":"draft","text":"<icon2(10)> Subperintah  <icon2(8)> Beli"}
-{"key":"2433","src":"9c5e7093be73215d","status":"draft","text":"Tampilkan Senjata Disarungkan"}
-{"key":"2434","src":"ee9374225aae96ed","status":"draft","text":"Tampilkan Penutup Kepala"}
-{"key":"2435","src":"0d2e106796611878","status":"draft","text":"Sarungkan/Hunus Senjata"}
+{"key":"2433","src":"9c5e7093be73215d","status":"draft","text":"Tampilkan Weapon Disarungkan"}
+{"key":"2434","src":"ee9374225aae96ed","status":"draft","text":"Tampilkan Headgear"}
+{"key":"2435","src":"0d2e106796611878","status":"draft","text":"Sarungkan/Hunus Weapon"}
 {"key":"2436","src":"b6ae4d4ddb7b35a8","status":"draft","text":"Saat ini kamu tidak bisa memakai item ini.<br>Lanjutkan transaksi?"}
 {"key":"2437","src":"f680894f09a18199","status":"draft","text":"Kamu tidak akan pernah bisa memakai item ini.<br>Lanjutkan transaksi?"}
 {"key":"2438","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
-{"key":"2445","src":"ecbc6dc3c607e2e3","status":"draft","text":"Aether Current"}
+{"key":"2445","src":"ecbc6dc3c607e2e3","status":"draft","text":"Aether Currents"}
 {"key":"2447","src":"7d77f66274b69d29","status":"draft","text":"Tidak ada informasi yang bisa ditampilkan."}
 {"key":"2448","src":"4b7726df9cd30e1d","status":"draft","text":"Aether Current Ditemukan"}
 {"key":"2449","src":"5ae662eb2fa2f036","status":"draft","text":"Penyelarasan<br>Selesai"}
@@ -659,7 +659,7 @@
 {"key":"2455","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"2457","src":"1d289028b79437ae","status":"draft","text":"Atribut"}
 {"key":"2458","src":"b053c961f2acb0b9","status":"draft","text":"Tas"}
-{"key":"2459","src":"9df429d1cb227940","status":"draft","text":"Peningkatan Senjata Relik"}
+{"key":"2459","src":"9df429d1cb227940","status":"draft","text":"Peningkatan Weapon Relik"}
 {"key":"2463","src":"a91c19f549360567","status":"draft","text":"Tingkatkan"}
 {"key":"2464","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"2466","src":"28ee6d0269c88754","status":"draft","text":"Katalis"}
@@ -734,17 +734,17 @@
 {"key":"3010","src":"350bef6998fd42a3","status":"draft","text":"Relik ini meluap dengan aktivitas aether!<br>Penyelarasan jiwa selesai!"}
 {"key":"3011","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"3012","src":"aa441935c636f23e","status":"draft","text":"Kamu mengintip ke dalam Zodiac glass..."}
-{"key":"3030","src":"50c8e74d2e0d8a6c","status":"draft","text":"Senjata ini tidak memancarkan rasa <sheet(Relic6Magicite,lnum1,1)>."}
-{"key":"3031","src":"1e5e7a2cdcfacd04","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang samar."}
-{"key":"3032","src":"a674f255d7438eca","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang lemah."}
-{"key":"3033","src":"6abb87f843ec4bf9","status":"draft","text":"Senjata ini memancarkan sedikit rasa <sheet(Relic6Magicite,lnum1,1)>."}
-{"key":"3034","src":"13cb1d1d6e206ce8","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang sedang."}
-{"key":"3035","src":"1e5f9ed16b2d54f1","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang jelas."}
-{"key":"3036","src":"4fc911d491d74800","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang kuat."}
-{"key":"3037","src":"fd1483e6aea87e08","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang sangat kuat."}
-{"key":"3038","src":"8d1f75b275711a7f","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang hebat.<br>Resonansi jiwa penuh makin dekat!"}
-{"key":"3039","src":"d43513c34e6273e6","status":"draft","text":"Senjata ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang ekstrem.<br>Resonansi jiwa penuh hampir tercapai!"}
-{"key":"3040","src":"230fa6754236d871","status":"draft","text":"Senjata ini berdenyut dengan rasa <sheet(Relic6Magicite,lnum1,1)>. Resonansi jiwa dengan <sheet(Relic6Magicite,lnum1,0)> kini selesai!"}
+{"key":"3030","src":"50c8e74d2e0d8a6c","status":"draft","text":"Weapon ini tidak memancarkan rasa <sheet(Relic6Magicite,lnum1,1)>."}
+{"key":"3031","src":"1e5e7a2cdcfacd04","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang samar."}
+{"key":"3032","src":"a674f255d7438eca","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang lemah."}
+{"key":"3033","src":"6abb87f843ec4bf9","status":"draft","text":"Weapon ini memancarkan sedikit rasa <sheet(Relic6Magicite,lnum1,1)>."}
+{"key":"3034","src":"13cb1d1d6e206ce8","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang sedang."}
+{"key":"3035","src":"1e5f9ed16b2d54f1","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang jelas."}
+{"key":"3036","src":"4fc911d491d74800","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang kuat."}
+{"key":"3037","src":"fd1483e6aea87e08","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang sangat kuat."}
+{"key":"3038","src":"8d1f75b275711a7f","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang hebat.<br>Resonansi jiwa penuh makin dekat!"}
+{"key":"3039","src":"d43513c34e6273e6","status":"draft","text":"Weapon ini memancarkan rasa <sheet(Relic6Magicite,lnum1,1)> yang ekstrem.<br>Resonansi jiwa penuh hampir tercapai!"}
+{"key":"3040","src":"230fa6754236d871","status":"draft","text":"Weapon ini berdenyut dengan rasa <sheet(Relic6Magicite,lnum1,1)>. Resonansi jiwa dengan <sheet(Relic6Magicite,lnum1,0)> kini selesai!"}
 {"key":"3042","src":"aa441935c636f23e","status":"draft","text":"Kamu mengintip ke dalam Zodiac glass..."}
 {"key":"3115","src":"fd49751d609e1c32","status":"draft","text":"<colortype(506)><edgecolortype(507)>Cek kesiapan rekaman<edgecolortype(0)><colortype(0)> telah dimulai. Perekaman dimulai setelah semua pemain memilih “Ya”."}
 {"key":"3130","src":"84d6b3e751a8a0c0","status":"draft","text":"Pengaturan Cari Item"}
@@ -758,7 +758,7 @@
 {"key":"3139","src":"2a78025de6aae5e7","status":"draft","text":"Pilih"}
 {"key":"3145","src":"37f11a76a81db7f3","status":"draft","text":"Far East"}
 {"key":"3146","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
-{"key":"3154","src":"2880f7254b673fb9","status":"draft","text":"Kecepatan Mount"}
+{"key":"3154","src":"2880f7254b673fb9","status":"draft","text":"Mount Speed"}
 {"key":"3167","src":"1ffd33d0a7ff9a7d","status":"draft","text":"Guildhest"}
 {"key":"3176","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"3177","src":"3813e97c049dd9e8","status":"draft","text":"Tampilkan panduan."}
@@ -778,7 +778,7 @@
 {"key":"3292","src":"66c4a16cacbd5296","status":"draft","text":"Hanya anggota <sheet(GrandCompany,lnum1,0)> yang bisa menukar <if([lnum1==1],storm,<if([lnum1==2],serpent,flame)>)> seal dengan barang dan jasa."}
 {"key":"3300","src":"d772910d42bc18a8","status":"draft","text":"Palet Hotbar"}
 {"key":"3301","src":"6c643fe3dbd5e3e6","status":"draft","text":"Tekan kombinasi tombol<br>untuk memasang skill di sana."}
-{"key":"3302","src":"f5a9936b5480338f","status":"draft","text":"<icon2(9)> Keluar <if([lnum1==1],<icon2(11)> Pasang ke Panel Perintah,)>"}
+{"key":"3302","src":"f5a9936b5480338f","status":"draft","text":"<icon2(9)> Keluar <if([lnum1==1],<icon2(11)> Pasang ke Command Panel,)>"}
 {"key":"3304","src":"229be98f1eeb390a","status":"draft","text":"Hapus dari hotbar?"}
 {"key":"3310","src":"f50b09433029698a","status":"draft","text":"Edit Slot"}
 {"key":"3311","src":"c0bf75bd78bf9572","status":"draft","text":"Ubah"}
@@ -830,7 +830,7 @@
 {"key":"3421","src":"a801ae231edea53f","status":"draft","text":"Credit company-mu tidak cukup."}
 {"key":"3422","src":"6420bb9ecdba9957","status":"draft","text":"Beli skill “<sheet(CompanyAction,lnum1,0)>” seharga <kilo(lnum2,\\,)> credit?"}
 {"key":"3471","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
-{"key":"3472","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"3472","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"3473","src":"d78cdecdff6b9412","status":"draft","text":"Beli <if([lnum3==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum3)> <ennoun(Item,3,lnum1,1,1)>)> seharga <if([lnum2==1],<kilo(lnum2,\\,)> company credit,<kilo(lnum2,\\,)> company credit)>?"}
 {"key":"3474","src":"cacc66dee852e7a2","status":"draft","text":"Pasang lambang company-mu pada <ennoun(Item,3,lnum1,1,1)> dengan biaya <num(lnum2)> gil?"}
 {"key":"3475","src":"118ff4b90d9529a5","status":"draft","text":"Pasang lambang company-mu pada item yang dipilih dengan biaya <num(lnum1)> gil?"}
@@ -864,7 +864,7 @@
 {"key":"3575","src":"ca1fa2b214e1e409","status":"draft","text":"Pilih item untuk dilampirkan ke surat moogle-mu."}
 {"key":"3576","src":"1fd40311cce1f858","status":"draft","text":"Pilih item untuk dijual."}
 {"key":"3577","src":"045b792152322cf4","status":"draft","text":"Pilih item untuk dipakai."}
-{"key":"3578","src":"6f9cf9085f6bccb4","status":"draft","text":"Pilih item untuk disimpan di Peti Perlengkapan."}
+{"key":"3578","src":"6f9cf9085f6bccb4","status":"draft","text":"Pilih item untuk disimpan di Armoury Chest."}
 {"key":"3579","src":"7b4dd514809f065f","status":"draft","text":"Pilih item untuk disimpan di peti company."}
 {"key":"3580","src":"eced164e2be85748","status":"draft","text":"Pilih perabot untuk dipasang."}
 {"key":"3581","src":"6df8dea6805f570b","status":"draft","text":"Pilih komponen eksterior untuk ditambah/diedit."}
@@ -909,7 +909,7 @@
 {"key":"3674","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
 {"key":"3675","src":"b69eacf8e2fe3e45","status":"draft","text":"Poin Kuota"}
 {"key":"3676","src":"5585ce675d59d67e","status":"draft","text":"EXP"}
-{"key":"3677","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"3677","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"3678","src":"6c105cae1a2071ff","status":"draft","text":"Kuota"}
 {"key":"3679","src":"a52ace420f2175d0","status":"draft","text":"Semua"}
 {"key":"3680","src":"71cc0de573ddcf66","status":"draft","text":"Quest Pengiriman Ehcatl Nine"}
@@ -944,9 +944,9 @@
 {"key":"3728","src":"01e40cfb89aa3977","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> akan terikat padamu."}
 {"key":"3729","src":"c1e8a9972d81094c","status":"draft","text":"Glamour hanya terlihat jika class, job, ras, atau gendermu saat ini bisa memakai kedua item."}
 {"key":"3730","src":"741027311c69a280","status":"draft","text":"Dipakai Retainer"}
-{"key":"3731","src":"1746b763ac4cf9ae","status":"draft","text":"Inventaris Retainer"}
-{"key":"3732","src":"081184385c43e984","status":"draft","text":"Inventaris/Peti Perlengkapan/Dipakai"}
-{"key":"3733","src":"2ce620d9da18fe7e","status":"draft","text":"Dipakai Retainer/Inventaris Retainer"}
+{"key":"3731","src":"1746b763ac4cf9ae","status":"draft","text":"Inventory Retainer"}
+{"key":"3732","src":"081184385c43e984","status":"draft","text":"Inventory/Armoury Chest/Dipakai"}
+{"key":"3733","src":"2ce620d9da18fe7e","status":"draft","text":"Dipakai Retainer/Inventory Retainer"}
 {"key":"3736","src":"c24536740a503799","status":"draft","text":"Fitur ini hanya bisa digunakan di penginapan."}
 {"key":"3737","src":"449c04276b86af17","status":"draft","text":"Tidak diperlukan untuk item armoire."}
 {"key":"3738","src":"f315d94958cb7c7c","status":"draft","text":"Tidak diperlukan untuk item glamour dresser."}
@@ -1002,11 +1002,11 @@
 {"key":"3904","src":"a384c3034a9aef16","status":"draft","text":"Belum ada materia dipilih."}
 {"key":"3905","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"3906","src":"63866da8078e37f4","status":"draft","text":"<icon2(8)> Pilih Materia  <icon2(11)> Pindah ke Transmutasi Materia"}
-{"key":"3907","src":"31f98e68cd2be12f","status":"draft","text":"<icon2(8)> Batal Pilih Materia  <icon2(11)> Pindah ke Inventaris"}
+{"key":"3907","src":"31f98e68cd2be12f","status":"draft","text":"<icon2(8)> Batal Pilih Materia  <icon2(11)> Pindah ke Inventory"}
 {"key":"3909","src":"b55dc0cefd6e49f0","status":"draft","text":"Pilih jumlah untuk ditransmutasi."}
 {"key":"3911","src":"19fa2a1abae9c728","status":"draft","text":"Transmutasi"}
 {"key":"3912","src":"3ae3fab1419d4380","status":"draft","text":"Yakin ingin mentransmutasi materia ini?"}
-{"key":"3913","src":"3679373ec1cad0bb","status":"draft","text":"<icon2(11)> Pindah ke Inventaris"}
+{"key":"3913","src":"3679373ec1cad0bb","status":"draft","text":"<icon2(11)> Pindah ke Inventory"}
 {"key":"3921","src":"fcd0c94dd072d1c7","status":"draft","text":"[Bonus Diterapkan]"}
 {"key":"3922","src":"c497d9c833e0d104","status":"draft","text":"Jarak ke Tujuan: <num(lnum1)>%<br>Progres: <num(lnum2)>%"}
 {"key":"3923","src":"3b20adc3b2ce1c15","status":"draft","text":"Tujuan"}
@@ -1020,8 +1020,8 @@
 {"key":"4399","src":"77873458b9027f5c","status":"draft","text":"Pengumuman Tim PvP"}
 {"key":"4400","src":"c9f6ebe03d7d188c","status":"draft","text":"Ekstraksi Materia"}
 {"key":"4402","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
-{"key":"4403","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
-{"key":"4404","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
+{"key":"4403","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
+{"key":"4404","src":"c00a0ec37fe95916","status":"draft","text":"Armoury Chest"}
 {"key":"4409","src":"7d73970c2183daf0","status":"draft","text":"Tidak ada item yang bisa diekstrak."}
 {"key":"4410","src":"402ba37f52d4d808","status":"draft","text":"Spiritbond dengan item harus penuh sebelum materia bisa diekstrak."}
 {"key":"4413","src":"4b2eeb12c239023c","status":"draft","text":"Ekstrak dari item unik/tidak bisa ditukar."}
@@ -1032,8 +1032,8 @@
 {"key":"4418","src":"e347fe4fef2bebcb","status":"draft","text":"Item ini sedang dipakai. Yakin ingin mengekstrak materia?"}
 {"key":"4420","src":"1781935a8f47a0e5","status":"draft","text":"Pemasangan Materia"}
 {"key":"4422","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
-{"key":"4424","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
-{"key":"4425","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
+{"key":"4424","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
+{"key":"4425","src":"c00a0ec37fe95916","status":"draft","text":"Armoury Chest"}
 {"key":"4430","src":"1d289028b79437ae","status":"draft","text":"Atribut"}
 {"key":"4431","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
 {"key":"4432","src":"4a3305d756dcc2f4","status":"draft","text":"Kamu tidak punya materia yang bisa dipasang."}
@@ -1081,7 +1081,7 @@
 {"key":"4484","src":"a0b942647084d19f","status":"draft","text":"Pulihkan materia retak yang terpasang pada perlengkapan ini?"}
 {"key":"4485","src":"ce65f459605f0df9","status":"draft","text":"Pelepasan Materia"}
 {"key":"4487","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
-{"key":"4488","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"4488","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"4491","src":"f842c3e1858df8c8","status":"draft","text":"Biaya"}
 {"key":"4492","src":"5c69871dc005120b","status":"draft","text":"Tidak ada item-mu yang dipasangi materia."}
 {"key":"4493","src":"199b7c543ea54088","status":"draft","text":"Kamu tidak punya perlengkapan dengan materia retak."}
@@ -1106,7 +1106,7 @@
 {"key":"4616","src":"dee4a2acf7c1c18f","status":"draft","text":"Item yang disimpan: <num(lnum1)>"}
 {"key":"4617","src":"6a9e6b392aebff4e","status":"draft","text":"Tampilkan Semua Item"}
 {"key":"4618","src":"041eda75e7faf523","status":"draft","text":"Sembunyikan Item Gear Set"}
-{"key":"4619","src":"d5db2f275cbd4c4b","status":"draft","text":"Sembunyikan Item Peti Perlengkapan"}
+{"key":"4619","src":"d5db2f275cbd4c4b","status":"draft","text":"Sembunyikan Item Armoury Chest"}
 {"key":"4620","src":"8414ee3ec0464175","status":"draft","text":"Ambil <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>? Item yang sudah diambil tidak bisa dikembalikan."}
 {"key":"4621","src":"5f9a2b795615ba6a","status":"draft","text":"Ya."}
 {"key":"4622","src":"38178a20b470cfd1","status":"draft","text":"Tidak."}
@@ -1115,10 +1115,10 @@
 {"key":"4626","src":"67cea5bbe596f12c","status":"draft","text":"Jatah Peta Berikutnya"}
 {"key":"4627","src":"a641f894c12bdcbf","status":"draft","text":"Tersedia Sekarang"}
 {"key":"4632","src":"d6eaec65e74285ce","status":"draft","text":"Perlengkapan"}
-{"key":"4633","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"4633","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"4634","src":"63f7526c9596d548","status":"draft","text":"Perlengkapan Class/Job"}
 {"key":"4635","src":"a58892c86c3962cb","status":"draft","text":"Perlengkapan Musiman 1"}
-{"key":"4636","src":"74cf2bc63fe12220","status":"draft","text":"Pencapaian"}
+{"key":"4636","src":"74cf2bc63fe12220","status":"draft","text":"Achievements"}
 {"key":"4637","src":"688bc3eaba40b70d","status":"draft","text":"Ekstra Eksklusif"}
 {"key":"4638","src":"4cc70535dc22d88c","status":"draft","text":"Kamu tidak punya artifact armor."}
 {"key":"4639","src":"d553b42e83107085","status":"draft","text":"Kamu tidak punya perlengkapan musiman."}
@@ -1149,9 +1149,9 @@
 {"key":"4675","src":"6d8035b6f22a9a78","status":"draft","text":"Keluarkan <ennoun(Item,3,lnum1,1,1)> dari armoire?"}
 {"key":"4676","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"4678","src":"49c266baaaa70981","status":"draft","text":"Cari"}
-{"key":"4681","src":"8d0e6f3c2f17c0f1","status":"draft","text":"Inventaris: Perlengkapan"}
-{"key":"4685","src":"e04a11395f248c08","status":"draft","text":"Inventaris Retainer: Perlengkapan"}
-{"key":"4686","src":"148b7b41e702e8e1","status":"draft","text":"Inventaris Retainer: Komponen/Perabot"}
+{"key":"4681","src":"8d0e6f3c2f17c0f1","status":"draft","text":"Inventory: Perlengkapan"}
+{"key":"4685","src":"e04a11395f248c08","status":"draft","text":"Inventory Retainer: Perlengkapan"}
+{"key":"4686","src":"148b7b41e702e8e1","status":"draft","text":"Inventory Retainer: Komponen/Perabot"}
 {"key":"4687","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
 {"key":"4689","src":"9c172fd87292dfcb","status":"draft","text":"<if([lnum1>0],<colortype(508)><edgecolortype(509)>Duty “<string(lstr2)>” harus diselesaikan.<edgecolortype(0)><colortype(0)>,<colortype(502)><edgecolortype(503)>Syarat quest terpenuhi.<edgecolortype(0)><colortype(0)>)>"}
 {"key":"4690","src":"8e053b94b84d61d6","status":"draft","text":"Pewarnaan Item"}
@@ -1165,14 +1165,14 @@
 {"key":"4706","src":"5930c048f31bad10","status":"draft","text":"Warnai"}
 {"key":"4707","src":"102ed21a78a32f19","status":"draft","text":"Tampilkan semua perlengkapan yang dipakai.<br>(Item yang dipilih mungkin tidak terlihat lagi.)"}
 {"key":"4708","src":"1ba8a7b0c1fd7e36","status":"draft","text":"Pratinjau semua perlengkapan yang bisa diwarnai dengan warna yang sama.<br>(Perlu diingat, hanya item yang dipilih yang akan diwarnai.)"}
-{"key":"4709","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan penutup kepala."}
-{"key":"4710","src":"10dbe5ae8203d2e1","status":"draft","text":"Sembunyikan/tampilkan senjata main hand dan off hand."}
+{"key":"4709","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan headgear."}
+{"key":"4710","src":"10dbe5ae8203d2e1","status":"draft","text":"Sembunyikan/tampilkan weapon main hand dan off hand."}
 {"key":"4711","src":"abe5ac6662c1dd67","status":"draft","text":"<icon2(20)> Pindahkan <icon2(25)> Putar <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
 {"key":"4712","src":"daa5e7d9bb0c40d9","status":"draft","text":"Pratinjau tidak tersedia karena batasan ras dan/atau gender."}
 {"key":"4713","src":"60f1229cbde859c4","status":"draft","text":"Pratinjau tidak tersedia untuk item perumahan."}
 {"key":"4714","src":"2903e3c1fcb0dcca","status":"draft","text":"Kamu tidak punya dye ini."}
 {"key":"4715","src":"0b6afc928f79e5ce","status":"draft","text":"Dye ini tidak bisa dipakai pada item perumahan."}
-{"key":"4716","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan senjata."}
+{"key":"4716","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan weapon."}
 {"key":"4717","src":"a4ff5b24ca6ab55d","status":"draft","text":"Bagian/Komponen"}
 {"key":"4718","src":"769469b525dc9989","status":"draft","text":"Pratinjau tidak tersedia."}
 {"key":"4719","src":"78e78664e36c76d7","status":"draft","text":"Gunakan dye ini."}
@@ -1199,8 +1199,8 @@
 {"key":"4746","src":"5ea051e165d03ee4","status":"draft","text":"<icon2(12)><icon2(13)> Ganti Daftar"}
 {"key":"4747","src":"c276ac819a849bbe","status":"draft","text":"Kamu KO.<br>Sebentar lagi kamu kembali ke area awal."}
 {"key":"4748","src":"61517c08b3bf84b4","status":"draft","text":"Seri"}
-{"key":"4751","src":"aafc7b0e9b9e48bd","status":"draft","text":"Senjata"}
-{"key":"4752","src":"a592855d0508d161","status":"draft","text":"Zirah"}
+{"key":"4751","src":"aafc7b0e9b9e48bd","status":"draft","text":"Weapons"}
+{"key":"4752","src":"a592855d0508d161","status":"draft","text":"Armor"}
 {"key":"4753","src":"1c9627e1e6aa017d","status":"draft","text":"Pernak-pernik"}
 {"key":"4754","src":"13eb60c9f4b65aac","status":"draft","text":"Kamu bukan anggota <sheet(GrandCompany,lnum1,0)>."}
 {"key":"4755","src":"2e320f3631b92a0f","status":"draft","text":"Kamu KO.<br>Tekan OK untuk kembali ke area awal."}
@@ -1250,12 +1250,12 @@
 {"key":"4871","src":"33db36ddbe540a42","status":"draft","text":"Ganti Set Hotbar"}
 {"key":"4872","src":"c44d253aea958180","status":"draft","text":"Sorot Hotbar Kiri"}
 {"key":"4873","src":"b09680db545db689","status":"draft","text":"Sorot Hotbar Kanan"}
-{"key":"4874","src":"02636e269fb97a73","status":"draft","text":"Hunus Senjata/Lock On"}
+{"key":"4874","src":"02636e269fb97a73","status":"draft","text":"Hunus Weapon/Lock On"}
 {"key":"4875","src":"eb5801f4b31ebbd2","status":"draft","text":"Ganti Kamera"}
 {"key":"4876","src":"f093761c0426293a","status":"draft","text":"Lompat/Batalkan Cast"}
 {"key":"4877","src":"431f04449aa71fc8","status":"draft","text":"Pilih Target/Konfirmasi"}
 {"key":"4878","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"4879","src":"de4295c689198427","status":"draft","text":"Buka Peta/Subperintah"}
+{"key":"4879","src":"de4295c689198427","status":"draft","text":"Buka Map/Subperintah"}
 {"key":"4880","src":"60f25cb0e839b40f","status":"draft","text":"Buka Menu Utama"}
 {"key":"4881","src":"fe43307fa54053bb","status":"draft","text":"Pilih HUD<if([gnum78==99],/Touch Pad,)>"}
 {"key":"4882","src":"d82301cb85528870","status":"draft","text":"Gerakkan Karakter"}
@@ -1264,14 +1264,14 @@
 {"key":"4885","src":"40112095185140e8","status":"draft","text":"Duduk/Lock On"}
 {"key":"4886","src":"c705e57a57720cee","status":"draft","text":"Lari Otomatis"}
 {"key":"4887","src":"8722447530370e98","status":"draft","text":"Reset Posisi Kamera"}
-{"key":"4888","src":"f27dfe7127ed6c34","status":"draft","text":"Hunus/Sarungkan Senjata"}
+{"key":"4888","src":"f27dfe7127ed6c34","status":"draft","text":"Hunus/Sarungkan Weapon"}
 {"key":"4890","src":"3996db4138ac225e","status":"draft","text":"Tidak Ditetapkan"}
 {"key":"4891","src":"01bb5692ac3c080d","status":"draft","text":"Hadap Target"}
 {"key":"4892","src":"c6e6c1015590a26a","status":"draft","text":"Bantu Target"}
 {"key":"4893","src":"b4b24cc185aab4c0","status":"draft","text":"Hadap Kamera"}
 {"key":"4894","src":"9b6a84dd0ef6d43d","status":"draft","text":"Jalankan Makro #98 (Eksklusif)"}
 {"key":"4895","src":"fce0b25dde7ed319","status":"draft","text":"Jalankan Makro #99 (Eksklusif)"}
-{"key":"4896","src":"280347a9519d1928","status":"draft","text":"Panel Perintah"}
+{"key":"4896","src":"280347a9519d1928","status":"draft","text":"Command Panel"}
 {"key":"4897","src":"c3812fc4acb861d5","status":"draft","text":"Hapus"}
 {"key":"4898","src":"c4081a32fdd4a1e6","status":"draft","text":"Pasang ke Hotbar"}
 {"key":"4899","src":"92ce7496e97384d4","status":"draft","text":"Tidak bisa dipakai sebagai skill tambahan oleh class/job-mu saat ini. Hapus lewat submenu."}
@@ -1279,9 +1279,9 @@
 {"key":"4905","src":"4368938ea191dc1c","status":"draft","text":"Class-mu saat ini."}
 {"key":"4907","src":"a4c49739a4cf7b85","status":"draft","text":"Hapus Semua"}
 {"key":"4915","src":"8d62239a20d391f7","status":"draft","text":"Data tidak bisa diambil."}
-{"key":"4920","src":"aafc7b0e9b9e48bd","status":"draft","text":"Senjata"}
-{"key":"4921","src":"a592855d0508d161","status":"draft","text":"Zirah"}
-{"key":"4922","src":"b08648dbd62b71bd","status":"draft","text":"Aksesori"}
+{"key":"4920","src":"aafc7b0e9b9e48bd","status":"draft","text":"Weapons"}
+{"key":"4921","src":"a592855d0508d161","status":"draft","text":"Armor"}
+{"key":"4922","src":"b08648dbd62b71bd","status":"draft","text":"Accessories"}
 {"key":"4923","src":"ebdad9ba4c5e3ce0","status":"draft","text":"Lainnya"}
 {"key":"4926","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
 {"key":"4927","src":"0cf0aeb7bf93c112","status":"draft","text":"Tidak ada item yang bisa ditukar."}
@@ -1317,7 +1317,7 @@
 {"key":"5429","src":"e6224b42c99bb344","status":"draft","text":"K: Jumlah target yang kamu KO-kan<br>D: Jumlah kali kamu KO<br>A: Jumlah KO yang kamu bantu"}
 {"key":"5430","src":"a4de3c5ad5a40d0a","status":"draft","text":"Penukaran Collectable"}
 {"key":"5435","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
-{"key":"5438","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"5438","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"5442","src":"7048f38b33f135df","status":"draft","text":"Bayaran"}
 {"key":"5443","src":"7b47361aad19bb48","status":"draft","text":"Dasar"}
 {"key":"5447","src":"ba843752dac569c1","status":"draft","text":"Sisa Waktu: <num(lnum1)>h <num(lnum2)>m <settime(lnum3)>[<num(t_mon)>/<num(t_day)> <num(t_hour)>:<sec(t_min)>]"}
@@ -1485,7 +1485,7 @@
 {"key":"5884","src":"a6118b591924fdf4","status":"draft","text":"Perbesaran: <num(lnum1)>"}
 {"key":"5900","src":"0577f84285ecd0b9","status":"draft","text":"Pengaturan Kamera"}
 {"key":"5902","src":"309955e00850b8af","status":"draft","text":"Umum"}
-{"key":"5903","src":"b5865153676fe93c","status":"draft","text":"Kamera Idle"}
+{"key":"5903","src":"b5865153676fe93c","status":"draft","text":"Idling Camera"}
 {"key":"6084","src":"9b225c7b9746511f","status":"draft","text":"Posisi Karakter:<br>Pengaturan disimpan relatif terhadap arah hadap karaktermu. Saat dimuat, pengaturan disesuaikan dengan arah hadap karaktermu."}
 {"key":"6085","src":"0c3665c35b74e318","status":"draft","text":"Posisi Kamera:<br>Pengaturan disimpan relatif terhadap<br>posisi kamera saat ini. Saat dimuat,<br>pengaturan disesuaikan tanpa melihat<br>arah hadap karaktermu."}
 {"key":"6086","src":"660e59315a5efa6f","status":"draft","text":"Pengaturan bisa disimpan menurut<br>arah hadap karaktermu atau<br>orientasi kamera saat ini."}
@@ -1533,7 +1533,7 @@
 {"key":"6197","src":"5d972daa3581c7bc","status":"draft","text":"Ada estate yang dijadwalkan segera dibongkar."}
 {"key":"6198","src":"9aaaf9c2394da1eb","status":"draft","text":"Lihat estate yang dijadwalkan dibongkar."}
 {"key":"6199","src":"6045b035e261af2d","status":"draft","text":"Misi Eksplorasi Berikutnya"}
-{"key":"6201","src":"76f5ad6722c4fc79","status":"draft","text":"Perumahan"}
+{"key":"6201","src":"76f5ad6722c4fc79","status":"draft","text":"Housing"}
 {"key":"6203","src":"b6a6928c083571cb","status":"draft","text":"Perabot Luar Ruangan"}
 {"key":"6204","src":"674fd0974756509d","status":"draft","text":"Komponen Eksterior"}
 {"key":"6206","src":"be72a5a475b89aac","status":"draft","text":"Perabot Dalam Ruangan"}
@@ -1642,7 +1642,7 @@
 {"key":"6619","src":"636e97030cd688ae","status":"draft","text":"Batalkan pelayaran?"}
 {"key":"6620","src":"d70d5a86bf6d199b","status":"draft","text":"Pakai <ennoun(Item,3,lnum4,1,1)> untuk memberangkatkan lagi kapalmu di jalur pelayaran terakhirnya?"}
 {"key":"6621","src":"eb7d29f179759f6a","status":"draft","text":"Memanggil pulang kapalmu akan membatalkan pelayaran saat ini. Item yang dipakai untuk memulai pelayaran tidak akan dikembalikan. Panggil pulang?"}
-{"key":"6622","src":"06f962f461f87181","status":"draft","text":"Log Crafting Company"}
+{"key":"6622","src":"06f962f461f87181","status":"draft","text":"Company Crafting Log"}
 {"key":"6624","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
 {"key":"6625","src":"baaddf70fb5d432b","status":"draft","text":"Tipe"}
 {"key":"6628","src":"322e571157e0edef","status":"draft","text":"Fase: <num(lnum1)>"}
@@ -1655,7 +1655,7 @@
 {"key":"6638","src":"46342ec1eec9d78d","status":"draft","text":"Fase"}
 {"key":"6641","src":"1abe67b03d933fa4","status":"draft","text":"Bahan Diperlukan"}
 {"key":"6642","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
-{"key":"6643","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"6643","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"6645","src":"5585ce675d59d67e","status":"draft","text":"EXP"}
 {"key":"6646","src":"4850b174b713d88c","status":"draft","text":"Diperlukan"}
 {"key":"6647","src":"de838855e4a6e04e","status":"draft","text":"Tahap"}
@@ -1664,14 +1664,14 @@
 {"key":"6652","src":"3a76ae4ec3b4f6e7","status":"draft","text":"Sumbangkan <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)> untuk proyek company?"}
 {"key":"6656","src":"d1459671df0d6c7e","status":"draft","text":"Pembuatan Prototipe"}
 {"key":"6658","src":"f73eb4ce434eb8fb","status":"draft","text":"Bahan yang Diperlukan"}
-{"key":"6659","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"6659","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"6660","src":"dfe8b2f0de26bb87","status":"draft","text":"Rancangan"}
-{"key":"6662","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"6662","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"6663","src":"f73eb4ce434eb8fb","status":"draft","text":"Bahan yang Diperlukan"}
 {"key":"6664","src":"67d0a809440a3ffc","status":"draft","text":"Mulai membuat prototipe berikut:"}
 {"key":"6665","src":"dfe8b2f0de26bb87","status":"draft","text":"Rancangan"}
 {"key":"6666","src":"1abe67b03d933fa4","status":"draft","text":"Bahan Diperlukan"}
-{"key":"6667","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"6667","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"6668","src":"4759498ac2a719c6","status":"draft","text":"Buat"}
 {"key":"6671","src":"197bc8b9c5d62d44","status":"draft","text":"Jarak Pelayaran"}
 {"key":"6672","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
@@ -1749,7 +1749,7 @@
 {"key":"6821","src":"9738dac9faf04858","status":"draft","text":"Bingkai Lukisan"}
 {"key":"6823","src":"324b134f57c70c72","status":"draft","text":"Pratinjau"}
 {"key":"6825","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"6826","src":"13c6e2068e352ccc","status":"draft","text":"<if([lnum1==1],Log Pemandangan,<if([lnum1==2],Lanskap,<if([lnum1==3],Potret,)>)>)>"}
+{"key":"6826","src":"13c6e2068e352ccc","status":"draft","text":"<if([lnum1==1],Sightseeing Log,<if([lnum1==2],Lanskap,<if([lnum1==3],Potret,)>)>)>"}
 {"key":"6827","src":"d49fb6875932fe74","status":"draft","text":"Bingkai <ennoun(Item,3,lnum1,1,1)>?"}
 {"key":"6828","src":"a54bfb974348712c","status":"draft","text":"Lukisan yang sama sudah dibingkai. Jika dilanjutkan, item berikut akan hilang:"}
 {"key":"6829","src":"d3bcd697fd391a8f","status":"draft","text":"<colortype(500)><edgecolortype(501)>Buang lukisan berikut<edgecolortype(0)><colortype(0)> dan ganti dengan <ennoun(Item,3,lnum1,1,1)>?"}
@@ -1801,8 +1801,8 @@
 {"key":"6935","src":"84cebf4dfa8c1036","status":"draft","text":"Hanya Dijual sebagai Set"}
 {"key":"6936","src":"20f3f9a87a9f694b","status":"draft","text":"Total Keseluruhan"}
 {"key":"6938","src":"186cd87be3d8d12e","status":"draft","text":"Perlengkapan Manekin"}
-{"key":"6940","src":"733fef35c5089521","status":"draft","text":"Inventaris/Peti Perlengkapan"}
-{"key":"6941","src":"1746b763ac4cf9ae","status":"draft","text":"Inventaris Retainer"}
+{"key":"6940","src":"733fef35c5089521","status":"draft","text":"Inventory/Armoury Chest"}
+{"key":"6941","src":"1746b763ac4cf9ae","status":"draft","text":"Inventory Retainer"}
 {"key":"6943","src":"81fc5bd4436eb1cd","status":"draft","text":"Tidak ada item."}
 {"key":"6945","src":"0a6f8cde9945631c","status":"draft","text":"Item yang dijual lewat manekin tidak dikenai pajak."}
 {"key":"6946","src":"141092932c5b31ec","status":"draft","text":"Lepas perlengkapan dari manekin?"}
@@ -1840,7 +1840,7 @@
 {"key":"7014","src":"3c313131f37fcd25","status":"draft","text":"Ketik nama item, lengkap atau sebagian, lalu tekan Enter untuk mulai mencari."}
 {"key":"7015","src":"fdf8a1ccd2e7ef8b","status":"draft","text":"Tidak ada item yang bisa ditampilkan."}
 {"key":"7016","src":"4c3ef26178f379ee","status":"draft","text":"Peta Laut"}
-{"key":"7018","src":"be176b0015c424b7","status":"draft","text":"Peta"}
+{"key":"7018","src":"be176b0015c424b7","status":"draft","text":"Map"}
 {"key":"7020","src":"79b9e2a2a23c0d03","status":"draft","text":"Lokasi Ditemukan"}
 {"key":"7021","src":"e60476f33d168073","status":"draft","text":"Lokasi Dijelajahi"}
 {"key":"7025","src":"48ba013b2b194850","status":"draft","text":"Pindahkan objek yang dipilih."}
@@ -1985,7 +1985,7 @@
 {"key":"8432","src":"6284bfb755bf7725","status":"draft","text":"Target:"}
 {"key":"8434","src":"5409e50b3cd9d10b","status":"draft","text":"<if([lnum3>0],<kilo(lnum1,\\,)> Gil / <kilo(lnum2,\\,)> Centurio Seal / <kilo(lnum3,\\,)> EXP,<kilo(lnum1,\\,)> Gil / <kilo(lnum2,\\,)> Centurio Seal)>"}
 {"key":"8435","src":"65043da38c454431","status":"draft","text":"Pihak Penerbit:"}
-{"key":"8441","src":"af75a90f49860cc9","status":"draft","text":"Buka Peta"}
+{"key":"8441","src":"af75a90f49860cc9","status":"draft","text":"Buka Map"}
 {"key":"8450","src":"828c897acd4ecc55","status":"draft","text":"Pembaruan Khusus"}
 {"key":"8451","src":"f9b119562a92d96e","status":"draft","text":"Crystal bell di seluruh Eorzea bisa dipakai untuk memanggil penata gaya."}
 {"key":"8452","src":"37624a64de348e7c","status":"draft","text":"Kamar pribadi kini bisa ditambahkan ke estate free company."}
@@ -2001,7 +2001,7 @@
 {"key":"8462","src":"35d657eb4f763d7a","status":"draft","text":"Misi eksplorasi kini tersedia lewat <colortype(506)><edgecolortype(507)>panel kendali pelayaran<edgecolortype(0)><colortype(0)> di company workshop. Dalam misi ini, kamu dan anggota company-mu bisa menjelajahi gugusan pulau terpencil di Sea of Clouds yang dikenal sebagai Diadem.<br><br>Untuk detail lebih lanjut, bicaralah dengan mammet voyager #004A."}
 {"key":"8463","src":"2af8d14e609ae46c","status":"draft","text":"Pot dan vas bunga kini bisa ditempatkan di semua estate dan kamar pribadi. Tanaman unik yang tumbuh di pot bisa ditukar dengan bahan di material supplier area perumahan."}
 {"key":"8464","src":"7cadc8df217f3cd6","status":"draft","text":"<colortype(506)><edgecolortype(507)>Apartemen<edgecolortype(0)><colortype(0)> kini bisa dibeli di area perumahan. Bicaralah dengan resident caretaker untuk detailnya."}
-{"key":"8465","src":"b9c6685364f9e110","status":"draft","text":"Aktivitas berikut ditambahkan ke Pencari Duty dan bisa diakses di bagian Gold Saucer:<br><br><colortype(506)><edgecolortype(507)>Pertandingan Battlehall Triple Triad<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>LoVM Lawan Pemain (Non-RP)<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>LoVM Lawan Pemain (RP)<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Turnamen LoVM<edgecolortype(0)><colortype(0)><br><br>Pendaftaran pertandingan Lord of Verminion tidak lagi memerlukan MGP."}
+{"key":"8465","src":"b9c6685364f9e110","status":"draft","text":"Aktivitas berikut ditambahkan ke Duty Finder dan bisa diakses di bagian Gold Saucer:<br><br><colortype(506)><edgecolortype(507)>Pertandingan Battlehall Triple Triad<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>LoVM Lawan Pemain (Non-RP)<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>LoVM Lawan Pemain (RP)<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Turnamen LoVM<edgecolortype(0)><colortype(0)><br><br>Pendaftaran pertandingan Lord of Verminion tidak lagi memerlukan MGP."}
 {"key":"8466","src":"4b33afc76d5ab2e9","status":"draft","text":"Fitur berikut ditambahkan ke orchestrion estate:<br><br><colortype(506)><edgecolortype(507)>Playlist<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Opsi Putar Semua<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Opsi Ulangi<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Opsi Acak<edgecolortype(0)><colortype(0)><br><br>Informasi lebih lanjut tentang playlist ada di topik bantuan aktif “Orchestrion”.<br><br>Ikan tangkapan kini bisa dimasukkan ke <colortype(506)><edgecolortype(507)>akuarium<edgecolortype(0)><colortype(0)> dan dipajang di estate atau kamar pribadi."}
 {"key":"8467","src":"d34eb113833f6c77","status":"draft","text":"Lukisan kini bisa dibeli di Hard Place di Idyllshire. Lukisan ini bisa dibingkai dan dipajang di estate pribadi, kamar, dan apartemen."}
 {"key":"8468","src":"85e912849dd3522d","status":"draft","text":"Misi eksplorasi baru kini tersedia lewat <colortype(506)><edgecolortype(507)>panel kendali pelayaran<edgecolortype(0)><colortype(0)> di company workshop. Dalam misi ini, kamu dan anggota company-mu bisa menjelajahi gugusan pulau terpencil di Sea of Clouds yang dikenal sebagai Diadem.<br><br>Untuk detail lebih lanjut, bicaralah dengan mammet voyager #004A."}
@@ -2010,7 +2010,7 @@
 {"key":"8471","src":"c5604c88f1d85adb","status":"draft","text":"<colortype(506)><edgecolortype(507)>Tim PvP<edgecolortype(0)><colortype(0)> sendiri kini bisa dibentuk! Lihat <colortype(506)><edgecolortype(507)>papan pembentukan tim<edgecolortype(0)><colortype(0)> di <colortype(506)><edgecolortype(507)>Wolves' Den Pier<edgecolortype(0)><colortype(0)> untuk mengetahui lebih lanjut!"}
 {"key":"8472","src":"85a19f0bd7833e1e","status":"draft","text":"<colortype(506)><edgecolortype(507)>Pembatasan<edgecolortype(0)><colortype(0)> sementara berikut<br>berlaku untuk pembelian tanah selanjutnya:<br><br>・Semua pembelian tanah baru hanya untuk <colortype(506)><edgecolortype(507)>free company<edgecolortype(0)><colortype(0)>.<br>・Pemain hanya boleh memiliki satu estate pribadi dan satu estate free company per <colortype(506)><edgecolortype(507)>World<edgecolortype(0)><colortype(0)> per <colortype(506)><edgecolortype(507)>akun layanan<edgecolortype(0)><colortype(0)>.<br>・Free company dengan kurang dari <colortype(506)><edgecolortype(507)>empat anggota<edgecolortype(0)><colortype(0)> tidak bisa membeli tanah.<br><br>Plot yang dilepas pemiliknya<br>tidak bisa dibeli untuk sementara waktu."}
 {"key":"8473","src":"3df4fed3c5e01f99","status":"draft","text":"<colortype(506)><edgecolortype(507)>Buku Pesan<edgecolortype(0)><colortype(0)> kini ada di semua estate dan apartemen. Tamu bisa meninggalkan pesan pribadi, juga memberi <colortype(506)><edgecolortype(507)>suka<edgecolortype(0)><colortype(0)> pada estate itu."}
-{"key":"8474","src":"004bbf0d6fb3ebba","status":"draft","text":"Duty berikut telah ditambahkan<br>ke Pencari Duty di bagian “Gold Saucer”:<br><br>Balap Chocobo<br><colortype(506)><edgecolortype(507)>Balap Chocobo: Acak<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Tranquil Paths<edgecolortype(0)><colortype(0)><br><br>Balap Chocobo (Anggota Party)<br><colortype(506)><edgecolortype(507)>Balap Chocobo: Acak<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Tranquil Paths<edgecolortype(0)><colortype(0)><br>"}
+{"key":"8474","src":"004bbf0d6fb3ebba","status":"draft","text":"Duty berikut telah ditambahkan<br>ke Duty Finder di bagian “Gold Saucer”:<br><br>Balap Chocobo<br><colortype(506)><edgecolortype(507)>Balap Chocobo: Acak<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Tranquil Paths<edgecolortype(0)><colortype(0)><br><br>Balap Chocobo (Anggota Party)<br><colortype(506)><edgecolortype(507)>Balap Chocobo: Acak<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Sagolii Road<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Costa del Sol<edgecolortype(0)><colortype(0)><br><colortype(506)><edgecolortype(507)>Balap Chocobo: Tranquil Paths<edgecolortype(0)><colortype(0)><br>"}
 {"key":"8475","src":"8560ba3520f551c3","status":"draft","text":"Gold Saucer Active Time Event baru<br>“Leap of Faith” kini tersedia!<br><br>Seiring penambahan ini, jadwal GATE<br>telah diperbarui. Bicaralah dengan<br>petugas Gold Saucer di Entrance Square<br>untuk detailnya. "}
 {"key":"8476","src":"15536a7bdfd4edf5","status":"draft","text":"<colortype(506)><edgecolortype(507)>Manekin<edgecolortype(0)><colortype(0)> kini tersedia untuk semua hunian dan bisa dibeli dari pedagang area perumahan, pelayan estate, hokonin, atau housekeeping node. Manekin bisa dipakai untuk memajang perlengkapan, juga menjualnya kepada calon pembeli.<br><br><colortype(506)><edgecolortype(507)>Tag<edgecolortype(0)><colortype(0)> kini bisa dipasang pada semua hunian dan dilihat di:<br><br>Profil Estate<br>Layar Pilih Ward<br>Layar Pilih Kamar Pribadi<br>Layar Pilih Kamar Apartemen"}
 {"key":"8477","src":"af4becc00bd060b7","status":"draft","text":"Setelah mencapai tingkat kepuasan maksimum dengan <colortype(506)><edgecolortype(507)>Zhloe Aliapoh<edgecolortype(0)><colortype(0)>, kamu kini bisa menerapkan glamour pada penjaga toko muda itu."}
@@ -2037,7 +2037,7 @@
 {"key":"8583","src":"af01efccadee1c38","status":"draft","text":"Menampilkan daftar skill job."}
 {"key":"8584","src":"c843db7e9abd0e81","status":"draft","text":"Menampilkan daftar skill specialist."}
 {"key":"8589","src":"834d9bed7b01963a","status":"draft","text":"Menampilkan daftar skill pet."}
-{"key":"8616","src":"08f976f12cce860e","status":"draft","text":"Log Pemandangan"}
+{"key":"8616","src":"08f976f12cce860e","status":"draft","text":"Sightseeing Log"}
 {"key":"8617","src":"a8cc677e0630ec25","status":"draft","text":"Petunjuk Pemandangan"}
 {"key":"8620","src":"d43e592027446c7b","status":"draft","text":"[Penting]"}
 {"key":"8621","src":"c173849ea826c103","status":"draft","text":"[Tindak Lanjut]"}
@@ -2057,8 +2057,8 @@
 {"key":"8646","src":"9386a170a76a91e6","status":"draft","text":"Pilih roda primed untuk dikonversi menjadi skill company."}
 {"key":"8647","src":"5cd425f518c2e59a","status":"draft","text":"Konversi"}
 {"key":"8648","src":"f16a9f32445e81ca","status":"draft","text":"Konversi <ennoun(Item,3,lnum1,1,1)> menjadi skill company “<sheet(CompanyAction,lnum2,0)>”?"}
-{"key":"8651","src":"0a604f6c46fd93c8","status":"draft","text":"Log Pemandangan (<string(lstr1)>)"}
-{"key":"8652","src":"4d55550158043fa9","status":"draft","text":"Tampilkan bantuan Log Pemandangan."}
+{"key":"8651","src":"0a604f6c46fd93c8","status":"draft","text":"Sightseeing Log (<string(lstr1)>)"}
+{"key":"8652","src":"4d55550158043fa9","status":"draft","text":"Tampilkan bantuan Sightseeing Log."}
 {"key":"8762","src":"a6739d0600889827","status":"draft","text":"Pelajari lebih lanjut tentang Immerse Spatial Audio"}
 {"key":"8763","src":"816c9bdc9a1fdcde","status":"draft","text":"Immerse Gamepack belum terpasang. Untuk menikmati Immerse 360 spatial audio, kamu harus mengunjungi situs web dan mengunduh gamepack-nya. Lanjutkan?<br><colortype(508)><edgecolortype(509)>Browser-mu akan dibuka.<edgecolortype(0)><colortype(0)>"}
 {"key":"8764","src":"c9a8d12b893ea206","status":"draft","text":"Profil Immerse Gamepack-mu belum lengkap. Buka halaman profil Immerse untuk menyelesaikan pengaturan?<br><colortype(508)><edgecolortype(509)>Browser-mu akan dibuka.<edgecolortype(0)><colortype(0)>"}
@@ -2121,7 +2121,7 @@
 {"key":"8900","src":"e1c32645f2f85a25","status":"draft","text":"Tampilkan Semua"}
 {"key":"8901","src":"cc8b958948eb9205","status":"draft","text":"Hanya Tampilkan Item IL <num(lnum1)> ke Bawah"}
 {"key":"8902","src":"a7a0efe5a73b3ed5","status":"draft","text":"Sembunyikan Item yang Terdaftar di Gear Set"}
-{"key":"8903","src":"d5db2f275cbd4c4b","status":"draft","text":"Sembunyikan Item Peti Perlengkapan"}
+{"key":"8903","src":"d5db2f275cbd4c4b","status":"draft","text":"Sembunyikan Item Armoury Chest"}
 {"key":"8907","src":"9ece66e0d30cdbcc","status":"draft","text":"Progres Operasi"}
 {"key":"8909","src":"143b270a32602d41","status":"draft","text":"Selesai"}
 {"key":"8910","src":"75f33cdfc8e52098","status":"draft","text":"Belum Selesai"}
@@ -2130,7 +2130,7 @@
 {"key":"8915","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"8916","src":"47efaa063bb90bbf","status":"draft","text":"<string(lstr1)><br><color(4293325567)><edgecolor(4280504028)>[Selesai]<edgecolor(stackcolor)><color(stackcolor)>"}
 {"key":"8917","src":"bb9e55b2891d89d1","status":"draft","text":"Setelah Menyelesaikan Misi"}
-{"key":"8918","src":"164dc5fe3e54559d","status":"draft","text":"Selamat, kamu telah menyelesaikan tujuan misi!<br><br>Pertama-tama, jangan lupa mengambil hadiah misimu. Ikon di peta menandai letak hadiahnya.<br><br>Setelah tujuan misi tercapai, kamu bebas menjelajahi Diadem selama sisa waktu operasi. Celah aether kini membuka jalan ke sarang yang tadinya tidak bisa dimasuki, dan sebagian bahkan membawamu melewati Grounding Gale.<br><if([lnum1==0],<br>Mulai saat ini\\, kamu juga bisa beralih ke class Disciple of the Land.<br>,)><br>Kamu bisa mundur dari misi lebih awal lewat <colortype(500)><edgecolortype(501)>Pencari Duty<edgecolortype(0)><colortype(0)> atau dengan meninggalkan area misi dari <colortype(500)><edgecolortype(501)>base camp<edgecolortype(0)><colortype(0)>."}
+{"key":"8918","src":"164dc5fe3e54559d","status":"draft","text":"Selamat, kamu telah menyelesaikan tujuan misi!<br><br>Pertama-tama, jangan lupa mengambil hadiah misimu. Ikon di peta menandai letak hadiahnya.<br><br>Setelah tujuan misi tercapai, kamu bebas menjelajahi Diadem selama sisa waktu operasi. Celah aether kini membuka jalan ke sarang yang tadinya tidak bisa dimasuki, dan sebagian bahkan membawamu melewati Grounding Gale.<br><if([lnum1==0],<br>Mulai saat ini\\, kamu juga bisa beralih ke class Disciple of the Land.<br>,)><br>Kamu bisa mundur dari misi lebih awal lewat <colortype(500)><edgecolortype(501)>Duty Finder<edgecolortype(0)><colortype(0)> atau dengan meninggalkan area misi dari <colortype(500)><edgecolortype(501)>base camp<edgecolortype(0)><colortype(0)>."}
 {"key":"8919","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"8920","src":"c79d175065f1f385","status":"draft","text":"Misi Eksplorasi"}
 {"key":"8922","src":"d29a90750fd57662","status":"draft","text":"Gabung Misi Berjalan"}
@@ -2415,7 +2415,7 @@
 {"key":"9535","src":"f842c3e1858df8c8","status":"draft","text":"Biaya"}
 {"key":"9536","src":"bb7234ec12451361","status":"draft","text":"Daftarkan"}
 {"key":"9537","src":"164546a9c5481480","status":"draft","text":"Ambil"}
-{"key":"9538","src":"3875689c495c552e","status":"draft","text":"<colortype(500)><edgecolortype(501)>Mundur dari pertandingan tiga kali sehari, baik lewat tombol mundur maupun karena waktu habis, akan membuatmu dikeluarkan dari Battlehall dan dikenai penalti yang membatasi sementara penggunaan Pencari Duty dan Pencari Raid.<edgecolortype(0)><colortype(0)><br>Lanjutkan?"}
+{"key":"9538","src":"3875689c495c552e","status":"draft","text":"<colortype(500)><edgecolortype(501)>Mundur dari pertandingan tiga kali sehari, baik lewat tombol mundur maupun karena waktu habis, akan membuatmu dikeluarkan dari Battlehall dan dikenai penalti yang membatasi sementara penggunaan Duty Finder dan Raid Finder.<edgecolortype(0)><colortype(0)><br>Lanjutkan?"}
 {"key":"9539","src":"d5e19fca4a0fca80","status":"draft","text":"Mengonfirmasi lawan..."}
 {"key":"9540","src":"d22a612156787474","status":"draft","text":"Pilih aturan pertandingan yang diinginkan."}
 {"key":"9541","src":"44973f406de83ab0","status":"draft","text":"Menunggu lawan memilih aturan..."}
@@ -2469,7 +2469,7 @@
 {"key":"9611","src":"3fd2e546786a2869","status":"draft","text":"Banyak Target"}
 {"key":"9612","src":"b11d27f88ceb483a","status":"draft","text":"Kekuatan"}
 {"key":"9613","src":"0dfeb0e766fa5821","status":"draft","text":"Skill Khusus: "}
-{"key":"9614","src":"3cb954aedf9d05d2","status":"draft","text":"Buka Panduan Minion."}
+{"key":"9614","src":"3cb954aedf9d05d2","status":"draft","text":"Buka Minion Guide."}
 {"key":"9615","src":"cdd423a4652b126c","status":"draft","text":"Urutkan minion."}
 {"key":"9616","src":"204a5eb2cd28bcfd","status":"draft","text":"Biaya"}
 {"key":"9617","src":"baaddf70fb5d432b","status":"draft","text":"Tipe"}
@@ -2722,7 +2722,7 @@
 {"key":"10484","src":"ca50c36b666025c7","status":"draft","text":"Lanjutkan dengan data simpanan saat ini."}
 {"key":"10487","src":"2151fba7d7e64108","status":"draft","text":"Progres untuk mengaktifkan Pylon of Return."}
 {"key":"10488","src":"e322ed33c099894c","status":"draft","text":"Progres untuk mengaktifkan Pylon of Passage."}
-{"key":"10490","src":"e92bd23bd0e47265","status":"draft","text":"Panduan Bermain Lodestone"}
+{"key":"10490","src":"e92bd23bd0e47265","status":"draft","text":"Lodestone Playguide"}
 {"key":"10491","src":"22df9cd3ec91743d","status":"draft","text":"Lihat panduan deep dungeon."}
 {"key":"10494","src":"8a8c65372f45670b","status":"draft","text":"Progres untuk mengaktifkan Altar of Return."}
 {"key":"10495","src":"e322ed33c099894c","status":"draft","text":"Progres untuk mengaktifkan Pylon of Passage."}
@@ -3112,7 +3112,7 @@
 {"key":"11436","src":"ee1c7726d636a7e8","status":"draft","text":"Syarat <switch(lnum1,Pencapaian,Quest,???,)>:<br><br><colortype(506)><edgecolortype(507)><string(lstr2)><edgecolortype(0)><colortype(0)><br><string(lstr3)>"}
 {"key":"11437","src":"389f61c5f732086f","status":"draft","text":"Ambil <if([lnum2==1],<ennoun(Item,3,lnum1,1,1)>,<num(lnum2)> <ennoun(Item,3,lnum1,1,1)>)>?"}
 {"key":"11438","src":"75f33cdfc8e52098","status":"draft","text":"Belum Selesai"}
-{"key":"11440","src":"733fef35c5089521","status":"draft","text":"Inventaris/Peti Perlengkapan"}
+{"key":"11440","src":"733fef35c5089521","status":"draft","text":"Inventory/Armoury Chest"}
 {"key":"11443","src":"e4e6401ae6d8461e","status":"draft","text":"Glamour prism tidak diperlukan saat<br>menerapkan glamour dari glamour dresser."}
 {"key":"11444","src":"7808686f32fc93cf","status":"draft","text":"Glamour prism tidak diperlukan saat<br>menerapkan glamour dari armoire."}
 {"key":"11451","src":"802699ff07eb437d","status":"draft","text":"Pakai Dye"}
@@ -3134,32 +3134,32 @@
 {"key":"11514","src":"e3a09c9e8b9fe480","status":"draft","text":"Lanjutkan pertukaran."}
 {"key":"11515","src":"de72ce0265477cbf","status":"draft","text":"Level fisher-mu belum cukup untuk memakai umpan ini. Tetap terima?"}
 {"key":"11516","src":"89713b9c9c1b8f65","status":"draft","text":"Terima"}
-{"key":"11517","src":"9ac7c8ac60d97c83","status":"draft","text":"Kamu sudah punya senjata ini. Lanjutkan transaksi?"}
+{"key":"11517","src":"9ac7c8ac60d97c83","status":"draft","text":"Kamu sudah punya weapon ini. Lanjutkan transaksi?"}
 {"key":"11518","src":"f01847dfc9412642","status":"draft","text":"Lanjutkan"}
-{"key":"11525","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"11526","src":"6ccaa6415b5ee449","status":"draft","text":"Isi"}
-{"key":"11527","src":"6b7204778686145f","status":"draft","text":"Tangan"}
-{"key":"11528","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"11529","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
-{"key":"11530","src":"3b72ff6687702060","status":"draft","text":"Telinga"}
-{"key":"11531","src":"6b27a97151bbf20f","status":"draft","text":"Leher"}
-{"key":"11532","src":"535856a3f59103ab","status":"draft","text":"Pergelangan"}
-{"key":"11533","src":"dbc12ea1a8f44940","status":"draft","text":"Cincin Kanan"}
-{"key":"11534","src":"3a3780eaf4a4b1fa","status":"draft","text":"Cincin Kiri"}
+{"key":"11525","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"11526","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"11527","src":"6b7204778686145f","status":"draft","text":"Hands"}
+{"key":"11528","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"11529","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
+{"key":"11530","src":"3b72ff6687702060","status":"draft","text":"Ears"}
+{"key":"11531","src":"6b27a97151bbf20f","status":"draft","text":"Neck"}
+{"key":"11532","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
+{"key":"11533","src":"dbc12ea1a8f44940","status":"draft","text":"Right Ring"}
+{"key":"11534","src":"3a3780eaf4a4b1fa","status":"draft","text":"Left Ring"}
 {"key":"11536","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"11537","src":"08884c1b9ba0a567","status":"draft","text":"Tersisa: <num(lnum1)>"}
 {"key":"11538","src":"a9d7378729ffd0c9","status":"draft","text":"Skor Tertinggi: <num(lnum1)>"}
-{"key":"11539","src":"9a04d6585dad2c1b","status":"draft","text":"Sembunyikan/tampilkan senjata main hand dan off hand saat disarungkan."}
-{"key":"11540","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan penutup kepala."}
+{"key":"11539","src":"9a04d6585dad2c1b","status":"draft","text":"Sembunyikan/tampilkan weapon main hand dan off hand saat disarungkan."}
+{"key":"11540","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan headgear."}
 {"key":"11541","src":"40bc4f5b64e48a8f","status":"draft","text":"Atur visor secara manual (perlengkapan tertentu saja)."}
-{"key":"11542","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan senjata."}
+{"key":"11542","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan weapon."}
 {"key":"11543","src":"dfab048b1e328da0","status":"draft","text":"Aktifkan/nonaktifkan mode tampilan karakter (hanya <lower(<switchplatform(1)>)>)."}
 {"key":"11544","src":"77b0d558c1a67502","status":"draft","text":"Reset pose siaga."}
 {"key":"11560","src":"d78fd0138e0c68d2","status":"draft","text":"Penyempurnaan: <if([lnum3>0],<num(lnum1)>/<num(lnum2)>,<num(lnum2)>（Pedang：<num(lnum4)>/<num(lnum5)> Perisai：<num(lnum6)>/<num(lnum7)>）)>"}
 {"key":"11563","src":"c927a8a7c2ce230c","status":"draft","text":"Bagikan"}
-{"key":"11564","src":"25e98c422faa1501","status":"draft","text":"Sempurnakan senjata dengan atribut saat ini?"}
+{"key":"11564","src":"25e98c422faa1501","status":"draft","text":"Sempurnakan weapon dengan atribut saat ini?"}
 {"key":"11565","src":"d6dd10e0e411279e","status":"draft","text":"Buang pembagian saat ini?"}
-{"key":"11566","src":"60bce79aaa50fc60","status":"draft","text":"Sempurnakan senjata dengan atribut yang dibagi ulang?"}
+{"key":"11566","src":"60bce79aaa50fc60","status":"draft","text":"Sempurnakan weapon dengan atribut yang dibagi ulang?"}
 {"key":"11570","src":"491869c7ef9cb7d0","status":"draft","text":"Keranjang Donasi"}
 {"key":"11572","src":"45b63ffd01af7b9c","status":"draft","text":"Tarif"}
 {"key":"11575","src":"0a5e9d2da07d1abb","status":"draft","text":"Imbalan"}
@@ -3270,12 +3270,12 @@
 {"key":"11917","src":"79479a6c76d8416a","status":"draft","text":"Turun"}
 {"key":"11918","src":"caab74602a322b80","status":"draft","text":"Pembuatan Glamour"}
 {"key":"11920","src":"8d9237840cee0e7c","status":"draft","text":"Pilihan Perlengkapan"}
-{"key":"11922","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
-{"key":"11923","src":"db34d2363e24ea60","status":"draft","text":"Peti Perlengkapan (Main Hand/Off Hand)"}
-{"key":"11924","src":"4b8e8342716ecdef","status":"draft","text":"Peti Perlengkapan (Kepala/Badan/Tangan)"}
-{"key":"11925","src":"b5f36d60bd917b99","status":"draft","text":"Peti Perlengkapan (Kaki/Alas Kaki)"}
-{"key":"11926","src":"9d86e5ea87111ac6","status":"draft","text":"Peti Perlengkapan (Telinga/Leher)"}
-{"key":"11927","src":"ca5495191e3ce320","status":"draft","text":"Peti Perlengkapan (Pergelangan/Jari)"}
+{"key":"11922","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
+{"key":"11923","src":"db34d2363e24ea60","status":"draft","text":"Armoury Chest (Main Hand/Off Hand)"}
+{"key":"11924","src":"4b8e8342716ecdef","status":"draft","text":"Armoury Chest (Head/Body/Hands)"}
+{"key":"11925","src":"b5f36d60bd917b99","status":"draft","text":"Armoury Chest (Legs/Feet)"}
+{"key":"11926","src":"9d86e5ea87111ac6","status":"draft","text":"Armoury Chest (Ears/Neck)"}
+{"key":"11927","src":"ca5495191e3ce320","status":"draft","text":"Armoury Chest (Wrists/Fingers)"}
 {"key":"11929","src":"81ed25f062b4661a","status":"draft","text":"Sembunyikan item yang terdaftar di gear set."}
 {"key":"11930","src":"30227019b03ed947","status":"draft","text":"Urutkan menurut item level per kategori."}
 {"key":"11931","src":"70627669605e0a26","status":"draft","text":"Cari Item"}
@@ -3288,26 +3288,26 @@
 {"key":"11941","src":"1509f561f2416598","status":"draft","text":"Simpan"}
 {"key":"11942","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"11947","src":"4ad6c3f9b0334e85","status":"draft","text":"Simpan plate dalam keadaan ini?<br><br>Dye berikut akan dipakai:"}
-{"key":"11948","src":"9a04d6585dad2c1b","status":"draft","text":"Sembunyikan/tampilkan senjata main hand dan off hand saat disarungkan."}
-{"key":"11949","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan penutup kepala."}
+{"key":"11948","src":"9a04d6585dad2c1b","status":"draft","text":"Sembunyikan/tampilkan weapon main hand dan off hand saat disarungkan."}
+{"key":"11949","src":"70a940763d732786","status":"draft","text":"Sembunyikan/tampilkan headgear."}
 {"key":"11950","src":"40bc4f5b64e48a8f","status":"draft","text":"Atur visor secara manual (perlengkapan tertentu saja)."}
 {"key":"11951","src":"102ed21a78a32f19","status":"draft","text":"Tampilkan semua perlengkapan yang dipakai.<br>(Item yang dipilih mungkin tidak terlihat lagi.)"}
-{"key":"11952","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan senjata."}
+{"key":"11952","src":"ff03533ab4540956","status":"draft","text":"Hunus/sarungkan weapon."}
 {"key":"11953","src":"dfab048b1e328da0","status":"draft","text":"Aktifkan/nonaktifkan mode tampilan karakter (hanya <lower(<switchplatform(1)>)>)."}
 {"key":"11954","src":"77b0d558c1a67502","status":"draft","text":"Reset pose siaga."}
 {"key":"11955","src":"fb277f7d28328cd8","status":"draft","text":"Pilihan Plate"}
 {"key":"11957","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
 {"key":"11958","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"11959","src":"9bd75a3fb14a6e1d","status":"draft","text":"Terapkan"}
-{"key":"11962","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"11963","src":"6ccaa6415b5ee449","status":"draft","text":"Isi"}
-{"key":"11964","src":"6b7204778686145f","status":"draft","text":"Tangan"}
-{"key":"11965","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"11966","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
-{"key":"11967","src":"6b27a97151bbf20f","status":"draft","text":"Leher"}
-{"key":"11968","src":"3b72ff6687702060","status":"draft","text":"Telinga"}
-{"key":"11969","src":"535856a3f59103ab","status":"draft","text":"Pergelangan"}
-{"key":"11970","src":"177bc61105f1e3ee","status":"draft","text":"Jari"}
+{"key":"11962","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"11963","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"11964","src":"6b7204778686145f","status":"draft","text":"Hands"}
+{"key":"11965","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"11966","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
+{"key":"11967","src":"6b27a97151bbf20f","status":"draft","text":"Neck"}
+{"key":"11968","src":"3b72ff6687702060","status":"draft","text":"Ears"}
+{"key":"11969","src":"535856a3f59103ab","status":"draft","text":"Wrists"}
+{"key":"11970","src":"177bc61105f1e3ee","status":"draft","text":"Fingers"}
 {"key":"11971","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
 {"key":"11972","src":"1d587fa694f03b2d","status":"draft","text":"Buka Armoire"}
 {"key":"11973","src":"020219b16df6c915","status":"draft","text":"Buka Glamour Dresser"}
@@ -3318,11 +3318,11 @@
 {"key":"11980","src":"e63eda930b3b1e4b","status":"draft","text":"Tidak ada glamour."}
 {"key":"11981","src":"0e8b3542e67dce1b","status":"draft","text":"Terlalu banyak item yang dipakai di slot berikut:<br>"}
 {"key":"11982","src":"1bff6b9d32efeb62","status":"draft","text":"　Off Hand"}
-{"key":"11983","src":"3eadb59e4cc7fa02","status":"draft","text":"　Kepala"}
-{"key":"11984","src":"3b776788affa0a28","status":"draft","text":"　Badan"}
-{"key":"11985","src":"54c1cc1b6498b34b","status":"draft","text":"　Tangan"}
-{"key":"11986","src":"0d41570b95bf16d9","status":"draft","text":"　Kaki"}
-{"key":"11987","src":"4b300fe6de953122","status":"draft","text":"　Alas Kaki"}
+{"key":"11983","src":"3eadb59e4cc7fa02","status":"draft","text":"　Head"}
+{"key":"11984","src":"3b776788affa0a28","status":"draft","text":"　Body"}
+{"key":"11985","src":"54c1cc1b6498b34b","status":"draft","text":"　Hands"}
+{"key":"11986","src":"0d41570b95bf16d9","status":"draft","text":"　Legs"}
+{"key":"11987","src":"4b300fe6de953122","status":"draft","text":"　Feet"}
 {"key":"11989","src":"eeb5207c972b7bf2","status":"draft","text":"Tidak ada item dalam kategori <string(lstr1)>."}
 {"key":"11990","src":"885505496ec0fffa","status":"draft","text":"Tautkan Gear Set"}
 {"key":"11991","src":"01fed04f32531316","status":"draft","text":"<colortype(506)><edgecolortype(507)>Item ini bisa disimpan di armoire.<edgecolortype(0)><colortype(0)>"}
@@ -3365,7 +3365,7 @@
 {"key":"12086","src":"1795b8f84f1809e4","status":"draft","text":"Keyboard Inggris (101/104)"}
 {"key":"12087","src":"e45c3df9f69e3ea3","status":"draft","text":"Keyboard Jerman (102/105)"}
 {"key":"12088","src":"2d425f2c74cc7915","status":"draft","text":"Keyboard Prancis (102/105)"}
-{"key":"12090","src":"de3d9714e5577f83","status":"draft","text":"Aktifkan Pose Bersama"}
+{"key":"12090","src":"de3d9714e5577f83","status":"draft","text":"Aktifkan Group Pose"}
 {"key":"12091","src":"e3441efd06395fa5","status":"draft","text":"Mode Ansambel Aktif"}
 {"key":"12092","src":"74a883a037bc227f","status":"draft","text":"Pengaturan"}
 {"key":"12093","src":"0003eec3387cd0fb","status":"draft","text":"Bisukan pemain musik lain selama mode Pertunjukan."}
@@ -3443,7 +3443,7 @@
 {"key":"12509","src":"b0a4414c4c0f6056","status":"draft","text":"Hantaman"}
 {"key":"12510","src":"e1de6590d24f78ae","status":"draft","text":"Kunjungan World"}
 {"key":"12513","src":"648aa52581134fd5","status":"draft","text":"Tujuan Tersedia"}
-{"key":"12514","src":"76cb7d5f176cea9f","status":"draft","text":"<if([lnum1==2],　　　　　　　　　　<colortype(514)>Sistem Data Center Travel<colortype(0)><br>Sistem Data Center Travel adalah perluasan dari sistem World Visit dan memungkinkanmu mengunjungi World di data center lain untuk sementara. Ada beberapa batasan yang berlaku\\, termasuk batasan dari sistem World Visit.<br><br>　　　　　　　　　　<colortype(514)>Mengunjungi Data Center Lain<colortype(0)><br>　・Sebelum kembali dari data center lain\\, kamu tidak bisa login atau melakukan tindakan lain dengan karakter di Home World-mu.<br>　・Kamu hanya bisa pergi ke data center lain dari Home World-mu. Kalau ingin pergi ke data center yang berbeda dari yang sedang kamu kunjungi\\, kembalilah dulu ke Home World-mu dan ajukan permintaan Data Center Visit dari sana.<br>　・Kalau kamu log out dari World lain dan tidak login lagi dalam 30 hari\\, kamu otomatis dikembalikan ke Home World-mu. Tergantung waktu log out terakhirmu\\, pengembalian bisa terjadi setelah lebih dari 30 hari.<br><br>,)><if([lnum1<2],　　　　　　　　　　<colortype(514)>Sistem World Visit<colortype(0)><br>Sistem World Visit memungkinkanmu bepergian dari <if([lnum1==0],Home World-mu,World yang sedang kamu kunjungi)> ke server World lain di data center yang sama. Selama mengunjungi World lain\\, kamu bisa membentuk party dengan teman\\, membeli item\\, mengerjakan duty\\, dan banyak lagi.<br><br>　　　　　　　　　　<colortype(514)>Mengunjungi World Lain<colortype(0)><br>　・Tergantung kepadatan World tujuan\\, perjalanan bisa memakan waktu beberapa menit.<br>　・Setelah persiapan selesai\\, perjalanan terjadi otomatis dan membatalkan semua tindakan/duty yang sedang berjalan.<br>　・Kalau kamu log out dari World lain dan tidak login lagi dalam 30 hari\\, kamu otomatis dikembalikan ke Home World-mu. Tergantung waktu log out terakhirmu\\, pengembalian bisa terjadi setelah lebih dari 30 hari.<br><br>,)>　　　　　　　<colortype(514)>Batasan Selama Mengunjungi <if([lnum1>0],Data Center Lain,World Lain)><colortype(0)><br><if([lnum1==1],Kamu sedang berada di luar Home Data Center-mu. ,)>Batasan berikut berlaku saat bermain <if([lnum1>0],di data center lain,di server World lain)>:<br><br><if([lnum1>0],<colortype(514)>Daftar Teman<colortype(0)><br>　・Teman di data center lain tidak bisa saling berkomunikasi<br>　・Party tidak bisa dibentuk dengan teman di data center lain<br>　・Rincian login teman di region lain tidak bisa ditampilkan<br><br>,)><colortype(514)>Free Company<colortype(0)><br>　・Free company tidak bisa dibentuk atau dimasuki<br>　・Informasi free company tidak bisa dilihat<br>　・Company credit tidak bisa didapat<br>　・Kalau company master berada jauh dari Home World selama 35 hari berturut-turut, rank-nya otomatis dialihkan ke anggota lain<br>　・Rincian login anggota di region lain tidak bisa ditampilkan<br><br><if([lnum1>0],<colortype(514)>Linkshell Lintas World<colortype(0)><br>　・Linkshell lintas World tidak bisa dibuat<br>　・Hak master linkshell lintas World tidak bisa didapat<br><br>,)><colortype(514)>Linkshell<colortype(0)><br>　・Linkshell tidak bisa digunakan<br>　・Informasi linkshell tidak bisa dilihat<br>　・Linkshell tidak bisa dibuat atau dimasuki<br><br><if([lnum1>0],<colortype(514)>Tim PvP<colortype(0)><br>　・Tim PvP tidak bisa digunakan<br>　・Informasi tim PvP tidak bisa dilihat<br>　・Tim PvP tidak bisa dibuat atau dimasuki<br><br><colortype(514)>Fellowship<colortype(0)><br>　・Semua fungsi fellowship\\, kecuali pencarian rekrutmen\\, tidak bisa diakses<br><br>,)><colortype(514)>Retainer<colortype(0)><br>　・Retainer tidak bisa dipanggil, disewa, atau diberhentikan<br>　・Item tidak bisa dijual di pasar (tapi bisa dibeli)<br><br><colortype(514)>Perumahan<colortype(0)><br>　・Tanah dan apartemen tidak bisa dibeli<br>　・Berbagi tempat tinggal tidak tersedia<br><br><colortype(514)>Eternal Bonding<colortype(0)><br>　・Ceremony of Eternal Bonding tidak tersedia<br>　・Quest Eternal Bonding tidak tersedia<br>　・Upacara pemain lain tidak bisa dihadiri<br><br><colortype(514)>Duty/Fitur<colortype(0)><br><if([lnum1==2],　・Pertandingan ranked Crystalline Conflict bisa diikuti jika:<br>　　・Home World-mu berada di data center fisik yang sama<br>　　・Kamu ikut lewat data center penyelenggara<br>,)>　・Turnamen Lord of Verminion tidak bisa diikuti<br>　・Turnamen Triple Triad tidak bisa diikuti<br>　・Tiket Cactpot tidak bisa dibeli<br>　・Moogle Delivery Service tidak tersedia<br>　・Hasil Deep Dungeon tidak akan disimpan ke papan peringkat<br>　・Teleportasi friendship circlet dan eternal bonding hanya<br>　　tersedia kalau kedua pihak berada di World yang sama<br>　・Titik gathering legendary dan unspoiled tidak bisa diakses<br>"}
+{"key":"12514","src":"76cb7d5f176cea9f","status":"draft","text":"<if([lnum1==2],　　　　　　　　　　<colortype(514)>Sistem Data Center Travel<colortype(0)><br>Sistem Data Center Travel adalah perluasan dari sistem World Visit dan memungkinkanmu mengunjungi World di data center lain untuk sementara. Ada beberapa batasan yang berlaku\\, termasuk batasan dari sistem World Visit.<br><br>　　　　　　　　　　<colortype(514)>Mengunjungi Data Center Lain<colortype(0)><br>　・Sebelum kembali dari data center lain\\, kamu tidak bisa login atau melakukan tindakan lain dengan karakter di Home World-mu.<br>　・Kamu hanya bisa pergi ke data center lain dari Home World-mu. Kalau ingin pergi ke data center yang berbeda dari yang sedang kamu kunjungi\\, kembalilah dulu ke Home World-mu dan ajukan permintaan Data Center Visit dari sana.<br>　・Kalau kamu log out dari World lain dan tidak login lagi dalam 30 hari\\, kamu otomatis dikembalikan ke Home World-mu. Tergantung waktu log out terakhirmu\\, pengembalian bisa terjadi setelah lebih dari 30 hari.<br><br>,)><if([lnum1<2],　　　　　　　　　　<colortype(514)>Sistem World Visit<colortype(0)><br>Sistem World Visit memungkinkanmu bepergian dari <if([lnum1==0],Home World-mu,World yang sedang kamu kunjungi)> ke server World lain di data center yang sama. Selama mengunjungi World lain\\, kamu bisa membentuk party dengan teman\\, membeli item\\, mengerjakan duty\\, dan banyak lagi.<br><br>　　　　　　　　　　<colortype(514)>Mengunjungi World Lain<colortype(0)><br>　・Tergantung kepadatan World tujuan\\, perjalanan bisa memakan waktu beberapa menit.<br>　・Setelah persiapan selesai\\, perjalanan terjadi otomatis dan membatalkan semua tindakan/duty yang sedang berjalan.<br>　・Kalau kamu log out dari World lain dan tidak login lagi dalam 30 hari\\, kamu otomatis dikembalikan ke Home World-mu. Tergantung waktu log out terakhirmu\\, pengembalian bisa terjadi setelah lebih dari 30 hari.<br><br>,)>　　　　　　　<colortype(514)>Batasan Selama Mengunjungi <if([lnum1>0],Data Center Lain,World Lain)><colortype(0)><br><if([lnum1==1],Kamu sedang berada di luar Home Data Center-mu. ,)>Batasan berikut berlaku saat bermain <if([lnum1>0],di data center lain,di server World lain)>:<br><br><if([lnum1>0],<colortype(514)>Friend List<colortype(0)><br>　・Teman di data center lain tidak bisa saling berkomunikasi<br>　・Party tidak bisa dibentuk dengan teman di data center lain<br>　・Rincian login teman di region lain tidak bisa ditampilkan<br><br>,)><colortype(514)>Free Company<colortype(0)><br>　・Free company tidak bisa dibentuk atau dimasuki<br>　・Informasi free company tidak bisa dilihat<br>　・Company credit tidak bisa didapat<br>　・Kalau company master berada jauh dari Home World selama 35 hari berturut-turut, rank-nya otomatis dialihkan ke anggota lain<br>　・Rincian login anggota di region lain tidak bisa ditampilkan<br><br><if([lnum1>0],<colortype(514)>Linkshell Lintas World<colortype(0)><br>　・Linkshell lintas World tidak bisa dibuat<br>　・Hak master linkshell lintas World tidak bisa didapat<br><br>,)><colortype(514)>Linkshell<colortype(0)><br>　・Linkshell tidak bisa digunakan<br>　・Informasi linkshell tidak bisa dilihat<br>　・Linkshell tidak bisa dibuat atau dimasuki<br><br><if([lnum1>0],<colortype(514)>Tim PvP<colortype(0)><br>　・Tim PvP tidak bisa digunakan<br>　・Informasi tim PvP tidak bisa dilihat<br>　・Tim PvP tidak bisa dibuat atau dimasuki<br><br><colortype(514)>Fellowship<colortype(0)><br>　・Semua fungsi fellowship\\, kecuali pencarian rekrutmen\\, tidak bisa diakses<br><br>,)><colortype(514)>Retainer<colortype(0)><br>　・Retainer tidak bisa dipanggil, disewa, atau diberhentikan<br>　・Item tidak bisa dijual di pasar (tapi bisa dibeli)<br><br><colortype(514)>Perumahan<colortype(0)><br>　・Tanah dan apartemen tidak bisa dibeli<br>　・Berbagi tempat tinggal tidak tersedia<br><br><colortype(514)>Eternal Bonding<colortype(0)><br>　・Ceremony of Eternal Bonding tidak tersedia<br>　・Quest Eternal Bonding tidak tersedia<br>　・Upacara pemain lain tidak bisa dihadiri<br><br><colortype(514)>Duty/Fitur<colortype(0)><br><if([lnum1==2],　・Pertandingan ranked Crystalline Conflict bisa diikuti jika:<br>　　・Home World-mu berada di data center fisik yang sama<br>　　・Kamu ikut lewat data center penyelenggara<br>,)>　・Turnamen Lord of Verminion tidak bisa diikuti<br>　・Turnamen Triple Triad tidak bisa diikuti<br>　・Tiket Cactpot tidak bisa dibeli<br>　・Moogle Delivery Service tidak tersedia<br>　・Hasil Deep Dungeon tidak akan disimpan ke papan peringkat<br>　・Teleportasi friendship circlet dan eternal bonding hanya<br>　　tersedia kalau kedua pihak berada di World yang sama<br>　・Titik gathering legendary dan unspoiled tidak bisa diakses<br>"}
 {"key":"12516","src":"804810d864c2645c","status":"draft","text":"World Saat Ini"}
 {"key":"12517","src":"cbafaa6184ca9886","status":"draft","text":"World Tidak Tersedia"}
 {"key":"12518","src":"b6c828992d4a770a","status":"draft","text":"Mengambil data World..."}
@@ -3454,7 +3454,7 @@
 {"key":"12560","src":"bb30cdd87851d425","status":"draft","text":"Level Penghargaan"}
 {"key":"12561","src":"923b890000fc55c8","status":"draft","text":"Penghargaan"}
 {"key":"12563","src":"a884b5610fe221d0","status":"draft","text":"Item yang Diminta"}
-{"key":"12564","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"12564","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"12567","src":"a62b8fdf7f62ef72","status":"draft","text":"Kirim"}
 {"key":"12568","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"12569","src":"ae7ee72f91782018","status":"draft","text":"Masukkan jumlah kiriman."}
@@ -3462,7 +3462,7 @@
 {"key":"12573","src":"55ac8cbae095aacc","status":"draft","text":"Hadiah"}
 {"key":"12574","src":"89713b9c9c1b8f65","status":"draft","text":"Terima"}
 {"key":"12579","src":"1e0269f27dadc77c","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi dan tidak akan menerima bayaran penuh. Lanjutkan transaksi?"}
-{"key":"12584","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"12584","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"12586","src":"7b4d35e45239a8ed","status":"draft","text":"Item yang Dijual"}
 {"key":"12588","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
 {"key":"12589","src":"ce41317962fe5e93","status":"draft","text":"Menjual <num(lnum1)> item"}
@@ -3513,7 +3513,7 @@
 {"key":"12783","src":"e24c1cac0ab0ed6b","status":"draft","text":"Dipersembahkan kepada para <sheet(ClassJob,lnum1,0)> berketerampilan istimewa, dan kepada semua yang bekerja keras membangkitkan tempat ini dari reruntuhan agar kita terus membubung ke angkasa."}
 {"key":"12784","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"12786","src":"1a1c5baf6066c811","status":"draft","text":"Dengan rasa terima kasih dari semua yang menginjakkan kaki di Firmament."}
-{"key":"12790","src":"7b790708ff1b1713","status":"draft","text":"Koleksi"}
+{"key":"12790","src":"7b790708ff1b1713","status":"draft","text":"Collection"}
 {"key":"13001","src":"b6080a3735c7aafe","status":"draft","text":"Sertifikasi Mentor"}
 {"key":"13003","src":"bbcb89ebbb3bed5c","status":"draft","text":"Kamu akan menerima sertifikasi mentor berikut:"}
 {"key":"13006","src":"19c31a0e78a3faee","status":"draft","text":"Mentor diharapkan untuk:<br>　・Memberi saran bermain kepada petualang baru.<br>　・Menjadi teladan sopan santun antarpemain.<br>　・Mengundang petualang baru ke Novice Network dan menjawab pertanyaan mereka di channel chat."}
@@ -3543,7 +3543,7 @@
 {"key":"13191","src":"392cd3e4541c7733","status":"draft","text":"Fungsi Bawaan: Gerak Maju/Mundur"}
 {"key":"13192","src":"3b21098feab265c4","status":"draft","text":"Fungsi Bawaan: Berbalik Kiri/Kanan"}
 {"key":"13193","src":"789faa5cd8b55ee8","status":"draft","text":"Fungsi Bawaan: Geser Kiri/Kanan"}
-{"key":"13194","src":"875c85793ad80b65","status":"draft","text":"Fungsi Bawaan: Hunus/Sarungkan Senjata"}
+{"key":"13194","src":"875c85793ad80b65","status":"draft","text":"Fungsi Bawaan: Hunus/Sarungkan Weapon"}
 {"key":"13195","src":"e10c1f537f68b924","status":"draft","text":"Fungsi Bawaan: Hotbar 1 - Slot 1"}
 {"key":"13196","src":"edb3162927719ffb","status":"draft","text":"Fungsi Bawaan: Hotbar 1 - Slot 2"}
 {"key":"13197","src":"f4b81847fa3875c6","status":"draft","text":"Fungsi Bawaan: Lompat"}
@@ -3633,7 +3633,7 @@
 {"key":"13507","src":"b053c961f2acb0b9","status":"draft","text":"Tas"}
 {"key":"13508","src":"3908a6ad1f6fe0bc","status":"draft","text":"Jml."}
 {"key":"13509","src":"a1226958dfa16e0e","status":"draft","text":"Item Diperlukan"}
-{"key":"13510","src":"4f9ccc6b42195a98","status":"draft","text":"Di toko serbaada ini, cabang dari Rowena's House of Splendors, hampir semua senjata, perlengkapan, dan item berguna yang bisa ditukar dengan Allagan tomestone dan token sejenisnya terkumpul di satu tempat. Luangkan waktu dan lihat-lihatlah!"}
+{"key":"13510","src":"4f9ccc6b42195a98","status":"draft","text":"Di toko serbaada ini, cabang dari Rowena's House of Splendors, hampir semua weapon, perlengkapan, dan item berguna yang bisa ditukar dengan Allagan tomestone dan token sejenisnya terkumpul di satu tempat. Luangkan waktu dan lihat-lihatlah!"}
 {"key":"13511","src":"fdf8a1ccd2e7ef8b","status":"draft","text":"Tidak ada item yang bisa ditampilkan."}
 {"key":"13512","src":"b8888f63018a69de","status":"draft","text":"Selamat datang di Sundry Splendors!"}
 {"key":"13513","src":"d56f80e9bd1a5612","status":"draft","text":"Pilih subkategori."}
@@ -3734,7 +3734,7 @@
 {"key":"13679","src":"852bde903283f00d","status":"draft","text":"Pose khusus aksesori tersedia lewat emote Change Pose."}
 {"key":"13682","src":"d4c378911f8dd6ef","status":"draft","text":"Tampilkan bantuan aksesori fashion."}
 {"key":"13726","src":"add78fcf05cd1521","status":"draft","text":"Aktifkan seret dan lepas mouse untuk mengurutkan daftar party."}
-{"key":"13727","src":"70c0948652529a1e","status":"draft","text":"Urutkan Daftar Party<br>Urutkan anggota party menurut urutan di Pengurutan Daftar Party pada Konfigurasi Karakter."}
+{"key":"13727","src":"70c0948652529a1e","status":"draft","text":"Urutkan Daftar Party<br>Urutkan anggota party menurut urutan di Pengurutan Daftar Party pada Character Configuration."}
 {"key":"13728","src":"a3817d45fade758e","status":"draft","text":"Ubah ke Party Satu World<br>Ubah party lintas World menjadi party satu World."}
 {"key":"13743","src":"62187dacdfba7ebc","status":"draft","text":"(Tautan peta tidak bisa dibuat)"}
 {"key":"13745","src":"c10cd01256831ffe","status":"draft","text":"Didapat dari <ennoun(Item,3,lnum3,1,1)> setelah meraih pencapaian “<sheet(Achievement,lnum4,1)>”.<br><levelpos(lnum2)> <head(<sheet(ObjStr,lnum1,0)>)>"}
@@ -3912,8 +3912,8 @@
 {"key":"14253","src":"fc3065f885326e6d","status":"draft","text":"EXP Pulau:"}
 {"key":"14256","src":"1735b383e0bd6895","status":"draft","text":"（-<kilo(lnum1,\\,)>/hari）"}
 {"key":"14258","src":"1d377f3455562363","status":"draft","text":"Kelola Hideaway"}
-{"key":"14259","src":"14d984d9b8a50966","status":"draft","text":"Log Crafting Sanctuary"}
-{"key":"14260","src":"742b89d7d0572b47","status":"draft","text":"Log Gathering Sanctuary"}
+{"key":"14259","src":"14d984d9b8a50966","status":"draft","text":"Sanctuary Crafting Log"}
+{"key":"14260","src":"742b89d7d0572b47","status":"draft","text":"Sanctuary Gathering Log"}
 {"key":"14261","src":"a1bc787c59c23cd6","status":"draft","text":"Kelola Minion"}
 {"key":"14262","src":"caa0d5a1bd120431","status":"draft","text":"Kelola Perabot"}
 {"key":"14263","src":"8dd65d0952ed144c","status":"draft","text":"Panduan"}
@@ -3926,7 +3926,7 @@
 {"key":"14272","src":"381b88844727be9e","status":"draft","text":" <if([lnum1>0],<num(lnum1)>-<num(lnum2)> jam, Tidak Ada)>"}
 {"key":"14273","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
 {"key":"14274","src":"1bb66ca14ca8795a","status":"draft","text":"Syarat"}
-{"key":"14275","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"14275","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"14276","src":"67e7c6e28e540b4f","status":"draft","text":"Bangun"}
 {"key":"14277","src":"91443de3a8ba18ed","status":"draft","text":"Renovasi"}
 {"key":"14278","src":"425da235f1da34bd","status":"draft","text":"Sedang Dibangun"}
@@ -3941,16 +3941,16 @@
 {"key":"14291","src":"7a27dfa0ebc75464","status":"draft","text":"<num(lnum1)> jam"}
 {"key":"14292","src":"11ee5cfefb1f4f1e","status":"draft","text":"Ada item di agenda ini yang sudah diproduksi. Yakin ingin menghapusnya?<br><br><colortype(506)><edgecolortype(507)>※Bahan yang sudah terpakai tidak akan dikembalikan.<edgecolortype(0)><colortype(0)>"}
 {"key":"14293","src":"42b6eb1d9c3dd1a7","status":"draft","text":"Bonus Efisiensi!"}
-{"key":"14294","src":"14d984d9b8a50966","status":"draft","text":"Log Crafting Sanctuary"}
+{"key":"14294","src":"14d984d9b8a50966","status":"draft","text":"Crafting Log Sanctuary"}
 {"key":"14296","src":"ee13f8f10f4161e2","status":"draft","text":"Peringatan: Kamu tidak akan bisa menerima semua item. Tetap lanjutkan?"}
 {"key":"14297","src":"5aff96b39d851a6a","status":"draft","text":"EXP Pulau"}
 {"key":"14299","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
 {"key":"14300","src":"b053c961f2acb0b9","status":"draft","text":"Tas"}
 {"key":"14301","src":"2a78025de6aae5e7","status":"draft","text":"Pilih"}
 {"key":"14302","src":"822bab8d41bca8d7","status":"draft","text":"Jumlah"}
-{"key":"14303","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"14303","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"14304","src":"57f64bf9715866ab","status":"draft","text":"Buat"}
-{"key":"14305","src":"742b89d7d0572b47","status":"draft","text":"Log Gathering Sanctuary"}
+{"key":"14305","src":"742b89d7d0572b47","status":"draft","text":"Gathering Log Sanctuary"}
 {"key":"14307","src":"13c1130f9240b338","status":"draft","text":"Bahan ini belum pernah dikumpulkan."}
 {"key":"14308","src":"e733499868394d0e","status":"draft","text":"Alat yang Diperlukan:"}
 {"key":"14309","src":"bbdffe25dc7d80cf","status":"draft","text":"Lokasi:"}
@@ -4031,14 +4031,14 @@
 {"key":"14630","src":"92a131b750323a67","status":"draft","text":"Wanita"}
 {"key":"14631","src":"01690421ac071646","status":"draft","text":"Bisa Diwarnai"}
 {"key":"14632","src":"7f60793d91af5b86","status":"draft","text":"Tidak Bisa Diwarnai"}
-{"key":"14633","src":"5af1fa99c654d161","status":"draft","text":"Senjata/Alat"}
-{"key":"14634","src":"9bb0aacc6d51f140","status":"draft","text":"Kepala"}
-{"key":"14635","src":"6ccaa6415b5ee449","status":"draft","text":"Isi"}
-{"key":"14636","src":"38557594d0fce7fe","status":"draft","text":"Kaki"}
-{"key":"14637","src":"c59e96abc48597b1","status":"draft","text":"Alas Kaki"}
-{"key":"14638","src":"6a88445bbf65f756","status":"draft","text":"Kalung"}
-{"key":"14639","src":"a532e980ae2f48eb","status":"draft","text":"Anting"}
-{"key":"14640","src":"b3f952e8b6787ce0","status":"draft","text":"Cincin"}
+{"key":"14633","src":"5af1fa99c654d161","status":"draft","text":"Weapons/Tools"}
+{"key":"14634","src":"9bb0aacc6d51f140","status":"draft","text":"Head"}
+{"key":"14635","src":"6ccaa6415b5ee449","status":"draft","text":"Body"}
+{"key":"14636","src":"38557594d0fce7fe","status":"draft","text":"Legs"}
+{"key":"14637","src":"c59e96abc48597b1","status":"draft","text":"Feet"}
+{"key":"14638","src":"6a88445bbf65f756","status":"draft","text":"Necklace"}
+{"key":"14639","src":"a532e980ae2f48eb","status":"draft","text":"Earrings"}
+{"key":"14640","src":"b3f952e8b6787ce0","status":"draft","text":"Ring"}
 {"key":"14641","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"14642","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"14643","src":"0e5ac288f266cf84","status":"draft","text":"Kunjungi Online Store"}
@@ -4131,7 +4131,7 @@
 {"key":"15127","src":"b330d6701b5520fa","status":"draft","text":"Kategori:"}
 {"key":"15128","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
 {"key":"15129","src":"4850b174b713d88c","status":"draft","text":"Diperlukan"}
-{"key":"15130","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"15130","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"15131","src":"f4830a1dae298044","status":"draft","text":"Jadwal"}
 {"key":"15135","src":"8e3f12ea1b1e087d","status":"draft","text":"Preset Agenda"}
 {"key":"15138","src":"33b93476cf597a33","status":"draft","text":"Waktu"}
@@ -4154,7 +4154,7 @@
 {"key":"15158","src":"bbfee0c173703f32","status":"draft","text":"Semua Season"}
 {"key":"15159","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
 {"key":"15160","src":"4850b174b713d88c","status":"draft","text":"Diperlukan"}
-{"key":"15161","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"15161","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"15162","src":"bb4d7a08f3514e11","status":"draft","text":"Kekurangan"}
 {"key":"15163","src":"7f112b69fa6f17db","status":"draft","text":"Tidak ada item yang diproduksi."}
 {"key":"15164","src":"d59dff48c98d626e","status":"draft","text":"Pasokan & Permintaan"}
@@ -4199,7 +4199,7 @@
 {"key":"15209","src":"e4eb18069d65aaa9","status":"draft","text":"Pakan"}
 {"key":"15211","src":"cfeb901d9015fc97","status":"draft","text":"Log Pengasuh"}
 {"key":"15212","src":"396c3cb18f811a18","status":"draft","text":"Beri Makan"}
-{"key":"15213","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"15213","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"15214","src":"a3b50c476732c740","status":"draft","text":"Keadaan"}
 {"key":"15216","src":"bda5d464459385f3","status":"draft","text":"Kapasitas: <num(lnum1)>/<num(lnum2)>"}
 {"key":"15217","src":"addcd362f09746cb","status":"draft","text":"Biaya Rawat Harian:"}
@@ -4240,7 +4240,7 @@
 {"key":"15265","src":"67328d3bde6ea676","status":"draft","text":"<head(<ennoun(BNpcName,3,lnum1,1,1)>)> akan dilepaskan dari padang rumput. Lanjutkan?<br><br><colortype(506)><edgecolortype(507)>※Hewan yang dilepaskan tidak bisa diambil kembali.<edgecolortype(0)><colortype(0)>"}
 {"key":"15266","src":"1ea17cdad1c471b6","status":"draft","text":"Perintis Penuh Semangat"}
 {"key":"15270","src":"8e37953d23daca5f","status":"draft","text":"Nilai"}
-{"key":"15271","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"15271","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"15272","src":"52d26f44d33fafa3","status":"draft","text":"Dialokasikan"}
 {"key":"15273","src":"93be4077241a5703","status":"draft","text":"Berlebih"}
 {"key":"15274","src":"5070436870f4496a","status":"draft","text":"Kamu tidak punya item yang bisa diekspor."}
@@ -4274,7 +4274,7 @@
 {"key":"15316","src":"d5aeabf1747ea88b","status":"draft","text":"Semua minion yang sedang berkeliaran di pulau akan dipanggil kembali. Lanjutkan?"}
 {"key":"15318","src":"3d15940d045b2b03","status":"draft","text":"Pilih Medan"}
 {"key":"15319","src":"6a4037fe19c224dd","status":"draft","text":"Pilih Minion"}
-{"key":"15321","src":"e0d40482d1040d0c","status":"draft","text":"Panduan Minion Pulau"}
+{"key":"15321","src":"e0d40482d1040d0c","status":"draft","text":"Island Minion Guide"}
 {"key":"15323","src":"49ba63e89af69e4d","status":"draft","text":"Gerakan"}
 {"key":"15324","src":"1dabd5131fa6e9e4","status":"draft","text":"Berjalan"}
 {"key":"15325","src":"b95006948ace61cd","status":"draft","text":"Beristirahat"}
@@ -4291,7 +4291,7 @@
 {"key":"15342","src":"4d62661d5d5ab316","status":"draft","text":"Izinkan yang berikut untuk masuk:"}
 {"key":"15343","src":"bd104d1b98d03227","status":"draft","text":"Teman"}
 {"key":"15344","src":"c64659eb9fdb5dc2","status":"draft","text":"Anggota Free Company"}
-{"key":"15345","src":"e6ca9d0036c8414d","status":"draft","text":"Anggota Party"}
+{"key":"15345","src":"e6ca9d0036c8414d","status":"draft","text":"Party Members"}
 {"key":"15346","src":"31e392d1c0378bec","status":"draft","text":"Terapkan"}
 {"key":"15347","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"15351","src":"15b61974b2707a7b","status":"draft","text":"Lokasi"}
@@ -4305,7 +4305,7 @@
 {"key":"15364","src":"f3a352f4c6de5fab","status":"draft","text":"Cabut dan Buang"}
 {"key":"15365","src":"57fd7a0cf33f2666","status":"draft","text":"Dipilih"}
 {"key":"15366","src":"e4c248a03faab25d","status":"draft","text":"Tinjau Manual"}
-{"key":"15367","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"15367","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"15370","src":"1687ee9b165cc600","status":"draft","text":"Kabin Paling Nyaman"}
 {"key":"15371","src":"055f5e0382001f09","status":"draft","text":"Panen Unggulan"}
 {"key":"15372","src":"720b65c3bde80a62","status":"draft","text":"Hewan Menggemaskan"}
@@ -4314,7 +4314,7 @@
 {"key":"15375","src":"7e994b8a10c27605","status":"draft","text":"Bahan yang Diperlukan"}
 {"key":"15377","src":"fd10a146e9625bfd","status":"draft","text":"Bahan"}
 {"key":"15378","src":"4850b174b713d88c","status":"draft","text":"Diperlukan"}
-{"key":"15379","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"15379","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"15380","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"15383","src":"9cde8b51ccc08976","status":"draft","text":"Atur Agenda Sesuai Pasokan & Permintaan"}
 {"key":"15385","src":"99358a00c5425d1b","status":"draft","text":"Klik di sini untuk mengubah mode ke <string(lstr1)>."}
@@ -4332,13 +4332,13 @@
 {"key":"15399","src":"c46826224a46b07a","status":"draft","text":"Perubahan Nilai"}
 {"key":"15440","src":"9bb0c82d4a03ebe4","status":"draft","text":"Tutup jendela tanpa memilih?<br><br><colortype(506)><edgecolortype(507)>Jendela ini bisa dibuka lagi lewat notifikasi selama masih dalam batas waktu.<edgecolortype(0)><colortype(0)>"}
 {"key":"15450","src":"486c47ad66a022c5","status":"draft","text":"Season baru telah dimulai, dan ada hadiah yang belum kamu ambil!<br><br>Bicaralah dengan Seasonal Quartermaster di Wolves' Den Pier untuk mengambil hadiah tier season lalu.<br><br><colortype(506)><edgecolortype(507)>Hadiah season lalu hanya tersedia sampai season saat ini berakhir.<edgecolortype(0)><colortype(0)>"}
-{"key":"15451","src":"af75a90f49860cc9","status":"draft","text":"Buka Peta"}
+{"key":"15451","src":"af75a90f49860cc9","status":"draft","text":"Buka Map"}
 {"key":"15452","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
 {"key":"15454","src":"b78bb30ede354b3c","status":"draft","text":"Gelombang panas datang dalam <num(lnum1)> detik!"}
 {"key":"15455","src":"e4d5d7e7c6fe84e9","status":"draft","text":"Terik gurun makin menyengat!"}
-{"key":"15463","src":"e36f8240bc1c3173","status":"draft","text":"Sistem Pemindahan Senjata<br>Mengisi Daya"}
-{"key":"15464","src":"cca5717a4f6a2e20","status":"draft","text":"Senjata Dikerahkan!"}
-{"key":"15465","src":"d26cc787e0f22573","status":"draft","text":"Sistem Pemindahan Senjata<br>Dinonaktifkan"}
+{"key":"15463","src":"e36f8240bc1c3173","status":"draft","text":"Sistem Pemindahan Weapon<br>Mengisi Daya"}
+{"key":"15464","src":"cca5717a4f6a2e20","status":"draft","text":"Weapon Dikerahkan!"}
+{"key":"15465","src":"d26cc787e0f22573","status":"draft","text":"Sistem Pemindahan Weapon<br>Dinonaktifkan"}
 {"key":"15474","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"15475","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"15476","src":"ae3dc03761f984b5","status":"draft","text":"Tampilkan bantuan Potret Anggota Party."}
@@ -4464,14 +4464,14 @@
 {"key":"15670","src":"5cd261bcc680ffda","status":"draft","text":"Batalkan Semua Pilihan"}
 {"key":"15671","src":"eebdd24a77d9ad32","status":"draft","text":"Konfirmasi"}
 {"key":"15672","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"15700","src":"5a1d710b46cdefdd","status":"draft","text":" Make Another Manderville (Buat Senjata)"}
-{"key":"15701","src":"6f65078c90e6e619","status":"draft","text":" The Next Mander-level (Tingkatkan Senjata)"}
+{"key":"15700","src":"5a1d710b46cdefdd","status":"draft","text":" Make Another Manderville (Buat Weapon)"}
+{"key":"15701","src":"6f65078c90e6e619","status":"draft","text":" The Next Mander-level (Tingkatkan Weapon)"}
 {"key":"15702","src":"8922c31126605d16","status":"draft","text":" A Dedicated Tool (Peningkatan ke-1)"}
 {"key":"15703","src":"3f113ca602379426","status":"draft","text":" An Adaptive Tool (Peningkatan ke-2)"}
-{"key":"15704","src":"ec8ec960fbde329c","status":"draft","text":" In Need of Adjustment (Tempa Ulang Senjata)"}
+{"key":"15704","src":"ec8ec960fbde329c","status":"draft","text":" In Need of Adjustment (Tempa Ulang Weapon)"}
 {"key":"15705","src":"cdbb9766cd5994c6","status":"draft","text":" A Tool of Her Own (Peningkatan ke-3)"}
 {"key":"15706","src":"91a497f7e096b933","status":"draft","text":" A Tool without Compare (Peningkatan ke-4)"}
-{"key":"15707","src":"30283badd27f34f9","status":"draft","text":" Positively Mandervillous (Sempurnakan Senjata)"}
+{"key":"15707","src":"30283badd27f34f9","status":"draft","text":" Positively Mandervillous (Sempurnakan Weapon)"}
 {"key":"15708","src":"1b9d1a9baa1bf296","status":"draft","text":" A Tool for the Ages (Peningkatan ke-5)"}
 {"key":"15709","src":"c9d0737ec3c5e3be","status":"draft","text":" Stand Tool, My Friend (Peningkatan Akhir)"}
 {"key":"15730","src":"2604d337dc134f1e","status":"draft","text":"Tidak Ditentukan"}
@@ -4611,7 +4611,7 @@
 {"key":"16041","src":"1af88633bb774667","status":"draft","text":"Varian Warna"}
 {"key":"16043","src":"954b7d52f5891aaf","status":"draft","text":"Coba Pakai"}
 {"key":"16044","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
-{"key":"16050","src":"af854ac129ca6190","status":"draft","text":"Aksesori Wajah"}
+{"key":"16050","src":"af854ac129ca6190","status":"draft","text":"Facewear"}
 {"key":"16236","src":"327cfdde0b105f3a","status":"draft","text":"Apartemen dan kamar pribadi tidak bisa direnovasi atau dipindahkan."}
 {"key":"16237","src":"fad35b0985289348","status":"draft","text":"Tambah ke Favorit (<num(lnum1)>/<num(lnum2)>)"}
 {"key":"16238","src":"fad35b0985289348","status":"draft","text":"Tambah ke Favorit (<num(lnum1)>/<num(lnum2)>)"}
@@ -4790,7 +4790,7 @@
 {"key":"16769","src":"0f00f7a700ed5acd","status":"draft","text":"Gold Star: <kilo(lnum1,\\,)> ke atas (<if([lnum2>0],Tercapai,Belum Tercapai)>)"}
 {"key":"16771","src":"dc5de165c7a32aa4","status":"draft","text":"Gold Star: Sisa minimal <num(lnum1)>:<sec(lnum2)> (<if([lnum3>0],Tercapai,Belum Tercapai)>)"}
 {"key":"16772","src":"a7868f134c43fd09","status":"draft","text":"Silver Star: Sisa minimal <num(lnum1)>:<sec(lnum2)>"}
-{"key":"16773","src":"35c022c97b421bc6","status":"draft","text":"Tampilkan di Peta"}
+{"key":"16773","src":"35c022c97b421bc6","status":"draft","text":"Tampilkan di Map"}
 {"key":"16774","src":"505d1ad3a739e558","status":"draft","text":"Mulai"}
 {"key":"16775","src":"4a20801120d7c2b0","status":"draft","text":"Syarat berikut belum terpenuhi:"}
 {"key":"16776","src":"bc188a57dd5e7b0e","status":"draft","text":"<sheet(ClassJobCategory,lnum2,0)> level <num(lnum1)> ke atas"}
@@ -4860,7 +4860,7 @@
 {"key":"16867","src":"291a057389796839","status":"draft","text":"<colortype(508)><edgecolortype(509)>Sinkron Quest<edgecolortype(0)><colortype(0)>"}
 {"key":"16868","src":"09de8f2bfeec6e65","status":"draft","text":"Mulai misi terpilih?"}
 {"key":"16869","src":"7f03961589130d53","status":"draft","text":"Mundur dan lepaskan posisimu sebagai pilot?<br><br><colortype(500)><edgecolortype(501)>※Lamaran pilotmu tetap akan hangus meski kamu mundur.<edgecolortype(0)><colortype(0)>"}
-{"key":"16870","src":"f41daa1a3f7c2ef0","status":"draft","text":"Pendaftaran Pencari Duty masih berjalan. Yakin ingin mengajukan lamaran pilot?<br><br><colortype(500)><edgecolortype(501)>※Pendaftaran akan dibatalkan jika kamu terpilih sebagai pilot.<edgecolortype(0)><colortype(0)>"}
+{"key":"16870","src":"f41daa1a3f7c2ef0","status":"draft","text":"Pendaftaran Duty Finder masih berjalan. Yakin ingin mengajukan lamaran pilot?<br><br><colortype(500)><edgecolortype(501)>※Pendaftaran akan dibatalkan jika kamu terpilih sebagai pilot.<edgecolortype(0)><colortype(0)>"}
 {"key":"16871","src":"a22f7b3880d4cee4","status":"draft","text":"Misi Berurutan"}
 {"key":"16872","src":"0387bb2268e3741e","status":"draft","text":"Misi Terbatas Waktu"}
 {"key":"16873","src":"f476fcf7877d25d2","status":"draft","text":"Misi Terbatas Cuaca"}
@@ -4902,7 +4902,7 @@
 {"key":"16927","src":"ef6691545d2c5523","status":"draft","text":"Standar"}
 {"key":"16930","src":"b67336545f21e8a3","status":"draft","text":"Sukses Harian: <num(lnum1)> poin"}
 {"key":"16931","src":"06a18d01a1d3c0ff","status":"draft","text":"Kamu telah menyelesaikan semua sukses harian."}
-{"key":"16932","src":"be176b0015c424b7","status":"draft","text":"Peta"}
+{"key":"16932","src":"be176b0015c424b7","status":"draft","text":"Map"}
 {"key":"16933","src":"3a082e30b2b23adb","status":"draft","text":"Lamaran Pilot Menunggu"}
 {"key":"16934","src":"7bac0609a8929c3e","status":"draft","text":"Tukar <ennoun(Item,3,lnum1,1,1)> untuk mengundi Big Bang fortune sekali lagi?<br>(Sisa tiket: <num(lnum2)>)"}
 {"key":"16935","src":"31ccc950a5118ef5","status":"draft","text":"Informasi Cosmic Research"}
@@ -4982,13 +4982,13 @@
 {"key":"17041","src":"0b44b40ec9d2a252","status":"draft","text":"※The Final Verse dan The Final Verse (Quantum) tidak dihitung."}
 {"key":"17042","src":"a8a4492dc44b8969","status":"draft","text":"Selesaikan <num(lnum8)> <if([lnum2==29],skirmish,FATE)> <if([lnum5==27],di Bozjan southern front,di Zadnor)>."}
 {"key":"17043","src":"a053554691198f99","status":"draft","text":"Selesaikan <sheet(PublicContent,lnum5,3)> <num(lnum8)> kali.<br>※Delubrum Reginae (Savage) tidak dihitung."}
-{"key":"17053","src":"0c67c4f0b18ca44d","status":"draft","text":"Atur pengaturan penutup kepala."}
-{"key":"17054","src":"9f87a76aa8013283","status":"draft","text":"Tampilkan telinga di luar penutup kepala (hanya item tertentu)."}
+{"key":"17053","src":"0c67c4f0b18ca44d","status":"draft","text":"Atur pengaturan headgear."}
+{"key":"17054","src":"9f87a76aa8013283","status":"draft","text":"Tampilkan telinga di luar headgear (hanya item tertentu)."}
 {"key":"17093","src":"afc3b7d6bd900bf1","status":"draft","text":"Pilih apakah role DPS ditampilkan dengan satu ikon yang sama, atau dibedakan antara melee dan ranged DPS."}
 {"key":"17094","src":"e794146f02a157fc","status":"draft","text":"Menyorot ikon role tertentu saat meninjau papan strategi.<br>Pengaturan ini berlaku untuk semua papan strategi. Ikon role hanya disorot jika sudah dipasang di papan yang ditinjau."}
 {"key":"17095","src":"dc937b59892604f5","status":"draft","text":"Tidak Ada"}
 {"key":"17096","src":"74421599e13c9ba1","status":"draft","text":"Class/Job-mu"}
-{"key":"17097","src":"a4c2537dfccf4724","status":"draft","text":"Papan Strategi Baru"}
+{"key":"17097","src":"a4c2537dfccf4724","status":"draft","text":"Strategy Board Baru"}
 {"key":"17098","src":"c75ba8074400aff6","status":"draft","text":"Folder Baru"}
 {"key":"17099","src":"6ecc3df6bffdd06c","status":"draft","text":"Pindahkan"}
 {"key":"17136","src":"d2bb1cb3a0051024","status":"draft","text":"1 Baris"}
@@ -5025,23 +5025,23 @@
 {"key":"17185","src":"6afa85404660ce38","status":"draft","text":"Skor Cosmic Class"}
 {"key":"17186","src":"69f2409d5c680009","status":"draft","text":"Poin Tool Mastery"}
 {"key":"17202","src":"b51ef347f7de2126","status":"draft","text":"Stage baru telah ditambahkan ke Gold<br>Saucer Active Time Event “Air Force One”!<br><br>Seiring penambahan ini, jadwal GATE<br>juga diperbarui. Untuk rinciannya, bicaralah<br>dengan Gold Saucer Attendant di Entrance<br>Square."}
-{"key":"17210","src":"d7b96d47da8eca35","status":"draft","text":"Pilih apakah Panel Perintah tetap terbuka atau tertutup otomatis saat perintah di dalamnya dijalankan."}
-{"key":"17211","src":"4e369aab62036610","status":"draft","text":"Pilih apakah Panel Perintah terbuka di posisi kursor mouse-mu."}
-{"key":"17212","src":"9feef306c5c9bb52","status":"draft","text":"Kunci perintah yang ada di Panel Perintah agar tidak bisa dipindahkan."}
-{"key":"17213","src":"83b8f143214d1b53","status":"draft","text":"Atur rona jendela Panel Perintah."}
-{"key":"17214","src":"3d56d6c15fc4138a","status":"draft","text":"Pintasan bisa didaftarkan ke hotbar untuk langsung membuka tab tertentu di Panel Perintah."}
-{"key":"17215","src":"764d5862a64783ea","status":"draft","text":"Panel Perintah (<num(lnum1)>)"}
-{"key":"17216","src":"521e61c9be84922b","status":"draft","text":"Pilih apakah Panel Perintah terbuka di tab yang terakhir digunakan."}
+{"key":"17210","src":"d7b96d47da8eca35","status":"draft","text":"Pilih apakah Command Panel tetap terbuka atau tertutup otomatis saat perintah di dalamnya dijalankan."}
+{"key":"17211","src":"4e369aab62036610","status":"draft","text":"Pilih apakah Command Panel terbuka di posisi kursor mouse-mu."}
+{"key":"17212","src":"9feef306c5c9bb52","status":"draft","text":"Kunci perintah yang ada di Command Panel agar tidak bisa dipindahkan."}
+{"key":"17213","src":"83b8f143214d1b53","status":"draft","text":"Atur rona jendela Command Panel."}
+{"key":"17214","src":"3d56d6c15fc4138a","status":"draft","text":"Pintasan bisa didaftarkan ke hotbar untuk langsung membuka tab tertentu di Command Panel."}
+{"key":"17215","src":"764d5862a64783ea","status":"draft","text":"Command Panel (<num(lnum1)>)"}
+{"key":"17216","src":"521e61c9be84922b","status":"draft","text":"Pilih apakah Command Panel terbuka di tab yang terakhir digunakan."}
 {"key":"17217","src":"ada66920a96f1fe5","status":"draft","text":"Tutup jendela dan buang semua perubahan tanpa menyimpan?"}
-{"key":"17218","src":"a0db2347e5f684c0","status":"draft","text":"Pengaturan Panel Perintah"}
-{"key":"17220","src":"29a81ac537d74f7c","status":"draft","text":"Perbaiki Semua Inventaris"}
-{"key":"17221","src":"14604d46630b794a","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventaris, Peti Perlengkapan, dan yang sedang dipakai, dengan bahan berikut?<br><br><string(lstr1)>"}
+{"key":"17218","src":"a0db2347e5f684c0","status":"draft","text":"Pengaturan Command Panel"}
+{"key":"17220","src":"29a81ac537d74f7c","status":"draft","text":"Perbaiki Semua Inventory"}
+{"key":"17221","src":"14604d46630b794a","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventaris, Armoury Chest, dan yang sedang dipakai, dengan bahan berikut?<br><br><string(lstr1)>"}
 {"key":"17222","src":"d0a3edb6601845ff","status":"draft","text":"Progres Perbaikan"}
 {"key":"17224","src":"292c06f0045a45d0","status":"draft","text":"Kategori"}
 {"key":"17226","src":"7cce7124538c24e4","status":"draft","text":"Perbaikan selesai."}
 {"key":"17227","src":"6231b079381cbeeb","status":"draft","text":"Batalkan Perbaikan"}
 {"key":"17228","src":"7d9eb7acb13e2462","status":"draft","text":"Tutup"}
-{"key":"17229","src":"ad233d1c239f0988","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventaris, Peti Perlengkapan, dan yang sedang dipakai, dengan biaya <kilo(lnum1,\\,)> gil?"}
+{"key":"17229","src":"ad233d1c239f0988","status":"draft","text":"Perbaiki sebanyak mungkin item, termasuk yang ada di inventaris, Armoury Chest, dan yang sedang dipakai, dengan biaya <kilo(lnum1,\\,)> gil?"}
 {"key":"17250","src":"1ec175f2e00b25f0","status":"draft","text":"Phantom job baru tersedia di Occult Crescent: South Horn.<br>Item baru juga bisa dibeli dari Expedition Antiquarian.<br>Selain itu, menyelaraskan diri dengan semua Aethernet shard di Tuliyollal kini membuka phantom village sebagai tujuan Aethernet."}
 {"key":"17254","src":"d2452caeb75280a1","status":"draft","text":"Prioritas Forked Tower"}
 {"key":"17399","src":"96a2febc385a91b8","status":"draft","text":"Mengunduh data bersama..."}
@@ -5080,11 +5080,11 @@
 {"key":"17506","src":"1df5062dae940fa2","status":"draft","text":"Aurora terlihat dalam <num(lnum1)> detik!"}
 {"key":"17507","src":"7d6e069312fb8ac5","status":"draft","text":"Aurora memenuhi langit!"}
 {"key":"17527","src":"28ecddc6a8e92691","status":"draft","text":"Pilih folder tujuan untuk papan strategi “<string(lstr1)>”."}
-{"key":"17528","src":"89f8716c7e6d9add","status":"draft","text":"Pindahkan Papan Strategi"}
+{"key":"17528","src":"89f8716c7e6d9add","status":"draft","text":"Pindahkan Strategy Board"}
 {"key":"17570","src":"74e6b69f070bd423","status":"draft","text":"Pelajari tentang custom delivery."}
 {"key":"17580","src":"a69c4dece144a46e","status":"draft","text":"Penyimpanan"}
-{"key":"17581","src":"c00a0ec37fe95916","status":"draft","text":"Peti Perlengkapan"}
-{"key":"17582","src":"758f487fe8e9fcc5","status":"draft","text":"Inventaris"}
+{"key":"17581","src":"c00a0ec37fe95916","status":"draft","text":"Armoury Chest"}
+{"key":"17582","src":"758f487fe8e9fcc5","status":"draft","text":"Inventory"}
 {"key":"17583","src":"05fc8ef091da85a4","status":"draft","text":"Tipe Penyimpanan"}
 {"key":"17800","src":"259f47fe9dfd45e7","status":"draft","text":"<switch(lnum1,Team Astra,Team Umbra)> menuntaskan aetherometer!"}
 {"key":"17822","src":"f83ea3346d83364d","status":"draft","text":"MGC Saat Ini"}
@@ -5109,7 +5109,7 @@
 {"key":"17851","src":"93aaa8b26098a2c0","status":"draft","text":"Terapkan Pengaturan Nama Tampilan ke Nama Karakter"}
 {"key":"17852","src":"cd0da231570e2a90","status":"draft","text":"Sisa Waktu: <num(lnum1)>:<sec(lnum2)>"}
 {"key":"17853","src":"fc6e4a408d56be96","status":"draft","text":"Keluar"}
-{"key":"17854","src":"ab455d3d5180d9e1","status":"draft","text":"Keluar dari <string(lstr1)>?<br><colortype(508)><edgecolortype(509)>※Jika meninggalkan permainan, kamu tidak menerima hadiah apa pun dan bisa terkena penalti Pencari Duty.<edgecolortype(0)><colortype(0)>"}
+{"key":"17854","src":"ab455d3d5180d9e1","status":"draft","text":"Keluar dari <string(lstr1)>?<br><colortype(508)><edgecolortype(509)>※Jika meninggalkan permainan, kamu tidak menerima hadiah apa pun dan bisa terkena penalti Duty Finder.<edgecolortype(0)><colortype(0)>"}
 {"key":"17856","src":"85677b544491c42b","status":"draft","text":"Menukar item dye"}
 {"key":"17857","src":"19766ed6ccb2f4a3","status":"draft","text":"Batal"}
 {"key":"17858","src":"aa521f517d08735b","status":"draft","text":"Batalkan penukaran item dye?"}
@@ -5177,9 +5177,9 @@
 {"key":"101058","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
 {"key":"101059","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
 {"key":"101060","src":"063c85e3e90b2afd","status":"draft","text":"<icon2(10)> Subperintah  <icon2(9)> Kembali"}
-{"key":"101061","src":"58f73aae800fe86c","status":"draft","text":"<icon2(8)> Pindah ke Peti Perlengkapan  <icon2(10)> Subperintah"}
+{"key":"101061","src":"58f73aae800fe86c","status":"draft","text":"<icon2(8)> Pindah ke Armoury Chest  <icon2(10)> Subperintah"}
 {"key":"101062","src":"def03fc2f53f65f2","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori"}
-{"key":"101063","src":"e78cc19527d14669","status":"draft","text":"<icon2(8)> Pindah ke Inventaris  <icon2(12)><icon2(13)> Ganti Kategori"}
+{"key":"101063","src":"e78cc19527d14669","status":"draft","text":"<icon2(8)> Pindah ke Inventory  <icon2(12)><icon2(13)> Ganti Kategori"}
 {"key":"101064","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
 {"key":"101065","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
 {"key":"101066","src":"7c596b9a7c377879","status":"draft","text":"<icon2(10)> Subperintah  <icon2(12)><icon2(13)> Ganti Kategori  <icon2(9)> Kembali"}
@@ -5220,7 +5220,7 @@
 {"key":"101102","src":"2b1faa31ed3a4641","status":"draft","text":"<icon2(10)> Subperintah  <icon2(11)> Lihat Set"}
 {"key":"101103","src":"1010a31764d78b96","status":"draft","text":"<icon2(8)> Tampilkan Lokasi"}
 {"key":"101104","src":"ed0e886b67c86a84","status":"draft","text":"<icon2(23)> Gulir Peta"}
-{"key":"101105","src":"5a62b81f0f0e0814","status":"draft","text":"<icon2(23)> Gulir Peta  <icon2(8)> Panduan Ikan"}
+{"key":"101105","src":"5a62b81f0f0e0814","status":"draft","text":"<icon2(23)> Gulir Peta  <icon2(8)> Fish Guide"}
 {"key":"101106","src":"1c256b947e3c2ae3","status":"draft","text":"<icon2(19)> Pilih"}
 {"key":"101107","src":"49fe47926f5921f3","status":"draft","text":"<icon2(1)> Pilih Log  <icon2(2)> Ganti Tab  <icon2(11)> Perbesar Log"}
 {"key":"101108","src":"a17d136ee20520ce","status":"draft","text":"<icon2(1)> Pilih Log  <icon2(11)> Pulihkan Ukuran Log"}
@@ -5230,7 +5230,7 @@
 {"key":"101112","src":"a207018f58e36ddb","status":"draft","text":"<icon(13)>+<icon(20)> Geser <icon2(14)><icon2(15)> Putar <icon2(10)> Subperintah <icon2(11)> <if(lnum1,Aktifkan Grid Snap,Nonaktifkan Grid Snap)>"}
 {"key":"101113","src":"1a30aef5b2399659","status":"draft","text":"<icon(13)>+<icon(20)> Geser <icon2(14)><icon2(15)> Putar <icon2(10)> Subperintah <icon2(11)> <if(lnum1,Aktifkan Grid Snap,Nonaktifkan Grid Snap)> <icon2(12)>＋<icon2(11)> <if(lnum2,Aktifkan Penempatan di Meja,Nonaktifkan Penempatan di Meja)>"}
 {"key":"101114","src":"427c6c165f4750ca","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Lihat Perabot"}
-{"key":"101115","src":"506874c08e625f37","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Inventaris"}
+{"key":"101115","src":"506874c08e625f37","status":"draft","text":"<icon2(10)> Subperintah <icon2(11)> Inventory"}
 {"key":"101116","src":"2eb930fe9024563d","status":"draft","text":"<icon2(11)> Pindahkan"}
 {"key":"101117","src":"abe5ac6662c1dd67","status":"draft","text":"<icon2(20)> Pindahkan <icon2(25)> Putar <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
 {"key":"101118","src":"0c22435386ef77ea","status":"draft","text":"<icon2(10)> Subperintah Perlengkapan  <icon2(20)> Geser <icon2(25)> Putar  <icon2(12)>＋<icon2(24)> Perbesar/Perkecil"}
@@ -5396,7 +5396,7 @@
 {"key":"102442","src":"88796f183e8c3a28","status":"draft","text":"Quest Harian"}
 {"key":"102444","src":"8c35743d3645cfdf","status":"draft","text":"Sisa Jatah Hari Ini: <num(lnum1)>"}
 {"key":"102446","src":"1e4720a37c6cb465","status":"draft","text":"Obrolan Ringan"}
-{"key":"102453","src":"eda38f24b06e4e59","status":"draft","text":"Skill & Pasif"}
+{"key":"102453","src":"eda38f24b06e4e59","status":"draft","text":"Actions & Traits"}
 {"key":"102454","src":"e0cebe38d05e711c","status":"draft","text":"Rank PvP: "}
 {"key":"102456","src":"16add49d491da4e6","status":"draft","text":"Berikutnya: <if([lnum2>0],<num(lnum1)>/<num(lnum2)>,<-->/<-->)>"}
 {"key":"102457","src":"ed87bb306b635ff8","status":"draft","text":"Action Point Tersedia"}

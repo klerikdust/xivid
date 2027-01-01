@@ -253,15 +253,15 @@
 {"key":"683","src":"4d4f39af99022253","status":"draft","text":"Item itu tidak ada di daftar keinginanmu."}
 {"key":"684","src":"f64585677ba26fad","status":"draft","text":"Daftar keinginanmu sudah kosong."}
 {"key":"685","src":"955033be88868683","status":"draft","text":"Untuk memakai <ennoun(Item,3,lnum3,1,1)>, ganti dulu class-mu ke <sheet(ClassJob,lnum4,0)>."}
-{"key":"686","src":"78be376111d5e296","status":"draft","text":"Tidak bisa mengganti job ke <sheet(ClassJob,lnum2,0)>. Ganti class-mu ke <sheet(ClassJob,lnum3,0)> dan pakai senjata yang bisa digunakan <sheet(ClassJob,lnum2,0)>."}
+{"key":"686","src":"78be376111d5e296","status":"draft","text":"Tidak bisa mengganti job ke <sheet(ClassJob,lnum2,0)>. Ganti class-mu ke <sheet(ClassJob,lnum3,0)> dan pakai weapon yang bisa digunakan <sheet(ClassJob,lnum2,0)>."}
 {"key":"688","src":"bedc36906180969e","status":"draft","text":"Skill PvP tidak bisa dipulihkan ke bawaan di area PvP."}
-{"key":"689","src":"2b5f250aa47cac29","status":"draft","text":"Senjata tidak bisa diganti saat ini."}
+{"key":"689","src":"2b5f250aa47cac29","status":"draft","text":"Weapon tidak bisa diganti saat ini."}
 {"key":"690","src":"d2269f7878ebd990","status":"draft","text":"/tell tidak tersedia saat terikat duty."}
 {"key":"691","src":"65c41c61c7dc7ace","status":"draft","text":"Penerima sedang terikat duty dan tidak bisa menerima /tell."}
 {"key":"692","src":"e433b31d4c37aee0","status":"draft","text":"Tidak bisa mengganti ke job. Perlengkapan khusus class sedang dipakai."}
 {"key":"693","src":"12dcb1801fe03cc8","status":"draft","text":"Tidak bisa mengganti job. Perlengkapan khusus job sedang dipakai."}
 {"key":"694","src":"be30e71c890f0dd9","status":"draft","text":"Tidak bisa mengganti job. Kamu tidak punya soul crystal yang sesuai."}
-{"key":"695","src":"7ea44aa81d397138","status":"draft","text":"Tidak bisa terhubung ke server Pencari Duty. Coba lagi nanti."}
+{"key":"695","src":"7ea44aa81d397138","status":"draft","text":"Tidak bisa terhubung ke server Duty Finder. Coba lagi nanti."}
 {"key":"696","src":"94ef50aedf81e3bc","status":"draft","text":"Tidak bisa masuk ke duty. Kembali ke layar judul. （<num(lnum1)>）"}
 {"key":"697","src":"7b3f21f5aa74f1a4","status":"draft","text":"Gear set tidak bisa diedit saat ini."}
 {"key":"702","src":"e746f4f2a4eee0db","status":"draft","text":"Tidak bisa dipakai di slot itu."}
@@ -271,19 +271,19 @@
 {"key":"706","src":"020d59877b1be0a9","status":"draft","text":"Hanya bisa dipakai karakter wanita."}
 {"key":"707","src":"be3dacb69b1c8f35","status":"draft","text":"Level tidak cukup tinggi untuk memakainya."}
 {"key":"708","src":"1cdd0134eb3d2d5f","status":"draft","text":"Perlengkapan tidak bisa diganti sekarang."}
-{"key":"709","src":"954ff72d07b1f67f","status":"draft","text":"Perlengkapan tidak bisa diganti. Ruang Peti Perlengkapan tidak cukup."}
-{"key":"710","src":"713b6319bfffb17d","status":"draft","text":"Pakai senjata main hand dulu."}
-{"key":"711","src":"302efe4f85d1b8b6","status":"draft","text":"Senjata tidak bisa dilepas."}
+{"key":"709","src":"954ff72d07b1f67f","status":"draft","text":"Perlengkapan tidak bisa diganti. Ruang Armoury Chest tidak cukup."}
+{"key":"710","src":"713b6319bfffb17d","status":"draft","text":"Pakai weapon main hand dulu."}
+{"key":"711","src":"302efe4f85d1b8b6","status":"draft","text":"Weapon tidak bisa dilepas."}
 {"key":"712","src":"c4d7ed4f0e9ee7f9","status":"draft","text":"Pakaian dalam tidak bisa dilepas."}
 {"key":"713","src":"f2cf3be6bd64b739","status":"draft","text":"Tidak bisa memakai <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"714","src":"1a8a503f44c18fc6","status":"draft","text":"Tidak bisa dipakai. Kamu belum membuka class itu."}
 {"key":"715","src":"59c2b29e8d610cfa","status":"draft","text":"Item tidak bisa dipindahkan. Coba lagi. (Menyinkronkan dengan server...)"}
 {"key":"716","src":"fc971d20c04c46d6","status":"draft","text":"Item tidak bisa dipindahkan. Coba lagi. (Membaca data...)"}
-{"key":"717","src":"aad8588cb012ff2f","status":"draft","text":"Gear set ini tidak punya senjata main hand."}
+{"key":"717","src":"aad8588cb012ff2f","status":"draft","text":"Gear set ini tidak punya weapon main hand."}
 {"key":"718","src":"a7e1b2e9809cffa9","status":"draft","text":"Gear set ini tidak punya celana dalam."}
 {"key":"719","src":"b9928682708123dc","status":"draft","text":"Gear set ini tidak punya kaus dalam."}
 {"key":"721","src":"b2a1ba22dd644812","status":"draft","text":"Tumpukan tidak bisa dibagi."}
-{"key":"722","src":"0b27ada9072aa21d","status":"draft","text":"Class tidak bisa diganti. Ruang Peti Perlengkapan tidak cukup."}
+{"key":"722","src":"0b27ada9072aa21d","status":"draft","text":"Class tidak bisa diganti. Ruang Armoury Chest tidak cukup."}
 {"key":"725","src":"2723d7ff5487a471","status":"draft","text":"Perintah <string(lstr1)> tidak ada."}
 {"key":"726","src":"efc25bc7988b5273","status":"draft","text":"Perintah “<string(lstr1)>” tidak tersedia saat ini."}
 {"key":"727","src":"e837470ba74dd4ca","status":"draft","text":"Kamu tidak bisa meninggalkan area ini."}
@@ -296,36 +296,36 @@
 {"key":"741","src":"86ef0856ebd9c516","status":"draft","text":"Kamu tidak bisa menjual item lagi saat ini."}
 {"key":"742","src":"4e499c1d5d89f15b","status":"draft","text":"Kamu tidak bisa menjual item ini."}
 {"key":"746","src":"442d34dbc1700310","status":"draft","text":"Item yang kondisinya tidak sempurna tidak bisa dijual."}
-{"key":"747","src":"31de6e7c440dc185","status":"draft","text":"Perlengkapan tidak bisa dilepas. Ruang Peti Perlengkapan tidak cukup."}
+{"key":"747","src":"31de6e7c440dc185","status":"draft","text":"Perlengkapan tidak bisa dilepas. Ruang Armoury Chest tidak cukup."}
 {"key":"749","src":"ec3992dc88b32e7d","status":"draft","text":"Pesanmu tidak terdengar. Tunggu dulu sebelum menggunakan /tell, /say, /yell, atau /shout lagi."}
 {"key":"752","src":"58dc39428c51f603","status":"draft","text":"Perlengkapan Grand Company ini tidak bisa dipakai."}
 {"key":"753","src":"2a2abb214a8eb635","status":"draft","text":"Emote tidak bisa digunakan. Kamu bukan lagi anggota Grand Company yang bersangkutan."}
 {"key":"754","src":"7e780112fd24700c","status":"draft","text":"Server sangat padat, sehingga kamu tidak bisa meninggalkan area ini. Coba lagi nanti."}
-{"key":"759","src":"959ada81602a027e","status":"draft","text":"“<string(lstr1)>” tidak bisa dipakai. Ruang Peti Perlengkapan tidak cukup."}
+{"key":"759","src":"959ada81602a027e","status":"draft","text":"“<string(lstr1)>” tidak bisa dipakai. Ruang Armoury Chest tidak cukup."}
 {"key":"760","src":"5fcf17b0706fc50c","status":"draft","text":"“<string(lstr1)>” tidak bisa dipakai. Ada item yang hilang."}
-{"key":"762","src":"79d154d48f1693dc","status":"draft","text":"Perlengkapan sebelumnya tidak bisa dipulihkan. Ruang Peti Perlengkapan tidak cukup."}
+{"key":"762","src":"79d154d48f1693dc","status":"draft","text":"Perlengkapan sebelumnya tidak bisa dipulihkan. Ruang Armoury Chest tidak cukup."}
 {"key":"763","src":"0f023fe2ed4f141d","status":"draft","text":"Perlengkapan sebelumnya tidak bisa dipulihkan. Ada item yang hilang."}
 {"key":"765","src":"d0ab09912d4d4f78","status":"draft","text":"Gear set tidak bisa dipakai."}
 {"key":"766","src":"31c18b78d0987dd7","status":"draft","text":"Tidak bisa membuat gear set baru."}
 {"key":"767","src":"31f8b8d1726d2bdc","status":"draft","text":"Tidak bisa membuat gear set baru. Tidak ada slot tersisa."}
 {"key":"768","src":"e5d4bdcf0c40bfd8","status":"draft","text":"Tidak bisa menghapus gear set."}
 {"key":"769","src":"c4b47668edc1bbbf","status":"draft","text":"Tidak bisa memuat gear set."}
-{"key":"785","src":"ccead653bb96c635","status":"draft","text":"Peti Perlengkapanmu penuh."}
-{"key":"786","src":"148ab5db47567125","status":"draft","text":"Hanya perlengkapan yang bisa dimasukkan ke Peti Perlengkapan."}
-{"key":"787","src":"f99a371d1bff4f4f","status":"draft","text":"Perlengkapan harus dimasukkan ke slot Peti Perlengkapan yang sesuai."}
+{"key":"785","src":"ccead653bb96c635","status":"draft","text":"Armoury Chest-mu penuh."}
+{"key":"786","src":"148ab5db47567125","status":"draft","text":"Hanya perlengkapan yang bisa dimasukkan ke Armoury Chest."}
+{"key":"787","src":"f99a371d1bff4f4f","status":"draft","text":"Perlengkapan harus dimasukkan ke slot Armoury Chest yang sesuai."}
 {"key":"791","src":"e9d2723dc5d263f3","status":"draft","text":"Kamu tidak punya item yang bisa diwarnai."}
 {"key":"792","src":"a16d0581aa8db711","status":"draft","text":"Kamu tidak punya <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"793","src":"063c90d33c847160","status":"draft","text":"<head(<if([gstr1==gstr3],<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,kamu)>,<if(gnum8,<ennoun(ObjStr,3,gnum8,1,1)>,gstr3)>)>)> tidak bisa mewarnai item itu."}
 {"key":"796","src":"7379c31bf2093e4d","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> sudah memakai warna itu."}
 {"key":"797","src":"4b94ee546c5395b2","status":"draft","text":"<head(<ennoun(Item,3,lnum1,1,1)>)> tidak diwarnai."}
-{"key":"798","src":"a56447e7187f5af6","status":"draft","text":"Perisai tidak bisa dipakai. Kamu sedang menggunakan senjata dua tangan."}
-{"key":"800","src":"4983fcbc3da10551","status":"draft","text":"Tempel teks sedang nonaktif. Untuk mengaktifkannya, buka Pengaturan <switchplatform(1)> di Konfigurasi Sistem."}
+{"key":"798","src":"a56447e7187f5af6","status":"draft","text":"Perisai tidak bisa dipakai. Kamu sedang menggunakan weapon dua tangan."}
+{"key":"800","src":"4983fcbc3da10551","status":"draft","text":"Tempel teks sedang nonaktif. Untuk mengaktifkannya, buka Pengaturan <switchplatform(1)> di System Configuration."}
 {"key":"804","src":"4aa8895e6800449f","status":"draft","text":"Folder yang ditentukan tidak ditemukan."}
 {"key":"805","src":"26d46929d5d6eaeb","status":"draft","text":"Folder yang ditentukan hanya bisa dibaca. Tidak bisa diubah."}
 {"key":"808","src":"e19da3ded17a2828","status":"draft","text":"Dye ini tidak bisa digunakan pada eksterior rumah, perabot dalam ruangan, atau perabot taman."}
 {"key":"809","src":"5c96a855457d52e7","status":"draft","text":"Ada file pengaturan client yang disetel “Read Only”, sehingga pengaturan konfigurasi dan hotbar-mu tidak bisa disimpan.<br>Periksa pengaturanmu, lalu coba lagi."}
 {"key":"810","src":"2fbb8ef733b87e4d","status":"draft","text":"Ada file pengaturan client, termasuk pengaturan hotbar-mu, yang gagal disimpan."}
-{"key":"813","src":"039244be98dd421d","status":"draft","text":"Pergantian target dinonaktifkan.<br>Pengaturan filter target bisa diatur di Konfigurasi Karakter."}
+{"key":"813","src":"039244be98dd421d","status":"draft","text":"Pergantian target dinonaktifkan.<br>Pengaturan filter target bisa diatur di Character Configuration."}
 {"key":"816","src":"9224d8c9f7ffe4fb","status":"draft","text":"Pertunjukan tidak bisa dilakukan di lokasi ini."}
 {"key":"817","src":"faa0a121fb67fbcb","status":"draft","text":"Kamu tidak memenuhi syarat untuk mengadakan pertunjukan."}
 {"key":"818","src":"fb31375efff8ad6c","status":"draft","text":"Pertunjukan dibatalkan."}
@@ -380,7 +380,7 @@
 {"key":"898","src":"f7bfa52c298cd4ba","status":"draft","text":"Companion harus dipulangkan sebelum mengikuti duty."}
 {"key":"899","src":"5d26712796517784","status":"draft","text":"Hanya leader party yang bisa mendaftar duty."}
 {"key":"900","src":"d384895e85e1e3ca","status":"draft","text":"Kamu tidak memenuhi syarat untuk duty ini."}
-{"key":"901","src":"3d5664c439666f0e","status":"draft","text":"Terjadi masalah pada server Pencari Duty.<br>Coba lagi beberapa saat lagi."}
+{"key":"901","src":"3d5664c439666f0e","status":"draft","text":"Terjadi masalah pada server Duty Finder.<br>Coba lagi beberapa saat lagi."}
 {"key":"902","src":"f7390e18dc2a7ae8","status":"draft","text":"Seorang anggota party mundur dari duty.<br>Mencari anggota baru."}
 {"key":"903","src":"462bcd07d57b486f","status":"draft","text":"Tidak bisa mendaftar. Ada syarat yang tidak kamu penuhi."}
 {"key":"904","src":"77d59168542703cc","status":"draft","text":"Duty telah berakhir. Mencari anggota baru."}
@@ -402,27 +402,27 @@
 {"key":"938","src":"ef4e2e6c038877f0","status":"draft","text":"Vote menyerah tidak bisa dimulai saat bertarung."}
 {"key":"939","src":"d4dfda0ab71bab69","status":"draft","text":"Tidak bisa dimulai. Vote lain sedang berlangsung."}
 {"key":"940","src":"7897dbdc9ef4fc0f","status":"draft","text":"Vote pengeluaran tidak bisa dimulai saat roll item berlangsung."}
-{"key":"941","src":"498cad2eef4ed605","status":"draft","text":"Leader party tidak bisa diganti saat menggunakan Pencari Party."}
-{"key":"942","src":"5b3c8cdb8bd4d8ad","status":"draft","text":"Tidak bisa mengundang. Kamu sedang menggunakan Pencari Party."}
-{"key":"943","src":"512c169af68497ba","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang menggunakan Pencari Party."}
-{"key":"944","src":"cfd14839ffcd9ccc","status":"draft","text":"Undangan dibatalkan. Pemain itu sedang menggunakan Pencari Party."}
-{"key":"945","src":"ac167d44d30ef8d4","status":"draft","text":"Undangan dibatalkan. Kamu sedang menggunakan Pencari Party."}
+{"key":"941","src":"498cad2eef4ed605","status":"draft","text":"Leader party tidak bisa diganti saat menggunakan Party Finder."}
+{"key":"942","src":"5b3c8cdb8bd4d8ad","status":"draft","text":"Tidak bisa mengundang. Kamu sedang menggunakan Party Finder."}
+{"key":"943","src":"512c169af68497ba","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang menggunakan Party Finder."}
+{"key":"944","src":"cfd14839ffcd9ccc","status":"draft","text":"Undangan dibatalkan. Pemain itu sedang menggunakan Party Finder."}
+{"key":"945","src":"ac167d44d30ef8d4","status":"draft","text":"Undangan dibatalkan. Kamu sedang menggunakan Party Finder."}
 {"key":"946","src":"d22563e7e7073e99","status":"draft","text":"Ada pemain yang tidak bisa bergabung dengan party-mu. Pulangkan companion, lalu coba lagi."}
-{"key":"947","src":"b54fe74b1ed96e2e","status":"draft","text":"Pencari Party ditutup karena ada perubahan di dalam party."}
+{"key":"947","src":"b54fe74b1ed96e2e","status":"draft","text":"Party Finder ditutup karena ada perubahan di dalam party."}
 {"key":"948","src":"e0a464fdf6f4513f","status":"draft","text":"Tidak bisa bergabung dengan party karena ada companion. Leader sudah diberi tahu. Coba lagi nanti."}
 {"key":"949","src":"df2fa51f97eb47cf","status":"draft","text":"Pendaftaran dibatalkan karena kustomisasi karakter dimulai."}
 {"key":"951","src":"da8cb5b399c85213","status":"draft","text":"Tidak bisa mendapatkan data pencapaian. Coba lagi nanti."}
-{"key":"954","src":"d49e804b89344de8","status":"draft","text":"Pencari Duty dan Pencari Party tidak bisa digunakan bersamaan."}
-{"key":"955","src":"b33d368af68555ff","status":"draft","text":"Quest battle tidak bisa dimulai saat menggunakan Pencari Party."}
-{"key":"956","src":"a3b6f9e13fa9bd81","status":"draft","text":"Komentar Pencari Party tidak bisa diproses."}
-{"key":"957","src":"d49e804b89344de8","status":"draft","text":"Pencari Duty dan Pencari Party tidak bisa digunakan bersamaan."}
+{"key":"954","src":"d49e804b89344de8","status":"draft","text":"Duty Finder dan Party Finder tidak bisa digunakan bersamaan."}
+{"key":"955","src":"b33d368af68555ff","status":"draft","text":"Quest battle tidak bisa dimulai saat menggunakan Party Finder."}
+{"key":"956","src":"a3b6f9e13fa9bd81","status":"draft","text":"Komentar Party Finder tidak bisa diproses."}
+{"key":"957","src":"d49e804b89344de8","status":"draft","text":"Duty Finder dan Party Finder tidak bisa digunakan bersamaan."}
 {"key":"958","src":"ebb9c9e47fe669f0","status":"draft","text":"Informasi anggota party tidak bisa diambil."}
 {"key":"959","src":"b546f949592ea70e","status":"draft","text":"Gagal mengambil informasi perekrutan party."}
 {"key":"961","src":"c9fab7f586d0ef50","status":"draft","text":"Pendaftaran perekrutan party tidak bisa diselesaikan."}
 {"key":"962","src":"b4c8b4b8e544e31a","status":"draft","text":"Perekrutan party sudah berlangsung."}
 {"key":"963","src":"6ecd41de55e53b47","status":"draft","text":"Gagal mengubah informasi perekrutan party."}
 {"key":"964","src":"3da70bd48e3e87b9","status":"draft","text":"Pendaftaran perekrutan party tidak bisa diselesaikan. Informasi perekrutan party tidak bisa diambil saat ini."}
-{"key":"965","src":"b0c9c51b891d23e1","status":"draft","text":"Hanya leader party yang bisa menggunakan Pencari Party."}
+{"key":"965","src":"b0c9c51b891d23e1","status":"draft","text":"Hanya leader party yang bisa menggunakan Party Finder."}
 {"key":"966","src":"e666d945e14df1ac","status":"draft","text":"Tidak ada perekrutan party yang berlangsung."}
 {"key":"967","src":"c3bcddbc0164fc78","status":"draft","text":"Gagal membatalkan perekrutan party."}
 {"key":"968","src":"e420ed607e0a7158","status":"draft","text":"Mengambil informasi perekrutan party..."}
@@ -546,7 +546,7 @@
 {"key":"1285","src":"fe604c4d27dc62b9","status":"draft","text":"Gerakan tidak bisa diterapkan pada target yang dipilih."}
 {"key":"1288","src":"596f5af754387ec4","status":"draft","text":"Tidak bisa mendapatkan <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
 {"key":"1289","src":"99378f33d9250a26","status":"draft","text":"Tidak bisa mendapatkan <num(lnum2)> <ennoun(Item,3,lnum1,1,1)>. Inventarismu penuh."}
-{"key":"1290","src":"a20b4215a860aed0","status":"draft","text":"Senjata dihunus/disarungkan. Perintah dibatalkan."}
+{"key":"1290","src":"a20b4215a860aed0","status":"draft","text":"Weapon dihunus/disarungkan. Perintah dibatalkan."}
 {"key":"1292","src":"3034a916da82164e","status":"draft","text":"Tidak bisa memasang tanda target. Leader party berada di area lain."}
 {"key":"1293","src":"7b0a3143fc3ab495","status":"draft","text":"Tidak bisa memasang tanda target."}
 {"key":"1294","src":"f04f901e45a3a199","status":"draft","text":"Tidak bisa memberi status pada target."}
@@ -677,7 +677,7 @@
 {"key":"1613","src":"c3274645141ceb38","status":"draft","text":"Kamu tidak bisa memunculkan target lagi."}
 {"key":"1614","src":"c9048c17f2828e43","status":"draft","text":"Kamu tidak memenuhi syarat untuk menyelesaikan quest ini."}
 {"key":"1619","src":"b45f5d96e3356ef7","status":"draft","text":"Duty itu sudah berakhir."}
-{"key":"1620","src":"50d2f9b969b14a49","status":"draft","text":"Tidak bisa mengikuti quest battle saat menggunakan Pencari Duty."}
+{"key":"1620","src":"50d2f9b969b14a49","status":"draft","text":"Tidak bisa mengikuti quest battle saat menggunakan Duty Finder."}
 {"key":"1625","src":"ff8ee7fb2f94d559","status":"draft","text":"Perintah tidak tersedia di lokasi ini."}
 {"key":"1626","src":"f92e479c79e7634d","status":"draft","text":"Tidak bisa mengganti ke class atau job yang tidak memenuhi syarat level duty saat ini."}
 {"key":"1627","src":"3f4b47388645b5b7","status":"draft","text":"Kamu tidak punya <ennoun(Item,3,lnum1,1,1)>."}
@@ -922,7 +922,7 @@
 {"key":"3120","src":"f7bf1d97541dc89e","status":"draft","text":"Spasi tidak boleh digunakan berurutan."}
 {"key":"3121","src":"5f373eb949216379","status":"draft","text":"Nama yang kamu pilih memuat kata terlarang."}
 {"key":"3150","src":"90128c820fc5455c","status":"draft","text":"Seal-mu tidak cukup untuk naik rank."}
-{"key":"3151","src":"8ff21f0b2e7c0fca","status":"draft","text":"Tidak bisa mengganti Grand Company saat menggunakan Pencari Duty."}
+{"key":"3151","src":"8ff21f0b2e7c0fca","status":"draft","text":"Tidak bisa mengganti Grand Company saat menggunakan Duty Finder."}
 {"key":"3156","src":"5d0aeb0b4976ed55","status":"draft","text":"Tidak bisa mengajukan lamaran. Kamu sudah menjadi anggota free company."}
 {"key":"3157","src":"92b59863354a3509","status":"draft","text":"Tidak bisa mengajukan lamaran. “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>” sedang tidak merekrut anggota baru."}
 {"key":"3158","src":"72bb5c549042512e","status":"draft","text":"Tidak bisa mengajukan lamaran. “<if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)>” tidak bisa menerima lamaran lagi saat ini."}
@@ -1094,13 +1094,13 @@
 {"key":"3589","src":"3ca93e42cd6b2850","status":"draft","text":"Tidak bisa spearfishing sebelum memilih gig head."}
 {"key":"3597","src":"9c693b2feb598cae","status":"draft","text":"Gig head tidak bisa diganti saat ini."}
 {"key":"3718","src":"294444b32a625a2b","status":"draft","text":"Tidak bisa memulai duty sebagai Disciple of the Land atau the Hand, atau saat berada di party."}
-{"key":"3719","src":"977d426302052e99","status":"draft","text":"Tidak bisa memulai duty saat menggunakan Pencari Duty."}
+{"key":"3719","src":"977d426302052e99","status":"draft","text":"Tidak bisa memulai duty saat menggunakan Duty Finder."}
 {"key":"3720","src":"0b05ca6abd89069e","status":"draft","text":"Tidak bisa memulai duty saat KO."}
 {"key":"3721","src":"b08eb3265eb360f2","status":"draft","text":"Tidak bisa memulai duty sebelum levequest “<sheet(Leve,lnum1,0)>” selesai."}
 {"key":"3722","src":"782184f3367a68fa","status":"draft","text":"Tidak bisa memulai duty saat terikat duty lain."}
 {"key":"3723","src":"153e75165f53ec0f","status":"draft","text":"Tujuan duty “<sheet(Quest,lnum1,0)>” tidak bisa diselesaikan ─ “<string(lstr2)>” "}
 {"key":"3724","src":"65acdd86a5acc26b","status":"draft","text":"Tidak bisa melanjutkan duty “<sheet(Quest,lnum2,0)>”. Kamu harus menunggangi <sheet(Mount,lnum1,0)>."}
-{"key":"3725","src":"d1e26fcc35549353","status":"draft","text":"Tidak bisa memulai duty saat menggunakan Pencari Party."}
+{"key":"3725","src":"d1e26fcc35549353","status":"draft","text":"Tidak bisa memulai duty saat menggunakan Party Finder."}
 {"key":"3744","src":"698f58518fed88ff","status":"draft","text":"Kamu tidak memenuhi syarat level untuk duty yang ditentukan."}
 {"key":"3746","src":"c0fb2cde50a4005e","status":"draft","text":"Transaksi tidak bisa diselesaikan."}
 {"key":"3747","src":"fabff7dd3cfc3a52","status":"draft","text":"<sheet(Status,lnum1,0)> tidak bisa dihapus saat menonton cutscene."}
@@ -1369,7 +1369,7 @@
 {"key":"4266","src":"bc3f36b33f42a741","status":"draft","text":"Tidak bisa menyimpan item lagi di glamour dresser."}
 {"key":"4267","src":"cc904c3260b6d1b4","status":"draft","text":"Glamour ini tidak bisa diterapkan pada ras dan/atau jenis kelaminmu saat ini."}
 {"key":"4268","src":"5c76bab559ac838f","status":"draft","text":"Perlengkapan dengan durability di bawah 100% tidak bisa dijadikan glamour."}
-{"key":"4269","src":"e673e8e3ff1769ce","status":"draft","text":"Glamour tidak bisa digunakan. Jenis senjatanya berbeda."}
+{"key":"4269","src":"e673e8e3ff1769ce","status":"draft","text":"Glamour tidak bisa digunakan. Jenis weapon-nya berbeda."}
 {"key":"4270","src":"ad30012b9333dea6","status":"draft","text":"Kamu tidak punya komponen yang bisa dipasang."}
 {"key":"4271","src":"27d6f16e7dc0b1bc","status":"draft","text":"Tidak ada tempat di kapal untuk memasang komponen itu."}
 {"key":"4272","src":"29064d89e1e3fb6c","status":"draft","text":"Kapal tidak bisa diperbaiki. Jumlah <ennoun(Item,3,lnum1,1,1)> tidak cukup."}
@@ -1417,7 +1417,7 @@
 {"key":"4320","src":"fd08a7b8c64f7b90","status":"draft","text":"Tidak bisa desynthesis. Level <sheet(ClassJob,lnum1,0)>-mu tidak cukup."}
 {"key":"4338","src":"88120b7377fe131a","status":"draft","text":"Venture tidak bisa diselesaikan. Butuh dua slot inventaris kosong."}
 {"key":"4339","src":"6235632f11f971a3","status":"draft","text":"Venture tidak bisa dimulai atau diselesaikan. Mungkin sudah waktunya beristirahat."}
-{"key":"4340","src":"dfefb37c4f31cda5","status":"draft","text":"Lepas semua item retainer-mu selain senjata utamanya."}
+{"key":"4340","src":"dfefb37c4f31cda5","status":"draft","text":"Lepas semua item retainer-mu selain weapon utamanya."}
 {"key":"4351","src":"7d25e11bebc590d0","status":"draft","text":"Undangan Bonding Ceremony tidak bisa dibuat. Inventaris penuh."}
 {"key":"4352","src":"36e063886d354791","status":"draft","text":"Tidak bisa membuat undangan Bonding Ceremony lagi."}
 {"key":"4369","src":"e004b81b5ad66373","status":"draft","text":"Pengaturan yang kamu pilih tidak sama dengan pilihan pasanganmu. Coba lagi."}
@@ -1435,7 +1435,7 @@
 {"key":"4396","src":"01f79b86d0682142","status":"draft","text":"Aetherial reduction dibatalkan. Coba lagi."}
 {"key":"4397","src":"ec944548687f856e","status":"draft","text":"Tidak bisa mendaftar di Mode Penjelajah. Kamu belum menyelesaikan duty ini. "}
 {"key":"4398","src":"6876aea24458a650","status":"draft","text":"Kamu hanya bisa mengikuti Mode Penjelajah untuk duty yang sudah kamu selesaikan."}
-{"key":"4407","src":"3929984de4444c8f","status":"draft","text":"Zodiac glass tidak bisa digunakan. Kamu tidak memakai senjata yang cocok."}
+{"key":"4407","src":"3929984de4444c8f","status":"draft","text":"Zodiac glass tidak bisa digunakan. Kamu tidak memakai weapon yang cocok."}
 {"key":"4410","src":"f6554d709f1da635","status":"draft","text":"Kamu tidak punya izin untuk mengikuti the Hunt."}
 {"key":"4414","src":"24bee4f9e51ef24a","status":"draft","text":"Kamu tidak bisa menerima bill dari papan Hunt Grand Company ini."}
 {"key":"4417","src":"b1d5fa4f0c011978","status":"draft","text":"Kamu tidak bisa membawa <ennoun(Item,3,lnum1,1,1)> lagi. Hadiahmu hangus."}
@@ -1446,7 +1446,7 @@
 {"key":"4443","src":"d498158b63fa45fc","status":"draft","text":"Quick desynthesis dibatalkan. Ruang inventaris tidak cukup."}
 {"key":"4455","src":"204096b8474e9d7d","status":"draft","text":"Kamu tidak memenuhi syarat level untuk aetherial reduction."}
 {"key":"4456","src":"aea6fa015f19f56e","status":"draft","text":"Striking dummy tidak bisa dipanggil di lokasi ini."}
-{"key":"4457","src":"0b3de48492c82f81","status":"draft","text":"Pendaftaran dibatalkan. Tugas Harian Leveling tidak tersedia jika kurang dari dua duty memenuhi syarat yang kamu pilih.<br>Ubah pengaturan Pencari Duty-mu, lalu coba lagi."}
+{"key":"4457","src":"0b3de48492c82f81","status":"draft","text":"Pendaftaran dibatalkan. Tugas Harian Leveling tidak tersedia jika kurang dari dua duty memenuhi syarat yang kamu pilih.<br>Ubah pengaturan Duty Finder-mu, lalu coba lagi."}
 {"key":"4458","src":"ed0a646a0a973f19","status":"draft","text":"Penugasan venture dibatalkan karena masalah prosedur."}
 {"key":"4460","src":"5312e33bbb0eefcc","status":"draft","text":"Kamu belum dilatih memelihara chocobo."}
 {"key":"4461","src":"9ce20c50601fa6a5","status":"draft","text":"Kamu bukan anggota free company pemilik kandang ini."}
@@ -1488,8 +1488,8 @@
 {"key":"4526","src":"f2b5be9e4b6b9de6","status":"draft","text":"Kapasitas inventaris retainer sudah penuh."}
 {"key":"4527","src":"b43281a5499168db","status":"draft","text":"Item itu tidak bisa dipasang pada manekin. Syarat class, ras, atau jenis kelamin tidak terpenuhi."}
 {"key":"4530","src":"e5ac35315f71521a","status":"draft","text":"Tidak bisa dibuka karena tab ini diatur untuk log channel lain."}
-{"key":"4531","src":"0afab18ac3e935a5","status":"draft","text":"Pengaturan Log Channel ditutup karena menu Konfigurasi Karakter dibuka."}
-{"key":"4532","src":"2c33f4f189a57ab4","status":"draft","text":"Tidak bisa dibuka saat menggunakan Konfigurasi Karakter."}
+{"key":"4531","src":"0afab18ac3e935a5","status":"draft","text":"Pengaturan Log Channel ditutup karena menu Character Configuration dibuka."}
+{"key":"4532","src":"2c33f4f189a57ab4","status":"draft","text":"Tidak bisa dibuka saat menggunakan Character Configuration."}
 {"key":"4539","src":"5a269f5fa532174c","status":"draft","text":"Tidak bisa digunakan sebagai potret instan. Potret tidak memenuhi syarat."}
 {"key":"4540","src":"0f4ae830ef937559","status":"draft","text":"Kamu tidak punya item yang diminta."}
 {"key":"4541","src":"603fe6e690e0b0f8","status":"draft","text":"Hanya <switch(lnum2,blacksmith\\, armorer\\, dan goldsmith,carpenter\\, leatherworker\\, dan weaver,alchemist dan culinarian,miner dan botanist,fisher)> level <num(lnum1)> atau lebih yang bisa melakukan pengiriman."}
@@ -1517,7 +1517,7 @@
 {"key":"4605","src":"189fc1feb38d835c","status":"draft","text":"Tidak bisa mengundang. Pemain itu sudah diundang ke alliance lain."}
 {"key":"4606","src":"3c32e8850ef15a84","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang terikat duty."}
 {"key":"4607","src":"d4f0077c1b57ab7b","status":"draft","text":"Tidak bisa mengundang. Pemain itu memasang status online Busy."}
-{"key":"4608","src":"468bb8abc91506cb","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang menggunakan Pencari Duty."}
+{"key":"4608","src":"468bb8abc91506cb","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang menggunakan Duty Finder."}
 {"key":"4609","src":"428954e0cb26fb5d","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang berada di area lain."}
 {"key":"4610","src":"0d5e123fff73fab4","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party-mu."}
 {"key":"4611","src":"16314050705ffa9d","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party mereka."}
@@ -1542,14 +1542,14 @@
 {"key":"4688","src":"02a5ae61c2fd8d02","status":"draft","text":"Tidak bisa mendaftar. Lootmaster dipilih, padahal leader party sudah menyelesaikan duty ini."}
 {"key":"4690","src":"62dd494a8b877d0e","status":"draft","text":"Game Master membatasi keikutsertaanmu dalam duty ini. Tunggu keterangan lebih lanjut."}
 {"key":"4691","src":"f24c329ab7d35a5e","status":"draft","text":"Game Master mengeluarkanmu dari duty."}
-{"key":"4692","src":"539113febef66b78","status":"draft","text":"Game Master membatasi penggunaan Pencari Duty olehmu. Tunggu keterangan lebih lanjut."}
+{"key":"4692","src":"539113febef66b78","status":"draft","text":"Game Master membatasi penggunaan Duty Finder olehmu. Tunggu keterangan lebih lanjut."}
 {"key":"4693","src":"59dab935ce6a0bf4","status":"draft","text":"Untuk membatalkan setelah matching selesai, pilih Mundur di layar konfirmasi."}
 {"key":"4694","src":"568d493863340f63","status":"draft","text":"Pendaftaran tidak bisa diselesaikan. Peserta tidak cukup."}
 {"key":"4695","src":"518cf0713a77443e","status":"draft","text":"Party dengan anggota yang memakai limited job hanya bisa ikut bila jumlah anggotanya<br>memenuhi syarat atau berupa unrestricted party, dan bila duty mengizinkan."}
 {"key":"4697","src":"6427fabb353730bc","status":"draft","text":"Jumlah penaltimu bertambah karena menelantarkan duty dengan membatalkan matching."}
-{"key":"4698","src":"5ee9b6fb4a8a9472","status":"draft","text":"Kamu tidak bisa memakai Pencari Duty karena terkena penalti menelantarkan duty."}
+{"key":"4698","src":"5ee9b6fb4a8a9472","status":"draft","text":"Kamu tidak bisa memakai Duty Finder karena terkena penalti menelantarkan duty."}
 {"key":"4699","src":"2ee17c9eab20238c","status":"draft","text":"Jumlah penaltimu bertambah karena ada anggota party yang menelantarkan duty dengan membatalkan matching."}
-{"key":"4700","src":"2d51c728cba6fb07","status":"draft","text":"Kamu tidak bisa memakai Pencari Duty karena ada anggota party yang terkena penalti menelantarkan duty."}
+{"key":"4700","src":"2d51c728cba6fb07","status":"draft","text":"Kamu tidak bisa memakai Duty Finder karena ada anggota party yang terkena penalti menelantarkan duty."}
 {"key":"4705","src":"1869fd84a47bce84","status":"draft","text":"Susunan party berubah. Pendaftaran balapan ditolak."}
 {"key":"4709","src":"d138ad70ac86989a","status":"draft","text":"Tidak bisa meninggalkan lintasan saat balapan."}
 {"key":"4710","src":"8866e15b935fcfd4","status":"draft","text":"MGP-mu tidak cukup."}
@@ -1585,7 +1585,7 @@
 {"key":"4815","src":"785948101145d892","status":"draft","text":"Kamu gagal bergabung dengan pertandingan."}
 {"key":"4824","src":"d1f7f433d5935148","status":"draft","text":"Hanya pertarungan antarpemain non-RP yang tersedia bila kamu masuk sebagai party."}
 {"key":"4825","src":"e4db3d4f0d51b65d","status":"draft","text":"Tidak bisa masuk pertandingan. Kamu belum menyelesaikan dua tahap pertama Verminion Challenge."}
-{"key":"4826","src":"5af09252a385c76e","status":"draft","text":"Tidak bisa masuk pertandingan saat memakai Pencari Party."}
+{"key":"4826","src":"5af09252a385c76e","status":"draft","text":"Tidak bisa masuk pertandingan saat memakai Party Finder."}
 {"key":"4838","src":"f1a01ee0d47cbfbf","status":"draft","text":"Tidak bisa ikut pertarungan antarpemain non-RP dalam party beranggotakan tiga orang atau lebih."}
 {"key":"4851","src":"161e9290dc18ae5d","status":"draft","text":"Tidak bisa masuk pertandingan selama terkena penalti. Penalti dicabut pada pukul <setresettime(0)><if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
 {"key":"4852","src":"b96d8dd61dfce9ad","status":"draft","text":"Tidak bisa masuk pertandingan selama ada anggota party yang terkena penalti. Penalti dicabut pada pukul <setresettime(0)><if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)> <if([t_hour>=12],p.m.,a.m.)> (waktu Bumi)."}
@@ -1760,10 +1760,10 @@
 {"key":"5821","src":"7e266922262a6beb","status":"draft","text":"Tidak bisa mendaftarkan tujuan gratis. Kamu tidak berlangganan PlayStation®Plus atau PlayStation®Plus Reward-mu sudah kedaluwarsa.<br>(Teleport ke lokasi yang terdaftar sebagai tujuan gratis PS Plus tidak dikenai biaya.)"}
 {"key":"5822","src":"636c96d340891966","status":"draft","text":"Lokasi ini sudah terdaftar sebagai tujuan gratis PlayStation®Plus."}
 {"key":"5823","src":"5d08adb0c82c7673","status":"draft","text":"Tujuan gratis tidak tersedia di platform ini. Teleport akan dikenai biaya gil."}
-{"key":"5824","src":"30f5429a524ce132","status":"draft","text":"PlayStation®Plus Reward-mu sudah kedaluwarsa. Teleport akan dikenai biaya gil.<br>Kamu bisa menghapus tujuan terdaftar dari menu teleport, yang dibuka lewat Teleport di bawah Perjalanan pada menu utama."}
+{"key":"5824","src":"30f5429a524ce132","status":"draft","text":"PlayStation®Plus Reward-mu sudah kedaluwarsa. Teleport akan dikenai biaya gil.<br>Kamu bisa menghapus tujuan terdaftar dari menu teleport, yang dibuka lewat Teleport di bawah Travel pada menu utama."}
 {"key":"5827","src":"272cdd9ee8ce6932","status":"draft","text":"Tidak bisa mendaftarkan tujuan gratis. Kamu tidak berlangganan Nintendo Switch Online atau Nintendo Switch Online Reward-mu sudah kedaluwarsa.<br>(Teleport ke lokasi yang terdaftar sebagai tujuan gratis Nintendo Switch Online tidak dikenai biaya.)"}
 {"key":"5828","src":"ff430aa263e36629","status":"draft","text":"Lokasi ini sudah terdaftar sebagai tujuan gratis Nintendo Switch Online."}
-{"key":"5829","src":"ee17468b7ca45c45","status":"draft","text":"Nintendo Switch Online Reward-mu sudah kedaluwarsa. Teleport akan dikenai biaya gil.<br>Kamu bisa menghapus tujuan terdaftar dari menu teleport, yang dibuka lewat Teleport di bawah Perjalanan pada menu utama."}
+{"key":"5829","src":"ee17468b7ca45c45","status":"draft","text":"Nintendo Switch Online Reward-mu sudah kedaluwarsa. Teleport akan dikenai biaya gil.<br>Kamu bisa menghapus tujuan terdaftar dari menu teleport, yang dibuka lewat Teleport di bawah Travel pada menu utama."}
 {"key":"5840","src":"122ba42b26b53344","status":"draft","text":"Terlalu banyak hasil untuk ditampilkan.<br>Tambahkan huruf untuk mempersempit pencarian."}
 {"key":"5850","src":"a17c3f1d4f60f1bb","status":"draft","text":"Tidak bisa menyimpan potret. Karakter tidak masuk bingkai."}
 {"key":"5851","src":"6efc6fe1c2e1a32e","status":"draft","text":"Tidak bisa menyimpan potret. Kamu belum memenuhi syarat pengaturan yang dipilih."}
@@ -1785,12 +1785,12 @@
 {"key":"5878","src":"7cfd146e8f8972de","status":"draft","text":"<if([lnum1==5],Adventurer Plate tidak bisa diperbarui karena data tidak valid. \\(<num(lnum1)>\\)<br>Periksa lingkungan bermainmu\\, lalu mulai ulang aplikasi.,Adventurer Plate tidak bisa diperbarui karena syarat belum terpenuhi. \\(<num(lnum1)>\\))><if([lnum1==29],<br>Data perlengkapan saat ini tidak cocok dengan data yang diterapkan ke Adventurer Plate.<br>Coba perbarui atau pakai ulang gear set-mu.,)>"}
 {"key":"5880","src":"5736f3c36026d317","status":"draft","text":"Potret untuk gear set yang terhubung dengan glamour plate hanya bisa diperbarui di kota dan sanctuary."}
 {"key":"5881","src":"70f0f7e267b12312","status":"draft","text":"Tidak bisa membuka. Potret lain sedang diedit."}
-{"key":"5882","src":"372520019fe5a344","status":"draft","text":"Tidak bisa menyimpan potret. Senjata atau aksesori menghalangi kamera."}
+{"key":"5882","src":"372520019fe5a344","status":"draft","text":"Tidak bisa menyimpan potret. Weapon atau aksesori menghalangi kamera."}
 {"key":"5883","src":"510a420e058a3bff","status":"draft","text":"Hanya potret gear set yang sedang kamu pakai yang bisa diterapkan ke Adventurer Plate."}
 {"key":"5884","src":"dce1f38e236c514e","status":"draft","text":"Potret yang dipilih tidak bisa diterapkan karena masih ada kesalahan.<br>Lihat bantuan pop-up untuk informasi lebih lanjut."}
 {"key":"5885","src":"4e7ba7bf85d9176f","status":"draft","text":"Potret yang terhubung dengan glamour plate hanya bisa diterapkan di kota atau sanctuary."}
-{"key":"5886","src":"b903b166dd759d93","status":"draft","text":"Potret tidak bisa diperbarui karena pengaturan tidak kompatibel. <br>Pulihkan pengaturan bawaan dari menu Potret."}
-{"key":"5887","src":"20383726c89bcc14","status":"draft","text":"Potret tidak bisa diperbarui karena pengaturan sudah usang. <br>Perbarui pengaturan dari menu Potret."}
+{"key":"5886","src":"b903b166dd759d93","status":"draft","text":"Potret tidak bisa diperbarui karena pengaturan tidak kompatibel. <br>Pulihkan pengaturan bawaan dari menu Portraits."}
+{"key":"5887","src":"20383726c89bcc14","status":"draft","text":"Potret tidak bisa diperbarui karena pengaturan sudah usang. <br>Perbarui pengaturan dari menu Portraits."}
 {"key":"5910","src":"b8b0cd3e9428e9e5","status":"draft","text":"Permintaan pemasangan materia tidak bisa ditarik."}
 {"key":"5911","src":"e16f72b056ec1587","status":"draft","text":"Kamu tidak memenuhi syarat untuk mengambil collectable dari lokasi ini."}
 {"key":"5919","src":"c743c75e43bc3255","status":"draft","text":"Tidak bisa menampilkan. Kamu belum membuka resep ini."}
@@ -1871,7 +1871,7 @@
 {"key":"6111","src":"cde4de4022426103","status":"draft","text":"Tidak bisa dijalankan. Gudang tidak muat untuk semua perabot yang terpasang."}
 {"key":"6113","src":"b889ce9e39dc3a97","status":"draft","text":"Tidak bisa dijalankan. Jadwal pembongkaran estate sudah dekat."}
 {"key":"6119","src":"c6f16520667fac8f","status":"draft","text":"Tidak bisa membongkar kamar saat kamu masih di dalamnya."}
-{"key":"6977","src":"8a3cf75b971bcab4","status":"draft","text":"Perintah tidak bisa dijalankan saat memakai Pencari Duty."}
+{"key":"6977","src":"8a3cf75b971bcab4","status":"draft","text":"Perintah tidak bisa dijalankan saat memakai Duty Finder."}
 {"key":"6980","src":"00ff93d746573bb6","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu belum memenuhi semua syarat duty ini."}
 {"key":"6981","src":"ed4fc15caa376e56","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu harus menjadi Disciple of War atau Magic."}
 {"key":"6982","src":"211ac95116ef6f2c","status":"draft","text":"Perintah tidak bisa dijalankan. Ada yang perlu istirahat dulu."}
@@ -1904,10 +1904,10 @@
 {"key":"7032","src":"2791ff9fb614006f","status":"draft","text":"Tidak bisa mengundang ke Novice Network. Pemain itu tidak menerima undangan saat ini."}
 {"key":"7037","src":"d13720112d1756ad","status":"draft","text":"Tidak bisa mengundang ke Novice Network. Pemain itu sudah mendapat undangan."}
 {"key":"7040","src":"9c541c795208eb26","status":"draft","text":"Karakter ini tidak memenuhi syarat untuk mendaftar sebagai mentor."}
-{"key":"7042","src":"b591a50256353672","status":"draft","text":"Tidak bisa mengajukan sertifikasi mentor saat memakai Pencari Duty."}
+{"key":"7042","src":"b591a50256353672","status":"draft","text":"Tidak bisa mengajukan sertifikasi mentor saat memakai Duty Finder."}
 {"key":"7104","src":"17a6dc7bc4d003af","status":"draft","text":"Akses ke Hall of the Novice dibatasi untuk sementara."}
 {"key":"7105","src":"eed5b68d4ebacf57","status":"draft","text":"Tidak bisa digunakan saat ini."}
-{"key":"7106","src":"4ecaa187f84a4d70","status":"draft","text":"Tidak bisa mengunjungi Hall of the Novice saat memakai Pencari Duty."}
+{"key":"7106","src":"4ecaa187f84a4d70","status":"draft","text":"Tidak bisa mengunjungi Hall of the Novice saat memakai Duty Finder."}
 {"key":"7107","src":"8c17a311a16abd84","status":"draft","text":"Tidak bisa mengunjungi Hall of the Novice saat berada dalam party."}
 {"key":"7108","src":"cf23e0f6d66ac6be","status":"draft","text":"Disciple of the Land dan Hand saat ini tidak bisa mengakses Hall of the Novice."}
 {"key":"7109","src":"c13545ae2875fb85","status":"draft","text":"Tidak bisa memulai latihan Hall of the Novice."}
@@ -1938,7 +1938,7 @@
 {"key":"7204","src":"4225200872967d04","status":"draft","text":"Perintah tidak bisa dijalankan. Progres lantai antaranggota party berbeda."}
 {"key":"7205","src":"f566239588a06922","status":"draft","text":"Perintah tidak bisa dijalankan. Perlengkapanmu tidak memenuhi syarat kekuatan berikut:<br>Aetherpool arm: <num(lnum1)><br>Aetherpool armor: <num(lnum2)>"}
 {"key":"7206","src":"5fccfc5870aff746","status":"draft","text":"Perintah tidak bisa dijalankan. Ada anggota party yang tidak punya slot data progres kosong."}
-{"key":"7207","src":"5b9501a7608c551d","status":"draft","text":"Perintah tidak bisa dijalankan. Ada anggota party yang sedang memakai Pencari Duty."}
+{"key":"7207","src":"5b9501a7608c551d","status":"draft","text":"Perintah tidak bisa dijalankan. Ada anggota party yang sedang memakai Duty Finder."}
 {"key":"7208","src":"7f820ff070244569","status":"draft","text":"Perintah tidak bisa dijalankan. Ada anggota party yang memakai free trial."}
 {"key":"7209","src":"4225200872967d04","status":"draft","text":"Perintah tidak bisa dijalankan. Progres lantai antaranggota party berbeda."}
 {"key":"7210","src":"78776251aada47c6","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> bukan Disciple of War atau Magic."}
@@ -1946,10 +1946,10 @@
 {"key":"7212","src":"3b91bc4eaf7e2841","status":"draft","text":"Data progres <ifself(lnum1,kamu,<head(<pcname(lnum1)>)>)> berbeda dari anggota party lainnya."}
 {"key":"7213","src":"ce3d49453b90c910","status":"draft","text":"Kekuatan perlengkapan <ifself(lnum1,kamu,<head(<pcname(lnum1)>)>)> tidak cukup."}
 {"key":"7214","src":"a27854f8cb2d0545","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> tidak punya slot data progres kosong."}
-{"key":"7215","src":"042f85a0a0a81653","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> sedang memakai Pencari Duty."}
+{"key":"7215","src":"042f85a0a0a81653","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> sedang memakai Duty Finder."}
 {"key":"7216","src":"543edd57d759e9c4","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> memakai free trial."}
 {"key":"7217","src":"24dd5c2817366d2d","status":"draft","text":"<ifself(lnum1,Kamu,<head(<pcname(lnum1)>)>)> tidak punya data progres yang sesuai."}
-{"key":"7218","src":"8a3cf75b971bcab4","status":"draft","text":"Perintah tidak bisa dijalankan saat memakai Pencari Duty."}
+{"key":"7218","src":"8a3cf75b971bcab4","status":"draft","text":"Perintah tidak bisa dijalankan saat memakai Duty Finder."}
 {"key":"7219","src":"6c701b8d6d175991","status":"draft","text":"Kamu bukan Disciple of War atau Magic."}
 {"key":"7271","src":"31a6b3d2d915f63c","status":"draft","text":"Perintah tidak bisa dijalankan selama masih cooldown."}
 {"key":"7281","src":"cce3239e53ae53f7","status":"draft","text":"Perintah tidak bisa dijalankan. Kamu hanya bisa membawa satu item itu."}
@@ -1970,7 +1970,7 @@
 {"key":"7331","src":"a3c6631c00189d95","status":"draft","text":"Tidak bisa mengundang pemain yang sudah diundang ke custom match lain."}
 {"key":"7332","src":"eed5ea2dedf24592","status":"draft","text":"Tidak bisa mengundang pemain yang sedang terikat duty."}
 {"key":"7333","src":"7f0d6e3a85b56d66","status":"draft","text":"Tidak bisa mengundang pemain dengan status online Busy."}
-{"key":"7334","src":"7394ed972484b020","status":"draft","text":"Tidak bisa mengundang pemain yang sedang memakai Pencari Duty."}
+{"key":"7334","src":"7394ed972484b020","status":"draft","text":"Tidak bisa mengundang pemain yang sedang memakai Duty Finder."}
 {"key":"7335","src":"428954e0cb26fb5d","status":"draft","text":"Tidak bisa mengundang. Pemain itu sedang berada di area lain."}
 {"key":"7336","src":"0d5e123fff73fab4","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party-mu."}
 {"key":"7337","src":"16314050705ffa9d","status":"draft","text":"Tidak bisa mengundang selama ada companion yang dipanggil di party mereka."}
@@ -2021,7 +2021,7 @@
 {"key":"7443","src":"6e8e4e7694520897","status":"draft","text":"Tidak bisa bergabung dengan party. Perekrut sedang offline."}
 {"key":"7445","src":"69ad922e94b7a3d1","status":"draft","text":"Batas pendaftaran tercapai. Perekrutan tidak bisa dilanjutkan."}
 {"key":"7449","src":"418b4c4c1d00966e","status":"draft","text":"Terjadi kesalahan server party."}
-{"key":"7450","src":"d290a1787177842d","status":"draft","text":"Tidak bisa bergabung dengan party saat memakai Pencari Duty."}
+{"key":"7450","src":"d290a1787177842d","status":"draft","text":"Tidak bisa bergabung dengan party saat memakai Duty Finder."}
 {"key":"7453","src":"5f4b034517718e56","status":"draft","text":"Tidak bisa bergabung dengan party. Duty yang disyaratkan belum dimulai."}
 {"key":"7454","src":"2ce9ce6d5a74ea84","status":"draft","text":"Tidak bisa bergabung dengan party. Duty yang disyaratkan belum diselesaikan."}
 {"key":"7457","src":"3f48de4a80261413","status":"draft","text":"Tidak bisa bergabung dengan party. Pemain yang mengundangmu sudah keluar dari party."}
@@ -2031,7 +2031,7 @@
 {"key":"7461","src":"a61436d73afb02f0","status":"draft","text":"Tidak bisa mendaftar. <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> sedang berpindah area."}
 {"key":"7462","src":"dadd589727a53993","status":"draft","text":"Tidak bisa mendaftar. <if(gnum8,<sheet(ObjStr,gnum8,0)>,gstr3)> sedang terikat duty lain."}
 {"key":"7463","src":"98a933827239b91b","status":"draft","text":"Tidak bisa ikut konten yang dipilih. Data ekspansi yang sesuai harus terpasang."}
-{"key":"7470","src":"39fcf2bce4676f0f","status":"draft","text":"Tidak bisa bergabung dengan party. Kamu sudah menyelesaikan duty yang ditentukan dalam syarat Pencari Party."}
+{"key":"7470","src":"39fcf2bce4676f0f","status":"draft","text":"Tidak bisa bergabung dengan party. Kamu sudah menyelesaikan duty yang ditentukan dalam syarat Party Finder."}
 {"key":"7471","src":"926e725c8163f4e8","status":"draft","text":"Perintah tidak bisa dijalankan dalam keadaan ini."}
 {"key":"7472","src":"283de2fc00be2381","status":"draft","text":"Channel chat party tidak tersedia saat membentuk alliance di area umum.<br>Gunakan channel alliance.<br>Channel party akan tersedia setelah duty dimulai."}
 {"key":"7478","src":"d5e61798a8e01efc","status":"draft","text":"Tidak bisa bergabung dengan party saat menunggu giliran mengunjungi World lain."}
@@ -2039,14 +2039,14 @@
 {"key":"7480","src":"a965d7f83e8e3d31","status":"draft","text":"Durability sebagian perlengkapanmu sudah sangat rendah."}
 {"key":"7482","src":"f6694ffcd40a94a6","status":"draft","text":"Tidak bisa merekrut anggota party saat ini."}
 {"key":"7483","src":"101e4f751a339586","status":"draft","text":"Tidak bisa menambah ke daftar teman. Pemain itu sedang offline."}
-{"key":"7485","src":"a936cc3767e6f630","status":"draft","text":"Pesan ke <string(lstr1)> tidak bisa dikirim.<br>Karakter itu berada di server World lain dan tidak ada di daftar temanmu. Gunakan <if([gnum78==3],option,Alt)>+R untuk membalas pesan Pencari Party."}
+{"key":"7485","src":"a936cc3767e6f630","status":"draft","text":"Pesan ke <string(lstr1)> tidak bisa dikirim.<br>Karakter itu berada di server World lain dan tidak ada di daftar temanmu. Gunakan <if([gnum78==3],option,Alt)>+R untuk membalas pesan Party Finder."}
 {"key":"7486","src":"449837ee2a08b68d","status":"draft","text":"Tidak bisa mengirim /tell. Party itu tidak lagi menerima anggota."}
 {"key":"7489","src":"2da70db4b0b74e22","status":"draft","text":"Tidak ada World dengan nama itu di Data Center ini."}
 {"key":"7490","src":"44d977ad910b7d50","status":"draft","text":"Permintaan pertemanan tidak dijawab dalam seminggu dan telah batal."}
-{"key":"7491","src":"b80b24d27057c21c","status":"draft","text":"Pencari Party tidak bisa dilihat di lokasi ini."}
+{"key":"7491","src":"b80b24d27057c21c","status":"draft","text":"Party Finder tidak bisa dilihat di lokasi ini."}
 {"key":"7492","src":"d247c0d36107325c","status":"draft","text":"Tidak bisa bergabung. Hanya satu pemain per job yang diizinkan."}
 {"key":"7493","src":"f013b7300be690c9","status":"draft","text":"Tidak bisa membentuk party lintas world."}
-{"key":"7494","src":"c00abd27d52f213c","status":"draft","text":"Tidak bisa bergabung. Ada anggota party yang job-nya tidak sesuai dengan syarat di Pencari Party."}
+{"key":"7494","src":"c00abd27d52f213c","status":"draft","text":"Tidak bisa bergabung. Ada anggota party yang job-nya tidak sesuai dengan syarat di Party Finder."}
 {"key":"7495","src":"161cc3c2ca36c28a","status":"draft","text":"Tidak bisa bergabung. Ada anggota party yang tidak memenuhi syarat ikut yang ditentukan."}
 {"key":"7496","src":"81353a8259feafc6","status":"draft","text":"Tidak bisa bergabung. Ada anggota party yang belum membuka duty yang dipilih."}
 {"key":"7497","src":"a26d39ee0a74bd5e","status":"draft","text":"Tidak bisa bergabung. Anggota party tambahan tidak diizinkan."}
@@ -2187,14 +2187,14 @@
 {"key":"7756","src":"a2faac9dc5341e96","status":"draft","text":"Perintah tidak bisa dijalankan saat sedang terikat duty."}
 {"key":"7757","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"7758","src":"d7ba3ddcbc8d211d","status":"draft","text":"Perintah tidak bisa dijalankan saat menonton cutscene."}
-{"key":"7759","src":"858bb46b89ab44ae","status":"draft","text":"Perintah tidak bisa dijalankan saat menunggu Pencari Duty."}
+{"key":"7759","src":"858bb46b89ab44ae","status":"draft","text":"Perintah tidak bisa dijalankan saat menunggu Duty Finder."}
 {"key":"7760","src":"d27f60f2e8ab4d0c","status":"draft","text":"Perintah tidak bisa dijalankan saat membuat karakter."}
 {"key":"7761","src":"fa7e8e03d569d59f","status":"draft","text":"Perintah tidak bisa dijalankan saat melompat."}
 {"key":"7762","src":"4a1424a378c8d1ec","status":"draft","text":"Perintah tidak bisa dijalankan saat tampilan PvP aktif."}
 {"key":"7763","src":"5a6c9819d0e79e9d","status":"draft","text":"Perintah tidak bisa dijalankan saat terkena status merugikan."}
 {"key":"7764","src":"e11434592add85b8","status":"draft","text":"Perintah tidak bisa dijalankan saat sedang naik ke mount."}
 {"key":"7765","src":"8497e3c1be87c9d9","status":"draft","text":"Perintah tidak bisa dijalankan saat membawa item."}
-{"key":"7766","src":"d7ca73856d2db990","status":"draft","text":"Perintah tidak bisa dijalankan saat menggunakan Pencari Party."}
+{"key":"7766","src":"d7ca73856d2db990","status":"draft","text":"Perintah tidak bisa dijalankan saat menggunakan Party Finder."}
 {"key":"7767","src":"85af4a330d8c9d13","status":"draft","text":"Perintah tidak bisa dijalankan saat menggunakan fungsi perumahan."}
 {"key":"7768","src":"b3f160278376bea4","status":"draft","text":"Perintah tidak bisa dijalankan saat berubah wujud."}
 {"key":"7769","src":"42889ecd5f2cebc6","status":"draft","text":"Perintah tidak bisa dijalankan saat memakai free trial."}
@@ -2232,7 +2232,7 @@
 {"key":"7803","src":"ce753f746e9fa22e","status":"draft","text":"Perintah tidak bisa dijalankan saat menggunakan berbagi konfigurasi."}
 {"key":"7804","src":"c25225f23107b327","status":"draft","text":"Perintah tidak bisa dijalankan saat crafting."}
 {"key":"7906","src":"eaab2efcec23da71","status":"draft","text":"Rating sudah direset."}
-{"key":"7907","src":"777817d2b6cad722","status":"draft","text":"Rating tidak bisa direset saat menggunakan Pencari Duty."}
+{"key":"7907","src":"777817d2b6cad722","status":"draft","text":"Rating tidak bisa direset saat menggunakan Duty Finder."}
 {"key":"7920","src":"06cd4ab3fcff8bcf","status":"draft","text":"Tidak bisa berpindah area. Kamu sudah terdaftar untuk mengikuti duty."}
 {"key":"7923","src":"5a46ad6d1916b0f9","status":"draft","text":"Hanya leader party yang bisa merekrut anggota."}
 {"key":"7924","src":"b4c8b4b8e544e31a","status":"draft","text":"Perekrutan party sudah berlangsung."}
@@ -2246,9 +2246,9 @@
 {"key":"7935","src":"c9d401d70f7e22b2","status":"draft","text":"Ruby Route kini bisa diakses."}
 {"key":"7952","src":"5fc43b636640a397","status":"draft","text":"Tidak bisa mengonversi. Kamu bukan leader party."}
 {"key":"7953","src":"62862d26d72a5de8","status":"draft","text":"Tidak bisa mengonversi. Anggota party berada di area yang berbeda."}
-{"key":"7954","src":"fbfeedb6797f7a92","status":"draft","text":"Tidak bisa mengonversi saat menggunakan Pencari Party."}
+{"key":"7954","src":"fbfeedb6797f7a92","status":"draft","text":"Tidak bisa mengonversi saat menggunakan Party Finder."}
 {"key":"7955","src":"d52225031e8e5b14","status":"draft","text":"Perintah ini hanya untuk party lintas world."}
-{"key":"7956","src":"ac33a4da1134d9ea","status":"draft","text":"Tidak bisa mengonversi saat menggunakan Pencari Duty."}
+{"key":"7956","src":"ac33a4da1134d9ea","status":"draft","text":"Tidak bisa mengonversi saat menggunakan Duty Finder."}
 {"key":"7957","src":"fdf913e2904c35a8","status":"draft","text":"Perintah tidak bisa dijalankan saat ini."}
 {"key":"7959","src":"9f1b5a99ecb0a530","status":"draft","text":"Konversi ke party satu world gagal. Beberapa pemain dikeluarkan dari party."}
 {"key":"7960","src":"77e11ccff8abe188","status":"draft","text":"Tidak bisa dijalankan setelah menembak."}
@@ -2262,14 +2262,14 @@
 {"key":"7974","src":"0ef9b1927260f1e6","status":"draft","text":"Acak tidak bisa dijalankan. Syarat tidak terpenuhi."}
 {"key":"7977","src":"f1b6adeef9cf3961","status":"draft","text":"Waktu habis. Temui Khloe Aliapoh untuk menerima jurnal Wondrous Tails baru."}
 {"key":"7979","src":"ce3df7137304c5ce","status":"draft","text":"Second Chance tidak bisa dijalankan. Semua segel sudah dipasang."}
-{"key":"7981","src":"1a9ee8e27b0bd35c","status":"draft","text":"Perlengkapan yang disarankan tidak bisa dipakai. Ruang Peti Perlengkapan tidak cukup."}
+{"key":"7981","src":"1a9ee8e27b0bd35c","status":"draft","text":"Perlengkapan yang disarankan tidak bisa dipakai. Ruang Armoury Chest tidak cukup."}
 {"key":"7982","src":"1039ecef7c867767","status":"draft","text":"Kondisi item berubah. Jendela rekomendasi ditutup."}
 {"key":"7983","src":"0edc024be84809c0","status":"draft","text":"Perlengkapan yang disarankan tidak bisa dipakai. Kondisi item berubah."}
 {"key":"7984","src":"e938c065603f49d1","status":"draft","text":"Kamu sudah memakai perlengkapan yang disarankan untuk <sheet(ClassJob,gnum68,0)>."}
 {"key":"7988","src":"e5d903c924f33566","status":"draft","text":"Hadiah tidak bisa diterima. Kamu bukan Disciple of War atau Magic (tidak termasuk limited job)."}
 {"key":"7990","src":"3ac8f80185d5ba8c","status":"draft","text":"Tidak bisa berdonasi. Kamu tidak bisa menerima gil lagi."}
 {"key":"7991","src":"d1637bf73d842e88","status":"draft","text":"Tidak bisa mendonasikan lebih dari 10 item sekaligus."}
-{"key":"7995","src":"c7dbdc244848574f","status":"draft","text":"Duty atau kategori ini tidak bisa diakses lewat Pencari Duty."}
+{"key":"7995","src":"c7dbdc244848574f","status":"draft","text":"Duty atau kategori ini tidak bisa diakses lewat Duty Finder."}
 {"key":"7996","src":"3afd6e645d45f71e","status":"draft","text":"Duty atau kategori ini belum terbuka."}
 {"key":"9001","src":"0a09cfd7909b36fb","status":"draft","text":"Hadiah tidak bisa diterima. Kamu tidak membawa <ennoun(Item,3,lnum1,1,1)>."}
 {"key":"9030","src":"d79c6fe83272fd75","status":"draft","text":"Tidak bisa membuat tim PvP. Ada anggota party yang berasal dari data center lain."}
@@ -2384,7 +2384,7 @@
 {"key":"9458","src":"c996736886f2b6cd","status":"draft","text":"Tidak bisa memulai duty. Item level tidak cukup."}
 {"key":"9461","src":"809613ea036b14ea","status":"draft","text":"Avatar tidak bisa menemanimu dalam duty ini."}
 {"key":"9464","src":"ce3c0ddf83119773","status":"draft","text":"Tidak ada anggota pengganti. Duty akan dimulai dengan party saat ini."}
-{"key":"9465","src":"e8c6bde53c4f0200","status":"draft","text":"Opsi Dukungan Duty akan tersedia di pembaruan mendatang."}
+{"key":"9465","src":"e8c6bde53c4f0200","status":"draft","text":"Opsi Duty Support akan tersedia di pembaruan mendatang."}
 {"key":"9480","src":"77fc81e163b5031d","status":"draft","text":"Tidak bisa memasang variant action yang sama untuk Skill I dan II."}
 {"key":"9481","src":"da80a74dea1f236c","status":"draft","text":"Skill ini tidak bisa digunakan dengan class saat ini."}
 {"key":"9485","src":"3afd6e645d45f71e","status":"draft","text":"Duty atau kategori ini belum terbuka."}
@@ -2514,7 +2514,7 @@
 {"key":"10198","src":"2b8ea279a7b91905","status":"draft","text":"Mount tidak bisa dipanggil sebelum ada progres lebih lanjut."}
 {"key":"10199","src":"c0a307106aeb8733","status":"draft","text":"Kamu harus melepas satu hewan agar padang rumput bisa menampung hewan lain."}
 {"key":"10200","src":"82b47d9a71e77907","status":"draft","text":"Tidak bisa mengatur agenda. Rank sanctuary tidak cukup."}
-{"key":"10202","src":"e7e33c74aadbda0d","status":"draft","text":"Kapal menuju Moraby Drydocks tidak bisa dinaiki saat menggunakan Pencari Duty."}
+{"key":"10202","src":"e7e33c74aadbda0d","status":"draft","text":"Kapal menuju Moraby Drydocks tidak bisa dinaiki saat menggunakan Duty Finder."}
 {"key":"10203","src":"4ddaf806e838b1d5","status":"draft","text":"Tidak bisa diambil. Kamu tidak bisa membawa hasil panen dari produce producer lagi."}
 {"key":"10204","src":"9af0be21e98399e2","status":"draft","text":"Ada tambahan hasil panen dari tanamanmu. Coba lagi."}
 {"key":"10207","src":"7efb0c87a29fccd1","status":"draft","text":"Tidak bisa diambil. Kamu tidak bisa membawa leavings yang dikumpulkan creature comforter lagi."}

@@ -49,8 +49,8 @@
 {"key":"TEXT_JOBDRK500_02058_CAVALRYC02058_000_061","src":"33eb5528760f4315","status":"draft","text":"Tentu saja takkan ada yang percaya fitnah seperti itu..."}
 {"key":"TEXT_JOBDRK500_02058_CAVALRYA02058_000_070","src":"a62460fdad0ff52e","status":"draft","text":"Pasti tak ada yang perlu dicemaskan. Maksud saya, “bercakap-cakap dengan mayat”? Memangnya kami dianggap sebodoh apa?"}
 {"key":"TEXT_JOBDRK500_02058_CAVALRYC02058_000_080","src":"9b2c2b21489dba1e","status":"draft","text":"Perlu saya peringatkan, <if(gnum4,Nona,Tuan)>, sebagian tuduhan ini datang dari para Temple Knight."}
-{"key":"TEXT_JOBDRK500_02058_CAVALRYC02058_000_081","src":"7d705ce9b115ae91","status":"draft","text":"Anda, um...Anda mungkin akan diminta menyerahkan senjata..."}
-{"key":"TEXT_JOBDRK500_02058_FRAY_000_100","src":"83cfa3d530f56278","status":"draft","text":"Hah hah...“menyerahkan senjata”? Setelah apa yang terjadi di Ul'dah? Mereka pasti sudah gila."}
+{"key":"TEXT_JOBDRK500_02058_CAVALRYC02058_000_081","src":"7d705ce9b115ae91","status":"draft","text":"Anda, um...Anda mungkin akan diminta menyerahkan weapon..."}
+{"key":"TEXT_JOBDRK500_02058_FRAY_000_100","src":"83cfa3d530f56278","status":"draft","text":"Hah hah...“menyerahkan weapon”? Setelah apa yang terjadi di Ul'dah? Mereka pasti sudah gila."}
 {"key":"TEXT_JOBDRK500_02058_FRAY_000_101","src":"64ca5039ca185688","status":"draft","text":"Perhatikan baik-baik, <split(<string(gstr1)>, ,1)>. Ini bisa jadi saat terbesar dalam hidup kita..."}
 {"key":"TEXT_JOBDRK500_02058_FRAY_000_102","src":"2aee31dbec99c498","status":"draft","text":"Itu kalau kau bisa berhenti menyangkal kebenaran yang sudah terpampang di depan matamu sejak saat kita bertemu."}
 {"key":"TEXT_JOBDRK500_02058_FRAY_000_103","src":"8446c99187147d8e","status":"draft","text":"Sebut namaku. Sebut. Namaku yang <italic(1)>sebenarnya<italic(0)>. Nama <italic(1)>kita<italic(0)> yang sebenarnya!"}

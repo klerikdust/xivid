@@ -58,13 +58,13 @@
 {"key":"TEXT_VOICEMAN_02500_300090_LUCIA","src":"b0fb03a2e6f78fe4","status":"draft","text":"Saya tak berani berbicara mewakilinya, tetapi saya yakin lord commander akan memuji Anda setinggi langit."}
 {"key":"TEXT_VOICEMAN_02500_300100_LUCIA","src":"424f98c9f4094b66","status":"draft","text":"Saya harus pergi, tetapi kita akan segera bertemu lagi."}
 {"key":"TEXT_VOICEMAN_02500_300110_ALPHINAUD","src":"280ea8f6a4580b2f","status":"draft","text":"Bertahan dari serangan tak terhitung...dan kali ini takkan berbeda? Kenapa aku tidak yakin?"}
-{"key":"TEXT_VOICEMAN_02500_400010_MOENBRYDA","src":"56cbb741aabf450b","status":"draft","text":"Karena semuanya sudah agak tenang─ya, dibanding tadi─kurasa ini saat yang pas untuk menceritakan kemajuan soal senjata kita."}
+{"key":"TEXT_VOICEMAN_02500_400010_MOENBRYDA","src":"56cbb741aabf450b","status":"draft","text":"Karena semuanya sudah agak tenang─ya, dibanding tadi─kurasa ini saat yang pas untuk menceritakan kemajuan soal weapon kita."}
 {"key":"TEXT_VOICEMAN_02500_400020_MOENBRYDA","src":"d6d7ad293efd8128","status":"draft","text":"Kurasa kita sudah di ambang terobosan."}
 {"key":"TEXT_VOICEMAN_02500_400030_MINFILIA","src":"47e0f183e406b92c","status":"draft","text":"Ayolah, jangan buat kami semua penasaran."}
 {"key":"TEXT_VOICEMAN_02500_400040_MOENBRYDA","src":"c143369178bffda0","status":"draft","text":"Kalau-kalau ada yang lupa, kita ulang dulu yang sudah kita tahu. Jadi! Ascian itu abadi karena jiwanya tidak kembali ke alam aether waktu inangnya kalah. Jiwa itu lari ke tempat di antara dunia kita dan kehampaan."}
 {"key":"TEXT_VOICEMAN_02500_400050_MOENBRYDA","src":"1950af6db30b8135","status":"draft","text":"Jadi, langkah pertama untuk mengalahkan Ascian <italic(1)>selamanya<italic(0)> adalah mencegah jiwanya lari ke sana. Dan kalau kalian ingat, waktu terakhir kita kumpul, sudah kupastikan white auracite cukup kuat mengurung mereka, meski cuma sebentar."}
 {"key":"TEXT_VOICEMAN_02500_400060_THANCRED","src":"ecafb45de13e43bd","status":"draft","text":"Tinggal satu perkara kecil: memusnahkan mereka."}
-{"key":"TEXT_VOICEMAN_02500_400070_URIANGER","src":"959316b83b41250a","status":"draft","text":"Benar. Untuk meniadakan jiwa Ascian, kita mesti menghantamnya dengan ledakan pekat, atau “bilah”, dari aether termurni. Namun, kita kekurangan data maupun sarana untuk menempa senjata demikian."}
+{"key":"TEXT_VOICEMAN_02500_400070_URIANGER","src":"959316b83b41250a","status":"draft","text":"Benar. Untuk meniadakan jiwa Ascian, kita mesti menghantamnya dengan ledakan pekat, atau “bilah”, dari aether termurni. Namun, kita kekurangan data maupun sarana untuk menempa weapon demikian."}
 {"key":"TEXT_VOICEMAN_02500_400080_MOENBRYDA","src":"c8ebecc6e045adef","status":"draft","text":"Soalnya, selain bereksperimen dengan Ascian sungguhan, tak ada cara mengukur berapa banyak aether penyusun jiwanya."}
 {"key":"TEXT_VOICEMAN_02500_400090_MOENBRYDA","src":"b6be7245dc10617d","status":"draft","text":"Makanya, kita tak tahu sepekat apa aether bilah kita supaya ampuh."}
 {"key":"TEXT_VOICEMAN_02500_400100_YDA","src":"e7d824d97f4a60c9","status":"draft","text":"Berarti kita bikin saja bilah sepekat mungkin, terus berdoa! Tapi itu butuh aether <italic(1)>banyak<italic(0)> banget..."}
@@ -349,7 +349,7 @@
 {"key":"TEXT_VOICEMAN_02500_N00070_BRASSBLADE02400","src":"67a992cc82ad21ef","status":"draft","text":"Sebaiknya Anda ikut kami."}
 {"key":"TEXT_VOICEMAN_02500_N00080_THANCRED","src":"ad37ed1da0838b5d","status":"draft","text":"Kalian mengundangku ke pesta, dan sekarang menyuruhku pergi? Aku paling benci isyarat yang membingungkan."}
 {"key":"TEXT_VOICEMAN_02500_N00090_THANCRED","src":"e8336180ba3ac817","status":"draft","text":"Kalau begitu, ayo. Rasanya seleraku pada sandiwara berkedok pesta ini sudah hilang!"}
-{"key":"TEXT_VOICEMAN_02500_O00010_RAUBAHN","src":"536576308c1a4211","status":"draft","text":"Kau keterlaluan, Lord Adeledji! Atas hak apa kau membawa tentara bersenjata ke perjamuan istana dan mengusir tamu negara tanpa izin Yang Mulia!?"}
+{"key":"TEXT_VOICEMAN_02500_O00010_RAUBAHN","src":"536576308c1a4211","status":"draft","text":"Kau keterlaluan, Lord Adeledji! Atas hak apa kau membawa tentara ber-weapon ke perjamuan istana dan mengusir tamu negara tanpa izin Yang Mulia!?"}
 {"key":"TEXT_VOICEMAN_02500_O00020_RAUBAHN","src":"8a3866cd88adb444","status":"draft","text":"Kau memperlakukan Brass Blades seperti tentara pribadimu, dan setiap tindakanmu menghina takhta. Pergi. Sekarang."}
 {"key":"TEXT_VOICEMAN_02500_O00030_TELEDJIADELEDJI","src":"1b288fc0e01a61eb","status":"draft","text":"Apakah itu perintah, Jenderal? Mungkin Anda mengira saya salah satu Flames Anda? Saya tidak sepatuh budak seperti mereka. Dan Anda menceramahi <italic(1)>saya<italic(0)> soal tentara pribadi!"}
 {"key":"TEXT_VOICEMAN_02500_O00040_TELEDJIADELEDJI","src":"a9f723ad8495b9a9","status":"draft","text":"Adapun tuduhan <italic(1)>keji<italic(0)> bahwa saya menghina takhta, biarlah semua yang hadir mencatat: bukan <italic(1)>saya<italic(0)> yang berpesta selagi seorang pembunuh melenyapkan penghuninya!"}
@@ -390,7 +390,7 @@
 {"key":"TEXT_VOICEMAN_02500_Q00070_TELEDJIADELEDJI","src":"143e49b99a2725fc","status":"draft","text":"Dari dulu dia boneka yang susah digerakkan. Saya kira Yang Mulia bersyukur ada yang terpikir memotong talinya."}
 {"key":"TEXT_VOICEMAN_02500_Q00080_RAUBAHN","src":"d146af17f40fafde","status":"draft","text":"Kau berani mengejeknya? EJEKLAH DIA DARI NERAKA!"}
 {"key":"TEXT_VOICEMAN_02500_Q00090_TELEDJIADELEDJI","src":"58c00f3b31d2e5ee","status":"draft","text":"Ap─"}
-{"key":"TEXT_VOICEMAN_02500_Q00100_LOLORITO","src":"c46af18b93fc4cd0","status":"draft","text":"Anda sudah gila, Jenderal!? Menghunus senjata di ruang istana itu terlarang, apalagi membantai sesama anggota Syndicate!"}
+{"key":"TEXT_VOICEMAN_02500_Q00100_LOLORITO","src":"c46af18b93fc4cd0","status":"draft","text":"Anda sudah gila, Jenderal!? Menghunus weapon di ruang istana itu terlarang, apalagi membantai sesama anggota Syndicate!"}
 {"key":"TEXT_VOICEMAN_02500_Q00110_LOLORITO","src":"f326b303303e4a1c","status":"draft","text":"\\<terkesiap> ...Anda salah satu dari mereka! Selama ini Anda bersekongkol dengan para Scion!"}
 {"key":"TEXT_VOICEMAN_02500_Q00120_RAUBAHN","src":"a62eb35f10ad6071","status":"draft","text":"KAU! Giliranmu berikutnya, bajingan licik!"}
 {"key":"TEXT_VOICEMAN_02500_Q00140_MERLWYB","src":"3276f08c618d1950","status":"draft","text":"Tujuh neraka!"}
