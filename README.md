@@ -1,4 +1,4 @@
-> [!DISCLAIMER]
+> [!WARNING]
 > **AI-assisted plugin, with human review & supervision. Translations are still drafts.**
 
 <p align="center">
@@ -8,9 +8,6 @@
 <h1 align="center">xivid</h1>
 
 <p align="center">ffxiv rasa wakanda dengan kearifan lokal</p>
-
-> [!DISCLAIMER]
-> **AI-assisted plugin, with human review & supervision. Translations are still drafts.**
 
 ## gimana cara pasangnya?
 
