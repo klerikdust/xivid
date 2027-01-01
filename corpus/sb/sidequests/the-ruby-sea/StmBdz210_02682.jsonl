@@ -1,0 +1,23 @@
+{"key":"TITLE","src":"d386be0043d643d5","status":"draft","text":"Terdampar"}
+{"key":"TEXT_STMBDZ210_02682_SEQ_00","src":"4f01f958768aecbf","status":"draft","text":"Orang Confederacy itu menoleh kepadamu dengan sorot mata bingung."}
+{"key":"TEXT_STMBDZ210_02682_TODO_00","src":"1623b99dfe7aa2a9","status":"draft","text":"Amati target dari titik pengamatan."}
+{"key":"TEXT_STMBDZ210_02682_TODO_01","src":"4b79d0162535fdcd","status":"draft","text":"Laporkan apa yang kamu lihat kepada perplexed Confederate."}
+{"key":"TEXT_STMBDZ210_02682_TODO_02","src":"38a786ca716b4ec5","status":"draft","text":"Selamatkan sapphire-haired girl."}
+{"key":"TEXT_STMBDZ210_02682_TODO_03","src":"af849e6c453a8d5d","status":"draft","text":"Bantu sapphire-haired girl."}
+{"key":"TEXT_STMBDZ210_02682_TODO_04","src":"b06d9a697b1a335a","status":"draft","text":"Lapor kepada perplexed Confederate."}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_000","src":"5dc5b89435f0d8d0","status":"draft","text":"Hei, kau. Punya waktu sebentar?"}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_001","src":"6441dd4e5fdde805","status":"draft","text":"Kurasa aku melihat seorang gadis tergeletak di pantai, tapi aku harus yakin. Kalau sudah berjam-jam di atas sini, mata mulai suka menipu. Ini─ambil teropong ini. Arahkan ke sana, dan beri tahu aku kalau kau melihatnya juga."}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_005","src":"aa345595b46edc17","status":"draft","text":"Lihatlah pantai di sebelah sana dengan teropong. Ada gadis yang pingsan?"}
+{"key":"TEXT_STMBDZ210_02682_SYSTEM_000_006","src":"6afe8403973763f4","status":"draft","text":"Cari gadis yang pingsan itu di sekitarmu. Kamu bisa menggerakkan kamera serta memperbesar dan memperkecil tampilan. Bidik sosok manusia di pantai dan periksa dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_STMBDZ210_02682_SYSTEM_000_010","src":"d4f62167524d7e58","status":"draft","text":"Lewat teropong, kamu melihat seorang gadis berambut biru safir. Dia tampaknya pingsan."}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_020","src":"98ff0d835f686ad8","status":"draft","text":"Jadi bukan cuma aku yang melihatnya?"}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_021","src":"9dbbc53af3ba0251","status":"draft","text":"Bisakah kau membantuku sekali lagi dan memeriksa keadaannya?"}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_022","src":"e65004b791ac12e5","status":"draft","text":"Maaf, aku sendiri tak bisa ke sana, siapa tahu dia sudah...yah, kau tahu...m-mati. Hiii! Memikirkannya saja aku sudah merinding!"}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_023","src":"79e4e28b6a82bde5","status":"draft","text":"Tolong, bisa kaulihat apakah dia baik-baik saja? Aku di sini saja, supaya kau tak perlu mengurus dua orang pingsan di pantai."}
+{"key":"TEXT_STMBDZ210_02682_AOGAMI_000_040","src":"9e19514402b1c37f","status":"draft","text":"T-Terima kasih, <if(gnum4,Nona,Tuan)>. Anda menyelamatkan nyawa saya. Saya sedang mencari makanan di laut ketika tiba-tiba diserang ubur-ubur pantai. Sengatannya membuat saya lumpuh, lalu arus menyeret saya ke tepi."}
+{"key":"TEXT_STMBDZ210_02682_AOGAMI_000_041","src":"986b4d13c187d7eb","status":"draft","text":"Di tempat asal saya, kami diajari sejak kecil untuk menghindari orang asing. Kami takkan pernah bersusah payah menolong mereka. Kalau bukan karena belas kasih Anda yang luar biasa, saya pasti sudah mati di pantai ini, jauh dari rumah."}
+{"key":"TEXT_STMBDZ210_02682_AOGAMI_000_042","src":"9b1a886fd877e5c9","status":"draft","text":"Saya ingin sekali memberi imbalan atas pertolongan Anda, tapi sayangnya saya tak membawa apa pun yang berharga. Kalau kelak kita bertemu lagi, saya pasti akan memberi Anda sesuatu."}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_042","src":"f4ee3be0b03ae70e","status":"draft","text":"Kau kembali. A-Apa dia...masih hidup?"}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_050","src":"b4e69ffa570626e8","status":"draft","text":"Aku mengamati kalian berdua dari jauh dengan teropong. Terpujilah para dewa! Rupanya gadis itu masih hidup. Dia cerita apa yang menimpanya?"}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_051","src":"2423fe0ae58f9b14","status":"draft","text":"Begitu? Laut menghanyutkan macam-macam hal aneh ke sini, termasuk manusia. Tapi kebanyakan sudah m-mati waktu sampai di tempat kami. Makanya aku di atas sini, bukan berpatroli di bawah sana."}
+{"key":"TEXT_STMBDZ210_02682_MAN02682_000_052","src":"a68ac9025a2f4192","status":"draft","text":"Kalau kau tak datang tadi, mungkin aku terpaksa turun dan mengurusnya sendiri. Dan saat nyaliku terkumpul, bisa-bisa dia sudah lama tiada. Terimalah sekantong koban ini. Hari ini kau menyelamatkan bukan satu, tapi dua orang."}

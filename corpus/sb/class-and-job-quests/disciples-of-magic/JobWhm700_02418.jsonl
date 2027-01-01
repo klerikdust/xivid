@@ -1,0 +1,118 @@
+{"key":"TITLE","src":"dfccefa1c7513910","status":"draft","text":"Yang Selalu Dia Inginkan"}
+{"key":"TEXT_JOBWHM700_02418_SEQ_00","src":"ff52f0c213897d05","status":"draft","text":"Sylphie tampak kewalahan."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_01","src":"dba3cf0fedb5db65","status":"draft","text":"Sylphie bercerita bahwa latihan Gatty berjalan sesuai rencana, tetapi kesehatan Sanche terus menurun. Bantulah akolit yang kewalahan itu dengan mengambil obat herbal dari independent sutler di Castrum Oriens."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_02","src":"0270c1680a6a05a6","status":"draft","text":"Kamu sudah mendapatkan obat mujarab itu dari sang pedagang. Lewati hutan dan temui lagi Sylphie di Fletcher's Cabin."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_03","src":"4df1ee9ebea67807","status":"draft","text":"Kamu kembali ke pondok dan mendapati Sylphie nyaris panik. Gunakan /soothe untuk menenangkannya, lalu cari tahu apa yang membuatnya begitu."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_04","src":"08f8ef7f169b904a","status":"draft","text":"Setelah kamu tenangkan, Sylphie bercerita bahwa sepulangnya dari mengambil air, sang Padjal dan ibunya sudah lenyap. Sang akolit lalu teringat bahwa Sanche pernah ingin sekali lagi mengunjungi gua bernama Comet's Tail, dan memintamu mencari mereka di sana..."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_05","src":"a46a8c4570af3572","status":"draft","text":"Kamu menemukan Gatty dan ibunya di dalam gua, dan membasmi voidsent yang siap memangsa sang Padjal. Penyakit Sanche tampaknya kambuh lagi, dan Gatty jelas hampir panik. Berikan obat herbal itu kepada Sanche yang terbaring, dan tunggu sampai bekerja."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_06","src":"2dc479722ba257d3","status":"draft","text":"Meski kamu sudah berusaha sekuat tenaga, Sanche akhirnya menyerah pada penyakitnya. Gatty tak sanggup menerima kepergian ibunya, dan badai aether yang meledak darinya menarik perhatian voidsent licik yang sangat kuat. Demi melahap luapan energi itu, sang iblis memperdaya Gatty hingga kehilangan seluruh kendali atas auranya. Tanpa ragu kamu melawan voidsent itu, sementara E<-->Sumi<-->Yan dan Sylphie berusaha menguatkan semangat Gatty yang meredup. Gatty akhirnya menguasai aether-nya kembali, dan kamu berhasil melempar makhluk bersayap itu kembali ke void. Dekati Padjal yang berduka itu, dan hiburlah dia sebisamu."}
+{"key":"TEXT_JOBWHM700_02418_SEQ_07","src":"7880486ee45a2d0e","status":"draft","text":"Meski hancur karena kehilangan ibunya, Gatty sadar bahwa dengan kendali barunya dia kini bisa meninggalkan pengasingannya di hutan. Demi membuat ibunya bangga, dia bertekad belajar giat dan hidup bahagia, seperti yang diinginkan Sanche. Dengan bimbingan Sylphie dan E<-->Sumi<-->Yan, kamu merasa masa depan yang indah menanti Gatty di Stillglade Fane.<br><br>※Quest white mage berikutnya tersedia dari Raya<-->O<-->Senna setelah kamu memenuhi syarat berikut:<br>※Kamu harus sudah menyelesaikan quest skenario utama “Shadowbringers.”<br>※Kamu harus sudah menyelesaikan quest role “The Soul of Temperance.”"}
+{"key":"TEXT_JOBWHM700_02418_TODO_00","src":"97999800bf8cd9a2","status":"draft","text":"Dapatkan obat herbal dari independent sutler di Castrum Oriens."}
+{"key":"TEXT_JOBWHM700_02418_TODO_01","src":"e363b72e6b07e88d","status":"draft","text":"Kembali ke Sylphie."}
+{"key":"TEXT_JOBWHM700_02418_TODO_02","src":"a56dbc8e7e83ac5d","status":"draft","text":"Gunakan /soothe kepada Sylphie."}
+{"key":"TEXT_JOBWHM700_02418_TODO_03","src":"8a6c8909273d8357","status":"draft","text":"Temukan Sanche dan Gatty."}
+{"key":"TEXT_JOBWHM700_02418_TODO_04","src":"26089370de901cbb","status":"draft","text":"Berikan obat herbal kepada Sanche."}
+{"key":"TEXT_JOBWHM700_02418_TODO_05","src":"ebe5ec0b7282135d","status":"draft","text":"Bicara dengan Gatty."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_000","src":"b5a5bad67d53b837","status":"draft","text":"Aku sudah belajar sebisaku, tapi Mama belum sembuh juga. Mungkin...mungkin kalau aku belajar lebih giat lagi!"}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_000_000","src":"bc1f7725dcb90707","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>...<br>Makin hari makin berat rasanya bangun dari tempat tidur. Aku tak bisa berburu, aku hampir tak bisa─ Berjanjilah kau akan menjaga Gatty."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_000","src":"c7bdb20f98531522","status":"draft","text":"Kamu datang menengok kami, ya, <split(<string(gstr1)>, ,1)>? Sebentar lagi Bruder E<-->Sumi juga datang buat menilai kemajuan Gatty."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_001","src":"79d8f2a88b934ae8","status":"draft","text":"Pelajarannya sih lancar sekali─Sanche yang kucemaskan. Tolong jangan bilang apa-apa dulu ke Gatty, tapi aku takut waktu ibunya sudah dekat..."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_002","src":"d946dcf910068700","status":"draft","text":"Pelajaran kuhentikan dulu, supaya mereka berdua bisa bersama setiap saat. Lagi pula, merawat Sanche bikin aku terlalu lelah buat mengajar."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_003","src":"b56ee3e8f39103f8","status":"draft","text":"Soal obatnya, kiriman berikutnya harusnya sudah sampai di castrum. Aku perlu mengambil air mata air buat mengencerkan obatnya, jadi bisa tolong ambilkan kirimannya dari sutler? Nanti kita bertemu lagi di sini."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_009","src":"dd1024d01ae12e42","status":"draft","text":"Mama... Kenapa Mama nggak mau buka mata...?"}
+{"key":"TEXT_JOBWHM700_02418_SUPPORTER02418_000_010","src":"e5d995a67b672595","status":"draft","text":"Kau datang mewakili Sylphie muda, ya? Kirimannya ada di sini─kudatangkan secepatnya dengan chocobo kami yang paling kencang."}
+{"key":"TEXT_JOBWHM700_02418_SUPPORTER02418_000_011","src":"1e1a7e32879d3d82","status":"draft","text":"Katanya keadaan pasiennya gawat, ya? Yah, aku akan ikut berdoa kepada sang Matron, semoga obatnya manjur."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_020","src":"893cfba270830eb3","status":"draft","text":"Sanche!? Gatty!? Tolong, jangan sembunyi lagi...<br>Oh, ke mana mereka!?"}
+{"key":"TEXT_JOBWHM700_02418_SYSTEM_000_021","src":"8e5d37bdc07e8cb3","status":"draft","text":"Sylphie tampak panik. Cobalah menenangkannya dengan <colortype(500)><edgecolortype(501)>soothe<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_028","src":"645198fd7992b2a2","status":"draft","text":"Ini nggak lucu! Kumohon! Kumohon, keluarlah..."}
+{"key":"TEXT_JOBWHM700_02418_SYSTEM_000_029","src":"8e5d37bdc07e8cb3","status":"draft","text":"Sylphie tampak panik. Cobalah menenangkannya dengan <colortype(500)><edgecolortype(501)>soothe<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_030","src":"da58d1ea16f36ebc","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Aku... Terima kasih. Kalau ada saatnya aku butuh ketenanganmu, ya sekarang ini."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_031","src":"8e5dd53716e954a1","status":"draft","text":"Aku pulang membawa air, dan yang ada cuma topi Gatty di lantai. Mereka berdua lenyap. Padahal Sanche bergerak saja hampir nggak bisa! Ke mana di Hydaelyn ini mereka pergi!?"}
+{"key":"TEXT_JOBWHM700_02418_Q1_000_000","src":"d1b0c0652a247851","status":"draft","text":"Ke mana mereka pergi?"}
+{"key":"TEXT_JOBWHM700_02418_A1_000_001","src":"4643ef501ac3ccef","status":"draft","text":"Mereka kabur lagi."}
+{"key":"TEXT_JOBWHM700_02418_A1_000_002","src":"0c05ba272380194a","status":"draft","text":"Mereka pasti belum jauh."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_032","src":"a612000f4a5bf386","status":"draft","text":"Kabur? Dari apa? Latihan Gatty berjalan bagus sekali─sejak di sungai itu nggak ada serangan voidsent lagi."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_033","src":"48f4b9e5d74e8933","status":"draft","text":"Kamu benar. Latihan Gatty berjalan bagus sekali, jadi nggak ada alasan buat mereka kabur."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_034","src":"c74fcab9a4b10285","status":"draft","text":"...Ah, kurasa aku tahu! Aku pernah dengar Sanche bercerita tentang gua bernama “Comet's Tail”, dan betapa dia ingin ke sana lagi sebelum...sebelum terlambat."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_035","src":"2edd00605e3c5d0c","status":"draft","text":"Aku bilang kita langsung ke sana begitu dia cukup sehat, tapi bisa jadi dia membujuk Gatty membantunya menyelinap keluar."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_036","src":"1245c09b0b5cabf6","status":"draft","text":"Bruder E<-->Sumi pasti sedang di jalan. Aku akan mencegatnya, kamu pergi ke gua itu. Kalau mereka ada di sana, pastikan Sanche minum obatnya!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_040","src":"91de1f93610c402e","status":"draft","text":"Mama! Mama harus bangun..."}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_000_040","src":"8b52abaab3b4775e","status":"draft","text":"\\<mengerang>"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_049","src":"2119e57bf735718d","status":"draft","text":"Mama, jangan tinggalkan aku... Kak, tolong, Kakak harus menolong Mama!"}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_000_050","src":"8b52abaab3b4775e","status":"draft","text":"\\<mengerang>"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_100_050","src":"43fb4229dab2eee2","status":"draft","text":"Mama... Mama, kumohon... Jangan tinggalkan aku sendirian..."}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_000_051","src":"b6dcd296f37e5ef8","status":"draft","text":"\\<mengerang> Ukh..."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_052","src":"fa18ca9037e58ee4","status":"draft","text":"Kenapa obatnya nggak manjur!? Mama? Mama! Buka matanya!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_053","src":"83616f3aa5375dfc","status":"draft","text":"Aku nggak bisa... Aku kehilangan kendali..."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_100_053","src":"793871a72d922f82","status":"draft","text":"Nggak, aku harus menguasai rasa takutku."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_101_053","src":"185cf8434c283bbd","status":"draft","text":"Rasakan tanah di bawah kakiku; aliran angin dan air!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_054","src":"4422bc6a1d37968a","status":"draft","text":"Bagus sekali, Gatty. Kamu maju pesat sejak terakhir kita bertemu."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_100_054","src":"f9c57ca132a03cca","status":"draft","text":"<split(<string(gstr1)>, ,1)>, Sylphie, kalian mengajarinya dengan baik."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_055","src":"65981360cf12dee2","status":"draft","text":"Jangan khawatir! Biar kami yang merawat mamamu!"}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_000_056","src":"52ffd8c892209c38","status":"draft","text":"Indah sekali...<br>Terima kasih sudah membawa Mama ke sini...sekali lagi, untuk terakhir kali."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_057","src":"b34bf44f08cdc5bc","status":"draft","text":"Jangan bicara begitu, Mama! Aku akan belajar conjury, dan kalau Mama sudah sembuh, kita bisa ke sini setiap hari!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_100_057","src":"2c23785798d8ff74","status":"draft","text":"<split(<string(gstr1)>, ,1)>... Berkat Anda dan Sylphie-lah Sanche bisa bertahan selama ini."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_058","src":"555ea232a86382e5","status":"draft","text":"Namun, ilmu penyembuhan pun ada batasnya. Setiap kehidupan akan berakhir, dan seorang conjurer pun tak bisa membatalkan apa yang sudah digariskan takdir."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_100_058","src":"ce99f2fd1d4cbf8f","status":"draft","text":"Tetapi tabahlah, sebab perhatian dan perawatan kalianlah yang memberi ibu dan anak ini saat-saat bersama yang tak tergantikan..."}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_000_059","src":"e7b73d43bb10ed61","status":"draft","text":"Putriku yang berharga...<br>Kaupenuhi hari-hariku dengan cinta..."}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_100_059","src":"b6d82ffe4f8cbab5","status":"draft","text":"Tapi Mama egois...dan keegoisan itu membuatmu menderita. Untuk itu, Mama sungguh minta maaf..."}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_102_059","src":"6a8fabf03aaeec5c","status":"draft","text":"Cintaku... Cahayaku... Semoga kau menemukan kebahagiaan seperti yang Mama rasakan..."}
+{"key":"TEXT_JOBWHM700_02418_SANCHE_103_059","src":"1e01e4fcb5213da0","status":"draft","text":"Terima kasih...kalian semua. Jagalah dia..."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_060","src":"774fefbb635c4ba4","status":"draft","text":"Nggak... Nggak. NGGAAAK!!!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_100_060","src":"765d33a3bdf43c29","status":"draft","text":"Ini nggak mungkin... Aku sudah janji sama Mama..."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_061","src":"b7f171afa1a90926","status":"draft","text":"Oh, tidak..."}
+{"key":"TEXT_JOBWHM700_02418_BOSSWHM700_000_062","src":"a3b4d42c0eee523d","status":"draft","text":"(-Sinister Voice-)Mmm... Sedikit lagi. Kalau begitu, dengarkan kata-kataku..."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_100_062","src":"ab32aeba69910326","status":"draft","text":"Sudah berapa lama iblis ini bersembunyi di dalam diri Sanche, menanti saat ini...?"}
+{"key":"TEXT_JOBWHM700_02418_BOSSWHM700_101_062","src":"2a8f43d51d8df2b4","status":"draft","text":"(-Sinister Voice-)Anak durhaka. Menyeret-nyeret ibumu yang sakit. Kaulah yang membunuhnya! Akui dosamu, dan tebuslah dengan nyawamu!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_063","src":"1f1f116752df0708","status":"draft","text":"Tapi, aku nggak... Aku membunuh Mama...?"}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_065","src":"35f83cc09086e958","status":"draft","text":"Jangan didengarkan, Gatty!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_066","src":"158eb8cc3b4f130c","status":"draft","text":"Tapi memang aku yang membawa Mama ke sini...<br>Ini gara-gara aku. <italic(1)>Akulah<italic(0)> yang membunuh Mama..."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_068","src":"2ff9547a9f955baa","status":"draft","text":"Voidsent itu telah menancapkan cakarnya di jiwa Gatty. Kita harus membinasakannya sebelum daya hidup Gatty terkuras habis!"}
+{"key":"TEXT_JOBWHM700_02418_QIB_001_TODO_1","src":"99a313ab5ac184e1","status":"draft","text":"Kalahkan Camazotz!"}
+{"key":"TEXT_JOBWHM700_02418_QIB_001_GATTY_HP_TODO","src":"0587ba78b17c075d","status":"draft","text":"Daya hidup Gatty"}
+{"key":"TEXT_JOBWHM700_02418_BOSSWHM700_BATTLETALK_01","src":"1325c9400ac34f98","status":"draft","text":"Bencilah dirimu yang sekarang, pembunuh! Serahkan nyawamu kepadaku!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_00","src":"b7dc0bce25404ba8","status":"draft","text":"Kami akan membantu Gatty melawan pengaruhnya, tetapi voidsent itu harus dibunuh!"}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_BATTLETALK_02","src":"2f580c280670a697","status":"draft","text":"Ingat unsur-unsur alam, Gatty! Biarkan angin dan air menenangkan pikiranmu!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_03","src":"86355fdfb7d5e4fa","status":"draft","text":"Jangan menyerah pada keputusasaan!<br>Itulah yang diinginkan voidsent itu!"}
+{"key":"TEXT_JOBWHM700_02418_BOSSWHM700_BATTLETALK_04","src":"190073f78c6ea640","status":"draft","text":"Siapa pun yang membelamu akan mati! Nikmatilah betapa dalam kekejianmu!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BATTLETALK_00","src":"b9ce406796eab45d","status":"draft","text":"Nggak, jangan Kakak juga...<br>Ini semua salahku!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_02","src":"83a0e00a46f22ad4","status":"draft","text":"Tidak! Dia kehilangan terlalu banyak aether!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_12","src":"35bb24d89eac9979","status":"draft","text":"Saya akan mencoba membendungnya.<br><split(<string(gstr1)>, ,1)>, bunuh voidsent itu!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_13","src":"8d665f6fd5f1d5f2","status":"draft","text":"Lilin kehidupan akan habis bagi kita semua.<br>Kamu tak boleh menghukum dirimu..."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_06","src":"b2256ee4f2aacaaf","status":"draft","text":"Gatty, ingatlah apa yang ibumu inginkan untukmu!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BATTLETALK_02","src":"448999108d111b2d","status":"draft","text":"Yang Mama inginkan...?"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_14","src":"36cf73ab1dde9b8a","status":"draft","text":"Ya, ingat kembali kata-katanya!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_15","src":"7893e3b50589d92b","status":"draft","text":"Ucapkan, Gatty! Dengarkan dirimu mengucapkannya!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BATTLETALK_03","src":"9224da85368ec2b6","status":"draft","text":"“Semoga kau menemukan kebahagiaan...”"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_07","src":"b9db19a499c0acb2","status":"draft","text":"Bagus, <split(<string(gstr1)>, ,1)>!<br>Saya akan membangunkan Sylphie─tolong pusatkan ilmu Anda padanya."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_BATTLETALK_08","src":"e158d867e86e1668","status":"draft","text":"Terima kasih, Ketua Guild.<br><split(<string(gstr1)>, ,1)>...aku butuh penyembuhanmu..."}
+{"key":"TEXT_JOBWHM700_02418_QIB_001_TODO_2","src":"6b7d765705be20bf","status":"draft","text":"Sembuhkan Sylphie!"}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_BATTLETALK_13","src":"9b43420e2c28ae39","status":"draft","text":"Kami nggak bakal melepaskanmu, Gatty!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_11","src":"262a02dc8c8cdaa2","status":"draft","text":"Ambillah kekuatan kami! Ingatlah cinta ibumu!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BATTLETALK_04","src":"e7b022c08fe17103","status":"draft","text":"Aku... Aku sudah bisa mengendalikannya. Terima kasih..."}
+{"key":"TEXT_JOBWHM700_02418_QIB_001_TODO_3","src":"99a313ab5ac184e1","status":"draft","text":"Kalahkan Camazotz!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BATTLETALK_09","src":"16a860e49dd89d60","status":"draft","text":"Mama, aku tahu apa yang Mama inginkan untukku...<br>Dan kurasa aku sudah menemukannya..."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_10","src":"3e659ae0fd683839","status":"draft","text":"Kamu hebat, Gatty.<br>Nah, mari kita usir makhluk busuk ini dari hadapan kita!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BOSSWHM700_BATTLETALK_08","src":"edb718c29df1c262","status":"draft","text":"Anak bodoh! Hakmu untuk dicintai sudah hangus! Kau milikku!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_BATTLETALK_DEAD","src":"36681f089334a8ad","status":"draft","text":"Apakah lawan ini terlalu kuat bagi kita...?"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_BATTLETALK_DEAD","src":"9c35e7c553f1be45","status":"draft","text":"Harusnya aku nggak pernah... Maaf..."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_BATTLETALK_DEAD","src":"3807ebfbed62a3fb","status":"draft","text":"Nggak mungkin...<br>Semua sudah kukerahkan..."}
+{"key":"TEXT_JOBWHM700_02418_BOSSWHM700_BATTLETALK_DEAD","src":"ffc4a28d83efa215","status":"draft","text":"Sihir lemahmu itu...ah...AAAHHH!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_069","src":"ebe94a25fb9e2a5d","status":"draft","text":"Dengan tumbangnya voidsent itu, Gatty terbebas dari pengaruhnya yang melumpuhkan. Kita tak perlu khawatir dia kehilangan kendali lagi."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_069","src":"c68c2e4ba0c5eda8","status":"draft","text":"Gatty itu anak yang kuat, tapi kurasa sekarang dia butuh bahu buat bersandar..."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_070","src":"d2d83d1107ce0909","status":"draft","text":"Waktu Mama meninggal, rasanya seperti jatuh ke lubang yang dalam dan gelap. Kepalaku penuh jeritan...lalu aku mendengar suara kalian dari jauh, memanggilku pulang."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_071","src":"235d26afeef94821","status":"draft","text":"Aku juga mendengar suara Mama. Saat itulah aku tahu Mama akan selalu ada di sisiku..."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_072","src":"697cdcf193939d18","status":"draft","text":"Aku akan berusaha sebaik mungkin supaya Mama bangga!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_073","src":"18a1b81695157fac","status":"draft","text":"Dengan kekuatan yang kamu tunjukkan, sudah banyak yang patut dibanggakan. Aether-mu tenteram. Tenang."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_074","src":"478305581f397a4b","status":"draft","text":"Saya rasa kamu tak perlu lagi diwajibkan berlatih di guild...tapi pintunya tetap terbuka untukmu. Maukah kamu ikut kami kembali ke Gridania?"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_075","src":"b79b84d809ab85fb","status":"draft","text":"...Selama ini kukira Mama mau hidup berdua saja denganku, jauh dari orang lain. Jadi aku mencoba melupakan keinginan punya teman, atau pergi ke tempat-tempat lain."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_076","src":"9769632cf9a830c8","status":"draft","text":"Tapi sekarang kurasa Mama sebenarnya ingin membiarkanku menemukan jalanku sendiri. Dan berkat pelajaran Kak Sylphie, aku nggak perlu lagi sembunyi di hutan."}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_077","src":"998c0c82c06ce2ab","status":"draft","text":"Aku mau ke Gridania. Aku mau belajar conjury lebih banyak, dan bisa melawan iblis sehebat Kak <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_JOBWHM700_02418_GATTY_000_080","src":"11cd8c28e7ed5d99","status":"draft","text":"Dan masih banyak yang harus kupelajari dari Kak Sylphie."}
+{"key":"TEXT_JOBWHM700_02418_SYLPHIE_000_081","src":"a794d78ca2616631","status":"draft","text":"Kita akan terus belajar bareng, aku janji. Meski jalan kita berdua masih jauh buat menyamai <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_082","src":"c1ec088b40e9f522","status":"draft","text":"Wah, wah, Sylphie. Berjanji mau <italic(1)>belajar<italic(0)>? Rupanya membimbing Gatty bermanfaat bagi kalian berdua."}
+{"key":"TEXT_JOBWHM700_02418_ESUMIYAN_000_083","src":"f824eb3bbe52222b","status":"draft","text":"Sudah waktunya kita berangkat. Kita adakan upacara mengenang Sanche, lalu kita siapkan kehidupan barumu di Stillglade Fane."}
+{"key":"TEXT_JOBWHM700_02418_SYSTEM_000_500","src":"804ad321f32035a1","status":"draft","text":"Quest white mage untuk FINAL FANTASY XIV: Stormblood selesai sampai di sini. Untuk menjalani rangkaian quest berikutnya, kamu harus memenuhi syarat berikut:"}
+{"key":"TEXT_JOBWHM700_02418_SYSTEM_000_501","src":"5694ed4819cf3010","status":"draft","text":"※Kamu harus sudah menyelesaikan quest skenario utama “Shadowbringers.”"}
+{"key":"TEXT_JOBWHM700_02418_SYSTEM_000_502","src":"76c66e5ec4c641b7","status":"draft","text":"※Kamu harus sudah menyelesaikan quest role “The Soul of Temperance.”"}
+{"key":"TEXT_JOBWHM700_02418_SYSTEM_000_503","src":"5511c74603a86387","status":"draft","text":"Setelah itu, quest white mage berikutnya tersedia dari Raya<-->O<-->Senna."}

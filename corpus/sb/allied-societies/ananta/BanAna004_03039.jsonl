@@ -1,0 +1,130 @@
+{"key":"TITLE","src":"8e3b583fd9225b70","status":"draft","text":" Cinta Kadang Memang Kejam"}
+{"key":"TEXT_BANANA004_03039_SEQ_00","src":"726da95226a84e3e","status":"draft","text":"Daftar masalah Alpa makin panjang saja.<br>※Tingkat kesulitan quest ini akan disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_BANANA004_03039_SEQ_01","src":"c3be700e900c499b","status":"draft","text":"Seorang pelancong Ala Mhigo yang hendak pulang ke tanah airnya jatuh sakit saat menginap di Castellum Velodyna. Selagi Alpa dan J'olhmyn membahas keadaannya, M'zhet Tia, yang mengaku calon nunh suku M, tiba-tiba muncul dan mengungkapkan bahwa dia sudah mendaftar untuk membantu Gatekeepers. Menurutnya, tamu malang itu mabuk cinta, sesuatu yang sulit dipahami Alpa. Tanpa memedulikan hal yang lebih mendesak, M'zhet mengajak kalian bertemu di Pike Falls, tempat dia akan memperagakan kekuatan cinta.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA004_03039_SEQ_02","src":"0150b65f6486b3ff","status":"draft","text":"Setelah penonton berkumpul, sang calon nunh suku M berkeras bahwa kekuatan cinta bisa melindunginya dari apa pun, termasuk granat kekaisaran. Meski Alpa jelas khawatir, M'zhet memintamu menghujaninya dengan peledak untuk membuktikan ucapannya. Dia juga menegaskan agar kamu terus melempar, sekalipun dia menyuruhmu berhenti."}
+{"key":"TEXT_BANANA004_03039_SEQ_03","src":"8a14aaebb785b318","status":"draft","text":"M'zhet mestinya sudah mengurangi bubuk peledak di dalam granat agar daya hancurnya berkurang. Namun rupanya dia lupa, sehingga ledakannya dahsyat. Tentu saja, bisa jadi granat-granat berikutnya memberi hasil yang diharapkan..."}
+{"key":"TEXT_BANANA004_03039_SEQ_04","src":"567e92906a228a54","status":"draft","text":"Kamu memastikan bahwa isi bubuk peledak granatnya masih utuh. Meski M'zhet tampak sangat kesakitan, kamu bersiap melempar beberapa lagi."}
+{"key":"TEXT_BANANA004_03039_SEQ_05","src":"b42373c017859e33","status":"draft","text":"M'zhet secara ajaib selamat dari granat terakhir, dan J'olhmyn menyimpulkan bahwa kekuatan cinta tak banyak hubungannya dengan ketahanan terhadap ledakan. Sementara itu, pelancong yang terbaring sakit masih belum dirawat, sehingga kalian memutuskan meminta bantuan Orella, tabib Resistance."}
+{"key":"TEXT_BANANA004_03039_SEQ_06","src":"e668d1983a032a72","status":"draft","text":"Orella menduga penyakit itu bisa disembuhkan dengan ramuan berbahan lightning cap. Namun persediaannya sudah habis, jadi kamu pergi ke East End bersama Alpa untuk mengumpulkan jamur langka itu."}
+{"key":"TEXT_BANANA004_03039_SEQ_07","src":"ec567dd37d68676d","status":"draft","text":"Saat mengumpulkan lightning cap, Alpa tiba-tiba diserang tumbuhan ganas. Untunglah kamu datang tepat waktu untuk mencegah ajalnya. Setelah membereskan para pemangsa hutan itu, kamu bergegas menghampirinya."}
+{"key":"TEXT_BANANA004_03039_SEQ_08","src":"a158a7f5b0b623d4","status":"draft","text":"Rupanya hanya harga diri Alpa yang terluka, dan dia cepat pulih. Meski nasibnya sial, lightning cap yang dikumpulkannya masih utuh. Tinggal mengantarkannya kepada Orella di Castellum Velodyna."}
+{"key":"TEXT_BANANA004_03039_SEQ_09","src":"2e3567d259a1c4a1","status":"draft","text":"Kamu kembali ke castellum, dan Alpa memberitahumu bahwa jamurnya sudah dia berikan kepada Orella. Obat racikan Orella bekerja luar biasa cepat, dan sang pelancong sembuh nyaris seketika. Namun dia mengaku mabuk cinta sejak bertemu Orella, lalu mengejarnya untuk menyatakan perasaannya. Satu hal yang dipelajari Alpa dari kejadian ini: bahkan di masa yang cukup damai, orang tetap bisa terluka dan jatuh sakit. Dia pun menyimpulkan bahwa castellum membutuhkan balai pengobatan."}
+{"key":"TEXT_BANANA004_03039_TODO_00","src":"b988c79c622344d8","status":"draft","text":"Bicara dengan M'zhet Tia di Pike Falls."}
+{"key":"TEXT_BANANA004_03039_TODO_01","src":"bfe951a76e788c2d","status":"draft","text":"Lemparkan Mark XLII grenade ke M'zhet Tia."}
+{"key":"TEXT_BANANA004_03039_TODO_02","src":"d089fd4f5d21c134","status":"draft","text":"Lemparkan satu Mark XLII grenade lagi ke M'zhet Tia."}
+{"key":"TEXT_BANANA004_03039_TODO_03","src":"b725fe2edcc7493f","status":"draft","text":"Lemparkan sekali lagi granat Mark XLII kepada M'zhet Tia."}
+{"key":"TEXT_BANANA004_03039_TODO_04","src":"100d24f9a6dc9f9b","status":"draft","text":"Bicara dengan Orella di Rhalgr's Reach."}
+{"key":"TEXT_BANANA004_03039_TODO_05","src":"e6ed83315b9e519d","status":"draft","text":"Temui Alpa di East End."}
+{"key":"TEXT_BANANA004_03039_TODO_06","src":"55e8aa367032af5e","status":"draft","text":"Bantu Alpa."}
+{"key":"TEXT_BANANA004_03039_TODO_07","src":"fb4669b24dc31a26","status":"draft","text":"Bicara dengan Alpa di Castellum Velodyna."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_001","src":"a6b481553e58efd3","status":"draft","text":"Oh, di situ kamu rupanya, <split(<string(gstr1)>, ,1)>. Ada laporan terbaru soal pergantian kulit Ibu. J'olhmyn, sssilakan."}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_100_001","src":"9f97d0db7259101a","status":"draft","text":"“Kulit sang induk menjadi kering dan agak kasar.”"}
+{"key":"TEXT_BANANA004_03039_ALPA_100_002","src":"a1a40b5d0bc29913","status":"draft","text":"Sssebentar lagi kulitnya lepas."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_002","src":"be6e75ee42632e83","status":"draft","text":"Tapi aku nggak khawatir. Biarpun Ibu datang sekarang, kurasa castellum ini bakal lulus. Kamar tamu buatan kita laris, lho!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_100_002","src":"8ac63fcfaf57a59f","status":"draft","text":"Iya, tapi kau lupa satu hal. Bagaimana dengan orang malang yang jatuh sakit itu? Ibumu bisa kehilangan selera mendengar erangannya..."}
+{"key":"TEXT_BANANA004_03039_ALPA_200_002","src":"43a8adf47402b3ff","status":"draft","text":"Aku baru mau bilang soal itu. Ada orang Ala Mhigo yang menginap dalam perjalanan pulang dari Gridania, tapi dia jatuh sssakit. Penyebabnya nggak ketahuan, tapi keadaannya parah."}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_004","src":"4dcb184bce2f03b5","status":"draft","text":"Awalnya kami kira napas pendek dan pipi merah itu cuma tanda kelelahan. Biasanya kami beri teh obat, tapi sepertinya nggak mempan."}
+{"key":"TEXT_BANANA004_03039_ALPA_100_004","src":"3bfe542703f44b5c","status":"draft","text":"Kita harus coba sssesuatu yang lain."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_005","src":"7b5fd02b23ddf6dd","status":"draft","text":"Dengar! Suara gadis-gadis yang dilanda kesusahan, bukan? Jangan takut! Jerit putus asa kalian tak akan dibiarkan tanpa jawaban! Karena sang calon nunh suku M, M'zhet Tia, telah tiba!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_006","src":"2bcc1b1670521964","status":"draft","text":"Kau ngapain, J'olhmyn? Begitukah caramu memperlakukan calon penyelamatmu?"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_007","src":"3af0064632533109","status":"draft","text":"Penyelamat? “Selamatkan” saja aku dari repotnya menghajarmu lagi: minggat sana, jangan balik-balik!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_008","src":"3b37d2a0cddc08c9","status":"draft","text":"Unghhh... Bukan sambutan yang kuharapkan. Tunggu─itu kau, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_BANANA004_03039_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANANA004_03039_A1_000_001","src":"a17ab4dfd1da63f9","status":"draft","text":"Kau kelihatan segar bugar."}
+{"key":"TEXT_BANANA004_03039_A1_000_002","src":"8919c885dca6c214","status":"draft","text":"Hebat, kau belum mati juga."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_010","src":"eab93cd478a6c1cc","status":"draft","text":"Dan kau juga kelihatan sehat! Waktu mendaftar membantu Gatekeepers, tak kusangka bakal bertemu kau di sini!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_011","src":"c639adc2661d380b","status":"draft","text":"Ha ha! Membuat orang kagum memang keahlianku! Jadi kau membantu Gatekeepers juga? Benar kata orang. Otak hebat selalu sejalan!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_012","src":"897eed1b10409816","status":"draft","text":"Kalian sudah saling kenal?"}
+{"key":"TEXT_BANANA004_03039_ALPA_100_012","src":"3584d95b0e228991","status":"draft","text":"Ooh, jadi begitu sssejarahnya..."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_013","src":"7fe647a273e31d9c","status":"draft","text":"Kenal? Ikatan kami lebih dari sekadar kenalan. Kami ini sudah seperti saudara!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_014","src":"fd9122ea85c7e914","status":"draft","text":"Kalau kalian saudara, jelas siapa yang kebagian otaknya. Dia memang selalu sssebodoh ini?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_015","src":"7c0e8dbb0dc2dc3c","status":"draft","text":"Ehem! Kehebatanku kita bahas lain kali saja. Kapten Alpa, benarkah ada orang yang roboh karena demam? Kalau begitu, mungkin aku punya keterangan berharga."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_016","src":"3bdd993e6c820f25","status":"draft","text":"Ya sssudah, ceritakan!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_017","src":"4d6ad1451e092386","status":"draft","text":"Jiwa malang ini mabuk cinta! Aku yakin seyakin-yakinnya!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_018","src":"2937f77a30cdd6e4","status":"draft","text":"J'olhmyn! Terlepas dari kegemaranmu main pukul, harus kuakui pembawaanmu lumayan menawan. Mungkin tamu yang sakit itu jatuh hati pada pesona kewanitaanmu, sampai tak sanggup berpisah darimu!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_019","src":"23dc05f56cb773ed","status":"draft","text":"“Pesona kewanitaan”? Aku ini prajurit. Mana ada pengagum rahasia."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_020","src":"63ca8fc3965003ca","status":"draft","text":"Ah, ah! Tak usah malu. Menurutku, kaulah kembang Resistance!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_021","src":"b9f486fc9be879ca","status":"draft","text":"M'zhet, tadi kamu bilang tamu kita “mabuk cinta”? Cinta macam apa yang bikin orang sssakit?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_022","src":"316012ec59e3782e","status":"draft","text":"Cinta asmara, tentu saja! Cinta yang menyatukan dua insan yang ditakdirkan bersama selamanya, dan membangkitkan kekuatan sejati mereka. Tak ada yang tak bisa ditaklukkannya!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_023","src":"a26a90222a32c195","status":"draft","text":"Tapi jangan cuma percaya kata-kataku. Akan kuperagakan kekuatan cinta! Datanglah ke Pike Falls dan saksikan keagungannya."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_030","src":"d0cdec5aef38378c","status":"draft","text":"Ingat ini? Benar─granat yang ditinggalkan orang Garlean."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_100_030","src":"2e006bf41cd38f54","status":"draft","text":"Aku mau kau melemparkannya padaku, persis seperti dulu!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_031","src":"3b2d1d555a72f162","status":"draft","text":"Hentikan omong kosssong ini! Kamu bisa mati!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_032","src":"64adf1865a66c666","status":"draft","text":"Mati? Kurasa tidak. Kekuatan cinta ada di pihakku! Perhatikan baik-baik, semuanya─terutama kau, J'olhmyn. Ledakan ini bagiku cuma seperti air di daun talas!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_033","src":"8e731b9a51ef2919","status":"draft","text":"(Terakhir kali kucoba, aku nyaris mati, tapi tenang saja! Kali ini bubuknya sudah cukup banyak kukurangi. Ya, pasti sudah.)"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_034","src":"67cdc5c317de445f","status":"draft","text":"<split(<string(gstr1)>, ,1)>, aku siap. Lempar terus granatnya, sekalipun kusuruh berhenti!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_035","src":"3be3ef21435c788b","status":"draft","text":"Kenapa kita di sini, sih?"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_040","src":"c156265ab8ae30bd","status":"draft","text":"Aku nggak ngerti apa yang terjadi, tapi satu hal kupastikan: dia orang paling tolol yang pernah kutemui. Dan aku sudah bertemu banyak orang tolol."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_100_050","src":"bb09740d68029df3","status":"draft","text":"Jangan ragu! Lempar saja!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_051","src":"9b9c6ca4c019dcc2","status":"draft","text":"Ack! Gah! (Apa aku lupa mengurangi bubuknya?) Aku baik-baik saja! Coba sekali lagi, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_052","src":"769e1029aed2dc9c","status":"draft","text":"Firasssatku, ini nggak akan berakhir baik..."}
+{"key":"TEXT_BANANA004_03039_ALPA_100_056","src":"71b3f021a071b508","status":"draft","text":"Kenapa malah aku yang kamu lempar? Sssakit, tahu!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_058","src":"0261f6407746afc0","status":"draft","text":"Hentikan, hoi! Yang cari mati di sini M'zhet, bukan aku!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_059","src":"e6a8ed3fb13047ef","status":"draft","text":"(Setidaknya sekarang kita tahu: kalau bubuknya dikurangi, ledakannya tidak mematikan!)"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_100_070","src":"3633d3fb6df9b227","status":"draft","text":"“Duar”-nya agak lebih besar dari dugaanku. Coba lempar satu lagi?"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_071","src":"43c5b778dc693868","status":"draft","text":"Cara membuktikan kekuatan cinta kok berbahaya begini. Kenapa nggak tulis puisi saja?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_072","src":"deb0f4d309410584","status":"draft","text":"Nnngh... Yang itu juga ledakan penuh! <split(<string(gstr1)>, ,1)>, berhenti sebentar!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_055","src":"3c9adc4b1a395b39","status":"draft","text":"Itu beneran mau kamu lempar?"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_060","src":"e4bdcbadc51e2cd1","status":"draft","text":"Kelihatannya sakit sekali. Yang berikutnya sudah siap?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_100_080","src":"da050c9572ffc1ac","status":"draft","text":"Lupakan kata-kataku di awal tadi! Aku sungguh-sungguh mau kau berhenti!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_081","src":"71c12211162113d6","status":"draft","text":"Tidak... Masih banyak yang ingin kulakukan dalam hidup ini..."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_091","src":"5e2238e6fcb8b9de","status":"draft","text":"Dia nggak mati, kan?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_092","src":"e78fb7816a20bc2f","status":"draft","text":"Aku tak boleh mati di sini! Tidak hari ini, tidak begini. Suku M membutuhkanku!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_093","src":"9af7bffd67777d44","status":"draft","text":"Hore! Dia hidup! Dan semua ini berkat kekuatan cinta!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_094","src":"aebfa89b720566b0","status":"draft","text":"Apa benar kekuatan cinta melindungimu dari hancur berkeping-keping? Mungkin perasaanmu padaku memang tulus..."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_095","src":"1cc1b964d28cda4e","status":"draft","text":"Apa!? Tidak, tidak! Kau salah paham! Suatu hari nanti aku jadi nunh, dan harus memenuhi kebutuhan semua perempuan lajang di suku. Aku tak bisa terikat pada satu gadis!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_096","src":"a24fc7cc47f36f12","status":"draft","text":"Berarti kau selamat bukan karena cinta. Pasti karena hal lain... Yah, kalaupun matamu tertuju padaku, bakal kucolok pakai tombakku."}
+{"key":"TEXT_BANANA004_03039_GALES_000_097","src":"1713e0bdb1e8a62b","status":"draft","text":"Ah, di situ kau, Alpa. Ada sesuatu yang─"}
+{"key":"TEXT_BANANA004_03039_GALES_000_098","src":"f7fb3ce4f833b17e","status":"draft","text":"Siapa ini?"}
+{"key":"TEXT_BANANA004_03039_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANANA004_03039_A2_000_001","src":"dfe9906770bc4d39","status":"draft","text":"Seorang tia kesepian yang ditakdirkan melajang seumur hidup."}
+{"key":"TEXT_BANANA004_03039_A2_000_002","src":"e84abfb79ad23c8a","status":"draft","text":"Orang dungu yang gagal total memikat J'olhmyn."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_100","src":"98c528ca5cdaa418","status":"draft","text":"Itu sama sekali tidak tepat!"}
+{"key":"TEXT_BANANA004_03039_GALES_000_101","src":"05ed1b2844abbfc9","status":"draft","text":"Nggak usah malu. Kau nggak sendirian. Setiap kali aku mencoba merayu perempuan, ujungnya selalu bencana... Kalau begini terus, aku nggak bakal dapat istri."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_102","src":"150bb74995b563d4","status":"draft","text":"Ya ampun, para dewa! Orang bisa setua kau dan <italic(1)>masih<italic(0)> bujangan?"}
+{"key":"TEXT_BANANA004_03039_GALES_000_103","src":"90d760d3fc8e7f2f","status":"draft","text":"Karena pekerjaanku, aku bertemu perempuan dari mana-mana. Tapi begitu kuajak bicara, mereka lari satu malm."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_104","src":"032e3136ad2d44f4","status":"draft","text":"Aku juga begitu! Cuma dalam kasusku, kurasa mereka agak kewalahan oleh pembawaanku yang meluap-luap... Ayo, kawan, mari berbagi duka!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_105","src":"091b66ed7d34005f","status":"draft","text":"Kenapa aku merasa ini cuma buang-buang waktu? Dan kita belum maju seilm pun dalam menolong tamu yang sakit itu. Mungkin sebaiknya kita tanya tabib sungguhan."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_106","src":"9d80746f3dbcfe87","status":"draft","text":"Kalau dipikir-pikir, luka M'zhet mungkin perlu dirawat juga. Walaupun dia kelihatan lumayan sssehat, mengingat..."}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_107","src":"723a235d9fcc13c5","status":"draft","text":"Lupakan dia, dia nggak apa-apa. Sekarang dia punya bahu Gales untuk menangis. Ayo ke Reach dan tanya Orella. Dia pasti tahu harus bagaimana."}
+{"key":"TEXT_BANANA004_03039_ORELLA_000_110","src":"a43528a66b78159b","status":"draft","text":"Tebakanku, ini bukan kunjungan ramah-tamah, benar?"}
+{"key":"TEXT_BANANA004_03039_ORELLA_000_111","src":"a1765498f4923550","status":"draft","text":"Aku tak bisa memastikan, tapi dari gejalanya, dia terkena radang selaput dada."}
+{"key":"TEXT_BANANA004_03039_ORELLA_000_112","src":"fe9cb51cb66a155b","status":"draft","text":"Obatnya cukup mudah dibuat, tapi sayangnya persediaan jamur lightning cap-ku sudah habis. Tolong kumpulkan beberapa dari East End. Begitu barang-barangku siap, aku langsung ke Velodyna."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_113","src":"1ea5d5996d6c2ba0","status":"draft","text":"Siap! J'olhmyn, temani Orella dan jaga kessselamatannya!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_115","src":"146e3ea29dcad816","status":"draft","text":"Kamu sudah pernah bertemu Orella, kan?"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_120","src":"1974810328651f05","status":"draft","text":"Sayangnya, Alpa termasuk “pelanggan tetap” Orella. Dia selalu makan apa saja yang dia temukan tergeletak, lalu heran kenapa sakit perut. Tapi biasanya obat Orella ampuh."}
+{"key":"TEXT_BANANA004_03039_GALES_000_125","src":"58403c433666b851","status":"draft","text":"Nggak kusangka ada orang yang pengalaman cintanya separah aku!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_126","src":"9cabcf15663b5c3c","status":"draft","text":"Bayangkan, Gales masih lajang setelah sekian lama! Mau jadi apa dunia ini?"}
+{"key":"TEXT_BANANA004_03039_ORELLA_000_130","src":"b24a7cc2a71a1db8","status":"draft","text":"Penyakitnya memang tak mengancam nyawa, tapi pasien kita pasti lebih senang kalau kita tidak membuang-buang waktu."}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_100_130","src":"260dbde505700e1a","status":"draft","text":"Selama bersamaku, Orella dan peralatan medisnya yang kelihatan mahal itu dijamin aman!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_140","src":"7d307fcd094b8178","status":"draft","text":"\\<terengah> Untung kamu datang tepat waktu. Aku tahu aku bukan petarung hebat, tapi nggak kusangka bakal kalah dari sssemak-semak kerempeng begitu!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_141","src":"fe97e2f2914e89d3","status":"draft","text":"Tapi lightning cap-nya dapat, lho! Ayo cepat bawa ke Orella, sssekarang juga!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_150","src":"b848d89b0dfe796f","status":"draft","text":"Ah, itu kamu. Jamurnya sudah kuserahkan ke Orella, dan dia sssedang meracik obatnya. Sekarang kita cuma bisa menunggu."}
+{"key":"TEXT_BANANA004_03039_ALPA_100_150","src":"abf3543fc9d3a94f","status":"draft","text":"Kok Orella lama sekali, ya? Semoga semuanya baik-baik saja..."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_100_150","src":"0589852a6a15d904","status":"draft","text":"Percayalah sedikit, Alpa! Ah, itu mereka datang!"}
+{"key":"TEXT_BANANA004_03039_ORELLA_000_151","src":"fd4a0d9c55b55e97","status":"draft","text":"Kabar baik, pengobatannya berhasil."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_152","src":"e073b9af924a0bf7","status":"draft","text":"Bagaimana rasanya?"}
+{"key":"TEXT_BANANA004_03039_TRAVELLER03039_000_154","src":"c721185e3fc3540e","status":"draft","text":"Obatnya ajaib! Barusan aku di ambang maut, sekarang sudah segar bugar! Nggak ada yang bisa menghalangiku menuntaskan sisa perjalananku."}
+{"key":"TEXT_BANANA004_03039_ORELLA_000_155","src":"61bfca4517d1ed5a","status":"draft","text":"Jangan memaksakan diri, dengar? Terlalu dini untuk bilang kau sudah pulih benar. Hidungmu meler sedikit saja, segera temui aku."}
+{"key":"TEXT_BANANA004_03039_ALPA_100_155","src":"a69cf1fbd0b2d426","status":"draft","text":"Orella, terima kasih sudah jauh-jauh datang ke sini. Eshana akan menyiapkan pengawal untuk mengantarmu sssampai ke Reach."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_156","src":"d0499c672fdaab7b","status":"draft","text":"Nah, menurutku semuanya berakhir memuaskan!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_157","src":"ed91cb6d539ed094","status":"draft","text":"\\<menghela napas> Bukan karena jasamu!"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_158","src":"ee1187e56d68a17f","status":"draft","text":"Tapi aku berani sumpah dia menunjukkan gejala mabuk cinta..."}
+{"key":"TEXT_BANANA004_03039_TRAVELLER03039_000_159","src":"28a3cd8bd7461f72","status":"draft","text":"\\<terkesiap> Bagaimana kau tahu?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_160","src":"26b004f29ddcff8d","status":"draft","text":"Tahu apa?"}
+{"key":"TEXT_BANANA004_03039_TRAVELLER03039_000_161","src":"9dac3f67623a04db","status":"draft","text":"Bahwa aku jatuh cinta! Belum pernah kulihat keanggunan seperti itu, keluwesan seperti itu, kecantikan...yang begitu tak terselami! Pasti dialah jelmaan Menphina sendiri!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_162","src":"8794eb8c441aca8a","status":"draft","text":"Aku tersanjung sih, tapi kau bikin aku malu!"}
+{"key":"TEXT_BANANA004_03039_TRAVELLER03039_000_163","src":"001134a31e4cc2a5","status":"draft","text":"Demamku memang sudah pergi, tapi aku masih merindukan sentuhanmu yang menyembuhkan, untuk meredakan hatiku yang pilu! Orella, cintaku, tunggu akuuuuu!"}
+{"key":"TEXT_BANANA004_03039_JOLHMYN_000_164","src":"ea79042e9c093df3","status":"draft","text":"A...apa kaubilang!?"}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_000_165","src":"fcdef5df55821073","status":"draft","text":"Jangan patah hati! “Masih banyak laut di dalam ikan,” kata orang!"}
+{"key":"TEXT_BANANA004_03039_ALPA_000_166","src":"5bd70c5aee1ca11b","status":"draft","text":"Kalau menurutku, “cinta” ini konyol sssekali. Sejauh yang kulihat, ujungnya cuma bikin repot."}
+{"key":"TEXT_BANANA004_03039_ALPA_000_167","src":"a727c01b78919730","status":"draft","text":"Dalam waktu sssesingkat ini, ada tamu yang jatuh sakit, aku nyaris dimakan tumbuhan karnivor, dan M'zhet diledakkan dan dihajar berkali-kali."}
+{"key":"TEXT_BANANA004_03039_ALPA_100_167","src":"d1372860e0ea1001","status":"draft","text":"Sudah waktunya tempat ini punya balai pengobatan sendiri. Harus siap sebelum Ibu kembali."}
+{"key":"TEXT_BANANA004_03039_MZHETTIA_100_170","src":"636a483af78972e1","status":"draft","text":"Wah, wah! Selagi aku dan Gales bertukar cerita sedih, kalian rupanya sibuk sekali."}
+{"key":"TEXT_BANANA004_03039_GALES_200_170","src":"0f455dc47d5e6f48","status":"draft","text":"M'zhet itu periang sekali, padahal ayahnya meninggal waktu dia masih kecil. Masalahku sendiri jadi nggak ada apa-apanya."}
+{"key":"TEXT_BANANA004_03039_SYSTEM_000_180","src":"c5d4cb871ebb877b","status":"draft","text":"Castellum Velodyna kini memiliki balai pengobatan sendiri."}
+{"key":"TEXT_BANANA004_03039_SYSTEM_000_181","src":"6f69152556554e41","status":"draft","text":"Reputasimu dengan kaum Vira kini <colortype(500)><edgecolortype(501)>Dimuliakan<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_BANANA004_03039_SYSTEM_000_182","src":"a0f0ccbffb04dd52","status":"draft","text":"Quest society harian Vira yang baru kini tersedia dari Eshana di Castellum Velodyna."}
+{"key":"TEXT_BANANA004_03039_SYSTEM_000_183","src":"3e2579ca3a49e321","status":"draft","text":"Selain itu, sebagai bonus reputasi, kamu bisa menjalani tiga quest tambahan dari Eshana. Bonus ini berlaku sampai waktu reset harian quest allied society."}
+{"key":"TEXT_BANANA004_03039_SYSTEM_000_184","src":"881012febb4619fa","status":"draft","text":"Quest tambahan ini tersedia setelah kamu menerima semua quest harian yang ada dari Eshana. Perhatikan bahwa quest ini tidak bisa dijalani kalau jatah quest-mu sudah habis."}
+{"key":"TEXT_BANANA004_03039_SYSTEM_000_185","src":"021d82ee117d5d01","status":"draft","text":"Pilihan barang dari Madhura kini lebih banyak."}

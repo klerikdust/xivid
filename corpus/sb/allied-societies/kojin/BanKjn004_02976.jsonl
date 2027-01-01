@@ -1,0 +1,104 @@
+{"key":"TITLE","src":"79062f6732d71fe1","status":"draft","text":" Salah Kirim"}
+{"key":"TEXT_BANKJN004_02976_SEQ_00","src":"202723b223839ebe","status":"draft","text":"Kabuto sedang mengumpulkan nyali untuk meminta sesuatu darimu.<br>※Tingkat kesulitan quest ini akan disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_BANKJN004_02976_SEQ_01","src":"8e93e349ba0d72e4","status":"draft","text":"Belum lama ini Kabuto memperoleh satu set zirah, dan mengirimnya ke Kugane untuk diperbaiki. Karena takut Red Kojin akan mencoba mencurinya, dia memintamu menemaninya agar zirah itu kembali ke Tamamizu dengan selamat. Begitu kamu mengangguk setuju, dia langsung berangkat ke bengkel tempa di Kugane.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANKJN004_02976_SEQ_02","src":"4eee1b274b3c04ab","status":"draft","text":"Kalian berdua terkejut sekaligus senang melihat bahwa pandai besi yang dipercaya memperbaiki zirah itu ternyata Shihoumi. Namun keceriaan Kabuto segera pudar ketika Shihoumi berkata zirahnya sudah dikirim ke Hells' Lid. Persis yang dia takutkan─siasat Red Kojin untuk mencuri hartanya. Dia menitipkan Tsukumo kepada Shihoumi, lalu bergegas ke Hells' Lid."}
+{"key":"TEXT_BANKJN004_02976_SEQ_03","src":"117052919369e17e","status":"draft","text":"Kamu menemukan seorang kurir yang meringkuk ketakutan, dikepung segerombolan Red Kojin. Setelah cepat-cepat membereskan mereka, kamu memastikan kurir itu tidak terluka."}
+{"key":"TEXT_BANKJN004_02976_SEQ_04","src":"454e7fe065f4db14","status":"draft","text":"Kurir itu berterima kasih singkat lalu pergi, takut diserang lagi. Seolah menjawab kecemasannya, Hirumaki muncul di punggung bukit di dekat situ. Dia mengaku telah menculik Tsukumo, dan menuntut kaum Blue Kojin mengabdi kepada Red Kojin kalau mau Tsukumo kembali dengan selamat. Lalu, bagaimana nasib Shihoumi? Kabuto memintamu kembali ke Kugane untuk mencari tahu."}
+{"key":"TEXT_BANKJN004_02976_SEQ_05","src":"caaf44deb0cab316","status":"draft","text":"Kamu tiba dan mendapati Shihoumi selamat, tetapi lenyapnya Tsukumo membuktikan bahwa bualan Hirumaki benar. Shihoumi menyalahkan diri atas kejadian itu, dan berjanji membantu penyelamatan Tsukumo dengan segala cara. Kabuto berterima kasih atas kebaikan hatinya, lalu mengajakmu kembali ke Tamamizu."}
+{"key":"TEXT_BANKJN004_02976_SEQ_06","src":"34ffe47b89469e71","status":"draft","text":"Saat kamu mulai berunding dengan Kabuto, Bunchin datang, murka karena mendengar Tsukumo diculik. Dia langsung menolak rencana dangkal Kabuto untuk menyusup ke Isle of Zekki, dan mendesaknya bicara dengan seluruh kaum Blue Kojin serta menghimpun mereka untuk bertempur."}
+{"key":"TEXT_BANKJN004_02976_TODO_00","src":"26835f457bdf749b","status":"draft","text":"Bicara dengan Kabuto di Kugane."}
+{"key":"TEXT_BANKJN004_02976_TODO_01","src":"b5a9cab0402a8ae6","status":"draft","text":"Cari cowering courier di Hells' Lid di Ruby Sea."}
+{"key":"TEXT_BANKJN004_02976_TODO_02","src":"b69a64542fe5517c","status":"draft","text":"Bantu cowering courier."}
+{"key":"TEXT_BANKJN004_02976_TODO_03","src":"9d4d9e79be4fbe58","status":"draft","text":"Bicara dengan Shihoumi di Kugane."}
+{"key":"TEXT_BANKJN004_02976_TODO_04","src":"cd03d80b7a77e34d","status":"draft","text":"Bicara dengan Kabuto di Tamamizu."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_001","src":"ff5b8613b540596f","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Boleh aku minta tolong?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_002","src":"b1dd7b11b0e5b10f","status":"draft","text":"Belum lama ini aku memperoleh satu set zirah. Kondisinya usang, jadi perlu diperbaiki. Kupercayakan perbaikannya kepada seorang pandai besi di Kugane."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_003","src":"a03d53f668c7b49e","status":"draft","text":"Aku bisa saja mengambilnya sendirian, tapi aku cemas soal perjalanannya. Sudah dua kali Red Kojin mengganggu rencana kita."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_004","src":"e7b1984eb1d2dc2b","status":"draft","text":"Aku takut mereka akan menyerang lagi."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_005","src":"8871bab5ed099499","status":"draft","text":"Kalau itu terjadi, dia bUtUh BaNtUaN aNdA."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_006","src":"b44e7f572042f454","status":"draft","text":"\\<menghela napas> Keadaannya belum membaik, tapi itu kita bicarakan nanti. Ayo, kita ke Kugane."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_009","src":"60a98cb82df9a5b9","status":"draft","text":"Bagus, aNdA sUdAh DaTaNg."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_009","src":"5806f3ecb1de8121","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Senang sekali bertemu Anda. Sekali lagi terima kasih atas pertolongan Anda di Ruby Sea."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_010","src":"c920fb62c2d56f95","status":"draft","text":"Bagus, kau sudah datang. Rupanya bengkel ini memercayakan zirahku kepada Shihoumi. Takdir memang aneh, ya?"}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_011","src":"c41473e8b7bce1bb","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Wah, kejutan yang menyenangkan. Senang sekali bertemu Anda lagi."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_012","src":"b574a4e61f82410d","status":"draft","text":"Saya juga senang bErTeMu AnDa LaGi."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_013","src":"50d16c231b0cde59","status":"draft","text":"Astaga! Dia bicara!"}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_014","src":"8e126abe397e0d93","status":"draft","text":"Ah, tentu saja. Kita belum bErKeNaLaN dEnGaN lAyAk. Saya TsUkUmO, sEsOsOk KaMi YaNg DiPaNgGiL dArI gUdAnG hArTa Di TaMaMiZu."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_015","src":"8c58daa1a752164c","status":"draft","text":"Sejak kita berpisah, saya membaca segala yang bisa saya temukan tentang kaum Kojin dan kepercayaannya. Menurut buku-buku itu, para dewa bersemayam dalam harta yang dijaga kaum Kojin, tetapi tak pernah saya sangka mereka sungguh ada."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_016","src":"26958bc5d1622779","status":"draft","text":"Nah, seperti yang Anda lihat, mereka bUkAn SeKaDaR dOnGeNg... Ehem. Tapi bukan itu tujuan kami ke sini. Kami datang uNtUk MeNaNyAkAn ZiRaH yAnG kAmI tItIpKaN uNtUk DiPeRbAiKi."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_017","src":"e4faf759865ab99a","status":"draft","text":"Ya, tentu. Sebagai perajin yang baru belajar, saya mencurahkan sepenuh hati dalam setiap pekerjaan, dan zirah itu pun begitu. Tapi sudah saya kirimkan ke Hells' Lid, sesuai perintah dalam surat Anda."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_018","src":"d85db8ff88f15895","status":"draft","text":"Surat!? Kami tidak mengirim surat... Ini pasti ulah Red Kojin!"}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_019","src":"850199dcc9005b7f","status":"draft","text":"Oh, tidak! Adakah yang bisa kita lakukan?"}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_020","src":"ce8678efca854554","status":"draft","text":"Tak perlu takut. KiTa HaNyA hArUs MeNgHeNtIkAn MeReKa SeBeLuM─"}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_021","src":"a3f8b733b0dcbbcd","status":"draft","text":"Aduh. Sepertinya dia berhenti."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_022","src":"02a17442c0f2f6fb","status":"draft","text":"HaRuS... AmBiL... zIrAh..."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_023","src":"d3a3f6876502c97f","status":"draft","text":"Hmmm. Apakah Tsukumo memang selalu bertingkah aneh begini?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_024","src":"47eb1956e5b743be","status":"draft","text":"Baru beberapa bulan terakhir. Menurutmu, bisakah kau memperbaikinya? Lebih baik dia tinggal bersamamu sementara <split(<string(gstr1)>, ,1)> dan aku menghadapi Red Kojin."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_025","src":"cc3679670ad16b91","status":"draft","text":"DaSaR...tAk TaHu TeRiMa KaSiH..."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_026","src":"bd69ccdb01dc8045","status":"draft","text":"Menghadapi mereka berarti menghadapi maut. Kau hanya akan memperlambat kami."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_027","src":"d4d985e9cac144eb","status":"draft","text":"SoMbOnG...TeMpUrUnG tEbAl..."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_028","src":"3c3cd6f66e904f1c","status":"draft","text":"Tenanglah, Tsukumo. Kabuto hanya ingin menjauhkan Anda dari bahaya. Begitu dia kembali, saya janji Anda sudah seperti baru lagi."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_029","src":"ad1a2aa147866d00","status":"draft","text":"Ayo, <split(<string(gstr1)>, ,1)>. Kita harus cepat ke Hells' Lid dan mencegat kiriman itu sebelum sampai ke tangan kaum Red."}
+{"key":"TEXT_BANKJN004_02976_TSUKUMO_000_039","src":"8e2360981115fad6","status":"draft","text":"AkU...bAiK-bAiK...sAjA..."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_039","src":"59b275bf4931dbd8","status":"draft","text":"Hati-hati di sana. Saya akan berusaha sebisa mungkin agar Tsukumo sudah pulih saat kalian kembali."}
+{"key":"TEXT_BANKJN004_02976_BALLOON_000_040","src":"3af463c38d7a8790","status":"draft","text":"Bala bantuan!?"}
+{"key":"TEXT_BANKJN004_02976_BALLOON_000_041","src":"2cb42e99f4844df4","status":"draft","text":"Serahkan zirahnya!"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_049","src":"761e6ea2317bce19","status":"draft","text":"Maaf. Mestinya aku tidak menerjang duluan."}
+{"key":"TEXT_BANKJN004_02976_COURIER02976_000_050","src":"01099cea34dba8ee","status":"draft","text":"Syukur kepada para dewa kau datang tepat waktu. Nyaris saja paketku ini dibawa kabur para keparat bertempurung merah itu."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_051","src":"a51498332f6d8501","status":"draft","text":"Sayangnya, kiriman ini jebakan buatan mereka. Zirah ini milikku, dan aku tak pernah meminta zirah ini dikirim. Aku hanya minta diperbaiki pandai besi di Kugane."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_052","src":"9af030a437afda99","status":"draft","text":"Tapi karena barangnya sudah di sini, dan perbaikannya selesai, dengan senang hati kubebaskan kau dari tugasmu."}
+{"key":"TEXT_BANKJN004_02976_COURIER02976_000_053","src":"5e1c29d7731133a0","status":"draft","text":"Serius? Yah, kalau aku jadi tak perlu menggotong peti ini pulang, silakan saja. Tapi jangan lama-lama di sini; Red Kojin itu bisa muncul lagi kapan saja."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_100_053","src":"cda0f19e3e3aa963","status":"draft","text":"Untunglah kita menggagalkan rencana mereka, dan kurir itu tidak terluka."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_101_053","src":"ac684e0e7f8dc799","status":"draft","text":"Tapi aneh, kenapa Red Kojin bisa tahu tentang zirah ini."}
+{"key":"TEXT_BANKJN004_02976_HIRUMAKI_000_054","src":"282a0e957937a982","status":"draft","text":"(-Dreadfully Familiar Voice-)Tak becus, semuanya. Rupanya harus kutangani sendiri."}
+{"key":"TEXT_BANKJN004_02976_HIRUMAKI_000_055","src":"6535a21cdfeee78d","status":"draft","text":"Wah, wah, ini dia Kojin pengecut dari Yanxia. Kau datang untuk mengemis, ya?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_056","src":"ec1d71b154ec8b7a","status":"draft","text":"Zirah ini tak akan jadi milikmu, Hirumaki─ini milik kaum Blue!"}
+{"key":"TEXT_BANKJN004_02976_HIRUMAKI_000_057","src":"33ec529ae591e0ff","status":"draft","text":"Hmph. Buat apa aku memikirkan rongsokan itu, kalau kalian sudah memberi kami begitu banyak?"}
+{"key":"TEXT_BANKJN004_02976_SYAGI_000_058","src":"49948fc983750089","status":"draft","text":"Mengalahkan kalian di sini dan merebutnya mestinya gampang. Tak kami sangka kalian malah meninggalkannya di Kugane untuk kami."}
+{"key":"TEXT_BANKJN004_02976_HIRUMAKI_000_059","src":"076030dc27c95005","status":"draft","text":"Ya, sungguh anugerah dari yang suci."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_060","src":"75aa5a75f4626981","status":"draft","text":"Tsukumo? Tapi bagaimana bisa!?"}
+{"key":"TEXT_BANKJN004_02976_HIRUMAKI_000_061","src":"2f5f0cc129144e8d","status":"draft","text":"Kalau mau boneka ini kembali, kaum Blue Kojin <italic(1)>akan<italic(0)> mengabdi. Kalau kalian patuh, mungkin kalian bahkan boleh masuk ke gudang harta."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_062","src":"1a6a6ec30d15e3d3","status":"draft","text":"Kau mau kami merendahkan diri demi kalian? Berniaga dengan darah dan pedang seperti kalian? Tak akan!"}
+{"key":"TEXT_BANKJN004_02976_SYAGI_000_063","src":"59afb5d69cf2c6cf","status":"draft","text":"Jadi kau mau mendapatkannya kembali dengan tukar-menukar yang adil? Hah! Kata-kata manismu cuma bisa membeli mati cepat."}
+{"key":"TEXT_BANKJN004_02976_HIRUMAKI_000_064","src":"a07042a7e46b7355","status":"draft","text":"Kami tunggu kalian di Isle of Zekki. Datanglah untuk mengabdi, atau untuk mati. Terserah kalian."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_065","src":"f63cf494d0260f93","status":"draft","text":"Kaum Red sering berdusta dan menipu. Vas itu mungkin saja kosong. Tapi kalau yang mereka katakan benar, Shihoumi mungkin celaka."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_066","src":"1314cda279b4e4eb","status":"draft","text":"Bisakah kau memeriksa keadaannya? Akan kubawa pulang zirah ini, lalu kupastikan apakah ancaman Hirumaki benar."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_069","src":"b08d1614a6ec032e","status":"draft","text":"Jangan pikirkan aku. Keselamatan Shihoumi harus didahulukan."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_070","src":"9f55e32f064b29b9","status":"draft","text":"Oh, <split(<string(gstr1)>, ,1)>. Andai saja Anda kembali lebih cepat."}
+{"key":"TEXT_BANKJN004_02976_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANKJN004_02976_A1_000_001","src":"002ab084243fbe15","status":"draft","text":"Jadi benar? Tsukumo dibawa Red Kojin?"}
+{"key":"TEXT_BANKJN004_02976_A1_000_002","src":"92939b40b1f22c6f","status":"draft","text":"Kau terluka?"}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_071","src":"b8448ed83a4ccc49","status":"draft","text":"Sayangnya benar. Mereka datang tak lama setelah kalian pergi. Saya tak bisa berbuat apa-apa."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_072","src":"355500e8ab5c7d54","status":"draft","text":"Saya baik-baik saja, terima kasih, tetapi..."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_100_072","src":"528277bd4e9a0a3d","status":"draft","text":"Tak lama setelah kalian pergi, Red Kojin datang dan membawa Tsukumo. Saya tak bisa berbuat apa-apa."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_073","src":"d9c26519a81584cf","status":"draft","text":"Saya tahu betapa berartinya dia bagi Kabuto, tetapi saya mengecewakannya di saat dia paling membutuhkan saya."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_074","src":"b847f6647649b050","status":"draft","text":"(-Familiar Voice-)Tak perlu cemas. Yang penting kau selamat. Lagi pula, zirahnya berhasil kami rebut kembali."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_075","src":"ba66bae590f91bad","status":"draft","text":"Kabuto! Maafkan saya sudah membuat Anda begitu cemas. Apakah Tsukumo berhasil Anda selamatkan?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_076","src":"76ae1c89aa173786","status":"draft","text":"Sayangnya, tidak. Pasukan Hirumaki membuatku kewalahan sementara dia melarikan diri."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_077","src":"75866cd730b3dcea","status":"draft","text":"Tapi kami tahu di mana dia ditahan. Aku janji: dia akan kami bawa pulang."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_078","src":"2509c9e32f20b6b3","status":"draft","text":"Kalau Anda hendak melawan mereka, akan saya sediakan weapon dan zirah apa pun yang Anda perlukan. Hanya itu yang bisa saya lakukan."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_079","src":"a2f8de492499c60b","status":"draft","text":"Itu kehormatan bagiku, juga bagi saudara-saudaraku, kalau kau bersedia menerima kaum Blue Kojin sebagai pelanggan mulai sekarang."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_080","src":"a4b2a43af94b3fbb","status":"draft","text":"Ya, tentu saja! Saya hanya menyesal tak sempat memperbaiki Tsukumo yang malang. Kalau dia sudah kembali dengan selamat, saya janji akan berusaha sekuat tenaga memulihkannya."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_081","src":"52b95fabb17cd5d7","status":"draft","text":"Terima kasih, Shihoumi."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_082","src":"2a2fc99b3c143b4b","status":"draft","text":"<split(<string(gstr1)>, ,1)>, temui aku di Tamamizu. Aku ingin membahas siasat denganmu."}
+{"key":"TEXT_BANKJN004_02976_SHIHOUMI_000_089","src":"807915b05e0aec1c","status":"draft","text":"Semoga para dewa membawa Tsukumo kembali kepada kalian dengan selamat."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_090","src":"6329bba2ed400d59","status":"draft","text":"Kukatakan pada Shihoumi apa yang perlu dia dengar, tapi kutahu kau paham betapa berat yang menanti kita."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_091","src":"05650eacbe9cf6a7","status":"draft","text":"Kaumku tak paham seluk-beluk perang, dan jumlah kami sedikit. Kalau kita hadapi kaum Red secara langsung, kita pasti gagal."}
+{"key":"TEXT_BANKJN004_02976_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANKJN004_02976_A2_000_001","src":"33dd3cb4a56de33b","status":"draft","text":"Setidaknya kita harus mencoba."}
+{"key":"TEXT_BANKJN004_02976_A2_000_002","src":"ab6ce0b3cf1fe744","status":"draft","text":"Hirumaki harus membayar perbuatannya."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_093","src":"25b78df675a18b24","status":"draft","text":"Bicara memang mudah, Kawan."}
+{"key":"TEXT_BANKJN004_02976_BUNCHIN_000_094","src":"30ab552f8777826a","status":"draft","text":"(-Angry Voice-)Kabuto! Aku sudah dengar dari yang lain. Bisa-bisanya kaubiarkan mereka merebut Tsukumo darimu!?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_095","src":"58a2e59932d80d8c","status":"draft","text":"Tetua! Kami baru saja menyusun siasat untuk menyelamatkannya. Menurut saya paling baik <split(<string(gstr1)>, ,1)> dan saya menyusup dan─"}
+{"key":"TEXT_BANKJN004_02976_BUNCHIN_000_096","src":"da964a1a35b167ba","status":"draft","text":"Dan tak bilang apa-apa kepada anggota Divine Circle yang lain? Kepada mereka yang menantikan arahanmu?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_097","src":"d6a9cdce9d518d05","status":"draft","text":"Yah, saya..."}
+{"key":"TEXT_BANKJN004_02976_BUNCHIN_000_098","src":"83e782bc95fa43e7","status":"draft","text":"Ini bukan waktunya sok berani. Kalau kau mau ke Isle of Zekki dan menghadapi kaum Red, kau tak akan pergi sendirian."}
+{"key":"TEXT_BANKJN004_02976_BUNCHIN_000_099","src":"7badb1a4870c4859","status":"draft","text":"Kau harus bicara dengan Divine Circle─bukan, dengan seluruh kaum Blue. Serukan panggilan perang, dan pimpinlah mereka bertempur."}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_100","src":"65ca7171d76c9b92","status":"draft","text":"Memimpin kaum Blue bertempur?"}
+{"key":"TEXT_BANKJN004_02976_KABUTO_000_101","src":"f0996a8bf413755e","status":"draft","text":"Kalau itu kehendak Tetua, rasanya saya tak punya pilihan lain."}
+{"key":"TEXT_BANKJN004_02976_SYSTEM_000_200","src":"20b5c74782da1f0e","status":"draft","text":"Bengkel tempa di Kugane menerima kaum Blue Kojin sebagai pelanggan, dan telah memperbaiki zirah yang kini tersimpan di gudang harta."}
+{"key":"TEXT_BANKJN004_02976_SYSTEM_000_201","src":"23ec7bac9e8196f0","status":"draft","text":"Reputasimu dengan kaum Kojin kini <colortype(500)><edgecolortype(501)>Dimuliakan<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_BANKJN004_02976_SYSTEM_000_202","src":"a514fe8c1a3cddcd","status":"draft","text":"Quest society harian Kojin yang baru kini tersedia dari Zukin di Tamamizu."}
+{"key":"TEXT_BANKJN004_02976_SYSTEM_000_203","src":"25a4af6df4fa719d","status":"draft","text":"Selain itu, sebagai bonus reputasi, kamu bisa menjalani tiga quest tambahan dari Zukin. Bonus ini berlaku sampai waktu reset harian quest allied society."}
+{"key":"TEXT_BANKJN004_02976_SYSTEM_000_204","src":"5f26f9d776e0306d","status":"draft","text":"Quest tambahan ini tersedia setelah kamu menerima semua quest harian yang ada dari Zukin. Perhatikan bahwa quest ini tidak bisa dijalani kalau jatah quest-mu sudah habis."}
+{"key":"TEXT_BANKJN004_02976_SYSTEM_000_205","src":"8a914284d783e95a","status":"draft","text":"Pilihan barang dari Shikitahe kini lebih banyak."}

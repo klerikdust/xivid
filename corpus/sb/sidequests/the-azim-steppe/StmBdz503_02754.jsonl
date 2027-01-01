@@ -1,0 +1,110 @@
+{"key":"TITLE","src":"e9bcdf73705b2130","status":"draft","text":"Getok Harga di Reunion"}
+{"key":"TEXT_STMBDZ503_02754_SEQ_00","src":"6eab86d28356bfaf","status":"draft","text":"Tamachag ingin menyelidiki dagang yang tidak beres."}
+{"key":"TEXT_STMBDZ503_02754_TODO_00","src":"4fcf7ae5b4718524","status":"draft","text":"Kunjungi kios-kios yang ditandai di petamu."}
+{"key":"TEXT_STMBDZ503_02754_TODO_01","src":"9c401ac2470c6472","status":"draft","text":"Lapor kepada Tamachag."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_001","src":"3a2266385d62a4cf","status":"draft","text":"Maukah kau membantuku dalam sebuah penyelidikan?"}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_002","src":"d08fd7fa9a282ebd","status":"draft","text":"Siapa pun yang berdagang di sini boleh menentukan harganya sendiri. Tapi kudengar ada pedagang yang menyalahgunakan aturan ini: harganya dinaikkan khusus untuk pembeli asing."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_004","src":"e6fe63b9a385775e","status":"draft","text":"Kalau ini dibiarkan, nama baik Reunion bakal hancur. Aku sudah rutin memeriksa kios para pedagang, tapi kurasa pelakunya menyembunyikan harga pemerasannya dariku."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_005","src":"da29b8d09094c75a","status":"draft","text":"Karena itulah aku butuh bantuanmu. Selidiki para pedagang di sini, lalu catat apa yang mereka jual dan berapa harganya."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_006","src":"ae17f8dd628b3eef","status":"draft","text":"Lima kios yang perlu kaukunjungi sudah kutandai di petamu. Kembalilah melapor kalau sudah selesai."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_010","src":"ae17f8dd628b3eef","status":"draft","text":"Lima kios yang perlu kaukunjungi sudah kutandai di petamu. Kembalilah melapor kalau sudah selesai."}
+{"key":"TEXT_STMBDZ503_02754_BAIDUR_000_020","src":"1992c07596aa38a7","status":"draft","text":"Susah menemukan sesuatu? Tak usah cari lagi, di sini pasti ada!"}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_021","src":"f1caeb8358388a15","status":"draft","text":"Kios Baidur berisi campuran daging, ikan, dan pernak-pernik. Semua dagangannya dijual dengan harga murah."}
+{"key":"TEXT_STMBDZ503_02754_MASGUD_000_030","src":"5ed7df076307cbd7","status":"draft","text":"Ayo, dapatkan buah dan sayur paling segar di Reunion!"}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_031","src":"be6d8d549eed19f9","status":"draft","text":"Kios Masgud berisi buah dan sayur. Semua dagangannya dijual dengan harga mahal."}
+{"key":"TEXT_STMBDZ503_02754_YESUI_000_040","src":"ac35bebe5d29e20b","status":"draft","text":"Hei, pengelana! Mau daging asap? Hargaku memang tinggi, tapi dijamin puas."}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_041","src":"16191d0f1059a8d5","status":"draft","text":"Kios Yesui berisi daging mentah, sosis, dan makanan asap. Semua dagangannya dijual dengan harga mahal."}
+{"key":"TEXT_STMBDZ503_02754_BOTOKHUI_000_050","src":"27de686622b39ac7","status":"draft","text":"Wah, aura eksotis itu... Kau pasti pengelana dari negeri jauh! Mau coba kumis? Inilah minuman khas paling mewah yang kupunya."}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_051","src":"667305ff7bd971c3","status":"draft","text":"Kios Botokhui berisi aneka minuman keras. Semua dagangannya dijual dengan harga sangat mahal."}
+{"key":"TEXT_STMBDZ503_02754_CHAMBUI_000_060","src":"d181dcd653651dfc","status":"draft","text":"Mau berapa buuz, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_061","src":"e23a0b667032d47f","status":"draft","text":"Kios Chambui berisi berbagai macam buuz. Semua dagangannya dijual dengan harga wajar."}
+{"key":"TEXT_STMBDZ503_02754_BAIDUR_000_080","src":"1992c07596aa38a7","status":"draft","text":"Susah menemukan sesuatu? Tak usah cari lagi, di sini pasti ada!"}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_081","src":"f1caeb8358388a15","status":"draft","text":"Kios Baidur berisi campuran daging, ikan, dan pernak-pernik. Semua dagangannya dijual dengan harga murah."}
+{"key":"TEXT_STMBDZ503_02754_MASGUD_000_090","src":"5ed7df076307cbd7","status":"draft","text":"Ayo, dapatkan buah dan sayur paling segar di Reunion!"}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_091","src":"be6d8d549eed19f9","status":"draft","text":"Kios Masgud berisi buah dan sayur. Semua dagangannya dijual dengan harga mahal."}
+{"key":"TEXT_STMBDZ503_02754_YESUI_000_100","src":"ac35bebe5d29e20b","status":"draft","text":"Hei, pengelana! Mau daging asap? Hargaku memang tinggi, tapi dijamin puas."}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_101","src":"16191d0f1059a8d5","status":"draft","text":"Kios Yesui berisi daging mentah, sosis, dan makanan asap. Semua dagangannya dijual dengan harga mahal."}
+{"key":"TEXT_STMBDZ503_02754_BOTOKHUI_000_110","src":"27de686622b39ac7","status":"draft","text":"Wah, aura eksotis itu... Kau pasti pengelana dari negeri jauh! Mau coba kumis? Inilah minuman khas paling mewah yang kupunya."}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_111","src":"667305ff7bd971c3","status":"draft","text":"Kios Botokhui berisi aneka minuman keras. Semua dagangannya dijual dengan harga sangat mahal."}
+{"key":"TEXT_STMBDZ503_02754_CHAMBUI_000_120","src":"d181dcd653651dfc","status":"draft","text":"Mau berapa buuz, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_STMBDZ503_02754_SYSTEM_000_121","src":"e23a0b667032d47f","status":"draft","text":"Kios Chambui berisi berbagai macam buuz. Semua dagangannya dijual dengan harga wajar."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_130","src":"238c8964f34a01cb","status":"draft","text":"Sudah selesai? Nah, apa yang kaudapat?"}
+{"key":"TEXT_STMBDZ503_02754_Q1_000_000","src":"7c270dd4824fc5cf","status":"draft","text":"Apa yang dijual Baidur?"}
+{"key":"TEXT_STMBDZ503_02754_A1_000_001","src":"8b730878016fd95b","status":"draft","text":"Buah dan sayur."}
+{"key":"TEXT_STMBDZ503_02754_A1_000_002","src":"7b982b79ccf6c956","status":"draft","text":"Obat-obatan."}
+{"key":"TEXT_STMBDZ503_02754_A1_000_003","src":"390f84e16305b2a3","status":"draft","text":"Daging."}
+{"key":"TEXT_STMBDZ503_02754_A1_000_005","src":"bc58f07c5e7e57fb","status":"draft","text":"Campuran daging, ikan, dan pernak-pernik."}
+{"key":"TEXT_STMBDZ503_02754_A1_000_006","src":"1249795754c66ed2","status":"draft","text":"Minuman keras."}
+{"key":"TEXT_STMBDZ503_02754_A1_000_007","src":"64eaca3ce1941728","status":"draft","text":"Weapon."}
+{"key":"TEXT_STMBDZ503_02754_A1_000_008","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_Q2_000_000","src":"1fd3966831df6aeb","status":"draft","text":"Semahal apa dagangan Baidur?"}
+{"key":"TEXT_STMBDZ503_02754_A2_000_001","src":"ef53cf2c0085c75c","status":"draft","text":"Sangat murah."}
+{"key":"TEXT_STMBDZ503_02754_A2_000_002","src":"408ee28a6b1a8043","status":"draft","text":"Murah."}
+{"key":"TEXT_STMBDZ503_02754_A2_000_003","src":"b969d50b5bf2f0c6","status":"draft","text":"Harga wajar."}
+{"key":"TEXT_STMBDZ503_02754_A2_000_004","src":"21a6fd3df94f6547","status":"draft","text":"Mahal."}
+{"key":"TEXT_STMBDZ503_02754_A2_000_005","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_131","src":"1670d926f7f9117c","status":"draft","text":"Begitu. Bagaimana dengan Masgud?"}
+{"key":"TEXT_STMBDZ503_02754_Q3_000_000","src":"ec0ce47b43a06571","status":"draft","text":"Apa yang dijual Masgud?"}
+{"key":"TEXT_STMBDZ503_02754_A3_000_001","src":"8b730878016fd95b","status":"draft","text":"Buah dan sayur."}
+{"key":"TEXT_STMBDZ503_02754_A3_000_002","src":"7b982b79ccf6c956","status":"draft","text":"Obat-obatan."}
+{"key":"TEXT_STMBDZ503_02754_A3_000_003","src":"390f84e16305b2a3","status":"draft","text":"Daging."}
+{"key":"TEXT_STMBDZ503_02754_A3_000_005","src":"bc58f07c5e7e57fb","status":"draft","text":"Campuran daging, ikan, dan pernak-pernik."}
+{"key":"TEXT_STMBDZ503_02754_A3_000_006","src":"1249795754c66ed2","status":"draft","text":"Minuman keras."}
+{"key":"TEXT_STMBDZ503_02754_A3_000_007","src":"64eaca3ce1941728","status":"draft","text":"Weapon."}
+{"key":"TEXT_STMBDZ503_02754_A3_000_008","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_Q4_000_000","src":"1f5850bfa65c46d3","status":"draft","text":"Semahal apa dagangan Masgud?"}
+{"key":"TEXT_STMBDZ503_02754_A4_000_001","src":"ef53cf2c0085c75c","status":"draft","text":"Sangat murah."}
+{"key":"TEXT_STMBDZ503_02754_A4_000_002","src":"408ee28a6b1a8043","status":"draft","text":"Murah."}
+{"key":"TEXT_STMBDZ503_02754_A4_000_003","src":"b969d50b5bf2f0c6","status":"draft","text":"Harga wajar."}
+{"key":"TEXT_STMBDZ503_02754_A4_000_004","src":"21a6fd3df94f6547","status":"draft","text":"Mahal."}
+{"key":"TEXT_STMBDZ503_02754_A4_000_005","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_132","src":"79f6f177f75eef92","status":"draft","text":"Baik. Ceritakan soal kios Yesui."}
+{"key":"TEXT_STMBDZ503_02754_Q5_000_000","src":"26cc9a59a6d5df3c","status":"draft","text":"Apa yang dijual Yesui?"}
+{"key":"TEXT_STMBDZ503_02754_A5_000_001","src":"8b730878016fd95b","status":"draft","text":"Buah dan sayur."}
+{"key":"TEXT_STMBDZ503_02754_A5_000_002","src":"7b982b79ccf6c956","status":"draft","text":"Obat-obatan."}
+{"key":"TEXT_STMBDZ503_02754_A5_000_003","src":"390f84e16305b2a3","status":"draft","text":"Daging."}
+{"key":"TEXT_STMBDZ503_02754_A5_000_005","src":"bc58f07c5e7e57fb","status":"draft","text":"Campuran daging, ikan, dan pernak-pernik."}
+{"key":"TEXT_STMBDZ503_02754_A5_000_006","src":"1249795754c66ed2","status":"draft","text":"Minuman keras."}
+{"key":"TEXT_STMBDZ503_02754_A5_000_007","src":"64eaca3ce1941728","status":"draft","text":"Weapon."}
+{"key":"TEXT_STMBDZ503_02754_A5_000_008","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_Q6_000_000","src":"46815a2caa167324","status":"draft","text":"Semahal apa dagangan Yesui?"}
+{"key":"TEXT_STMBDZ503_02754_A6_000_001","src":"ef53cf2c0085c75c","status":"draft","text":"Sangat murah."}
+{"key":"TEXT_STMBDZ503_02754_A6_000_002","src":"408ee28a6b1a8043","status":"draft","text":"Murah."}
+{"key":"TEXT_STMBDZ503_02754_A6_000_003","src":"b969d50b5bf2f0c6","status":"draft","text":"Harga wajar."}
+{"key":"TEXT_STMBDZ503_02754_A6_000_004","src":"21a6fd3df94f6547","status":"draft","text":"Mahal."}
+{"key":"TEXT_STMBDZ503_02754_A6_000_005","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_134","src":"57f252bdae5f9e63","status":"draft","text":"Kalau Botokhui?"}
+{"key":"TEXT_STMBDZ503_02754_Q7_000_000","src":"8601dde12feba860","status":"draft","text":"Apa yang dijual Botokhui?"}
+{"key":"TEXT_STMBDZ503_02754_A7_000_001","src":"8b730878016fd95b","status":"draft","text":"Buah dan sayur."}
+{"key":"TEXT_STMBDZ503_02754_A7_000_002","src":"7b982b79ccf6c956","status":"draft","text":"Obat-obatan."}
+{"key":"TEXT_STMBDZ503_02754_A7_000_003","src":"390f84e16305b2a3","status":"draft","text":"Daging."}
+{"key":"TEXT_STMBDZ503_02754_A7_000_005","src":"60a5c21eb7c2f618","status":"draft","text":"Campuran daging, ikan, dan pernak-pernik."}
+{"key":"TEXT_STMBDZ503_02754_A7_000_006","src":"1249795754c66ed2","status":"draft","text":"Minuman keras."}
+{"key":"TEXT_STMBDZ503_02754_A7_000_007","src":"64eaca3ce1941728","status":"draft","text":"Weapon."}
+{"key":"TEXT_STMBDZ503_02754_A7_000_008","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_Q8_000_000","src":"99648b8c68c13b55","status":"draft","text":"Semahal apa dagangan Botokhui?"}
+{"key":"TEXT_STMBDZ503_02754_A8_000_001","src":"408ee28a6b1a8043","status":"draft","text":"Murah."}
+{"key":"TEXT_STMBDZ503_02754_A8_000_002","src":"21a6fd3df94f6547","status":"draft","text":"Mahal."}
+{"key":"TEXT_STMBDZ503_02754_A8_000_003","src":"1d6d456d1e5c9784","status":"draft","text":"Sangat mahal."}
+{"key":"TEXT_STMBDZ503_02754_A8_000_004","src":"4cd2c89f9f3d3468","status":"draft","text":"Mencekik leher."}
+{"key":"TEXT_STMBDZ503_02754_A8_000_005","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_135","src":"0639a2b2dc37bfc1","status":"draft","text":"Dan terakhir, bagaimana dengan Chambui?"}
+{"key":"TEXT_STMBDZ503_02754_Q9_000_000","src":"cb08e5c9a3aaa207","status":"draft","text":"Apa yang dijual Chambui?"}
+{"key":"TEXT_STMBDZ503_02754_A9_000_001","src":"8b730878016fd95b","status":"draft","text":"Buah dan sayur."}
+{"key":"TEXT_STMBDZ503_02754_A9_000_002","src":"7b982b79ccf6c956","status":"draft","text":"Obat-obatan."}
+{"key":"TEXT_STMBDZ503_02754_A9_000_003","src":"390f84e16305b2a3","status":"draft","text":"Daging."}
+{"key":"TEXT_STMBDZ503_02754_A9_000_005","src":"60a5c21eb7c2f618","status":"draft","text":"Campuran daging, ikan, dan pernak-pernik."}
+{"key":"TEXT_STMBDZ503_02754_A9_000_006","src":"1249795754c66ed2","status":"draft","text":"Minuman keras."}
+{"key":"TEXT_STMBDZ503_02754_A9_000_007","src":"64eaca3ce1941728","status":"draft","text":"Weapon."}
+{"key":"TEXT_STMBDZ503_02754_A9_000_008","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_Q10_000_001","src":"d4b97993a37c18fa","status":"draft","text":"Semahal apa dagangan Chambui?"}
+{"key":"TEXT_STMBDZ503_02754_A10_000_001","src":"51e4fa84e2088714","status":"draft","text":"Murahnya mencurigakan."}
+{"key":"TEXT_STMBDZ503_02754_A10_000_002","src":"ef53cf2c0085c75c","status":"draft","text":"Sangat murah."}
+{"key":"TEXT_STMBDZ503_02754_A10_000_003","src":"408ee28a6b1a8043","status":"draft","text":"Murah."}
+{"key":"TEXT_STMBDZ503_02754_A10_000_004","src":"b969d50b5bf2f0c6","status":"draft","text":"Harga wajar."}
+{"key":"TEXT_STMBDZ503_02754_A10_000_005","src":"d12e8fd90a387c9f","status":"draft","text":"Aku tidak ingat."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_140","src":"d12269630b1073e2","status":"draft","text":"Kurang lebih cocok dengan yang kutemukan sendiri. Yah, kecuali Botokhui."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_141","src":"94f2125f66adac1d","status":"draft","text":"Di daerah sini, kumis sama sekali bukan barang mewah. Dia pasti berharap pengelana sepertimu tak tahu soal itu."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_142","src":"2ec7ff70577cc656","status":"draft","text":"Kelakuan macam ini tak boleh diteruskan. Nanti dia akan kuberi peringatan keras."}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_143","src":"02168c4955a4f2e8","status":"draft","text":"Terima kasih atas bantuanmu. Qestir menitipkan hadiah kepadaku, untuk siapa pun yang membantu membongkar si pedagang licik. Menurutku kau lebih dari pantas menerimanya!"}
+{"key":"TEXT_STMBDZ503_02754_TAMACHAG_000_150","src":"d10b317ccc5488d7","status":"draft","text":"Kau yakin soal itu? Jawabanmu tadi kedengaran ragu. Silakan periksa lagi kios-kiosnya kalau ingatanmu kabur."}

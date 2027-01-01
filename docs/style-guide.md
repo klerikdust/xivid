@@ -96,6 +96,30 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Crafters of the Skysteel Manufactory | aku | kau | Keen colleagues, easy jokes |
 | Children of the Firmament | aku | *Kakak* | Child's talk, *nggak* allowed |
 | Announcers of the fêtes | saya | Anda | Cheerful host |
+| **Stormblood** | | | |
+| Lyse | aku | kamu (*kau* to enemies) | Yda without the mask: warm, impulsive, honest; braver and more serious as she becomes a leader |
+| Pipin | saya | Anda | Well-mannered young officer. *Ayah* to Raubahn |
+| Arenvald, Conrad, Meffrid, M'naago | aku | kau | Shy and decent; fatherly commander; wry veteran; hot-headed: *nggak*, *sialan* |
+| Fordola and the Skulls, Grynewaht | aku | kau | Bitter and fierce; crude, whining oaf |
+| People of Gyr Abania | aku | kau | Plain, guarded, straight talk |
+| Hien | aku | kau | Young lord, cheerful, bold, never pompous. "My lord" is *Tuanku* |
+| Yotsuyu | aku | kau | Cruel, silky, mocking. As Tsuyu: *aku*, *Kakek*, childlike |
+| Asahi, Maxima | saya | Anda | Sweet and false, hateful *aku* and *kau* when the mask falls; upright, calm officer |
+| Varis, the Shadowhunter | aku | kau | Cold emperor; grave, terse hunter |
+| Hancock | saya | Anda | Smooth merchant who jokes at everybody's expense |
+| Tansui, Rasho and the Confederacy | aku | kau | Pirates of the Ruby Sea. Tansui wry, Rasho proud and curt |
+| Soroban, Bunchin and the Blue Kojin | saya | Anda | Earnest, courteous, pious. Red Kojin: *aku*, *kau* |
+| Officials of Kugane, people of Sui-no-Sato | saya | Anda | Icily polite; proud and sheltered |
+| Isse and the villagers of Yanxia | aku | kau | Frightened and bitter, slowly hopeful. Children say *Kakak* |
+| Namazu | aku | kau | Greedy, cowardly, comical: *ya, ya!*, *tidak, tidak!* |
+| Cirina | saya | Anda | Gentle young huntress |
+| Magnai, Sadu and the adults of the steppe | aku | kau | Colossally arrogant; in love with battle; plain, dignified nomads |
+| Ananta of the Vira | saya | Anda | Noble; the hiss stays in one or two words of a line: *terima kasssih*. Qalyana: *aku*, *kau* |
+| Ramza, Alma, Jenomis | aku (Jenomis saya) | kau (Jenomis Anda) | Young heir, warm sister, courteous head of a theatre. Jenomis says *aku* and *kau* to his family |
+| Shigure and the Sekiseigumi | saya | Anda (*aku*, *kau* to criminals) | Dutiful officers |
+| Shatotto | aku | kau | Tiny, haughty, cutting, amused by her own brilliance. She does not rhyme, and jokes about it |
+| Lalai, Da Za | aku | kau | Earnest mage; a kobold, so words come in threes |
+| The Four Lords | aku | kau | Genbu old and dignified, Byakko cheeky: *nggak*, *'kan* |
 | **Later quests in Ishgard** | | | |
 | Myste | aku | kau | Gentle, sad boy |
 | Radovan, Sophie | aku | kau | Gruff, tired mercenary; quick, stubborn girl |
@@ -104,6 +128,18 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Kyokuho | aku | kau | Eager dandy from Doma who mixes up idioms |
 | X'rhun Tia, Arya | aku | kau | Gallant duelist; serious, brave girl |
 | Tentoawa, Loazenikwe | aku | kau | Strangers from Tural with plain, earnest words |
+| **Later quests in the lands of Stormblood** | | | |
+| Gaius (Shadowhunter) and his foster children | aku | kau | Grave, terse father, called *Ayah*; the children warm among each other |
+| Valens | aku | kau | Silky, mocking, cruel. Others call him *Tuan Valens*, with saya / Anda |
+| Severa, Valdeaulin | aku | kau | Earnest and fierce; dry and sober |
+| Avilina | saya, later aku | Anda, later kau | Young engineer of Werlyt |
+| Bajsaljen, Marshak, other Bozjans | aku | kau | Wise and humble; dutiful |
+| Kisei | saya | Anda | Solemn medium. The spirits speak through her in their own voice |
+| I'toca, Kuiyki | aku | kau | Young hunters from Tural, plain and eager |
+| Samidare | aku | kau | Smug master of disguise. In disguise, the voice of the person played |
+| Kupopo | aku | kamu | Moogle; *kupo* stays |
+| Ceetol Ja, Kaqool Ja | aku | kau | Gentle and polite; gruff and tired |
+| Chalteaufite | saya; unmasked aku | Anda; kau | Flowery trader, in truth a ruthless thief |
 
 A character not listed gets the style of their group. When a new recurring character appears, add a row here first.
 
@@ -172,6 +208,16 @@ These are real lines from the first pack. Each one was encoded with the same lib
 | great wyrm; the first brood; the Eye | wyrm agung; keturunan pertama; sang Mata |
 | aether current, manacutter | unchanged |
 | netherling (Vanu Vanu), cloud sea | penghuni bawah, lautan awan |
+| viceroy, acting viceroy; legatus, tribunus, centurion | viceroy, pejabat viceroy; unchanged |
+| liberation, occupation, conscript | pembebasan, pendudukan, wajib militer |
+| the Butcher, the Mad King, the Destroyer | sang Jagal, Raja Gila, sang Destroyer |
+| samurai, shinobi, katana, bugyo, koban, ijin, sake; khagan, khatun, udgan, Naadam, yol | unchanged |
+| kami | dewa; *kami* only where somebody explains the word, because it also means "we" |
+| Dawn Father, Dusk Mother | Bapa Fajar, Ibu Senja |
+| strider (Ananta) | pengelana to one person; kaum berkaki dua for the peoples |
+| ruby tithe; armistice | upeti ruby; gencatan perang |
+| arcane ward (Eureka), augment a weapon | segel gaib, memperkuat weapon |
+| duty action, logos action | unchanged |
 
 Some lines need more than a word list:
 

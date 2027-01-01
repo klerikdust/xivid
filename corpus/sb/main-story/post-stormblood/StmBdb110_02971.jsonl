@@ -1,0 +1,36 @@
+{"key":"TITLE","src":"592b7b2d2d93055d","status":"draft","text":"Kedatangan nan Memikat"}
+{"key":"TEXT_STMBDB110_02971_SEQ_00","src":"7d264438276a6b5c","status":"draft","text":"Alphinaud tampak puas karena dia dan Watt sudah sepaham."}
+{"key":"TEXT_STMBDB110_02971_TODO_00","src":"a9954ecfad0ef734","status":"draft","text":"Tunggu di balik gerbang Ala Mhigan Quarter."}
+{"key":"TEXT_STMBDB110_02971_TODO_01","src":"15682e39cb2bbfd2","status":"draft","text":"Bicara dengan Raubahn."}
+{"key":"TEXT_STMBDB110_02971_TODO_02","src":"d519244af7e51242","status":"draft","text":"Bicara dengan Lyse."}
+{"key":"TEXT_STMBDB110_02971_WISCAR_000_005","src":"1ebec2d78f558529","status":"draft","text":"Kakek dan kawan-kawannya sudah kerja keras─masa kita yang lain kalah, eh?"}
+{"key":"TEXT_STMBDB110_02971_ALPHINAUD_000_010","src":"a061d00748695644","status":"draft","text":"Tampaknya Wiscar sudah memegang penuh urusan keamanan Saltery. Sementara itu, aku telah membahas langkah berikutnya dengan Tuan Watt dan selesai meninjau lokasinya."}
+{"key":"TEXT_STMBDB110_02971_ALPHINAUD_000_011","src":"fe9e112eb23b359d","status":"draft","text":"Dengan sedikit perbaikan, bangunan-bangunan kosong di sini bisa dijadikan tempat tinggal yang sangat layak."}
+{"key":"TEXT_STMBDB110_02971_FLAMEHERALD_000_012","src":"8a50da575ffb9b83","status":"draft","text":"Pesan dari Jenderal Aldynn!"}
+{"key":"TEXT_STMBDB110_02971_FLAMEHERALD_000_013","src":"9babe118d022e859","status":"draft","text":"Maaf mengganggu, <if(gnum4,Nona,Tuan)>, tetapi Jenderal ingin bicara dengan Anda secepat Anda sempat!"}
+{"key":"TEXT_STMBDB110_02971_ALPHINAUD_000_014","src":"a053687a13313a42","status":"draft","text":"Tak perlu menungguku. Aku akan tinggal di sini untuk mematangkan rinciannya dengan Watt, dan menjadi penghubung dengan mitra usaha kita di Ul'dah. Pergilah."}
+{"key":"TEXT_STMBDB110_02971_FLAMEHERALD_000_015","src":"cc181bc995dfe453","status":"draft","text":"Jenderal Aldynn meminta Anda menunggunya di dekat gerbang utama di Ala Mhigan Quarter. Sekali lagi maaf, <if(gnum4,Nona,Tuan)>! Selamat jalan!"}
+{"key":"TEXT_STMBDB110_02971_WATT_000_020","src":"a07c52a5f0d71e39","status":"draft","text":"Alphinaud itu anak cerdas, ya? Kubilang apa saja yang dibutuhkan buat memperbaiki tempat ini, dan dia langsung menjumlah biayanya di tempat─dan angkanya nggak kecil, lho!"}
+{"key":"TEXT_STMBDB110_02971_WISCAR_000_025","src":"515afe47ad0a3342","status":"draft","text":"Aku mau minta Komandan Hext menugaskan satu regu buat patroli di tempat panen dan memancing Saltery. Dan pasti kusampaikan pada mereka apa yang kaubilang padaku!"}
+{"key":"TEXT_STMBDB110_02971_ALPHINAUD_000_030","src":"781f957ace2ccb6e","status":"draft","text":"Serahkan urusan administrasi kepadaku. Jenderal Aldynn pasti sudah menunggu."}
+{"key":"TEXT_STMBDB110_02971_ARENVALD_000_040","src":"eb673872174ab8cf","status":"draft","text":"Aku baru mau ke Saltery─untung ketemu kau di sini!"}
+{"key":"TEXT_STMBDB110_02971_PIPIN_000_045","src":"cffceb5964501d72","status":"draft","text":"Arenvald tampak gugup. Ada yang tidak beres..."}
+{"key":"TEXT_STMBDB110_02971_RAUBAHN_000_050","src":"cacf70dc0392757d","status":"draft","text":"Lebih lama dari yang kurencanakan, tapi setidaknya kau tahu pendirianku."}
+{"key":"TEXT_STMBDB110_02971_RAUBAHN_000_051","src":"7b30f44817ec6391","status":"draft","text":"Nah, sudah jelas semuanya...<br>Arenvald─ada kabar apa?"}
+{"key":"TEXT_STMBDB110_02971_ARENVALD_000_052","src":"f799f5c616687598","status":"draft","text":"Sepertinya ada masalah, Jenderal."}
+{"key":"TEXT_STMBDB110_02971_ARENVALD_000_053","src":"0aa92c8f9f3502c8","status":"draft","text":"Serombongan Ananta tiba di gerbang utama. Dan maksudku bukan kaum Vira. Mereka <italic(1)>Qalyana<italic(0)>─yang memanggil primal itu."}
+{"key":"TEXT_STMBDB110_02971_ARENVALD_000_054","src":"56d939b76a7fe2fe","status":"draft","text":"Mereka bersikeras diizinkan menghadiri sidang dewan. Lyse sedang membujuk mereka, tapi mungkin dia butuh bantuan..."}
+{"key":"TEXT_STMBDB110_02971_PIPIN_000_055","src":"f00410cf4838c61e","status":"draft","text":"Hmm... Undangan <italic(1)>memang<italic(0)> dikirim ke semua beast tribe setempat...tetapi kami mengira kaum Qalyana akan langsung menolaknya."}
+{"key":"TEXT_STMBDB110_02971_RAUBAHN_000_056","src":"6d00ac76aa5a0066","status":"draft","text":"Sebaiknya kita lihat sendiri. Pipin, pimpin pasukan kita dan bersiaplah bertempur."}
+{"key":"TEXT_STMBDB110_02971_RAUBAHN_000_057","src":"8de3f0c4fd1ffbd3","status":"draft","text":"<split(<string(gstr1)>, ,1)>─kau pernah berurusan dengan kaum Qalyana ini. Aku ingin kau di sisiku."}
+{"key":"TEXT_STMBDB110_02971_LYSE_000_060","src":"bba5528c0b333a3a","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Raubahn! Syukurlah, senang sekali melihat kalian..."}
+{"key":"TEXT_STMBDB110_02971_QALYANAPATRIARCH_000_061","src":"270a2a8a26afa46d","status":"draft","text":"Ah! Sssang pembunuh telah datang."}
+{"key":"TEXT_STMBDB110_02971_QALYANAPATRIARCH_000_062","src":"cf5f2390ef7f191d","status":"draft","text":"Kami belum lupa dosssamu terhadap sang Lady of Bliss...tapi kami tidak datang ke sini untuk menumpahkan darah."}
+{"key":"TEXT_STMBDB110_02971_QALYANAPATRIARCH_000_063","src":"75ad9eb47f6410a8","status":"draft","text":"Kalian mengaku mendambakan keselarasssan dengan semua yang menghuni Gyr Abania. Kalau itu sungguh keinginan kalian, sssambutlah kami sebagai utusan kaum Ananta!"}
+{"key":"TEXT_STMBDB110_02971_LYSE_000_064","src":"e05f8f210f20d216","status":"draft","text":"Itu <italic(1)>memang<italic(0)> keinginan kami, dan kalian <italic(1)>memang<italic(0)> diterima. Tapi kami tidak bisa membenarkan pemanggilan primal."}
+{"key":"TEXT_STMBDB110_02971_LYSE_000_065","src":"0c019ca8aa3c608c","status":"draft","text":"Kalau mau masuk istana, aku minta kalian menyerahkan dulu semua perhiasan kristal. Aku berjanji semuanya akan dikembalikan begitu pertemuan selesai."}
+{"key":"TEXT_STMBDB110_02971_QALYANAPATRIARCH_000_066","src":"70d17272b23fe2f0","status":"draft","text":"...Akan kami turuti permintaanmu─tapi weapon kami takkan kami ssserahkan. Kami tidak sssebodoh itu sampai menyerahkan nasib <italic(1)>sepenuhnya<italic(0)> ke tangan para penyiksa kami..."}
+{"key":"TEXT_STMBDB110_02971_RESISTANCEWARRIOR_000_067","src":"57f89a4792f6abd9","status":"draft","text":"Kurasa ini titik temu terdekat yang bisa kita dapat. Lagi pula <italic(1)>pasti<italic(0)> ada orang kita yang berjaga..."}
+{"key":"TEXT_STMBDB110_02971_RAUBAHN_000_068","src":"4ad7de2ba64a4a7e","status":"draft","text":"Ya, biarkan mereka membawa pedangnya."}
+{"key":"TEXT_STMBDB110_02971_QALYANAPATRIARCH_000_069","src":"959d9314fb91ee24","status":"draft","text":"Maka sssepakat. Antarkan kami ke ruang pertemuan kalian."}
+{"key":"TEXT_STMBDB110_02971_RAUBAHN_000_070","src":"ea3b4db3b33e55b8","status":"draft","text":"Kenapa aku merasa kita baru saja mempersilakan ular berbisa masuk ke tengah-tengah kita...?"}

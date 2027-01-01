@@ -1,0 +1,19 @@
+{"key":"TITLE","src":"0771cfa49a01f9c6","status":"draft","text":"Undangan Raubahn"}
+{"key":"TEXT_STMBDA619_02545_SEQ_00","src":"465193b295c56971","status":"draft","text":"Raubahn ingin berterima kasih atas jasamu."}
+{"key":"TEXT_STMBDA619_02545_TODO_00","src":"b9e9116f841b32a5","status":"draft","text":"Ikuti Raubahn ke Coldhearth."}
+{"key":"TEXT_STMBDA619_02545_SERPENTOFFICER_000_001","src":"eebe79f702540d80","status":"draft","text":"Saya dengar salah satu rekan Anda terluka dalam operasi tadi. Kalau ada yang bisa kami bantu, jangan ragu meminta."}
+{"key":"TEXT_STMBDA619_02545_LYSE_000_005","src":"5696390d1663e865","status":"draft","text":"...Mungkin kita harus bicara dengan Jenderal Aldynn. Siapa tahu orang-orangnya menemukan sesuatu soal Krile."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_010","src":"b45e28cd2c6383f7","status":"draft","text":"<if([gnum52>0],<split(<string(gstr1)>, ,1)>,<if([gnum53>0],<split(<string(gstr1)>, ,1)>,<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)>)>)>, Komandan Hext. Kerja kalian hari ini hebat."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_011","src":"9077bda0422c0d6a","status":"draft","text":"Setelah Specula Imperatoris, kita butuh kemenangan gemilang seperti ini. Berkat kalian, bintang Rhalgr masih bersinar terang."}
+{"key":"TEXT_STMBDA619_02545_LYSE_000_012","src":"f787a3a8eb160878","status":"draft","text":"Aku senang, sungguh. Tapi perlu kamu tahu, Alisaie terluka dalam pertempuran..."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_013","src":"d459b353b5e17c7c","status":"draft","text":"...Sayang sekali, tapi aku lega mendengar dia akan pulih sepenuhnya. Kata-kata perpisahan Fordola, sebaliknya, kurang enak di telingaku."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_014","src":"e93a9524797a9f98","status":"draft","text":"Tapi kalau Zenos ingin mengundang kita ke apa yang dia sebut “perburuan kerajaan”, banteng ini dengan senang hati menerimanya!"}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_015","src":"87854b71ef46973e","status":"draft","text":"...Apa yang mengganggumu, Lyse?"}
+{"key":"TEXT_STMBDA619_02545_LYSE_000_016","src":"824a07f951e3f5c3","status":"draft","text":"O-Oh, bukan apa-apa, cuma...kita hampir sampai di akhir, tapi masih harus menyelamatkan Krile dan banyak sekali yang harus dilakukan..."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_017","src":"e9a4750ce4dfd381","status":"draft","text":"Kita akan segera menemukannya. Saat ini orang-orang terbaik Pipin sedang menggeledah arsip castrum."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_018","src":"4ee1cfc781c59549","status":"draft","text":"...Dengar, Lyse. Perlu waktu sampai kita sepenuhnya menduduki castrum ini dan siap maju ke Lochs. Sambil menunggu, ada yang ingin kutunjukkan kepadamu. Kepada kalian berdua."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_019","src":"fd9cbc3d31b3c42f","status":"draft","text":"Lagi pula, ini mungkin kesempatan terakhir kita menarik napas sebelum serangan penghabisan."}
+{"key":"TEXT_STMBDA619_02545_LYSE_000_020","src":"8193ea7c5fb690ea","status":"draft","text":"Boleh saja..."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_021","src":"40b696cc60854c2e","status":"draft","text":"Kalau begitu, ikut aku ke Radiata. Dari sana kita harus menyusuri jalan lain ke selatan."}
+{"key":"TEXT_STMBDA619_02545_LYSE_000_035","src":"8685f02e1998b1e3","status":"draft","text":"Kayaknya aku nggak kenal desa ini. Kecil sekali..."}
+{"key":"TEXT_STMBDA619_02545_RAUBAHN_000_040","src":"48ab4116fb48fbdf","status":"draft","text":"Setelah bertahun-tahun pun, tempat ini masih sama... Ah, tapi aku mendahului cerita. Kalian pantas disambut dengan layak."}

@@ -1,0 +1,54 @@
+{"key":"TITLE","src":"ff29ab2676aaa663","status":"draft","text":"Mencari Lord Hien"}
+{"key":"TEXT_STMBDA401_02500_SEQ_00","src":"74cc4eb5aa3aded9","status":"draft","text":"Yugiri punya rencana sederhana untuk menemukan Lord Hien."}
+{"key":"TEXT_STMBDA401_02500_TODO_00","src":"2ab9e4a7e8be6180","status":"draft","text":"Kumpulkan keterangan di Reunion."}
+{"key":"TEXT_STMBDA401_02500_TODO_01","src":"3429f4925273cf03","status":"draft","text":"Bicara dengan Goro horsemaster."}
+{"key":"TEXT_STMBDA401_02500_TODO_02","src":"c9a0d80b293e479e","status":"draft","text":"Dengan mode chat <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)>, ketik kalimat apa saja yang memuat “Mol” untuk mencari perempuan dari suku Mol."}
+{"key":"TEXT_STMBDA401_02500_TODO_03","src":"1f67dce988b7f389","status":"draft","text":"Bicara dengan Cirina."}
+{"key":"TEXT_STMBDA401_02500_LYSE_000_000","src":"1f709535d9822ead","status":"draft","text":"Ini cuma perasaanku, atau semua orang di sini memang Xaela?"}
+{"key":"TEXT_STMBDA401_02500_GOSETSU_000_005","src":"53b891ee5d120538","status":"draft","text":"Harus kuakui, ini pertama kalinya aku ke Steppe..."}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_010","src":"a151e39ad3188868","status":"draft","text":"Terakhir kali saya bicara dengan Lord Hien, katanya beliau sering menghabiskan waktu di pasar ini. Saya berharap kita bisa menemukannya di sini hari ini, tapi sayang..."}
+{"key":"TEXT_STMBDA401_02500_LYSE_000_011","src":"e29dcd574daf541a","status":"draft","text":"Hei, Yugiri, dari tadi aku mau tanya─di sini banyak banget Xaela, ya?"}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_012","src":"121def2473992796","status":"draft","text":"Oh, saya kira Anda sudah tahu. Sejak zaman kuno, Azim Steppe adalah rumah bagi suku-suku pengembara Xaela."}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_013","src":"b3454a0dfe38ce7b","status":"draft","text":"Lebih dari lima puluh suku mengembara di tanah ini. Mereka memang bukan satu bangsa, tapi ada semacam tatanan di antara mereka, yang ditentukan lewat pertarungan adat."}
+{"key":"TEXT_STMBDA401_02500_LYSE_000_014","src":"b6cc07d335fd8a5b","status":"draft","text":"Aneh... Kalau mereka sibuk bertarung satu sama lain, harusnya Kekaisaran bisa masuk dan merebut Steppe dengan gampang. Kenapa nggak, ya..."}
+{"key":"TEXT_STMBDA401_02500_GOSETSU_000_015","src":"92914a5074289a68","status":"draft","text":"Ya, kenapa, Lyse? Kenapa, ya..."}
+{"key":"TEXT_STMBDA401_02500_GOSETSU_000_016","src":"bf57131065491b91","status":"draft","text":"Mungkin mereka merasa tanah ini tak seberapa berharga, apalagi para pejuang Xaela tersohor garang dan pasti melawan mati-matian."}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_017","src":"8eb489e0e6df4a81","status":"draft","text":"Tanah ini tidak diciptakan untuk manusia. Tanahnya tipis, dan cuacanya tak kenal ampun."}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_018","src":"998559f97d2e0c3f","status":"draft","text":"Kaum Xaela memang menemukan cara untuk bertahan. Tapi mereka jauh lebih tangguh daripada kebanyakan orang kekaisaran─prajurit wajib militer maupun warganya."}
+{"key":"TEXT_STMBDA401_02500_LYSE_000_019","src":"7fcef0aa30bd6e98","status":"draft","text":"Makasih sudah menjelaskan. Kayaknya masih banyak yang harus kupelajari. Nanti saja, maksudku. Sekarang kan kita harus mencari Hien!"}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_020","src":"bd75b0f3f07aa71b","status":"draft","text":"Orang dari banyak suku berkumpul di Reunion untuk bertukar barang dan kabar. Saya akan heran kalau kita tak bisa mendapat keterangan berharga di sini."}
+{"key":"TEXT_STMBDA401_02500_YUGIRI_000_021","src":"3ac5e37ad9661581","status":"draft","text":"Mari kita bertanya-tanya secara terpisah. <split(<string(gstr1)>, ,1)>, bagaimana kalau Anda bicara dengan beberapa pedagang di sini?"}
+{"key":"TEXT_STMBDA401_02500_CHAMBUI_000_030","src":"572078a5acd3985d","status":"draft","text":"Buuz! Buuz segar! Silakan pilih, daging domba atau dzo! Dijamin puas! Mau berapa, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_STMBDA401_02500_CHAMBUI_000_031","src":"77dacf46fd337a62","status":"draft","text":"Eh? Orang Doma? Kecuali ada Dazkar lain yang menyimpannya di yurt, dia tak ada di sini. \\<mendengus> Bodoh sekali kalau ada yang mengambil orang Doma jadi suami."}
+{"key":"TEXT_STMBDA401_02500_CHAMBUI_000_032","src":"1baf181bf5a1a63a","status":"draft","text":"Tapi cukup soal orang Doma─mari kita bicara soal buuz! Mana boleh datang ke Azim Steppe tanpa mencicipi hidangan paling khas ini!"}
+{"key":"TEXT_STMBDA401_02500_CHAMBUI_000_033","src":"bdb39aa16ab88e16","status":"draft","text":"Tapi cukup soal orang Doma─mari kita bicara soal buuz! Waktu kecil, ibu atau ayahmu pasti pernah membuatkannya, kan? Xaela yang tak pernah makan buuz bukan Xaela seutuhnya!"}
+{"key":"TEXT_STMBDA401_02500_CHAMBUI_000_034","src":"f231623295fa35c3","status":"draft","text":"Hei, kau! Kenapa belum ada buuz di tanganmu sekarang?"}
+{"key":"TEXT_STMBDA401_02500_YESUI_000_040","src":"1958e02bcac2c4f2","status":"draft","text":"Beruntung sekali kau datang di saat seperti ini! Baru disembelih, segala potongan tersedia sesuai permintaan. Jeroan juga ada─jantung, hati, otak. Atau sepasang sosis darah, kalau kau cuma mau camilan!"}
+{"key":"TEXT_STMBDA401_02500_YESUI_000_041","src":"d0a0c7e6f9df5c1b","status":"draft","text":"Orang Doma? Dagingnya kurang enak, orang Doma─ Bercanda, bercanda. Hmm...beberapa hari lalu aku memang melihat seorang gadis Mol jalan bersama satu orang Doma..."}
+{"key":"TEXT_STMBDA401_02500_YESUI_000_042","src":"6f13181d6ea491fc","status":"draft","text":"Yakin kau tak mau beli apa-apa? Jeroan sesegar ini sebentar lagi pasti ludes!"}
+{"key":"TEXT_STMBDA401_02500_BAIDUR_000_050","src":"5d91f3962be30c69","status":"draft","text":"Ikan panggang dengan labu! Hidangan asing yang eksotis, dimasak sempurna, digemari di luar Steppe! Mari, mari!"}
+{"key":"TEXT_STMBDA401_02500_BAIDUR_000_051","src":"d45d347c4f764d68","status":"draft","text":"Kau mencari orang Doma? Kalau begitu, kau salah tempat, kawan. Selezat apa pun masakanku, orang selatan kurang menyukainya."}
+{"key":"TEXT_STMBDA401_02500_BAIDUR_000_052","src":"b65f8704919c1dec","status":"draft","text":"Nah, kalau yang kaucari orang Goro, mungkin aku bisa membantu. Mereka <italic(1)>berduyun-duyun<italic(0)> ke kiosku!"}
+{"key":"TEXT_STMBDA401_02500_BAIDUR_000_053","src":"009025b3e5785c8f","status":"draft","text":"Kau pasti sudah kenal betul lezatnya masakan Barat. Jadi aku tak perlu membujukmu lagi, kan? Mari, mari─makanlah sampai kenyang!"}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_060","src":"3c87e3ca41cb01b0","status":"draft","text":"Saya tak menyangka harganya akan semahal itu..."}
+{"key":"TEXT_STMBDA401_02500_NARENGAWA_000_065","src":"0e130f04ffc09414","status":"draft","text":"Sudah, sudah. Kau hebat, bisa berjalan sejauh ini."}
+{"key":"TEXT_STMBDA401_02500_UCUGEN_000_070","src":"d57b08bec15647cf","status":"draft","text":"Ke mana kita pergi setelah ini?"}
+{"key":"TEXT_STMBDA401_02500_GORO02500_000_080","src":"42e79c37c77bf3ba","status":"draft","text":"Kubawakan sikat baru untukmu, kekasihku. Suraimu akan begitu halus dan lembut─membuat iri semua lelaki lain..."}
+{"key":"TEXT_STMBDA401_02500_GORO02500_000_081","src":"f48d474245cf5624","status":"draft","text":"Hm? Apa katamu? Kau mencari siapa?"}
+{"key":"TEXT_STMBDA401_02500_GORO02500_000_082","src":"f1e361e1affe9351","status":"draft","text":"Ah, orang Doma itu. Aku tahu siapa yang kaumaksud. Dia datang dan pergi bersama seorang gadis Mol."}
+{"key":"TEXT_STMBDA401_02500_GORO02500_000_083","src":"9f039ae244f1881d","status":"draft","text":"Tapi aku tak bisa menggambarkan rupanya. Aku tahu gadis itu orang Mol cuma karena mendengar mereka bercakap saat lewat."}
+{"key":"TEXT_STMBDA401_02500_SYSTEM_000_084","src":"b5325029d8f9e0a6","status":"draft","text":"Dengan mode chat <colortype(500)><edgecolortype(501)>Say<edgecolortype(0)><colortype(0)>, gunakan keyboard atau keyboard virtual untuk mengetik kalimat apa saja yang memuat “Mol”, guna menanyai para Xaela di Reunion apakah mereka dari suku Mol."}
+{"key":"TEXT_STMBDA401_02500_GORO02500_000_090","src":"b1976fa8492aee0f","status":"draft","text":"Oh, kekasihku, bagaimana aku mencintaimu? Biar kuhitung satu per satu caranya..."}
+{"key":"TEXT_STMBDA401_02500_NARENGAWA_000_100","src":"53e05f0f8b64b565","status":"draft","text":"Aku orang Ura, kalau kau mau tahu. Turun dari pegunungan di utara. Kalau tak ada urusan lain..."}
+{"key":"TEXT_STMBDA401_02500_UCUGEN_000_101","src":"38cac0640c08d5f9","status":"draft","text":"Kaukira aku orang Mol!? Aku Oronir! Jangan samakan aku dengan kaum selemah dan serendah itu!"}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_102","src":"a98a73d583bcee68","status":"draft","text":"...Ya? Saya orang Mol. Nama saya Cirina. Ada yang bisa saya bantu?"}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_110","src":"2a9b5694bc0eb1ca","status":"draft","text":"Oh... Oh, begitu. Anda mencari Hien. Kalau begitu─"}
+{"key":"TEXT_STMBDA401_02500_MASGUD_000_111","src":"7f06bf712368385d","status":"draft","text":"Pasti mendesak sekali urusannya, sampai pembicaraan kita ditinggal begitu saja!"}
+{"key":"TEXT_STMBDA401_02500_MASGUD_000_112","src":"0e7b51b8de52672e","status":"draft","text":"Kinsai-nya. Jadi kaubeli? Cuma tersisa satu ikat. Kalau tidak─"}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_113","src":"dcbd3d3ca75778c4","status":"draft","text":"Saya beli, saya beli! Meski saya tak menyangka harus membayar semahal ini..."}
+{"key":"TEXT_STMBDA401_02500_MASGUD_000_114","src":"2f19ae41ad15330b","status":"draft","text":"Ini harga murah yang semestinya kausyukuri. Kalau uangmu kurang, itu salahmu sendiri, dan kau akan pulang dengan tangan kosong."}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_115","src":"0bdb3cef64ac5b65","status":"draft","text":"Tolong, saya harus mendapatkan kinsai itu! Para dewa sendiri yang memintanya! Kami terikat pada kehendak mereka!"}
+{"key":"TEXT_STMBDA401_02500_MASGUD_000_116","src":"1767e7d81c272f29","status":"draft","text":"...Bayar saja kekurangannya dengan whisperroot. Nanti kujual kepada peramu obat berikutnya yang mampir ke Reunion, dan kita sama-sama merasa adil."}
+{"key":"TEXT_STMBDA401_02500_MASGUD_000_117","src":"25a97ebcc6ba0b78","status":"draft","text":"Tapi jangan berlama-lama. Kalau ada orang lain datang lebih dulu dengan uang di tangan, aku takkan menolaknya."}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_118","src":"995857d86d12eb3d","status":"draft","text":"Saya mengerti. Terima kasih atas kebaikan ini!"}
+{"key":"TEXT_STMBDA401_02500_CIRINA_000_119","src":"33c4d8d220269372","status":"draft","text":"Maaf, tapi soal Hien harus kita bicarakan nanti. Saya tak bisa meninggalkan Reunion tanpa kinsai itu..."}

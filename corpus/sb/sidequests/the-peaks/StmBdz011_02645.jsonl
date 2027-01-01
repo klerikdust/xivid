@@ -1,0 +1,15 @@
+{"key":"TITLE","src":"d453508c2a9c017a","status":"draft","text":"Air Keruh"}
+{"key":"TEXT_STMBDZ011_02645_SEQ_00","src":"6a6d09187123e17b","status":"draft","text":"Ansger mencemaskan pasokan air desanya."}
+{"key":"TEXT_STMBDZ011_02645_TODO_00","src":"da4cc64cbbfebca5","status":"draft","text":"Bunuh tiga dust anila dan ambil intinya."}
+{"key":"TEXT_STMBDZ011_02645_TODO_01","src":"d0f3ff6e60933c54","status":"draft","text":"Antarkan inti anila kepada Ansger."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_000","src":"7285fc4473d0c0dc","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, <if(gnum4,Nona,Bung)>. Kelihatannya kau jago berkelahi. Mau membantuku sebentar?"}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_001","src":"57cf16b1b18268bb","status":"draft","text":"Dulu Ala Gannha terkenal karena tambang batunya dan batu yang dihasilkannya. Tapi masalah datang bertubi-tubi, dan tamatlah semua itu. Salah satu masalah yang kami hadapi sekarang menyangkut pasokan air di sini."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_002","src":"19aa32672f5616d9","status":"draft","text":"Menambang batu butuh air banyak sekali─dan air itu jadi kotor bukan main. Kalau sampai mengalir ke waduk di sebelah desa, habislah satu-satunya sumber air minum kami."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_003","src":"72b974f3855e9698","status":"draft","text":"Tapi kalau ada satu dua inti anila─tiga, deh, biar pas─airnya bisa kami jernihkan dengan mudah."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_004","src":"aa6a08d2a3eee840","status":"draft","text":"Tolong bunuh tiga dust anila dan bawakan intinya. Cari saja di sebelah selatan."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_010","src":"aa6a08d2a3eee840","status":"draft","text":"Tolong bunuh tiga dust anila dan bawakan intinya. Cari saja di sebelah selatan."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_020","src":"508200a1cb519c16","status":"draft","text":"Dapat tiga intinya?"}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_030","src":"f5bf431ee8136b10","status":"draft","text":"Hebat! Dengan ini, debu mineral di air bekas tambang bisa kami buang."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_031","src":"3728ad182365e353","status":"draft","text":"Sebelum Kekaisaran menyerbu, seisi desa biasa berburu anila bersama-sama untuk mengambil intinya. Sekarang orangnya tak cukup lagi, separuh Ala Gannha sudah ditelan tentara kekaisaran."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_032","src":"160a8a8e1c3edfde","status":"draft","text":"Bukan berarti dagangan kami bakal laku kalau orangnya lebih banyak. Garlemald cuma memakai logam untuk bangunannya."}
+{"key":"TEXT_STMBDZ011_02645_ANSGER_000_033","src":"d4290ca8a217afc1","status":"draft","text":"Ah, sudahlah. Terima kasih bantuannya, <if(gnum4,Nona,Bung)>. Aku sangat menghargainya."}

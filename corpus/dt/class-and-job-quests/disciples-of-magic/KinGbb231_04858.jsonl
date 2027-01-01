@@ -1,0 +1,121 @@
+{"key":"TITLE","src":"f7c53b4a78bd5ba5","status":"draft","text":"Jejak Beruru"}
+{"key":"TEXT_KINGBB231_04858_SEQ_00","src":"974c04b30d06898f","status":"draft","text":"Kupopo sama sekali tak menyembunyikan kesedihannya."}
+{"key":"TEXT_KINGBB231_04858_SEQ_01","src":"935cb67c8ed00709","status":"draft","text":"Selagi Kupopo bergulat dengan kenyataan bahwa Beruru mungkin telah meninggal, kamu didatangi pedagang seni yang pernah kamu tolong. Karena mencemaskan keadaan sang moogle, dia menyarankanmu pergi ke Ul'dah dan menemui seorang penjual informasi yang pasti tahu nasib temannya itu. Meski tak berani terlalu berharap, Kupopo setuju pergi ke Ul'dah, asalkan boleh bepergian di dalam karung goni seperti sebelumnya."}
+{"key":"TEXT_KINGBB231_04858_SEQ_02","src":"1446b5027a264064","status":"draft","text":"Wymond punya banyak cerita tentang hilangnya Beruru. Setelah menjual karya-karya terbaik gurunya, sang pictomancer kabarnya memakai hasilnya untuk membeli makam di Arrzaneth Ossuary. Terguncang oleh kabar itu, Kupopo bergegas terbang ke Erralig's Burial Chamber."}
+{"key":"TEXT_KINGBB231_04858_SEQ_03","src":"9e0e102f87f62f23","status":"draft","text":"Kupopo memohon kepada seorang pendeta Ossuary agar diizinkan memeriksa peti mati Beruru, tetapi karena bukan keluarga, dia langsung ditolak. Sang pendeta keceplosan bahwa ada urusan lain yang lebih mendesak─upaya memperluas ruang makam telah membuka reruntuhan yang tak ada di peta, berikut segerombolan zombi ganas. Seperti biasa, Kupopo menawarkan jasamu kepadanya, dan kamu ditugasi menghabisi para zombi yang kini berkeliaran di sekitar lokasi penggalian Sil'dih."}
+{"key":"TEXT_KINGBB231_04858_SEQ_04","src":"f1cafe5e8e591585","status":"draft","text":"Di tanganmu, mayat-mayat hidup itu akhirnya lenyap. Kupopo dan sang pendeta pasti ingin mendengar keberhasilanmu, dan tentunya masih ada di pintu masuk ruang makam."}
+{"key":"TEXT_KINGBB231_04858_SEQ_05","src":"15a1b41c8ff2be84","status":"draft","text":"Sang pendeta lega mengetahui masalah zombi telah beres. Karena telah memahami bahwa Kupopo dan Beruru sudah seperti keluarga, dia setuju membuka peti mati itu demi sang moogle. Namun ketika saatnya tiba, yang ada di dalamnya bukan Beruru, melainkan selembar lukisan, yang dikenali Kupopo sebagai karya terakhir Janquetilaque. Bingung dengan perkembangan baru ini, sang moogle mengajakmu bicara di luar ruang makam."}
+{"key":"TEXT_KINGBB231_04858_SEQ_06","src":"a5353754a3696bed","status":"draft","text":"Dengan harapan baru bahwa Beruru mungkin masih hidup, Kupopo merasa perlu cara lain untuk menemukannya. Karena butuh waktu sebelum melanjutkan pencarian, sang moogle mendesakmu agar tidak lalai berlatih, dan kembali setelah kamu lebih yakin dengan kemampuanmu.<br><br>※Quest pictomancer berikutnya tersedia dari Kupopo setelah kamu mencapai level 90."}
+{"key":"TEXT_KINGBB231_04858_TODO_00","src":"1f435b6236740aab","status":"draft","text":"Buka karung seukuran Kupopo di tempat yang ditentukan."}
+{"key":"TEXT_KINGBB231_04858_TODO_01","src":"bc55fc09bf9c4058","status":"draft","text":"Bicara dengan Kupopo."}
+{"key":"TEXT_KINGBB231_04858_TODO_02","src":"782b776f52622cb4","status":"draft","text":"Kalahkan rampaging zombie di dekat lokasi penggalian Sil'dih."}
+{"key":"TEXT_KINGBB231_04858_TODO_03","src":"9113344996c4b18b","status":"draft","text":"Bicara dengan Order of Nald'thal priest di Erralig's Burial Chamber."}
+{"key":"TEXT_KINGBB231_04858_TODO_04","src":"bc55fc09bf9c4058","status":"draft","text":"Bicara dengan Kupopo."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_001","src":"0f12b35339016e0a","status":"draft","text":"...Oh. Ternyata kamu, kupo. Ada apa?"}
+{"key":"TEXT_KINGBB231_04858_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGBB231_04858_A1_000_001","src":"a549c2d1af543c2d","status":"draft","text":"Aku sudah melatih pictomancy-ku."}
+{"key":"TEXT_KINGBB231_04858_A1_000_002","src":"e3dc08e653fe0415","status":"draft","text":"Aku ingin tahu keadaanmu."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_003","src":"a0da7636e383fc1c","status":"draft","text":"Syukurlah kamu baik-baik saja, kupo. Para dewa tahu, aku tidak..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_004","src":"6d874dfcb0bceee6","status":"draft","text":"Kamu baik sekali, kupo. Terus terang, aku masih berusaha menerimanya..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_005","src":"4e680d2ffe1bc17b","status":"draft","text":"Kalau Beruru benar-benar sudah meninggalkan dunia ini, berarti aku...aku..."}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_006","src":"1433992535ec2471","status":"draft","text":"(-???-)Saya tidak terlambat! Syukurlah!"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_007","src":"d8cd6164bdb9f7a6","status":"draft","text":"\\<menghela napas> Andai saja, kupo... Andai saja..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_100_007","src":"a2085dd12f2191e7","status":"draft","text":"...Oh, Tuan Pedagang Seni rupanya. Kenapa kamu kembali menemui kami?"}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_008","src":"467db1d4ae064155","status":"draft","text":"(-Aided Trader-)Urusan saya di sini sudah selesai, dan saya akan kembali ke Ul'dah. Tapi sebelum naik kapal, saya ingin berbicara dengan Anda berdua lagi."}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_009","src":"e2b5358ccabbf937","status":"draft","text":"(-Aided Trader-)Kelihatan jelas nasib teman Anda membebani pikiran Anda. Kalau Anda ingin tahu kepastiannya, dengan senang hati akan saya kenalkan kepada orang yang memperjualbelikan informasi."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_010","src":"96b7ab41bb57adac","status":"draft","text":"Jadi...jadi menurutmu, orang ini tahu apa yang terjadi pada Beruru?"}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_011","src":"6c69dfe1f57136bd","status":"draft","text":"(-Aided Trader-)Oh, tentu. Mengetahui urusan semua orang di Ul'dah memang urusannya. Setidaknya, dia pasti bisa memberi tahu apakah teman Anda masih hidup."}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_012","src":"71ccb427220cd296","status":"draft","text":"(-Aided Trader-)Kebetulan pula, dia berutang budi kepada saya. Saya sendiri yang akan memintanya membantu Anda."}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_013","src":"db3ef27b9de9ce0f","status":"draft","text":"(-Aided Trader-)Setibanya di Ul'dah, pergilah ke Emerald Avenue dan cari pria berkacamata yang menyeringai puas diri. Itulah orangnya."}
+{"key":"TEXT_KINGBB231_04858_MERCHANT04857_000_014","src":"145f476764d175f6","status":"draft","text":"(-Aided Trader-)Nah, sudah waktunya saya naik kapal. Selamat tinggal, kawan-kawan, dan semoga berhasil menemukan kebenarannya."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_015","src":"0be188cec15a76e6","status":"draft","text":"Aku ingin tahu, <split(<string(gstr1)>, ,1)>. Ingin sekali. Tapi aku juga takut sekali, kupo... Kalau Beruru memang sudah tiada..."}
+{"key":"TEXT_KINGBB231_04858_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGBB231_04858_A2_000_001","src":"d0e4b699f2a18306","status":"draft","text":"Kamu tak boleh putus harapan."}
+{"key":"TEXT_KINGBB231_04858_A2_000_002","src":"6ffed9798f412079","status":"draft","text":"Kita hadapi kebenarannya bersama-sama."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_017","src":"b603ba7f89ead2bc","status":"draft","text":"Kamu sedang menyinarkan cahaya harapan untukku, ya? Kamu sudah berkembang pesat sebagai pictomancer... Terima kasih. Dengan kamu di sisiku, rasanya aku bisa terus maju dan menghadapi apa pun, kupo."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_018","src":"f97b03ec6e0e23f4","status":"draft","text":"Baiklah. Ayo ke Ul'dah. Caranya sama seperti waktu kita kemari─kamu teleport sambil membawaku di dalam karung!"}
+{"key":"TEXT_KINGBB231_04858_SYSTEM_000_019","src":"f30d99f8e7db86f1","status":"draft","text":"Kamu sekarang membawa karung seukuran Kupopo. Sebaiknya perlakukan bawaanmu dengan sangat hati-hati sampai kamu tiba di Ul'dah."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_030","src":"d3426a149be0d4b9","status":"draft","text":"Fiuh, tidur siang yang nyenyak... Dan begitu saja, kita sudah sampai!"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_031","src":"a0495389dce523be","status":"draft","text":"Bangunan yang menjulang tinggi, udara gurun yang kering bercampur aroma gil... Tak salah lagi, ini Ul'dah!"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_032","src":"643c5c642d21edb9","status":"draft","text":"Nah, sekarang kita cari orang yang berdagang informasi itu, kupo."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_033","src":"7cfa3cb4dfed5b77","status":"draft","text":"...Dan kurasa sudah ketemu! Pria berkacamata di sana itu, seringainya memang memancarkan rasa percaya diri yang tak tergoyahkan!"}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_034","src":"c7bfb59eca9844d6","status":"draft","text":"Wah, wah, ini pasti duo yang diceritakan si pedagang seni."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_035","src":"c20af658821b9518","status":"draft","text":"Kamu langsung tahu siapa kami!? Kamu benar-benar tahu segalanya, kupo!"}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_036","src":"1385a050ca70c9a9","status":"draft","text":"Yah, itu memang benar. Tapi jujur saja, aku harus rabun berat buat melewatkan moogle yang jalan bareng penyelamat negeri sialan ini, yang jasanya masih seabrek lagi. Katanya kalian cari teman?"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_037","src":"95d0f01e0fd78179","status":"draft","text":"B-Betul! Namanya Beruru, dan dia terakhir terlihat di Ul'dah! Kalau kamu tahu apa pun soal nasibnya, tolong beri tahu aku, kupo!"}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_038","src":"edbf76831c1c2329","status":"draft","text":"Jangan kusut dulu pom-mu. Bakal kupuaskan rasa penasaranmu yang membara itu."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_039","src":"8ebf46dfedfe2d2c","status":"draft","text":"Kira-kira setengah tahun lalu Beruru datang ke Ul'dah. Dia bawa delapan lukisan Janquetilaque, terus dia jual."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_040","src":"7055d88de6605814","status":"draft","text":"Semuanya laku dalam hitungan pekan, dan dengan harta lumayan yang dia dapat, dia beli “tempat tinggal” di Ossuary."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_041","src":"91cbcf0896fc4ba1","status":"draft","text":"T-Tidak, itu pasti keliru...!"}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_042","src":"9c8db8f29fe85a1e","status":"draft","text":"Sayangnya nggak keliru, kawan berbuluku. Nah, perlu dicatat, dimakamkan di kota ini nggak murah. Nggak heran, lahan yang tersisa 'kan sempit."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_043","src":"6edb72e1e5aec86c","status":"draft","text":"Tapi dia kasih sumbangannya ke Ossuary di muka, lunas─jumlah yang bagi kebanyakan orang nggak bakal terlihat seumur hidup."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_044","src":"c798e6a061b0a4d2","status":"draft","text":"L-Lalu, apa yang dia lakukan setelah itu?"}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_045","src":"0dbe218dcb6ac2b0","status":"draft","text":"Itu masih misteri. Kamarnya di penginapan ditemukan rapi dan bersih. Nggak bakal ada yang tahu dia pernah di situ kalau bukan karena beberapa barang pribadi yang ditinggal."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_046","src":"208b0444315585d1","status":"draft","text":"Yang paling menarik di antaranya: perlengkapan bepergian, pundi berisi uang sewa kamar, dan surat yang bilang dia nggak bakal balik."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_047","src":"597b6ba9acc5ddd2","status":"draft","text":"Pemilik penginapan merasa ini agak janggal, jadi dia panggil Brass Blades buat menyelidiki. Tapi dari buktinya, mereka menyimpulkan dia sengaja menghilang, dan kemungkinan besar mengakhiri hidupnya sendiri."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_048","src":"665f20349c4a268d","status":"draft","text":"Jadi Beruru benar-benar sudah tiada..."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_049","src":"a26f7efc70e10468","status":"draft","text":"Itu kata mereka, tapi siapa yang tahu, 'kan? Menurutku cuma ada satu cara buat memastikan."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_050","src":"0965140d3b776d24","status":"draft","text":"Kata pendeta yang mengurus pemakaman, peti mati Beruru disimpan di Erralig's Burial Chamber, dekat Ossuary. Kalian harus membukanya dan melihat dengan mata kepala sendiri apa yang ada, atau nggak ada, di dalamnya."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_051","src":"245739ca92d182ae","status":"draft","text":"A-Aku ke sana sekarang juga, kupo!"}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_052","src":"3af18aece08e907f","status":"draft","text":"Nah, terbang dia..."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_000_053","src":"66bb73ab69abbc9e","status":"draft","text":"Susul dia. Tergantung apa yang menanti di sana, dia bakal butuh dukungan."}
+{"key":"TEXT_KINGBB231_04858_WYMOND_100_053","src":"208725a12b73b802","status":"draft","text":"Mending kaususul teman moogle-mu selagi masih sempat. Pasti langsung ke Ossuary."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_060","src":"1f04625dc09c5a9a","status":"draft","text":"Maaf, tapi itu tidak mungkin."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_070","src":"3bb7d5e55f250b45","status":"draft","text":"Kumohon, kupo! Cuma mengintip sedikit!"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_071","src":"5da5d72420a290a3","status":"draft","text":"Tetap saja itu menodai makam! Kami tidak bisa membiarkan Anda mengusik orang mati!"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_072","src":"d332814c0fb60dca","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kata pendeta ini kita tak boleh memeriksa peti mati Beruru! Tolong jelaskan keadaannya kepadanya!"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_073","src":"bfbefb4fc9709dd1","status":"draft","text":"Jadi begitu rupanya..."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_074","src":"a9e83907b3451f14","status":"draft","text":"Bukannya saya tidak bersimpati, tapi peti mati hanya boleh dibuka dalam keadaan luar biasa, dan dengan izin keluarga─sedangkan Anda bukan keluarganya."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_075","src":"52358ed3898579ce","status":"draft","text":"Maaf, saya mohon jangan ganggu saya dulu. Saya sudah kewalahan dengan urusan mendesak lainnya."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_076","src":"b4b2e8e5f9bab6e1","status":"draft","text":"Oh? Kalau boleh tahu, urusan apa itu?"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_077","src":"a2a286bdbb39c782","status":"draft","text":"Untuk mengatasi kekurangan lahan makam di kota, Erralig's Burial Chamber sedang diperluas ke bawah."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_078","src":"5e68e5cdcc8f287c","status":"draft","text":"Celakanya, para penggali tanpa sengaja melepaskan segerombolan zombi dari reruntuhan yang tak ada di peta, dan sayalah yang harus membereskannya..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_079","src":"9d3393a644c613ad","status":"draft","text":"Oho! Sepertinya ini kesempatan lagi bagi <split(<string(gstr1)>, ,1)> untuk menerapkan pictomancy-nya!"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_080","src":"cbb50cc40351fde8","status":"draft","text":"Pictomancy? Maksud Anda seni ciptaan Archon Relm yang melegenda, yang menjelajahi negeri untuk menolong mereka yang membutuhkan?"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_081","src":"ec4f7f45d133299a","status":"draft","text":"Betul sekali, kupo. Urusan makam bisa menunggu─kita bereskan dulu para zombi ini."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_082","src":"e678b8a9d67083be","status":"draft","text":"Wah, saya akan sangat berterima kasih! Para zombi itu kini berkeliaran di lokasi penggalian Sil'dih di Central Thanalan. Mohon pastikan jiwa-jiwa tersiksa itu akhirnya beristirahat dengan tenang."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_090","src":"d9d0ecec4b2af422","status":"draft","text":"Anda tidak akan sulit menemukan para zombi di lokasi penggalian Sil'dih. Berikanlah kedamaian yang layak mereka terima."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_095","src":"8b0025bc0efd0c5b","status":"draft","text":"Zombi-zombi itu takkan sanggup melawan sapuan kuasmu, kupo!"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_100","src":"d684bd812e765a23","status":"draft","text":"Para zombi sudah dibereskan? Luar biasa! Terima kasih dari lubuk hati saya, pictomancer yang budiman."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_101","src":"21a52eb72a35a69b","status":"draft","text":"Selagi Anda pergi, saya berbicara lebih jauh dengan Kupopo tentang hubungannya dengan Nona Beruru. Kini saya mengerti bahwa mereka sudah seperti keluarga."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_102","src":"2c119c85698dd7b2","status":"draft","text":"Mengingat hal itu, dan sebagai penghargaan atas jasa Anda, saya izinkan Anda memeriksa peti matinya. Silakan ikuti saya..."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_103","src":"982e7505db69a2d6","status":"draft","text":"Inilah petinya. Kalau Anda sudah siap, akan saya buka."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_104","src":"eeb30bc5aecdf0ad","status":"draft","text":"Baiklah."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_105","src":"684aa309d511fef5","status":"draft","text":"Kumohon... Kumohon, jangan sampai itu dia..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_106","src":"c1fb26d451ee5231","status":"draft","text":"...Apa?"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_107","src":"1f7711a58b2d678b","status":"draft","text":"Apa ini, kupo!?"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_108","src":"f8bbaa59790d202a","status":"draft","text":"Lukisan."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_109","src":"90a62beda5ebdfc4","status":"draft","text":"Ya, kita semua bisa lihat itu! Dan aku mengenalinya!"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_110","src":"9c6ee6da3972a6d9","status":"draft","text":"Ini karya terakhir Janquetilaque, <italic(1)>The Ephemeral Palace<italic(0)>!"}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_111","src":"a4962b572285e904","status":"draft","text":"Kenapa lukisan ini ada di dalam peti mati? Dan kalau Beruru tidak di sini, di mana dia sebenarnya?"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_112","src":"80289b0a28f7179f","status":"draft","text":"...Sayangnya, tak seorang pun di Order tahu ke mana dia pergi."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_113","src":"65b9a3facfc33a1b","status":"draft","text":"Beberapa bulan lalu, Nona Beruru datang kepada kami tanpa pemberitahuan..."}
+{"key":"TEXT_KINGBB231_04858_BERURU_000_114","src":"0e8c7d406ec8d090","status":"draft","text":"Permisi! Apa ada orang?"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_115","src":"37ff0643100bc0aa","status":"draft","text":"Salam, anakku. Apakah kau datang untuk berziarah?"}
+{"key":"TEXT_KINGBB231_04858_BERURU_000_116","src":"1361b880ad730d99","status":"draft","text":"Tidak, saya...saya dengar saya bisa membeli makam di sini."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_117","src":"b1d6582fd20f70bc","status":"draft","text":"Ehem. Makam <italic(1)>dianugerahkan<italic(0)> kepada jiwa-jiwa saleh yang memberi sumbangan, ya."}
+{"key":"TEXT_KINGBB231_04858_BERURU_000_118","src":"7b7ce48c36c61ee6","status":"draft","text":"Oh, begitu... Kalau begitu, saya ingin memberi sumbangan. Lukisan guru saya laku dengan harga tinggi, jadi saya rasa uang saya cukup."}
+{"key":"TEXT_KINGBB231_04858_BERURU_000_119","src":"faa17fab731e5139","status":"draft","text":"Apa makamnya bisa disiapkan sekarang juga?"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_120","src":"b2e86c1772807bf6","status":"draft","text":"Dengan cara itulah dia memperoleh hak pemakaman, dan kami pun mengurus segala keperluannya."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_121","src":"1d3ca0ceb94387e7","status":"draft","text":"Setelah semuanya siap, dia meminta waktu sendirian di dalam ruang makam, jadi saya menunggu di luar pintu."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_122","src":"b09f41f106c8144f","status":"draft","text":"Karena dia tak kunjung keluar, saya masuk lagi untuk memeriksa...dan ternyata dia sudah lenyap."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_123","src":"af15e9094ef8ca5e","status":"draft","text":"Yang ada hanya lukisan ini dan secarik catatan tulisan tangan yang meminta kami memakamkannya."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_124","src":"9cb3687dd57bdb27","status":"draft","text":"Maksudmu, Beruru hilang begitu saja ditelan udara!?"}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_125","src":"b06efac29ba52f3e","status":"draft","text":"Sejauh yang saya tahu, begitulah. Seperti yang Anda lihat, ruang ini hanya punya satu pintu masuk."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_126","src":"efaf4ffcea7dec04","status":"draft","text":"Saya mengerahkan pencarian besar-besaran, mengira dia tersesat ke lantai bawah, atau bahkan ke bagian yang sedang digali. Tapi tetap saja kami tak menemukan apa pun."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_127","src":"62eb064e2b13f530","status":"draft","text":"Akhirnya pencarian dihentikan. Tanpa jawaban, apa lagi yang bisa saya lakukan selain memenuhi permintaan terakhirnya? Saya letakkan lukisan itu di dalam peti mati, dan di sanalah ia berada sejak saat itu."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_128","src":"f86826a67602b083","status":"draft","text":"Makin lama makin aneh, kupo..."}
+{"key":"TEXT_KINGBB231_04858_NALDTHALPRIEST_000_129","src":"95770f1dc09cbb9d","status":"draft","text":"Hanya itu yang saya tahu─maaf saya tidak bisa memberi tahu lebih banyak. Nah, permisi, saya harus kembali bertugas..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_130","src":"2687672a56ef3dfc","status":"draft","text":"Y-Ya, tentu saja."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_131","src":"e7c554ace4671741","status":"draft","text":"Ayo, kita kembali ke luar."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_140","src":"a93d2da9cd074ae2","status":"draft","text":"Memakamkan lukisan Janquetilaque, lalu lenyap tanpa jejak... Aku tak paham maksud tindakan Beruru, kupo."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_141","src":"5269b20487c17948","status":"draft","text":"Bagaimana denganmu, <split(<string(gstr1)>, ,1)>? Apa kamu punya dugaan?"}
+{"key":"TEXT_KINGBB231_04858_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGBB231_04858_A3_000_001","src":"1c379b11a395b8c5","status":"draft","text":"Kurasa Beruru mungkin masih hidup."}
+{"key":"TEXT_KINGBB231_04858_A3_000_002","src":"9cbb51cce0cd170d","status":"draft","text":"Lukisan Janquetilaque pasti kunci teka-teki ini."}
+{"key":"TEXT_KINGBB231_04858_A3_000_003","src":"eec54bc57b793684","status":"draft","text":"Aku sama sekali tak tahu..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_143","src":"57c635836079a6c1","status":"draft","text":"Semoga kamu benar, kupo. Tadi aku takut sekali dia ada di dalam peti itu, dan lega karena ketakutan terburukku tak terbukti...tapi sekarang aku jadi bertanya-tanya..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_144","src":"555890cf438209c9","status":"draft","text":"Kuharap begitu, kupo. Soalnya kalau lukisan itu tak bisa membantu kita menemukan jawaban, aku tak tahu lagi kita harus ke mana."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_145","src":"e7891a1ec4e75d92","status":"draft","text":"Jadi kamu juga tak paham..."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_146","src":"69e6c0b485a20b4e","status":"draft","text":"Sepertinya kita kembali mencari. Aku butuh waktu untuk merenung, siapa tahu terpikir petunjuk lain yang bisa ditelusuri."}
+{"key":"TEXT_KINGBB231_04858_KUPOPO_000_147","src":"d80a3f326242fe8f","status":"draft","text":"Sementara itu, teruslah berlatih. Pikirkan hal-hal penuh warna, jaga lengan kuasmu tetap lentur, dan temui aku kalau kamu merasa aura senimanmu sudah makin besar, kupo!"}

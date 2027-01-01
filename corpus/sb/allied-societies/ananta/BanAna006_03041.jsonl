@@ -1,0 +1,86 @@
+{"key":"TITLE","src":"49008e74075421ab","status":"draft","text":" Pesta Pora Perayaan"}
+{"key":"TEXT_BANANA006_03041_SEQ_00","src":"43594f2db4a5b906","status":"draft","text":"Alpa dan J'olhmyn sedang menyusun rencana. Rencana apa, ya?<br>※Tingkat kesulitan quest ini akan disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_BANANA006_03041_SEQ_01","src":"c8567396f824d895","status":"draft","text":"Castellum Velodyna berubah drastis berkat kecerdikan Alpa dan kemampuannya mengobarkan semangat orang─meski dia sendirilah yang pertama mengakui bahwa semua ini mustahil tanpa rekan-rekan setia di sisinya. Sebagai tanda terima kasih, dia berencana mengadakan jamuan untuk segelintir pendukungnya yang paling setia. Setelah menugasi Gales menyiapkan makanan dan minuman, dia memintamu mengantarkan undangan kepada M'zhet Tia dan Tahla Molkoh.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA006_03041_SEQ_02","src":"53d3640ed3ed1348","status":"draft","text":"M'zhet Tia menyambutmu dengan senyum lebar, dan langsung menyambar kesempatan menikmati hidangan lezat bersama teman-teman, apalagi J'olhmyn akan hadir. Lain sekali dengan Tahla Molkoh, yang begitu mendengar soal makan di luar kantin prajurit langsung membayangkan jamuan kaku kalangan atas. Meski khawatir melakukan kesalahan tata krama, dia tetap menerima undangannya."}
+{"key":"TEXT_BANANA006_03041_SEQ_03","src":"32d619045575b707","status":"draft","text":"Sekembalinya di castellum, sebelum kamu sempat banyak berbincang dengan Alpa dan J'olhmyn, terdengar suara orang kesusahan dari balik gerbang. Sang kapten bergegas sendirian untuk memeriksanya. Selagi dia pergi, J'olhmyn bercerita bahwa belakangan ini dia melihat perubahan besar pada diri Alpa, dan mengajakmu memakai kesempatan ini untuk melihat sang pemimpin Gatekeepers bekerja."}
+{"key":"TEXT_BANANA006_03041_SEQ_04","src":"95bb8fd192049b29","status":"draft","text":"Kamu dan J'olhmyn menemui Alpa di luar gerbang, tempat seorang pria menceritakan bagaimana dia nyaris dimangsa pemangsa hutan yang kelaparan. Dulu Alpa pasti mengandalkanmu untuk menyingkirkan ancaman seperti itu, tetapi kini dia telah tumbuh menjadi gadis tempur yang percaya diri dan cakap, dan tak ragu turun tangan sendiri. Dia berangkat ke hutan ditemani salah satu sekutu Qalyana barunya, dan menitipkan castellum kepada J'olhmyn. Beberapa waktu kemudian Alpa kembali setelah menghabisi makhluk itu, dan jelaslah bahwa dia menjalani peran kapten dengan gemilang."}
+{"key":"TEXT_BANANA006_03041_SEQ_05","src":"bc11e7bfb51e425f","status":"draft","text":"Akhirnya Alpa mengumpulkan para tamu untuk jamuan yang dinanti-nanti. Sebelum makan, M'zhet terseret ke dalam adu minum melawan Gales. Keadaan cepat memburuk, karena sang tia muda langsung bereaksi parah terhadap minuman keras itu. Untungnya, acara tak banyak terganggu, dan tak lama kemudian aneka hidangan mewah tersaji untuk semua, termasuk M'zhet yang pulih secara ajaib. Ruangan segera dipenuhi obrolan dan tawa, sampai Alpa berdiri dan berpidato dari hati, berterima kasih atas kesetiaan dan persahabatan rekan-rekannya. Dia menegaskan kembali tekadnya memimpin Gatekeepers, dan J'olhmyn berjanji terus mendukungnya dalam pekerjaan mereka di Castellum Velodyna."}
+{"key":"TEXT_BANANA006_03041_TODO_00","src":"3647c7cef8e0c1d2","status":"draft","text":"Antarkan undangan Alpa kepada M'zhet Tia di Peering Stones."}
+{"key":"TEXT_BANANA006_03041_TODO_01","src":"fe6e1bdca86b51cc","status":"draft","text":"Antarkan undangan Alpa kepada Tahla Molkoh di Castrum Oriens."}
+{"key":"TEXT_BANANA006_03041_TODO_02","src":"fb4669b24dc31a26","status":"draft","text":"Bicara dengan Alpa di Castellum Velodyna."}
+{"key":"TEXT_BANANA006_03041_TODO_03","src":"43f886ed0caf3e64","status":"draft","text":"Bicara dengan Alpa."}
+{"key":"TEXT_BANANA006_03041_TODO_04","src":"b0dec4574d2ce586","status":"draft","text":"Bicara lagi dengan Alpa."}
+{"key":"TEXT_BANANA006_03041_ALPA_100_001","src":"84bdb9a7376a9461","status":"draft","text":"Oh, itu kamu! Passs sekali waktunya."}
+{"key":"TEXT_BANANA006_03041_ALPA_200_001","src":"459a562b959e2f7a","status":"draft","text":"Gales! Kami butuh kamu juga!"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_001","src":"c0a16b91127b6d85","status":"draft","text":"Aku mau mengadakan jamuan untuk beberapa teman Gatekeepers. Sssekadar tanda terima kasih atas semua dukungan kalian."}
+{"key":"TEXT_BANANA006_03041_ALPA_000_002","src":"e36ec07af759a002","status":"draft","text":"Tentu saja kalian semua diundang, tapi aku butuh sssedikit bantuan."}
+{"key":"TEXT_BANANA006_03041_ALPA_100_002","src":"0f146b3a5f1dc625","status":"draft","text":"Gales, bisa kamu urus makanan dan minumannya?"}
+{"key":"TEXT_BANANA006_03041_GALES_000_005","src":"0dcd5e644a1f32e4","status":"draft","text":"Serahkan padaku. Kalian bakal menikmati hidangan paling lezat yang bisa disajikan Eorzea!"}
+{"key":"TEXT_BANANA006_03041_ALPA_200_002","src":"289108d8aecfc56f","status":"draft","text":"<split(<string(gstr1)>, ,1)>, boleh aku minta tolong antarkan undangan-undangan ini?"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_003","src":"438a886cca13cf94","status":"draft","text":"Satu untuk M'zhet Tia, satu lagi untuk Tahla Molkoh."}
+{"key":"TEXT_BANANA006_03041_ALPA_000_004","src":"8c026f0701da9968","status":"draft","text":"Sssementara itu, J'olhmyn dan aku mulai menyiapkan tempatnya."}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_010","src":"4ba70b149348d04a","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>! Siap untuk petualangan lagi, hah?"}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_011","src":"b88ea1a01a1bee2e","status":"draft","text":"Ha ha! Alpa memang penuh kejutan! Dan J'olhmyn pasti datang juga, kan?"}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_012","src":"cfe406e80fe47e50","status":"draft","text":"Mana mungkin kulewatkan! Kita bertemu di sana sebentar lagi."}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_000_013","src":"b3ff0a391c29c7f0","status":"draft","text":"Salam! Apa yang membawamu ke Castrum Oriens hari ini?"}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_000_014","src":"d5557076d4d5fe95","status":"draft","text":"Jamuan? Kedengarannya jauh lebih mewah daripada makanan kantin yang biasa kusantap."}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_000_015","src":"0bb0ab3a97754eba","status":"draft","text":"Sebelum hadir, aku harus menelaah buku-bukuku tentang tata krama Gyr Abania. Aku segera menyusul."}
+{"key":"TEXT_BANANA006_03041_ALPA_000_020","src":"32a8e92fde2aebb9","status":"draft","text":"Ini pertama kalinya aku mengadakan jamuan makan malam. Aku sssengaja nggak mengundang banyak orang, siapa tahu acaranya berantakan!"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_030","src":"1ecf0a4fe7bb03cd","status":"draft","text":"Kata J'olhmyn, masakanku “kayak dikerok dari lantai kedai”. Entah apa maksudnya..."}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_000_025","src":"c95f2a9186178d96","status":"draft","text":"(Akhir-akhir ini Alpa benar-benar menjiwai peran kaptennya. Jangan bilang aku yang ngomong, tapi aku lumayan kagum!)"}
+{"key":"TEXT_BANANA006_03041_GALES_000_026","src":"d7a6c32580b4be8d","status":"draft","text":"Sudah lama aku nggak punya kesempatan pamer kehebatanku di dapur. Aku jadi nggak sabar!"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_040","src":"1fe5b265937019dc","status":"draft","text":"Mereka menerima undangan kita?"}
+{"key":"TEXT_BANANA006_03041_ALPA_100_041","src":"f043791a10e94861","status":"draft","text":"Kamu dengar itu? Kayaknya ada keributan di luar gerbang. Sssebaiknya kubereskan dulu sebelum makan."}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_300_041","src":"bb2175edba07ff40","status":"draft","text":"Antara kita berdua saja, sejak kejadian dengan kaum Qalyana itu, Alpa benar-benar berkembang. Coba saja kaulihat sendiri."}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_200_041","src":"ed8d294e987b9a32","status":"draft","text":"Kadang enak juga melupakan tugas dan menikmati makanan sedap ditemani sebotol arak, atau tiga. Tapi kayaknya kita masih ada kerjaan dulu!"}
+{"key":"TEXT_BANANA006_03041_ALPA_100_042","src":"c4dc542b511fd74f","status":"draft","text":"Apa yang terjadi?"}
+{"key":"TEXT_BANANA006_03041_TRAVELLER03041_100_042","src":"b345aac244739f8c","status":"draft","text":"Aku lagi lewat hutan waktu ada monster entah apa menyambarku dari semak-semak! Lenganku nyaris copot! Aku nggak tinggal buat melihat makhluk apa itu, langsung saja kabur!"}
+{"key":"TEXT_BANANA006_03041_ALPA_200_042","src":"8c3980f88de72697","status":"draft","text":"Kamu sudah aman bersama Gatekeepers. Issstirahatlah. Kami akan menyelidikinya."}
+{"key":"TEXT_BANANA006_03041_ALPA_300_042","src":"71ccaf221c3264f1","status":"draft","text":"J'olhmyn, antar dia ke balai pengobatan, dan pastikan chocobo-nya dirawat juga."}
+{"key":"TEXT_BANANA006_03041_ALPA_400_042","src":"1cbb202c47594a8e","status":"draft","text":"Mungkin ada orang lain yang diserang. Kirim penunggang griffin untuk memeriksa daerah ini!"}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_000_100","src":"19d90b53412ed1ce","status":"draft","text":"Siap! Mari, Tuan. Tabib akan merawat lenganmu itu."}
+{"key":"TEXT_BANANA006_03041_ALPA_600_042","src":"eef8d7a5249eb211","status":"draft","text":"Biasanya aku minta tolong kamu untuk membasmi binatang buas, tapi kali ini kami bisa sssendiri."}
+{"key":"TEXT_BANANA006_03041_ALPA_500_042","src":"8ffbc6177408f5dc","status":"draft","text":"Pasti belum jauh. Ayo berangkat!"}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_000_101","src":"6da0127d9d6edb9e","status":"draft","text":"Orang malang itu dan chocobo-nya sudah nggak apa-apa. Kayaknya nggak ada korban lain, jadi kita tunggu saja Alpa kembali."}
+{"key":"TEXT_BANANA006_03041_ALPA_700_042","src":"351373ed7f1980fa","status":"draft","text":"Akhirnya pelakunya ketemu. Perlawanannya nggak seberapa."}
+{"key":"TEXT_BANANA006_03041_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANANA006_03041_A2_000_001","src":"57f41fdfe87b777c","status":"draft","text":"Kau sudah jadi gadis tempur sejati."}
+{"key":"TEXT_BANANA006_03041_A2_000_002","src":"597c7efc9b032eb6","status":"draft","text":"Kau nggak takut tanganmu kotor, ya?"}
+{"key":"TEXT_BANANA006_03041_ALPA_800_042","src":"fc3cfa8e889b0ea9","status":"draft","text":"Ha ha, pujian begitu dari kamu rasanya tinggi sssekali!"}
+{"key":"TEXT_BANANA006_03041_ALPA_900_042","src":"de8d16a6e501d7cb","status":"draft","text":"Aku cuma mau memberi contoh. Nggak semuanya bisa kusuruh orang lain, tahu!"}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_950_042","src":"e946fdcac28b335a","status":"draft","text":"Awalnya aku nggak yakin kau bisa jadi kapten yang bagus. Tapi di luar dugaan, kau ternyata nggak payah-payah amat!"}
+{"key":"TEXT_BANANA006_03041_ALPA_990_042","src":"a550618bf91b7af8","status":"draft","text":"Hmph! Pujian yang sambil menampar, tapi ya sssudahlah, kuterima."}
+{"key":"TEXT_BANANA006_03041_ALPA_200_043","src":"3411e14dd1fead70","status":"draft","text":"Pokoknya, masih ada beberapa hal yang harus disiapkan untuk jamuan. Tamu-tamu kita sssebentar lagi datang."}
+{"key":"TEXT_BANANA006_03041_TRAVELLER03041_300_043","src":"04c16486d0de28aa","status":"draft","text":"\\<terengah> Jantungku masih berdebar kencang!"}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_400_043","src":"db40d5bb7c0a2658","status":"draft","text":"Entah apa yang terjadi, tapi dia kelihatan agak babak belur."}
+{"key":"TEXT_BANANA006_03041_KARYANASOLDIER_500_043","src":"cfc9d4b41214e666","status":"draft","text":"Berdiri di hadapan Kapten Alpa dan sang Warrior of Light sssungguh suatu kehormatan."}
+{"key":"TEXT_BANANA006_03041_GALES_600_43","src":"11883cb51e5753ca","status":"draft","text":"Kayaknya ada masalah lagi... Lebih baik aku lanjut kerja saja, dan kuserahkan “keributan” itu padamu dan Alpa."}
+{"key":"TEXT_BANANA006_03041_ALPA_100_043","src":"79a20aa8a4aaf678","status":"draft","text":"Hidangannya sssudah hampir siap. Semoga kalian lapar!"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_042","src":"205ccab960ecd62c","status":"draft","text":"Kalian memang bukan anggota resmi Velodyna Gatekeepers, tapi J'olhmyn dan aku ingin berterima kasih atas dukungan kalian."}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_000_043","src":"7791eee21c4cf9d9","status":"draft","text":"Aku sangat berterima kasih atas undangan kalian, meski harus kuakui, aku kurang terbiasa dengan jamuan resmi."}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_044","src":"9928b000ba8f28d3","status":"draft","text":"Resmi? Lupakan itu! Makan, minum, dan bergembiralah!"}
+{"key":"TEXT_BANANA006_03041_GALES_000_045","src":"dfa87936ec90cbcf","status":"draft","text":"Minum, ya? Kalau kau berminat lomba kecil-kecilan, persediaan kita lebih dari cukup."}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_046","src":"cdccf84ebc174f30","status":"draft","text":"Ah... Aku kurang cocok dengan minuman keras..."}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_000_047","src":"5a639976a95145dd","status":"draft","text":"Ayo, M'zhet! Tunjukkan kemampuan “calon nunh suku M”!"}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_048","src":"f564a925976c4b24","status":"draft","text":"Yah, kalau kau bilang begitu, mana bisa kutolak? Gales─kuterima tantanganmu!"}
+{"key":"TEXT_BANANA006_03041_GALES_100_049","src":"60b1b18e38ff4b8e","status":"draft","text":"Aku punya sepeti arak tua dari Ala Ghiri untuk pembukaan."}
+{"key":"TEXT_BANANA006_03041_ALPA_100_050","src":"83182ff7dbae606c","status":"draft","text":"Makanannya banyak sssekali. Gales dan M'zhet harus kita tarik dulu dari lomba minumnya supaya bisa bantu mengangkat."}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_000_051","src":"3b0067f5513abfce","status":"draft","text":"M'zhet! Kau tak apa-apa?"}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_000_052","src":"19125887691df307","status":"draft","text":"Jelas apa-apa. Selera makanku langsung hilang."}
+{"key":"TEXT_BANANA006_03041_GALES_000_053","src":"25646fce64d6ea1f","status":"draft","text":"Jangan cuma berdiri! Ambil pel!"}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_100_053","src":"14359a99ac1ce4fe","status":"draft","text":"Ya ampun, para dewa! Kok bisa sampai ke langit-langit!?"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_054","src":"4f7ece8e5b12ec3a","status":"draft","text":"Kayaknya mereka lagi sibuk..."}
+{"key":"TEXT_BANANA006_03041_ALPA_000_055","src":"4845d28912dfa1b9","status":"draft","text":"Ehem! Aku mau menyampaikan sssepatah dua patah kata."}
+{"key":"TEXT_BANANA006_03041_ALPA_000_056","src":"9db3e024df2082d6","status":"draft","text":"Waktu diangkat jadi kapten Gatekeepers, aku sssama sekali nggak tahu apa yang menungguku. Awalnya memang nggak gampang, tapi aku senang sekali melihat hasilnya sekarang!"}
+{"key":"TEXT_BANANA006_03041_ALPA_000_057","src":"aff6e812f4fb990e","status":"draft","text":"Tentu saja, semua ini nggak akan terwujud tanpa dukungan kalian. Kalau kalian butuh apa pun dari Gatekeepers, apa pun itu, anggap sssaja sudah beres!"}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_058","src":"258e43a6b9ed8e71","status":"draft","text":"Begitu juga sebaliknya! Pedangku selalu siap membantumu!"}
+{"key":"TEXT_BANANA006_03041_GALES_000_059","src":"65ec51ef324c20bf","status":"draft","text":"Hidupku sudah berubah, dan semua itu berkat Gatekeepers! Dengan senang hati aku mau terus kerja di sini."}
+{"key":"TEXT_BANANA006_03041_TAHLAMOLKOH_000_060","src":"bed122a3554b04ba","status":"draft","text":"Aku punya title yang sempurna untukmu. Bagaimana kalau “Grand Guardian of Gyr Abania”?"}
+{"key":"TEXT_BANANA006_03041_MZHETTIA_000_061","src":"58c376cd24e9d626","status":"draft","text":"(Ini yang paling parah sejauh ini...)"}
+{"key":"TEXT_BANANA006_03041_JOLHMYN_000_062","src":"fc6444ceb0015c72","status":"draft","text":"Kalau kau nggak keberatan, aku mau tetap di sini jadi wakilmu!"}
+{"key":"TEXT_BANANA006_03041_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANANA006_03041_A1_000_001","src":"5b8dd892b0e69c56","status":"draft","text":"Kami semua sangat bangga padamu, Alpa."}
+{"key":"TEXT_BANANA006_03041_A1_000_002","src":"176eaff55c660655","status":"draft","text":"Beruntung kau punya teman-teman hebat. Terutama aku."}
+{"key":"TEXT_BANANA006_03041_ALPA_000_064","src":"ec4a0a8631e56565","status":"draft","text":"\\<tersedu> Siapa yang mengiris bawang di sini?"}
+{"key":"TEXT_BANANA006_03041_SYSTEM_000_080","src":"5a77a3851dbf5fd1","status":"draft","text":"Reputasimu dengan kaum Vira kini <colortype(500)><edgecolortype(501)>Terikat Darah<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_BANANA006_03041_SYSTEM_000_081","src":"d8df62b3db14aff6","status":"draft","text":"Kamu akan mendapat bonus EXP setiap kali menyelesaikan quest society harian Vira."}

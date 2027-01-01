@@ -1,0 +1,71 @@
+{"key":"TEXT_STMBDZ417_02740_SEQ_00","src":"4153d63d99ec740a","status":"draft","text":"Kurobana butuh bantuanmu sekali lagi."}
+{"key":"TEXT_STMBDZ417_02740_SEQ_01","src":"6977778413eac5ee","status":"draft","text":"Sedikit demi sedikit Kurobana mendapat kepercayaan warga desa dengan terus mencabuti gulma dan memeriksa sawah. Namun, dia khawatir Namai tak punya pertahanan kalau ada makhluk lain yang menyerang. Kamu menceritakan bahwa Gyorin belakangan ini berusaha menjual weapon kekaisaran, dan setuju memperkenalkannya kepada pedagang Namazu itu."}
+{"key":"TEXT_STMBDZ417_02740_SEQ_02","src":"fcfbfc99d9c57763","status":"draft","text":"Kurobana terkesan dengan dagangan Gyorin dan jelas ingin membelinya. Sayangnya, pedagang Namazu itu menganggap senapannya sangat mahal─gil yang cukup untuk hidup nyaman selama sepuluh tahun, menurut taksirannya. Lalu Shirojishi muncul mengabarkan bahwa desa diserang. Kurobana tak sanggup membayar harga Gyorin, tetapi Hayabusa bertanya apakah senapannya boleh dipinjam untuk melindungi Namai. Kamu meyakinkan Gyorin agar warga desa boleh membawanya dan pembayarannya dirundingkan nanti."}
+{"key":"TEXT_STMBDZ417_02740_SEQ_03","src":"9fa9899b069760d1","status":"draft","text":"Gyorin tidak yakin warga desa bisa dipercaya, jadi dia memintamu pergi bersamanya ke Namai. Dia ingin menagih bayarannya begitu mereka membunuh makhluk-makhluk yang mengancam sawah."}
+{"key":"TEXT_STMBDZ417_02740_SEQ_04","src":"e421d836f2f483ed","status":"draft","text":"Hayabusa tak henti-hentinya memuji betapa mahirnya Kurobana membunuh dua penghou dengan senapan kekaisaran. Lalu Gyorin tiba, tak sabar membicarakan bisnis."}
+{"key":"TEXT_STMBDZ417_02740_SEQ_05","src":"685935b15c368ff9","status":"draft","text":"Tepat saat kesepakatan tampaknya bakal batal, setumpuk buah kesemek di dekat situ menarik perhatian Gyorin. Dia ingin sekali membuat pewarna darinya untuk celemeknya sendiri yang tiada duanya. Kurobana agak bingung dengan jalan pikiran pedagang itu, tetapi setuju menukar seratus buah kesemek dengan weapon kekaisaran."}
+{"key":"TEXT_STMBDZ417_02740_TODO_00","src":"23cb10f0fc8187a7","status":"draft","text":"Bicara dengan Gyorin."}
+{"key":"TEXT_STMBDZ417_02740_TODO_01","src":"cf26c1539fb6c812","status":"draft","text":"Bicara lagi dengan Gyorin."}
+{"key":"TEXT_STMBDZ417_02740_TODO_02","src":"2d3f0db90d2b6974","status":"draft","text":"Bicara dengan Hayabusa."}
+{"key":"TEXT_STMBDZ417_02740_TODO_03","src":"23cb10f0fc8187a7","status":"draft","text":"Bicara dengan Gyorin."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_000","src":"b7ff9de69875a373","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>, bagaimana perjalananmu?"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_001","src":"254e6819c606e9f4","status":"draft","text":"Aku sibuk mencabuti gulma dan memeriksa sawah orang-orang. Pelan tapi pasti, kurasa warga desa mulai menerimaku."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_002","src":"e3b4a5e1f7fef290","status":"draft","text":"Tapi ada satu hal yang belakangan ini membuatku cemas: bagaimana kalau ada binatang lain yang muncul dan mengusik kehidupan kami? Tak mungkin kami terus mengandalkan bantuanmu."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_003","src":"a08b3b914f67c4e7","status":"draft","text":"Ada beberapa orang di desa yang pernah bertempur, tapi mereka pun tak bisa banyak berbuat tanpa weapon yang layak. Alat tani ada batasnya di medan tempur."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_004","src":"526398c0b9e66480","status":"draft","text":"Ada Namazu yang menjual weapon kekaisaran? Hmm, itu patut dicari tahu."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_005","src":"010b454b04104d3c","status":"draft","text":"Maukah kau memperkenalkan kami? Hayabusa juga akan kuajak. Kau bilang Namazu itu tinggal di Yuzuka Manor, kan? Kita bertemu di sana."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_006","src":"7e2d9aa9a0563276","status":"draft","text":"Kau bilang Namazu itu tinggal di Yuzuka Manor, kan? Hayabusa dan aku akan menemuimu di sana."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_010","src":"c38a7ec0546d2eb9","status":"draft","text":"Wah, <split(<string(gstr1)>, ,1)>. Ada angin apa kau ke sini?"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_011","src":"52d66c2df7cd2b44","status":"draft","text":"Weapon-nya jelas masih ada padaku, ya, ya. Kutaruh di gudang, soalnya tak ada yang kelihatan tertarik sedikit pun untuk membelinya."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_012","src":"90534f1ab5d4086e","status":"draft","text":"Kucoba menjualnya di Doma, tapi sambutannya sangat tak menyenangkan. Kata mereka aku menghina kehormatan mereka, dan mereka tak mau melihat weapon kekaisaran lagi seumur hidup."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_013","src":"5e7557c79d24e778","status":"draft","text":"Padahal Gyofu saja menjamin mutunya. Tidak, tidak, aku tak tahu kenapa susah sekali menjualnya."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_014","src":"a7258ef1ac8ecbcf","status":"draft","text":"Aku pernah dengar kabar tentang tempat ini, tapi tak pernah kusangka sebanyak ini Namazu yang tinggal di sini."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_015","src":"be5bd187ff3adfea","status":"draft","text":"Selamat datang, pelanggan terhormat! Ada daganganku yang menarik hati kalian?"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_015","src":"4d5a55e1016835c6","status":"draft","text":"Kami mencari Namazu yang menjual weapon kekaisaran."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_016","src":"1194ddc5c135edc4","status":"draft","text":"Wah, kalian beruntung, sebab akulah orangnya! Akan kubawakan barangnya sekarang juga."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_017","src":"fbd6beeb24c1dc77","status":"draft","text":"Senapan kekaisaran... Warga Namai yang tak bisa memakai tombak atau pedang pun mungkin bisa memakai ini."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_018","src":"79064df81ec20069","status":"draft","text":"Betul, betul! Kau kelihatannya Lupin yang tahu barang murah begitu melihatnya."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_019","src":"52d293dbce34323b","status":"draft","text":"Kami ambil. Sebutkan harganya."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_020","src":"ef17e854ee882818","status":"draft","text":"Gil yang cukup untuk hidup nyaman sekitar sepuluh tahun, itu saja."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_021","src":"0258706caa884b34","status":"draft","text":"Kau sudah gila!?"}
+{"key":"TEXT_STMBDZ417_02740_SHIROJISHI_000_022","src":"1451528268b0fa52","status":"draft","text":"Kurobana, Hayabusa, desa dalam bahaya!"}
+{"key":"TEXT_STMBDZ417_02740_SHIROJISHI_100_022","src":"416de6b8cf42418e","status":"draft","text":"Makhluk-makhluk itu muncul lagi, dan mereka merusak sawah kita!"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_023","src":"2514bf5ff1e2d557","status":"draft","text":"Apa!?"}
+{"key":"TEXT_STMBDZ417_02740_HAYABUSA_000_024","src":"cd293110d480914f","status":"draft","text":"Boleh kami pinjam dulu weapon ini dan pembayarannya dirundingkan nanti? Desa tak bisa menunggu!"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_025","src":"0a1dffec1b3ce7a1","status":"draft","text":"Semoga kalian tak berniat menipuku."}
+{"key":"TEXT_STMBDZ417_02740_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_STMBDZ417_02740_A1_000_001","src":"b5297f57b4909bad","status":"draft","text":"Nanti kami bayar!"}
+{"key":"TEXT_STMBDZ417_02740_A1_000_002","src":"901a15e64fb32ee2","status":"draft","text":"Kami mau coba dulu sebelum beli!"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_026","src":"dd943f6ddbe38dd3","status":"draft","text":"Sungguh begitu, ya, ya?"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_027","src":"082da8c3471f5a9f","status":"draft","text":"Tentu saja! Kalau kalian memakainya dulu, kalian bisa mengagumi mutunya dan yakin untuk membelinya. Kau pedagang ulung, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_028","src":"06688e17c641c469","status":"draft","text":"Kalau kalian teman <split(<string(gstr1)>, ,1)>, kalian kupercaya. Bayarannya kuterima setelah kalian selesai!"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_029","src":"39e9ef903f6f2f81","status":"draft","text":"Terima kasih. Ayo cepat kembali ke desa!"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_030","src":"9d30831998b0b1a2","status":"draft","text":"Tolong pastikan mereka membayarku. Weapon itu kupinjamkan cuma karena kau yang memperkenalkan mereka."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_031","src":"feb12638fb842283","status":"draft","text":"Malah, mari kita berdua pergi ke Namai untuk memastikan transaksi ini berakhir memuaskan."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_032","src":"0f5ec80bb0b1bd2d","status":"draft","text":"Apa aku benar-benar baru saja melakukan itu?"}
+{"key":"TEXT_STMBDZ417_02740_HAYABUSA_000_040","src":"f16866975befe799","status":"draft","text":"Ah, petualang! Kau takkan percaya ini."}
+{"key":"TEXT_STMBDZ417_02740_HAYABUSA_000_041","src":"e22ec7bf2e4c8baf","status":"draft","text":"Kurobana kita sendiri yang membunuh makhluk-makhluk busuk ini."}
+{"key":"TEXT_STMBDZ417_02740_HAYABUSA_000_042","src":"c92bb490d253a332","status":"draft","text":"Dia benar-benar berbakat memakai senapan. Rasanya seperti menonton pemburu kawakan!"}
+{"key":"TEXT_STMBDZ417_02740_HAYABUSA_000_043","src":"20098caeef2fbd63","status":"draft","text":"Dengan senapan yang tepat, aku yakin dia cukup hebat untuk melindungi desa. Lama-lama, dia bahkan bisa setangguh kakaknya!"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_044","src":"efcbbc07d6b8e4e6","status":"draft","text":"Naluriku mengambil alih... Terus terang, aku sendiri tak begitu yakin apa yang barusan kulakukan."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_045","src":"f1812b66111cabf4","status":"draft","text":"Tapi mungkin kau benar. Dengan latihan, barangkali aku bisa mengisi peran kakakku dulu."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_047","src":"89f2e3235ad0f2a9","status":"draft","text":"M-Makhluk apa ini!?"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_048","src":"140820f7aff0a117","status":"draft","text":"Ah, pedagang. Weapon-mu persis yang kami butuhkan. Penghou itu tak berkutik sama sekali."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_049","src":"f271a1f2d290a07b","status":"draft","text":"Senang sekali mendengar daganganku berkenan di hati kalian."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_050","src":"2db5e33b155df92c","status":"draft","text":"Nah, nah, mari kita bicara bisnis di dekat Tenkonto."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_051","src":"35100d24d09ad175","status":"draft","text":"Aku meminta Fukudo ikut dan membantu menawar dengan teman pedagangmu. Semoga kami bisa mendapat weapon-nya dengan harga pantas. Mungkin hanya itu harapanku untuk mengejar nama besar kakakku."}
+{"key":"TEXT_STMBDZ417_02740_HAYABUSA_000_052","src":"b9b892a247d74c59","status":"draft","text":"Dengan weapon yang tepat, Kurobana bisa saja setangguh Hakuro dalam pertarungan."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_060","src":"aa81964079e81ef6","status":"draft","text":"Tadi katanya kalian tak bisa memberiku gil yang cukup untuk hidup sepuluh tahun, ya, ya?"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_100_060","src":"72fc84ef52c2b6cc","status":"draft","text":"Kalau begitu, bagaimana kalau kalian tawarkan sesuatu yang lain yang nilainya setara?"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_061","src":"7439bc69b9d7667a","status":"draft","text":"Aku khawatir sulit menemukan sesuatu di Namai yang kauanggap senilai itu..."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_062","src":"8d590aae39508552","status":"draft","text":"Aku mempertaruhkan nyawa untuk mendapatkan senapan ini. Sudah sepantasnya aku menerima sesuatu yang besar."}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_063","src":"b5aa9419607cea6c","status":"draft","text":"Bisakah kau memberi kami waktu untuk berpikir?"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_064","src":"f82dbec977765881","status":"draft","text":"Kalau memang itu yang kalian perlukan."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_100_064","src":"e9cc7077fa86f8eb","status":"draft","text":"Tapi coba katakan, itu apa?"}
+{"key":"TEXT_STMBDZ417_02740_FUKUDO_000_065","src":"610b812873e74b5e","status":"draft","text":"Oh, itu buah kesemek. Kau tak mengenalnya?"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_066","src":"b805d44c693ab8ef","status":"draft","text":"Kalau kubuat pewarna jingga dari buah itu, aku bisa menciptakan celemek megah yang cuma milikku, milikku seorang!"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_067","src":"e5a9e450e5ac4804","status":"draft","text":"Bagaimana kalau seratus buah kesemek ditukar dengan weapon ini?"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_068","src":"6b37bd44f00ec71f","status":"draft","text":"Kau yakin itu cukup?"}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_069","src":"89b56709150d26f5","status":"draft","text":"Ya, ya! Kalian setuju dengan usulku?"}
+{"key":"TEXT_STMBDZ417_02740_KUROBANA_000_070","src":"b35e5c90d4fd9d1f","status":"draft","text":"Yah, ya. Kurasa kami setuju."}
+{"key":"TEXT_STMBDZ417_02740_GYORIN_000_071","src":"889ea8129301d839","status":"draft","text":"<split(<string(gstr1)>, ,1)>, terima kasih banyak, banyak, banyak sekali! Orang-orang ini memberiku sesuatu yang sangat berharga, dan kaulah yang memperkenalkan mereka kepadaku!"}

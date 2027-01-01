@@ -1,0 +1,158 @@
+{"key":"TITLE","src":"31dbacf37d4383cf","status":"draft","text":" Uji Nyali"}
+{"key":"TEXT_BANKJN005_02977_SEQ_00","src":"3d72de851155010d","status":"draft","text":"Kabuto sedang bersiap menyerbu Isle of Zekki.<br>※Tingkat kesulitan quest ini akan disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_BANKJN005_02977_SEQ_01","src":"30593a1fe6190884","status":"draft","text":"Kabuto bertekad menyelamatkan Tsukumo, tetapi dia tak bisa melakukannya sendirian. Pertama-tama, dia harus meminta bantuan sesama Kojin. Sambil mengumpulkan keberanian, dia memintamu menemaninya, kalau-kalau nyalinya ciut.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANKJN005_02977_SEQ_02","src":"57b5bccb3eedefad","status":"draft","text":"Di luar dugaan Kabuto, salah satu saudaranya bersedia membantu. Keberhasilan kecil itu memberinya keberanian. Saking beraninya, dia memintamu menunggu bersama Bunchin sementara dia menjalankan tugas raksasa: bicara dengan semua Kojin di Tamamizu."}
+{"key":"TEXT_BANKJN005_02977_SEQ_03","src":"8ef54850c0a06c12","status":"draft","text":"Kabuto telah menunaikan kewajibannya dan bicara dengan semua saudaranya. Sekarang tinggal menunggu. Lalu menunggu. Lalu menunggu lagi. Tepat saat dia mulai putus asa, anggota Divine Circle yang lain datang. Masing-masing telah bersiap untuk pertempuran yang akan datang, dan saudara-saudara yang lain sudah siaga di luar Tamamizu. Saatnya bertempur, dan Kabuto memintamu mengikutinya ke Dive."}
+{"key":"TEXT_BANKJN005_02977_SEQ_04","src":"640f54a994288403","status":"draft","text":"Rencana untuk mengalihkan perhatian Red Kojin di sekeliling pulau berhasil. Pintu masuknya tak dijaga, dan Kabuto siap menyerbu ke dalam."}
+{"key":"TEXT_BANKJN005_02977_SEQ_05","src":"05ee53e4c9323c99","status":"draft","text":"Bersama Kabuto kamu menerobos sampai ke Air of the Opulent, dan akhirnya menemukan Tsukumo yang ditawan Hirumaki. Duel pun pecah, dan dentang baja melawan baja memekakkan telinga. Sayangnya, Kabuto tampak bukan tandingan Hirumaki. Pendekar bertempurung merah itu bersiap menghabisinya ketika Tsukumo dengan susah payah berbicara. Dia mengucapkan beberapa patah kata penyemangat, lalu diam, dan seketika Kabuto sadar apa yang terjadi. Dia pun menemukan kekuatan untuk menebas sekali lagi. Hirumaki ambruk ke tanah, tetapi tak lama kemudian Kabuto menyusul. Setelah sang jenderal kalah, para Blue Kojin lain membawa Kabuto dan Tsukumo yang tak bergerak kembali ke Tamamizu."}
+{"key":"TEXT_BANKJN005_02977_SEQ_06","src":"c2dc9b55195f7310","status":"draft","text":"Tsukumo telah tiada. Boneka itu duduk membisu di altar gudang harta ketika Shihoumi datang memeriksanya. Namun harapan Kabuto untuk menyelamatkan Tsukumo pupus ketika Shihoumi berkata tak ada yang bisa dia lakukan. Dengan hati remuk, Kabuto menatap altar dengan muram dan melihat sebutir permata aneh di lantai. Shihoumi segera mengenalinya sebagai materia, dan langsung memasangnya di helm Kabuto. Kabuto menerima materia itu sebagai hadiah perpisahan, dan bersumpah menghormati kenangan Tsukumo dengan mengabdi lebih giat lagi kepada Divine Circle."}
+{"key":"TEXT_BANKJN005_02977_TODO_00","src":"52f5ce3a83a7967d","status":"draft","text":"Bicara dengan Kabuto."}
+{"key":"TEXT_BANKJN005_02977_TODO_01","src":"1797729fafdf67a4","status":"draft","text":"Tunggu Kabuto kembali."}
+{"key":"TEXT_BANKJN005_02977_TODO_02","src":"7b7cb9fa6337e9ee","status":"draft","text":"Bicara dengan Kabuto di Dive."}
+{"key":"TEXT_BANKJN005_02977_TODO_03","src":"7b7cb9fa6337e9ee","status":"draft","text":"Bicara dengan Kabuto di Dive."}
+{"key":"TEXT_BANKJN005_02977_TODO_04","src":"c5486aab15a2eb60","status":"draft","text":"Bicara dengan Kabuto di Tamamizu."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_001","src":"c7bb868babd97dd8","status":"draft","text":"Sayangnya kau datang terlalu awal, <split(<string(gstr1)>, ,1)>. Masih banyak yang harus dikerjakan sebelum persiapan selesai."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_002","src":"8b91828e64439366","status":"draft","text":"Tapi aku terus memikirkan penculikan Tsukumo. Kenapa mereka menyerang di Kugane, bukan di Tamamizu sini? Andai mereka mencoba di sini pun, kami nyaris tak bisa berbuat apa-apa."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_003","src":"a4bd072599ce3fe3","status":"draft","text":"Kecuali... Bagaimana kalau ini bukan ulah kaum Red secara keseluruhan, melainkan siasat Hirumaki demi memuaskan keserakahannya sendiri?"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_004","src":"5ab0d932915f7d23","status":"draft","text":"Kalau begitu, mengalahkannya adalah kunci untuk menyelamatkan Tsukumo."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_005","src":"78418e891c4326b3","status":"draft","text":"Tapi masalahnya, dia selalu dijaga ketat."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_006","src":"6916bb7e40106cd6","status":"draft","text":"Semua rencana dan persiapan kita akan sia-sia kalau para penjaga itu tak bisa dipancing pergi."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_007","src":"1ce29f5ad0702470","status":"draft","text":"Seperti biasa, bantuanmu sangat kuhargai."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_008","src":"54ed92933beafc76","status":"draft","text":"Meski begitu, jumlah mereka tak bisa diabaikan. Kekuatan semata tak akan memberi kita kemenangan."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_009","src":"ba7e0ae4c53cd320","status":"draft","text":"Anggota Divine Circle yang lain berniat membuat pengalih perhatian untuk memancing mereka pergi, tapi itu pun kita masih kalah kuat."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_010","src":"b8bfcb55b622df75","status":"draft","text":"\\<menghela napas> Bagaimana caranya membujuk saudara-saudaraku ikut? Mendengar nama Isle of Zekki saja mereka sudah mundur."}
+{"key":"TEXT_BANKJN005_02977_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANKJN005_02977_A1_000_001","src":"1021da6974142327","status":"draft","text":"Yakinkan mereka dengan tindakanmu."}
+{"key":"TEXT_BANKJN005_02977_A1_000_002","src":"6a66b713a53a766f","status":"draft","text":"Yakinkan mereka dengan menjelaskan rencanamu sampai tuntas."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_011","src":"7bfa51c1ed4f77f7","status":"draft","text":"Tindakanku...? Ah, seperti suku Qestir di Azim Steppe."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_012","src":"15d4d7b7021ee6eb","status":"draft","text":"Hmmm. Itu seperti yang akan dilakukan Tsukumo. Dia selalu pandai merangkai kata."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_013","src":"9e32f852f429e121","status":"draft","text":"Kalau menurutmu begitu, rasanya patut dicoba."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_014","src":"c51d7353f7fe08c9","status":"draft","text":"Anu... Maukah kau menemaniku? Bukan untuk bicara dengan semua orang, tentu saja. Hanya sampai aku berani."}
+{"key":"TEXT_BANKJN005_02977_VOLUNTEER02977_000_019","src":"c1d2836b06b0a2f9","status":"draft","text":"Bukankah Anda yang membantu Divine Circle mencari harta? Jasa Anda bagi kaum Blue sungguh besar. Ya, sungguh besar."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_020","src":"3aaec72f15565cfe","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Kehadiranmu sangat kuhargai. Ehem. Baiklah."}
+{"key":"TEXT_BANKJN005_02977_VOLUNTEER02977_000_021","src":"7bd3fec0e1fbc632","status":"draft","text":"Kau sehat, Kabuto? Tak biasanya kau minta bantuan siapa pun. Jangan-jangan sebentar lagi Makura bilang para pari belang tenggelam."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_022","src":"b35c673539c86a95","status":"draft","text":"Tsukumo diculik kaum Red, dan aku bermaksud menyelamatkannya."}
+{"key":"TEXT_BANKJN005_02977_VOLUNTEER02977_000_023","src":"a7c61ecd43b8fbc9","status":"draft","text":"Jadi benar! Tadinya kuharap itu hanya kabar burung. Tapi kami bisa apa? Kami bukan petarung, Kabuto. Kau akan menggiring kura-kura ke tempat jagal."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_024","src":"eca50bc963f1e769","status":"draft","text":"Aku sadar itu, jadi aku tak akan memintamu bertarung. Tapi aku punya rencana yang membutuhkan bantuanmu."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_025","src":"b94a3d38d096af35","status":"draft","text":"Kau mungkin perenang terhebat yang pernah dikenal Ruby Sea, dan pengetahuanmu tentang arusnya tak tertandingi. Karena itu kuminta kau memancing para prajurit mereka berkejar-kejaran─alihkan mereka supaya aku bisa melawan pemimpinnya saja."}
+{"key":"TEXT_BANKJN005_02977_VOLUNTEER02977_000_026","src":"d36aa506a586c9f1","status":"draft","text":"Berkejar-kejaran, katamu? Hmmm. Menyeret siput-siput laut itu menerobos ombak mestinya cukup mudah. Mungkin malah menyenangkan."}
+{"key":"TEXT_BANKJN005_02977_VOLUNTEER02977_000_027","src":"b7d8fb08fe94d320","status":"draft","text":"Baiklah. Beri aku waktu bersiap, dan kau akan mendapat pengalih perhatianmu."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_028","src":"36b675e3c80a41e4","status":"draft","text":"Dia mendengarkan. Dia mendengarkan dan mau membantu! Pasti kehadiranmu ikut meyakinkannya."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_029","src":"28405820b6721e58","status":"draft","text":"Tapi aku tak bisa memintamu hadir untuk semuanya. Tunggulah bersama Tetua sementara aku bicara dengan yang lain."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_029","src":"69eae0a6f9a08b3c","status":"draft","text":"Kabuto mengajak saudara-saudara kami menyerang Isle of Zekki? Rupanya banyak yang dia pelajari selama jauh dari Tamamizu."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_030","src":"dcca28bd3812109c","status":"draft","text":"Tak pernah saya sangka bicara bisa semelelahkan ini."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_031","src":"092e5559deca7576","status":"draft","text":"Berarti kau sudah bicara dengan semua orang. Jangan takut. Tujuanmu benar, dan dari yang kudengar dari <split(<string(gstr1)>, ,1)>, rencanamu matang."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_032","src":"8142d754dccbbd92","status":"draft","text":"Kita tinggal menunggu yang lain berkumpul."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_0033","src":"0ac284fd08bdf87a","status":"draft","text":"Rupanya kata-kataku tak digubris. Ayo, <split(<string(gstr1)>, ,1)>. Kita harus menyelamatkan Tsukumo sendiri."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_034","src":"04ddd6f22608141f","status":"draft","text":"Kau terlalu cepat menilai saudara-saudaramu, Kabuto. Coba lihat lagi."}
+{"key":"TEXT_BANKJN005_02977_MAKURA_000_035","src":"92256844df64ef91","status":"draft","text":"Maaf membuat kalian menunggu. Kupikir ada baiknya kita punya weapon yang layak kalau terpaksa berhadapan dengan kaum Red, jadi aku mampir sebentar ke suku Qestir."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_036","src":"bfa41811733600ea","status":"draft","text":"Kau pergi sampai ke Reunion demi weapon!?"}
+{"key":"TEXT_BANKJN005_02977_SHIKITAHE_000_037","src":"84a8ba07936a6a4c","status":"draft","text":"Aku mengunjungi bengkel tempa di Kugane, dan pandai besi muda itu─kalau tak salah namanya Shihoumi─berkeras minta dibawa ke sini untuk menyambut kepulangan Tsukumo. Sepertinya dia sungguh bertekad memperbaikinya sendiri."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_038","src":"7c821f235289cb4f","status":"draft","text":"Shihoumi! Hampir saja aku lupa. Entah bagaimana aku harus membalas kalian."}
+{"key":"TEXT_BANKJN005_02977_ZUKIN_000_039","src":"641527b9eeed7aae","status":"draft","text":"Kalau saudara dalam kesulitan, kita membantu. Sesederhana itu."}
+{"key":"TEXT_BANKJN005_02977_MAKURA_000_040","src":"caf63b40fec05cd0","status":"draft","text":"Betul. Malah, masih banyak saudara kita yang menunggumu di luar. Semua siap menjalankan bagiannya supaya Tsukumo kembali dengan selamat."}
+{"key":"TEXT_BANKJN005_02977_ZUKIN_000_041","src":"26357d38e03610bf","status":"draft","text":"Karena itu aku mengintai lebih dulu, supaya tak ada kejutan yang tak diinginkan. Kudengar para prajurit jaga membicarakan Hirumaki."}
+{"key":"TEXT_BANKJN005_02977_ZUKIN_000_042","src":"ad576793dda33205","status":"draft","text":"Kata mereka, dia menyombongkan jarahan terbarunya dan memajangnya di Air of the Opulent. Itu pasti Tsukumo."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_043","src":"e26bb72ac326fdde","status":"draft","text":"Kalau begitu, aku tahu ke mana harus pergi."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_044","src":"464ad6b32441834a","status":"draft","text":"Seperti yang sudah kusebutkan, tugas kalian mengitari pulau dan menarik perhatian prajurit sebanyak mungkin."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_100_044","src":"cea51d1bf1291d34","status":"draft","text":"Selagi mereka teralihkan, <split(<string(gstr1)>, ,1)> dan aku akan menyelinap ke pulau lewat Dive."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_045","src":"785264960166affb","status":"draft","text":"Hari ini kita buktikan bahwa kaum Blue tak bisa dipandang remeh."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_046","src":"d84a06c86cd31331","status":"draft","text":"Ke Isle of Zekki!"}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_049","src":"d7d186c2eed5dc0b","status":"draft","text":"Anda tak perlu mencemaskan saya. Saya memang tua, tetapi bersama usia datang pula kebijaksanaan. Saya cukup paham pertempuran untuk menjaga diri di medan laga."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_050","src":"233d6201bc8a9151","status":"draft","text":"Kau datang. Bagus. Semua sudah di posisinya."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_051","src":"006025ceae3d9f28","status":"draft","text":"Begitu kita sampai di Air of the Opulent, biar kuhadapi Hirumaki sementara kau mengambil Tsukumo."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_052","src":"ec5d2ded6e26b418","status":"draft","text":"Kau siap?"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_060","src":"ca4d389fff7fe55e","status":"draft","text":"Itu dia! Hirumaki, dan Tsukumo ada padanya!"}
+{"key":"TEXT_BANKJN005_02977_SHIKITAHE_000_061","src":"0103484a77689697","status":"draft","text":"Semua prajurit turun ke air. Sekarang kesempatan kalian."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_062","src":"d5d2697ed75e6dd4","status":"draft","text":"Terima kasih. Kalian semua. Aku janji kesempatan ini tak akan kusia-siakan."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_063","src":"e22a0dfbd1fd20e5","status":"draft","text":"Mundurlah dan bergabung dengan yang lain. Sisanya serahkan kepada <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_BANKJN005_02977_MAKURA_000_064","src":"42432fa87d65f4de","status":"draft","text":"Baik. Semoga berhasil, dan semoga para dewa melindungi kalian."}
+{"key":"TEXT_BANKJN005_02977_ZUKIN_000_065","src":"72044ce4b5b1c4a6","status":"draft","text":"Kami percaya padamu, Kabuto."}
+{"key":"TEXT_BANKJN005_02977_HIRUMAKI_000_066","src":"93e90838e9be0416","status":"draft","text":"Akhirnya kalian datang juga. Shaugi, bagaimana kalau kauhibur tamu-tamu kita?"}
+{"key":"TEXT_BANKJN005_02977_SYAGI_100_066","src":"6b3a929052af1b64","status":"draft","text":"Dengan senang hati."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_067","src":"44c693f05a9fa65b","status":"draft","text":"Ayo, <split(<string(gstr1)>, ,1)>. Dia tak mungkin menang melawan kita berdua."}
+{"key":"TEXT_BANKJN005_02977_HIRUMAKI_000_070","src":"7f4f81413663efe0","status":"draft","text":"Aku muak kalian terus ikut campur! Akan kupenggal kepala kalian dan kupajang di dinding gudang harta!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_071","src":"2cdf96a1901681a0","status":"draft","text":"Cepat, <split(<string(gstr1)>, ,1)>. Selamatkan Tsukumo!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_100_071","src":"5808091b1a5ae007","status":"draft","text":"Bersiaplah!"}
+{"key":"TEXT_BANKJN005_02977_HIRUMAKI_000_072","src":"2daf9bcb9628cc26","status":"draft","text":"Cuma segitu kemampuanmu?"}
+{"key":"TEXT_BANKJN005_02977_HIRUMAKI_100_072","src":"d656a737e81a5d2f","status":"draft","text":"Ini kesempatan terakhirmu. Bergabunglah denganku, atau mati bersama kaum Blue lainnya."}
+{"key":"TEXT_BANKJN005_02977_TSUKUMO_000_073","src":"6740092b4714f9ad","status":"draft","text":"(-???-)BaNgKiT..."}
+{"key":"TEXT_BANKJN005_02977_TSUKUMO_000_074","src":"af1a272c5e142234","status":"draft","text":"YaNg LaIn...mEnGaNdAlKaN kAu..."}
+{"key":"TEXT_BANKJN005_02977_TSUKUMO_000_075","src":"4ee225f00f25ecb2","status":"draft","text":"TuGaSkU...sElEsAi. IkUtI...kAtA hAtImU."}
+{"key":"TEXT_BANKJN005_02977_TSUKUMO_000_076","src":"6dbca8b192f02b2a","status":"draft","text":"AkU aKaN...sElAlU..."}
+{"key":"TEXT_BANKJN005_02977_REDZAKO02977_000_078","src":"3bcb048c2696fd6d","status":"draft","text":"(-Red Kojin Soldiers-)Jenderal Hirumaki gugur! Mundur! Mundur!"}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_000_079","src":"7513a3e2e128a16c","status":"draft","text":"Cepat. Kita harus membawanya kembali ke Tamamizu."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_089","src":"9b8c431ce1828d55","status":"draft","text":"Maaf kalau aku membuatmu cemas. Aku baik-baik saja, tapi Tsukumo masih belum berubah."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_090","src":"791de2092141370e","status":"draft","text":"Dia tak bernyawa sejak terakhir bicara di Isle of Zekki."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_091","src":"e8b8622d2925492b","status":"draft","text":"Shihoumi. Bisakah kau memperbaikinya?"}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_092","src":"e15ddf586ee5bcb2","status":"draft","text":"Maafkan saya. Sepertinya tak ada yang rusak padanya, secara fisik."}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_093","src":"015e8a5a7ca659e6","status":"draft","text":"Saya bisa membuatnya bergerak lagi, tetapi hanya seperti boneka karakuri biasa."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_094","src":"ca992a0fa06c1719","status":"draft","text":"Tsukumo bukan boneka biasa. Beliau makhluk ilahi!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_095","src":"7c5736932ac0ba0a","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Kau pernah berurusan dengan hal-hal sihir, 'kan? Adakah yang kau tahu bisa memulihkan Tsukumo?"}
+{"key":"TEXT_BANKJN005_02977_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANKJN005_02977_A2_000_001","src":"d550f9aec272651b","status":"draft","text":"Untuk apa? Dia sudah menunaikan tugasnya."}
+{"key":"TEXT_BANKJN005_02977_A2_000_002","src":"75ab0559753f816e","status":"draft","text":"Untuk apa? Kau lupa pesan perpisahan Tsukumo?"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_096","src":"300b0c6a91cf277c","status":"draft","text":"Bagaimana kau bisa berkata begitu? Masih banyak sekali yang belum kami lakukan."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_097","src":"e8db7c87ca3798c4","status":"draft","text":"Pesan perpisahannya? Kau bicara seolah dia memang berniat pergi."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_098","src":"da0303cac643ff52","status":"draft","text":"Apa ini? Apakah jatuh dari altar Tsukumo?"}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_099","src":"3854f9939f8245cb","status":"draft","text":"Bagaimana saya bisa melewatkan benda seperti itu waktu memeriksanya? Hmmm. Mirip sekali dengan materia..."}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_100","src":"f7405cb245d93b14","status":"draft","text":"Tentu saja! Materia pada dasarnya energi jiwa yang mengkristal. Mungkin itulah bahan inti Tsukumo."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN000_101","src":"472f65f72bfb541c","status":"draft","text":"Maksud Anda, materia inilah yang memberinya nyawa?"}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_102","src":"f910267aaa5a05f8","status":"draft","text":"Tepat sekali. Dan saya punya gagasan supaya materia ini masih bisa dimanfaatkan. Bisakah Anda duduk sebentar?"}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_103","src":"ef103e5ff0cc9965","status":"draft","text":"Pas sekali."}
+{"key":"TEXT_BANKJN005_02977_SHIHOUMI_000_104","src":"10167f00ac64b741","status":"draft","text":"Cocok betul dengan helm Anda."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_105","src":"dcecc927fd32c115","status":"draft","text":"Terima kasih, Shihoumi. Akan kujaga selamanya."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_106","src":"884d88da2db0e1ce","status":"draft","text":"Tsukumo. Kau meminjamkan suaramu saat aku tak menemukan suaraku, keberanianmu saat aku hanya punya rasa takut."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_107","src":"60c34b79568cba8b","status":"draft","text":"Berkat kau, kini aku mengerti kekuatan yang lahir dari ikatan dengan sesama."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_108","src":"4f54db4e223a0cab","status":"draft","text":"Dulu mungkin materia ini akan kubuang, tapi sekarang..."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_000_109","src":"5e904297440f3878","status":"draft","text":"Sekarang aku ingin menghormati kenangan Tsukumo dengan melindungi gudang harta ini, dan para sekutu yang membantu kami mengisinya."}
+{"key":"TEXT_BANKJN005_02977_SYSTEM_000_200","src":"2e047caab4a71c4a","status":"draft","text":"Berkat kerja kerasmu bersama Kabuto, kini Tsukumo beristirahat dengan tenang di gudang harta."}
+{"key":"TEXT_BANKJN005_02977_SYSTEM_000_201","src":"bf6d3bff5dd59e12","status":"draft","text":"Reputasimu dengan kaum Kojin kini <colortype(500)><edgecolortype(501)>Terikat Sumpah<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_BANKJN005_02977_SYSTEM_000_202","src":"c49db4bfad200038","status":"draft","text":"Selain itu, kamu akan mendapat bonus EXP setiap kali menyelesaikan quest society harian Kojin."}
+{"key":"TEXT_BANKJN005_02977_SYSTEM_000_204","src":"a514fe8c1a3cddcd","status":"draft","text":"Quest society harian Kojin yang baru kini tersedia dari Zukin di Tamamizu."}
+{"key":"TEXT_BANKJN005_02977_QIB_001_TODO_1","src":"9452409e0b007f13","status":"draft","text":"Ikuti Kabuto."}
+{"key":"TEXT_BANKJN005_02977_QIB_002_TODO_1","src":"543739ed162e3054","status":"draft","text":"Gunakan kekuatan harta dan pergilah ke Air of the Opulent."}
+{"key":"TEXT_BANKJN005_02977_QIB_007_TODO_1","src":"06dc23fc972b4634","status":"draft","text":"Kalahkan Shaugi."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_000_001","src":"3e58c7c8955bafe9","status":"draft","text":"Jalannya aman. Ayo, lewat sini!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_001_001","src":"fa68c53edfcdd392","status":"draft","text":"Sedang apa beliau di sini?"}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_BATTLETALK_001_002","src":"79b3b6b903d1ea68","status":"draft","text":"Kubawakan harta dari gudang untuk membantu kalian. Selaraskan diri dengan para dewa di dalamnya, dan mereka akan memberkati kalian."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_001_003","src":"bf407c87ec31a8ee","status":"draft","text":"Aku... Belum pernah kurasakan kekuatan sebesar ini! Dengan ini, siapa pun yang menghalangi bisa kita singkirkan."}
+{"key":"TEXT_BANKJN005_02977_BUNCHIN_BATTLETALK_001_005","src":"30974420e8b4596c","status":"draft","text":"Makura menunggu kalian di dalam, membawa lebih banyak harta. Pergilah, dan semoga para dewa melindungi kalian."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_002_001","src":"a2435b281d6b9f14","status":"draft","text":"Maju, ke Air of the Opulent!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_003_002","src":"283ccf01ba7dc4f6","status":"draft","text":"Demi para dewa! Mestinya mereka di air, bukan bertarung di sini. Kita harus menolong mereka!"}
+{"key":"TEXT_BANKJN005_02977_ZUKIN_BATTLETALK_003_003","src":"c4e35679a86e74cf","status":"draft","text":"Kabuto! <split(<string(gstr1)>, ,1)>! Syukurlah kalian datang."}
+{"key":"TEXT_BANKJN005_02977_VOLUNTEER02977_BATTLETALK_003_005","src":"46c5653fb4391ab5","status":"draft","text":"Sepertinya itu yang terakhir. Kami jaga jalannya tetap aman. Cepat, selamatkan Tsukumo!"}
+{"key":"TEXT_BANKJN005_02977_MAKURA_BATTLETALK_003_006","src":"e0ebc2fe89ba17f3","status":"draft","text":"Sebelum pergi, kemarilah dan terimalah berkah harta ini."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_003_004","src":"b6e22e8a85b1615f","status":"draft","text":"Terima kasih. Rasanya kami akan membutuhkannya untuk yang menanti di depan."}
+{"key":"TEXT_BANKJN005_02977_MAKURA_BATTLETALK_003_008","src":"451716d4a37984bb","status":"draft","text":"Cepat pergi. Akan kami tahan mereka selama mungkin."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_003_001","src":"9a18e78823748541","status":"draft","text":"Terima kasih, Makura.<br>Ayo, <split(<string(gstr1)>, ,1)>. Jangan sia-siakan kesempatan ini."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_004_001","src":"c1a3197e3bbf1b5a","status":"draft","text":"Sial! Tak kusangka sebanyak ini."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_004_006","src":"9336d888e8f5fc42","status":"draft","text":"Kalau mereka mau melawan, kita tak punya pilihan. Pimpin jalannya, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_004_005","src":"afae4eeebdcd9179","status":"draft","text":"Kumpulkan mereka, dan akan kulancarkan serangan pamungkas!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_004_002","src":"c45a1980e8af8715","status":"draft","text":"Bala bantuan!? Alihkan mereka supaya aku bisa menyerang lagi."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_004_003","src":"adad5491cd80029b","status":"draft","text":"Mereka tak ada habisnya! Rasanya tenagaku hanya cukup untuk satu serangan terakhir."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_004_004","src":"2dfcba13fc64c79a","status":"draft","text":"Bagus sekali. Sekarang ayo jalan. Mestinya sudah tak jauh lagi."}
+{"key":"TEXT_BANKJN005_02977_ENEMY_BATTLETALK_005_004","src":"064aa10d0e7c49f9","status":"draft","text":"Penyusup! Hentikan mereka!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_005_001","src":"128f1c1977f7423c","status":"draft","text":"Aku...tak bisa bergerak. <split(<string(gstr1)>, ,1)>, tolong!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_005_002","src":"b3ab0c7b2fb697f9","status":"draft","text":"Aku bebas! Sekarang kita bereskan para keparat bertempurung merah ini."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_005_003","src":"3d505388ff6015eb","status":"draft","text":"Air of the Opulent ada di depan. Begitu masuk, jangan sampai lengah."}
+{"key":"TEXT_BANKJN005_02977_MAKURA_BATTLETALK_006_001","src":"424dbb3754d321b6","status":"draft","text":"Tunggu, Kabuto! Kami menyiapkan satu harta terakhir untuk membantumu melawan Hirumaki."}
+{"key":"TEXT_BANKJN005_02977_MAKURA_BATTLETALK_006_002","src":"075f0d59b0f3804e","status":"draft","text":"Letaknya tepat di balik tikungan ini."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_006_002","src":"f1d520ccf85fa472","status":"draft","text":"Dengan berkah terakhir ini, kekuatan kita pasti cukup. Ayo kita akhiri Hirumaki dan akal busuknya."}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_001","src":"e72836d9400a5a91","status":"draft","text":"Berani-beraninya kau mengangkat pedang melawan Jenderal Hirumaki. Kau akan mati pelan-pelan dan tersiksa!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_002","src":"e8169a1a9af1f16a","status":"draft","text":"Kalau mau menyelamatkan Tsukumo, dia harus dihentikan."}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_004","src":"24f4054d48422c5d","status":"draft","text":"Hmph. Coba hadapi yang ini!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_005","src":"459ba25ec15121d6","status":"draft","text":"Cepat! Kita harus menghancurkan bola-bola ini sebelum meledak."}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_006","src":"ab63737ce521bf19","status":"draft","text":"Cukup sampai di sini kelancangan kalian!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_007","src":"3952e77b31afb9ef","status":"draft","text":"Kemari, <split(<string(gstr1)>, ,1)>! Serangan ini harus kita tanggung bersama."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_021","src":"5a16da0d68bac625","status":"draft","text":"Gah! Untung aku selamat, tapi aku tak akan sanggup menahannya sendirian lagi."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_023","src":"85a32ef6f49c45a3","status":"draft","text":"Gerimis musim semi begini tak cukup untuk mengalahkan kami, Shaugi."}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_008","src":"3fc58f9e97d20b7b","status":"draft","text":"Aku muak dengan inang pengasuhmu ini. Enyah kau!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_010","src":"42e8049827be9d34","status":"draft","text":"Kekuatannya melemah, <split(<string(gstr1)>, ,1)>. Teruskan!"}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_009","src":"36fa22320b4d08a2","status":"draft","text":"Bodoh! Kalian tak akan bisa mengalahkan kaum Red!"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_011","src":"9d72b4cc9e639e08","status":"draft","text":"Pancuran air itu─dia dilindungi!"}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_014","src":"6b8879ea1947bf7e","status":"draft","text":"Cukup main-mainnya. Kali ini kuhabisi kau!"}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_013","src":"56b8858be72d7441","status":"draft","text":"Kenapa! Kenapa kalian tak mati-mati!?"}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_020","src":"4291a96c4bfa0e7c","status":"draft","text":"Sepertinya arus kini berpihak pada kita."}
+{"key":"TEXT_BANKJN005_02977_SYAGI_BATTLETALK_007_024","src":"6cf85e8d881e4fe5","status":"draft","text":"Maafkan aku... Jenderal..."}
+{"key":"TEXT_BANKJN005_02977_KABUTO_BATTLETALK_007_012","src":"f2122bfef8c0a8f4","status":"draft","text":"Tidak... Jangan begini..."}

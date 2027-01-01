@@ -1,0 +1,33 @@
+{"key":"TITLE","src":"0d1c6552af4a3bc1","status":"draft","text":"Nasib di Medan Perang"}
+{"key":"TEXT_STMBDA603_02529_SEQ_00","src":"332648d559205e62","status":"draft","text":"Seperti yang Conrad tahu, pekerjaanmu masih jauh dari selesai."}
+{"key":"TEXT_STMBDA603_02529_TODO_00","src":"705cfd6f9d5ff2eb","status":"draft","text":"Cari sisa-sisa tentara kekaisaran di Fringes."}
+{"key":"TEXT_STMBDA603_02529_TODO_01","src":"15682e39cb2bbfd2","status":"draft","text":"Bicara dengan Raubahn."}
+{"key":"TEXT_STMBDA603_02529_TODO_02","src":"75cc27d96fe40e50","status":"draft","text":"Bicara dengan Conrad."}
+{"key":"TEXT_STMBDA603_02529_ARENVALD_000_001","src":"44effc203ff0c788","status":"draft","text":"Kalian lihat itu, A'aba, Aulie? Kita berhasil!"}
+{"key":"TEXT_STMBDA603_02529_MNAAGO_000_005","src":"7620c5cd92b90456","status":"draft","text":"\\<terengah> \\<terengah> Sempat kukira aku nggak bakal sanggup...tapi ternyata bisa!"}
+{"key":"TEXT_STMBDA603_02529_LYSE_000_010","src":"2c3f6eb3c617814a","status":"draft","text":"Selangkah demi selangkah, selangkah demi selangkah. Sampai kita tiba di depan pintu Zenos!"}
+{"key":"TEXT_STMBDA603_02529_ANANTASOLDIER_000_015","src":"22692d70844d1dbb","status":"draft","text":"Ssssungguh, Anda memang seperti yang mereka katakan. Legenda yang hidup..."}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_020","src":"b7d19a9305d0e501","status":"draft","text":"Masih ada kemungkinan beberapa tentara kekaisaran bersembunyi di dalam castellum. Kami harus menggeledahnya dari atas sampai bawah supaya yakin sudah aman."}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_021","src":"d0e3b990621be676","status":"draft","text":"Sementara itu, temuilah pasukan utama. Siapkan weapon kalian─di jalan, kalian bisa saja berhadap<-->hadapan dengan tentara yang sedang kabur."}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_022","src":"4553278fc8a1f3f6","status":"draft","text":"Setelah kupikir lagi, mungkin lebih bijak kalau kalian menyisir daerah ini dulu dan mencari tentara yang bersembunyi. Jangan beri mereka waktu untuk berkumpul dan menyerang balik."}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_023","src":"2ef2e762de44412a","status":"draft","text":"Kalau menurut kalian tugas itu sudah selesai, laporlah kepada Jenderal Aldynn di Bittermill."}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_025","src":"c1d2adec4d86f503","status":"draft","text":"Kita menang, tapi bukan berarti semuanya sudah selesai. Masih ada musuh berkeliaran, dan tentara yang panik bisa membunuhmu secepat tentara yang berkepala dingin."}
+{"key":"TEXT_STMBDA603_02529_POP_MESSAGE","src":"80b5205c71591ece","status":"draft","text":"Kamu merasakan kehadiran orang yang putus asa!"}
+{"key":"TEXT_STMBDA603_02529_BALLOON_000_030","src":"8ac99f87139526ca","status":"draft","text":"Jangan mendekat!"}
+{"key":"TEXT_STMBDA603_02529_BALLOON_000_035","src":"29c338546a60df64","status":"draft","text":"Persetan! Aku tak mau mati hari ini!"}
+{"key":"TEXT_STMBDA603_02529_ALPHINAUD_000_040","src":"fdff4f08b2414f1f","status":"draft","text":"Bull of Ala Mhigo berhasil lagi. Perkiraannya tentang tindakan Fordola tak meleset sedikit pun."}
+{"key":"TEXT_STMBDA603_02529_ALISAIE_000_045","src":"1b14d3ab4b565da8","status":"draft","text":"Untung M'naago mengibarkan bendera itu tepat waktu. Terlambat sedikit saja, mungkin kita sudah di bawah belas kasihan tentara kekaisaran..."}
+{"key":"TEXT_STMBDA603_02529_RAUBAHN_000_050","src":"c83c478898448642","status":"draft","text":"<if([gnum52>0],Salam jumpa,<if([gnum53>0],Salam jumpa,<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)>)>)>. Semua beres di jembatan?"}
+{"key":"TEXT_STMBDA603_02529_RAUBAHN_000_051","src":"bb4d6887e56beb6d","status":"draft","text":"Bagus, bagus. Di sini pun pertempuran sudah reda, seperti yang kaulihat."}
+{"key":"TEXT_STMBDA603_02529_RAUBAHN_000_052","src":"eac0e2ccf81bc3b1","status":"draft","text":"Pipin baru saja berangkat dengan sejumlah pasukan untuk menduduki Velodyna. Kalau tentara kekaisaran kembali, mereka akan mendapati kita bertahan di balik tembok mereka sendiri."}
+{"key":"TEXT_STMBDA603_02529_ALPHINAUD_000_053","src":"54b48dda9d71c8a1","status":"draft","text":"Hasilnya tak mungkin lebih baik lagi, Jenderal. Luar biasa."}
+{"key":"TEXT_STMBDA603_02529_RAUBAHN_000_054","src":"7b283bbc2de5897a","status":"draft","text":"Jangan senang dulu. Perlu lebih dari satu castellum untuk membalik keadaan."}
+{"key":"TEXT_STMBDA603_02529_RAUBAHN_000_055","src":"e49a75349324d02a","status":"draft","text":"Sisa pasukan musuh biar kami yang urus. Para Scion, kembalilah kepada Komandan Kemp dan pasukannya."}
+{"key":"TEXT_STMBDA603_02529_ALPHINAUD_000_056","src":"b4f94055f6d3bf57","status":"draft","text":"Jangan terlalu larut dalam kemenangan─selama masih ada pertempuran yang menanti..."}
+{"key":"TEXT_STMBDA603_02529_ALPHINAUD_000_057","src":"e79adfd0c5e9e0ef","status":"draft","text":"Tugas kita di sini selesai. Sekutu kita dari Resistance sudah menunggu."}
+{"key":"TEXT_STMBDA603_02529_ALPHINAUD_000_060","src":"352d444e3d284f60","status":"draft","text":"Dari jembatan batu menjadi benteng raksasa... Keahlian teknik Garlean selalu saja mengagumkan."}
+{"key":"TEXT_STMBDA603_02529_ALISAIE_000_065","src":"42875a9ad120979e","status":"draft","text":"Sekarang Velodyna sudah kita kuasai, tak ada lagi yang menghalangi kita bergerak ke timur, ke Peaks."}
+{"key":"TEXT_STMBDA603_02529_LYSE_000_070","src":"8a734df872b5ec5e","status":"draft","text":"Kalau kamu mencari Arenvald, sepertinya dia bersama Pipin, menyisir castellum kalau-kalau masih ada tentara yang tersisa."}
+{"key":"TEXT_STMBDA603_02529_RESISTANCEGATEGUARD_000_075","src":"894384aa5a61e5a0","status":"draft","text":"Velodyna kini milik Aliansi dan Resistance. Yakinlah, tentara kekaisaran takkan pernah menguasainya lagi!"}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_080","src":"ec3613bcfb7eaa5d","status":"draft","text":"Cepat sekali kalian kembali. Rupanya Jenderal dan pasukannya sudah menguasai keadaan."}
+{"key":"TEXT_STMBDA603_02529_CONRAD_000_081","src":"77e356aca4a11926","status":"draft","text":"Wakil marsekal dan pasukannya tiba tak lama setelah kalian pergi. Kalau para dewa berbaik hati, takkan ada lagi yang perlu dilawan..."}

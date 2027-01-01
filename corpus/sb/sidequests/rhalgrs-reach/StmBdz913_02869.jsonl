@@ -1,0 +1,24 @@
+{"key":"TITLE","src":"7811a52249e146c5","status":"draft","text":"Putriku Tersayang"}
+{"key":"TEXT_STMBDZ913_02869_SEQ_00","src":"eeec693afe75f943","status":"draft","text":"Prajurit tua ini butuh bantuan mencari seseorang."}
+{"key":"TEXT_STMBDZ913_02869_TODO_00","src":"7675637f115502c8","status":"draft","text":"Bicara dengan para prajurit di Castrum Oriens."}
+{"key":"TEXT_STMBDZ913_02869_TODO_01","src":"05283e78fb09253e","status":"draft","text":"Bicara dengan serpent recruit."}
+{"key":"TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_000","src":"78ab33dac4369919","status":"draft","text":"Maaf mengganggu, maukah kau membantuku mencari putriku? Dia pergi ke arah Castrum Oriens sudah cukup lama, dan mestinya sekarang sudah kembali."}
+{"key":"TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_001","src":"64f2b7438692d0ab","status":"draft","text":"Maukah kau bertanya kepada prajurit Aliansi di sana, apa mereka melihatnya?"}
+{"key":"TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_002","src":"310704055567d5dc","status":"draft","text":"Rambutnya pirang, matanya cokelat. Kabar terakhir, dia dikirim bertempur di Baelsar's Wall. Tolong, bawa dia pulang kepadaku!"}
+{"key":"TEXT_STMBDZ913_02869_ELDERLYPRIVATE02869_000_003","src":"310704055567d5dc","status":"draft","text":"Rambutnya pirang, matanya cokelat. Kabar terakhir, dia dikirim bertempur di Baelsar's Wall. Tolong, bawa dia pulang kepadaku!"}
+{"key":"TEXT_STMBDZ913_02869_SWETHRYKBROOKSTONE_000_010","src":"ee6050f14d835826","status":"draft","text":"Ah, <head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>! Ada kehormatan apa ini?"}
+{"key":"TEXT_STMBDZ913_02869_SWETHRYKBROOKSTONE_000_011","src":"315ac434b3854366","status":"draft","text":"Hmm, di sini tak ada orang dengan ciri-ciri itu. Tapi samar-samar saya ingat, dulu pernah ada seorang pria yang mencari wanita seperti itu."}
+{"key":"TEXT_STMBDZ913_02869_SWETHRYKBROOKSTONE_000_012","src":"75deb06560fa5dff","status":"draft","text":"Mungkin ada baiknya Anda bertanya kepada beberapa anak buah saya, siapa tahu mereka tahu sesuatu."}
+{"key":"TEXT_STMBDZ913_02869_KAKALAI_000_013","src":"224bfb1d31a6e164","status":"draft","text":"Prajurit wanita berambut pirang? Maaf, tak ada yang terlintas di kepalaku."}
+{"key":"TEXT_STMBDZ913_02869_LOEZKIRZ_000_014","src":"dcbb5f67609d7112","status":"draft","text":"Saya pernah melihat Miqo'te dengan ciri-ciri itu, tapi bukan Hyur."}
+{"key":"TEXT_STMBDZ913_02869_PIP_000_015","src":"4154241475c7d80b","status":"draft","text":"Rasanya saya tak pernah melihat orang seperti itu di sini. Coba tanyakan kepada anggota Order of the Twin Adder. Bagaimanapun, ini pos mereka."}
+{"key":"TEXT_STMBDZ913_02869_SWETHRYKBROOKSTONE_000_016","src":"75deb06560fa5dff","status":"draft","text":"Mungkin ada baiknya Anda bertanya kepada beberapa anak buah saya, siapa tahu mereka tahu sesuatu."}
+{"key":"TEXT_STMBDZ913_02869_KAKALAI_000_017","src":"224bfb1d31a6e164","status":"draft","text":"Prajurit wanita berambut pirang? Maaf, tak ada yang terlintas di kepalaku."}
+{"key":"TEXT_STMBDZ913_02869_LOEZKIRZ_000_018","src":"dcbb5f67609d7112","status":"draft","text":"Saya pernah melihat Miqo'te dengan ciri-ciri itu, tapi bukan Hyur."}
+{"key":"TEXT_STMBDZ913_02869_PIP_000_019","src":"4154241475c7d80b","status":"draft","text":"Rasanya saya tak pernah melihat orang seperti itu di sini. Coba tanyakan kepada anggota Order of the Twin Adder. Bagaimanapun, ini pos mereka."}
+{"key":"TEXT_STMBDZ913_02869_TWINADDERSONSTELOT02869_000_030","src":"f4fdf1994f8d19b2","status":"draft","text":"Tunggu, Anda bilang yang meminta Anda mencari wanita ini seorang prajurit tua?"}
+{"key":"TEXT_STMBDZ913_02869_TWINADDERSONSTELOT02869_000_031","src":"110d0f19e002bcce","status":"draft","text":"Kehilangan orang tercinta memang tak pernah mudah, tapi sudah saatnya dia menerima kenyataan. Putrinya sudah lama meninggal."}
+{"key":"TEXT_STMBDZ913_02869_TWINADDERSONSTELOT02869_000_032","src":"9abb8550dc238fa6","status":"draft","text":"Dia termakan kata-kata sang Griffin dan bergabung dengan pasukannya dalam pertempuran di Baelsar's Wall. Di sanalah dia mengembuskan napas terakhir."}
+{"key":"TEXT_STMBDZ913_02869_TWINADDERSONSTELOT02869_000_033","src":"f8d31e6c47c59cda","status":"draft","text":"Kami memastikannya saat menunjukkan barang-barang miliknya kepada sang ayah."}
+{"key":"TEXT_STMBDZ913_02869_TWINADDERSONSTELOT02869_000_034","src":"e4cc0f1c3008fb98","status":"draft","text":"Namun guncangan itu rupanya terlalu berat baginya. Sejak itu dia berulang kali mendatangi kami, dan setiap kali meminta kami mencari putrinya."}
+{"key":"TEXT_STMBDZ913_02869_TWINADDERSONSTELOT02869_000_035","src":"cc0456464191cae3","status":"draft","text":"Saya akan berbicara lagi dengannya dan memastikan ini tak terulang. Maaf dia telah membuat Anda mencari sia-sia."}

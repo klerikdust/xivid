@@ -1,0 +1,12 @@
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_000","src":"298ac510174e3fdf","status":"draft","text":"Ternyata Anda! Orang yang bertempur bersama Lord Hien dan merebut kemerdekaan Doma! Suatu kehormatan menyambut Anda, <if(gnum4,Nona,Tuan)>!"}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_010","src":"57938f2cf3ff1db6","status":"draft","text":"<if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>! Kehadiran Anda suatu kehormatan bagi kami!"}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_Q1_000_100","src":"8e6274f364d6624e","status":"draft","text":"Apa yang mau kamu tanyakan?"}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_A1_000_101","src":"7f154f6e33f0c851","status":"draft","text":"Apa tugasmu di sini?"}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_A1_000_102","src":"bc3fdc6306bca316","status":"draft","text":"Tempat apa ini?"}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_A1_000_103","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_200","src":"5d433eab5cbc3ccf","status":"draft","text":"Nama saya Yomogi, dan pekerjaan saya... Yah, waktu keluarga kami masih punya kios, saya membantu orang tua berjualan dango. Tapi masa itu sudah berlalu..."}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_201","src":"3084224d375b2625","status":"draft","text":"Pasar di sini dulu menyaingi pasar Kugane. Apa saja bisa dibeli─bahkan rempah Hannish! Butuh kerja keras bertahun-tahun sebelum pasar ini bisa mendekati kejayaannya yang dulu, tapi kami akan melakukan apa yang harus dilakukan."}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_300","src":"99990fe32793a304","status":"draft","text":"Enclave ini dulu pusat budaya dan perdagangan. Pedagang dan perajin dari seluruh Yanxia datang untuk tinggal dan bekerja di sini...tapi semua itu berakhir setahun yang lalu."}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_301","src":"0a1d501db8874d37","status":"draft","text":"Setelah menumpas pemberontakan, Zenos menjadikan enclave ini contoh bagi yang lain...dan kami yang selamat dipaksa hidup di antara puing-puing..."}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_302","src":"df891b73b584fcda","status":"draft","text":"Monzen bernasib serupa...tapi, berbeda dengan enclave ini, tak seorang pun diizinkan tinggal di sana."}
+{"key":"TEXT_REGOTH3DOMANENCLAVE_00415_YOMOGI_000_303","src":"ee5f6fe3501e7ed0","status":"draft","text":"Tapi hari-hari kelam itu akhirnya sudah berlalu! Setelah tanah air kami bebas dari kekuasaan Garlean, kami bisa mulai membangun kembali dengan sungguh-sungguh! Bukankah itu luar biasa?"}

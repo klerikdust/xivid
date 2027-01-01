@@ -1,0 +1,80 @@
+{"key":"TEXT_STMBDA705_02552_SEQ_00","src":"9518dfc326d3a63f","status":"draft","text":"Raubahn ingin meminta bantuan pribadi darimu."}
+{"key":"TEXT_STMBDA705_02552_TODO_00","src":"4ace43b20d3b3537","status":"draft","text":"Antarkan bungkusan Raubahn kepada Pipin."}
+{"key":"TEXT_STMBDA705_02552_TODO_01","src":"211aa7f717deab33","status":"draft","text":"Ikuti Alphinaud."}
+{"key":"TEXT_STMBDA705_02552_TODO_02","src":"362c80324ae95c13","status":"draft","text":"Bicara dengan Hakuro."}
+{"key":"TEXT_STMBDA705_02552_TODO_03","src":"2f144ffa04b0d3eb","status":"draft","text":"Lapor kepada Pipin."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_010","src":"a9258b35d6d35130","status":"draft","text":"Aku sudah meminta Urianger menjaga Krile. Dia akan menjauhkannya dari bahaya. Tapi setelah semua yang dia alami, mungkin bukan raganya yang paling perlu kita cemaskan..."}
+{"key":"TEXT_STMBDA705_02552_URIANGER_000_015","src":"428999960576cdd2","status":"draft","text":"Janganlah mencemaskan keselamatannya. Arahkan pandanganmu ke timur."}
+{"key":"TEXT_STMBDA705_02552_RAUBAHN_000_020","src":"0d805c2c40d2e062","status":"draft","text":"Baiklah. Aku harus kembali ke pasukanku. Aku yang akan memimpin serbuan pertama lewat celah gerbang."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_021","src":"575bd980ada549a7","status":"draft","text":"Kalau begitu, kami menuju garis depan."}
+{"key":"TEXT_STMBDA705_02552_RAUBAHN_000_022","src":"d3fbcd3035034694","status":"draft","text":"Pipin memimpin artileri kita di luar gerbang. Dia tak akan sulit dicari."}
+{"key":"TEXT_STMBDA705_02552_RAUBAHN_000_023","src":"e7f8b900070d7519","status":"draft","text":"Ah, tapi sebelum kalian pergi, ada satu permintaan terakhir."}
+{"key":"TEXT_STMBDA705_02552_RAUBAHN_000_024","src":"4620e312c2ff6409","status":"draft","text":"Berikan ini kepada anakku. Dia akan mengerti."}
+{"key":"TEXT_STMBDA705_02552_RAUBAHN_000_025","src":"adbf014f5483d0ae","status":"draft","text":"Tak perlu penjelasan. Begitu melihatnya, dia akan tahu."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_030","src":"06f523cad7fb8bae","status":"draft","text":"Tampaknya posisi kita di sini aman..."}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_040","src":"38ae752c5b9d91f7","status":"draft","text":"<if([gnum52>0],<split(<string(gstr1)>, ,1)>,<if([gnum53>0],<split(<string(gstr1)>, ,1)>,<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)>)>)>, Alphinaud. Hm? Apa yang Anda bawa itu?"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_041","src":"5cabf1a02130e715","status":"draft","text":"Demi the Twelve, ini...ini Tizona!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_042","src":"4cc17544222641fe","status":"draft","text":"Pedang legendaris Bull of Ala Mhigo, ditempa dari dua bilah terkutuk..."}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_043","src":"695c046ec6eee8bb","status":"draft","text":"Pedang ini lambang segala yang diperjuangkan ayah saya. Weapon yang direbut di bloodsands, beserta harta dan kejayaan. Apinya melalap mereka yang tak pantas, tetapi dari api pula beliau terlahir kembali."}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_044","src":"af220686f9e2e3a8","status":"draft","text":"Dan kini beliau mewariskannya kepada saya...untuk meneruskan perjuangannya...<br>Baiklah, saya akan berusaha agar pantas menerimanya. Tapi persetan kalau ini sampai jadi pertempuran terakhirnya!"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_050","src":"f56de04a08f5ac3d","status":"draft","text":"Begitu dimulai, tak akan ada jeda sampai semuanya selesai. Anda berdua siap, kawan-kawan?"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_051","src":"616ac42102fd9fa6","status":"draft","text":"Baiklah. Bersiaplah. Ini akan jadi tontonan yang luar bi─"}
+{"key":"TEXT_STMBDA705_02552_FLAMEHERALD_000_052","src":"27225a7de3897a93","status":"draft","text":"Vice Marshal! Vice Marshal! Pasukan kekaisaran mendekat dari utara!"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_053","src":"8b19492ea8f7fd79","status":"draft","text":"Mau menghancurkan artileri kita, rupanya? Berapa banyak?"}
+{"key":"TEXT_STMBDA705_02552_FLAMEHERALD_000_054","src":"0b47d3d6dc0ca870","status":"draft","text":"Jumlah pastinya belum diketahui. Setidaknya satu skuadron. Tapi, Tuan─mereka manusia serigala!"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_055","src":"2b1575a0cdd0838f","status":"draft","text":"Ferae Domitae. Sialan, lengkap sudah. Panggil para Bloodsworn. Suruh mereka bersiap─"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_056","src":"4b1739c14d08f72a","status":"draft","text":"Marshal Tarupin, tunggu!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_057","src":"d8d4322b270c50c6","status":"draft","text":"“Manusia serigala” yang kaumaksud itu berasal dari Doma. Mereka <italic(1)>dipaksa<italic(0)> bertempur untuk Kekaisaran─dibawa ke negeri asing dan diancam bahwa kalau membangkang, nyawa keluarga merekalah taruhannya."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_058","src":"ab813d3a1d76840d","status":"draft","text":"Tapi tanah air mereka sudah dibebaskan. Tak ada lagi alasan bagi mereka untuk terus mengabdi kepada tuan-tuan kekaisaran!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_059","src":"7672e123e6fb53f0","status":"draft","text":"Sebelum kau menghadapi mereka di medan tempur, kumohon: beri kami waktu sejenak untuk pergi dan membujuk mereka meletakkan weapon!"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_060","src":"62d1fbbd9d79f666","status":"draft","text":"Saya enggan memberi musuh waktu tambahan untuk bersiap...tapi kalau ada peluang menghindari bentrokan ini, rasanya kita harus mengambilnya. Pergilah─tapi cepat."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_061","src":"7658ec7aa3d463a7","status":"draft","text":"Tentu, Vice Marshal."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_100_061","src":"305f4dae053bb31c","status":"draft","text":"Ikut aku, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_065","src":"1b451cdf4f0ab63c","status":"draft","text":"Aku memimpikan hari ketika orang menerima kata-kataku sebagai kebenaran tanpa menuntutku membuktikannya lewat adu kekuatan. Tapi mari, kita harus pergi."}
+{"key":"TEXT_STMBDA705_02552_PIPIN_100_065","src":"50f70ee1d0582b83","status":"draft","text":"Pengintai kami melaporkan manusia serigala itu bergerak ke posisi kita dari utara kota. Yakinkan mereka untuk mundur, atau kami terpaksa bertempur."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_066","src":"e07feef11ef36bdf","status":"draft","text":"Kita tunggu kaum Lupin di sini. Teguhkan hatimu, kawanku. Aku berharap ini selesai tanpa kekerasan, tapi ada baiknya bersiap untuk yang terburuk..."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_110","src":"db8c58268abe5b50","status":"draft","text":"Mereka datang, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_111","src":"596a5a22fdd9ec96","status":"draft","text":"(-Ferae Domitae Centurion-)Kalian! Menyingkir dari jalan!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_112","src":"aab588e493e2be09","status":"draft","text":"Para kesatria Doma yang terhormat! Namaku Alphinaud Leveilleur, dan aku datang membawa kabar yang sangat penting─"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_100_112","src":"403b119bdd22e0b9","status":"draft","text":"(-Ferae Domitae Centurion-)Diam, bocah! Kau berdiri di medan tempur. Enyah, atau kutebas!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_113","src":"8d01d542254beeff","status":"draft","text":"Doma sudah merdeka! Lord Hien telah kembali dan mengusir Yotsuyu serta tentara kekaisaran dari negeri kalian! Kami ada di sana─kami membantunya! Kalian tak perlu bertempur demi Zenos!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_114","src":"46e922dbf35513d5","status":"draft","text":"(-Ferae Domitae Centurion-)Lord Hien sudah mati, dan kau pembohong! Bisa apa bocah sepertimu melawan magitek? Melempar batu dan menyemburkan makian!?"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_100_114","src":"be2e56902483d38c","status":"draft","text":"(-Ferae Domitae Centurion-)Sebut nama junjunganku sekali lagi, dan tanggung akibatnya. Kami takkan membiarkan dusta!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_200_114","src":"6f81f5b83c66a6a8","status":"draft","text":"Aku hanya mengatakan yang sebenarnya! Turunkan weapon kalian, kumohon! Mari bicara sebagai kawan dan jangan menumpahkan darah dengan sia-sia!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_300_114","src":"7aa121820421765c","status":"draft","text":"(-Ferae Domitae Centurion-)Kalau ucapanmu benar, dengan senang hati kami sarungkan pedang dan kita berpelukan sebagai saudara."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_115","src":"68ea6adca3978c52","status":"draft","text":"(-Ferae Domitae Centurion-)Tapi semua itu pasti dusta, dan menerimanya berarti kami berkhianat! Nyawa kami dan orang-orang tercinta kami akan melayang!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_116","src":"3c6d341b0d625378","status":"draft","text":"(-Ferae Domitae Centurion-)Kata-kata hanyalah angin! Buktikan kebenaran ceritamu di medan tempur, atau matilah dalam aib!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_117","src":"9a1d46605d07f2aa","status":"draft","text":"(-Ferae Domitae Centurion-)Kalian tak asing dengan pertempuran, itu jelas..."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_118","src":"f4aa0ad1bf56cdde","status":"draft","text":"Akulah sang White. Akulah Hakuro! Dan akulah lawan kalian! Maju!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_070","src":"9e928d1f6f5bc59a","status":"draft","text":"Anda berdua bertarung dengan hormat dan menahan diri. Anda bisa saja membunuh anak buah saya, mungkin bahkan saya...tetapi tidak Anda lakukan. Untuk itu, saya berterima kasih."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_071","src":"46ac45e82d985bed","status":"draft","text":"Kesatria nan berani dan tulus. Sudilah ceritakan kepada kami pertempuran pembebasan Doma."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_072","src":"f3bf9f2fe3329762","status":"draft","text":"Dengan senang hati..."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_073","src":"c7f16870a55e7e1b","status":"draft","text":"...Lord Hien telah kembali! Betapa kabar ini menggembirakan kami."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_074","src":"9a17bd093e1c9852","status":"draft","text":"Tetapi Lord Gosetsu harus tewas dalam runtuhnya kastel...direnggut dari kami oleh kelicikan sekeji itu... Sungguh tak adil..."}
+{"key":"TEXT_STMBDA705_02552_Q1_000_075","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_STMBDA705_02552_A1_000_076","src":"daf66c5e232bfc49","status":"draft","text":"Tegar, Hakuro. Dia tak ingin mati dengan cara lain."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_078","src":"d791ecad71f28bf4","status":"draft","text":"Anda mengenal beliau dengan baik. Benar, beliau takkan membiarkan kami berkabung selagi begitu banyak yang belum tuntas. Maka kami takkan berkabung. Kewajiban di atas segalanya."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_000_079","src":"3b3e0c518a730791","status":"draft","text":"Tetapi saya mengenal beliau, dan beliau takkan membiarkan kami berkabung di ambang pertempuran besar ini. Kewajiban di atas segalanya."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_100_079","src":"580b11fc4d99b6e3","status":"draft","text":"Seluruh kaum Lupin akan tahu tentang pembebasan Doma, dan peran Anda di dalamnya."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_200_079","src":"674081eba835beb1","status":"draft","text":"Ketika Anda menjebol gerbang, kami akan serentak berbalik melawan tentara kekaisaran. Dengan taring dan cakar akan kami koyak leher para tuan kami. Demikian sumpah sang White."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_300_079","src":"c5d492efb1415cec","status":"draft","text":"Terima kasih. Setelah perang kami usai, aku yakin junjungan kalian akan membantu memulangkan kalian semua ke Doma."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_400_079","src":"97bfa6de526e8f28","status":"draft","text":"Takdir sungguh ajaib, mempertemukan kami dengan sahabat-sahabat Lord Hien di sudut dunia yang sejauh ini. Tetapi kami takkan menahan Anda─hari Anda belum usai."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_500_079","src":"492f54dd3477b9a6","status":"draft","text":"Mari, jangan biarkan kawan-kawan kita menunggu. Ada bangsa yang harus kita bebaskan!"}
+{"key":"TEXT_STMBDA705_02552_PIPIN_000_090","src":"45d308d8aca74656","status":"draft","text":"Tepat pada waktunya, orang-orang Doma itu! Ayo, kawan-kawan! Gerbang musuh sudah roboh! <italic(1)>Maju<italic(0)>!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_000_095","src":"a8a9bccabd73b788","status":"draft","text":"Menurutmu, apa dia memang menunggu sampai saat terakhir... Tidak, tidak. Tentu tidak. Dia bukan Vidofnir."}
+{"key":"TEXT_STMBDA705_02552_AYMERIC_000_100","src":"32b11b9f6cff686e","status":"draft","text":"Demi sang Fury... Apakah orang itu baru saja menjatuhkan zirah terbang dengan sekali tebas <italic(1)>di udara<italic(0)>?"}
+{"key":"TEXT_STMBDA705_02552_LUCIA_000_105","src":"2a5cf0805a8b733a","status":"draft","text":"Strategi sang vice marshal untuk menjebol gerbang sungguh cerdik. Sayang dia tak memperhitungkan zirah magitek─tetapi, sejujurnya, mereka pun tak memperhitungkan orang Doma."}
+{"key":"TEXT_STMBDA705_02552_RAUBAHN_000_106","src":"83f0e498e155610c","status":"draft","text":"Dengan mempercayakan Tizona kepada Pipin, kupercayakan pula komando Flames kepadanya. Kali ini aku bertempur bukan sebagai jenderal, tapi sebagai prajurit biasa."}
+{"key":"TEXT_STMBDA705_02552_QIB_001_TODO_1","src":"9b30ce1b93ccd16d","status":"draft","text":"Kalahkan Ferae Domitae"}
+{"key":"TEXT_STMBDA705_02552_QIB_001_TODO_2","src":"0af51479875b75c7","status":"draft","text":"Kalahkan Hakuro Whitefang"}
+{"key":"TEXT_STMBDA705_02552_WOLFMAN_BATTLETALK_001_001","src":"82b71ffb5fb3cd07","status":"draft","text":"Kalau kalian mati hari ini, tahulah kami bahwa kalian pembohong!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_BATTLETALK_001_002","src":"a63643bccf380b0d","status":"draft","text":"Sungguh...? Haruskah kita bertarung demi membuktikan kita tak perlu bertarung!?"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_BATTLETALK_102_001","src":"ce170738a9236bd8","status":"draft","text":"Sampai aku puas, kita terus bertarung! Kerahkan segalanya!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_BATTLETALK_002_002","src":"72e30e7742b11c6e","status":"draft","text":"Waspada! Kekuatannya jauh di atas kaumnya yang lain!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_BATTLETALK_104_001","src":"f74d766d26c5583b","status":"draft","text":"Hah! Rupanya kau pernah menghadapi samurai Doma!<br>Tapi mungkin aku masih bisa mengejutkanmu..."}
+{"key":"TEXT_STMBDA705_02552_HAKURO_BATTLETALK_105_001","src":"189040892f52f1c4","status":"draft","text":"Hanya itu kemampuan kalian, orang Eorzea!? Jangan menahan diri!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_BATTLETALK_005_002","src":"95cc711d9e1eb862","status":"draft","text":"Ganas sekali...! Kalau dia tak mau berhenti, kita terpaksa membunuhnya!"}
+{"key":"TEXT_STMBDA705_02552_HAKURO_BATTLETALK_105_003","src":"bb51c1a58d3b4fed","status":"draft","text":"Cukup. Kalian memang kesatria seperti yang kalian katakan."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_DEAD","src":"6691fb6fa6195c6a","status":"draft","text":"Sial..."}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_BATTLETALK_005_003","src":"e691fcd4da965ed8","status":"draft","text":"...Baiklah. Moonstone Carbuncle! Datanglah!"}
+{"key":"TEXT_STMBDA705_02552_ALPHINAUD_BATTLETALK_005_004","src":"9728678557c68555","status":"draft","text":"Berdirilah di dalam lindungan Carbuncle!<br>Kalian akan mendapat kekuatan!"}

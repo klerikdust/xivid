@@ -1,0 +1,23 @@
+{"key":"TITLE","src":"eb6ad440b106b578","status":"draft","text":"Angkat Gelas"}
+{"key":"TEXT_STMBDZ802_02830_SEQ_00","src":"78d7093751eb0bff","status":"draft","text":"Weidheri butuh bantuan."}
+{"key":"TEXT_STMBDZ802_02830_TODO_00","src":"149189462cd9d893","status":"draft","text":"Antarkan botol arak kepada prajurit di Ala Ghiri."}
+{"key":"TEXT_STMBDZ802_02830_TODO_01","src":"c7da341c7bec45ad","status":"draft","text":"Bicara dengan Weidheri."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_000","src":"d5c77402ec97e984","status":"draft","text":"Oi, petualang. Kalau masih mau lama di sini, mau mengantarkan sesuatu buatku?"}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_001","src":"923b037c095764a0","status":"draft","text":"Aku mau membagikan contoh daganganku kepada para prajurit, tanda terima kasih karena sudah merebut kembali Ala Ghiri. Tapi pelangganku sebanyak ini, aku repot bukan main."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_002","src":"192ce53860859047","status":"draft","text":"Mau membagikan beberapa botol arak ini? Mereka pasti sudah kehausan."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_003","src":"fcd0bce914de29a6","status":"draft","text":"Setelah semua yang mereka lakukan buat kami, beberapa botol arak itu belum ada apa-apanya."}
+{"key":"TEXT_STMBDZ802_02830_SOLDIERA02830_000_010","src":"b3fd61eab8cca9ef","status":"draft","text":"Ada yang bisa saya bantu, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_STMBDZ802_02830_SOLDIERA02830_000_011","src":"908f0fc4e1c1e78e","status":"draft","text":"Sebotol arak? Wah, baik sekali mereka. Giliran jaga saya sebentar lagi selesai, pas sekali untuk bersantai."}
+{"key":"TEXT_STMBDZ802_02830_SOLDIERB02830_000_012","src":"6573968a494bf03f","status":"draft","text":"Ya? Ada apa?"}
+{"key":"TEXT_STMBDZ802_02830_SOLDIERB02830_000_013","src":"5bba365ff8f622b0","status":"draft","text":"Wah, sebotol arak Gyr Abania. Orang-orang di sini sedang ingin berpesta rupanya? Hmmm... Rasanya saya mau minum sekarang juga."}
+{"key":"TEXT_STMBDZ802_02830_HEWELIN_000_014","src":"823a3cde9d47ddac","status":"draft","text":"<if([gnum11<12],<if([gnum11<4],Demi dewa\\, haus sekali...,Kenapa hari ini panasnya minta ampun...)>,<if([gnum11<17],Kenapa hari ini panasnya minta ampun...,Demi dewa\\, haus sekali...)>)>"}
+{"key":"TEXT_STMBDZ802_02830_HEWELIN_000_015","src":"0bded2ff054c04cd","status":"draft","text":"Sebotol arak untuk merayakan? Datangnya tepat sekali. Terima kasih."}
+{"key":"TEXT_STMBDZ802_02830_HEWELIN_000_016","src":"f2d74bd4bc9ea6c5","status":"draft","text":"Orang Gyr Abania dari dulu memang ramah menjamu tamu. Syukurlah ada yang tak pernah berubah."}
+{"key":"TEXT_STMBDZ802_02830_PALEMORNING_000_017","src":"24915661d0a27e55","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, petualang. Ada yang bisa saya bantu?"}
+{"key":"TEXT_STMBDZ802_02830_PALEMORNING_000_018","src":"b3a5fda996a2901a","status":"draft","text":"Anda baik sekali. Tentu saja saya tak bisa meminumnya sekarang, tapi tolong sampaikan terima kasih saya."}
+{"key":"TEXT_STMBDZ802_02830_PALEMORNING_000_019","src":"b0680f36dbde5d99","status":"draft","text":"Hadiah yang sungguh menggoda, tapi saya harus menunggu sampai giliran jaga saya selesai."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_020","src":"37fe3eeea9a0ee0b","status":"draft","text":"Terima kasih, ya. Semangat loyo? Tenggak arak, langsung semarak. Itu semboyanku."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_021","src":"50639fedd2c6b021","status":"draft","text":"\\<menghela napas> Ala Ghiri sudah melewati begitu banyak hal bertahun-tahun ini. Senang rasanya kami bisa bernapas lega lagi."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_022","src":"dccb1be993d6842a","status":"draft","text":"Makanya para prajurit pemberani itu kuberi arak terbaikku. Racikan khusus, asli buatan Ala Ghiri."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_023","src":"61bd995a2795ed97","status":"draft","text":"Jujur saja, aku belum tahu bagaimana mengisi stokku lagi, tapi tak apa, asal semua orang senang. Cemasnya sudah cukup buat seumur hidup."}
+{"key":"TEXT_STMBDZ802_02830_WEIDHERI_000_024","src":"db53f697be527efd","status":"draft","text":"Sekarang mari kita minum, dan nikmati rasa kemenangan."}

@@ -1,0 +1,144 @@
+{"key":"TITLE","src":"ba91aa5c02c2947d","status":"draft","text":" Saudari yang Terbelah"}
+{"key":"TEXT_BANANA005_03040_SEQ_00","src":"33daf427c7c1ab98","status":"draft","text":"Bayang-bayang maut menyelimuti Virdjala.<br>※Tingkat kesulitan quest ini akan disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_BANANA005_03040_SEQ_01","src":"5f6af64ccfcb2b9d","status":"draft","text":"Seorang pedagang tiba-tiba menghambur masuk ke castellum dan mengabarkan bahwa kelompok-kelompok Ananta saling bertarung di Virdjala. Mendengar berita meresahkan ini, yang pertama dicemaskan Alpa adalah kemarahan ibunya kalau ada Ananta yang dibiarkan membuat onar sedekat ini dengan Velodyna. Tanpa ragu sedikit pun, dia dan J'olhmyn melesat ke arah lembah, tak menghiraukan bahaya yang mungkin menanti.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA005_03040_SEQ_02","src":"ec568a89515d850d","status":"draft","text":"Kamu menemukan mayat-mayat perempuan suku Qalyana, tetapi tak ada jejak penyerangnya. Setelah cepat menilai keadaan, Alpa memerintahkan pencarian orang-orang yang mungkin masih selamat di sekitar sini."}
+{"key":"TEXT_BANANA005_03040_SEQ_03","src":"5dc69341a095ffa1","status":"draft","text":"Seorang Qalyana terluka yang lolos dari pembantaian mengungkapkan bahwa sukunya dilanda perpecahan. Beberapa dari mereka menolak memuja primal Sri Lakshmi dan memisahkan diri dari kaum Qalyana. Mereka yang diperbudak dewi palsu itu tak terima, dan menjatuhkan hukuman mati bagi para pembangkang. Kamu melanjutkan pencarian, berharap menemukan yang lain sebelum terlambat."}
+{"key":"TEXT_BANANA005_03040_SEQ_04","src":"a079b00173603fbb","status":"draft","text":"Kamu menemukan para pembangkang lainnya tepat saat pengejar mereka muncul. Tak ada pilihan selain bertahan dan bertarung."}
+{"key":"TEXT_BANANA005_03040_SEQ_05","src":"4b2c3a275d1e9ff7","status":"draft","text":"Berkat bantuan yang datang tepat waktu, kalian berhasil memukul mundur para Qalyana fanatik. Seusai pertempuran, induk kaum Vira, Sarisha, datang dan menawarkan perlindungan di Vira Nilya kepada para pengungsi. Namun mereka bertekad membalas keberanian Alpa yang telah menyelamatkan mereka dengan bergabung ke Gatekeepers. Alpa menyambut sekutu barunya dengan gembira dan membawa mereka ke Velodyna."}
+{"key":"TEXT_BANANA005_03040_SEQ_06","src":"2143d20ffdcc1d7f","status":"draft","text":"J'olhmyn khawatir, dengan menerima pengungsi Qalyana, mata-mata bisa menyusup ke Resistance. Namun menurut Alpa, kaum Qalyana tak akan mendapat banyak dari penyusupan semacam itu, dan pengkhianatan apa pun bisa ditangani kalau memang terjadi. J'olhmyn menerima alasan itu, tetapi tetap mewaspadai anggota-anggota baru tersebut. Tak lama kemudian Sarisha datang memeriksa castellum, dan mengingatkan Alpa akan akibatnya kalau tempat ini tak memenuhi harapannya. Alpa sangat gelisah menanti penilaian ibunya, tetapi hanya bisa menunggu dengan sabar, sampai akhirnya dia bisa bernapas lega: bentengnya lulus pemeriksaan. Bukan hanya hasil kerjanya yang melampaui segala harapan. Keberanian Alpa dan keadilannya dalam merangkul semua pihak meninggalkan kesan mendalam pada sang induk, yang memberinya restu untuk terus bekerja bersama Gatekeepers."}
+{"key":"TEXT_BANANA005_03040_TODO_00","src":"5b6bda293856fa96","status":"draft","text":"Temui Alpa di Virdjala."}
+{"key":"TEXT_BANANA005_03040_TODO_01","src":"18f819cffeb052af","status":"draft","text":"Cari orang Qalyana yang selamat."}
+{"key":"TEXT_BANANA005_03040_TODO_02","src":"adcb071dd1e88071","status":"draft","text":"Cari para pengungsi Qalyana."}
+{"key":"TEXT_BANANA005_03040_TODO_03","src":"8fbf0dc49f923bcc","status":"draft","text":"Lanjutkan pencarian para pengungsi Qalyana."}
+{"key":"TEXT_BANANA005_03040_TODO_04","src":"43f886ed0caf3e64","status":"draft","text":"Bicara dengan Alpa."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_001","src":"f473398b9d3906ea","status":"draft","text":"<if([gnum11<12],<if([gnum11<4],Selamat malam,Selamat pagi)>,<if([gnum11<17],Selamat siang,Selamat malam)>)>, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_002","src":"86b8b569496faa1f","status":"draft","text":"Aku nggak tahu bagaimana harus berterima kasih atas semua bantuanmu. Castellum ini sudah jadi persis seperti harapanku! Pelancong dan anggota Resistance sssama-sama memujinya!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_003","src":"710bbca0153b140a","status":"draft","text":"Asal nggak ada kejadian aneh-aneh, aku yakin tempat ini bakal lulusss di mata Ibu."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_100_003","src":"f7ca8d1ffca47f2b","status":"draft","text":"Jadi ingat. Pergantian kulit ibumu sudah sampai mana?"}
+{"key":"TEXT_BANANA005_03040_ALPA_200_003","src":"452a5d0094471aaf","status":"draft","text":"Kata Eshana, lapisan kulit luarnya sudah mulai terlepasss. Waktunya tinggal sedikit."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_300_003","src":"99fae4735d1c4908","status":"draft","text":"Yah, kita pasti lulus pemeriksaan dengan gemilang, jadi nggak ada yang perlu ditakutkan! Kecuali ada malapetaka tak terduga..."}
+{"key":"TEXT_BANANA005_03040_MERCHANT03040_000_004","src":"f8a68c05ece5f473","status":"draft","text":"Kapten Alpa! Malapetaka!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_005","src":"c8ac7dce03b1b9b7","status":"draft","text":"Maksudmu apa?"}
+{"key":"TEXT_BANANA005_03040_MERCHANT03040_000_006","src":"a49447e534576430","status":"draft","text":"Ananta... \\<terengah> Mereka saling bertarung di Virdjala! Kelihatannya mereka haus darah, jadi aku lari menyelamatkan nyawa!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_007","src":"2514bf5ff1e2d557","status":"draft","text":"Apa!?"}
+{"key":"TEXT_BANANA005_03040_ALPA_100_007","src":"7a366fe2d8d99ccf","status":"draft","text":"J'olhmyn! Coba tadi mulutmu kamu tutup, ini nggak akan terjadi!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_100_007","src":"0b7883e82735c3d2","status":"draft","text":"Memang aku agak menantang nasib sih, tapi jangan salahkan aku, dong!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_008","src":"2ecf5086fc7749ca","status":"draft","text":"Kenapa harus sssekarang? Kalau Ibu tahu ada Ananta bikin onar di dekat Castellum Velodyna, aku yang kena! J'olhmyn, <split(<string(gstr1)>, ,1)>─ikut aku!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_010","src":"7938e521c998a05d","status":"draft","text":"Para gadis tempur Qalyana! Kalau ada yang masih hidup, bersssuaralah!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_011","src":"9ec0b5d557605c39","status":"draft","text":"Demi Sri Lakshmi, ini pembantaian... Nggak ada waktu lagi. Kita harus mencari yang masih ssselamat. <split(<string(gstr1)>, ,1)>, coba ke sebelah selatan lembah. J'olhmyn, ikut aku."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_015","src":"b37b2286be780e15","status":"draft","text":"Demi Rhalgr, apa yang terjadi di sini?"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_020","src":"a98437f87cab55b0","status":"draft","text":"Kau datang untuk membunuhku? Tidak, sssepertinya bukan."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_022","src":"aa850b96826385bd","status":"draft","text":"Ada yang ssselamat! Apa yang terjadi di sini?"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_023","src":"82be1f3580c406f8","status":"draft","text":"Kaum Qalyana telah terpecah. Aku dan mereka yang sssepaham tak mau lagi mengabdi kepada Sri Lakshmi yang palsu."}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_024","src":"e689f37020408df2","status":"draft","text":"Kami percaya kaum Qalyana harus bekerja bersama kaum Vira demi masa depan Gyr Abania, bukan mengurung diri dari dunia. Banyak dari kami menyuarakan penolakan, tetapi para pemimpi tak sssudi mendengar."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_025","src":"76fdbee18e53ce39","status":"draft","text":"Dan waktu kalian mencoba memisahkan diri dari suku, mereka memburu kalian?"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_026","src":"2f40338b91221561","status":"draft","text":"Yasss, pengelana. Sebagian besar dari kami dibantai. Yang lolos dari sergapan kini sssedang dikejar."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_027","src":"f0bf1554acf1c2aa","status":"draft","text":"Bagaimana menurutmu, Kapten?"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_028","src":"55fff1f46e176b5c","status":"draft","text":"Ini gawat... Jalan melewati lembah cuma sedikit, jadi siapa pun yang lewat pasti terseret pertempuran. Para pembunuh itu nggak akan pikir dua kali untuk menebasss siapa saja yang menghalangi mereka dari mangsanya."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_029","src":"c39bdef9724fbf22","status":"draft","text":"Aku nggak bisa membiarkan pembantaian ini berlanjut! Kaum Qalyana dan kami kaum Vira memang berbeda, tapi mereka tetap sssaudari kami!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_030","src":"3ab37d1ca2ab55a0","status":"draft","text":"Kalau begitu, tugas kitalah menghajar para pemimpi itu sampai sadar."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_031","src":"22d44a8e530e773e","status":"draft","text":"Nggak. Ini urusan kaum Ananta, dan aku nggak boleh melibatkan Gatekeepers. Biar aku sssendiri yang menanganinya."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_032","src":"4ec132ad2afb322e","status":"draft","text":"Alpa! Kau lupa kenapa kita ada di sini sejak awal?"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_033","src":"1152e95effb14487","status":"draft","text":"Kamu ngomong apa, sih!?"}
+{"key":"TEXT_BANANA005_03040_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANANA005_03040_A1_000_001","src":"1c23d93c106c8744","status":"draft","text":"Pikir, Alpa, pikir!"}
+{"key":"TEXT_BANANA005_03040_A1_000_002","src":"00863c015f938b5a","status":"draft","text":"Menurutmu, kenapa J'olhmyn dan aku ada di sini?"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_035","src":"bf95c5c6cba8cee5","status":"draft","text":"Jangan berbelit-belit! Bilang sssaja maksud kalian, atau minggir!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_036","src":"f64e6f3db7f4b511","status":"draft","text":"Kita di sini karena ada pedagang yang memohon bantuan Gatekeepers. Kau sendiri yang bilang para pemimpi itu nggak akan pikir dua kali membantai orang tak bersalah. Ini masalah <italic(1)>kita<italic(0)>!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_037","src":"3fe1d5b6562169dc","status":"draft","text":"Menjaga perdamaian itu tugas Gatekeepers. Kalau itu berarti ikut campur dalam pertikaian antarsuku, ya biar saja! Benar, kan, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_040","src":"271c285272443037","status":"draft","text":"...Kalian benar. Kita ssselesaikan ini bersama-sama."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_041","src":"97611dd2a42a9cb3","status":"draft","text":"Para pemimpi masih berkeliaran mencarimu. Pergilah ke Castellum Velodyna dan bilang pada Gatekeepers, Alpa yang mengirimmu. Nggak akan ada yang menyakitimu di sssana."}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_100_041","src":"7bf7f1dafc83afdc","status":"draft","text":"Gadis muda kaum Vira, terima kasih."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_042","src":"ba7acaaf6398f763","status":"draft","text":"J'olhmyn, <split(<string(gstr1)>, ,1)>! Masih ada yang ssselamat dan butuh pertolongan kita. Ayo!"}
+{"key":"TEXT_BANANA005_03040_KARYANADESERTERS03040_000_060","src":"c641fc38dc4ab252","status":"draft","text":"Para pengejar sssudah menemukan kami, tetapi kami tak punya tenaga lagi untuk melawan. Inilah akhirnya..."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_100_060","src":"8b4d9e4afdd3f206","status":"draft","text":"Belum berakhir. Kami datang membantu!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_061","src":"30b15c37609a4fc1","status":"draft","text":"Betul sssekali! Kalian sekarang dilindungi Velodyna Gatekeepers!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_062","src":"e820dfb728932953","status":"draft","text":"Saatnya menunjukkan siapa kita!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_065","src":"3f10e1f1c035a0db","status":"draft","text":"Kenapa para pemimpi sssampai sejauh ini?"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_070","src":"4e184e5e96507daa","status":"draft","text":"Untung kita datang tepat waktu, tapi kayaknya tugas kita belum selesai!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_110","src":"bfa660592710ea3c","status":"draft","text":"Nggak kusangka jumlah mereka sssebanyak ini... Mereka nggak ada habisnya!"}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY03040_000_111","src":"46119abadf1e29b3","status":"draft","text":"(-Raging Qalyana-)Siapa berani ikut campur!? Aaah!"}
+{"key":"TEXT_BANANA005_03040_MZHETTIA_000_112","src":"1f506684e14b2bfe","status":"draft","text":"Di situ kau rupanya, <split(<string(gstr1)>, ,1)>! Mau memborong semua kejayaan sendiri, hah? Pahlawan di sini bukan cuma kau!"}
+{"key":"TEXT_BANANA005_03040_TAHLAMOLKOH_000_113","src":"7739e9328d3ab96a","status":"draft","text":"Aku datang hanya untuk mengagumi patung griffin, tapi aku takkan berdiam diri saat teman-temanku dalam bahaya! Saatnya Tahla Molkoh, sang Invisible Adder, memamerkan taringnya!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_114","src":"32fd0334f3b387e1","status":"draft","text":"“Invisible Adder”? Nggak kelihatan, maksudnya karena yang lain mengabaikanmu?"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_115","src":"01b913b3dacd3f3d","status":"draft","text":"M'zhet! Tahla! Belum pernah aku sssebahagia ini melihat kalian berdua!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_116","src":"d3a82b22955adf5f","status":"draft","text":"Dengar, para pemimpi Qalyana! Kejahatan kalian tak bisa ditebus, tak bisa dimaafkan lagi! Saatnya kalian menanggung balasssannya!"}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_080","src":"e5eb5e7cb05c1d7a","status":"draft","text":"Alpa! Kami sedang menuju tempatmu untuk pemeriksaan ketika terdengar suara pertempuran. Mestinya sudah kuduga kaum Qalyana terlibat, tetapi tak kusssangka kau ada di sini!"}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_081","src":"968e2b2c07070367","status":"draft","text":"Apa artinya sssemua ini?"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_082","src":"2785571f95b132fa","status":"draft","text":"Ibu, dengarkan aku! Orang-orang Qalyana ini bukan musssuh kita!"}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_083","src":"0d9480b1cb7a6691","status":"draft","text":"<split(<string(gstr1)>, ,1)>, apa maksud putri saya?"}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_084","src":"491b3b295d87ad22","status":"draft","text":"Kalau orang-orang Qalyana ini benar menolak Sri Lakshmi yang palsssu, saya ingin mendengarnya dari mulut mereka sendiri."}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_085","src":"46c1997a1ff05f11","status":"draft","text":"Katakan kepada kami apa yang sssebenarnya terjadi hari ini."}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_086","src":"b987ff49610e5b6e","status":"draft","text":"Saudari kami sssendiri berbalik melawan kami karena kami berani mencari jalan lain. Kalau bukan karena pertolongan putrimu dan rekan-rekannya, kami pasti sudah dibantai. Tak ada di antara kami yang terluka parah, tetapi duka kami tak terucapkan..."}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_087","src":"37807ccde5effcea","status":"draft","text":"...Saudari-saudari, kalian boleh tinggal bersama kami di Vira Nilya selama kalian perlukan. Kalian akan mendapat makanan, tempat berteduh, dan waktu untuk memikirkan masa depan."}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_088","src":"84a461d90cf0d41c","status":"draft","text":"Kau bersedia menunjukkan kebaikan sssebesar itu kepada musuh bebuyutanmu..."}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_089","src":"9351c1da48af336c","status":"draft","text":"Namun dengan sangat menyesal kami harus menolak tawaranmu yang murah hati. Keputusssan kami sudah bulat sebelum kau datang."}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_090","src":"52cb5f5cc6b50348","status":"draft","text":"Kalau boleh kutahu, apa yang akan kalian lakukan?"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_091","src":"f16523b3650904d0","status":"draft","text":"Alpa, putri kaum Vira yang berani dan baik hati! Kami mohon, izinkan kami masssuk Velodyna Gatekeepers!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_092","src":"a1ec65953de55c7b","status":"draft","text":"Bergabung dengan kami? Tapi kenapa?"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_093","src":"4a91dc3c0422cbbd","status":"draft","text":"Sejak kecil kami diajari takut kepada kaum berkaki dua─katanya mereka tak bisa dipercaya. Maka kami berpaling dari dunia dan menaruh harapan pada dewi palsssu."}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_094","src":"38d699c33b0c61d5","status":"draft","text":"Tetapi ketika kau dan rekan-rekanmu datang menolong, kami menyadari kekeliruan kami. Kita tidak perlu─bukan, tidak <italic(1)>bisa<italic(0)> hidup terpisah-pisah."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_095","src":"c6d1ca301a50ed90","status":"draft","text":"Itulah yang kupelajari dari bekerja bersama Gatekeepers. Banyak bangsa menyebut Gyr Abania rumah. Aku cuma ingin tempat ini lebih aman bagi sssemuanya."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_096","src":"6ffee2f685e74988","status":"draft","text":"Tentu saja, tiap orang punya pendapat dan kepercayaan sendiri, tapi tujuan kita sssama, dan itu yang penting. Dengan senang hati kami terima kalian!"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_097","src":"48c7881e26445b83","status":"draft","text":"Kalau begitu, kami sssiap mengabdi pada perjuangan kalian."}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_098","src":"e1268e7fa9d08224","status":"draft","text":"Sepertinya kau sssudah tumbuh besar, Alpa."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_099","src":"04ccdf7121071679","status":"draft","text":"Masa, sih? Panjangku kayaknya masih sssama seperti dulu."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_100","src":"f6f26b315ff1b796","status":"draft","text":"Kurasa maksudnya bukan itu..."}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_101","src":"c7e87583193e59e1","status":"draft","text":"Ha ha ha! Rupanya dia masih agak lambat menangkap maksud orang. Itu cuma sssalah satu dari sekian banyak keanehannya, seperti yang tentu sudah Anda lihat."}
+{"key":"TEXT_BANANA005_03040_SARISHA_000_102","src":"a0d085347d27c716","status":"draft","text":"Aku harus kembali ke desa dan menyampaikan perkembangan ini kepada seluruh kaum. Sementara itu, tunggulah kedatanganku di Velodyna. Aku tetap berniat memeriksa castellum itu."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_103","src":"c539e94a61dac67a","status":"draft","text":"Sssiap, Bu!"}
+{"key":"TEXT_BANANA005_03040_ALPA_000_122","src":"604054094a4a6877","status":"draft","text":"Aku harus melaporkan semuanya ke atasssan dan minta izin menerima anggota baru dari kaum Qalyana."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_123","src":"68ce8128b5f3f7b2","status":"draft","text":"Alpa, kau yakin? Bisa jadi ini cuma siasat untuk menyusup ke Resistance."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_124","src":"c2e25ecd6e7ea356","status":"draft","text":"Kalau iya, siasatnya kelewat rumit. Lagi pula, kita kan nggak menyerahkan kunci tempat ini ke mereka. Kita latih mereka seperti anggota baru lainnya, dan kalau mereka mengkhianati kepercayaan kita, baru kita bereskan sssaat itu juga."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_125","src":"f59dbbac847d5568","status":"draft","text":"Masuk akal. Tapi mereka tetap akan kuawasi baik-baik."}
+{"key":"TEXT_BANANA005_03040_ALPA_100_125","src":"91b42a028f97ca8c","status":"draft","text":"Aku tahu itu."}
+{"key":"TEXT_BANANA005_03040_ALPA_200_125","src":"f02c035dcf82bae6","status":"draft","text":"Omong-omong, kelihatannya Ibu sudah datang untuk pemeriksaan. Inilah saat yang paling kutakutkan..."}
+{"key":"TEXT_BANANA005_03040_SARISHA_200_122","src":"101ad69fcabbfa59","status":"draft","text":"Sudah waktunya aku melihat hasssil jerih payahmu."}
+{"key":"TEXT_BANANA005_03040_SARISHA_300_122","src":"3497a2f51f0ad822","status":"draft","text":"Kuanggap sssemuanya sudah siap."}
+{"key":"TEXT_BANANA005_03040_SARISHA_400_122","src":"c294c55c07d7da90","status":"draft","text":"Kalau usahamu kunilai kurang, kau langsung pulang ke Vira Nilya. Jelasss?"}
+{"key":"TEXT_BANANA005_03040_ALPA_500_122","src":"c15c1621a4de2cbc","status":"draft","text":"Sejelasss kristal!"}
+{"key":"TEXT_BANANA005_03040_SARISHA_600_122","src":"4fb2da8d3ca90b56","status":"draft","text":"Akan kuperiksa setiap ilm tempat ini. Tak ada yang akan lolosss dari mataku."}
+{"key":"TEXT_BANANA005_03040_SARISHA_700_122","src":"0e5255efa4f1832c","status":"draft","text":"Pemeriksaanku sssudah selesai. Tak bisa dibantah, kau telah membuat...perubahan besar."}
+{"key":"TEXT_BANANA005_03040_SARISHA_800_122","src":"d4fce75e578b288c","status":"draft","text":"Tentu saja, tempat ini tak asing dengan perubahan. Jembatan batu yang dulu dibangun orang Ala Mhigo dilapisi baja hitam oleh orang Garlean, dan menjadi lambang penindasssan. Kini giliran kaum Ananta meninggalkan jejak."}
+{"key":"TEXT_BANANA005_03040_SARISHA_900_122","src":"140907ed53317658","status":"draft","text":"Baik atau buruk, tempat ini berdiri sebagai sssaksi sejarah Gyr Abania. Kini wakil-wakil berbagai bangsa di negeri ini bersatu sebagai Velodyna Gatekeepers dan mengubah benteng ini. Itu pertanda baik untuk masssa depan."}
+{"key":"TEXT_BANANA005_03040_ALPA_910_122","src":"7f81c3d27d16d87c","status":"draft","text":"Ssserius? Jadi, artinya...?"}
+{"key":"TEXT_BANANA005_03040_SARISHA_920_122","src":"237e04961311fd62","status":"draft","text":"Bahkan sebelum aku datang, kau sudah menunjukkan sifat-sifat ssseorang pemimpin. Kau bertarung membela kaum Qalyana dan menjalin ikatan kepercayaan dengan mereka─sesuatu yang dianggap mustahil oleh banyak orang."}
+{"key":"TEXT_BANANA005_03040_SARISHA_930_122","src":"fb9da82e0e52512b","status":"draft","text":"Kau telah banyak belajar, dan tumbuh menjadi pemimpin yang layak mendapat pujian dan hormat sssetinggi-tingginya. Sebagai induk, dan sebagai <italic(1)>ibumu<italic(0)>, aku sungguh bangga."}
+{"key":"TEXT_BANANA005_03040_ALPA_940_122","src":"a40078819872f10d","status":"draft","text":"Aku...aku sssampai nggak tahu harus bilang apa..."}
+{"key":"TEXT_BANANA005_03040_SARISHA_950_122","src":"fada504354f68ccd","status":"draft","text":"Dengan ini kunjungan saya ssselesai. Saya harap kalian semua terus mendukung Alpa dalam usahanya. Sampai kita bertemu lagi."}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_100_126","src":"2eb8573a35e4a523","status":"draft","text":"Bukan cuma dia yang merasa begitu. Kau sudah maju jauh, Alpa. Kayaknya kau nggak butuh aku lagi sebagai pembimbing!"}
+{"key":"TEXT_BANANA005_03040_ALPA_200_126","src":"cbef70c6177ffc3a","status":"draft","text":"Eits, J'olhmyn! Nggak sssemudah itu kamu lolos! Aku masih butuh wakil, kan? Tempat ini memang sudah lulus ujian Ibu, tapi pekerjaan kita masih jauh dari selesai."}
+{"key":"TEXT_BANANA005_03040_ALPA_000_126","src":"77f4afd992b1f6a8","status":"draft","text":"Begitu izin bergabung untuk kaum Qalyana keluar, kita perlu barak buat mereka. Ayo mulai persssiapannya sekarang juga!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_000_130","src":"4d5269a53a8526ed","status":"draft","text":"Repot sekali aku menjaga Alpa tetap selamat. Untung semuanya sudah selesai."}
+{"key":"TEXT_BANANA005_03040_MZHETTIA_000_135","src":"488801c11e9ea715","status":"draft","text":"Kau lihat aku tadi? Kayaknya aku mulai terbiasa dengan urusan bertarung ini!"}
+{"key":"TEXT_BANANA005_03040_TAHLAMOLKOH_000_140","src":"4e06e2fe387e8fe8","status":"draft","text":"Aku tak pernah bosan memandangi patung griffin buatan Alpa. Begitu agung, begitu hidup!"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_000_141","src":"c627fdbecbedaeda","status":"draft","text":"Alpa bertarung menyelamatkan kami dan memberi kami perlindungan di Castellum Velodyna. Nyawa kami pun rela kami ssserahkan untuknya."}
+{"key":"TEXT_BANANA005_03040_SYSTEM_000_150","src":"6d5b8129d1abf3ee","status":"draft","text":"Izin menerima para pengungsi Qalyana telah diberikan, dan barak Ananta yang baru telah dibangun di Castellum Velodyna."}
+{"key":"TEXT_BANANA005_03040_SYSTEM_000_151","src":"ee3d4b055dc40e49","status":"draft","text":"Reputasimu dengan kaum Vira kini <colortype(500)><edgecolortype(501)>Terikat Sumpah<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_BANANA005_03040_SYSTEM_000_152","src":"519a01ea2b911724","status":"draft","text":"Selain itu, kamu akan mendapat bonus EXP setiap kali menyelesaikan quest society harian Vira."}
+{"key":"TEXT_BANANA005_03040_SYSTEM_000_155","src":"021d82ee117d5d01","status":"draft","text":"Pilihan barang dari Madhura kini lebih banyak."}
+{"key":"TEXT_BANANA005_03040_QIB_001_TODO_1","src":"63318c5500666779","status":"draft","text":"Kalahkan para pengejar Qalyana sambil melindungi sekutumu!"}
+{"key":"TEXT_BANANA005_03040_QIB_002_TODO_1","src":"cfd89e88f93df455","status":"draft","text":"Kalahkan Vanisha the One Truth!"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_A_BATTLETALK_000_001","src":"0683d4bbc4cbca2a","status":"draft","text":"Orang Vira?"}
+{"key":"TEXT_BANANA005_03040_ALPA_BATTLETALK_000_001","src":"b3cde06127b8c0f8","status":"draft","text":"Jangan takut! Kami bukan musuh kalian!"}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY03040_BATTLETALK_000_001","src":"1eda596f8f94010f","status":"draft","text":"Para pengkhianat ini bersekongkol dengan kaum Vira! Bantai mereka sssemua! "}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY03040_BATTLETALK_000_002","src":"5f66d03131ba86fa","status":"draft","text":"Terkutuklah para perusssuh ini!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_BATTLETALK_000_001","src":"3d02efc95e57541c","status":"draft","text":"Kami yang akan membereskan kalian, para pembunuh!"}
+{"key":"TEXT_BANANA005_03040_ALPA_BATTLETALK_000_002","src":"0c1669a0d291a336","status":"draft","text":"Kita ini bersssaudari! Kenapa harus bertarung?"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_B_BATTLETALK_001_001","src":"ff9b67a43111d193","status":"draft","text":"Yang terluka, mundur! Kami akan menahan ssserangan mereka!"}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY03040_BATTLETALK_002_001","src":"e6a2a65d09ec5f4e","status":"draft","text":"Sudah cukup lama kita membuang waktu. Ini berakhir sssekarang!"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_A_BATTLETALK_002_001","src":"3e025f6ff1af27b5","status":"draft","text":"Kami tak sanggup menahan gempuran sssehebat ini..."}
+{"key":"TEXT_BANANA005_03040_ALPA_BATTLETALK_002_001","src":"8a10d94cec18abbe","status":"draft","text":"Mundur! Serahkan pada Gatekeepers!"}
+{"key":"TEXT_BANANA005_03040_KARYANASOLDIER03040_A_BATTLETALK_002_002","src":"2beca6ed0058cbf6","status":"draft","text":"Kenapa kalian berbuat sssejauh ini untuk melindungi kami?"}
+{"key":"TEXT_BANANA005_03040_ALPA_BATTLETALK_002_002","src":"14578b7959b44445","status":"draft","text":"Jangan pikirkan itu sssekarang! Cepat pergi dari sini!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_BATTLETALK_002_001","src":"721eebf8ac1c3d84","status":"draft","text":"Ada yang mengincar Alpa! Kupancing mereka menjauh darinya. Kau habisi mereka!"}
+{"key":"TEXT_BANANA005_03040_MZHETTIA_BATTLETALK_003_001","src":"58951d05fc0a4109","status":"draft","text":"M'zhet Tia, putra M'aht Nunh, terjun ke medan laga! Siapa mau mencicipi bajaku?"}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY_BOSS_BATTLETALK_003_001","src":"90531bf59082bf05","status":"draft","text":"Yang sssatu ini punya nyali! Tapi ketahuilah─hanya maut yang menanti siapa pun yang menentang kami!"}
+{"key":"TEXT_BANANA005_03040_TAHLAMOLKOH_BATTLETALK_003_001","src":"320359d2408d48c9","status":"draft","text":"Yang kecil-kecil biar kuurus! Griffin's Bane, pemimpinnya bagianmu!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_BATTLETALK_003_001","src":"80b454990d93267d","status":"draft","text":"Setidaknya kau tahu diri, Tahla! Aku ikut <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_BANANA005_03040_ALPA_BATTLETALK_003_001","src":"c56f1c71caa18797","status":"draft","text":"Dia pasti komandan mereka. Hati-hati─dia nggak seperti yang lain!"}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY_BOSS_BATTLETALK_003_002","src":"a31233e4de3c51d5","status":"draft","text":"Sssaudari-saudari... Pinjami aku kekuatan kalian!"}
+{"key":"TEXT_BANANA005_03040_TAHLAMOLKOH_BATTLETALK_003_002","src":"adf509f915f3cda1","status":"draft","text":"Dia mengumpulkan aether! Kita harus menghentikannya sebelum terlambat!"}
+{"key":"TEXT_BANANA005_03040_KARYANAENEMY_BOSS_BATTLETALK_003_003","src":"4e23b5148c93e80f","status":"draft","text":"Matilah kaum kafir!"}
+{"key":"TEXT_BANANA005_03040_JOLHMYN_BATTLETALK_003_002","src":"73b916127e58d398","status":"draft","text":"Jangan yang ini lagi!"}
+{"key":"TEXT_BANANA005_03040_MZHETTIA_BATTLETALK_003_002","src":"ff9cb0babd559ff6","status":"draft","text":"Untuk kelas keroco, perlawanan mereka boleh juga!"}

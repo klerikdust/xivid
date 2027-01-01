@@ -14,7 +14,7 @@ Play the quests of A Realm Reborn in Bahasa Indonesia, with every part of the te
 | Translation | Drafted by AI, reviewed by nabil. Unreviewed lines are marked |
 | Tone | Neutral narration, characters in their own style. See the [style guide](style-guide.md) |
 | Names | Actions, items, jobs, places and characters stay in English, on every client |
-| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then all of Heavensward |
+| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then all of Heavensward and Stormblood |
 | Holding a key to see English | Not in this build |
 
 ## Content
@@ -95,13 +95,47 @@ And outside the quests:
 
 What stays English there: names, cries without words, notes of the developers, and phrases that the player has to type.
 
+### Stormblood
+
+Stormblood is complete in the same way, as drafts. 729 quests, besides those that start in Ishgard (see below):
+
+| Group | Quests | Lines | English words |
+|---|---|---|---|
+| Main story | 162 | 7,719 | 151,800 |
+| Chronicles of a New Era (Omega, Return to Ivalice, the Four Lords) | 32 | 3,279 | 69,800 |
+| Side stories (Hildibrand, collaborations and the quests of Eureka, Heaven-on-High and the Doman Enclave) | 18 | 1,905 | 43,300 |
+| Class and job quests | 137 | 11,093 | 277,900 |
+| Allied societies (Kojin, Ananta, Namazu) | 103 | 4,432 | 96,200 |
+| Sidequests | 270 | 7,833 | 168,000 |
+| Quests the journal does not list | 7 | 59 | 1,500 |
+| **Total** | **729** | **36,320** | **808,500** |
+
+And outside the quests:
+
+| Content | Lines |
+|---|---|
+| NPC talk, shouts and speech balloons, travel | 7,258 |
+| Voiced cutscenes | 3,307 |
+| Talk and menus of Eureka, Heaven-on-High and the Doman Enclave | 2,820 |
+| Items and fish | 1,970 |
+| Talk and objectives in duties | 1,603 |
+| List of quests in the Unending Journey, copies of the titles | 718 |
+| FATEs | 580 |
+| Levequests | 329 |
+| Sightseeing log | 130 |
+| **Total** | **18,715** |
+
+The descriptions of its duties, its effects and the skills of its jobs were there before. The 101 lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and 54 older texts that name one of these quests now use its Indonesian title.
+
 Later expansions also have quests that start in Ishgard. These 36 are translated too, 3,102 lines in six packs under `corpus/sb`, `corpus/shb` and `corpus/dt`: the job quests of machinists, dark knights, astrologians, samurai, red mages and gunbreakers that begin there, the Skysteel tools, the later quests of the Firmament, and the tank role quests of Dawntrail.
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 238,179 lines in 211 packs.
+The same is true of the lands of Stormblood. The 39 later quests that start there are translated too, 4,278 lines under `corpus/shb`, `corpus/ew` and `corpus/dt`: the Sorrow of Werlyt, the opening of Save the Queen, the last samurai quest, the role quests of Endwalker in Ala Mhigo and Doma and of Dawntrail in Kugane and Gyr Abania, and single quests of the main story, Myths of the Realm, the variant dungeons, pictomancers and the sidequests of the Lochs. The voiced cutscenes of these quests are not included.
+
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 297,632 lines in 263 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of the expansions after Heavensward, apart from the quests that start in Ishgard. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward are a pack of their own;
+- the quests, cutscenes, NPCs, items and duties of the expansions after Stormblood, apart from the quests that start in Ishgard or in the lands of Stormblood. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward, Stormblood and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward and Stormblood are packs of their own;
 - large separate features of later expansions, such as the island sanctuary, Cosmic Exploration, Eureka Orthos and the Bozjan front;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.

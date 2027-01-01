@@ -1,0 +1,28 @@
+{"key":"TITLE","src":"040a94248c79acb7","status":"draft","text":" Sambutan Berkerumun"}
+{"key":"TEXT_BANANA406_03055_SEQ_00","src":"0925c7990360d779","status":"draft","text":"Eshana ingin kamu meminjam sayap griffin.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA406_03055_TODO_00","src":"b984286959a4da34","status":"draft","text":"Bicara dengan Giff."}
+{"key":"TEXT_BANANA406_03055_TODO_01","src":"556d66d60845ea26","status":"draft","text":"Gunakan skill Buffet milik griffin pada frenzied swarm."}
+{"key":"TEXT_BANANA406_03055_TODO_02","src":"db0ee74b18a7ef55","status":"draft","text":"Lapor kepada Eshana."}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_000","src":"263cae6e2f08406d","status":"draft","text":"Ah, pengelana yang sssaya cari. Ada prajurit kami yang sedang latihan gabungan, dan mereka mengirim permintaan bantuan."}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_001","src":"956c81b7d5a9ed95","status":"draft","text":"Dalam keadaan ini, Anda akan membutuhkan griffin untuk menolong mereka. Giff akan menjelassskan duduk perkaranya."}
+{"key":"TEXT_BANANA406_03055_GIFF_000_010","src":"477acee8f8252c66","status":"draft","text":"Mau bantu, <if(gnum4,Nona,Bung)>? Entah apa kata Eshana padamu, tapi prajurit kita kelihatannya lagi dikerubuti vilekin terbang kecil-kecil. Benar-benar <italic(1)>kerumunan<italic(0)>."}
+{"key":"TEXT_BANANA406_03055_GIFF_000_011","src":"6f2e3f120695f00a","status":"draft","text":"Entah apa yang mereka lakukan sampai serangga itu kesal, tapi begitu makhluk itu mengamuk, mengusirnya mustahil."}
+{"key":"TEXT_BANANA406_03055_GIFF_000_012","src":"d74c15706fdc7143","status":"draft","text":"Rencanaku begini: kau terbangkan griffin ke Virdjala, lalu bubarkan serangga penggigit sialan itu pakai hempasan sayapnya."}
+{"key":"TEXT_BANANA406_03055_GIFF_000_013","src":"20953c0a20b73ec2","status":"draft","text":"Kalau sudah selesai, kau bisa turun di mana saja─griffin-nya terlatih untuk kembali padaku begitu penunggangnya turun. Tapi mungkin paling gampang kalau langsung lapor ke Eshana."}
+{"key":"TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_020","src":"240caf4c9d0fd72c","status":"draft","text":"Setan neraka! Ditepuk satu, muncul selusin lagi!"}
+{"key":"TEXT_BANANA406_03055_SYSTEM_000_021","src":"24cb768388214e15","status":"draft","text":"Sekawanan vilekin menyerang prajurit ini. Bicaralah dengan Giff di Castellum Velodyna dan pinjam griffin untuk memakai skill Buffet-nya."}
+{"key":"TEXT_BANANA406_03055_ANANTASOLDIERA_000_022","src":"80a87e4fdec566b3","status":"draft","text":"Sudah ratusan kali kutepuk dan kutebasss, tapi mereka tak mau meninggalkannya!"}
+{"key":"TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_023","src":"97a5056b3d77f6b9","status":"draft","text":"Aduh! Kenapa kau─ Oh, mereka pergi! Syukur pada Rhalgr!"}
+{"key":"TEXT_BANANA406_03055_ANANTASOLDIERA_000_024","src":"01840d81b8970384","status":"draft","text":"...Dan terima kasih pada<italic(1)>mu<italic(0)>. Kalau kau tak datang, rekanku ini pasti sssudah mati digigit dan disengat."}
+{"key":"TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_025","src":"6105a77753b2939b","status":"draft","text":"Iya, bukan latihan begini yang kudaftar. Kita cari tempat lain saja buat latih tanding."}
+{"key":"TEXT_BANANA406_03055_HIGHLANDERSSOLDIERB_000_026","src":"19ac05d90de1f6c4","status":"draft","text":"Setan bersayap keparat! Pergi dariku!"}
+{"key":"TEXT_BANANA406_03055_ANANTASOLDIERB_000_027","src":"e57f78bf1d1d3423","status":"draft","text":"Sssana! Hus! ...Ugh, percuma!"}
+{"key":"TEXT_BANANA406_03055_HIGHLANDERSSOLDIERB_000_028","src":"b00860cbf10a117b","status":"draft","text":"Fiuh... Terima kasih banyak. Kukira bajingan-bajingan kecil itu bakal memakanku hidup-hidup..."}
+{"key":"TEXT_BANANA406_03055_ANANTASOLDIERB_000_029","src":"5529de85b3a3da98","status":"draft","text":"Serangga itu mengabaikanku dan langsung menyerbu dia. Aneh. Kami pulang dulu, luka-lukanya harusss segera diobati."}
+{"key":"TEXT_BANANA406_03055_GIFF_100_029","src":"104d43958e1c952e","status":"draft","text":"Griffin-mu hilang? Nih, kali ini coba tetap di pelana."}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_030","src":"1389a9903b92189c","status":"draft","text":"Apakah rencana Giff berhasssil?"}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_031","src":"ce99beb3126c0b69","status":"draft","text":"Syukurlah. Dihantam angin sayap griffin pasti tidak enak, tetapi itu lebih baik daripada mati perlahan dikerumuni ssserangga."}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_033","src":"948c446767ca4759","status":"draft","text":"Kata saudari-saudari saya, vilekin itu hanya mengincar orang dari keturunan tertentu─rupanya mereka doyan darah Highlander. Sssungguh ajaib Anda tidak bernasib sama."}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_034","src":"a28cea62092de62f","status":"draft","text":"Kata saudari-saudari saya, vilekin itu hanya mengincar orang dari keturunan tertentu─rupanya mereka doyan darah Highlander. Sssungguh aneh."}
+{"key":"TEXT_BANANA406_03055_ESHANA_000_035","src":"35269a7505ba4ede","status":"draft","text":"Ngomong-ngomong, Giff rupanya takut sekali pada serangga itu. Dia pasti lega sssekali Anda datang untuk menggantikannya..."}
+{"key":"TEXT_BANANA406_03055_GIFF_100_045","src":"309f354a28a8fba8","status":"draft","text":"Sudah kautiup habis serangga sialan itu? Temui Eshana dan kabari dia berita bagusnya."}

@@ -1,0 +1,48 @@
+{"key":"TITLE","src":"357bff8af94c9857","status":"draft","text":"Sisa yang Pantang Menyerah"}
+{"key":"TEXT_STMBDA317_02493_SEQ_00","src":"b8eab4913ff60b8b","status":"draft","text":"Yugiri ingin bicara denganmu."}
+{"key":"TEXT_STMBDA317_02493_TODO_00","src":"2aaf4d215e7a72d0","status":"draft","text":"Ikuti Yugiri ke Namai Village."}
+{"key":"TEXT_STMBDA317_02493_TODO_01","src":"ba50df28249d25d2","status":"draft","text":"Kumpulkan keterangan di Namai Village."}
+{"key":"TEXT_STMBDA317_02493_TODO_02","src":"8d6021f06345061b","status":"draft","text":"Bicara dengan Yugiri."}
+{"key":"TEXT_STMBDA317_02493_LYSE_000_000","src":"4b2ea36e9ecb956a","status":"draft","text":"Kalau yang kita butuhkan kekuatan, ya kita cari kekuatan. Kita nggak boleh kalah darinya lagi..."}
+{"key":"TEXT_STMBDA317_02493_RESISTANCE02492_000_005","src":"0c96897dcc01eb92","status":"draft","text":"Tak disangka pejuang seperti Anda sekalian mengarungi lautan demi membantu perjuangan kami... Terima kasih kami tak terhingga!"}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_010","src":"d7abf74461b40c30","status":"draft","text":"Nah, sekarang saya ingin membahas langkah kita selanjutnya─"}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_011","src":"0a9752b3b0b357a9","status":"draft","text":"Meski setelah saya pikir-pikir, saya sendiri sudah cukup lama jauh dari Doma, dan setelah kembali pun, pencarian Lord Hien menyita seluruh perhatian saya..."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_012","src":"c7e42cda0d3645a2","status":"draft","text":"Barangkali ada baiknya bagi kita berdua melihat sendiri kenyataan di Doma. Bukankah tuan saya memerintahkan saya mencari tahu isi hati negeri ini yang sesungguhnya?"}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_013","src":"cd79ee0e9a763877","status":"draft","text":"Mari kita lakukan bersama, <split(<string(gstr1)>, ,1)>. Mari kita berbaur dengan rakyat, dan menyaksikan penderitaan mereka dengan mata kepala sendiri."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_014","src":"048ed6451f446106","status":"draft","text":"Sebagai orang asing di negeri ini, nama Anda belum dikenal. Lagi pula, tidak seperti Gosetsu, saya bisa menemani Anda tanpa menarik perhatian."}
+{"key":"TEXT_STMBDA317_02493_LYSE_000_015","src":"d5906f0866c0701f","status":"draft","text":"Aku mau ikut juga, kalau boleh."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_016","src":"0663628a369bb315","status":"draft","text":"Tentu saja. Kami senang Anda ikut, dan pandangan Anda pasti berguna."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_017","src":"0e9724a0936f4d35","status":"draft","text":"Namai tidak jauh. Menurut saya, kita mulai dari sana."}
+{"key":"TEXT_STMBDA317_02493_LYSE_000_020","src":"642da12f02837be5","status":"draft","text":"Yugiri menyuruhku pakai baju ini. Sudah lama banget kakiku nggak merasa seringan dan sesejuk ini!"}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_030","src":"653557e2b9d6b838","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Senang melihat Anda juga memikirkan pakaian Anda, mengingat kegiatan kita ini harus terselubung."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_031","src":"7b0679e032c081a9","status":"draft","text":"Hm? Saya kira alasan saya sudah jelas. Memasuki desa dengan pakaian shinobi itu lebih dari sekadar gegabah<if([gnum68==30],─meski silakan saja menantang nasib\\, kalau memang begitu kebiasaan Anda...,.)>"}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_032","src":"17d3265897750b89","status":"draft","text":"Kita akan menyamar sebagai pedagang keliling─<split(<string(gstr1)>, ,1)> sebagai pemimpinnya, dan kami para pembantunya. Ada yang keberatan?"}
+{"key":"TEXT_STMBDA317_02493_LYSE_000_033","src":"cc4f837d5c9840f3","status":"draft","text":"Aku nggak terlalu cocok jadi pedagang, tapi kalau menurutmu ini cara terbaik, aku percaya padamu."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_034","src":"17bb66bc35a349b0","status":"draft","text":"Kalau begitu, tanpa berlama-lama lagi, mari kita mulai."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_040","src":"a96f76a08b138895","status":"draft","text":"Kau? Pedagang? Maaf kalau aku ragu, tapi di mataku kau lebih mirip tentara bayaran biasa daripada orang dagang."}
+{"key":"TEXT_STMBDA317_02493_Q1_100_040","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_STMBDA317_02493_A1_101_040","src":"10e9476a27ef016f","status":"draft","text":"Tirukan Hancock semirip mungkin."}
+{"key":"TEXT_STMBDA317_02493_A1_102_040","src":"6fe5617b68929368","status":"draft","text":"Berikan senyum terbaikmu."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_041","src":"fae6d74cca86e40d","status":"draft","text":"Itu sama sekali tak mengurangi keraguanku, malah bikin aku makin erat menggenggam dompet..."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_042","src":"35c9e0b5a3235a7c","status":"draft","text":"Aku keliru rupanya! Hangat dan ramah sekali pembawaanmu. Maafkan kekasaranku tadi."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_043","src":"b1578ebdb901a19d","status":"draft","text":"Sudah agak lama sejak viceroy datang ke desa kami untuk membersihkan kaum pemberontak. Yang melawan disiksa habis-habisan, dan yang tak melawan pun nasibnya tak jauh lebih baik."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_044","src":"4983faa5f624d67c","status":"draft","text":"Kami yang tersisa tahu lebih baik tak memancing murkanya. Kalau orang kekaisaran minta tenaga kerja, kami menurut. Kalau mereka minta pemuda untuk dijadikan tentara di provinsi lain, kami patuh."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_045","src":"b4fa5e065a2320f8","status":"draft","text":"Hidup kami berat, nyaris tanpa kemewahan. Entah apa yang kaujual, pedagang, tapi kurasa aku tak sanggup membelinya─begitu juga yang lain di sini."}
+{"key":"TEXT_STMBDA317_02493_CHIGUSA_000_046","src":"7a3e3fb34ad93cdb","status":"draft","text":"Maaf, pedagang, tapi kau takkan dapat pembeli di sini."}
+{"key":"TEXT_STMBDA317_02493_MIYAMA_000_050","src":"8b00921f5bab51d9","status":"draft","text":"Pedagang asing? Di Namai? Apa pun yang kaujual, aku tak punya uang untuk membelinya. Sebaiknya kau pergi ke tempat lain."}
+{"key":"TEXT_STMBDA317_02493_MIYAMA_000_051","src":"4e5ac78bcf05e5f4","status":"draft","text":"Tapi, yah, setahuku tak ada desa di Yanxia yang nasibnya lebih baik. Dulu, kau pasti kusuruh pergi ke para tuan samurai di Monzen─andai mereka tidak mati semua dalam perang atau pembersihan."}
+{"key":"TEXT_STMBDA317_02493_MIYAMA_000_052","src":"490a7bf3dc681630","status":"draft","text":"Ada Doman Enclave, memang, tapi letaknya di balik Dairyu Moon Gates. Tak perlu dijelaskan lagi, orang kekaisaran enggan membiarkan siapa pun lewat selain orang mereka sendiri."}
+{"key":"TEXT_STMBDA317_02493_MIYAMA_000_053","src":"df13c7df08caf354","status":"draft","text":"Kau tak bisa melewati Moon Gates tanpa restu orang kekaisaran. Dengan kata lain, kau takkan melewati Moon Gates."}
+{"key":"TEXT_STMBDA317_02493_HONAMI_000_060","src":"332395276827c27c","status":"draft","text":"Bukannya kau yang datang bersama sang jenderal? Bukan? Hmm. Begitu... Aku salah orang."}
+{"key":"TEXT_STMBDA317_02493_HONAMI_000_061","src":"894b893ebaeda712","status":"draft","text":"Senang sekali melihat pedagang keliling di Namai lagi. Kekaisaran memang tak pernah menutup perbatasan kami, tapi sejak pemberontakan itu orang-orang sepertimu jadi menghindari Yanxia."}
+{"key":"TEXT_STMBDA317_02493_HONAMI_000_062","src":"3008cb8bbf138138","status":"draft","text":"Sayangnya, itu membuat kami makin sulit bertahan hidup. Mungkin kau sudah lihat, banyak sekali yang tak kami punya. Dulu pun tak jauh lebih baik, memang, tapi sekarang makin parah..."}
+{"key":"TEXT_STMBDA317_02493_HONAMI_000_063","src":"89307ac14515b2db","status":"draft","text":"Kau jual apa? Aku punya simpanan beberapa koban, kalau kau mau menerimanya.<br>...Kenapa? Kok ragu-ragu? Kau pedagang, kan?"}
+{"key":"TEXT_STMBDA317_02493_MASATSUCHI_000_064","src":"dd795024964db619","status":"draft","text":"Pedagang keliling? Jangan-jangan bawa daging? Bah, lebih baik aku tak tahu, uangku cuma sedikit."}
+{"key":"TEXT_STMBDA317_02493_MASATSUCHI_000_065","src":"4dddf84f406e6c8f","status":"draft","text":"...Kurasakan matamu menatapku. Kau tak kenal kaum Lupin? Pasti belum lama kau di Yanxia, kalau tidak, kau tentu tahu."}
+{"key":"TEXT_STMBDA317_02493_MASATSUCHI_000_066","src":"5799458f7a901d17","status":"draft","text":"Turun-temurun kami mengabdi kepada para penguasa Doma yang welas asih dan bijaksana...tapi kenangan akan masa itu makin pudar setiap hari. Yang lain pun akan berkata begitu."}
+{"key":"TEXT_STMBDA317_02493_MASATSUCHI_000_067","src":"d1ca90669dc72484","status":"draft","text":"Kalau boleh, sudikah kau memberi sedikit... Ah, lupakan saja."}
+{"key":"TEXT_STMBDA317_02493_LYSE_000_070","src":"56909e2893da1b0a","status":"draft","text":"Aku pernah melihat tatapan seperti ini. Letih dan putus asa yang sama. Persis kayak di Ala Gannha..."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_080","src":"ab00d5392f3d2524","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Apa yang Anda dapatkan?"}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_081","src":"2b11e44ccc57c130","status":"draft","text":"Lyse dan saya menemui hal yang serupa. Mereka sudah didesak melampaui batas."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_082","src":"5082e8f0d6635fe5","status":"draft","text":"Saya sudah menduga akan ada kekecewaan dan hilangnya harapan, tapi tidak sampai mereka mempertanyakan perlu tidaknya melawan Kekaisaran sejak awal..."}
+{"key":"TEXT_STMBDA317_02493_YUGIRI_000_083","src":"d866186810bfb6bc","status":"draft","text":"Kalau kita tak bisa meyakinkan mereka, saya khawatir saya tak bisa meyakinkan Lord Hien untuk kembali, dan tanpa beliau..."}

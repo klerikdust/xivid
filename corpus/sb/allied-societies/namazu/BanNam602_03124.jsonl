@@ -1,0 +1,24 @@
+{"key":"TITLE","src":"3a734229cacf544b","status":"draft","text":" Tepat Sasaran"}
+{"key":"TEXT_BANNAM602_03124_SEQ_00","src":"1635b84bf199ee4b","status":"draft","text":"Seigetsu the Enlightened membutuhkan mata jeli dan bidikan jitumu.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANNAM602_03124_TODO_00","src":"3d008f44b1c1c216","status":"draft","text":"Bicara dengan Gyobi, lalu gunakan busur untuk memanah sasaran yang ditentukan."}
+{"key":"TEXT_BANNAM602_03124_TODO_01","src":"7b29194210e836c5","status":"draft","text":"Bicara dengan Gyobi."}
+{"key":"TEXT_BANNAM602_03124_TODO_02","src":"a4ac556bf5a747d3","status":"draft","text":"Lapor kepada Seigetsu the Enlightened."}
+{"key":"TEXT_BANNAM602_03124_KOFUINSEIGETSU_000_000","src":"6b1e1adb3b3cdaf0","status":"draft","text":"Ah, waktumu tepat sekali. Kau ingat latihan kita baru-baru ini untuk permainan memanah ajaran kaum Dotharl, bukan? Meski sederhana, aku memutuskan untuk mengubah teknik mereka agar lebih cocok dengan selera kita yang sebentar lagi halus."}
+{"key":"TEXT_BANNAM602_03124_KOFUINSEIGETSU_000_001","src":"2a39a1d54ce4a164","status":"draft","text":"Sungguh, aku sudah berusaha sekuat tenaga supaya orang macam Gyoshin sekalipun bisa ikut tanpa kesulitan, tetapi kaumku rupanya sama sekali tak becus dalam keterampilan yang kelihatannya sepele ini."}
+{"key":"TEXT_BANNAM602_03124_KOFUINSEIGETSU_000_002","src":"065e74d82008a490","status":"draft","text":"Untuk mengatasinya, aku ingin mereka sekali lagi menyaksikan kehebatanmu membidik. Gyobi menunggumu di lapangan panah, semoga dengan pena dan kertas untuk mencatat."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_010","src":"817be11480eb0a53","status":"draft","text":"Terima kasih sudah datang. Kami semua tak sabar melihat kepiawaianmu memanah. Ya, ya, gembira sekali. Aku sadar cuma aku yang menonton, tapi...aku yakin yang lain juga merasa begitu."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_011","src":"5d93941c308cf72a","status":"draft","text":"Kalau sudah siap, bidik dan lepaskan!"}
+{"key":"TEXT_BANNAM602_03124_SYSTEM_000_012","src":"1e30d02208d60150","status":"draft","text":"Bidik Festival Target, perbesar pandangan untuk menghindari kecelakaan, dan tembak dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_020","src":"2c18c7b4beebdc1a","status":"draft","text":"Menakjubkan! Bagaimana kau bisa membidik setepat itu?"}
+{"key":"TEXT_BANNAM602_03124_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANNAM602_03124_A1_000_001","src":"3894e7d61b3d7ef3","status":"draft","text":"Aku menahan napas."}
+{"key":"TEXT_BANNAM602_03124_A1_000_002","src":"567a7296eb75a01e","status":"draft","text":"Kutenangkan jiwa dan kupusatkan pikiran."}
+{"key":"TEXT_BANNAM602_03124_A1_000_003","src":"5cbd7fa9c6ae1823","status":"draft","text":"Semua ada di pergelangan tangan!"}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_021","src":"e259dfc298672478","status":"draft","text":"Tentu saja! Kalau menahan napas, badan lebih mudah diam. Ya, ya. Tak bergerak seperti batu."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_022","src":"abae56281f0d9c80","status":"draft","text":"Menenangkan jiwa, katamu? Dan memusatkan pikiran... Kalau dipikir-pikir, sorot matamu tadi memang tajam. Ya, ya. Seperti Seigetsu saat membaca buku kesukaannya."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_023","src":"1dd63beb5b27a6ce","status":"draft","text":"Pergelangan tangan...? Ah, gelang tanganmu! Begitu rupanya. Tak kusangka jawabannya sesederhana itu."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_024","src":"577e88d885c858fc","status":"draft","text":"Kau memberiku banyak bahan renungan─segudang ilmu untuk dicerna. Semua yang kauajarkan pasti kubagikan kepada yang lain."}
+{"key":"TEXT_BANNAM602_03124_GYOBI_000_025","src":"f22ca0d87b6384f1","status":"draft","text":"Sekali lagi terima kasih atas pelajaran memanahnya. Kami harus banyak berlatih sebelum festival. Ya, ya."}
+{"key":"TEXT_BANNAM602_03124_KOFUINSEIGETSU_000_030","src":"3a9295e5db2e6d07","status":"draft","text":"Dari sini pun terdengar seruan kagum Gyobi. Tak diragukan lagi dia terilhami oleh kehebatanmu."}
+{"key":"TEXT_BANNAM602_03124_KOFUINSEIGETSU_000_031","src":"1330ed6f5a68512c","status":"draft","text":"Hanya saja, kita masih harus mencari busur yang tidak merepotkan sirip kami."}
+{"key":"TEXT_BANNAM602_03124_KOFUINSEIGETSU_000_032","src":"009e9d7792081dec","status":"draft","text":"Atau mungkin kita tak perlu memakai busur sama sekali. Kita bisa memakai yang lebih kecil, pistol misalnya! Tapi pertama-tama aku harus mencari sukarelawan untuk menjadi sasaran..."}

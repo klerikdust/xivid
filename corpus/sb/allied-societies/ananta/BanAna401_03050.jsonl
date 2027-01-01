@@ -1,0 +1,18 @@
+{"key":"TITLE","src":"2543f529367a60fd","status":"draft","text":" Sinyal Menusuk Hidung"}
+{"key":"TEXT_BANANA401_03050_SEQ_00","src":"5a292283438f69a3","status":"draft","text":"Eshana punya tugas untuk petualang yang suka menolong.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA401_03050_TODO_00","src":"d81749ae45397bcc","status":"draft","text":"Lemparkan bubuk berbau tajam ke api sinyal."}
+{"key":"TEXT_BANANA401_03050_TODO_01","src":"db0ee74b18a7ef55","status":"draft","text":"Lapor kepada Eshana."}
+{"key":"TEXT_BANANA401_03050_ESHANA_000_000","src":"2d479bbfb80e2553","status":"draft","text":"Sedang ingin menolong, <split(<string(gstr1)>, ,1)>? Sudah waktunya memanggil pulang para peronda, tetapi saya tak bisa meninggalkan posss."}
+{"key":"TEXT_BANANA401_03050_ESHANA_000_001","src":"542a1d696a42a5aa","status":"draft","text":"Saya akan sangat berterima kasih kalau Anda mau menaburkan bubuk ini ke api sssinyal kami─asapnya memberi tahu para pengintai kami bahwa penggantinya sedang dalam perjalanan."}
+{"key":"TEXT_BANANA401_03050_ESHANA_000_003","src":"307e6b43620abd99","status":"draft","text":"Ini. Tempat apinya saya tandai di peta Anda. Tugas sssepele, memang, tetapi bantuan Anda tetap saya hargai."}
+{"key":"TEXT_BANANA401_03050_SYSTEM_000_010","src":"be793959491c1cf8","status":"draft","text":"Terdengar suara pengintai yang tersentak dari arah Velodyna River."}
+{"key":"TEXT_BANANA401_03050_ANANTASOLDIERA03050_000_011","src":"774658bed5cb0770","status":"draft","text":"(-Distant Scout-)Ah, akhirnya! Aku sssudah kebelet minum teh hangat dan <if([gnum11<12],<if([gnum11<4],tempat duduk yang nyaman,tempat berteduh yang sejuk)>,<if([gnum11<17],tempat berteduh yang sejuk,tempat duduk yang nyaman)>)>."}
+{"key":"TEXT_BANANA401_03050_ANANTASOLDIERA03050_000_012","src":"7e9e519f1a75c156","status":"draft","text":"(-Distant Scout-)Semoga pengintai berikutnya lebih beruntung daripada aku melacak antlion besssar itu..."}
+{"key":"TEXT_BANANA401_03050_ANANTASOLDIERB03050_000_013","src":"1144bc905ec25f49","status":"draft","text":"(-Nearby Scout-)Sudah waktunya? Laporanku bakal membosankan, tapi kurasssa yang begitulah yang paling disukai."}
+{"key":"TEXT_BANANA401_03050_ANANTASOLDIERB03050_000_014","src":"5c9612fe809c7640","status":"draft","text":"(-Nearby Scout-)Waktunya pulang. Lagi pula, pedangku sssudah harus diasah."}
+{"key":"TEXT_BANANA401_03050_SYSTEM_000_015","src":"c262ebd4e038d5ac","status":"draft","text":"Terdengar kepak sayap griffin mendekat dari arah Virdjala..."}
+{"key":"TEXT_BANANA401_03050_SYSTEM_000_017","src":"a39ad3cf92e6f02a","status":"draft","text":"Terdengar derap sepatu bot yang mantap mendekat dari arah Virdjala..."}
+{"key":"TEXT_BANANA401_03050_RESISTANCESOLDIERC03050_000_018","src":"8510cd094521e177","status":"draft","text":"\\<batuk> Uhuk, perih sekali di mata, ya. Terima kasih sinyalnya!"}
+{"key":"TEXT_BANANA401_03050_ESHANA_000_020","src":"1a87ea901c4f378a","status":"draft","text":"Terima kasih. Peronda kami berkeliling jauh di perbatasan ini, dan hubungan dengan mereka kadang sssulit dijaga."}
+{"key":"TEXT_BANANA401_03050_ESHANA_000_021","src":"8d6d8b21fac52d12","status":"draft","text":"Griffin memang terbang cepat, tetapi api sssinyal lebih cepat lagi. Meski asapnya bau seperti setumpuk kotoran ma...ehem, yah, apa boleh buat."}
+{"key":"TEXT_BANANA401_03050_ESHANA_000_022","src":"59916d86e784d8f8","status":"draft","text":"Kalau Anda ingin melemaskan kaki, mungkin saya butuh bantuan Anda lagi saat pengintai berikutnya harusss dipanggil pulang."}

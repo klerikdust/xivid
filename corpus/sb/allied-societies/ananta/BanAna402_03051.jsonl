@@ -1,0 +1,36 @@
+{"key":"TITLE","src":"a414f54c11a853d0","status":"draft","text":" Pelintas Bermasalah"}
+{"key":"TEXT_BANANA402_03051_SEQ_00","src":"f27e65cf60e98e7a","status":"draft","text":"Eshana ingin kamu melacak para buronan.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA402_03051_TODO_00","src":"73a994421d0a80b4","status":"draft","text":"Bicara dengan orang-orang mencurigakan di sekitar East End."}
+{"key":"TEXT_BANANA402_03051_TODO_01","src":"db0ee74b18a7ef55","status":"draft","text":"Lapor kepada Eshana."}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_000","src":"a8d072e9bd04e51d","status":"draft","text":"Ada sssedikit masalah. Aliansi menghubungi kami dan memperingatkan bahwa segerombolan penjahat kejam lolos dari tahanan, lalu berpencar melewati perbatasan ke Fringes."}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_001","src":"6192084adcdfe3c8","status":"draft","text":"Para penjaga kami langsung menyisssir daerah ini, tetapi belum menemukan buronan itu. Maukah Anda ikut membuka mata dalam perburuan ini?"}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_002","src":"f5ae50e03ba6de75","status":"draft","text":"Soal di mana mencarinya, saya baru menerima laporan tentang beberapa orang mencurigakan di East End. Belum pasti apakah salah satu atau sssemuanya penjahat yang kita cari, jadi dekati mereka dengan hati-hati, dan bela diri Anda kalau perlu."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_000_010","src":"2125ec4f6df80df8","status":"draft","text":"Hah? Apa? Mau apa kau dariku?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_000_011","src":"0838f81e8b357b9f","status":"draft","text":"...Ya? Nggak lihat aku sedang berburu?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_000_012","src":"3a37193876de7fca","status":"draft","text":"Ada yang bisa saya bantu, <if(gnum4,Nona,Tuan)>? Kalau tidak, sudikah Anda minggir?"}
+{"key":"TEXT_BANANA402_03051_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_BANANA402_03051_A1_000_001","src":"691f39317a523680","status":"draft","text":"Tampangmu seperti buronan."}
+{"key":"TEXT_BANANA402_03051_A1_000_002","src":"4254a83154224b59","status":"draft","text":"Aku mengintai untuk Resistance."}
+{"key":"TEXT_BANANA402_03051_A1_000_003","src":"6705caafa45063e5","status":"draft","text":"(Diam saja)."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_000_015","src":"45a26b3a6a45c264","status":"draft","text":"...Yah, aku orang sibuk. Sana pergi, lanjutkan jalanmu, hah?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_000_016","src":"045c1de0aeb682ae","status":"draft","text":"Ugh, ngapain kau mondar-mandir di situ!? Buruanku kabur semua!"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_000_017","src":"39b29d074c06d885","status":"draft","text":"Ah. Betapa saya menyukai kesunyian yang canggung. Namun Anda tetap saja merusak pemandangan, dan saya terpaksa meminta Anda pergi."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_100_020","src":"09bf2b5a7b0d3805","status":"draft","text":"Hah? Buronan, katamu!? Kurang ajar─minggat sana!"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_100_021","src":"af718bfd288d4a5b","status":"draft","text":"Aku bukan penjahat! Dan kau nggak punya bukti! Jangan ganggu aku!"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_100_022","src":"3f67baf2cfcae4aa","status":"draft","text":"<italic(1)>Saya<italic(0)>, buronan!? Dari mana Anda mendapat kesan itu? Bawa pergi tuduhan tak berdasar itu!"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_000_020","src":"6b270fba72004b2d","status":"draft","text":"Oh, begitu? Berarti sudah waktunya aku berhenti lari!"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_000_021","src":"4bc045b0b428f609","status":"draft","text":"Jadi penyamaranku nggak berhasil mengelabuimu. Yah...aku nggak bisa membiarkanmu mengoceh ke mana-mana, kan?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_000_022","src":"07ff3fe9435c585d","status":"draft","text":"Saya sudah mencium bau petugas pada diri Anda. Kalau begitu, mari kita selesaikan?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_000_025","src":"0e2998dd6d0e09cb","status":"draft","text":"Terus? Apa urusannya sama aku, sialan?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_000_026","src":"094402cd9f096084","status":"draft","text":"...Ah, mereka kabur ke hutan? Aku sendiri nggak lihat orang jahat, tapi semoga cepat tertangkap!"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_000_028","src":"85b1e2fa0fc145a7","status":"draft","text":"...Aku nggak paham maksudmu."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_000_029","src":"81f4f3961b91f174","status":"draft","text":"Dan kaukira aku salah satunya!? Maaf mengecewakan, tapi aku cuma pemburu biasa. Pasti gara-gara kacamata ini..."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_000_032","src":"7e5bcbe3d4be8349","status":"draft","text":"Ada apa ini? Saya hanya datang untuk menikmati pemandangan..."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_000_033","src":"93249f1b92addbf0","status":"draft","text":"Penjahat di hutan? Mengerikan sekali! Saya memang membawa tombak, tetapi saya jauh lebih mahir memegang kuas. Rupanya lebih baik saya mencari pemandangan lain untuk dilukis."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONA03051_000_035","src":"43b90f55212e4d89","status":"draft","text":"Yah, baguslah buatmu, <if(gnum4,Nona,Bung)>. Nah, bagaimana kalau mengintainya di tempat lain?"}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONB03051_000_036","src":"d02ac531204276ca","status":"draft","text":"Bagus deh...? Aku nggak tahu kenapa kau merasa perlu bilang begitu, tapi semoga patrolimu lancar."}
+{"key":"TEXT_BANANA402_03051_SUSPICIOUSPERSONC03051_000_037","src":"47257478cf9403fe","status":"draft","text":"Pengintai, kata Anda? Hebat. Silakan mengintai, kalau begitu. Sebaiknya di tempat yang jauh, jauh sekali. Saya sedang menciptakan <italic(1)>karya seni<italic(0)> di sini."}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_040","src":"733df6c6f5e88c03","status":"draft","text":"Bagaimana hasil perburuan Anda?"}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_041","src":"ec6c86a33d14cfc2","status":"draft","text":"Hah! Mereka mengira dikejar anjing pelacak, padahal yang saya kirim ssseekor naga!"}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_042","src":"73f18f32d4fc406b","status":"draft","text":"Akhir-akhir ini, penjahat negeri tetangga mulai menganggap Gyr Abania sebagai sssurga─tempat melarikan diri dari tangan keadilan."}
+{"key":"TEXT_BANANA402_03051_ESHANA_000_043","src":"60c226ad5dbc977a","status":"draft","text":"Kamilah di Fringes ini yang harus membuyarkan angan-angan itu. Bantulah kami menjaga perbatasan tetap bersih dari sssampah macam mereka."}

@@ -1,0 +1,31 @@
+{"key":"TITLE","src":"e50c6988ed7e20a0","status":"draft","text":"Kehilangan Kampung Halaman"}
+{"key":"TEXT_STMBDA135_02465_SEQ_00","src":"00b7c68734175a2c","status":"draft","text":"Rhalgr's Reach tidak aman lagi, dan Pipin tahu betul itu."}
+{"key":"TEXT_STMBDA135_02465_TODO_00","src":"73009e76bcde086a","status":"draft","text":"Bicara dengan Orella."}
+{"key":"TEXT_STMBDA135_02465_TODO_01","src":"c700d6fbedf7e4a4","status":"draft","text":"Cari perbekalan medis di balai pengobatan."}
+{"key":"TEXT_STMBDA135_02465_TODO_02","src":"219c0c75f2857941","status":"draft","text":"Berikan perbekalan medis kepada Flame courier."}
+{"key":"TEXT_STMBDA135_02465_CONRAD_000_010","src":"d05934872b4b2f61","status":"draft","text":"Aku akan pulih. Lukaku tak parah─tapi jelas itu disengaja, bukan kebetulan. Mereka ingin menangkapku hidup-hidup."}
+{"key":"TEXT_STMBDA135_02465_KRILE_000_015","src":"7726fe85e02d771c","status":"draft","text":"Kau mencemaskan Y'shtola, ya? \\<menghela napas> Masih terlalu dini untuk memperkirakan apa pun, tapi...dia hidup. Untuk saat ini."}
+{"key":"TEXT_STMBDA135_02465_LYSE_000_020","src":"c1636d4ec6879194","status":"draft","text":"Kalau bukan karena dia, aku yang terbaring di sana...<br><italic(1)>...Andai saja begitu.<italic(0)>"}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_030","src":"31919391da5bd645","status":"draft","text":"Kita bukan kalah tipis. Kita kalah telak─dipermalukan. Kita tak berdaya menahan serangan musuh."}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_031","src":"64416d91f965feef","status":"draft","text":"Tapi kita tak boleh terus meratapi kegagalan. Seperti kata Alphinaud, kini yang selamatlah yang harus kita pikirkan."}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_032","src":"8d09426305d2285a","status":"draft","text":"Rhalgr's Reach tidak aman lagi. Tentara kekaisaran memang sudah mundur, tapi mereka bisa kembali kapan saja untuk menuntaskan pekerjaannya. Kita tak boleh tetap di sini."}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_033","src":"2f1560c79880656d","status":"draft","text":"Mereka yang tak kuat berjalan ke Castrum Oriens harus diangkut dengan kereta chocobo. Setuju?"}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_034","src":"c3f68f99a877c312","status":"draft","text":"Bagus. Saya akan mengawasi persiapan keretanya. Sementara itu, tolong geledah balai pengobatan dan kumpulkan perbekalan yang mungkin berguna di perjalanan."}
+{"key":"TEXT_STMBDA135_02465_ORELLA_100_040","src":"647beb7667ff462e","status":"draft","text":"Maaf, tapi aku harus terus menyiapkan obat untuk yang terluka. Kalau kau butuh perawatan, carilah di tempat lain."}
+{"key":"TEXT_STMBDA135_02465_ORELLA_100_041","src":"25c924e0aeda3830","status":"draft","text":"Oh, begitu... Kalau begitu, silakan cari di Barber dan ambil yang kauperlukan. Aku tak mau orang-orang kita mati di jalan."}
+{"key":"TEXT_STMBDA135_02465_ORELLA_100_042","src":"34cca0cf4949eb37","status":"draft","text":"Aku ingin membantumu, tapi pekerjaan ini menuntut seluruh perhatianku."}
+{"key":"TEXT_STMBDA135_02465_ORELLA_200_042","src":"c3ddcef55a45aa3d","status":"draft","text":"Ambil saja apa yang kauperlukan. Nanti persediaannya kuisi lagi."}
+{"key":"TEXT_STMBDA135_02465_ALISAIE_000_045","src":"df8971d9404759f5","status":"draft","text":"Yang terluka akan dipindahkan ke Castrum Oriens? Baik. Akan kulihat apa ada yang butuh bantuan."}
+{"key":"TEXT_STMBDA135_02465_ALPHINAUD_000_050","src":"f8795d0d478f0563","status":"draft","text":"Aku akan menemani Komandan Kemp di salah satu kereta."}
+{"key":"TEXT_STMBDA135_02465_CONRAD_000_055","src":"e210fd1196d262de","status":"draft","text":"Tidak, tidak, aku tak mau jadi beban..."}
+{"key":"TEXT_STMBDA135_02465_KRILE_000_060","src":"6cecf044536bbe73","status":"draft","text":"Y'shtola harus digotong ke kereta. Bisa bantu aku, Lyse?"}
+{"key":"TEXT_STMBDA135_02465_LYSE_000_065","src":"36f1c4db397883ab","status":"draft","text":"Pakai tanya segala!"}
+{"key":"TEXT_STMBDA135_02465_FLAMECOURIER_000_070","src":"b41bc1ccd2780fc7","status":"draft","text":"<if([gnum54>0],<if([gnum54<127],<head(<if([gnum52>0],<sheet(GCRankLimsaMaleText,gnum52,8)>,)><if([gnum53>0],<sheet(GCRankGridaniaMaleText,gnum53,8)>,)><if([gnum54>0],<sheet(GCRankUldahMaleText,gnum54,8)>,)>)> <split(<string(gstr1)>, ,2)>,<if(gnum4,Nona,Tuan)>)>,<if(gnum4,Nona,Tuan)>)>. Kata Marsekal Tarupin, Anda mungkin membawa sesuatu untuk saya?"}
+{"key":"TEXT_STMBDA135_02465_FLAMECOURIER_000_071","src":"10a52716c7ecdbd8","status":"draft","text":"Terpujilah the Twelve. Ini akan menenangkan hati para kusir. Sampaikan kepada wakil marsekal, kami menunggu perintahnya."}
+{"key":"TEXT_STMBDA135_02465_KRILE_000_082","src":"19d90bf7cd67986b","status":"draft","text":"Y'shtola dan yang lain sudah terikat aman di kereta. Jangan khawatir─aku akan terus di sampingnya."}
+{"key":"TEXT_STMBDA135_02465_ALPHINAUD_000_083","src":"d5b98f4d0f40634d","status":"draft","text":"Terima kasih, Krile."}
+{"key":"TEXT_STMBDA135_02465_LYSE_000_084","src":"88030ecd27f9f0f1","status":"draft","text":"Aku jalan kaki di samping kereta. Mereka butuh perlindungan kalau orang Garlean macam-macam."}
+{"key":"TEXT_STMBDA135_02465_LYSE_000_085","src":"fbe36e44511253f3","status":"draft","text":"Tunggu dulu. Kamu juga terluka, kan? Bukannya kamu harus naik kereta?"}
+{"key":"TEXT_STMBDA135_02465_CONRAD_000_086","src":"27b0575b528363c8","status":"draft","text":"Aku tak serapuh itu sampai tak bisa jalan sendiri. Lagi pula, masih ada pekerjaan di sini. Sampai jumpa di Tembok kalau sudah selesai."}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_087","src":"a7ce7331bf860536","status":"draft","text":"Terserah Anda. Kalau begitu, mari berangkat sekarang juga. Kita bergerak secepat yang dimungkinkan kesehatan rekan-rekan kita."}
+{"key":"TEXT_STMBDA135_02465_PIPIN_000_088","src":"6efa6532f54d5ec6","status":"draft","text":"Ke Castrum Oriens!"}

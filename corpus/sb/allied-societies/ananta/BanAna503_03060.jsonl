@@ -1,0 +1,21 @@
+{"key":"TITLE","src":"138f315d12dfe34a","status":"draft","text":" Berhati Batu Mulia"}
+{"key":"TEXT_BANANA503_03060_SEQ_00","src":"454e113dce16a841","status":"draft","text":"Kamp Resistance di dekat sini butuh bantuan, dan Eshana berniat mengirimmu.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANANA503_03060_TODO_00","src":"ef209b2f2c97685b","status":"draft","text":"Bicara dengan Resistance captain di sebelah timur Virdjala."}
+{"key":"TEXT_BANANA503_03060_TODO_01","src":"4efb06491d27c225","status":"draft","text":"Gunakan meriam Resistance untuk menghancurkan dhara."}
+{"key":"TEXT_BANANA503_03060_TODO_02","src":"01f9fa0e1e0c2677","status":"draft","text":"Lapor kepada Resistance captain."}
+{"key":"TEXT_BANANA503_03060_TODO_03","src":"db0ee74b18a7ef55","status":"draft","text":"Lapor kepada Eshana."}
+{"key":"TEXT_BANANA503_03060_ESHANA_000_000","src":"d234d9f80ac346be","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ada permintaan bantuan dari kamp Resistance di sssebelah timur. Mereka ingin membasmi dhara yang mengamuk."}
+{"key":"TEXT_BANANA503_03060_ESHANA_000_001","src":"5ece8da1c313dd0e","status":"draft","text":"Makhluk itu memakan batu; kalau dibiarkan, mereka bisa memicu longsor dan membahayakan para pelancong."}
+{"key":"TEXT_BANANA503_03060_ESHANA_000_002","src":"e58af4744fb14bfd","status":"draft","text":"Segeralah ke kamp itu dan lapor kepada Resistance captain. Dia akan memberi Anda petunjuk lebih lanjut."}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_010","src":"70b8219101e36c0e","status":"draft","text":"Ah, kau pasti petualang yang mereka kirim! Terima kasih sudah datang."}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_011","src":"629fbfb28954eb1c","status":"draft","text":"Seperti yang sudah kaudengar, kami mau menumpas dhara yang luar biasa ganas. Dan supaya mereka tak bangkit lagi, inti mereka kita tembak dengan meriam."}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_012","src":"dbcb0d4826c4d10d","status":"draft","text":"Di persimpangan di utara, kami menaruh sebongkah bijih berharga yang memikat dhara. Mereka akan berjalan lurus ke sana, dan intinya yang rapuh jadi terbuka bagi meriam yang kami pasang di tebing dekat situ."}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_013","src":"a8dbb3dcc7be77f2","status":"draft","text":"Tugasmu: pakai meriam itu untuk menghancurkan dhara sebelum mereka mencapai bijihnya. Berangkatlah, semoga berhasil!"}
+{"key":"TEXT_BANANA503_03060_SYSTEM_000_020","src":"fd05cd8b8f1bb670","status":"draft","text":"Gunakan meriam untuk menghancurkan ketiga dhara. Kamu bisa menggerakkan kamera serta memperbesar dan memperkecil tampilan. Bidik intinya dan tembak dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_BANANA503_03060_SYSTEM_000_021","src":"946936e76e83ab3a","status":"draft","text":"Jangan biarkan dhara mencapai bijihnya, atau misi akan gagal."}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_024","src":"c3726d29a422fbd3","status":"draft","text":"Meriamnya ada di tebing, sedikit di utara dari sini. Cepat ke sana dan hancurkan dhara sebelum mereka mencapai bijihnya!"}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_027","src":"89d4a0dfb2f8bbfb","status":"draft","text":"Kau berhasil! Semua dhara sudah remuk menjadi batu asalnya!"}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_028","src":"3c25a55f8e9daf5e","status":"draft","text":"Teman-teman kami di penjaga perbatasan sangat menghargaimu, dan itu tak mengherankan. Terima kasih, petualang. Tolong sampaikan salamku kepada Eshana."}
+{"key":"TEXT_BANANA503_03060_ESHANA_000_030","src":"1190a5c7861847cf","status":"draft","text":"Jadi dhara-dhara itu sudah tiada? Kerja bagus, <split(<string(gstr1)>, ,1)>. Anda sangat berjasssa bagi kami semua."}
+{"key":"TEXT_BANANA503_03060_ESHANA_000_031","src":"9548fb9119479aa7","status":"draft","text":"Kamp Resistance itu mengawasi jalur menuju Peaks. Meski pasukan kami berbeda, kami tak ragu bekerja sama demi kebaikan sssemua orang."}
+{"key":"TEXT_BANANA503_03060_LEADER03060_000_035","src":"ba79b4f0eeaa9643","status":"draft","text":"Sekali lagi terima kasih atas bantuanmu dengan dhara itu. Sampaikan salamku kepada Eshana."}
