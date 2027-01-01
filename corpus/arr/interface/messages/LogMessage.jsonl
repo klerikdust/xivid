@@ -2910,7 +2910,7 @@
 {"key":"5510","src":"8622765d5eb14e86","status":"draft","text":"<sheet(ENpcResident,lnum1,0)> kini menganggapmu “<switch(lnum2,Penyokong Beehive,Promotor Beehive,Pilar Beehive,Penyelamat Beehive)>.”"}
 {"key":"5511","src":"5f41aec8a23a2cc9","status":"draft","text":"<sheet(ENpcResident,lnum1,0)> <switch(lnum2,menerima barang antaranmu,menerima barang antaranmu dengan gembira,menerima barang antaranmu dengan sangat gembira)>."}
 {"key":"5512","src":"1ed83e45107c4b20","status":"draft","text":"<sheet(ENpcResident,lnum1,0)> kini menganggapmu “<switch(lnum2,Pakar Kerajinan,Guru Berbakat,Pembimbing Terampil,Perajin Terpelajar)>.”"}
-{"key":"5513","src":"3ab871c5fb39daa7","status":"draft","text":"Untuk mengambil item ini, kamu harus menyelesaikan quest “Inscrutable Tastes” dulu dan mendapat skill gathering collectable."}
+{"key":"5513","src":"3ab871c5fb39daa7","status":"draft","text":"Untuk mengambil item ini, kamu harus menyelesaikan quest “Selera yang Tak Terduga” dulu dan mendapat skill gathering collectable."}
 {"key":"5514","src":"d406d81379291f56","status":"draft","text":"Ketelitianmu membuahkan hasil. Integrity tidak berkurang."}
 {"key":"5515","src":"4853f1f32b6f5beb","status":"draft","text":"Standar kolektor menajamkan fokusmu. Skill brazen dan meticulous diperkuat."}
 {"key":"5516","src":"192f518eb4a9d0ca","status":"draft","text":"Collectability tidak bisa dinaikkan lagi."}

@@ -2,7 +2,7 @@
 {"key":"TEXT_CLSARC100_00219_SEQ_00","src":"ed980476d5348a81","status":"draft","text":"Luciane ingin mengukur bakatmu dalam memanah."}
 {"key":"TEXT_CLSARC100_00219_SEQ_01","src":"73438f3d5d0c2425","status":"draft","text":"Luciane ingin menguji apakah kamu layak bergabung dengan Archers' Guild. Pergilah ke luar kota dan bunuh tiga squirrel, tiga ladybug, dan tiga funguar."}
 {"key":"TEXT_CLSARC100_00219_SEQ_02","src":"9ded34e763c2bacd","status":"draft","text":"Kamu berhasil membunuh semua makhluk yang ditentukan. Lapor kembali kepada Luciane di Archers' Guild."}
-{"key":"TEXT_CLSARC100_00219_SEQ_03","src":"663e8ea6e9390cbe","status":"draft","text":"Karena kamu lulus ujian, Luciane mengangkatmu menjadi anggota Archers' Guild. Dia menyarankanmu melatih teknik yang benar, melepas anak panah demi anak panah sampai gerakan itu mendarah daging.<br><br>※Quest archer berikutnya bisa diambil dari Luciane setelah mencapai level 5."}
+{"key":"TEXT_CLSARC100_00219_SEQ_03","src":"663e8ea6e9390cbe","status":"draft","text":"Karena kamu lulus ujian, Luciane mengangkatmu menjadi anggota Archers' Guild. Dia menyarankanmu melatih teknik yang benar, melepas anak panah demi anak panah sampai gerakan itu mendarah daging.<br><br>※Quest archer berikutnya tersedia dari Luciane setelah kamu mencapai level 5."}
 {"key":"TEXT_CLSARC100_00219_TODO_00","src":"d727d7bbb7313aa5","status":"draft","text":"Bunuh ground squirrel sebagai archer."}
 {"key":"TEXT_CLSARC100_00219_TODO_01","src":"fe3fa449436b3059","status":"draft","text":"Bunuh little ladybug sebagai archer."}
 {"key":"TEXT_CLSARC100_00219_TODO_02","src":"981437e55bce7e2b","status":"draft","text":"Bunuh forest funguar sebagai archer."}
@@ -19,4 +19,4 @@
 {"key":"TEXT_CLSARC100_00219_LUCIANE_000_13","src":"d4abbb9759605c4d","status":"draft","text":"Nah, meski kau sudah menjadi anggota Archers' Guild, jangan harap para seniormu akan memanjakanmu. Kau sendirilah yang harus mencari pengalaman untuk berkembang sebagai archer."}
 {"key":"TEXT_CLSARC100_00219_LUCIANE_000_14","src":"4ba94df020de0548","status":"draft","text":"Sebagai langkah pertama, latihlah teknik yang benar. Lepaskan anak panah demi anak panah, perhatikan betul sikap tubuhmu, sampai gerakan itu mendarah daging."}
 {"key":"TEXT_CLSARC100_00219_LUCIANE_000_15","src":"b70f68c80ce70754","status":"draft","text":"Bila menarik tali busur sudah sewajar menarik napas, dan dunia terasa lebih jernih saat dipandang dari balik batang panah, kembalilah kepadaku. Hati-hati di jalan, murid mudaku."}
-{"key":"TEXT_CLSARC100_00219_SYSTEM_000_20","src":"bd73ddedef2f7083","status":"draft","text":"Quest archer berikutnya bisa diambil dari Luciane setelah mencapai level 5."}
+{"key":"TEXT_CLSARC100_00219_SYSTEM_000_20","src":"bd73ddedef2f7083","status":"draft","text":"Quest archer berikutnya tersedia dari Luciane setelah kamu mencapai level 5."}

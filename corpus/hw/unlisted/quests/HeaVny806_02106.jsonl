@@ -1,0 +1,11 @@
+{"key":"TITLE","src":"bd93886587055abc","status":"draft","text":"Leve di Ishgard"}
+{"key":"TEXT_HEAVNY806_02106_SEQ_00","src":"8ce7c0cc6d729eff","status":"draft","text":"Eloin merasa kamulah orang yang tepat yang dicarinya."}
+{"key":"TEXT_HEAVNY806_02106_SEQ_01","src":"13fedbeb057a0479","status":"draft","text":"Sesuai perintah Lord Commander, Temple Knights telah membentuk sistem untuk menerima dan membagikan leve, mirip dengan yang dikelola Adventurers' Guild di Eorzea. Kalau kamu ingin mengerjakan leve ini, bicaralah dengan Eloin di Foundation."}
+{"key":"TEXT_HEAVNY806_02106_TODO_ELOIN_000_000","src":"d09f2da13efaf686","status":"draft","text":"Maaf, tetapi Anda <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>, bukan?"}
+{"key":"TEXT_HEAVNY806_02106_TODO_ELOIN_000_001","src":"5b2fa3074cda9d1f","status":"draft","text":"Anda memang orang yang ingin saya temui! Kebetulan saya punya tawaran untuk Anda."}
+{"key":"TEXT_HEAVNY806_02106_TODO_ELOIN_000_002","src":"93b2f5ab345392e8","status":"draft","text":"Begini, sesuai perintah Lord Commander, kami telah membentuk sistem baru yang mirip dengan yang dikelola Adventurers' Guild di Eorzea."}
+{"key":"TEXT_HEAVNY806_02106_TODO_ELOIN_000_003","src":"534a050e78612c90","status":"draft","text":"Kami mencatat permohonan warga dan membagikannya kepada orang-orang bersemangat seperti Anda."}
+{"key":"TEXT_HEAVNY806_02106_TODO_ELOIN_000_004","src":"32e7f7875e3a0b7b","status":"draft","text":"Kalau Anda sudi membantu kami dengan leve ini, <if(gnum4,Nona,Tuan)>, kami akan sangat berterima kasih─dan tentu memberi Anda imbalan yang setimpal!"}
+{"key":"TEXT_HEAVNY806_02106_TODO_SYSTEM_000_005","src":"fda39ceb12d6826b","status":"draft","text":"Sekarang kamu bisa mengerjakan leve Temple dengan berbicara kepada Eloin."}
+{"key":"TEXT_HEAVNY806_02106_TODO_SYSTEM_100_005","src":"f8f5b0bbe6587dbf","status":"draft","text":"Selain levequest biasa yang memerlukan satu jatah leve, ada juga <colortype(500)><edgecolortype(501)>levequest skala besar<edgecolortype(0)><colortype(0)> yang memerlukan sepuluh."}
+{"key":"TEXT_HEAVNY806_02106_TODO_SYSTEM_100_006","src":"c90d849df1f2cec9","status":"draft","text":"Quest ini menuntut usaha lebih, tetapi hadiahnya juga lebih besar."}

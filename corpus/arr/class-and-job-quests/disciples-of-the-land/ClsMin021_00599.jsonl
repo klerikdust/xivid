@@ -1,7 +1,7 @@
 {"key":"TITLE","src":"55ac1c6b7e413b8b","status":"draft","text":"Beliung Pertamaku"}
 {"key":"TEXT_CLSMIN021_00599_SEQ_00","src":"71fa07995e413e55","status":"draft","text":"Adalberta ingin memberimu tugas pertama."}
 {"key":"TEXT_CLSMIN021_00599_SEQ_01","src":"c3c1a4ae7722b344","status":"draft","text":"Setelah menerimamu di Miners' Guild, Adalberta memberimu tugas agar kamu terbiasa dengan beliungmu. Gunakan alat tua itu untuk menambang sepuluh copper ore di luar Gate of the Sultana atau Gate of Nald, lalu antarkan kepada sang ketua guild."}
-{"key":"TEXT_CLSMIN021_00599_SEQ_02","src":"959abe2132a97a17","status":"draft","text":"Adalberta puas dengan copper ore hasil tambang perdanamu, dan menyarankanmu berfokus mengasah teknik. Dia berjanji memberimu tugas lain setelah kamu lebih mahir.<br><br>※Quest miner berikutnya bisa diterima dari Adalberta setelah mencapai level 5."}
+{"key":"TEXT_CLSMIN021_00599_SEQ_02","src":"959abe2132a97a17","status":"draft","text":"Adalberta puas dengan copper ore hasil tambang perdanamu, dan menyarankanmu berfokus mengasah teknik. Dia berjanji memberimu tugas lain setelah kamu lebih mahir.<br><br>※Quest miner berikutnya tersedia dari Adalberta setelah kamu mencapai level 5."}
 {"key":"TEXT_CLSMIN021_00599_TODO_00","src":"777d89241db8af2f","status":"draft","text":"Antarkan copper ore kepada Adalberta."}
 {"key":"TEXT_CLSMIN021_00599_ADALBERTA_000_0","src":"1ebceb2b08e9538c","status":"draft","text":"Kamu gagah juga memegang beliung, <split(<string(gstr1)>, ,1)>."}
 {"key":"TEXT_CLSMIN021_00599_ADALBERTA_000_1","src":"65df5200e124d309","status":"draft","text":"Karena perlengkapanmu sudah pantas, latihanmu bisa dimulai!"}
@@ -21,4 +21,4 @@
 {"key":"TEXT_CLSMIN021_00599_ADALBERTA_000_25","src":"aa707b7d6dcf832a","status":"draft","text":"Bukankah kamu berdebar penuh kemenangan waktu bumi akhirnya menyerahkan hartanya? <italic(1)>Itulah<italic(0)> alasan kami para miner hidup."}
 {"key":"TEXT_CLSMIN021_00599_ADALBERTA_000_26","src":"2194aecfa504e989","status":"draft","text":"Badanmu sudah mau ambruk, wajahmu berlumur debu seminggu, tapi harapan akan temuan terus mendorongmu. Dan begitu yang lama kamu cari akhirnya ketemu─pada detik yang berkilau itu─kamu merasa seperti dewa di antara manusia."}
 {"key":"TEXT_CLSMIN021_00599_ADALBERTA_000_27","src":"3a614a8ea51d2e7e","status":"draft","text":"Awalmu bagus, dan aku ingin kamu mempertahankannya. Berlatihlah mengayun sampai lenganmu hafal gerakannya, lalu kembali ke sini. Akan kusiapkan tugas kecil lainnya."}
-{"key":"TEXT_CLSMIN021_00599_SYSTEM_000_31","src":"2e5b4cf044585e81","status":"draft","text":"Quest miner berikutnya bisa diterima dari Adalberta setelah mencapai level 5."}
+{"key":"TEXT_CLSMIN021_00599_SYSTEM_000_31","src":"2e5b4cf044585e81","status":"draft","text":"Quest miner berikutnya tersedia dari Adalberta setelah kamu mencapai level 5."}

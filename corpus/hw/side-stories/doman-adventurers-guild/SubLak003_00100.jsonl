@@ -1,0 +1,107 @@
+{"key":"TITLE","src":"75d22318ec94054b","status":"draft","text":"Lengan Pendek Sang Hukum"}
+{"key":"TEXT_SUBLAK003_00100_SEQ_00","src":"ac798e89a847d6c8","status":"draft","text":"Yozan siap memulai penyelidikan."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_01","src":"78ac7a518f15e99d","status":"draft","text":"Koharu telah menemukan para Lalafell mencurigakan itu, dan sedang membuntuti mereka. Ikuti anggota Doman Adventurers' Guild lainnya ke tempat Koharu bersembunyi, di dekat gerbang tenggara Revenant's Toll."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_02","src":"8e7c8668c617bf08","status":"draft","text":"Koharu menemukan kereta itu dan dua dari empat tersangka. Namun kini muncul pertanyaan: bagaimana membuktikan kesalahan mereka? Setelah mendapat ide cemerlang, Yozan dan Rokka bersandiwara di dekat kedua Lalafell itu. Mereka berpura-pura bahwa grimoire curian itu memuat letak harta karun tersembunyi. Termakan umpan, kedua tersangka lari pergi. Temui Yozan di sebelah timur Camp Revenant's Toll untuk mencegat para penjahat."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_03","src":"261e562af43a7187","status":"draft","text":"Bersembunyi di dalam parit, kamu mengamati empat Lalafell berjalan menuju kemah sambil membawa grimoire curian. Kamu dan Doman Adventurers' Guild menghambur ke arah mereka, dan mengungkapkan bahwa cerita harta karun itu cuma tipuan. Karena naik pitam, pemimpin mereka, Gagarua, menyuruh sekutunya memberi kalian pelajaran. Bicaralah dengannya, dan kalahkan anak buahnya kalau mereka menyerang."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_04","src":"84c0595678ea70f4","status":"draft","text":"Kamu berhasil menghalau komplotan Gagarua. Sekarang bicaralah dengan orangnya sendiri, dan lihat apakah dia mau menyerah baik-baik."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_05","src":"f137466b2c3023af","status":"draft","text":"Begitu menyadari siapa dirimu, Gagarua mengumpulkan sekutunya, lalu memanggil sesuatu dari langit untuk menimpamu. Saat kamu sadar bahwa itu cuma tipuan, para penjahat sudah kabur. Namun karena terburu-buru, mereka meninggalkan grimoire tua itu. Ambil barang bukti yang berharga ini."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_06","src":"1d60dbf601be1054","status":"draft","text":"Kamu telah memungut grimoire yang tertinggal itu. Tunjukkan kepada Yozan."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_07","src":"73b7aa9262436a52","status":"draft","text":"Yozan senang karena kini kamu bisa membersihkan nama Doman Adventurers' Guild, dan memintamu segera menyerahkan grimoire tua itu kepada Slafborn di Revenant's Toll."}
+{"key":"TEXT_SUBLAK003_00100_SEQ_08","src":"2e7d2daecf74bd90","status":"draft","text":"Slafborn menerima grimoire curian itu dengan penuh terima kasih, dan mendengarkan ceritamu yang membebaskan anak-anak dari tuduhan. Yozan menegaskan bahwa mereka semua kini petualang, dan Slafborn menyetujuinya dengan senyum samar di bibir. Dia memandangi anak-anak itu berlari pergi, mungkin mencari quest baru, lalu memintamu membimbing mereka dengan tangan yang lembut dan melindungi mereka dengan lenganmu yang kuat."}
+{"key":"TEXT_SUBLAK003_00100_TODO_00","src":"8ebe2f3fc6d72093","status":"draft","text":"Bicara dengan Koharu."}
+{"key":"TEXT_SUBLAK003_00100_TODO_01","src":"78ee7f18ce00061b","status":"draft","text":"Bicara dengan Yozan."}
+{"key":"TEXT_SUBLAK003_00100_TODO_02","src":"66be69515c28316f","status":"draft","text":"Bicara dengan Gagarua dan kalahkan anak buahnya."}
+{"key":"TEXT_SUBLAK003_00100_TODO_03","src":"59b1e9956a9030dd","status":"draft","text":"Bicara dengan Gagarua."}
+{"key":"TEXT_SUBLAK003_00100_TODO_04","src":"5356053c1926d615","status":"draft","text":"Ambil grimoire tua."}
+{"key":"TEXT_SUBLAK003_00100_TODO_05","src":"78ee7f18ce00061b","status":"draft","text":"Bicara dengan Yozan."}
+{"key":"TEXT_SUBLAK003_00100_TODO_06","src":"535d962b0eba691e","status":"draft","text":"Antarkan grimoire tua kepada Slafborn."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_000","src":"011980410da7e12b","status":"draft","text":"Kak <split(<string(gstr1)>, ,1)>, Koharu sudah menemukan tersangka kita!"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_001","src":"01d62b42434dcf6f","status":"draft","text":"Kereta mereka diparkir di dekat gerbang tenggara. Ayo, kita selidiki. Tapi jangan berisik─jangan sampai mereka tahu kita sudah curiga."}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_010","src":"d124677b62202162","status":"draft","text":"Sudah kubilang aku bakal menemukan mereka!"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_015","src":"54a75506107dfe9e","status":"draft","text":"Kalau mereka bersenjata gimana? Bukannya <italic(1)>kita<italic(0)> juga harus punya senjata?"}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_020","src":"c840f17b2253ac1b","status":"draft","text":"Aku nggak ngerti kenapa Koharu menganggap ini seru. Kita kan harusnya membersihkan nama kita?"}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_030","src":"33325c0d9db5082a","status":"draft","text":"Tuh, kan? Tuh, kan? Itu Lalafell yang kita cari!"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_031","src":"64fe8a2dade118b3","status":"draft","text":"Tapi gimana cara membuktikan mereka pelakunya? Dari sini, kayaknya mereka nggak bawa grimoire-nya. Jangan-jangan disembunyikan di kereta?"}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_032","src":"09e001acedd001d3","status":"draft","text":"Bisa juga dibawa yang dua lagi. Atau mungkin...kita salah orang."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_033","src":"aaff64319e3f0551","status":"draft","text":"Kayaknya aku punya ide buat mencari tahu. Rokka, kau bisa ikut main?"}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_034","src":"6525feddb93873d2","status":"draft","text":"Sudah dengar soal toko Rowena? Katanya ada yang mencuri grimoire dari sana!"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_035","src":"96eb1bf1d3e9f031","status":"draft","text":"Itu sih kabar basi! Kayaknya mereka malah sudah berhenti mencari pencurinya. \\<menghela napas> Sayang banget. Padahal aku mau grimoire itu buatku sendiri."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_036","src":"e6e8cb0d8a4ed590","status":"draft","text":"Kenapa? Karena di dalamnya ada letak harta─"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_037","src":"0b1f1718eb21a67e","status":"draft","text":"Ssst! Kau mau <italic(1)>semua orang<italic(0)> tahu soal emas dan permata yang terkubur itu!? Terus senjatanya gimana, hah?"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_038","src":"4616e2fe60fcc0a4","status":"draft","text":"Katanya senjata itu lebih kuat dari punya Kekaisaran! Aku sudah susah payah mencari tahu kalau harta karunnya ada di Camp Revenant's Toll, tapi sekarang nggak bakal <italic(1)>pernah<italic(0)> ketemu..."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_039","src":"bc932e9134d948dc","status":"draft","text":"Yah, memang nggak bakal, kalau tanpa grimoire-nya. Jadi kenapa nggak menyerah saja selagi sempat?"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_040","src":"cf5c9bb800b75356","status":"draft","text":"Kaudengar itu? Kata bocah itu, ada emas, perak, dan senjata di kemah tua itu! Ohoho, bayangkan betapa senangnya bos mendengar ini! Ayo, cepat!"}
+{"key":"TEXT_SUBLAK003_00100_LILINA_000_041","src":"cc8b0773e235bd5b","status":"draft","text":"Aku bangun! Aku ba... Hah? Kau pergi ke mana?"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_042","src":"5f2f77dbb625bc4c","status":"draft","text":"Ayo bergerak, Adikku! Buang-buang waktu saja!"}
+{"key":"TEXT_SUBLAK003_00100_LILINA_000_043","src":"25c10be270162eac","status":"draft","text":"T-Tunggu! Aku nggak bisa lari secepat kau!"}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_044","src":"9d30ac2b604f072c","status":"draft","text":"Hebat banget tadi, Yozan! Kalau mereka memang pelakunya, mereka pasti muncul di kemah bawa grimoire-nya."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_045","src":"98e4dc2460abb808","status":"draft","text":"Dan kalau dua yang lain sama saja dengan mereka berdua, harusnya gampang menangkapnya."}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_046","src":"6d891103e274258f","status":"draft","text":"Untunglah! Kukira bakal ketemu penjahat kelas kakap, tapi mereka sih, bayi burung kuda saja nggak bakal takut."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_047","src":"d7197f92130efd86","status":"draft","text":"Sekarang tinggal mendahului mereka ke Camp Revenant's Toll. Dari cara mereka termakan umpan tadi, kayaknya waktu kita nggak banyak. Ayo cepat!"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_050","src":"d7f784db5b2b3346","status":"draft","text":"Koharu, yakin itu mereka?"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_055","src":"828dc60b6addd814","status":"draft","text":"Kami jago menyelinap tanpa ketahuan, tapi nggak di tengah kota juga! Kalau nggak hati-hati banget, nanti Pak Slafborn melihat kami..."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_060","src":"0edb522d368d000f","status":"draft","text":"Seru ya, melihat Koharu dan Yozan kerja sama?"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_070","src":"39eac6ab955df0c8","status":"draft","text":"Kuharap mereka menyerah baik-baik. Tapi kalau nggak, Kakak yang harus membereskan mereka, Kak <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_071","src":"467861ec84a3c313","status":"draft","text":"Emas, permata, senjata... Semua tersembunyi di tempat rongsokan ini, tempat yang takkan pernah terpikir oleh siapa pun."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_072","src":"ac63c8773332dd32","status":"draft","text":"Kurasa akan kuambil semuanya. Garlemald meluluhlantakkan tanah airku, maka akan kupakai kekayaan itu untuk membangunnya kembali. Dan senjatanya, oh, akan kupakai untuk menjadikan dunia ini milikku!"}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_073","src":"ed4fe127e0ca5fe0","status":"draft","text":"Dari segala rahasia kuno yang kukira tersimpan dalam grimoire ini, letak harta karun bukan salah satunya..."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_074","src":"39e0e03b738743bb","status":"draft","text":"Yah, ini cuma soal tahu harus melihat ke mana. Katakan─bagaimana membacanya? Ada sandinya? Atau harus pakai semacam mantra?"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_075","src":"0825d9082ac01257","status":"draft","text":"Eh... Pertanyaan bagus! Begitu aku tahu jawabannya, pasti langsung kuberi tahu!"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_076","src":"fa6116a26439f245","status":"draft","text":"APA!? Dasar badut! Kenapa tidak terpikir olehmu untuk mencari tahu!?"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_077","src":"40bb34f8b47c779e","status":"draft","text":"Uh! A...aku minta maaf, Gagarua, waktu itu rasanya nggak penting!"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_078","src":"e784cebcdecee6bf","status":"draft","text":"(-Gagarua-)Kurang aja─ Hm? Sedang apa mereka...?<br>Sana main di tempat lain. Orang dewasa sedang bekerja di sini, Nak."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_079","src":"8643fc32a8e0355e","status":"draft","text":"Kami bukan anak-anak─kami Doman Adventurers' Guild! Kami datang buat menangkap kalian karena mencuri grimoire dari toko Rowena!"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_080","src":"c26b3103256977dc","status":"draft","text":"Oh, oh! Gagarua, itu anak-anak yang membicarakan harta karunnya! <italic(1)>Mereka<italic(0)> pasti tahu cara membaca grimoire-nya."}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_082","src":"058ca55902e30de6","status":"draft","text":"Kalian berdua kena tipu. <italic(1)>Sudah<italic(0)> kuduga ada yang nggak beres."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_083","src":"0f15cc772f0c37f9","status":"draft","text":"(-Gagarua-)Dasar sepasang kepala udang!"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_084","src":"be43c42a3933be8c","status":"draft","text":"(-Gagarua-)Tak ada yang boleh mempermainkan Gagarua, dengar!? Tak seorang pun! Akan kita beri bocah-bocah ini pelajaran menyakitkan karena mencampuri urusan orang! Ayo, panggil <italic(1)>benda<italic(0)> itu!"}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_085","src":"cb7653b769176c60","status":"draft","text":"Benda ap─ Oh, yang itu. Nggak ada di sini."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_086","src":"edd5ab22016c8081","status":"draft","text":"(-Gagarua-)...Kenapa begitu?"}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_087","src":"c705ce721ee60372","status":"draft","text":"Kau sendiri yang menyuruhnya pergi, Gagarua. Katamu dia terlalu menarik perhatian."}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_088","src":"c9711b61513fc7f4","status":"draft","text":"\\<menghela napas> ...Jadi <italic(1)>kami<italic(0)> lagi yang kebagian kerja kotornya?"}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_090","src":"9dd6db49793ee71f","status":"draft","text":"Wuih, ini mendebarkan banget!"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_095","src":"d7f884555344fc8f","status":"draft","text":"Di Doma kami belajar menunggu tanpa suara dan tanpa terlihat. Tapi Yozan nggak pernah sejago kami... "}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_100","src":"7ff67edcf02f28e9","status":"draft","text":"Menunggu penjahatnya sih gampang, tapi kalau mereka sudah datang, kita harus apa?"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_110","src":"39910e2a6db2c6ad","status":"draft","text":"<italic(1)>Satu<italic(0)> orang melawan ketiga anak buahku? Hah! Peluangmu cuma setipis...setipis peluang mammet di neraka!"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_120","src":"e7ea4537c71238d5","status":"draft","text":"Lakukan saja seperti waktu melawan Kak Boulder, Kak <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_125","src":"d44f3b1f302a3d46","status":"draft","text":"Mereka kuserahkan ke Kakak, Kak <split(<string(gstr1)>, ,1)>. Tapi suatu hari nanti, akan kutunjukkan apa yang diajarkan Kak Yda kepadaku!"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_130","src":"0a2efe24da936e14","status":"draft","text":"Kayaknya ini nggak adil. Boleh kami bantu? Dari belakang sini saja, maksudku."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_135","src":"d45669474eb09674","status":"draft","text":"Kalau Kakak terluka, nanti kusembuhkan, Kak <split(<string(gstr1)>, ,1)>! Tapi nanti. Kalau aku sudah punya ramuan."}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_140","src":"a3e97d57c12733e9","status":"draft","text":"Demi the Twelve, dari mana bocah-bocah itu mendapat pelindung sesakti ini!?"}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_141","src":"f599802191055c3c","status":"draft","text":"Rasanya aku pernah melihat orang ini... Tunggu! Cepat, semuanya, kemari!"}
+{"key":"TEXT_SUBLAK003_00100_BABARA_000_142","src":"c09f1d19b6ecd640","status":"draft","text":"Pantas saja kita kalah telak─itu <string(gstr1)>, pahlawan para Scion!"}
+{"key":"TEXT_SUBLAK003_00100_WAWATON_000_143","src":"27bde6e3a8c19b71","status":"draft","text":"Maksudmu, orang yang sudah menghajar segerombolan primal, dan meremukkan senjata kekaisaran...ehm, Ultimatum Weapon itu, sampai berkeping-keping!?"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_144","src":"d017a4ef83cf8677","status":"draft","text":"Jasa-jasanya, dan kenapa dia bersama anak-anak itu, kita bahas nanti, Wawaton! Babara, Lilina, lakukan seperti yang sudah kita latih!"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_145","src":"bdc771d334ba0c09","status":"draft","text":"Ehem... Salam, Scion! Ya, kami tahu betul siapa kau. Tapi dengarlah─kau takkan menambahkan nama <italic(1)>kami<italic(0)> ke daftar musuhmu yang tumbang! Kalian siap, kawan-kawan?"}
+{"key":"TEXT_SUBLAK003_00100_GAGARUA_000_146","src":"9ca93e93739e4451","status":"draft","text":"Seperti para leluhur kami, kami menguasai seekor binatang bersayap, yang kekuatannya begitu dahsyat hingga sanggup membelah primal dan membuat orang gagah merengek-rengek! Wahai Valefor yang perkasa, kami memanggilmu dengan doa─turunlah dari langit, dan musnahkan musuh kami!"}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_147","src":"720924d9e11b49e8","status":"draft","text":"...Bukannya harusnya terjadi sesuatu?"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_148","src":"8564449015f74154","status":"draft","text":"Sial, mereka kabur!"}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_149","src":"426c165d1b8ea176","status":"draft","text":"Hei! Itu mereka. Ternyata larinya cepat juga, ya?"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_150","src":"38c08a5dd77ec974","status":"draft","text":"Aneh banget rombongan itu! Tapi mereka melupakan satu hal─grimoire-nya!"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_160","src":"46543aac724731c2","status":"draft","text":"Ayo, Kak <split(<string(gstr1)>, ,1)>─hajar mereka!"}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_165","src":"979653850bcda387","status":"draft","text":"Wah! Kakak mengalahkan mereka lebih cepat daripada waktu melawan Kak Boulder, Kak <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_170","src":"cfee62685fcb696b","status":"draft","text":"Perasaanku bilang ini belum selesai..."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_175","src":"7d14922036cedc8e","status":"draft","text":"Mereka lebih jago ngomong soal bertarung daripada bertarung beneran..."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_180","src":"3178c6f17b045e66","status":"draft","text":"Kak <split(<string(gstr1)>, ,1)>, ambil grimoire-nya."}
+{"key":"TEXT_SUBLAK003_00100_KOHARU_000_185","src":"81ca868675dca56c","status":"draft","text":"Kayaknya mereka seru. Semoga kapan-kapan aku bisa ngobrol sama mereka lagi."}
+{"key":"TEXT_SUBLAK003_00100_SHIUN_000_190","src":"3f5da92e396d910d","status":"draft","text":"Mereka langsung lari terbirit-birit waktu tahu siapa Kakak, Kak <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_SUBLAK003_00100_ROKKA_000_195","src":"9c5a3eff8c2be1f6","status":"draft","text":"Mereka berempat itu hubungannya apa, ya..."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_200","src":"2bebfd95699e4101","status":"draft","text":"Hah! Grimoire-nya sudah ada, jadi tinggal kita tunjukkan ke Pak Slafborn dan ceritakan kejadiannya! Ayo, tunggu apa lagi?"}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_210","src":"3547e0d14ddf54de","status":"draft","text":"Apa kata anak-anak Doma itu?"}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_211","src":"73839770af53fc27","status":"draft","text":"Anak-anak itu dan grimoire-nya? Jadi kekhawatiranku benar, mereka yang mencurinya, ya?"}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_212","src":"492192b1db362d93","status":"draft","text":"Gagarua? Tidak, aku tak kenal nama itu. Tapi kalau katamu dia dan komplotannya yang bersalah, aku percaya. Akan kulaporkan kepada guild, dan kupastikan kita semua mewaspadai gerombolan itu."}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_213","src":"6b2fd42cb319ba72","status":"draft","text":"Nah, kalian boleh menganggap diri kalian bebas dari tuduhan. Kalian merebut kembali grimoire itu berikut nama baik kalian. Itu menunjukkan betapa beraninya kalian, anak-anak."}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_214","src":"2abb5d1c4ddf75e0","status":"draft","text":"Pak Slafborn, kami <italic(1)>bukan<italic(0)> anak-anak!"}
+{"key":"TEXT_SUBLAK003_00100_YOUZAN_000_215","src":"3aff613551343364","status":"draft","text":"Kami Doman Adventurers' Guild! Sebentar lagi seluruh dunia bakal kenal nama kami, dan suatu hari nanti, kami bakal lebih terkenal dari Kak <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_216","src":"632189b02b2dee2e","status":"draft","text":"Lebih terkenal dari <split(<string(gstr1)>, ,1)>, ya? Yah, kutunggu hari itu."}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_217","src":"687c82972711c087","status":"draft","text":"Nah, sebagai sesama petualang, kuucapkan: kerja bagus! Hari ini kalian telah bersikap terhormat, kawan-kawan!"}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_218","src":"9f51b9a69246ffc5","status":"draft","text":"Mereka tumbuh jadi orang-orang pemberani, ya? Tapi mereka masih muda belia─sedang tumbuh, tapi belum dewasa."}
+{"key":"TEXT_SUBLAK003_00100_SLAFBORN_000_219","src":"a1476919dd634add","status":"draft","text":"Mereka butuh tangan lembut yang membimbing, dan lengan kuat yang melindungi. Kumohon, Kawan, jadilah itu bagi mereka."}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_000","src":"3055f3bb6841905c","status":"draft","text":"Siapa pun yang menghadang Gagarua pasti tumbang!"}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_010","src":"1620946c483f3f8b","status":"draft","text":"Hmph. Kau lumayan jago bertarung, itu kuakui."}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_020","src":"07bb461f8c9b16b1","status":"draft","text":"Demi para dewa, <italic(1)>siapa<italic(0)> kau ini!?"}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_040","src":"e290b76e5cbe616d","status":"draft","text":"Lilina! Oi, Lilina! Aku kesakitan, nih!"}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_050","src":"f40f0516782d8da2","status":"draft","text":"\\<terengah> Capek banget, sialan..."}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_060","src":"45b6ab524e722225","status":"draft","text":"Hm? Kita lagi ap─ Oh, iya!"}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_070","src":"a02ee1971df609ea","status":"draft","text":"Aduh! Bakal benjol, nih..."}
+{"key":"TEXT_SUBLAK003_00100_BALLOON_000_080","src":"bdecdd7693210993","status":"draft","text":"Hrnnnggg!<br>...Oooh, aku tumbang, aku tumbang..."}

@@ -1,0 +1,103 @@
+{"key":"TITLE","src":"65ae846f451d4af3","status":"draft","text":"Pengampunan"}
+{"key":"TEXT_JOBDRK600_02064_SEQ_00","src":"623a96bc3ccd4bf2","status":"draft","text":"Anehnya, kali ini Sid tampak damai."}
+{"key":"TEXT_JOBDRK600_02064_SEQ_01","src":"627b79fd638bbce1","status":"draft","text":"Surat Countess Ystride akhirnya tiba. Kamu, Sidurgu, dan Rielle harus menemuinya di Coerthas Western Highlands, supaya pengadilan lewat duel kalian bisa digelar jauh dari mata orang. Sebelum kalian berangkat, Sidurgu berkata bahwa Rielle ingin menyampaikan sesuatu."}
+{"key":"TEXT_JOBDRK600_02064_SEQ_02","src":"fb47281e05ef6b2a","status":"draft","text":"Saat Rielle berterima kasih atas waktu yang kalian lewati bersama, kamu tertegun melihat betapa dia telah berubah. Gadis pendiam dan bersahaja yang dulu kamu temui kini telah tumbuh pesat, ditempa oleh perjalanan dan oleh para kesatria yang menjaganya. Sidurgu tampaknya juga melihatnya, dan memandang gadis itu dengan rasa hormat yang baru. Karena tak ada lagi yang perlu dibicarakan, dia mengajakmu pergi bersama ke Twinpools dan menuntaskan semuanya."}
+{"key":"TEXT_JOBDRK600_02064_SEQ_03","src":"549a91f67fa40830","status":"draft","text":"Haus akan pengampunan lewat kematian putrinya, Countess Ystride segera membuang segala kepura-puraan dan memerintahkan gelombang demi gelombang Temple Knight membunuh Rielle. Akhirnya dia mencoba melakukannya sendiri, tetapi kamu dan Sidurgu berhasil melumpuhkannya dan membunuh kesatria yang tersisa. Sang dark knight sudah siap menebasnya juga, tetapi mengurungkannya, sebab apa pun kejahatannya, dia tetap ibu Rielle. Namun sang countess menyatakan takkan pernah berhenti memburu gadis itu, sebab itulah kehendak sang Fury.<br><br>Mungkin, di suatu sudut hatinya, dia tahu bahwa akhirnya hanya bisa begini. Rielle melangkah maju dan berkata kepada Ystride bahwa dia akan mendoakannya untuk terakhir kali, supaya dia menemukan kedamaian di aula Halone. Dengan berat hati Sidurgu menyiapkan pedangnya sekali lagi, dan Rielle mulai membacakan doa terakhir bagi ibunya. Saat bilah pedang menyentuh lehernya, Ystride menatap putrinya, dan sesaat, kebencian yang selama ini melahapnya lenyap tanpa bekas... Beberapa saat kemudian, Rielle hanya berkata bahwa kalian akan kembali ke Ishgard. Setelah memandang ibunya untuk terakhir kali, dia berbalik dan melangkah pergi."}
+{"key":"TEXT_JOBDRK600_02064_SEQ_04","src":"2ee4557aab7b4cf0","status":"draft","text":"Pada akhirnya, rupanya Rielle lebih suka tetap bersama Sidurgu─asalkan dia terus lebih jujur kepadanya. Sidurgu menjawab ultimatum itu dengan gayanya yang biasa, dan kamu tertawa bersama Rielle. Keduanya berniat tinggal di Ishgard untuk sementara, sebab pasti ada orang lain yang membutuhkan bantuan mereka. Tetapi demi siapakah kamu akan berdiri? Demi teman-temanmu? Demi Eorzea? Atau mungkin, demi dia yang ada di dalam dirimu, yang selalu menunggu untuk mengambil alih kendali...<br><br>※Quest dark knight berikutnya tersedia dari Sidurgu setelah kamu menyelesaikan quest skenario utama “Di Ujung Takdir”."}
+{"key":"TEXT_JOBDRK600_02064_TODO_00","src":"a414594187900932","status":"draft","text":"Bicara dengan Rielle."}
+{"key":"TEXT_JOBDRK600_02064_TODO_01","src":"797f6a25c510568d","status":"draft","text":"Temui Sidurgu di Twinpools."}
+{"key":"TEXT_JOBDRK600_02064_TODO_02","src":"88b202f906501b5f","status":"draft","text":"Bicara dengan Sidurgu di Ishgard."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_000","src":"dcf5c85e1cd8f0a9","status":"draft","text":"Surat Countess Ystride tiba waktu kau pergi. Kita harus menemuinya di dataran tinggi barat─jauh dari mata orang."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_001","src":"fbe16809715abc14","status":"draft","text":"Dia sudah bersusah payah menyembunyikan perbuatan suaminya, jadi tak heran dia lebih suka menyelesaikan ini diam-diam."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_002","src":"e9ab04f6b635a52a","status":"draft","text":"<split(<string(gstr1)>, ,1)>, a...aku tak tahu apa yang menunggu kita di sana."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_003","src":"5c767db2b23b5df4","status":"draft","text":"Tapi kalau terjadi sesuatu padaku...tolong jaga Rielle."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_004","src":"3d7b00ab2ea93e97","status":"draft","text":"Baiklah, kalau begitu. Sepertinya dia ingin bicara denganmu sebelum kita berangkat."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_010","src":"b20b0b9f844feddc","status":"draft","text":"Rielle ingin bicara denganmu sebelum kita berangkat ke dataran tinggi barat."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_020","src":"4cad43aa5c9770e6","status":"draft","text":"Kami takkan sampai sejauh ini tanpa kamu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_021","src":"596bc1bdcba4cdf2","status":"draft","text":"Aku ingin kamu tahu, aku sungguh bersyukur atas waktu yang kita lewati bersama."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_022","src":"bc5dcdff00e40d67","status":"draft","text":"Kamu, Sidurgu, dan Fray mengajariku banyak hal tentang dunia. Tentang apa artinya bertarung demi orang lain...dan apa artinya bertarung demi diri sendiri."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_023","src":"a0af99a694282327","status":"draft","text":"Kita akan menuntaskan ini bersama-sama. Kita bertiga."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_024","src":"2e01122686f506ea","status":"draft","text":"...Tak ada lagi yang perlu dikatakan."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_025","src":"a6d4648ba01a7f79","status":"draft","text":"Ke Twinpools, kalau begitu. Jangan biarkan sang countess menunggu."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_030","src":"746dc3a47787e0da","status":"draft","text":"Jangan lalai bersiap-siap. Aku ragu para Temple Knight mau membiarkan kita kembali mengambil perbekalan."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_035","src":"555c12bd9d6be0fd","status":"draft","text":"...Aku siap bertemu dengannya."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_040","src":"9e8c99ea1418f544","status":"draft","text":"Berapa banyak orang ya, yang akan dia bawa untuk membunuh si “makhluk laknat”..."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_050","src":"0bbe5ffe12ef1ada","status":"draft","text":"Kelihatannya kita terlalu cepat. Yah, aku juga tak punya urusan mendesak di tempat lain... Mau beristirahat sejenak denganku, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_051","src":"e4ae76f92078ff1d","status":"draft","text":"Kalian datang. Keputusan yang bijak."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_052","src":"6b3ccc316f2d93f5","status":"draft","text":"Matamu mata dia. Hidungnya, bibirnya..."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_053","src":"2aa268abcc020206","status":"draft","text":"Setiap kali kupandang kau, makin banyak dia yang kulihat. Dan itu membuatku <italic(1)>muak<italic(0)>."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_054","src":"c333357968a8c914","status":"draft","text":"Rielle bukan ayahnya!"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_055","src":"baf116e3977b8a38","status":"draft","text":"Kau tak berhak menghukumnya karena perbuatan ayahnya!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_056","src":"2a1cea11f0385d00","status":"draft","text":"Siapa kau berani menghakimiku!? Aku <italic(1)>sangat<italic(0)> berhak!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_057","src":"b4c2e3afaf2e9409","status":"draft","text":"Akulah yang melahirkan monster itu ke dunia ini, dan demi sang Fury, akan kukirim ia ke neraka ketujuh!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_058","src":"98e5c6a51aa4dddf","status":"draft","text":"Kalau kalian begitu sayang kepadanya, ikuti saja ia ke sana!"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_059","src":"da70b0f14adaba0e","status":"draft","text":"Sekarang cuma ada kita─tak ada orang lain. Ingat conjury Fray."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_060","src":"2b060c00b2f31579","status":"draft","text":"Lindungi kami, dan kami akan melindungimu."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_061","src":"81cb77b3004d60c6","status":"draft","text":"Baiklah, kalau begitu."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_101","src":"8c65ff7d7f7157af","status":"draft","text":"Terkutuk kau! Minggir...minggir dari jalanku!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_102","src":"6d3d14682a136103","status":"draft","text":"Kenapa!? Kenapa!?"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_103","src":"3e86851129171ff1","status":"draft","text":"Kenapa kalian begitu peduli pada nasib makhluk itu!?"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_104","src":"5d05d40ccf187cea","status":"draft","text":"...Kau bukan orang pertama yang bertanya begitu kepadaku."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_105","src":"0565f53838d5236b","status":"draft","text":"Dulu, mungkin kau bisa mengerti..."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_106","src":"05c353ad2a52d406","status":"draft","text":"Apa pun dirimu─apa pun yang telah kaulakukan─kau tetap ibunya."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_107","src":"3030b5d338d4b6a4","status":"draft","text":"Pergilah. Kita takkan bertemu lagi."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_108","src":"98c5d8fd6a24f8d8","status":"draft","text":"...Oh, kita akan bertemu. <italic(1)>Pasti<italic(0)>, kesatria! Kujanjikan itu kepadamu!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_109","src":"e495586c4809a01e","status":"draft","text":"Akan kukejar kalian sampai ke ujung dunia, kalau perlu. Selama dia...selama <italic(1)>makhluk itu<italic(0)> hidup, aku harus!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_000_110","src":"aa19bdb0924b3458","status":"draft","text":"Tidakkah kau <italic(1)>lihat<italic(0)>, bodoh!? Sang Fury menghendakinya! <italic(1)>Sang Fury menghendakinya<italic(0)>!"}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_112","src":"c68cc33209ca239a","status":"draft","text":"Betapa besar cinta Ibu kepada-Nya. Jauh lebih besar daripada cinta Ibu kepadaku selama ini."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_113","src":"a08ef92ed9bff29a","status":"draft","text":"Lama sekali aku berdoa memohon ampun. Aku berdoa supaya Ibu merengkuhku dan memelukku seperti dulu..."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_114","src":"c9258596d6d886ea","status":"draft","text":"Tapi aku tahu itu takkan pernah terjadi."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_115","src":"08718366c9f100f4","status":"draft","text":"...Aku akan mendoakan Ibu, supaya Ibu menemukan kedamaian di aula-Nya."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_116","src":"457f6bf294d14adc","status":"draft","text":"Ya Halone, terimalah dari kami perempuan ini, hamba-Mu yang rendah hati. Angkatlah dia ke haribaan-Mu dan anugerahilah dia kemuliaan abadi..."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_117","src":"3359d2d9cfd908fa","status":"draft","text":"...Jadi sekarang bagaimana?"}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_118","src":"4210c4e4c10cc053","status":"draft","text":"Kita kembali ke Ishgard."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_119","src":"9ebb1b25f9e985eb","status":"draft","text":"Bersama-sama."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_120","src":"dda13d5d62da5233","status":"draft","text":"...Kalau itu maumu."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_130","src":"64ebd18fce191f3f","status":"draft","text":"Maka runtuhlah House Caulignont..."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_140","src":"0c56c6e2c7d4c578","status":"draft","text":"Kalau diingat lagi, semuanya terasa begitu sederhana..."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_141","src":"994d476ae3333b56","status":"draft","text":"Begitu aku berhenti mencari jawabannya, ternyata ia ada di situ."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_142","src":"66d3432323259099","status":"draft","text":"Semua amarah itu, semua murka itu...lahir dari hasrat menggebu untuk melindungi apa yang paling kita sayangi."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_143","src":"ab4517d2c4714f90","status":"draft","text":"...Jadi kamu masih setia pada jalanmu, ya."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_144","src":"04f7df6be8ed052d","status":"draft","text":"...Dan padamu, kalau kau mau menerimaku."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_145","src":"7d3c84296aba1cb0","status":"draft","text":"Kamu harus lebih banyak bicara denganku. Dan mendengarkan..."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_146","src":"aa9fc51a60adb260","status":"draft","text":"Aku tidak tahan kalau sepi, tahu."}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_000_147","src":"c799fb116da210fc","status":"draft","text":"Tak perlu malu berbagi beban, Sid. Kita bisa memikulnya bersama─demi diri kita, dan demi orang lain."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_148","src":"81cb77b3004d60c6","status":"draft","text":"Baiklah, kalau begitu."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_149","src":"02d991a6a8e65169","status":"draft","text":"Kami berdua akan baik-baik saja, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_150","src":"0c5da72868c79586","status":"draft","text":"Mungkin ada orang lain yang tahu soal darah Rielle...tapi kalau mereka datang, kami akan siap."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_151","src":"fc8895fad624c52b","status":"draft","text":"Memang, kami bisa saja meninggalkan Ishgard, tapi itu berarti membiarkan rakyat di bawah belas kasihan para penguasa. Aku tak bisa melakukannya sekarang...dan kurasa Rielle juga tidak."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_152","src":"452a6485fd96978d","status":"draft","text":"Kita semua butuh perjuangan, <split(<string(gstr1)>, ,1)>. Jadi apa perjuanganmu? Demi siapa kau akan berdiri?"}
+{"key":"TEXT_JOBDRK600_02064_Q1_000_153","src":"8c43637a6a2fe819","status":"draft","text":"Demi siapa kamu akan berdiri?"}
+{"key":"TEXT_JOBDRK600_02064_A1_000_154","src":"567da8edca4a2412","status":"draft","text":"Demi teman-temanku."}
+{"key":"TEXT_JOBDRK600_02064_A1_000_155","src":"bcf4d3d1e8a0a8fb","status":"draft","text":"Demi Eorzea."}
+{"key":"TEXT_JOBDRK600_02064_A1_000_156","src":"0a98987c46b33e19","status":"draft","text":"Demi diriku sendiri."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_160","src":"b634eea181940995","status":"draft","text":"Maka berdirilah."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_165","src":"f8c8c43b421234dd","status":"draft","text":"...Ia menggeliat di dalam dirimu, rindu ingin bebas."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_166","src":"7fc9b0fa63c1bc9d","status":"draft","text":"Lihatlah ke dalam hatimu dan putuskan kau ingin menjadi orang seperti apa. Tapi camkan ini, <split(<string(gstr1)>, ,1)>. Tanpa api, jurang itu akan menelanmu."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_170","src":"9d9cb4ea26b7e0a5","status":"draft","text":"Menempuh jalan ini berarti menderita. Berkorban. Keadilan tak menuntut kurang dari itu."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_171","src":"ed7855200608bbb0","status":"draft","text":"Tapi jangan pernah kita lupakan kenapa kita memilih menempuhnya."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_000_172","src":"1e2e6809872f2903","status":"draft","text":"...Demi para dewa, moogle-moogle itu ternyata ada benarnya, ya?"}
+{"key":"TEXT_JOBDRK600_02064_SYSTEM_000_500","src":"d23fc40c7272d2d1","status":"draft","text":"Rangkaian quest dark knight FINAL FANTASY XIV: Heavensward berakhir di sini. Untuk menjalankan rangkaian quest berikutnya, kamu harus memenuhi syarat berikut:"}
+{"key":"TEXT_JOBDRK600_02064_SYSTEM_000_501","src":"4d2368e123f531f1","status":"draft","text":"※Sudah menyelesaikan quest skenario utama “Di Ujung Takdir”."}
+{"key":"TEXT_JOBDRK600_02064_SYSTEM_000_502","src":"9739ed01590c3543","status":"draft","text":"Setelah itu, quest dark knight berikutnya tersedia dari Sidurgu."}
+{"key":"TEXT_JOBDRK600_02064_QIB_001_TODO_1","src":"6f76da92f1b4ff3c","status":"draft","text":"Lindungi Rielle!"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_BATTLETALK_00","src":"ba2f59d07f8548d1","status":"draft","text":"Rielle!? Di mana kau!? RIELLE!"}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_BATTLETALK_00","src":"0e92d55ea1006f67","status":"draft","text":"Sid! Aku tak bisa, aku..."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_01","src":"12e1924c1bd51cfa","status":"draft","text":"Majulah, kesatria Ishgard yang gagah berani! Sang Fury menjaga dan melindungi kalian!"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_BATTLETALK_01","src":"e9827d07c9de23cd","status":"draft","text":"Katanya pertarungan yang adil..."}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_BATTLETALK_02","src":"8ded8e3e5ce0fce9","status":"draft","text":"Rielle, <split(<string(gstr1)>, ,1)>─tetap di dekatku!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_02","src":"194e202833e9aaa1","status":"draft","text":"Jangan gentar di hadapan kaum bidah! Maju, kataku! Maju!"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_BATTLETALK_03","src":"0db6f2c0d21b4dda","status":"draft","text":"Sebenarnya berapa banyak yang dia bawa!?"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_BATTLETALK_04","src":"eb8aeb07d18643b6","status":"draft","text":"Bertahan di tempat! Biarkan mereka yang datang!"}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_BATTLETALK_01","src":"9fec13b4b8b32e93","status":"draft","text":"Tidak... Jangan lagi. Cukup!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_03","src":"6dcd3ee830bce2b1","status":"draft","text":"Maju! Bawakan aku kepalanya! Sang Fury menghendakinya!"}
+{"key":"TEXT_JOBDRK600_02064_RIELLE_BATTLETALK_02","src":"14f7c0ad920931ac","status":"draft","text":"Apa Ibu tak punya belas kasihan!?"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_04","src":"0f5a8a29b83177a6","status":"draft","text":"Sudah kubilang jangan pernah memanggilku begitu!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_05","src":"c8cda064cac41f53","status":"draft","text":"Kau sudah diberi kesempatan! Kau bisa saja tetap di selmu!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_06","src":"646a710bf5476bf6","status":"draft","text":"Monster! Makhluk laknat! Kematian adalah belas kasihan bagimu!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_07","src":"65afbcb0f57f468f","status":"draft","text":"Bunuh mereka! Bunuh mereka semua! Kalian semua, serang!"}
+{"key":"TEXT_JOBDRK600_02064_SIDURGU_BATTLETALK_05","src":"19f9f4da48cfb8ec","status":"draft","text":"Kau...takkan...menyakitinya!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_08","src":"e3eed60cfede17c4","status":"draft","text":"Ya Halone, tuntunlah kami menuju kemenangan! Beri aku kekuatan untuk membinasakan makhluk keji ini!"}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_09","src":"64fa83bbf9094c43","status":"draft","text":"Ampunilah dosa-dosaku...karena telah tidur dengan musuh-Mu..."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_10","src":"a8696a57d42b8022","status":"draft","text":"Tolonglah aku...membersihkan jiwaku dari noda ini..."}
+{"key":"TEXT_JOBDRK600_02064_YSTRIDE_BATTLETALK_11","src":"9741c81256d78558","status":"draft","text":"Jatuhkanlah penghakiman-Mu kepadanya! Musnahkan makhluk mengerikan ini!"}

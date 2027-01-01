@@ -1,0 +1,31 @@
+{"key":"TITLE","src":"6331d103cd26f515","status":"draft","text":"Naik ke Empyreum"}
+{"key":"TEXT_AKTKYR103_04172_SEQ_00","src":"933ace8b424ea6e8","status":"draft","text":"Gondelimbaud tampaknya sedang menunggumu."}
+{"key":"TEXT_AKTKYR103_04172_SEQ_01","src":"c58bc664c999a157","status":"draft","text":"Gondelimbaud memberitahumu bahwa sebuah kawasan hunian telah dibangun di Ishgard, dan bahwa Thomelin akan mengantarmu ke sana dari Brume."}
+{"key":"TEXT_AKTKYR103_04172_SEQ_02","src":"9ce9b37042243489","status":"draft","text":"Bersama Thomelin, kamu berangkat menuju Empyreum. "}
+{"key":"TEXT_AKTKYR103_04172_SEQ_03","src":"69a07ac27b2559d1","status":"draft","text":"Setiba di Empyreum, kamu pergi berbicara dengan Highmorn herald."}
+{"key":"TEXT_AKTKYR103_04172_SEQ_04","src":"d891ef603ac4aabb","status":"draft","text":"Setelah mendengar segala hal tentang Empyreum, kamu memutuskan untuk melapor kembali kepada Gondelimbaud."}
+{"key":"TEXT_AKTKYR103_04172_SEQ_05","src":"2db12502e69bf96a","status":"draft","text":"Menurut Gondelimbaud, warga Ishgard tak sabar menyambut para petualang di Empyreum. Kamu memutuskan untuk berbicara dengan resident caretaker untuk mengetahui rinciannya."}
+{"key":"TEXT_AKTKYR103_04172_TODO_00","src":"e48c0e42074b1247","status":"draft","text":"Bicara dengan Thomelin, lalu pergi ke Empyreum."}
+{"key":"TEXT_AKTKYR103_04172_TODO_01","src":"e48c0e42074b1247","status":"draft","text":"Bicara dengan Thomelin, lalu pergi ke Empyreum."}
+{"key":"TEXT_AKTKYR103_04172_TODO_02","src":"d2df5133a3ef5c35","status":"draft","text":"Bicara dengan Highmorn herald."}
+{"key":"TEXT_AKTKYR103_04172_TODO_03","src":"c8cf6d86f05b3b3a","status":"draft","text":"Lapor kembali kepada Gondelimbaud di aetheryte plaza."}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_000","src":"24aabdd6b2ca0b1a","status":"draft","text":"Ah! <split(<string(gstr1)>, ,1)>! Saya sudah menantikan kedatangan Anda."}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_001","src":"d7fb5e3e5c199c2d","status":"draft","text":"Begini, setelah Anda membantu mengakhiri Dragonsong War, kami bekerja keras membangun kembali kota ini."}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_002","src":"5c095c7d51608246","status":"draft","text":"Dan berkat bantuan para pengrajin yang tak terhitung jumlahnya, upaya kami memulihkan kejayaan Firmament akhirnya rampung!"}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_003","src":"7b06786fb193e3f1","status":"draft","text":"Bahkan, House Dzemael mengumpulkan regu tukang batu yang begitu terampil dan cekatan, sampai mereka sanggup menyelesaikan satu kawasan yang sama sekali baru!"}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_004","src":"3621addee4720d01","status":"draft","text":"Namanya “Empyreum,” dan kawasan ini dibangun sebagai hunian bagi para petualang dari seluruh negeri."}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_005","src":"15addb3e74c7d1e6","status":"draft","text":"Kata-kata takkan sanggup melukiskan kemegahannya, jadi saya meminta Thomelin mengantar Anda ke sana supaya Anda bisa melihatnya sendiri. Temuilah dia di Brume kalau Anda sempat!"}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_010","src":"8772a03f5d54a466","status":"draft","text":"Thomelin akan mengantar Anda ke Empyreum. Temuilah dia di Brume kalau Anda sempat!"}
+{"key":"TEXT_AKTKYR103_04172_THOMELIN_000_020","src":"4288339255c35b2d","status":"draft","text":"Oh, astaga! Penyelamat Ishgard! Barangkali Anda tertarik pada Empyreum? Kalau begitu, tak perlu berkata apa-apa lagi─saya sendiri yang akan mengantar Anda ke sana!"}
+{"key":"TEXT_AKTKYR103_04172_THOMELIN_000_021","src":"7de66de6d0584a3c","status":"draft","text":"Oh, <if(gnum4,Nona,Tuan)>! Anda kembali memberi kami kehormatan dengan kehadiran Anda! Barangkali Anda tertarik pada Empyreum? Kalau begitu, tak perlu berkata apa-apa lagi─saya sendiri yang akan mengantar Anda ke sana!"}
+{"key":"TEXT_AKTKYR103_04172_THOMELIN_000_022","src":"5858407692de5c86","status":"draft","text":"Dan jangan khawatir: sang herald pasti dengan senang hati menjawab pertanyaan apa pun dari Anda."}
+{"key":"TEXT_AKTKYR103_04172_Q1_000_000","src":"fc11fe665fc2068f","status":"draft","text":"Menuju Empyreum?"}
+{"key":"TEXT_AKTKYR103_04172_CARETAKER04172_000_030","src":"7d110b607057a09a","status":"draft","text":"Selamat datang di Empyreum! Seiring majunya upaya pemulihan kami, pekerjaan itu akhirnya meluas hingga terbangunlah secuil surga di bumi ini."}
+{"key":"TEXT_AKTKYR103_04172_CARETAKER04172_000_031","src":"8f994673e65a1def","status":"draft","text":"Kami berutang budi kepada sekian banyak petualang seperti Anda yang membantu mengakhiri Dragonsong War─dan sebagai tanda terima kasih, kami ingin menyediakan tempat yang bisa Anda sebut rumah di Ishgard ini."}
+{"key":"TEXT_AKTKYR103_04172_CARETAKER04172_000_032","src":"51c8bf5ff1d1f3ad","status":"draft","text":"Tentu saja, kami tetap memungut biaya sekadarnya untuk plot tanah atau apartemen yang Anda beli, tetapi ketahuilah bahwa gil Anda akan membantu kami membangun kota yang lebih besar dan lebih baik daripada dahulu."}
+{"key":"TEXT_AKTKYR103_04172_CARETAKER04172_000_033","src":"515bc5d39d60a500","status":"draft","text":"Kalau Anda ingin mendengar lebih banyak, silakan bicara dengan resident caretaker untuk bantuan selanjutnya!"}
+{"key":"TEXT_AKTKYR103_04172_CARETAKER04172_000_040","src":"fb8860d0962420e6","status":"draft","text":"Apakah kemegahan Empyreum telah memikat Anda? Kalau begitu, silakan bicara dengan resident caretaker untuk bantuan selanjutnya!"}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_050","src":"6486ce66e8308be4","status":"draft","text":"Jadi, <split(<string(gstr1)>, ,1)>, bagaimana pendapat Anda tentang Empyreum? Besar harapan saya Anda menyukainya!"}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_051","src":"b6f4c5a9d353f58f","status":"draft","text":"Karena perbatasan kami tertutup begitu lama, saya sempat khawatir orang luar seperti Anda takkan tertarik pada kawasan baru ini."}
+{"key":"TEXT_AKTKYR103_04172_GONDELIMBAUD_000_052","src":"0d4edd2d27c60a7b","status":"draft","text":"Tapi ketahuilah, kami sungguh-sungguh berharap Anda dan jiwa-jiwa mulia lainnya mau menjadikan Ishgard rumah baru kalian!"}
+{"key":"TEXT_AKTKYR103_04172_SYSTEM_000_053","src":"5a72dd54ee713a13","status":"draft","text":"Aethernet kawasan hunian Empyreum bisa diakses lewat aetheryte Ishgard."}

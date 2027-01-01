@@ -1,0 +1,13 @@
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_JAQUOINIE_000_000","src":"e5d2c31ee91cf1e3","status":"draft","text":"Apakah Anda akan mendaftar misi berikutnya? Kalau begitu, Anda perlu menyerahkan bukti pembelian satu tangki ceruleum."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_JAQUOINIE_000_010","src":"a96d174ac58c3658","status":"draft","text":"...Ah, beribu maaf, <if(gnum4,Nona,Tuan)>. Mengingat bahaya yang kerap dihadapi ekspedisi ini, kami hanya bisa menerima orang-orang yang paling berpengalaman."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_SYSTEM_000_011","src":"978b94d8eb8d4065","status":"draft","text":"Untuk berangkat dalam misi eksplorasi Ishgard, kamu dan party-mu harus memenuhi syarat berikut:"}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_SYSTEM_000_012","src":"46e5fc3ed579199e","status":"draft","text":"※Kamu harus sudah menyelesaikan quest skenario utama “Heavensward.”"}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_SYSTEM_000_013","src":"f0b80ef353a9d423","status":"draft","text":"Kamu harus menjadi Disciple of War atau Magic level 60."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_SYSTEM_000_014","src":"99396b9d44c9f975","status":"draft","text":"Untuk melihat kemajuan quest-mu, pilih <colortype(500)><edgecolortype(501)>Duty<edgecolortype(0)><colortype(0)> dari menu utama, lalu <colortype(500)><edgecolortype(501)>Jurnal<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_JAQUOINIE_000_020","src":"1c75eb435a33d849","status":"draft","text":"Tunggu─apakah Anda sudah bicara dengan Lord Aurvael? Sudah saya duga, belum. Sebaiknya temui beliau dulu."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_Q1_000_000","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_A1_000_001","src":"0a7e539e0b62ce06","status":"draft","text":"Beli <if(lnum2,<if([lnum2<=10],<switch(lnum2,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum2)>)>,<num(lnum2)>)> <ennoun(Item,3,lnum1,1,1)> seharga <kilo(lnum3,\\,)> gil."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_A1_000_002","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_Q2_000_000","src":"1021a1cbada966ce","status":"draft","text":"Beli <if(lnum2,<if([lnum2<=10],<switch(lnum2,satu,dua,tiga,empat,lima,enam,tujuh,delapan,sembilan,sepuluh)>,<num(lnum2)>)>,<num(lnum2)>)> barang berikut seharga <kilo(lnum3,\\,)> gil?"}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_A2_000_001","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_REGROC2SKYISLANDSHOP_00312_A2_000_002","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}

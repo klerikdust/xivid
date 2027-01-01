@@ -1,0 +1,51 @@
+{"key":"TITLE","src":"8cbe3b5fa5143b67","status":"draft","text":"Mari Bicara soal Sekte"}
+{"key":"TEXT_JOBMNK520_02027_SEQ_00","src":"2632bcb6af62a339","status":"draft","text":"Wajah Widargelt menyiratkan permintaan maaf."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_01","src":"35added69f8c2a28","status":"draft","text":"Widargelt memberitahumu bahwa dia sudah bertanya kepada Profesor Erik soal chakra barunya yang terbuka. Sayangnya, sang profesor belum memberi jawaban, jadi belum ada kabar untuk dibagikan. Sambil mengesampingkan soal itu, Widargelt mengundangmu mengawasi latihan murid-muridnya sekali lagi. Temui dia di sebelah barat Revenant's Toll, tempat latihan sedang berlangsung."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_02","src":"cedddb393c862cf5","status":"draft","text":"Di tempat latihan, kamu mendapati salah satu murid Widargelt babak belur. Dia menjelaskan bahwa dia dikeroyok para monk, dan Widargelt yakin merekalah yang menyerangnya dulu. Ikuti saudara monk-mu yang mengejar mereka, dan pergilah ke Camp Revenant's Toll."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_03","src":"a598042c70b06eed","status":"draft","text":"Widargelt berhasil mengejar beberapa monk musuh. Hadapi mereka, sementara dia terus mengejar yang masih berkeliaran."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_04","src":"c83d05ff8c8eabeb","status":"draft","text":"Kamu telah membereskan para monk itu. Susul Widargelt ke sebelah barat Camp Revenant's Toll."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_05","src":"c854a0a5a77b3d25","status":"draft","text":"Widargelt berhasil mengejar sekelompok monk musuh lagi. Sekali lagi, hadapi mereka sementara Widargelt melanjutkan pengejaran."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_06","src":"414319f30b3e3571","status":"draft","text":"Kamu telah membereskan kelompok monk kedua. Susul Widargelt ke daerah di timur laut Tangle."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_07","src":"4ea8638815cc2034","status":"draft","text":"Widargelt berhasil mengejar sekelompok monk musuh lainnya. Dan lagi-lagi, kamu harus menghadapi mereka sementara Widargelt melanjutkan pengejaran."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_08","src":"cfdd1c2eaedde267","status":"draft","text":"Kamu telah membereskan kelompok monk yang semoga saja terakhir. Susul Widargelt ke daerah di utara Tangle."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_09","src":"9072f5075ffeceff","status":"draft","text":"Kamu tiba dan mendapati Widargelt bertatapan dengan kedua murid terbaiknya, D'zentsa dan O'tchakha. Sambil berkata bahwa mereka tidak punya pilihan, keduanya menyerang kalian. Di tengah pertarungan, kamu dan Widargelt merasakan chakra baru terbuka. Melihat itu, D'zentsa dan O'tchakha pergi, tetapi sebelumnya mereka mengungkap adanya dua sekte─sekte cahaya dan sekte bayangan, dan mereka berasal dari yang kedua. Kembalilah ke Revenant's Toll dan bicarakan pengungkapan ini dengan Widargelt."}
+{"key":"TEXT_JOBMNK520_02027_SEQ_10","src":"a85d5bd50a68cb12","status":"draft","text":"Terluka oleh pengkhianatan muridnya, Widargelt makin bertekad mengungkap kebenaran di balik sekte bayangan yang misterius ini dan tujuannya. Sementara itu, dia memintamu memusatkan diri menguasai kekuatan barumu, yang terlepas bersama terbukanya chakramu.<br><br>※Quest monk berikutnya tersedia dari Widargelt setelah kamu mencapai level 54."}
+{"key":"TEXT_JOBMNK520_02027_TODO_00","src":"282df8085a87cfe1","status":"draft","text":"Bicara dengan Widargelt."}
+{"key":"TEXT_JOBMNK520_02027_TODO_01","src":"a19539cfac38f4b5","status":"draft","text":"Susul Widargelt."}
+{"key":"TEXT_JOBMNK520_02027_TODO_02","src":"fb45f7e55968dea1","status":"draft","text":"Kalahkan para monk musuh."}
+{"key":"TEXT_JOBMNK520_02027_TODO_03","src":"a19539cfac38f4b5","status":"draft","text":"Susul Widargelt."}
+{"key":"TEXT_JOBMNK520_02027_TODO_04","src":"fb45f7e55968dea1","status":"draft","text":"Kalahkan para monk musuh."}
+{"key":"TEXT_JOBMNK520_02027_TODO_05","src":"a19539cfac38f4b5","status":"draft","text":"Susul Widargelt."}
+{"key":"TEXT_JOBMNK520_02027_TODO_06","src":"fb45f7e55968dea1","status":"draft","text":"Kalahkan para monk musuh."}
+{"key":"TEXT_JOBMNK520_02027_TODO_07","src":"a19539cfac38f4b5","status":"draft","text":"Susul Widargelt."}
+{"key":"TEXT_JOBMNK520_02027_TODO_08","src":"b68f268bf4fc2f86","status":"draft","text":"Bicara dengan Widargelt di Revenant's Toll."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_000","src":"26591bc63160280f","status":"draft","text":"Salam, <if(gnum4,Saudari,Saudara)>. Baik sekali kau datang lagi."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_001","src":"58511df539b24ed5","status":"draft","text":"Setelah kunjunganmu yang lalu, kuceritakan pengalamanku kepada Profesor Erik. Sejak itu tak ada kabar darinya. Mungkinkah dia lupa? Dia orang sibuk."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_002","src":"0a872cb213ffbc06","status":"draft","text":"Tapi lupakan dulu soal itu. Kau ada di sini. Barangkali kau bisa membantu murid-muridku berlatih lagi?"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_003","src":"16fe359fddd3b85b","status":"draft","text":"D'zentsa dan O'tchakha terkesan padamu. Mereka menceritakan kehebatanmu kepada teman-temannya. Sekarang semua ingin kauajari."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_004","src":"55c31e7ce9cd49c0","status":"draft","text":"Murid-muridku berlatih di sebelah barat. Mari ke sana."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_050","src":"4475d1a98d058b54","status":"draft","text":"Dia salah satu muridku. Dia dipukuli habis-habisan. Siapa yang melakukan ini?"}
+{"key":"TEXT_JOBMNK520_02027_DESHI02027_000_051","src":"25a2a16e4a68f27e","status":"draft","text":"(-Injured Pupil-)Ungh... Mereka monk...seperti kita..."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_052","src":"87c282c112994fcb","status":"draft","text":"Penjahat yang sama dengan yang menyerangku? Ini keterlaluan! Mereka harus membayarnya! Ikut aku, <if(gnum4,Saudari,Saudara)>! Mereka pasti belum jauh!"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_080","src":"c7746c2301cd2b4f","status":"draft","text":"Itu mereka, <if(gnum4,Saudari,Saudara)>!"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_081","src":"b9e9dcd75786c5b3","status":"draft","text":"Tapi masih ada yang lain. Kulihat mereka lari. Urus yang di sini. Aku akan terus mengejar."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_090","src":"ca18de1f9ef722cd","status":"draft","text":"Mereka bagianmu, <if(gnum4,Saudari,Saudara)>!"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_095","src":"5702c4be47dc49a7","status":"draft","text":"Hampir semuanya tertangkap!"}
+{"key":"TEXT_JOBMNK520_02027_DZENTSA_000_110","src":"6a93b417084ae318","status":"draft","text":"Bisa minggir sebentar?"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_500","src":"9e3465c4dad3448c","status":"draft","text":"Hati-hati, <split(<string(gstr1)>, ,1)>. Mereka berdua bukan seperti yang kita kira."}
+{"key":"TEXT_JOBMNK520_02027_DZENTSA_000_501","src":"1c04977eb6687351","status":"draft","text":"Kami sudah terlalu lama di sini. Lebih lama lagi, kami takkan punya tempat untuk pulang."}
+{"key":"TEXT_JOBMNK520_02027_OTCHAKHA_000_502","src":"6690b6373e0a3f8e","status":"draft","text":"Kami tak meminta maaf atas perbuatan kami. Sebab hanya inilah hidup yang kami kenal."}
+{"key":"TEXT_JOBMNK520_02027_DZENTSA_000_503","src":"a3cd64f8726abbf8","status":"draft","text":"Dan kalau kami tidak kembali sekarang, takkan ada lagi yang tersisa untuk kami."}
+{"key":"TEXT_JOBMNK520_02027_OTCHAKHA_000_504","src":"5560175f3a6bbf8b","status":"draft","text":"Mengertilah. Kami tak punya pilihan lain. Dan sekarang...bersiaplah!"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_505","src":"2c13f62f263a39a5","status":"draft","text":"Sial!"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_506","src":"80d82a4d7c589788","status":"draft","text":"K-Kekuatan yang bergejolak ini... Chakra lagi? Tapi kenapa? Bagaimana?"}
+{"key":"TEXT_JOBMNK520_02027_DZENTSA_000_507","src":"2fe8f63f663b7c9e","status":"draft","text":"Cukup untuk hari ini. Kalian kami biarkan hidup, tapi ingat, bukan karena kasihan. Kami membutuhkan kalian, itu saja."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_508","src":"79cbd664e47b6cb3","status":"draft","text":"A-Apa maksudmu?"}
+{"key":"TEXT_JOBMNK520_02027_OTCHAKHA_000_509","src":"60cb860870c4f15e","status":"draft","text":"Kalian sekte cahaya, dan kami sekte bayangan. Kita dua sisi dari keping yang sama."}
+{"key":"TEXT_JOBMNK520_02027_DZENTSA_000_510","src":"b78048a8f0967226","status":"draft","text":"Meski begitu, bagi kami, kalian para murid cahaya cuma makanan. Kalian ada semata-mata untuk menghidupi bayangan."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_511","src":"7fbee46cd1af84df","status":"draft","text":"T-Tunggu!"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_600","src":"428b9b16387aa641","status":"draft","text":"Chakra baru terbuka dalam diriku. Seperti waktu itu. Kau juga merasakannya, ya?"}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_601","src":"b5785d04310d326e","status":"draft","text":"Kedua gadis itu. Cara mereka mengolah energi berbeda dari kita. Pasti itu cara sekte mereka."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_602","src":"26de72fe7c618665","status":"draft","text":"Aku menaruh harapan besar pada mereka. Pengkhianatan mereka membuatku sedih. Tapi tak ada waktu untuk meratap."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_603","src":"5e37c55638fb4c3c","status":"draft","text":"Sekte bayangan itu. Aku tak tahu mereka ada. Ini sangat mengejutkan. Kita harus mempelajari segala hal tentang mereka."}
+{"key":"TEXT_JOBMNK520_02027_WIDARGELT_000_604","src":"5b9cb229d7541869","status":"draft","text":"Chakra baru terbuka dalam diri kita. Bagaimana terjadinya, aku tak tahu. Tapi kau punya kekuatan baru. Dan kau harus menguasainya."}

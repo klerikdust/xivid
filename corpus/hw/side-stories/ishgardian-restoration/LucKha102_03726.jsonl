@@ -1,0 +1,96 @@
+{"key":"TITLE","src":"12991e6c97210b2c","status":"draft","text":"Pengawas Sehari"}
+{"key":"TEXT_LUCKHA102_03726_SEQ_00","src":"99a1747b4e90e396","status":"draft","text":"Francel tak sabar mendengar tanggapan atas permohonan bantuannya."}
+{"key":"TEXT_LUCKHA102_03726_SEQ_01","src":"d163a305449abba7","status":"draft","text":"Francel lega mendengar bahwa Gibrillont, Handeloup, dan Elaisse semuanya bersedia bekerja sama. Katanya dia juga sudah menulis surat permohonan kepada keempat High House. Karena tak mau sepenuhnya bergantung kepadamu, kali ini sang lord muda bertekad mengantarkannya sendiri. Dia melangkah pergi dengan mantap sebelum Foncrineau sempat memberi tahu bahwa ada orang-orang yang menunggu untuk menghadap, dan kamu setuju menerima mereka sebagai gantinya."}
+{"key":"TEXT_LUCKHA102_03726_SEQ_02","src":"ee2c01afdee31d66","status":"draft","text":"Satu demi satu, pekerja dan penghuni Firmament menghadapmu, dan kamu melepas mereka dengan nasihat yang berguna. Francel seharusnya segera kembali, jadi Foncrineau mengajakmu menunggunya bersama."}
+{"key":"TEXT_LUCKHA102_03726_SEQ_03","src":"f4fcb9741e2e82eb","status":"draft","text":"Dengan malu-malu Francel berterima kasih karena kamu telah menggantikannya, lalu dengan bangga mengabarkan bahwa semua High House mendukung restorasi. Namun kegembiraan segera berganti kecemasan ketika Noalle berlari menghampirimu dan mengabarkan bahwa ibunya tertimpa masalah..."}
+{"key":"TEXT_LUCKHA102_03726_TODO_00","src":"89179920a4b4433d","status":"draft","text":"Bicara dengan Foncrineau."}
+{"key":"TEXT_LUCKHA102_03726_TODO_01","src":"f1e24baa755ab6af","status":"draft","text":"Bicara lagi dengan Foncrineau."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_000","src":"4c615023b1bba679","status":"draft","text":"Ayolah, jangan buat saya menunggu! Bagaimana tanggapan mereka?"}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_001","src":"e8dd8f24aa178fd7","status":"draft","text":"Gibrillont dan Elaisse sama-sama bersedia? Senang sekali mendengarnya. Ini akan sangat membangkitkan semangat para pekerja kita."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_002","src":"dcead6182efab0bd","status":"draft","text":"Soal Ser Handeloup, saya tahu beliau bukan orang yang gampang berjanji, tapi saya percaya beliau takkan mengecewakan kita."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_003","src":"424cc420a32d07ce","status":"draft","text":"Berkat kebaikan Anda, sementara itu saya bisa membantu Audaine dan putrinya secara langsung. Barang mereka hanya sedikit, jadi mereka bisa cepat pindah ke Firmament."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_004","src":"e385e130efe12693","status":"draft","text":"Saya juga sempat menulis beberapa surat lagi."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_005","src":"55d56efa07c2d996","status":"draft","text":"Kalau Anda bertanya-tanya, surat ini ditujukan kepada keempat High House, termasuk keluarga saya sendiri."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_006","src":"c338aaa68e970d7d","status":"draft","text":"Setiap High House punya kelebihan yang berguna bagi proyek ini, dan saya ingin meminta kerja sama mereka."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_007","src":"d6335a8ba7e4cd71","status":"draft","text":"Entah bagaimana mereka akan menerima permohonan dari anak bawang seperti saya, tapi tak pantas saya sepenuhnya bergantung kepada Anda. Tidak, surat-surat ini akan saya antarkan sendiri."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_008","src":"3d1ac2a959a30f4f","status":"draft","text":"Ah! L-Lord Francel, tunggu sebentar!"}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_009","src":"6ab52cd1ec389062","status":"draft","text":"Aduh... Padahal ada orang-orang yang sudah menunggu untuk menghadap beliau."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_010","src":"29707a4be9cf8e2b","status":"draft","text":"<if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>, berat hati saya meminta hal seperti ini kepada Anda..."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_011","src":"fd8edfed505be22f","status":"draft","text":"Tapi maukah Anda menjadi pengawas sementara, dan berbicara dengan para pekerja dan penghuni menggantikan tuanku?"}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_012","src":"2f19890806cdc73e","status":"draft","text":"Saya sungguh berterima kasih! Nah, mereka mungkin akan meminta nasihat, tapi saya percaya Anda akan memberi pertimbangan terbaik."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_013","src":"5c5ba5858581930d","status":"draft","text":"Akan saya panggil para pemohon satu per satu kalau Anda sudah siap. Katakan saja."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_015","src":"f07a983f3a1864ab","status":"draft","text":"Terima kasih sudah meluangkan waktu mencari tuanku."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_020","src":"e84a3f1dd43afec6","status":"draft","text":"Apakah Anda siap menerima para pemohon, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_021","src":"d8487a76b9260a18","status":"draft","text":"Berbicara dengan para pemohon akan memakan waktu beberapa menit. Sebaiknya batalkan dulu pendaftaran Pencari Duty yang masih menunggu."}
+{"key":"TEXT_LUCKHA102_03726_Q1_000_000","src":"b64406970deb082b","status":"draft","text":"Mulai menerima para pemohon?"}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_022","src":"f2c963da75013057","status":"draft","text":"Hm? Francel pergi lagi, ya? Akhir-akhir ini anak itu nggak ada istirahatnya, sibuk membantu orang pindahan."}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_023","src":"cf20472977be55b4","status":"draft","text":"Yah, aku mau bicara dengannya soal pekerjaan besar yang sebentar lagi datang. Kami butuh tambahan orang."}
+{"key":"TEXT_LUCKHA102_03726_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKHA102_03726_A2_000_001","src":"6001a89f2acf8036","status":"draft","text":"Apa pun tugasnya, biar aku yang bereskan!"}
+{"key":"TEXT_LUCKHA102_03726_A2_000_002","src":"a647578fdd0c4d33","status":"draft","text":"Temple Knights mungkin mau mengirim insinyur."}
+{"key":"TEXT_LUCKHA102_03726_A2_000_003","src":"6903dd7f22df888f","status":"draft","text":"Aku punya beberapa teman naga yang bisa kukumpulkan?"}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_024","src":"484f6bf912ec75aa","status":"draft","text":"Hahaha! Aku suka semangatmu, kawan, tapi ada hal yang nggak bisa kaukerjakan sendirian. Yang kami butuhkan itu banyak tangan."}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_025","src":"c19116f3656b567c","status":"draft","text":"Tapi ini nggak buru-buru kok. Nanti kalau Francel sudah pulang, biar kubicarakan dengannya."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_026","src":"b764d1571722ca5c","status":"draft","text":"Tampaknya saranmu kurang membantu."}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_027","src":"0e4187445339238e","status":"draft","text":"Insinyur Temple Knights, katamu? Ya, dengan pengetahuan dan pengalaman mereka, kurasa cocok sekali."}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_028","src":"2cf375bd4d351ed4","status":"draft","text":"Akan kupastikan kami siap mulai begitu izinnya turun. Terima kasih, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_029","src":"a5336cdc57ea93e0","status":"draft","text":"Tampaknya saranmu membantu."}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_030","src":"62ea712258673efc","status":"draft","text":"Eh...memang kubilang pekerjaannya besar, tapi nggak <italic(1)>sebesar<italic(0)> itu. Dan caramu bilang, seolah cuma mengajak teman-teman mengangkat lemari... Buatmu mungkin biasa, tapi buat kami orang kebanyakan, naga itu agak bikin gentar, tahu?"}
+{"key":"TEXT_LUCKHA102_03726_AUGEBERT_000_031","src":"c19116f3656b567c","status":"draft","text":"Tapi ini nggak buru-buru kok. Nanti kalau Francel sudah pulang, biar kubicarakan dengannya."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_032","src":"b764d1571722ca5c","status":"draft","text":"Tampaknya saranmu kurang membantu."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_033","src":"04038ff4f1a72726","status":"draft","text":"Apa, Lord Francel malah nggak ada? Bah, buang-buang waktu saja."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANB03726_000_034","src":"9f910e3145d5a334","status":"draft","text":"(-Apprehensive Artisan-)A-Aduh, jangan bicara begitu. Kau 'kan tahu Lord Overseer itu orang sibuk."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANB03726_000_035","src":"52e45986039ae5ce","status":"draft","text":"(-Apprehensive Artisan-)Kami perajin dari Limsa Lominsa, ditugasi mengajarkan teknik kami kepada orang sini."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_036","src":"81448397113447dc","status":"draft","text":"Para murid kami maju pesat, dan kami berniat memberi mereka tugas yang lebih sulit. Tapi untuk itu perlu mesin khusus yang nggak ada di Ishgard."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_037","src":"b89202f3950f1529","status":"draft","text":"Kami mau tanya apa Lord Overseer bisa mendatangkannya, tapi sepertinya harus lain kali..."}
+{"key":"TEXT_LUCKHA102_03726_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKHA102_03726_A3_000_001","src":"ea6e64b7d33b896e","status":"draft","text":"Jeweled Crozier bisa mendatangkannya."}
+{"key":"TEXT_LUCKHA102_03726_A3_000_002","src":"64b38fb49f4f5353","status":"draft","text":"Kesatria payah menyalahkan pedangnya."}
+{"key":"TEXT_LUCKHA102_03726_A3_000_003","src":"5e17bc73ef59cc15","status":"draft","text":"Mungkin Skysteel Manufactory bisa membuatnya."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_038","src":"304b786da0f272b9","status":"draft","text":"Sungguh? Syukurlah!"}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_039","src":"9a2c5e025eba0bee","status":"draft","text":"Kalau mau tahu, mesin yang kami maksud itu buatan Naldiq & Vymelli's. Rinciannya segera kami siapkan, jadi tolong sampaikan ke orang-orang di Jeweled Crozier, ya!"}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_040","src":"a5336cdc57ea93e0","status":"draft","text":"Tampaknya saranmu membantu."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_041","src":"eb960c910e141263","status":"draft","text":"Begitu ya, kata orang Ishgard? Kalau cuma soal gergaji ini atau gergaji itu, mungkin ada benarnya, tapi ini alat yang lain sama sekali. Tanpa itu kami nggak bisa kerja."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_042","src":"b9e17bcc0c8901ab","status":"draft","text":"Begini saja, kami datang lagi kalau Lord Overseer sudah kembali. Kalau kau mau membantu bicara baik-baik kepadanya, kami berterima kasih."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_043","src":"b764d1571722ca5c","status":"draft","text":"Tampaknya saranmu kurang membantu."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_044","src":"b916f353ad1e2c5f","status":"draft","text":"Mungkin saja bisa, tapi mereka bakal membuat sesuatu yang asing buat mereka. Dan kalaupun entah bagaimana jadinya benar, di tangan kami <italic(1)>rasanya<italic(0)> tetap nggak pas. Menurutku sih nggak sepadan repotnya."}
+{"key":"TEXT_LUCKHA102_03726_ARTISANA03726_000_045","src":"b9e17bcc0c8901ab","status":"draft","text":"Begini saja, kami datang lagi kalau Lord Overseer sudah kembali. Kalau kau mau membantu bicara baik-baik kepadanya, kami berterima kasih."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_046","src":"b764d1571722ca5c","status":"draft","text":"Tampaknya saranmu kurang membantu."}
+{"key":"TEXT_LUCKHA102_03726_GAELICAT03726_000_047","src":"eacfa12d14caf5d9","status":"draft","text":"\\<keruyuk> \\<keruyuk> Hissssss!"}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_048","src":"965bcdf89f7dc392","status":"draft","text":"Seekor gaelikitten tiba-tiba muncul!"}
+{"key":"TEXT_LUCKHA102_03726_FIRMAMENT03726_000_049","src":"1cbd02df0d42ad5f","status":"draft","text":"M-Mohon maaf, <if(gnum4,Nona,Tuan)>! Makhluk kecil ini terbawa kemari bersama muatan dari Sea of Clouds. Sudah kami coba mengusirnya, tapi dia tak mau pergi."}
+{"key":"TEXT_LUCKHA102_03726_FIRMAMENT03726_000_050","src":"9baa4a50707a88ad","status":"draft","text":"Dia mondar-mandir terus di dekat dapur, jadi mungkin dia lapar. Sejauh ini dia belum mengganggu...tapi menurut Anda sebaiknya diapakan?"}
+{"key":"TEXT_LUCKHA102_03726_Q4_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKHA102_03726_A4_000_001","src":"75de2d29157f80cc","status":"draft","text":"Bisa kuberi sisa makanan misterius di tasku."}
+{"key":"TEXT_LUCKHA102_03726_A4_000_002","src":"2ea756ddc3d74e7d","status":"draft","text":"Kembalikan dia ke Sea of Clouds."}
+{"key":"TEXT_LUCKHA102_03726_A4_000_003","src":"7ec586fa41051e7e","status":"draft","text":"Gibrillont akan membawa makanan."}
+{"key":"TEXT_LUCKHA102_03726_FIRMAMENT03726_000_052","src":"8f912e40ddc62661","status":"draft","text":"Kalau saya tidak tahu, saya kira dia mengerti ucapan Anda. Dan dia sama sekali tidak senang. Yah, lebih baik saya kejar dia..."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_053","src":"b764d1571722ca5c","status":"draft","text":"Tampaknya saranmu kurang membantu."}
+{"key":"TEXT_LUCKHA102_03726_GAELICAT03726_000_054","src":"b0bc32dc2c13e61b","status":"draft","text":"Meonggg... Purrrrrr..."}
+{"key":"TEXT_LUCKHA102_03726_FIRMAMENT03726_000_055","src":"02092bcaaf678b8f","status":"draft","text":"Kalau saya tidak tahu, saya kira dia mengerti ucapan Anda. Dan sepertinya dia mencium bau sesuatu. Saya akan mengawasinya."}
+{"key":"TEXT_LUCKHA102_03726_SYSTEM_000_056","src":"a5336cdc57ea93e0","status":"draft","text":"Tampaknya saranmu membantu."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_057","src":"fe4c5718fdcc7e48","status":"draft","text":"Hm... Maafkan saya, <if(gnum4,Nona,Tuan)>, tapi mereka tampaknya belum sepenuhnya puas. Barangkali ada baiknya mereka didengarkan sekali lagi."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_058","src":"b50978bbe714d3c3","status":"draft","text":"Wah, wah, ini dia <split(<string(gstr1)>, ,1)>. Belakangan ini kau sering kelihatan di Firmament, ya."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_059","src":"681977cff926f23e","status":"draft","text":"Kawanmu Francel bilang dia berminat pada penjaga yang kutawarkan, jadi aku datang mau membahas rinciannya."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_060","src":"25df4ee151a373ae","status":"draft","text":"Kawanmu Francel bilang dia mau memakai penjaga yang kutawarkan, jadi aku datang membahas rinciannya."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_061","src":"64fb7186b76c658f","status":"draft","text":"Kelihatannya dia nggak ada, jadi obrolan kami ditunda dulu. Tapi <italic(1)>memang<italic(0)> ada yang mau kusampaikan padamu."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_062","src":"d492739590060a5b","status":"draft","text":"Tempo hari aku sempat ketemu Ser Aymeric. Saking sibuknya, dia belum bisa berkunjung ke Firmament dengan layak."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_063","src":"07e417633f192c0e","status":"draft","text":"Tapi dia tahu semua tentang keterlibatanmu, dan katanya dia sangat berterima kasih padamu, baik sebagai Lord Speaker maupun sebagai warga biasa."}
+{"key":"TEXT_LUCKHA102_03726_HILDA_000_064","src":"f5b40c5b3e80ae5a","status":"draft","text":"Itu saja dariku. Sampai ketemu lagi, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_070","src":"e7623ef67209fbd3","status":"draft","text":"Saya rasa itu yang terakhir. Terima kasih sudah membantu mereka menggantikan Lord Francel."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_071","src":"77ff1493542bc9de","status":"draft","text":"Omong-omong soal beliau, saya rasa sebentar lagi beliau kembali. Bagaimana kalau kita tunggu bersama?"}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_072","src":"9de776a93817b5cb","status":"draft","text":"<split(<string(gstr1)>, ,1)>, Anda masih di sini?"}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_073","src":"ad6324a2bab05a5d","status":"draft","text":"Ehem. Selama Tuanku pergi, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)> menggantikan Tuanku, mengurus keperluan orang-orang di sini."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_074","src":"95b2ef9b89e8230e","status":"draft","text":"Sungguh!? M-Mohon maafkan saya. Karena terlalu bersemangat, rupanya saya telah membebani Anda dengan tugas saya."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_075","src":"03dedcb867b18738","status":"draft","text":"Tapi dengan senang hati saya kabarkan, urusan saya sendiri membuahkan hasil. Semua High House memberi jawaban yang menjanjikan."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_076","src":"cb61678fb9600fe3","status":"draft","text":"Meski sebagian besar hanya formalitas, mula-mula saya meminta dukungan House Haillenarte. Lalu saya mengunjungi House Fortemps, yang selama ini menyediakan penginapan bagi pekerja pendatang. Mereka berjanji menambah tempat kalau diperlukan."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_077","src":"cb215b01eadc2599","status":"draft","text":"Berikutnya, saya mengetuk pintu Durendaire Manor. Sebagai keluarga yang berakar pada tradisi militer, mereka bilang tak banyak yang bisa mereka berikan untuk restorasi."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_078","src":"bb9ebdd887d9068b","status":"draft","text":"Saya sudah pasrah dan hendak pamit, ketika untungnya Lord Jannequinard muncul dan berjanji membuka sekolah, tempat anak-anak bisa belajar huruf, angka, dan bintang."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_079","src":"fc28658cffd3c635","status":"draft","text":"Terakhir, saya mendatangi House Dzemael yang termasyhur akan kepiawaiannya dalam arsitektur, dan mereka setuju menyumbangkan keahliannya demi Firmament."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_080","src":"45ee55e4797d48aa","status":"draft","text":"Terlebih lagi, sang mantan count, Lord Tarresson, adalah tukang batu dengan keterampilan dan semangat yang tiada tara. Sebagai sesama perajin, <split(<string(gstr1)>, ,1)>, saya yakin suatu hari Anda akan bertemu dengannya."}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_081","src":"1c2491e51c0c9862","status":"draft","text":"<split(<string(gstr1)>, ,1)>, saya dengar Anda mengenal Lord Tarresson, sang mantan count. Dengan keterampilan dan semangatnya, saya yakin beliau akan menjadi sekutu yang hebat bagi kita."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_000_082","src":"45b5681a442f696c","status":"draft","text":"Wah, janji kerja sama dari <italic(1)>semua<italic(0)> High House... Belum lama ini, hal seperti itu tak terbayangkan."}
+{"key":"TEXT_LUCKHA102_03726_FONCRINEAU_100_082","src":"efe3b0a990e06bd2","status":"draft","text":"Ini semua karena perdamaian yang kita nikmati berkat Anda, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKHA102_03726_NOALLE_000_083","src":"5a7e964c361fbfde","status":"draft","text":"(-???-)\\<terisak> Tolong! Kumohon, tolong!"}
+{"key":"TEXT_LUCKHA102_03726_NOALLE_000_084","src":"8c4a3b6e88e453a9","status":"draft","text":"M-Mama─Mama dalam bahaya! Kumohon, tolong Mama!"}
+{"key":"TEXT_LUCKHA102_03726_FRANCEL_000_085","src":"1caf447afef90ee2","status":"draft","text":"Noalle! Tarik napas dalam-dalam, Nak, lalu ceritakan apa yang terjadi pada Audaine."}

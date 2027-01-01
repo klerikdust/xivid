@@ -3,7 +3,7 @@
 {"key":"TEXT_CLSGLA020_00253_SEQ_01","src":"1263265fd3b093cd","status":"draft","text":"Lulutsu menyuruhmu menemui First Sword Mylla. Persetujuannya wajib kamu dapatkan kalau ingin bergabung dengan guild."}
 {"key":"TEXT_CLSGLA020_00253_SEQ_02","src":"e2c7242d08187c21","status":"draft","text":"Sang ketua guild menyuruhmu membunuh marmot, hornet, dan shrew di luar gerbang Ul'dah. Pergilah dan hadapi hewan-hewan itu."}
 {"key":"TEXT_CLSGLA020_00253_SEQ_03","src":"053a687e9d64a230","status":"draft","text":"Kamu telah membunuh hewan-hewan itu sesuai perintah dan makin terbiasa dengan senjatamu. Kembalilah ke Gladiators' Guild dan bicara dengan Mylla."}
-{"key":"TEXT_CLSGLA020_00253_SEQ_04","src":"992e9f44e1a2f5e4","status":"draft","text":"Menurut Mylla, untuk menguasai pedang kamu harus mengingat dan merenungkan setiap pengalaman bertarung. Kamu meresapi kata-katanya dan bertekad mencari lawan baru untuk menguji diri.<br><br>※Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 5."}
+{"key":"TEXT_CLSGLA020_00253_SEQ_04","src":"992e9f44e1a2f5e4","status":"draft","text":"Menurut Mylla, untuk menguasai pedang kamu harus mengingat dan merenungkan setiap pengalaman bertarung. Kamu meresapi kata-katanya dan bertekad mencari lawan baru untuk menguji diri.<br><br>※Quest gladiator berikutnya tersedia dari Mylla setelah kamu mencapai level 5."}
 {"key":"TEXT_CLSGLA020_00253_TODO_00","src":"8dd88fa9b7b57c16","status":"draft","text":"Bicara dengan First Sword Mylla."}
 {"key":"TEXT_CLSGLA020_00253_TODO_01","src":"4d0c1fc170c66e19","status":"draft","text":"Bunuh star marmot."}
 {"key":"TEXT_CLSGLA020_00253_TODO_02","src":"74915eead8b5babc","status":"draft","text":"Bunuh huge hornet."}
@@ -34,4 +34,4 @@
 {"key":"TEXT_CLSGLA020_00253_MYLLA_000_31","src":"9a6c6cf2e07e47ee","status":"draft","text":"Tenang saja, tantangan yang jauh lebih besar akan datang. Kalau ingin menguasai pedang, kau harus menguji diri melawan beragam musuh. Untuk itu, kuberikan log perburuan ini kepadamu."}
 {"key":"TEXT_CLSGLA020_00253_MYLLA_000_32","src":"62cc0ff15db3bcc0","status":"draft","text":"Isinya keterangan tentang makhluk yang cocok bagi calon gladiator. Memburu mereka pasti memberimu pengalaman berharga. Hanya dengan latihan seperti itu kau bisa mengenali kekurangan dalam teknikmu dan menghapusnya."}
 {"key":"TEXT_CLSGLA020_00253_MYLLA_000_33","src":"54be7cc4dbf41c86","status":"draft","text":"Latihanmu di bawah bimbinganku berlanjut begitu gagang pedang itu terasa begitu pas di tanganmu, sampai kau tak bisa membayangkan menggenggam benda lain. Sampai saat itu, <split(<string(gstr1)>, ,1)>."}
-{"key":"TEXT_CLSGLA020_00253_SYSTEM_000_34","src":"96712eb73d27a199","status":"draft","text":"Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 5."}
+{"key":"TEXT_CLSGLA020_00253_SYSTEM_000_34","src":"96712eb73d27a199","status":"draft","text":"Quest gladiator berikutnya tersedia dari Mylla setelah kamu mencapai level 5."}

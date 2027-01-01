@@ -1,0 +1,14 @@
+{"key":"TEXT_REGROC2MARIORIE_00707_MARIORIE_000_000","src":"b71ec5103ac6e678","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Bolehkah saya mengartikan kedatangan Anda sebagai kesediaan untuk tampil sekali lagi? Kalau ya, dengan senang hati akan segera saya panggil rekan-rekan penampil Anda!"}
+{"key":"TEXT_REGROC2MARIORIE_00707_MARIORIE_000_001","src":"e04812253ad9212f","status":"draft","text":"Oh, dan kalau kali ini Anda ingin mencoba komposisi yang lebih menantang, dengan senang hati saya carikan partitur lain."}
+{"key":"TEXT_REGROC2MARIORIE_00707_Q1_000_000","src":"10b991980a89c8fb","status":"draft","text":"Mulai konser?"}
+{"key":"TEXT_REGROC2MARIORIE_00707_A1_000_001","src":"9bcd528b794d853d","status":"draft","text":"Mainkan lagu tradisional."}
+{"key":"TEXT_REGROC2MARIORIE_00707_A1_000_002","src":"6386e3a4f89d73fb","status":"draft","text":"Mainkan lagu yang rumit."}
+{"key":"TEXT_REGROC2MARIORIE_00707_A1_000_003","src":"5ada14d03a68c0e3","status":"draft","text":"Belum dulu."}
+{"key":"TEXT_REGROC2MARIORIE_00707_A1_000_004","src":"500a0177650d0384","status":"draft","text":"Bagaimana caranya, ya?"}
+{"key":"TEXT_REGROC2MARIORIE_00707_MARIORIE_000_003","src":"d14412fc1b7eab5b","status":"draft","text":"Oh, maafkan saya. Saya tak bermaksud mendesak. Kapan pun Anda ingin bermain, katakan saja."}
+{"key":"TEXT_REGROC2MARIORIE_00707_SYSTEM_000_004","src":"c90ad0be750f0e72","status":"draft","text":"Saat pertunjukan dimulai, orkestra akan membawakan sebuah lagu. Tekan tombol sesuai petunjuk di layar pada saat yang tepat."}
+{"key":"TEXT_REGROC2MARIORIE_00707_SYSTEM_000_005","src":"6cb9443ee237bbe5","status":"draft","text":"Saat petunjuk biru muncul (kiri), tekan ketika kedua belah ketupatnya bertumpuk.<br>Saat petunjuk jingga muncul (tengah), tekan berulang-ulang dengan cepat sampai petunjuknya hilang.<br>Saat petunjuk merah muncul (kanan), tekan dan tahan selama petunjuknya berlangsung."}
+{"key":"TEXT_REGROC2MARIORIE_00707_SYSTEM_000_006","src":"1bee5a2e62a9d81c","status":"draft","text":"Kontrolnya sebagai berikut:"}
+{"key":"TEXT_REGROC2MARIORIE_00707_SYSTEM_000_007","src":"0792ee54f8a29458","status":"draft","text":"<if([gnum80==0],Mouse: Klik kiri atau klik kanan di mana saja di layar<br>Keyboard: Tombol standar apa saja tanpa tombol pengubah<br>Chat dinonaktifkan untuk sementara.,<if([gnum75>0],Controller,Gamepad)>: Semua tombol dan tombol arah kecuali <icon2(18)>)>"}
+{"key":"TEXT_REGROC2MARIORIE_00707_SYSTEM_000_008","src":"c7ccd4bb6b7b5a9f","status":"draft","text":"Untuk membuka menu Jeda, tekan tombol <if([gnum78==3],esc,Esc)> atau tombol <icon2(18)>. Dari sana kamu bisa memilih mengakhiri pertunjukan."}
+{"key":"TEXT_REGROC2MARIORIE_00707_MARIORIE_000_999","src":"8d3192ec1b14abb4","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>. Saat ini saya sedang menyiapkan pertunjukan ulang. Datanglah lagi sebentar nanti kalau Anda berkenan berbagi kegembiraan musik sekali lagi."}

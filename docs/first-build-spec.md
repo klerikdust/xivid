@@ -14,7 +14,7 @@ Play the quests of A Realm Reborn in Bahasa Indonesia, with every part of the te
 | Translation | Drafted by AI, reviewed by nabil. Unreviewed lines are marked |
 | Tone | Neutral narration, characters in their own style. See the [style guide](style-guide.md) |
 | Names | Actions, items, jobs, places and characters stay in English, on every client |
-| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then the main story of Heavensward |
+| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then all of Heavensward |
 | Holding a key to see English | Not in this build |
 
 ## Content
@@ -64,24 +64,44 @@ Everything else that the game files hold for A Realm Reborn, or without an expan
 
 ### Heavensward
 
-The main story is complete, from "Coming to Ishgard" to "The Far Edge of Fate", as drafts:
+Heavensward is complete too, as drafts. All 820 quests:
 
-| Pack | Quests | Lines | English words |
+| Group | Quests | Lines | English words |
 |---|---|---|---|
-| Heavensward (3.0) | 94 | 3,470 | 74,300 |
-| Dragonsong War (3.1 to 3.3) | 25 | 1,354 | 31,600 |
-| Post-Dragonsong War (3.4 to 3.56) | 19 | 1,116 | 27,800 |
-| Voiced cutscenes of these quests | | 2,474 | 45,000 |
-| List of quests in the Unending Journey, copies of the titles | | 135 | |
-| **Total** | **138** | **8,549** | **178,700** |
+| Main story | 138 | 5,943 | 134,200 |
+| Chronicles of a New Era (Alexander, Shadow of Mhach, Warring Triad) | 32 | 2,048 | 56,000 |
+| Side stories (Hildibrand, Anima Weapons, Ishgardian Restoration and others) | 70 | 6,314 | 157,100 |
+| Class, job and role quests | 166 | 10,403 | 245,100 |
+| Allied societies (Vanu Vanu, Vath, Moogles) | 106 | 4,267 | 116,000 |
+| Sidequests | 294 | 6,821 | 158,500 |
+| Quests the journal does not list | 14 | 217 | 4,900 |
+| **Total** | **820** | **36,013** | **871,700** |
 
-The other 682 quests of Heavensward and everything outside its quests are not translated yet.
+And outside the quests:
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 191,551 lines in 161 packs.
+| Content | Packs | Lines |
+|---|---|---|
+| NPC talk, shouts and speech balloons, travel | 6 | 6,805 |
+| Voiced cutscenes | 1 | 2,476 |
+| Duties: descriptions, talk and objectives, the Diadem | 3 | 1,985 |
+| Items and fish | 2 | 2,020 |
+| FATEs | 1 | 920 |
+| List of quests in the Unending Journey, copies of the titles | 1 | 810 |
+| Levequests | 1 | 642 |
+| Effects | 1 | 427 |
+| Skills and PvP skills of its three jobs | 6 | 223 |
+| Sightseeing log | 1 | 124 |
+| **Total** | **23** | **16,432** |
+
+What stays English there: names, cries without words, notes of the developers, and phrases that the player has to type.
+
+Later expansions also have quests that start in Ishgard. These 36 are translated too, 3,102 lines in six packs under `corpus/sb`, `corpus/shb` and `corpus/dt`: the job quests of machinists, dark knights, astrologians, samurai, red mages and gunbreakers that begin there, the Skysteel tools, the later quests of the Firmament, and the tank role quests of Dawntrail.
+
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 238,176 lines in 211 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of the later expansions, apart from the main story of Heavensward. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items are translated when they need no level above 50 and have an item level of 130 at most;
+- the quests, cutscenes, NPCs, items and duties of the expansions after Heavensward, apart from the quests that start in Ishgard. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward are a pack of their own;
 - large separate features of later expansions, such as the island sanctuary, Cosmic Exploration, Eureka Orthos and the Bozjan front;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.
@@ -150,6 +170,9 @@ One line of text per row, so a review shows exactly what changed:
   | `DefaultTalk.jsonl` | what people say outside quests, up to three texts in a row |
   | `NpcYell.jsonl`, `Balloon.jsonl` | shouts, and the balloons above heads |
   | `ContentTalk.jsonl`, `InstanceContentTextData.jsonl`, `PublicContentTextData.jsonl`, `GimmickYesNo.jsonl` | talk, messages and questions inside duties |
+  | `PartyContentTextData.jsonl`, `SkyIsland2Mission.jsonl`, `SkyIsland2MissionDetail.jsonl` | messages and missions of smaller duties and of the Diadem |
+  | `HWDAnnounce.jsonl`, `HWDInfoBoardArticleTransient.jsonl` | announcements and the notice board of the Ishgardian Restoration |
+  | `AnimaWeapon5SpiritTalkParam.jsonl`, `AnimaWeaponFUITalkParam.jsonl` | what the spirit of an anima weapon says |
   | `Fate.jsonl`, `FateEvent.jsonl` | FATEs: description, objective, counter, talk |
   | `Leve.jsonl`, `LeveClient.jsonl`, `CraftLeveTalk.jsonl` | levequests: name, letter, client, talk |
   | `Item.jsonl`, `EventItemHelp.jsonl`, `FishParameter.jsonl`, `SpearfishingItem.jsonl`, `CompanionTransient.jsonl`, `MountTransient.jsonl`, `TripleTriadCard.jsonl` | descriptions of items, key items, fish, minions, mounts and cards |

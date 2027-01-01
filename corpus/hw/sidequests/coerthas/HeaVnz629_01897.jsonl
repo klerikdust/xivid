@@ -1,0 +1,14 @@
+{"key":"TITLE","src":"236f671a97b220ac","status":"draft","text":"Terpaksa Jadi Kreatif"}
+{"key":"TEXT_HEAVNZ629_01897_SEQ_00","src":"6fa8d26491cbe70e","status":"draft","text":"Mata Pierriquet berkilat jail."}
+{"key":"TEXT_HEAVNZ629_01897_SEQ_01","src":"e274413d1404f75e","status":"draft","text":"Pierriquet membutuhkan tiga cangkang zoblyn dan memohon bantuanmu untuk mendapatkannya. Bunuh tiga ice zoblyn di dekat sana dan kumpulkan cangkangnya."}
+{"key":"TEXT_HEAVNZ629_01897_SEQ_02","src":"1eb37b210ddfb123","status":"draft","text":"Kamu mengumpulkan cangkang yang diminta Pierriquet. Bawalah kepadanya di Convictory dan cari tahu mau dia apakan."}
+{"key":"TEXT_HEAVNZ629_01897_SEQ_03","src":"ebab320743494607","status":"draft","text":"Pierriquet girang menerima cangkang zoblyn. Dia berencana menjadikannya amunisi yang murah dan tak habis-habis untuk meriam tua bobrok yang sedang dia perbaiki di Camp Riversmeet."}
+{"key":"TEXT_HEAVNZ629_01897_TODO_00","src":"c1a1c50611541010","status":"draft","text":"Bunuh ice zoblyn dan dapatkan cangkangnya."}
+{"key":"TEXT_HEAVNZ629_01897_TODO_01","src":"8d7e751b03397bc0","status":"draft","text":"Antarkan cangkang kepada Pierriquet."}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_000","src":"ecfa3a9560f980ef","status":"draft","text":"Selamat <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)>, <if(gnum4,Nona,Tuan)>. Kalau berkenan, bisa tolong bantu aku sedikit?"}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_001","src":"e05a26ea6dcfa034","status":"draft","text":"Aku bakal berutang budi banget kalau dicarikan cangkang zoblyn. Di sekitar sini ada ice zoblyn─cangkangnya bisa diambil dari mereka. Aku butuh paling sedikit tiga."}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_010","src":"1beecb72a19e7c0c","status":"draft","text":"Tiga cangkang cukup kok, <if(gnum4,Nona,Tuan)>─itu juga kalau ada waktu."}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_020","src":"4892ad94e10a5217","status":"draft","text":"Cangkang zoblyn-nya sudah dapat, <if(gnum4,Nona,Tuan)>?"}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_021","src":"fbfeb4f042a19e44","status":"draft","text":"Wah, ini bagus banget, sungguh. Terima kasih banyak."}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_022","src":"ea0bfa278b6b19e3","status":"draft","text":"Begini, aku menemukan beberapa meriam tua di Camp Riversmeet. Waktu ketemu, keadaannya parah, tapi pelan-pelan kuperbaiki... Cuma ya itu, aku nggak punya peluru buat ditembakkan."}
+{"key":"TEXT_HEAVNZ629_01897_PIERRIQUET_000_023","src":"78c291edb5bd55ea","status":"draft","text":"Tapi di mana ada kemauan, di situ ada jalan! Cangkang zoblyn ini sekeras besi, dan kalau cara memecahnya pas, pinggirannya jadi tajam bukan main. Kalau ditembakkan dari meriam, kurasa sayap naga bakal robek-robek jadi pita!"}

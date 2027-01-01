@@ -90,6 +90,20 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | The Griffin and the Masks | aku | kau | Fiery speaker, hard rebels |
 | Warriors of Darkness | aku | kau | Bitter, tired heroes |
 | Gosetsu, Zenos | aku | kau | Booming old samurai; bored, cold prince |
+| Ehll Tou and the small dragons | aku | kau | Childlike, proud, curious about people. People are *anak daratan* or *manusia* |
+| Aurvael de Haillenarte | aku | kau | Grand, boastful nobleman who never loses heart |
+| Engineers and guards of the noble houses, overseers of the Firmament | saya | Anda | Courteous, on duty |
+| Crafters of the Skysteel Manufactory | aku | kau | Keen colleagues, easy jokes |
+| Children of the Firmament | aku | *Kakak* | Child's talk, *nggak* allowed |
+| Announcers of the fêtes | saya | Anda | Cheerful host |
+| **Later quests in Ishgard** | | | |
+| Myste | aku | kau | Gentle, sad boy |
+| Radovan, Sophie | aku | kau | Gruff, tired mercenary; quick, stubborn girl |
+| Musosai | aku | kau | Jolly old samurai who mishears names. The wrong names become Indonesian puns |
+| Muscadain, Rostnsthal and the Hounds | aku | kau | Old pirate, gruff marksman, lively recruits |
+| Kyokuho | aku | kau | Eager dandy from Doma who mixes up idioms |
+| X'rhun Tia, Arya | aku | kau | Gallant duelist; serious, brave girl |
+| Tentoawa, Loazenikwe | aku | kau | Strangers from Tural with plain, earnest words |
 
 A character not listed gets the style of their group. When a new recurring character appears, add a row here first.
 

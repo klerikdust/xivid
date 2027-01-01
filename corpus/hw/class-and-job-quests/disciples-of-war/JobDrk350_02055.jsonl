@@ -1,0 +1,81 @@
+{"key":"TITLE","src":"7f07d3d8028b9dfc","status":"draft","text":"Suara dari Dasar Jurang"}
+{"key":"TEXT_JOBDRK350_02055_SEQ_00","src":"693ab63acfcb0514","status":"draft","text":"Fray sudah lama menunggumu."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_01","src":"35a0657af118630d","status":"draft","text":"Suara itu, kata sebagian orang, adalah suar yang menuntun seorang dark knight menuju panggilan sejatinya. Makin terbiasa kamu menarik darkside-mu, makin jelas suara itu akan terdengar. Begitulah jawaban Fray saat kamu bertanya tentang suara tersebut. Ritual penyatuan akan mempercepat proses ini, lanjutnya─tetapi ritual itu tak bisa dijalankan di Ishgard. Pergilah bersama Fray ke Little Ala Mhigo di Southern Thanalan."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_02","src":"d96ca2d8af9f4e78","status":"draft","text":"“Aku ingin kau membunuh sesuatu untukku,” pinta Fray. “Sesuatu yang mengerikan, yang akan mendorongmu sampai ke batasmu.” Dia ingin melihatmu berjaya pada saat itu. Dan kamu ingin memperlihatkannya. Gundobald mestinya tahu makhluk yang cocok."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_03","src":"56ed9cd910d78c2d","status":"draft","text":"Kamu sedih melihat betapa lemah dan terlenanya Gundobald sekarang, dan betapa kepengecutannya menular kepada rakyatnya. Mereka takut menginjak daerah sekitar sarang peiste belaka. Namun kamu tidak. Setidaknya dia memberimu daging aldgoat untuk umpan."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_04","src":"1403d121b3bfb940","status":"draft","text":"Fray berdiri agak jauh, menunggumu memperlihatkan siapa dirimu. Cari tempat yang cocok untuk umpan itu."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_05","src":"d36fd4c093cc1525","status":"draft","text":"Kamu merasakan matanya tertuju kepadamu, menanti. Lapar─seperti matamu. Mana peiste-peiste keparat itu...?"}
+{"key":"TEXT_JOBDRK350_02055_SEQ_06","src":"35aca3f8e7537294","status":"draft","text":"Seekor peiste mati tergeletak di kakimu, dan kamu merasa hidup. Entah bagaimana, kamu tahu Fray sedang tersenyum."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_07","src":"d84f8d73df2057be","status":"draft","text":"Untuk menegakkan keadilan, seseorang harus kuat─kebenaran sederhana yang tentu saja sudah kamu ketahui. Kamu siap untuk penyatuan, tetapi ritualnya tidak dijalankan di sini. Di sebelah selatan Little Ala Mhigo─di sanalah Fray menunggumu."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_08","src":"49bd9a37dbab7d6b","status":"draft","text":"Fray menyuruhmu mendekat dan memulai ritual penyatuan. Pejamkan mata dan ulurkan tanganmu. Tarik napas dalam-dalam lewat hidung─biarkan udara mengisi paru-parumu, lalu biarkan ia keluar dari bibirmu. Lebih pelan, lebih pelan..."}
+{"key":"TEXT_JOBDRK350_02055_SEQ_09","src":"dfed6c5bce5cbc25","status":"draft","text":"Di dasar jurang, suara seorang pengembara bernyanyi untukmu. Terus berjalan, tanpa istirahat, tanpa jeda... Maknanya masih belum kamu tangkap, tetapi Fray menyuruhmu jangan berkecil hati. Dia menambahkan bahwa suara itu mungkin milik seseorang yang ditakdirkan untuk kamu cari. Kalau begitu, tak ada yang tahu berapa lama sampai kamu menemukannya...tetapi membayangkan perjalanan itu saja sudah menggugah sesuatu di dalam dirimu...<br><br>※Quest dark knight berikutnya tersedia dari Fray setelah kamu mencapai level 40."}
+{"key":"TEXT_JOBDRK350_02055_TODO_00","src":"fe9e8b42d2a79f0a","status":"draft","text":"Temui Fray di Little Ala Mhigo."}
+{"key":"TEXT_JOBDRK350_02055_TODO_01","src":"5075dd3978931fe0","status":"draft","text":"Bicara dengan Gundobald."}
+{"key":"TEXT_JOBDRK350_02055_TODO_02","src":"2785f15a4278b453","status":"draft","text":"Bicara dengan Fray di Red Labyrinth."}
+{"key":"TEXT_JOBDRK350_02055_TODO_03","src":"537469375f5bef33","status":"draft","text":"Taruh daging aldgoat di Red Labyrinth."}
+{"key":"TEXT_JOBDRK350_02055_TODO_04","src":"8faf2dd31760a2f5","status":"draft","text":"Tunggu kedatangan peiste."}
+{"key":"TEXT_JOBDRK350_02055_TODO_05","src":"d21058c7b5cc3a85","status":"draft","text":"Bicara dengan Fray."}
+{"key":"TEXT_JOBDRK350_02055_TODO_06","src":"5430168c4bd31fe8","status":"draft","text":"Temui Fray di sebelah selatan Little Ala Mhigo."}
+{"key":"TEXT_JOBDRK350_02055_TODO_07","src":"1d387b909f7f5188","status":"draft","text":"Lakukan penyatuan dengan Fray."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_000","src":"418934d11ed52d9b","status":"draft","text":"Aku sudah punya firasat kau akan datang <if([gnum11<12],<if([gnum11<4],malam ini,hari ini)>,<if([gnum11<17],hari ini,malam ini)>)>, <split(<string(gstr1)>, ,1)>. Dan benar saja, kau di sini, tak sabar melanjutkan yang belum selesai."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_001","src":"1cf1e0d45f967e83","status":"draft","text":"Mari mulai dengan pertanyaan, kalau begitu. Setelah kejadian terakhir itu, pasti ada beberapa yang membakar lidahmu."}
+{"key":"TEXT_JOBDRK350_02055_Q1_000_002","src":"8e6274f364d6624e","status":"draft","text":"Apa yang akan kamu tanyakan?"}
+{"key":"TEXT_JOBDRK350_02055_A1_000_003","src":"4447ec0ac6098e4e","status":"draft","text":"Suara apa yang kudengar waktu itu?"}
+{"key":"TEXT_JOBDRK350_02055_A1_000_004","src":"522e5c8e56ff6df5","status":"draft","text":"Kenapa kau ditahan inkuisisi?"}
+{"key":"TEXT_JOBDRK350_02055_A1_000_005","src":"f061c0ecbd29f6e6","status":"draft","text":"Bagaimana nasib nenek itu dan cucunya?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_010","src":"b1b0be32e37c6c00","status":"draft","text":"Ah, ya, suara itu. Yang kaudengar saat pertama kali menyentuh kristal. Pertanyaan bagus, tapi sulit dijawab."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_011","src":"7135beff1672648e","status":"draft","text":"Ada yang bilang itu suar, yang menuntun seorang dark knight menuju panggilan sejatinya."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_012","src":"bce5ccfe30e9a09c","status":"draft","text":"Suara siapa, tanyamu? Hanya kau yang bisa menemukan jawabannya, sebab setiap kesatria mendengarkan suara yang berbeda."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_013","src":"fc0016ca685db0eb","status":"draft","text":"Makin terbiasa kau menarik darkside-mu, makin jelas suara itu akan terdengar."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_014","src":"dd352c72d718c7dd","status":"draft","text":"Penyatuan akan mempercepatnya─tapi kita tak boleh menjalankan ritualnya di sini, di bawah pengawasan Holy See."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_015","src":"3f4e1bf04d603a00","status":"draft","text":"Kita akan pergi ke Southern Thanalan. Ke Little Ala Mhigo."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_020","src":"8a0b60cd690473d3","status":"draft","text":"...Menurut<italic(1)>mu<italic(0)>, kenapa aku ditahan para Temple Knight fanatik yang melihat kaum bidah di setiap sudut?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_021","src":"97a2912429d8ac72","status":"draft","text":"Ada seorang gadis. Tak berdosa. Mereka menginginkannya, dan aku keberatan."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_022","src":"2b1d178537f1c677","status":"draft","text":"Nah, apa kau sudah siap berhenti berputar-putar dan menanyakan yang sebenarnya?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_030","src":"7edb5df65a1b4050","status":"draft","text":"Oh, demi segala yang─ Mereka baik-baik saja, dua-duanya. Kau sudah menyelesaikan semua masalah mereka. Puas?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_031","src":"2b1d178537f1c677","status":"draft","text":"Nah, apa kau sudah siap berhenti berputar-putar dan menanyakan yang sebenarnya?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_040","src":"db0cb91206b370e9","status":"draft","text":"Tepat waktu seperti biasa, rupanya."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_041","src":"b3d3f4b9b7c0ab45","status":"draft","text":"Penyatuan itu, supaya kau tak khawatir, cukup sederhana. Ini ritual untuk memupuk kegelapan di dalam diri, supaya bisa disalurkan dengan lebih ampuh dalam pertarungan."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_042","src":"cdf4560e6e792b5f","status":"draft","text":"Tapi jangan kira bahayanya lebih kecil dari sebelumnya. Kalau kau mereguknya berlebihan, kau akan mati. Atau lebih buruk. Jadi sebelum kita mulai, aku mau minta tolong."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_043","src":"18cae876c9e2ecd3","status":"draft","text":"Aku ingin kau membunuh sesuatu untukku."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_044","src":"ed6b927e08392b34","status":"draft","text":"Sesuatu yang buas, yang mengerikan, yang akan mendorongmu sampai ke batasmu. Aku ingin melihatmu berjaya pada saat itu. Dengan begitu, aku tahu kau sudah siap. Tanya Gundobald─dia pasti tahu makhluk yang cocok."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_050","src":"8a27787c1122b1b0","status":"draft","text":"Ayo, kita selesaikan saja. Aku tahu kau tidak berubah pikiran."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_051","src":"2a83b6d1ca436776","status":"draft","text":"Senang bertemu lagi denganmu, <split(<string(gstr1)>, ,1)>. Ada yang bisa kubantu?"}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_052","src":"bcdbf37dbc67d0bb","status":"draft","text":"Latihan? Yah, kalau kau mencari binatang berbahaya untuk itu..."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_053","src":"27398dc132f84686","status":"draft","text":"Red Labyrinth adalah sarang para peiste yang terkenal besar dan beringas."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_054","src":"dfc14d2421ca27b7","status":"draft","text":"Para pemasang jerat kami bersusah payah menghindari sarangnya, dan yang tidak, menanggung bekas luka atas kebodohannya."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_055","src":"78eff459c88d6c05","status":"draft","text":"Kasihan orang yang mati tanpa bekas luka. Tapi peiste-peiste ini terdengar menjanjikan. Ceritakan lagi."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_056","src":"5a12ddca24e0937d","status":"draft","text":"...Mereka pernah menyerang karavan yang mengangkut bangkai aldgoat. Baunya membuat mereka kalap. Ini mestinya bisa memancing mereka keluar dari persembunyian."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_057","src":"a9ab1d83b590f7d6","status":"draft","text":"<split(<string(gstr1)>, ,1)>, aku akan selalu berterima kasih atas yang kaulakukan. Anak-anak muda itu nyaris membuat kesalahan mengerikan, sebegitu dilalapnya mereka oleh amarah."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_058","src":"2e2ab2bf33c20290","status":"draft","text":"Aku ragu bertindak, padahal kulihat amarah itu membara di dalam diri mereka─seperti yang kini kulihat membara di dalam dirimu..."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_059","src":"4e05d5a0f05c0e6b","status":"draft","text":"Kau...kau mencari kegelapan di dalam diri?"}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_060","src":"d4f3d860cce7aad6","status":"draft","text":"Aku tak akan mengaku paham maksudmu...tapi semoga latihanmu berhasil."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_061","src":"d35083c931ac17bc","status":"draft","text":"Ayo pergi."}
+{"key":"TEXT_JOBDRK350_02055_GUNDOBALD_000_070","src":"15bf6fc506cc847b","status":"draft","text":"Jaga dirimu, <split(<string(gstr1)>, ,1)>. Aku percaya kau tahu apa yang kaulakukan."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_080","src":"464204dedd98337a","status":"draft","text":"Ah, mereka dekat. Bisa kurasakan mata mereka tertuju pada kita..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_081","src":"bbca2237f05b55af","status":"draft","text":"Nah, kita sudah sampai. Perlihatkan siapa dirimu, <split(<string(gstr1)>, ,1)>. Perlihatkan apa yang kau bisa."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_082","src":"4b28058fa75e5500","status":"draft","text":"Aku menunggu."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_090","src":"57cc50aa71706e92","status":"draft","text":"Mereka cuma peiste, <split(<string(gstr1)>, ,1)>. Jangan pura-pura belum pernah melakukannya."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_100","src":"2d678474f7dd888d","status":"draft","text":"Tidak begitu sulit, 'kan?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_101","src":"3ed564c47b6d6bd0","status":"draft","text":"Untuk menegakkan keadilan─melindungi yang lemah dari yang kuat dan seterusnya─kau sendiri harus kuat."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_102","src":"693d0f56e5cfe97e","status":"draft","text":"Kekuatan adalah rasa sakit. Kekuatan adalah penderitaan. Kekuatan adalah pengorbanan."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_103","src":"321f3e4a85dddc04","status":"draft","text":"Kita harus bersiap untuk penyatuan, tapi bukan di sini. Ayo, sebelum lebih banyak peiste tertarik oleh baunya."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_110","src":"01f1a953bc8b3cfb","status":"draft","text":"Kau tampak siap. Bagus. Sekarang dengarkan baik-baik."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_111","src":"4d52d8f8f75e376b","status":"draft","text":"Pejamkan matamu dan ulurkan tanganmu kepadaku. Tarik napas dalam-dalam lewat hidung─biarkan udara mengisi paru-parumu, lalu biarkan ia keluar dari bibirmu. Lebih pelan, lebih pelan..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_112","src":"d4be5a71859e798e","status":"draft","text":"Dengarkan suaraku. Dengarkan detak jantungmu. Dengarkan yang satunya lagi..."}
+{"key":"TEXT_JOBDRK350_02055_SYSTEM_000_120","src":"039fd7cc40f25d1c","status":"draft","text":"Setiap kali bernapas, kamu makin ringan dan makin dalam tergelincir ke jurang..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_121","src":"070de5c1ee6f900e","status":"draft","text":"(-???-)Satu kaki...di depan kaki yang lain...lagi dan lagi..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_122","src":"6784500a3b644123","status":"draft","text":"(-???-)Ke ujung dunia...dan kembali lagi..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_123","src":"8ebe298ae6297fcd","status":"draft","text":"(-???-)Dan andai waktu tak berujung...tetap maju, terus maju...lagi dan lagi..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_124","src":"7c6e21b0bb761c3f","status":"draft","text":"...Jadi. Apa yang kaudengar?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_125","src":"036b00bc4a5508a1","status":"draft","text":"Menarik...tapi tak banyak menjelaskan."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_126","src":"36a87dda663452f0","status":"draft","text":"Tapi jangan berkecil hati. Kau bisa mendengarnya sekali lagi saja sudah cukup maju."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_127","src":"5b77355bf3b3a0c1","status":"draft","text":"Aku yakin, pada waktunya kau akan memahami kata-katanya, dan kehendaknya."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_128","src":"c3d50060135480eb","status":"draft","text":"...Perlu kusebutkan, konon ada kalanya suara itu milik orang lain─seseorang yang ditakdirkan untuk dicari sang dark knight. Kalau memang begitu, mungkin jalan panjang terbentang di depanmu..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_129","src":"1620035425d704b9","status":"draft","text":"Heh, jadi kau malah senang dengan perjalanan seperti itu?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_130","src":"eeb55113c7d96d79","status":"draft","text":"Memang ada nikmatnya─dan bepergian juga begitu. Mengembara dengan bebas, menolong mereka yang membutuhkan..."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_131","src":"50ca74073a3a4438","status":"draft","text":"Tapi setiap kebaikan pasti ada hukumannya, bukan?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_132","src":"ae4e4a877c691455","status":"draft","text":"...Aku pernah mengenal seseorang. Ingin jadi pahlawan, ingin berbuat besar. Dan dia berhasil."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_133","src":"ae5cda7786132352","status":"draft","text":"Lagu-lagu selalu berakhir di situ. Tapi hidup tidak, 'kan?"}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_134","src":"3b61ffb9456af6f9","status":"draft","text":"...Ada godaan yang lebih mematikan daripada darkside, <split(<string(gstr1)>, ,1)>. Mestinya kau sudah belajar itu sekarang, tapi belum. Nanti juga kau akan tahu."}
+{"key":"TEXT_JOBDRK350_02055_FRAY_000_135","src":"f9d78dd6592696ef","status":"draft","text":"Penyatuan telah usai, begitu pula waktu kita bersama. Tapi kita akan bertemu lagi, seperti sebelumnya."}

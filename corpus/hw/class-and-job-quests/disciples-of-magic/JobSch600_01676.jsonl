@@ -1,0 +1,82 @@
+{"key":"TITLE","src":"2c88826b2d80a44c","status":"draft","text":"Maju, Royal Marines"}
+{"key":"TEXT_JOBSCH600_01676_SEQ_00","src":"edba369cc4fba2fe","status":"draft","text":"Surito Carito tampak penuh tekad."}
+{"key":"TEXT_JOBSCH600_01676_SEQ_01","src":"6270550d60f4f268","status":"draft","text":"Surito Carito memberitahumu bahwa dia sudah tahu cara melacak voidsent tak kasatmata itu. Penelitiannya mengungkapkan bahwa faerie-mu bisa merasakan tempat iblis itu makan, dan lewat jejak aether itulah kamu bisa membuntutinya. Bersama Alka Zolka dan Royal Marines yang baru, pergilah ke Floating City of Nym dan mulailah memburu iblis itu."}
+{"key":"TEXT_JOBSCH600_01676_SEQ_02","src":"5ded0086845ca3ee","status":"draft","text":"Faerie-mu menemukan jejak aether sang voidsent─sisa-sisa mangsanya. Selanjutnya dia mengarahkanmu ke Zelma's Run di Upper La Noscea."}
+{"key":"TEXT_JOBSCH600_01676_SEQ_03","src":"7895b73ccd1e8b5e","status":"draft","text":"Sekali lagi faerie-mu merasakan jejak aether sang voidsent, kali ini bergerak menuju Camp Bronze Lake. Bergegaslah ke sana dan berundinglah dengan Alka Zolka."}
+{"key":"TEXT_JOBSCH600_01676_SEQ_04","src":"eb1e7fa1abb62a72","status":"draft","text":"Dengan ledakan cahaya yang menyilaukan, faerie-mu menghapus sihir yang menyembunyikan sang voidsent. Setelah musuh terlihat, Royal Marines menyerbu. Alka Zolka dan pasukannya menghunjamkan pukulan telak, sementara spell-mu melindungi mereka. Pertempurannya sengit, tetapi tak lama kemudian iblis itu sekarat. Dengan napas terakhirnya, ia bersiap menyebarkan penyakit─tetapi sebelum sempat, para tonberry datang menolongmu. Merekalah yang memberi pukulan penghabisan. Kini setelah kalian menang, beri selamat kepada rekan-rekan seperjuanganmu karena telah mengakhiri hantu Mhach ini."}
+{"key":"TEXT_JOBSCH600_01676_SEQ_05","src":"7f54b50e7eaf6717","status":"draft","text":"Kamu telah berbicara dengan rekan-rekan seperjuanganmu. Sebelum melangkah pergi ke arah matahari terbenam, sebaiknya dengarkan dulu apa kata Surito Carito."}
+{"key":"TEXT_JOBSCH600_01676_SEQ_06","src":"5148b3560fdedd1a","status":"draft","text":"Meski obat bagi para tonberry belum juga dalam genggaman, Surito Carito puas dengan hasil hari ini. Melihat kaummu dan kaumnya bekerja sama demi tujuan yang sama sudah merupakan kemenangan, setidaknya untuk saat ini.<br><br>※Quest scholar berikutnya tersedia dari Alka Zolka setelah kamu menyelesaikan quest skenario utama “Di Ujung Takdir.”"}
+{"key":"TEXT_JOBSCH600_01676_TODO_00","src":"937354908f660ba2","status":"draft","text":"Cari jejak voidsent di Floating City of Nym."}
+{"key":"TEXT_JOBSCH600_01676_TODO_01","src":"b456657e1bf30303","status":"draft","text":"Cari jejak voidsent di Zelma's Run."}
+{"key":"TEXT_JOBSCH600_01676_TODO_02","src":"5aa8f066aeed7f8b","status":"draft","text":"Bicara dengan Alka Zolka di Camp Bronze Lake."}
+{"key":"TEXT_JOBSCH600_01676_TODO_03","src":"b96ad5650485b6f5","status":"draft","text":"Bicara dengan rekan-rekanmu di Royal Marines."}
+{"key":"TEXT_JOBSCH600_01676_TODO_04","src":"1b8e0b4416c213c5","status":"draft","text":"Bicara dengan Surito Carito."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_000","src":"36e33f50d2ddc4e9","status":"draft","text":"Aku berhasil, <split(<string(gstr1)>, ,1)>─cara melacak voidsent tak kasatmata itu! Sudah saatnya kita membahas penyerangan."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_001","src":"7f70c8d70b022dd5","status":"draft","text":"Hah hah! Hari ini sudah lama kutunggu! Apa rencananya, Surito Carito?"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_002","src":"434282e55db7581c","status":"draft","text":"Pertama, kita harus melacak buruan kita. Aku yakin ia memakan aether makhluk-makhluk setempat untuk memulihkan kekuatannya."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_003","src":"244ccdd993cc249b","status":"draft","text":"Caranya makan meninggalkan jejak aether yang khas. Seperti remah roti menandai jalan anak yang lapar, jejak itu akan menuntun kita langsung kepada sang voidsent."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_004","src":"7a73a084ce547c24","status":"draft","text":"Bagaimana kita menemukan jejak itu?"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_005","src":"d4cd07cdde79a162","status":"draft","text":"Dengan bantuan Lily. Dia bisa merasakan di mana voidsent itu menyisakan aether yang tak habis dimakan."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_006","src":"3dc22d48c90580fc","status":"draft","text":"Kita mulai mencari di tempat kalian menggali amfora itu, lalu mengikuti ke mana Lily menuntun."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_007","src":"384fb72a443444e3","status":"draft","text":"Begitu dia merasakan voidsent itu dekat, kita paksa ia menampakkan diri. Lily akan menerangi tempat itu, dan cahayanya akan menghapus sihir yang menyembunyikannya. Benar, sayangku?"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_008","src":"bc566cb4fb2fdf78","status":"draft","text":"Setelah voidsent itu terlihat, kita serang dengan segenap kekuatan. Para marinir akan menyerbu dan membunuhnya sebelum ia menimbulkan kerusakan lagi!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_009","src":"6d6fed1809a08e37","status":"draft","text":"Inilah saatnya, <split(<string(gstr1)>, ,1)>─kesempatan kita membuktikan keperkasaan korps kita!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_010","src":"ae0c705d7772734f","status":"draft","text":"Hai, mungil, nasib negeri ini ada di tanganmu. Kau siap?"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_011","src":"1e87a8ffd26eda12","status":"draft","text":"Maka jalan kita sudah jelas. Semoga rencana ini memastikan penyakit itu takkan pernah lagi memakan korban!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_012","src":"b1627e122d34deff","status":"draft","text":"Demi kemenangan─come hells or high water!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_013","src":"112495c5556f2768","status":"draft","text":"Cepat, kawanku, ke tempat kautemukan amfora itu!"}
+{"key":"TEXT_JOBSCH600_01676_SYSTEM_000_020","src":"c36477da2f5fc867","status":"draft","text":"Lewat jejak aether yang tersisa dari mangsanya, faerie-mu merasakan sang voidsent bergerak menuju Zelma's Run!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_021","src":"deb2bc008982fe78","status":"draft","text":"Masa depan kami bergantung pada keberhasilanmu. Semoga keberuntungan menyertaimu hari ini."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_022","src":"f2cca173440a5d6d","status":"draft","text":"Ke mana perginya...?"}
+{"key":"TEXT_JOBSCH600_01676_SYSTEM_000_030","src":"403e1ba054172fe5","status":"draft","text":"Lewat jejak aether yang tersisa dari mangsanya, faerie-mu merasakan sang voidsent bergerak menuju Camp Bronze Lake!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_031","src":"8d79a6443154def4","status":"draft","text":"Ada apa, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_032","src":"bbb8d46277f6f7e2","status":"draft","text":"T-Tapi itu arah Camp Bronze Lake!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_033","src":"0936df5605b0f463","status":"draft","text":"Apa urusannya di sana? Air penyembuhnya? Bukan... Memang di sana tinggal─"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_034","src":"c62ece1c8e038bef","status":"draft","text":"Tentu saja! Prajurit Maelstrom yang terluka! Ia mau menyebarkan penyakit itu lagi <italic(1)>lewat mereka<italic(0)>!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_035","src":"b8006495cd5d07d2","status":"draft","text":"Kita harus menghentikannya! Cepat, ke kamp!"}
+{"key":"TEXT_JOBSCH600_01676_OLDSAILOR01676_000_040","src":"7b6f91c5b855378d","status":"draft","text":"Sialan! Tempat ini penuh sesak! Kalau voidsent itu nggak cepat ketemu, bakal ada jauh lebih banyak tonberry!"}
+{"key":"TEXT_JOBSCH600_01676_SAILOR01676_000_041","src":"f0422986b7c7a8f6","status":"draft","text":"Tapi bagaimana cara memancingnya keluar kalau nggak kelihatan?"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_042","src":"fe0485d39165c26e","status":"draft","text":"Suruh para prajurit mengungsi! <split(<string(gstr1)>, ,1)>, temukan voidsent itu dengan cahaya Lily!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_01","src":"98e7c9221e9129aa","status":"draft","text":"Hanya kau yang bisa melacak voidsent itu."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_02","src":"95a23bf8fcb1f2c2","status":"draft","text":"C-Cahaya aneh apa itu!?"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_09","src":"182d908f43d331bd","status":"draft","text":"Itukah dia!? Cepat, kejar!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_03","src":"1c8b2897aa190990","status":"draft","text":"Ia akan mencoba menulari kita! Itu harus kita hindari, apa pun yang terjadi!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_04","src":"255ac80b6a2d8e34","status":"draft","text":"Huek! Cairan busuk apa ini!? Singkirkan dariku!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_BATTLETALK_05","src":"96f5663da3291a5c","status":"draft","text":"Kaummu takkan mengalami tragedi Nym─tidak selama aku masih bernapas!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_06","src":"2f98c20c4653f331","status":"draft","text":"Surito Carito! Sersan!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_08","src":"bb995ef923e05383","status":"draft","text":"T-Tidak... Tidaaaaaaaak!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_11","src":"7aefd4962ae201d2","status":"draft","text":"Demi para dewa, <split(<string(gstr1)>, ,1)>! Tidak..."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_12","src":"fd503443b33e5c50","status":"draft","text":"Waaah! Mereka jadi tonberry!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_BATTLETALK_DEAD","src":"f3347fe38069f619","status":"draft","text":"D-Demi kemenangan, <split(<string(gstr1)>, ,1)>─come hells o-or..."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_044","src":"d4586155bfbe97e2","status":"draft","text":"Akhirnya..."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_046","src":"98531e8c5d725835","status":"draft","text":"Demi Limsa, demi para tonberry, dan demi kejayaan─serang!"}
+{"key":"TEXT_JOBSCH600_01676_MARINES01676_000_047","src":"171afad876cc3759","status":"draft","text":"(-Marines-)DEMI KEMENANGAN─COME HELLS OR HIGH WATER!"}
+{"key":"TEXT_JOBSCH600_01676_OLDSAILOR01676_000_051","src":"3f0f03fd55b26242","status":"draft","text":"Apa...apa itu─"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_052","src":"e7d092b19dc025b4","status":"draft","text":"Mundur! Ia mencoba menulari kita!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_053","src":"4dcb71f5bfeb57f6","status":"draft","text":"Tidak!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_054","src":"a2e2e0034acc8102","status":"draft","text":"Sekarang, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_056","src":"3cac06bb1c092060","status":"draft","text":"Ahaha! Kita menang!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_057","src":"84716f452326ed43","status":"draft","text":"Ya... Kalau kuingat kengerian yang ditimpakannya pada kaumku, aku..."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_058","src":"7f1e9e56506e419d","status":"draft","text":"Tapi kini, tak ada lagi yang akan bernasib seperti kami. Terima kasih, kau dan Alka Zolka."}
+{"key":"TEXT_JOBSCH600_01676_HALGATOLGA_000_059","src":"e8bc2cebeb68e8cd","status":"draft","text":"Ya, aku juga berterima kasih. Senang melihat <italic(1)>Royal<italic(0)> Marines sejati beraksi lagi."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_060","src":"ca27f95575015b35","status":"draft","text":"Memang. Hari ini, obor kami serahkan kepada kalian─semoga Royal Marines selamanya membela rakyat!"}
+{"key":"TEXT_JOBSCH600_01676_SAILOR01676_000_070","src":"ecfd693cc91501f9","status":"draft","text":"Suatu kehormatan bertarung di sampingmu, <if(gnum4,Nona,Tuan)>! Kalau kapan-kapan butuh kami, bilang saja."}
+{"key":"TEXT_JOBSCH600_01676_OLDSAILOR01676_000_071","src":"f8a51ae5abd3a2f6","status":"draft","text":"Jarang-jarang rasanya seaman itu di tengah pertempuran. Kayaknya orang Nym itu memang tahu apa yang mereka lakukan dengan scholar dan faerie-nya. Aku juga bakal menjaga punggungmu kalau kau butuh."}
+{"key":"TEXT_JOBSCH600_01676_HALGATOLGA_000_072","src":"0e429477fe2a23de","status":"draft","text":"\\<tersedu> Mata tonberry sialan, selalu saja berair─ Bah, siapa yang mau kubohongi? Kerja bagus, benar-benar kerja bagus!"}
+{"key":"TEXT_JOBSCH600_01676_HALGATOLGA_000_073","src":"44bc9c2a43649449","status":"draft","text":"...Tapi jangan berani-berani mengendurkan latihan cuma gara-gara satu kemenangan! Kalau kalian menodai nama marinirku tercinta, kukuliti punggung kalian!"}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_074","src":"b970ef7ebca81a4f","status":"draft","text":"Bayangkan, <split(<string(gstr1)>, ,1)>, mengalahkan voidsent yang umurnya lebih dari seribu lima ratus tahun... Waktu kita pertama bertemu, aku tak berani membayangkan kita akan mencapai hal seperti ini bersama."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_075","src":"3e940e4d65b547fc","status":"draft","text":"Ancamannya sudah lenyap, dan Royal Marines terlahir kembali. Hasil yang lumayan untuk sehari, menurutku."}
+{"key":"TEXT_JOBSCH600_01676_ALKAZOLKA_000_076","src":"e35e7d364dcc82de","status":"draft","text":"Tapi kita belum selesai, masih jauh. Aku tak tahu ancaman apa yang menanti di masa depan, tapi mereka takkan mendapati kita lengah─tidak selama masih ada aku. Demi kemenangan, kawanku─come hells or high water!"}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_100_076","src":"6ebd2a9d05734cfc","status":"draft","text":"Hari ini kau meraih kemenangan besar, kawanku. Rekan-rekanmu pasti senang mendengarnya langsung darimu."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_077","src":"56f764f06ddd7461","status":"draft","text":"Sisa-sisa voidsent itu sudah kukumpulkan. Dengan penelitian yang cermat, dari situ mestinya bisa kugali rahasia untuk menyembuhkan kaumku."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_078","src":"33216dcee9f79b17","status":"draft","text":"Aku tidak senaif itu sampai percaya jawabannya akan cepat datang. Tapi suatu hari nanti, obat itu akan kita miliki."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_079","src":"3970b5aaa91a66f0","status":"draft","text":"Untuk saat ini, kaumku akan bekerja keras supaya kami bisa melangkah bersama kaummu menuju fajar yang lebih cerah. Aku ingin melihat masa depan ketika kami menjadi bagian negeri ini, bukan dijauhi olehnya."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_080","src":"68c9bb1b221473a1","status":"draft","text":"Terima kasih, kawanku. Lily sungguh bijak memilihmu."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_081","src":"8d198dc3d18c7699","status":"draft","text":"Izinkan aku mewariskan kepadamu salah satu kemampuan Nym yang paling hebat─Dissipation. Ini spell rahasia yang hanya boleh dipakai scholar yang telah mendapat kepercayaan penuh dari faerie-nya. Gunakanlah dengan hati-hati."}
+{"key":"TEXT_JOBSCH600_01676_SURITOCARITO_000_082","src":"86078c6aa6a73f1a","status":"draft","text":"Sekarang, aku harus kembali kepada kaumku, dan kau kepada kaummu. Selamat jalan, dan semoga jerih payah kita membuat hari esok lebih cerah!"}
+{"key":"TEXT_JOBSCH600_01676_SYSTEM_000_500","src":"afb58d2f0c13793a","status":"draft","text":"Quest scholar untuk FINAL FANTASY XIV: Heavensward selesai sampai di sini. Untuk menjalankan rangkaian quest berikutnya, kamu harus memenuhi syarat berikut dulu:"}
+{"key":"TEXT_JOBSCH600_01676_SYSTEM_000_501","src":"4d2368e123f531f1","status":"draft","text":"※Sudah menyelesaikan quest skenario utama “Di Ujung Takdir”."}
+{"key":"TEXT_JOBSCH600_01676_SYSTEM_000_502","src":"5503e92fe79bb46d","status":"draft","text":"Setelah itu, quest scholar berikutnya tersedia dari Alka Zolka."}
+{"key":"TEXT_JOBSCH600_01676_QIB_001_TODO_1","src":"c46b40333333f408","status":"draft","text":"Temukan voidsent itu!"}
+{"key":"TEXT_JOBSCH600_01676_QIB_001_TODO_COUNT","src":"9b6139c4d32c496f","status":"draft","text":"Jejak aether ditemukan"}
+{"key":"TEXT_JOBSCH600_01676_QIB_001_TODO_2","src":"6d7027596ce74d9e","status":"draft","text":"Cegah Nymian Plague dan bunuh voidsent itu!"}

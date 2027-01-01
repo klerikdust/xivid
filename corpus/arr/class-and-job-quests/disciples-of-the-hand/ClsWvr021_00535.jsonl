@@ -1,7 +1,7 @@
 {"key":"TITLE","src":"987036febb6025de","status":"draft","text":"Jarum Pertamaku"}
 {"key":"TEXT_CLSWVR021_00535_SEQ_00","src":"f2855cae03568759","status":"draft","text":"Redolent Rose ingin memberimu tugas pertama sebagai weaver."}
 {"key":"TEXT_CLSWVR021_00535_SEQ_01","src":"f43db71a4ef90f77","status":"draft","text":"Puas melihatmu bisa memegang jarum pemberiannya, Redolent Rose kini ingin tahu apakah kamu bisa memakainya. Dia menugasimu menyiapkan segulung hempen yarn, yang membutuhkan moko grass dan lightning shard. Moko grass bisa dibeli dari pemasok guild, tetapi lightning shard harus dicari di tempat lain. Buatlah segulung hempen yarn dan antarkan kepada sang ketua guild."}
-{"key":"TEXT_CLSWVR021_00535_SEQ_02","src":"2e2f209f7c4977a9","status":"draft","text":"Setelah memeriksa sekilas, Redolent Rose mengakui bahwa kamu bisa mengikuti petunjuk. Dia memintamu kembali untuk pelajaran berikutnya setelah kamu menguasai dasar-dasarnya.<br><br>※Quest weaver berikutnya bisa diterima dari Redolent Rose setelah mencapai level 5."}
+{"key":"TEXT_CLSWVR021_00535_SEQ_02","src":"2e2f209f7c4977a9","status":"draft","text":"Setelah memeriksa sekilas, Redolent Rose mengakui bahwa kamu bisa mengikuti petunjuk. Dia memintamu kembali untuk pelajaran berikutnya setelah kamu menguasai dasar-dasarnya.<br><br>※Quest weaver berikutnya tersedia dari Redolent Rose setelah kamu mencapai level 5."}
 {"key":"TEXT_CLSWVR021_00535_TODO_00","src":"07da16fddff88ecc","status":"draft","text":"Antarkan segulung hempen yarn kepada Redolent Rose."}
 {"key":"TEXT_CLSWVR021_00535_REDOLENTROSE_000","src":"a3266f0b7c1dba88","status":"draft","text":"Wah, wah...kamu seperti dilahirkan untuk memegang benda itu."}
 {"key":"TEXT_CLSWVR021_00535_REDOLENTROSE_001","src":"ce2de6461f870546","status":"draft","text":"Meski begitu, simpanlah baik-baik─apalagi kalau sedang memanjat tumpukan jerami─karena aku tidak akan memberimu jarum lagi."}
@@ -20,4 +20,4 @@
 {"key":"TEXT_CLSWVR021_00535_REDOLENTROSE_025","src":"86a693536e7e5601","status":"draft","text":"Ingatlah itu, <split(<string(gstr1)>, ,1)>, selama kamu berlatih."}
 {"key":"TEXT_CLSWVR021_00535_REDOLENTROSE_026","src":"4717a251a2da6958","status":"draft","text":"Berlatihlah membuat benang dan barang sederhana lainnya, lalu kembalilah kalau kamu sudah menguasai dasarnya."}
 {"key":"TEXT_CLSWVR021_00535_REDOLENTROSE_027","src":"dee969d5cefb12b1","status":"draft","text":"Membosankan, memang, tapi perlu─dan kamu <italic(1)>sendiri<italic(0)> yang bilang siap menderita."}
-{"key":"TEXT_CLSWVR021_00535_SYSTEM_001","src":"5b65225a59d39b3a","status":"draft","text":"Quest weaver berikutnya bisa diterima dari Redolent Rose setelah mencapai level 5."}
+{"key":"TEXT_CLSWVR021_00535_SYSTEM_001","src":"5b65225a59d39b3a","status":"draft","text":"Quest weaver berikutnya tersedia dari Redolent Rose setelah kamu mencapai level 5."}

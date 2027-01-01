@@ -1,0 +1,24 @@
+{"key":"TITLE","src":"f76c7200e0df81cf","status":"draft","text":"Regu yang Hilang"}
+{"key":"TEXT_HEAVNZ633_01901_SEQ_00","src":"c36ceec2ad204ea4","status":"draft","text":"Lady Laniaitte sedang menunggu sesuatu dengan cemas."}
+{"key":"TEXT_HEAVNZ633_01901_SEQ_01","src":"b98753db7c6deb43","status":"draft","text":"Lady Laniaitte memberitahumu bahwa satu regu kecil dikirim untuk mengamati Ok' Gundu, tetapi belum juga melapor. Karena mencemaskan keselamatan mereka, dia memintamu menyisir daerah itu dan mencari tahu apa yang menghambat mereka."}
+{"key":"TEXT_HEAVNZ633_01901_SEQ_02","src":"432771c05526b7b6","status":"draft","text":"Kamu menemukan tiga kesatria yang hilang di reruntuhan bangunan tua, tetapi begitu mendekat, kamu juga melihat Vanu yang menyerang mereka. Kalahkan Vanu itu dan pastikan anak buah Lady Laniaitte selamat."}
+{"key":"TEXT_HEAVNZ633_01901_SEQ_03","src":"8d71e4159c9b1f2b","status":"draft","text":"Kamu mengalahkan Vanu itu, dan para kesatria tampaknya baik-baik saja. Laporkan apa yang terjadi kepada Lady Laniaitte."}
+{"key":"TEXT_HEAVNZ633_01901_SEQ_04","src":"bf1c141a2ac20daf","status":"draft","text":"Lady Laniaitte lega mengetahui para kesatrianya selamat. Menurut ceritanya, reruntuhan tempat mereka ditemukan dulunya kampung halaman suku Gundu, sampai mereka ditaklukkan oleh Vundu."}
+{"key":"TEXT_HEAVNZ633_01901_TODO_00","src":"065ef0fa77fc85de","status":"draft","text":"Cari para kesatria yang hilang."}
+{"key":"TEXT_HEAVNZ633_01901_TODO_01","src":"706d08f0ec0d6863","status":"draft","text":"Bicara dengan para kesatria."}
+{"key":"TEXT_HEAVNZ633_01901_TODO_02","src":"24188df71ead2183","status":"draft","text":"Lapor kepada Laniaitte."}
+{"key":"TEXT_HEAVNZ633_01901_LANIAITTE_000_000","src":"14445ff8be06845e","status":"draft","text":"Tiga anak buah saya dikirim untuk mengamati daerah sekitar Ok' Gundu <if([gnum11<12],<if([gnum11<4],siang tadi,semalam)>,<if([gnum11<17],pagi-pagi tadi,siang tadi)>)>, dan sampai sekarang belum ada kabar. Pemeriksaan rutin mestinya tidak selama ini."}
+{"key":"TEXT_HEAVNZ633_01901_LANIAITTE_000_001","src":"226e079b40c0c8f1","status":"draft","text":"<split(<string(gstr1)>, ,1)>, bolehkah saya meminta Anda pergi ke lokasi di peta ini dan mencari tahu apa yang menghambat mereka? Kalau mereka mendapat kesulitan, saya akan tenang mengetahui Anda ada di sana untuk menolong."}
+{"key":"TEXT_HEAVNZ633_01901_LANIAITTE_100_001","src":"16814177654792ee","status":"draft","text":"Saya khawatir terjadi sesuatu pada mereka, tetapi saya ingin kepastian. Pergilah ke Ok' Gundu dan cari tahu nasib anak buah saya. Lokasinya sudah saya tandai di peta Anda."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERA01901_000_010","src":"49f2277581a69d3e","status":"draft","text":"Vanu, mereka... Mereka muncul entah dari mana..."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERB01901_000_011","src":"edfda7a06b77ea62","status":"draft","text":"Kami kira bangunan ini kosong... Kami terlalu ceroboh..."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERC01901_000_012","src":"d6440e8eb7872618","status":"draft","text":"Kau datang untuk menolong kami?"}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERA01901_000_013","src":"2cf0ca5e33b98331","status":"draft","text":"Sama sekali tak kami sangka ada Vanu bersembunyi di bangunan bobrok terbengkalai begini. Syukur kepada Halone, kau datang menolong."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERB01901_000_014","src":"8da7caaaea4855b0","status":"draft","text":"Kukira riwayat kami sudah tamat."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERC01901_000_015","src":"a171b7abcada8b26","status":"draft","text":"Lukaku tak ada yang parah, tapi kalau bukan karena kau, bisa jauh lebih buruk."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERA01901_100_013","src":"1a052f47214430a1","status":"draft","text":"Tak perlu mencemaskan kami. Sebentar lagi kami kembali ke kamp."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERB01901_100_014","src":"e87dd2a34706924e","status":"draft","text":"Terima kasih, petualang. Kami akan kembali ke kamp begitu sanggup."}
+{"key":"TEXT_HEAVNZ633_01901_SOLDIERC01901_100_015","src":"91658042e3420cf1","status":"draft","text":"Seandainya saja kami lebih hati-hati... Aku berutang nyawa kepadamu, petualang."}
+{"key":"TEXT_HEAVNZ633_01901_LANIAITTE_000_020","src":"21f2839c26409282","status":"draft","text":"Anda kembali dengan selamat, syukurlah. Apakah Anda menemukan anak buah saya? Mereka tidak terluka?"}
+{"key":"TEXT_HEAVNZ633_01901_LANIAITTE_000_021","src":"9f5b4e9bb270d2e5","status":"draft","text":"Oh, syukurlah. Aneh sekali kalau Vanu berlindung di sana. Dulu tempat itu kampung halaman suku Gundu. Mereka cinta damai, dan untuk beberapa waktu hubungan kami dengan mereka baik."}
+{"key":"TEXT_HEAVNZ633_01901_LANIAITTE_000_022","src":"cff865a7c887f13c","status":"draft","text":"Itu sebelum Vundu menyerang. Kini Gundu hidup di bawah injakan mereka. Tetapi jangan kita larut dalam kenangan pilu hari kemarin. Hari ini Anda menyelamatkan anak buah saya, dan untuk itu saya berterima kasih."}

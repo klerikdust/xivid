@@ -6,7 +6,7 @@
 {"key":"TEXT_CLSGLA100_00261_SEQ_04","src":"8430a3721ef98818","status":"draft","text":"Belum sempat kamu merayakan kemenangan, sesama gladiator bernama Bruce menerobos masuk ke guild dan melaporkan bahwa sisa lancer bayaran bersembunyi di terowongan di selatan Black Brush Station. Mylla menyuruhmu dan Bruce menyerbu terowongan itu dan membereskan mereka."}
 {"key":"TEXT_CLSGLA100_00261_SEQ_05","src":"24302f07e8c0aa22","status":"draft","text":"Meski banyak, musuh bukan tandingan ilmu pedangmu yang hebat. Bicara dengan Bruce dan pastikan dia tidak terluka."}
 {"key":"TEXT_CLSGLA100_00261_SEQ_06","src":"98c7446b232e7502","status":"draft","text":"Tugas selesai, dan Bruce pamit pulang ke Ul'dah untuk minum merayakannya. Kembalilah ke Gladiators' Guild dan laporkan keberhasilanmu kepada Mylla."}
-{"key":"TEXT_CLSGLA100_00261_SEQ_07","src":"1c2c895f6ba49013","status":"draft","text":"Terkesan oleh kemajuanmu, Mylla mengizinkanmu bergabung dengan guild lain─walau dia berharap kamu tetap mengasah kemampuanmu sebagai gladiator. Sebelum berpisah, dia menanyakan motif para lancer bayaran itu. Sayangnya, jawabanmu tidak memuaskannya.<br><br>※Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 15."}
+{"key":"TEXT_CLSGLA100_00261_SEQ_07","src":"1c2c895f6ba49013","status":"draft","text":"Terkesan oleh kemajuanmu, Mylla mengizinkanmu bergabung dengan guild lain─walau dia berharap kamu tetap mengasah kemampuanmu sebagai gladiator. Sebelum berpisah, dia menanyakan motif para lancer bayaran itu. Sayangnya, jawabanmu tidak memuaskannya.<br><br>※Quest gladiator berikutnya tersedia dari Mylla setelah kamu mencapai level 15."}
 {"key":"TEXT_CLSGLA100_00261_TODO_00","src":"c094c07e4552e751","status":"draft","text":"Cari para lancer bayaran di Stonesthrow."}
 {"key":"TEXT_CLSGLA100_00261_TODO_01","src":"372f878545e86bba","status":"draft","text":"Bicara dengan gladiator pengecut."}
 {"key":"TEXT_CLSGLA100_00261_TODO_02","src":"57bd6da557ccbbf8","status":"draft","text":"Lapor kepada Mylla."}
@@ -49,7 +49,7 @@
 {"key":"TEXT_CLSGLA100_00261_MYLLA_000_165","src":"cecbabd6e6c77e52","status":"draft","text":"<italic(1)>Aldis<italic(0)>!? Kau yakin nama itu yang kaudengar!?"}
 {"key":"TEXT_CLSGLA100_00261_MYLLA_000_166","src":"1c342ca8106cd71d","status":"draft","text":"Dia...dia masih hidup? Tapi bagaimana...?"}
 {"key":"TEXT_CLSGLA100_00261_MYLLA_000_170","src":"e54e4d4c04c397a0","status":"draft","text":"Begitu... Mungkin sebaiknya kita lupakan saja urusan kotor ini. Tapi tetap saja, aku jadi bertanya-tanya..."}
-{"key":"TEXT_CLSGLA100_00261_SYSTEM_000_180","src":"8375556f2adc5800","status":"draft","text":"Quest gladiator berikutnya bisa diterima dari Mylla setelah mencapai level 15."}
+{"key":"TEXT_CLSGLA100_00261_SYSTEM_000_180","src":"8375556f2adc5800","status":"draft","text":"Quest gladiator berikutnya tersedia dari Mylla setelah kamu mencapai level 15."}
 {"key":"TEXT_CLSGLA100_00261_POP_MESSAGE","src":"e84fb2f0de0b2926","status":"draft","text":"Kamu mendengar langkah kaki beberapa orang mendekat..."}
 {"key":"TEXT_CLSGLA100_00261_SCENE00005_INSTANCE_BATTLE_YESNO_TITLE","src":"18b4edb931104937","status":"draft","text":"Tugas memanggil. Apakah kamu mau melanjutkan<br>“CLSGLA100”?"}
 {"key":"TEXT_CLSGLA100_00261_SCENE00005_INSTANCE_BATTLE_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}

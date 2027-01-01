@@ -1,0 +1,15 @@
+{"key":"TITLE","src":"fcd5f045fcf66083","status":"draft","text":"Apa Bintangmu?"}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_000","src":"0af4bf04a4f27f45","status":"draft","text":"Salam, dan selamat datang di Athenaeum Astrologicum. Mungkin takdir yang menarikmu ke tempat belajar ini─atau mungkin kau ingin tahu lebih banyak tentang takdir itu sendiri?"}
+{"key":"TEXT_JOBAST299_02123_Q1_000_000","src":"caab1fb4aafdaa4b","status":"draft","text":"Apakah kamu ingin tahu lebih banyak tentang takdir?"}
+{"key":"TEXT_JOBAST299_02123_A1_000_001","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_JOBAST299_02123_A1_000_002","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_001","src":"7749397eb1b997b4","status":"draft","text":"Kalau begitu, bijak sekali kau datang kemari. Sebab di bintang-bintanglah tertulis takdir setiap wanita dan pria di Hydaelyn."}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_002","src":"211bb2bc78578898","status":"draft","text":"Begitu katamu, tapi toh kau ada di sini. Kau hanya perlu belajar membuka mata dan melihat jawaban yang terhampar di atas kita, di cakrawala tak bertepi."}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_003","src":"fb5fc48529903a24","status":"draft","text":"Di sanalah, di antara bintang-bintang, kubaca bahwa seorang <if(gnum4,wanita,pria)> akan mengunjungi Athenaeum hari ini juga. Seorang <if(gnum4,wanita,pria)> yang akan memainkan peran penting dalam hidup<italic(1)>ku<italic(0)>."}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_004","src":"23c31e0f1930b2bc","status":"draft","text":"Ah, tapi maafkan aku. Pembaca yang paling ulung pun tak bisa meramal nama dari langit. Sudikah kau memberitahukan namamu, supaya aku tahu siapa yang akan menjadi anak didik terbaruku?"}
+{"key":"TEXT_JOBAST299_02123_Q2_000_000","src":"cd46d300b91378f6","status":"draft","text":"Beri tahu Jannequinard namamu dan jadi anak didiknya?"}
+{"key":"TEXT_JOBAST299_02123_A2_000_001","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
+{"key":"TEXT_JOBAST299_02123_A2_000_002","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_010","src":"f71163b82f11b4b1","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Yah... Di luar dugaanku. Tapi apalah arti nama, selain upaya orang tua kita menguasai hidup putra-putrinya? Hidup yang jalannya sudah diramalkan! Kurang lebih begitu."}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_0011","src":"fd977f699ff07c46","status":"draft","text":"Namaku Jannequinard de Durendaire, astrologian Holy See. Ingatlah nama itu, sebab ia akan bergema selamanya dalam sejarah Ishgard. Yah...nanti, kalau sudah kutulis di sana. Kalau sudah <italic(1)>kita<italic(0)> tulis di sana!"}
+{"key":"TEXT_JOBAST299_02123_JANNEQUINARD_000_015","src":"53a24d9eba3f39ed","status":"draft","text":"Yah...eh... Canggung juga. Aku tak sepenuhnya jujur kalau bilang ini pertama kalinya tawaranku ditolak hari ini... Tapi demi the Twelve, aku yakin sekali kaulah <if(gnum4,wanita,pria)> dalam penglihatanku!"}

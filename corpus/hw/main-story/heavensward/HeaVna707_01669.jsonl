@@ -23,7 +23,7 @@
 {"key":"TEXT_HEAVNA707_01669_GUIDANCESYSTEM_101_011","src":"1666be2e605558ae","status":"draft","text":"Senang sekali bisa melayani Anda, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>. Mohon sampaikan salam saya kepada Tuan Wedge."}
 {"key":"TEXT_HEAVNA707_01669_GUIDANCESYSTEM_102_011","src":"ceb671d7d017385e","status":"draft","text":"Menonaktifkan diri... \\<bup>"}
 {"key":"TEXT_HEAVNA707_01669_SYSTEM_000_012","src":"9f2eabaa825caad4","status":"draft","text":"Guidance node telah berhenti berfungsi."}
-{"key":"TEXT_HEAVNA707_01669_EVENTAREA_WARP_YESNO_TITLE","src":"d7171467e0459d33","status":"draft","text":"Menuju Azys Lla bagian tengah?"}
+{"key":"TEXT_HEAVNA707_01669_EVENTAREA_WARP_YESNO_TITLE","src":"d7171467e0459d33","status":"draft","text":"Menuju pusat Azys Lla?"}
 {"key":"TEXT_HEAVNA707_01669_EVENTAREA_WARP_YESNO_YES","src":"85a39ab345d672ff","status":"draft","text":"Ya"}
 {"key":"TEXT_HEAVNA707_01669_EVENTAREA_WARP_YESNO_NO","src":"1ea442a134b2a184","status":"draft","text":"Tidak"}
 {"key":"TEXT_HEAVNA707_01669_ALPHINAUD_000_020","src":"5bebf0ca8bec06af","status":"draft","text":"Setelah bertahun-tahun terasing, Ishgard bergabung lagi dengan negeri-negeri saudaranya dalam Aliansi. Kegembiraanku sulit diungkapkan dengan kata-kata."}
@@ -36,8 +36,8 @@
 {"key":"TEXT_HEAVNA707_01669_BUTLER01580_200_000","src":"24e436ee46223445","status":"draft","text":"Ketika pertama kali menyambut Anda di depan Arc of the Worthy, tak pernah saya sangka Anda kelak akan menentukan arah bangsa kami. Saya bangga telah menyaksikan sejarah diciptakan."}
 {"key":"TEXT_HEAVNA707_01669_LUCIA_200_000","src":"8d2063cecb539f94","status":"draft","text":"Anda pahlawan sejati, sahabatku. Para penyair akan menyanyikan perbuatan Anda turun-temurun."}
 {"key":"TEXT_HEAVNA707_01669_LUCIA_200_001","src":"eb124fe8c0f3e526","status":"draft","text":"Jalan menuju pembaruan akan panjang dan berat, tetapi Ser Aymeric tak akan berhenti sebelum mencapai ujungnya. Dan saya akan mendampinginya di setiap langkah."}
-{"key":"TEXT_HEAVNA707_01669_HILDA_200_000","src":"31079517f1e42e7a","status":"draft","text":"Kau tahu, melihatmu terbang kemari naik naga bikin mataku terbuka. Maksudku, kalau manusia dan naga saja bisa mengesampingkan perselisihan, masa kita-kita ini nggak bisa?"}
-{"key":"TEXT_HEAVNA707_01669_HILDA_200_001","src":"8cb2c485dbd2ec54","status":"draft","text":"Hidup kami jelas nggak bakal berubah dalam semalam, dan butuh kerja keras buat menjembatani jurang antara bangsawan dan rakyat jelata, tapi aku yakin akhirnya semua bakal beres."}
+{"key":"TEXT_HEAVNA707_01669_HILDA_200_000","src":"31079517f1e42e7a","status":"draft","text":"Tahu nggak, melihatmu terbang datang di punggung naga bikin mataku terbuka. Maksudku, kalau manusia dan naga saja bisa mengesampingkan perbedaan, masa kami nggak bisa?"}
+{"key":"TEXT_HEAVNA707_01669_HILDA_200_001","src":"8cb2c485dbd2ec54","status":"draft","text":"Memang, hidup kami nggak bakal berubah dalam semalam, dan butuh usaha buat menjembatani jurang antara kaum bangsawan dan rakyat jelata. Tapi aku yakin, akhirnya semua bakal beres."}
 {"key":"TEXT_HEAVNA707_01669_ELAISSE_200_000","src":"a6a3a4d477f921d4","status":"draft","text":"Kembalinya Ishgard ke Eorzean Alliance meniupkan napas baru ke Jeweled Crozier. Baru saja diumumkan, para pedagang sudah melirik peluang di pasar luar negeri."}
 {"key":"TEXT_HEAVNA707_01669_GIBRILLONT_200_000","src":"c85cec2f5bc7045c","status":"draft","text":"Sayang Nona Tataru harus pindah. Kami sudah telanjur terbiasa dengan kehadirannya."}
 {"key":"TEXT_HEAVNA707_01669_ARTOIREL_200_000","src":"f3c79fd509f3ab4c","status":"draft","text":"Kuakui, upacara itu ternyata sangat menggugah hatiku... Setiap orang dari kita harus ikut membangun masa depan Ishgard yang lebih cerah─terutama kami yang mengaku memerintah."}
