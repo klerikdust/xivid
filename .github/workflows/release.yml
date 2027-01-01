@@ -1,0 +1,40 @@
+# Pushing a tag such as v0.1.0 publishes that version. Dalamud then offers it to everyone who added the repository.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      DALAMUD_HOME: ${{ github.workspace }}\dalamud
+    steps:
+      # Versions before 6.0.3 cannot check out a repository with SHA-256 commit ids.
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Download Dalamud
+        run: |
+          Invoke-WebRequest https://goatcorp.github.io/dalamud-distrib/latest.zip -OutFile dalamud.zip
+          Expand-Archive dalamud.zip $env:DALAMUD_HOME
+
+      - name: Build
+        run: ./scripts/release.ps1 -Version $env:GITHUB_REF_NAME.Substring(1)
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $files = 'src/Xivid.Plugin/bin/Release/Xivid'
+          gh release create $env:GITHUB_REF_NAME "$files/latest.zip" "$files/repo.json" --verify-tag --title "xivid $env:GITHUB_REF_NAME" --generate-notes
