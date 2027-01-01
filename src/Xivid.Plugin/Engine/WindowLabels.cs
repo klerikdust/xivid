@@ -89,6 +89,7 @@ internal sealed unsafe class WindowLabels(IPluginLog log)
             return;
         }
 
+        var (first, second) = RowsOfPart(part);
         for (var i = 0; i < part->NodeListCount; i++)
         {
             var node = part->NodeList[i];
@@ -109,15 +110,54 @@ internal sealed unsafe class WindowLabels(IPluginLog log)
             else if (node->Type == NodeType.Text)
             {
                 // A label keeps the number of the row it was made from, also when the game gives it another text later.
+                // The title of a window and the text of a button have no number: the part they belong to has it.
                 var label = (AtkTextNode*)node;
-                var shown = label->OriginalTextPointer.Value;
-                if (_texts.TryGetValue(label->TextId, out var texts) && textOf(label->TextId) is var text && text != 0 && text != (nint)shown
-                    && Among(texts, shown))
+                if (label->TextId != 0)
                 {
-                    outdated.Add(((nint)label, text));
+                    AddIfOutdated(label, label->TextId, textOf, outdated);
+                }
+                else if (!AddIfOutdated(label, first, textOf, outdated))
+                {
+                    AddIfOutdated(label, second, textOf, outdated);
                 }
             }
         }
+    }
+
+    private bool AddIfOutdated(AtkTextNode* label, uint row, Func<uint, nint> textOf, List<(nint Label, nint Text)> outdated)
+    {
+        var shown = label->OriginalTextPointer.Value;
+        if (row == 0 || !_texts.TryGetValue(row, out var texts) || textOf(row) is not (not 0 and var text) || text == (nint)shown
+            || !Among(texts, shown))
+        {
+            return false;
+        }
+
+        outdated.Add(((nint)label, text));
+        return true;
+    }
+
+    /// <summary>The rows a part gives to its labels: title and subtitle of a window, or the text of a button. 0 for none.</summary>
+    private static (uint First, uint Second) RowsOfPart(AtkUldManager* part)
+    {
+        var info = (AtkUldComponentInfo*)part->Objects;
+        var data = part->ComponentData;
+        if (part->BaseType != AtkUldManagerBaseType.Component || !SafeMemory.Readable((nint)info, sizeof(AtkUldComponentInfo))
+            || !SafeMemory.Readable((nint)data, sizeof(AtkUldComponentDataWindow)))
+        {
+            return default;
+        }
+
+        return info->ComponentType switch
+        {
+            ComponentType.Window => (((AtkUldComponentDataWindow*)data)->TitleTextId, ((AtkUldComponentDataWindow*)data)->SubtitleTextId),
+            ComponentType.Button => (((AtkUldComponentDataButton*)data)->TextId, 0),
+            ComponentType.RadioButton => (((AtkUldComponentDataRadioButton*)data)->TextId, 0),
+            ComponentType.CheckBox => (((AtkUldComponentDataCheckBox*)data)->TextId, 0),
+            ComponentType.HoldButton => (((AtkUldComponentDataHoldButton*)data)->TextId, 0),
+            ComponentType.Tab => (((AtkUldComponentDataTab*)data)->TextId, 0),
+            _ => default,
+        };
     }
 
     private static bool Among(List<byte[]> texts, byte* shown)
