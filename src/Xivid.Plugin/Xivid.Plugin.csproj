@@ -14,6 +14,11 @@
     <EnableSourceLink>false</EnableSourceLink>
   </PropertyGroup>
 
+  <!-- Dalamud reads this file for a dev plugin. Everyone else gets it from IconUrl in Xivid.json. -->
+  <ItemGroup>
+    <Content Include="images\icon.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
   <!-- A Debug build reads the text straight from the repository, so edits show up in game.
        A Release build carries its own copy. -->
   <ItemGroup Condition="'$(Configuration)' == 'Release'">

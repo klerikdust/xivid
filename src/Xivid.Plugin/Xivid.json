@@ -4,6 +4,7 @@
   "Punchline": "Atmosfer Eorzea dengan kearifan lokal.",
   "Description": "Shows FINAL FANTASY XIV's text in Bahasa Indonesia. Every part of the text can be switched on and off.",
   "RepoUrl": "https://github.com/klerikdust/xivid",
+  "IconUrl": "https://raw.githubusercontent.com/klerikdust/xivid/master/src/Xivid.Plugin/images/icon.png",
   "ApplicableVersion": "any",
   "Tags": [ "translation", "indonesian", "bahasa indonesia" ]
 }
