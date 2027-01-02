@@ -63,17 +63,7 @@ A line whose Indonesian is the same as the English is left out of the files.
 
 ## Switches
 
-`/xivid` has a few switches. Each part stands for several types of text:
-
-| Part | Types of text |
-|---|---|
-| Quest & cerita | dialogue, choices, journal, objectives, system messages, quest titles, cutscenes |
-| NPC & dunia | NPC talk outside quests, shouts and speech balloons, FATEs, levequests |
-| Skill & efek | skill descriptions, skill types and tooltip labels, trait descriptions, buffs and debuffs, the blue magic spellbook |
-| Duty | duty descriptions, texts inside duties |
-| Item & koleksi | item descriptions, achievements and collections |
-| Menu & notifikasi | windows and menus, the Actions & Traits window, notifications and errors |
-| Nama skill Inggris | English skill names, only on a client that is not in English |
+`/xivid` has one switch, for everything.
 
 `/xivid detail` has every switch there is, for testing and reviewing:
 
@@ -83,9 +73,9 @@ A line whose Indonesian is the same as the English is left out of the files.
 4. Reviewed lines only. Nothing is reviewed yet, so this hides all Indonesian text.
 5. Mark drafts on screen, which puts `※` before each unreviewed line.
 
-The files of a pack that is off are not opened. While nothing is switched on, no hook is active. Changes apply without a restart, but most text already on screen changes only when the game draws it again.
+The files of a pack that is off are not opened. While nothing is switched on, no hook is active. Changes apply without a restart, but most text already on screen changes only when the game draws it again. The window of `/xivid` tells the player that some text may need a restart of the game.
 
-A new type of text goes last in `TextKind` in `Packs/Line.cs`, because the settings save the numbers. It also needs a place in `Parts` in `Windows/MainWindow.cs` and in `Kinds` in `Windows/DetailWindow.cs`.
+A new type of text goes last in `TextKind` in `Packs/Line.cs`, because the settings save the numbers. It also needs a place in `Kinds` in `Windows/DetailWindow.cs`.
 
 ## Corpus files
 
@@ -211,10 +201,10 @@ On a Japanese, German or French client the engine also puts the English names in
 
 ## Windows
 
-- **Settings** (`/xivid`, `Windows/MainWindow.cs`): one small window in Indonesian. Its title bar has the switch for everything, and a double click or the arrow folds the window down to that bar. Under it are the parts, the progress per expansion and one line of status. When text is missing because of a pack or "reviewed lines only", which only the detail window can switch, one more line says so and switches it on again with a click. The window is drawn with [Glasswork](https://github.com/XeldarAlz/FFXIV-Glasswork), in the colours of `Windows/Theme.cs`. Glasswork starts when the window is opened for the first time and does nothing while it is closed.
+- **Settings** (`/xivid`, `Windows/MainWindow.cs`): one small window in Indonesian. It has the switch for everything and a note that some text may not change completely until the game is restarted. If the engine cannot replace text, the reason is shown under it. Packs, types of text and "reviewed lines only" that were switched off in the detail window stay off, and this window does not show that. The window is drawn with [Glasswork](https://github.com/XeldarAlz/FFXIV-Glasswork), in the colours of `Windows/Theme.cs`. Glasswork starts when the window is opened for the first time and does nothing while it is closed.
 - **Details** (`/xivid detail`, `Windows/DetailWindow.cs`): all switches, the reviewed share of each pack, problems in the text files, a status with loaded lines, memory used and time spent, and a list of lines with search. The list shows each line's English, Indonesian, status and whether the game has it loaded.
 
-The progress per expansion is written by hand, in `Coverage` in `MainWindow.cs` and in the README. Change both together.
+The progress per expansion is written by hand in the README.
 
 ## Testing in the game
 

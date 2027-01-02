@@ -49,12 +49,6 @@ internal sealed class Translation(
     /// <summary>Why the game keeps its own text, if something other than a switch is the reason.</summary>
     public string? Failure => _failure ?? _hooks?.Rows.Failure;
 
-    /// <summary>Whether the text files are still being read for the first time.</summary>
-    public bool Reading => _layout is null && Failure is null;
-
-    /// <summary>How many lines are switched on.</summary>
-    public int LinesOn => _on;
-
     /// <summary>What the plugin does right now, for the window with the details.</summary>
     public string Status
     {
