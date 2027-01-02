@@ -10,6 +10,7 @@ using Dalamud.Plugin;
 using Dalamud.Plugin.Services;
 using Dalamud.Utility;
 using FFXIVClientStructs.FFXIV.Common.Component.Excel;
+using ExcelModule = Lumina.Excel.ExcelModule;
 using Xivid.Engine;
 using Xivid.Packs;
 
@@ -31,13 +32,16 @@ internal sealed class Translation(
     private string? _failure;
     private int _lastRead;
     private bool _disposed;
-    private List<Line> _on = [];
-    private (long At, int Lines) _loaded;
+    private LineIndex _lines = LineIndex.Empty;
+    private int _on;
 
     public IReadOnlyList<Pack> Packs { get; private set; } = [];
 
     /// <summary>The English names of skills, where the game runs in another language.</summary>
     public IReadOnlyList<Line> SkillNames { get; private set; } = [];
+
+    /// <summary>The lines of the packs by what they belong to, for the window.</summary>
+    public IReadOnlyList<IGrouping<string, Line>> Sources { get; private set; } = [];
 
     /// <summary>What is wrong in the text files.</summary>
     public IReadOnlyList<string> Problems { get; private set; } = [];
@@ -55,20 +59,14 @@ internal sealed class Translation(
                 return "Reading the text files...";
             }
 
-            if (_on.Count == 0 || _hooks is null)
-            {
-                return "Nothing is switched on. xivid is not touching the game.";
-            }
-
-            // The window asks in every frame, and there can be hundreds of thousands of lines.
-            if (Environment.TickCount64 - _loaded.At >= 500)
-            {
-                _loaded = (Environment.TickCount64, _on.Count(line => line.InUse > 0));
-            }
-
-            return $"{_on.Count:N0} lines on. The game has {_loaded.Lines:N0} of them loaded, using {_hooks.Rows.AddedBytes / 1024.0:F1} KB. Time spent so far: {_hooks.Rows.TimeSpent.TotalMilliseconds:F1} ms.";
+            return _on == 0 || _hooks is null
+                ? "Nothing is switched on. xivid is not touching the game."
+                : $"{_on:N0} lines on. The game has {_hooks.Rows.LinesShown:N0} of them loaded, using {_hooks.Rows.AddedBytes / 1024.0:F1} KB. Time spent so far: {_hooks.Rows.TimeSpent.TotalMilliseconds:F1} ms.";
         }
     }
+
+    /// <summary>The English of a line, for the window.</summary>
+    public string English(Line line) => Corpus.EnglishOf(line, data.Excel);
 
     /// <summary>Reads the text files again, then shows what is switched on.</summary>
     public void Reload()
@@ -82,11 +80,15 @@ internal sealed class Translation(
             {
                 var folder = Corpus.Find(pluginInterface.AssemblyLocation.DirectoryName)
                     ?? throw new DirectoryNotFoundException("The folder \"corpus\" was not found, neither beside the plugin nor in the repository it was built from.");
-                var (packs, problems) = Corpus.Read(folder, data.Excel, data.Language.ToLumina(), packsOff, markDrafts);
+
+                // Lists once opened stay in memory with the module they were opened from. Dalamud's own lasts as long as
+                // the game, and a hundred megabytes of quests are only needed here.
+                var excel = new ExcelModule(data.GameData);
+                var (packs, problems) = Corpus.Read(folder, excel, data.Language.ToLumina(), packsOff, markDrafts);
                 List<Line> names = [];
                 try
                 {
-                    names = EnglishNames.Read(data.Excel, data.Language.ToLumina());
+                    names = EnglishNames.Read(excel, data.Language.ToLumina());
                 }
                 catch (Exception exception)
                 {
@@ -98,7 +100,9 @@ internal sealed class Translation(
                     return;
                 }
 
-                (Packs, SkillNames, Problems) = (packs, names, problems);
+                var lines = new LineIndex(packs.SelectMany(pack => pack.Lines).Concat(names));
+                var labels = packs.SelectMany(pack => pack.Lines).Where(line => line.Sheet == WindowLabels.Sheet).ToArray();
+                IGrouping<string, Line>[] sources = [.. packs.SelectMany(pack => pack.Lines).GroupBy(line => line.Source)];
                 foreach (var problem in problems)
                 {
                     log.Warning(problem);
@@ -106,7 +110,12 @@ internal sealed class Translation(
 
                 _layout ??= GameCode.Find(scanner);
                 _failure = null;
-                await framework.RunOnFrameworkThread(Apply).ConfigureAwait(false);
+                await framework.RunOnFrameworkThread(() =>
+                {
+                    (Packs, SkillNames, Problems, Sources, _lines) = (packs, names, problems, sources, lines);
+                    _labels.Know(labels);
+                    Apply();
+                }).ConfigureAwait(false);
             }
             catch (Exception exception)
             {
@@ -130,9 +139,6 @@ internal sealed class Translation(
         }
     }
 
-    private List<Line> LinesOn()
-        => configuration.Enabled ? [.. Packs.SelectMany(pack => pack.Lines).Concat(SkillNames).Where(configuration.IsOn)] : [];
-
     /// <summary>Framework thread.</summary>
     private void Apply()
     {
@@ -144,14 +150,14 @@ internal sealed class Translation(
 
         try
         {
-            _labels.Know(Packs.SelectMany(pack => pack.Lines));
-            (_on, _loaded) = (LinesOn(), default);
-            if (_on.Count > 0)
+            var lines = configuration.Enabled ? _lines.With(configuration.Switches()) : LineIndex.Empty;
+            _on = lines.Count;
+            if (_on > 0)
             {
                 _hooks ??= new GameHooks(_layout, (ExcelLanguage)data.Language.ToLumina(), interop, log);
             }
 
-            _hooks?.Show(new LineIndex(_on));
+            _hooks?.Show(lines);
             framework.Update -= Update;
             framework.Update += Update;
         }
@@ -161,7 +167,7 @@ internal sealed class Translation(
         }
     }
 
-    /// <summary>Only runs until the rows that were loaded before are found.</summary>
+    /// <summary>Only runs until the rows that were loaded before are found and follow the switches.</summary>
     private void Update(IFramework _)
     {
         if (_hooks?.Rows.Searching == true)

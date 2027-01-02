@@ -51,11 +51,13 @@ internal sealed class MainWindow : Window
 
     private readonly Translation _translation;
     private readonly Configuration _configuration;
-    private IReadOnlyList<Pack> _packs = [];
-    private List<IGrouping<string, Line>> _sources = [];
+    private object? _sources;
     private string _source = "";
     private string _search = "";
-    private (object? Source, string Search, List<Line> Lines) _found = (null, "", []);
+    private (IGrouping<string, Line>? Source, List<Row> Rows) _chosen = (null, []);
+    private (object? Rows, string Search, List<Row> Lines) _found = (null, "", []);
+
+    private sealed record Row(Line Line, string English, string Indonesian);
 
     public MainWindow(Translation translation, Configuration configuration)
         : base("xivid")
@@ -107,7 +109,7 @@ internal sealed class MainWindow : Window
 
                 foreach (var pack in group)
                 {
-                    var share = pack.Lines.Count == 0 ? "off" : $"{pack.Lines.Count(line => line.Status == LineStatus.Reviewed)} of {pack.Lines.Count} lines reviewed";
+                    var share = pack.Lines.Count == 0 ? "off" : $"{pack.Reviewed} of {pack.Lines.Count} lines reviewed";
                     Switch(
                         $"{pack.Name} ({share})###{pack.Id}",
                         !_configuration.PacksOff.Contains(pack.Id),
@@ -212,25 +214,28 @@ internal sealed class MainWindow : Window
 
     private void DrawLines()
     {
-        if (!ReferenceEquals(_packs, _translation.Packs))
-        {
-            _packs = _translation.Packs;
-            _sources = [.. _packs.SelectMany(pack => pack.Lines).GroupBy(line => line.Source)];
-        }
-
-        if (_sources.Count == 0)
+        var sources = _translation.Sources;
+        if (sources.Count == 0)
         {
             return;
         }
 
         Header("Lines");
-        var chosen = _sources.Find(source => source.Key == _source) ?? _sources[0];
+        var chosen = _chosen.Source;
+        if (chosen is null || chosen.Key != _source || !ReferenceEquals(_sources, sources))
+        {
+            // The lines hold no text that can be shown, so it is made once for those chosen.
+            chosen = sources.FirstOrDefault(source => source.Key == _source) ?? sources[0];
+            (_sources, _source) = (sources, chosen.Key);
+            _chosen = (chosen, [.. chosen.Select(line => new Row(line, _translation.English(line), Corpus.Readable(line.Replacement)))]);
+        }
+
         ImGui.SetNextItemWidth(-1);
         using (var combo = ImRaii.Combo("##source", chosen.Key))
         {
             if (combo)
             {
-                foreach (var source in _sources)
+                foreach (var source in sources)
                 {
                     if (ImGui.Selectable(source.Key, source == chosen))
                     {
@@ -244,9 +249,9 @@ internal sealed class MainWindow : Window
         ImGui.InputTextWithHint("##search", "Search these lines by name, English or Indonesian", ref _search, 100);
 
         // Searching again in every frame would leave a megabyte of garbage each time.
-        if (_found.Source != chosen || _found.Search != _search)
+        if (_found.Rows != _chosen.Rows || _found.Search != _search)
         {
-            _found = (chosen, _search, chosen.Where(Matches).ToList());
+            _found = (_chosen.Rows, _search, _chosen.Rows.FindAll(Matches));
         }
 
         var lines = _found.Lines;
@@ -270,18 +275,18 @@ internal sealed class MainWindow : Window
         ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthStretch, 0.6f);
         ImGui.TableSetupColumn("In game", ImGuiTableColumnFlags.WidthStretch, 0.7f);
         ImGui.TableHeadersRow();
-        foreach (var line in lines.Take(MostRows))
+        foreach (var (line, english, indonesian) in lines.Take(MostRows))
         {
             Cell(line.Label.Length > 0 ? line.Label : Array.Find(Kinds, kind => kind.Kind == line.Kind).Label);
-            Cell(line.EnglishText);
-            Cell(line.IndonesianText);
+            Cell(english);
+            Cell(indonesian);
             Cell(line.Status.ToString());
             Cell(line.InUse > 0 ? "Shown" : line.Differs ? "Text differs" : "Not loaded");
         }
     }
 
-    private bool Matches(Line line)
-        => new[] { line.Label, line.EnglishText, line.IndonesianText }.Any(text => text.Contains(_search, StringComparison.OrdinalIgnoreCase));
+    private bool Matches(Row row)
+        => new[] { row.Line.Label, row.English, row.Indonesian }.Any(text => text.Contains(_search, StringComparison.OrdinalIgnoreCase));
 
     private static void Header(string text)
     {

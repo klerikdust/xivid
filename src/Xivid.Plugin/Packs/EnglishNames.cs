@@ -2,7 +2,6 @@
 
 using System;
 using System.Collections.Generic;
-using System.Globalization;
 using System.Linq;
 using Lumina.Data;
 using Lumina.Data.Structs.Excel;
@@ -34,6 +33,8 @@ internal static class EnglishNames
         foreach (var list in Lists)
         {
             var english = excel.GetSheet<RawRow>(Language.English, list);
+            var sheet = list.ToLowerInvariant();
+            var texts = new TextPool();
             var offset = english.Columns.First(column => column.Type == ExcelColumnDataType.String).Offset;
             foreach (var row in excel.GetSheet<RawRow>(language, list))
             {
@@ -49,23 +50,21 @@ internal static class EnglishNames
                     continue;
                 }
 
-                var text = name.ExtractText();
-                lines.Add(new Line
+                var start = texts.Add(original.Data.Span);
+                texts.Add(name.Data.Span);
+                lines.Add(new Line(texts, start, original.ByteLength, name.ByteLength)
                 {
                     Source = list,
-                    Key = row.RowId.ToString(CultureInfo.InvariantCulture),
-                    Kind = TextKind.SkillName,
                     Label = "",
-                    Status = LineStatus.Reviewed,
-                    Sheet = list.ToLowerInvariant(),
+                    Sheet = sheet,
                     Row = row.RowId,
                     Offset = offset,
-                    Original = original.Data.ToArray(),
-                    Replacement = name.Data.ToArray(),
-                    EnglishText = text,
-                    IndonesianText = text,
+                    Kind = TextKind.SkillName,
+                    Status = LineStatus.Reviewed,
                 });
             }
+
+            texts.Finish();
         }
 
         return lines;

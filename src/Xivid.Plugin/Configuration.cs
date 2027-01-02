@@ -2,6 +2,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Dalamud.Configuration;
 using Xivid.Packs;
 
@@ -23,6 +24,7 @@ public sealed class Configuration : IPluginConfiguration
 
     public bool MarkDrafts { get; set; }
 
-    public bool IsOn(Line line)
-        => !KindsOff.Contains(line.Kind) && line.Status >= (ReviewedOnly ? LineStatus.Reviewed : LineStatus.Draft);
+    /// <summary>The switches as they are now, for the engine.</summary>
+    internal Switches Switches()
+        => new(KindsOff.Aggregate(0u, (off, kind) => off | 1u << (int)kind), ReviewedOnly ? LineStatus.Reviewed : LineStatus.Draft);
 }

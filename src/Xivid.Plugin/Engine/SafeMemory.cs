@@ -17,28 +17,29 @@ internal static unsafe partial class SafeMemory
     private const int PageSize = 0x1000;
 
     // A power of two. Each page has one place, so looking one up costs the same however many are known.
-    private const int KnownPages = 256;
+    private const int KnownPages = 2048;
 
     // The user-mode range of a Windows x64 process.
     private const long LowestAddress = 0x10000;
     private const long HighestAddress = 0x7FFF_FFFF_FFFF;
 
     // VirtualQuery would answer for a whole region at once, but it walks every page of it first: 10 ms for 1 GB in use.
-    // Reading one byte takes about 1 us, wherever the page is, and fails without an exception.
+    // Reading one byte takes 1 to 10 us, wherever the page is, and fails without an exception.
     [LibraryImport("kernel32.dll")]
     [return: MarshalAs(UnmanagedType.Bool)]
     private static partial bool ReadProcessMemory(nint process, nint address, out byte buffer, nint size, nint read);
 
     private const nint ThisProcess = -1;
 
-    // Pages this thread already read from. They count until the next Forget, on any thread.
+    // Pages this thread already read from. They count until the next Forget, on any thread: the low bits of each, which
+    // are 0 in an address, hold the generation it was read in. So forgetting costs nothing until these bits run out.
     [ThreadStatic]
     private static nint[]? _pages;
 
     [ThreadStatic]
-    private static int _pagesGeneration;
+    private static uint _pagesGeneration;
 
-    private static int _generation;
+    private static uint _generation;
 
     /// <summary>Asks again from now on: the game may have freed what was readable before.</summary>
     public static void Forget() => Interlocked.Increment(ref _generation);
@@ -95,14 +96,15 @@ internal static unsafe partial class SafeMemory
     {
         var pages = _pages ??= new nint[KnownPages];
         var generation = Volatile.Read(ref _generation);
-        if (_pagesGeneration != generation)
+        if (_pagesGeneration / PageSize != generation / PageSize)
         {
             Array.Clear(pages);
-            _pagesGeneration = generation;
         }
 
+        _pagesGeneration = generation;
+        var read = page | (nint)(generation & (PageSize - 1));
         ref var known = ref pages[(int)(page / PageSize) & (KnownPages - 1)];
-        if (known == page)
+        if (known == read)
         {
             return true;
         }
@@ -112,7 +114,7 @@ internal static unsafe partial class SafeMemory
             return false;
         }
 
-        known = page;
+        known = read;
         return true;
     }
 }

@@ -32,8 +32,11 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
     // The game's own calls are checked fully until this many have passed. By then the layout is known to match.
     private const int CheckedCalls = 256;
 
-    /// <param name="Lines">The lines switched on for this sheet by row, or null when it has none.</param>
-    private sealed record KnownSheet(byte[] Name, string Key, IReadOnlyDictionary<uint, Line[]>? Lines, ushort[] TextColumns);
+    // Held rows follow the switches in groups of this size. In between, the game's other threads can store theirs.
+    private const int RowsAtOnce = 32;
+
+    /// <param name="Lines">The lines for this sheet, or null when none of them is switched on.</param>
+    private sealed record KnownSheet(byte[] Name, string Key, SheetLines? Lines, ushort[] TextColumns);
 
     private readonly Lock _gate = new();
     private readonly RowStore _rows = new(heap);
@@ -53,7 +56,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
     /// <summary>Why no more rows are translated. Rows already translated keep working.</summary>
     public string? Failure { get; private set; }
 
-    /// <summary>Whether rows that were loaded before are still being looked for.</summary>
+    /// <summary>Whether <see cref="Search"/> has more to do: rows held before have to follow the switches, and others have to be found.</summary>
     public bool Searching { get; private set; }
 
     /// <summary>Time spent on rows as the game stored them.</summary>
@@ -71,17 +74,24 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         }
     }
 
-    /// <summary>From now on exactly these lines are shown.</summary>
+    /// <summary>How many lines are shown in at least one row.</summary>
+    public int LinesShown => _rows.LinesShown;
+
+    /// <summary>
+    /// From now on exactly these lines are shown in every row the game stores. The rows it has already follow during
+    /// the next calls of <see cref="Search"/>, since there can be too many for one frame.
+    /// </summary>
     public void Show(LineIndex lines)
     {
         lock (_gate)
         {
             _lines = lines;
             _sheets.Clear();
-            _rows.Apply(lines);
+            _rows.StartChange();
+            Searching = _rows.Changing || (lines.Count > 0 && Failure is null);
         }
 
-        (_nextList, _nextSheet, _nextRow, _foundThisRound, Searching) = (0, 0, 0, 0, Failure is null);
+        (_nextList, _nextSheet, _nextRow, _foundThisRound) = (0, 0, 0, 0);
     }
 
     /// <summary>Gives every row its own text back and lets go of all of them.</summary>
@@ -120,6 +130,8 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
 
             lock (_gate)
             {
+                // Any amount of time has passed since this thread's last row. During a search it is one frame at most.
+                SafeMemory.Forget();
                 Adopt(descriptor, row, releaseOld: true);
             }
         }
@@ -148,7 +160,8 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
     }
 
     /// <summary>
-    /// Framework thread, once per frame while <see cref="Searching"/>: translates rows the game loaded before.
+    /// Framework thread, once per frame while <see cref="Searching"/>: brings the rows held in line with the switches,
+    /// then translates rows the game loaded before.
     /// Goes around until a whole round finds nothing new, since the game may reorder its lists between frames.
     /// </summary>
     public void Search(byte* excelModule, double budgetMs)
@@ -157,11 +170,32 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         _deadline = Stopwatch.GetTimestamp() + (long)(budgetMs / 1000 * Stopwatch.Frequency);
         try
         {
-            Continue(excelModule + layout.Sheets.Lists);
+            while (_rows.Changing)
+            {
+                lock (_gate)
+                {
+                    _rows.Change(_lines, RowsAtOnce);
+                }
+
+                if (Stopwatch.GetTimestamp() > _deadline)
+                {
+                    return;
+                }
+            }
+
+            if (_lines.Count > 0 && Failure is null)
+            {
+                Continue(excelModule + layout.Sheets.Lists);
+            }
+            else
+            {
+                Searching = false;
+            }
         }
         catch (Exception exception)
         {
             Fail(exception);
+            Searching = false;
         }
 
         Searching &= Failure is null;
@@ -226,7 +260,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
             return true;
         }
 
-        IReadOnlyDictionary<uint, Line[]>? lines;
+        SheetLines? lines;
         lock (_gate)
         {
             lines = Known(sheet).Lines;
@@ -254,7 +288,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         return store != layout.StoreRing || SearchRing((RingBufferExcelPageRowResolver*)resolver, lines);
     }
 
-    private bool SearchTable(byte* resolver, IReadOnlyDictionary<uint, Line[]> lines)
+    private bool SearchTable(byte* resolver, SheetLines lines)
     {
         var blocks = *(uint*)(resolver + layout.Table.Blocks);
         var pages = *(byte**)(resolver + layout.Table.Pages);
@@ -293,7 +327,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         return true;
     }
 
-    private bool SearchRing(RingBufferExcelPageRowResolver* ring, IReadOnlyDictionary<uint, Line[]> lines)
+    private bool SearchRing(RingBufferExcelPageRowResolver* ring, SheetLines lines)
     {
         var count = ring->RowsAllocated;
         if (count > MaxRingRows)
@@ -323,9 +357,9 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
     }
 
     /// <returns>False when the search has to stop here: the time is up, or something is wrong.</returns>
-    private bool Found(uint* descriptor, nint row, IReadOnlyDictionary<uint, Line[]> lines)
+    private bool Found(uint* descriptor, nint row, SheetLines lines)
     {
-        if (row == 0 || !lines.ContainsKey(*descriptor))
+        if (row == 0 || !AnyOn(lines.Row(*descriptor), _lines.Switches))
         {
             return true;
         }
@@ -343,6 +377,19 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         }
 
         return Stopwatch.GetTimestamp() < _deadline;
+    }
+
+    private static bool AnyOn(ReadOnlySpan<Line> lines, Switches switches)
+    {
+        foreach (var line in lines)
+        {
+            if (switches.IsOn(line))
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private static bool IsRow(uint* descriptor, nint row)
@@ -363,13 +410,18 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         }
 
         var known = Known(sheet);
-        if (known.Lines is null || !known.Lines.TryGetValue(*descriptor, out var lines) || _rows.Holds(row))
+        if (known.Lines is null)
         {
             return false;
         }
 
-        SafeMemory.Forget();
-        return _rows.Adopt(row, known.Key, *descriptor, (int)sheet->DataOffset, known.TextColumns, lines, releaseOld);
+        var lines = known.Lines.Row(*descriptor);
+        if (!AnyOn(lines, _lines.Switches) || _rows.Holds(row))
+        {
+            return false;
+        }
+
+        return _rows.Adopt(row, known.Key, *descriptor, (int)sheet->DataOffset, known.TextColumns, lines, _lines.Switches, releaseOld);
     }
 
     private KnownSheet Known(ExcelSheet* sheet)
@@ -382,7 +434,7 @@ internal sealed unsafe class LoadedRows(GameLayout layout, ExcelLanguage languag
         }
 
         var key = Encoding.UTF8.GetString(name).ToLowerInvariant();
-        var lines = _lines.Sheet(key);
+        var lines = _lines.Sheet(key) is { } all && all.AnyOn(_lines.Switches) ? all : null;
         List<ushort> columns = [];
         if (lines is not null)
         {

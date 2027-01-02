@@ -1,11 +1,14 @@
 // Copyright (C) 2026 nabil. SPDX-License-Identifier: AGPL-3.0-only
 
 using System;
+using System.Buffers;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Security.Cryptography;
+using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Text.RegularExpressions;
@@ -20,11 +23,15 @@ using Lumina.Text.ReadOnly;
 namespace Xivid.Packs;
 
 /// <summary>A folder of text files that is switched on and off as one.</summary>
-public sealed record Pack(string Id, string Expansion, string Group, string Name)
+internal sealed record Pack(string Id, string Expansion, string Group, string Name)
 {
     /// <summary>Empty while the pack is off: its files are not opened then.</summary>
     [JsonIgnore]
     public IReadOnlyList<Line> Lines { get; init; } = [];
+
+    /// <summary>How many of the lines are reviewed.</summary>
+    [JsonIgnore]
+    public int Reviewed { get; init; }
 }
 
 /// <summary>Reads the text files and matches each line with the English in the player's own game files.</summary>
@@ -35,6 +42,8 @@ internal static partial class Corpus
 
     /// <summary>The key of a quest's title. The game gives keys only to the lines inside a quest.</summary>
     private const string TitleKey = "TITLE";
+
+    private static readonly SheetName QuestList = new("Quest");
 
     /// <summary>
     /// How to read the game's lists, by the name of the file that translates them. A list that is not named here holds
@@ -150,13 +159,13 @@ internal static partial class Corpus
         RespectRequiredConstructorParameters = true,
     };
 
+    /// <summary>Length of the "src" of an entry: the start of the SHA-256 of the English.</summary>
+    private const int FingerprintLength = 16;
+
     /// <summary>How many files are read at the same time. The game needs the rest of the processor.</summary>
     private static readonly ParallelOptions AtOnce = new() { MaxDegreeOfParallelism = Math.Clamp(Environment.ProcessorCount / 2, 1, 4) };
 
     private static readonly MacroStringParseOptions Strict = new(UtfEnumeratorFlags.Default, MacroStringParseExceptionMode.Throw);
-
-    /// <param name="Src">Fingerprint of the English this was translated from.</param>
-    private sealed record Entry(string Key, string Src, LineStatus Status, string Text);
 
     /// <param name="Text">Which of a row's texts is translated.</param>
     /// <param name="Names">The list with the name of what the text describes, in the row with the same number. Null for texts that describe nothing.</param>
@@ -173,13 +182,23 @@ internal static partial class Corpus
 
     /// <param name="Language">The language the game runs in. The text files follow the English in every language.</param>
     /// <param name="Sheets">The names of the game's lists, such as "custom/000/RegFstAdvGuild_00005", by their last part. Where two share it, the second has its folder before it.</param>
-    private sealed record GameFiles(ExcelModule Excel, Language Language, IReadOnlyDictionary<string, string> Sheets);
+    private sealed record GameFiles(ExcelModule Excel, Language Language, IReadOnlyDictionary<string, string> Sheets)
+    {
+        /// <summary>The bytes of each code met so far, such as "&lt;br&gt;".</summary>
+        public ConcurrentDictionary<string, byte[]> Codes { get; } = new();
+    }
 
-    private sealed record GameText(string Sheet, uint Row, int Offset, ReadOnlySeString English)
+    private readonly record struct GameText(SheetName Sheet, uint Row, ushort Offset, ReadOnlySeString English)
     {
         public TextKind Kind { get; init; }
 
         public string Label { get; init; } = "";
+    }
+
+    /// <summary>The name of a list in the game files, and the same in lower case for the engine.</summary>
+    private sealed record SheetName(string InFiles)
+    {
+        public string Lower { get; } = InFiles.ToLowerInvariant();
     }
 
     /// <summary>The part of the game that one text file translates.</summary>
@@ -207,6 +226,47 @@ internal static partial class Corpus
     {
         List<Pack> packs = [];
         List<string> problems = [];
+        List<(int Pack, FileInfo File)> files = [];
+        foreach (var file in Directory.EnumerateFiles(folder, "pack.json", SearchOption.AllDirectories).Order(StringComparer.Ordinal))
+        {
+            try
+            {
+                var pack = JsonSerializer.Deserialize<Pack>(File.ReadAllText(file), Json) ?? throw new InvalidDataException("The file is empty.");
+                if (!packsOff.Contains(pack.Id))
+                {
+                    files.AddRange(new DirectoryInfo(Path.GetDirectoryName(file)!).EnumerateFiles("*.jsonl")
+                        .OrderBy(lines => lines.FullName, StringComparer.Ordinal).Select(lines => (packs.Count, lines)));
+                }
+
+                packs.Add(pack);
+            }
+            catch (Exception exception)
+            {
+                problems.Add($"{Path.GetRelativePath(folder, file)}: {exception.Message}");
+            }
+        }
+
+        // The largest files first, one by one, so that no processor is left with a large one at the end.
+        var game = new GameFiles(excel, language, SheetsByLastPart(excel));
+        var read = new (List<Line> Lines, List<string> Problems)[files.Count];
+        var order = Enumerable.Range(0, files.Count).OrderByDescending(i => files[i].File.Length).ToArray();
+        Parallel.ForEach(
+            Partitioner.Create(order, EnumerablePartitionerOptions.NoBuffering),
+            AtOnce,
+            i => read[i] = ReadFile(packs[files[i].Pack], files[i].File.FullName, game, markDrafts));
+
+        problems.AddRange(read.SelectMany(file => file.Problems));
+        foreach (var own in Enumerable.Range(0, files.Count).GroupBy(i => files[i].Pack))
+        {
+            Line[] lines = [.. own.SelectMany(i => read[i].Lines)];
+            packs[own.Key] = packs[own.Key] with { Lines = lines, Reviewed = lines.Count(line => line.Status == LineStatus.Reviewed) };
+        }
+
+        return (packs, problems);
+    }
+
+    private static Dictionary<string, string> SheetsByLastPart(ExcelModule excel)
+    {
         Dictionary<string, string> sheets = [];
         foreach (var sheet in excel.SheetNames.OrderBy(sheet => sheet.Contains('/')))
         {
@@ -218,31 +278,7 @@ internal static partial class Corpus
             }
         }
 
-        var game = new GameFiles(excel, language, sheets);
-        foreach (var file in Directory.EnumerateFiles(folder, "pack.json", SearchOption.AllDirectories).Order(StringComparer.Ordinal))
-        {
-            try
-            {
-                var pack = JsonSerializer.Deserialize<Pack>(File.ReadAllText(file), Json) ?? throw new InvalidDataException("The file is empty.");
-                packs.Add(packsOff.Contains(pack.Id) ? pack : pack with { Lines = ReadLines(pack, Path.GetDirectoryName(file)!, game, markDrafts, problems) });
-            }
-            catch (Exception exception)
-            {
-                problems.Add($"{Path.GetRelativePath(folder, file)}: {exception.Message}");
-            }
-        }
-
-        return (packs, problems);
-    }
-
-    private static List<Line> ReadLines(Pack pack, string folder, GameFiles game, bool markDrafts, List<string> problems)
-    {
-        // A region has more than a hundred quests, each with a list of its own in the game files.
-        var files = Directory.EnumerateFiles(folder, "*.jsonl").Order(StringComparer.Ordinal).ToArray();
-        var read = new (List<Line> Lines, List<string> Problems)[files.Length];
-        Parallel.For(0, files.Length, AtOnce, i => read[i] = ReadFile(pack, files[i], game, markDrafts));
-        problems.AddRange(read.SelectMany(file => file.Problems));
-        return [.. read.SelectMany(file => file.Lines)];
+        return sheets;
     }
 
     private static (List<Line> Lines, List<string> Problems) ReadFile(Pack pack, string file, GameFiles game, bool markDrafts)
@@ -251,7 +287,7 @@ internal static partial class Corpus
         List<string> problems = [];
         var name = Path.GetFileNameWithoutExtension(file);
         Source source;
-        string[] entries;
+        byte[] content;
         try
         {
             source = Lists.TryGetValue(name, out var list) ? ListSource(game.Excel, name, list, pack)
@@ -259,70 +295,131 @@ internal static partial class Corpus
                 : !sheet.Contains('/') ? ListSource(game.Excel, name, Interface(sheet), pack)
                 : sheet.StartsWith("quest/", StringComparison.Ordinal) ? QuestSource(game.Excel, name, sheet, pack)
                 : ScriptSource(game.Excel, name, sheet, pack);
-            entries = File.ReadAllLines(file);
+            content = File.ReadAllBytes(file);
         }
         catch (Exception exception)
         {
             return ([], [$"{Path.GetFileName(file)}: {exception.Message}"]);
         }
 
-        for (var i = 0; i < entries.Length; i++)
+        var texts = new TextPool();
+        ReadOnlySpan<byte> rest = content;
+        if (rest.StartsWith("\uFEFF"u8))
         {
-            if (string.IsNullOrWhiteSpace(entries[i]))
+            rest = rest[3..];
+        }
+
+        for (var number = 1; rest.Length > 0; number++)
+        {
+            var end = rest.IndexOf((byte)'\n');
+            var entry = (end < 0 ? rest : rest[..end]).Trim(" \t\r"u8);
+            rest = end < 0 ? [] : rest[(end + 1)..];
+            if (entry.Length == 0)
             {
                 continue;
             }
 
             try
             {
-                lines.Add(Match(JsonSerializer.Deserialize<Entry>(entries[i], Json)!, source, game, markDrafts));
+                lines.Add(Match(Entry.Read(entry), source, game, markDrafts, texts));
             }
             catch (Exception exception)
             {
-                problems.Add($"{Path.GetFileName(file)}, line {i + 1}: {exception.Message}");
+                problems.Add($"{Path.GetFileName(file)}, line {number}: {exception.Message}");
             }
         }
 
+        texts.Finish();
         return (lines, problems);
     }
 
-    private static Line Match(Entry entry, Source source, GameFiles game, bool markDrafts)
+    /// <summary>One line of a text file.</summary>
+    /// <param name="Src">Fingerprint of the English this was translated from.</param>
+    /// <param name="Text">In UTF-8, as both the files and the game have it.</param>
+    private readonly record struct Entry(string Key, string Src, LineStatus Status, byte[] Text)
+    {
+        /// <summary>Written out, since there are hundreds of thousands of them and the serializer takes several times as long.</summary>
+        public static Entry Read(ReadOnlySpan<byte> json)
+        {
+            string? key = null, src = null;
+            LineStatus? status = null;
+            byte[]? text = null;
+            var reader = new Utf8JsonReader(json);
+            reader.Read();
+            if (reader.TokenType != JsonTokenType.StartObject)
+            {
+                throw new InvalidDataException("This is not an entry.");
+            }
+
+            while (reader.Read() && reader.TokenType == JsonTokenType.PropertyName)
+            {
+                if (reader.ValueTextEquals("key"u8))
+                {
+                    reader.Read();
+                    key = reader.GetString();
+                }
+                else if (reader.ValueTextEquals("src"u8))
+                {
+                    reader.Read();
+                    src = reader.GetString();
+                }
+                else if (reader.ValueTextEquals("status"u8))
+                {
+                    reader.Read();
+                    status = reader.ValueTextEquals("draft"u8) ? LineStatus.Draft
+                        : reader.ValueTextEquals("reviewed"u8) ? LineStatus.Reviewed
+                        : Enum.TryParse<LineStatus>(reader.GetString(), ignoreCase: true, out var known) && Enum.IsDefined(known) ? known
+                        : throw new InvalidDataException($"The status \"{reader.GetString()}\" is not known.");
+                }
+                else if (reader.ValueTextEquals("text"u8))
+                {
+                    reader.Read();
+                    var copy = new byte[reader.ValueSpan.Length];
+                    var length = reader.CopyString(copy);
+                    text = length == copy.Length ? copy : copy[..length];
+                }
+                else
+                {
+                    reader.Skip();
+                }
+            }
+
+            // Also finds anything that follows the entry.
+            while (reader.Read())
+            {
+            }
+
+            return key is not null && src is not null && status is { } found && text is not null
+                ? new Entry(key, src, found, text)
+                : throw new InvalidDataException("An entry needs a key, src, status and text.");
+        }
+    }
+
+    private static Line Match(Entry entry, Source source, GameFiles game, bool markDrafts, TextPool texts)
     {
         var found = source.Find(entry.Key) ?? throw new InvalidDataException($"The game has no text {entry.Key} in {source.Name}.");
-        if (Fingerprint(found.English.Data.Span) != entry.Src)
+        var english = found.English.Data.Span;
+        if (!HasFingerprint(english, entry.Src))
         {
             throw new InvalidDataException($"The English of {entry.Key} is not the one that was translated. It needs another look.");
         }
 
-        // The game runs these codes, so a slip in a text file must not reach it.
-        var englishText = found.English.ToMacroString();
-        if (Codes(entry.Text).Except(Codes(englishText)).FirstOrDefault() is { } code)
-        {
-            throw new InvalidDataException($"{entry.Key} uses \"{code}\", which its English does not have.");
-        }
-
-        var text = entry.Text;
-        if (markDrafts && entry.Status == LineStatus.Draft)
-        {
-            // A speaker label such as "(-???-)" has to stay first.
-            var start = text.StartsWith("(-", StringComparison.Ordinal) ? text.IndexOf("-)", StringComparison.Ordinal) + 2 : 0;
-            text = text.Insert(start, DraftMark);
-        }
-
-        return new Line
+        var mark = markDrafts && entry.Status == LineStatus.Draft;
+        var text = mark ? Marked(entry.Text) : entry.Text;
+        var replacement = text.AsSpan().ContainsAny("<\\"u8) ? Encode(text, found.English, entry.Key, game.Codes) : text;
+        var original = game.Language == Language.English ? english
+            : game.Excel.GetSheet<RawRow>(game.Language, found.Sheet.InFiles).GetRow(found.Row).ReadString(found.Offset).Data.Span;
+        var start = texts.Add(original);
+        texts.Add(replacement);
+        return new Line(texts, start, original.Length, replacement.Length)
         {
             Source = source.Name,
-            Key = entry.Key,
-            Kind = found.Kind,
             Label = found.Label,
-            Status = entry.Status,
-            Sheet = found.Sheet.ToLowerInvariant(),
+            Sheet = found.Sheet.Lower,
             Row = found.Row,
             Offset = found.Offset,
-            Original = game.Excel.GetSheet<RawRow>(game.Language, found.Sheet).GetRow(found.Row).ReadString((nuint)found.Offset).Data.ToArray(),
-            Replacement = ReadOnlySeString.FromMacroString(text.AsSpan(), Strict).Data.ToArray(),
-            EnglishText = Readable(englishText),
-            IndonesianText = Readable(entry.Text),
+            Kind = found.Kind,
+            Status = entry.Status,
         };
     }
 
@@ -334,7 +431,7 @@ internal static partial class Corpus
         var texts = Script(excel, sheet);
         var name = $"{pack.Expansion} / {pack.Group} / {pack.Name} ({quest})";
         if (excel.GetSheet<RawRow>(Language.English, "Quest").TryGetRow(0x10000 + uint.Parse(quest[^5..], CultureInfo.InvariantCulture), out var row)
-            && Text(row, "Quest", 1)?.English.ExtractText() == quest && Text(row, "Quest", 0) is { } title)
+            && Text(row, QuestList, 1)?.English.ExtractText() == quest && Text(row, QuestList, 0) is { } title)
         {
             texts[TitleKey] = title;
             name = $"{title.English.ExtractText()} ({quest})";
@@ -381,11 +478,12 @@ internal static partial class Corpus
     private static Dictionary<string, GameText> Script(ExcelModule excel, string sheet)
     {
         Dictionary<string, GameText> texts = [];
+        var name = new SheetName(sheet);
         foreach (var row in excel.GetSheet<RawRow>(Language.English, sheet))
         {
-            if (Text(row, sheet, 0) is { } key && Text(row, sheet, 1) is { } text)
+            if (Text(row, name, 0) is { } key && Text(row, name, 1) is { } text)
             {
-                texts[key.English.ExtractText()] = text;
+                texts[Encoding.UTF8.GetString(key.English.Data.Span)] = text;
             }
         }
 
@@ -395,6 +493,8 @@ internal static partial class Corpus
     /// <summary>The texts of one of the <see cref="Lists"/>, straight from the game files.</summary>
     private static Source ListSource(ExcelModule excel, string name, GameList from, Pack pack)
     {
+        var sheetName = new SheetName(from.Sheet);
+        var namesName = new SheetName(from.Names ?? "");
         RawRow? Row(string sheet, uint id) => excel.GetSheet<RawRow>(Language.English, sheet).TryGetRow(id, out var row) ? row : null;
         string Name(uint id)
         {
@@ -408,7 +508,7 @@ internal static partial class Corpus
                 id = Row(from.NamesBy, id) is { } link ? Convert.ToUInt32(link.ReadColumn(0), CultureInfo.InvariantCulture) : 0;
             }
 
-            return Row(from.Names, id) is { } row ? Text(row, from.Names, from.NameText)?.English.ExtractText() ?? "" : "";
+            return Row(from.Names, id) is { } row ? Text(row, namesName, from.NameText)?.English.ExtractText() ?? "" : "";
         }
 
         return new Source($"{pack.Expansion} / {pack.Group} / {pack.Name} ({name})", key =>
@@ -417,17 +517,19 @@ internal static partial class Corpus
             var text = from.Text;
             return parts.Length <= 2 && uint.TryParse(parts[0], NumberStyles.None, CultureInfo.InvariantCulture, out var id)
                 && (parts.Length == 1 || int.TryParse(parts[1], NumberStyles.None, CultureInfo.InvariantCulture, out text))
-                && Row(from.Sheet, id) is { } row && Text(row, from.Sheet, text) is { } found
+                && Row(from.Sheet, id) is { } row && Text(row, sheetName, text) is { } found
                     ? found with { Kind = from.Kind, Label = Name(id) }
                     : null;
         });
     }
 
     /// <summary>One of the texts of a row, counted from 0, or null when it has fewer.</summary>
-    private static GameText? Text(RawRow row, string sheet, int index)
+    private static GameText? Text(RawRow row, SheetName sheet, int index)
     {
-        foreach (var column in row.Columns)
+        var columns = row.Columns;
+        for (var i = 0; i < columns.Count; i++)
         {
+            var column = columns[i];
             if (column.Type == ExcelColumnDataType.String && index-- == 0)
             {
                 return new GameText(sheet, row.RowId, column.Offset, row.ReadString((nuint)column.Offset));
@@ -437,12 +539,114 @@ internal static partial class Corpus
         return null;
     }
 
-    internal static string Fingerprint(ReadOnlySpan<byte> english) => Convert.ToHexStringLower(SHA256.HashData(english))[..16];
+    private static bool HasFingerprint(ReadOnlySpan<byte> english, string expected)
+    {
+        Span<byte> hash = stackalloc byte[SHA256.HashSizeInBytes];
+        Span<char> text = stackalloc char[FingerprintLength];
+        SHA256.HashData(english, hash);
+        return Convert.TryToHexStringLower(hash[..(FingerprintLength / 2)], text, out _) && text.SequenceEqual(expected);
+    }
 
-    private static IEnumerable<string> Codes(string text) => CodePattern().Matches(text).Select(match => match.Value);
+    /// <summary>A speaker label such as "(-???-)" has to stay first.</summary>
+    private static byte[] Marked(ReadOnlySpan<byte> text)
+    {
+        var after = text.StartsWith("(-"u8) ? text.IndexOf("-)"u8) + 2 : 0;
+        return [.. text[..after], .. Encoding.UTF8.GetBytes(DraftMark), .. text[after..]];
+    }
 
-    /// <summary>For the window: real line breaks, and no colour codes, which would bury the text of a skill.</summary>
-    private static string Readable(string text) => ColourPattern().Replace(text, "").Replace("<br>", "\n", StringComparison.Ordinal);
+    /// <summary>
+    /// The bytes the game needs for a text with codes, such as "&lt;br&gt;". Only the codes go through the library, and each
+    /// of them once: that takes a hundred times as long as the rest, and most texts use the same few hundred.
+    /// </summary>
+    private static byte[] Encode(ReadOnlySpan<byte> text, ReadOnlySeString english, string key, ConcurrentDictionary<string, byte[]> encoded)
+    {
+        List<string>? known = null;
+        var result = new ArrayBufferWriter<byte>(text.Length + 16);
+        while (text.Length > 0)
+        {
+            var next = text.IndexOfAny((byte)'<', (byte)'\\');
+            result.Write(next < 0 ? text : text[..next]);
+            if (next < 0)
+            {
+                break;
+            }
+
+            // "\<" is a bracket of the text itself.
+            text = text[next..];
+            var escaped = text[0] == '\\';
+            var end = !escaped ? EndOfCode(text) : text.Length > 1 && text[1] < 0x80 ? 2 : 1;
+            var code = Encoding.UTF8.GetString(text[..end]);
+            if (!encoded.TryGetValue(code, out var bytes))
+            {
+                bytes = encoded[code] = ReadOnlySeString.FromMacroString(code.AsSpan(), Strict).Data.ToArray();
+            }
+
+            // The game runs these codes, so a slip in a text file must not reach it.
+            if (!escaped && english.Data.Span.IndexOf(bytes) < 0)
+            {
+                known ??= Codes(english.ToMacroString());
+                if (Codes(code).Find(part => !known.Contains(part)) is { } stray)
+                {
+                    throw new InvalidDataException($"{key} uses \"{stray}\", which its English does not have.");
+                }
+            }
+
+            result.Write(bytes);
+            text = text[end..];
+        }
+
+        return result.WrittenSpan.ToArray();
+    }
+
+    /// <summary>
+    /// Where the code at the start of a text ends. It can hold texts with codes of their own, and comparisons such as
+    /// "[gnum72>=84]". An end that is found too early leaves half a code, which the library does not take.
+    /// </summary>
+    private static int EndOfCode(ReadOnlySpan<byte> text)
+    {
+        var (depth, inBrackets) = (0, false);
+        for (var i = 0; i < text.Length; i++)
+        {
+            switch (text[i])
+            {
+                case (byte)'\\':
+                    i++;
+                    break;
+                case (byte)'[':
+                    inBrackets = true;
+                    break;
+                case (byte)']':
+                    inBrackets = false;
+                    break;
+                case (byte)'<' when !inBrackets:
+                    depth++;
+                    break;
+                case (byte)'>' when !inBrackets && --depth == 0:
+                    return i + 1;
+            }
+        }
+
+        return text.Length;
+    }
+
+    private static List<string> Codes(string text)
+    {
+        List<string> codes = [];
+        foreach (var match in CodePattern().EnumerateMatches(text))
+        {
+            codes.Add(text.Substring(match.Index, match.Length));
+        }
+
+        return codes;
+    }
+
+    /// <summary>A text for the window: with real line breaks, and without colour codes, which would bury the text of a skill.</summary>
+    public static string Readable(ReadOnlySpan<byte> text)
+        => ColourPattern().Replace(new ReadOnlySeString(text).ToMacroString(), "").Replace("<br>", "\n", StringComparison.Ordinal);
+
+    /// <summary>The English of a line, for the window. It comes from the game files each time.</summary>
+    public static string EnglishOf(Line line, ExcelModule excel)
+        => Readable(excel.GetSheet<RawRow>(Language.English, line.Sheet).GetRow(line.Row).ReadString(line.Offset).Data.Span);
 
     /// <summary>The type of text and the speaker, from a key such as "TEXT_MANSEA001_00107_BADERON_000_5".</summary>
     private static (TextKind Kind, string Speaker) Describe(string key)

@@ -19,7 +19,7 @@ namespace Xivid.Engine;
 internal sealed unsafe class WindowLabels(IPluginLog log)
 {
     /// <summary>The game's list of interface texts, which layouts take their labels from.</summary>
-    private const string Sheet = "addon";
+    public const string Sheet = "addon";
 
     // Parts of a window can have parts of their own. The game's layouts stay far below this.
     private const int DeepestPart = 8;
@@ -27,19 +27,20 @@ internal sealed unsafe class WindowLabels(IPluginLog log)
     /// <summary>Every text a row had since the plugin started. A label with any other text has it from the game.</summary>
     private readonly Dictionary<uint, List<byte[]>> _texts = [];
 
-    /// <summary>Framework thread. To be told of all lines, also those switched off.</summary>
+    /// <summary>Framework thread. To be told of all lines of <see cref="Sheet"/>, also those switched off. Others are ignored.</summary>
     public void Know(IEnumerable<Line> lines)
     {
         foreach (var line in lines.Where(line => line.Sheet == Sheet))
         {
             if (!_texts.TryGetValue(line.Row, out var texts))
             {
-                _texts[line.Row] = texts = [line.Original];
+                _texts[line.Row] = texts = [line.Original.ToArray()];
             }
 
-            if (!texts.Exists(text => text.AsSpan().SequenceEqual(line.Replacement)))
+            var replacement = line.Replacement.ToArray();
+            if (!texts.Exists(text => text.AsSpan().SequenceEqual(replacement)))
             {
-                texts.Add(line.Replacement);
+                texts.Add(replacement);
             }
         }
     }

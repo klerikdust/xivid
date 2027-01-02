@@ -38,14 +38,31 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         public uint Replacement;
         public Line Line;
         public bool Shown;
+
+        /// <summary>The line is not among the present ones, such as after its pack was switched off. It may come back.</summary>
+        public bool Gone;
     }
 
     private sealed record Entry(string Sheet, uint RowId, int FixedSize, ushort[] TextColumns, nint Block, int Added, Cell[] Cells);
 
-    private readonly Dictionary<nint, Entry> _rows = [];
+    // Roomy from the start: growing takes a while, and it would happen in the middle of a frame.
+    private readonly Dictionary<nint, Entry> _rows = new(1 << 15);
+
+    // For the row being adopted. One list for all of them, since each new object is garbage a frame later.
+    private readonly List<Line> _usable = [];
+
+    // The rows that were held when the lines last changed, and how many of them are in line with that by now.
+    private nint[] _changing = [];
+    private int _changed;
 
     /// <summary>Memory the replacements take in the rows held now.</summary>
     public long AddedBytes { get; private set; }
+
+    /// <summary>How many lines are shown in at least one row.</summary>
+    public int LinesShown { get; private set; }
+
+    /// <summary>Whether <see cref="Change"/> has rows left.</summary>
+    public bool Changing => _changed < _changing.Length;
 
     /// <summary>
     /// Whether this row is held. A row that no longer points at our block was freed and its address used
@@ -74,8 +91,9 @@ internal sealed unsafe class RowStore(IGameHeap heap)
     /// Only for a row the game has not used yet. Elsewhere the game may hold pointers into the old block,
     /// which is then left allocated.
     /// </param>
+    /// <param name="lines">All lines of the row. Those switched off are put in too, so that a switch needs no new block.</param>
     /// <returns>Whether the row now shows any replacement.</returns>
-    public bool Adopt(nint row, string sheet, uint rowId, int fixedSize, ushort[] textColumns, Line[] lines, bool releaseOld)
+    public bool Adopt(nint row, string sheet, uint rowId, int fixedSize, ushort[] textColumns, ReadOnlySpan<Line> lines, Switches switches, bool releaseOld)
     {
         var data = *(byte**)row;
         if (!SafeMemory.Readable((nint)data, fixedSize))
@@ -95,19 +113,22 @@ internal sealed unsafe class RowStore(IGameHeap heap)
             used = Math.Max(used, (int)(TextAt(data + column) - data) + length + 1);
         }
 
-        var usable = new List<Line>(lines.Length);
+        var usable = _usable;
+        usable.Clear();
         var added = 0;
+        var anyOn = false;
         foreach (var line in lines)
         {
-            line.Differs = !textColumns.Contains((ushort)line.Offset) || !Read(TextAt(data + line.Offset)).SequenceEqual(line.Original);
+            line.Differs = !textColumns.Contains(line.Offset) || !Read(TextAt(data + line.Offset)).SequenceEqual(line.Original);
             if (!line.Differs)
             {
                 usable.Add(line);
                 added += line.Replacement.Length + 1;
+                anyOn |= switches.IsOn(line);
             }
         }
 
-        if (usable.Count == 0 || used + added > DistanceMask)
+        if (!anyOn || used + added > DistanceMask)
         {
             return false;
         }
@@ -132,7 +153,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
                 Replacement = (uint)(position - line.Offset) | ((uint)GameHash(line.Replacement) << 24),
                 Line = line,
             };
-            Show(ref cells[i], (nint)block, true);
+            Show(ref cells[i], (nint)block, switches.IsOn(line));
             position += line.Replacement.Length + 1;
         }
 
@@ -158,49 +179,78 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         }
     }
 
-    /// <summary>Brings every row held in line with what is switched on now: shown, hidden or with a new text.</summary>
-    public void Apply(LineIndex index)
+    /// <summary>From now on other lines or switches hold. <see cref="Change"/> brings the rows held in line with them.</summary>
+    public void StartChange()
     {
-        foreach (var (row, entry) in Live())
+        _changing = [.. _rows.Keys];
+        _changed = 0;
+    }
+
+    /// <summary>Brings some of the rows held in line with what is switched on now: shown, hidden or with a new text.</summary>
+    public void Change(LineIndex index, int rows)
+    {
+        for (; rows > 0 && Changing; rows--)
         {
-            var lines = index.Sheet(entry.Sheet)?.GetValueOrDefault(entry.RowId) ?? [];
-            if (ShowsAll(entry, lines))
+            var row = _changing[_changed++];
+            if (!_rows.TryGetValue(row, out var entry) || !IsLive(row, entry))
             {
                 continue;
             }
 
-            var missing = lines.Count(line => !line.Differs);
-            foreach (ref var cell in entry.Cells.AsSpan())
+            if (ReferenceEquals(index, LineIndex.Empty))
             {
-                Show(ref cell, entry.Block, false);
-                var held = cell.Line;
-                if (Array.Find(lines, line => line.Offset == held.Offset && line.Replacement.AsSpan().SequenceEqual(held.Replacement)) is { } line)
-                {
-                    cell.Line = line;
-                    Show(ref cell, entry.Block, true);
-                    missing--;
-                }
+                LetGo(row, entry);
             }
-
-            if (missing <= 0)
+            else
             {
-                continue;
+                Change(row, entry, index.Sheet(entry.Sheet) is { } sheet ? sheet.Row(entry.RowId) : [], index.Switches);
             }
+        }
 
-            // A text this block does not have needs a new block, made from the game's. The game may still
-            // hold pointers into this one, so it stays allocated.
-            foreach (ref var cell in entry.Cells.AsSpan())
-            {
-                Show(ref cell, entry.Block, false);
-            }
-
-            Drop(row, entry);
-            Adopt(row, entry.Sheet, entry.RowId, entry.FixedSize, entry.TextColumns, lines, releaseOld: false);
+        if (!Changing)
+        {
+            (_changing, _changed) = ([], 0);
         }
     }
 
-    /// <summary>Whether a row shows these lines already. A click on a switch leaves most rows as they are.</summary>
-    private static bool ShowsAll(Entry entry, Line[] lines)
+    private void Change(nint row, Entry entry, ReadOnlySpan<Line> lines, Switches switches)
+    {
+        // Another index has other objects for the same lines, and maybe other texts.
+        if (!HoldsAll(entry, lines))
+        {
+            var missing = 0;
+            foreach (var line in lines)
+            {
+                missing += line.Differs ? 0 : 1;
+            }
+
+            foreach (ref var cell in entry.Cells.AsSpan())
+            {
+                Show(ref cell, entry.Block, false);
+                var line = SameText(lines, cell.Line);
+                cell.Gone = line is null;
+                cell.Line = line ?? cell.Line;
+                missing -= line is null ? 0 : 1;
+            }
+
+            // A text this block does not have needs a new block, made from the game's. The game may still hold
+            // pointers into this one, so it stays allocated.
+            if (missing > 0)
+            {
+                Drop(row, entry);
+                Adopt(row, entry.Sheet, entry.RowId, entry.FixedSize, entry.TextColumns, lines, switches, releaseOld: false);
+                return;
+            }
+        }
+
+        foreach (ref var cell in entry.Cells.AsSpan())
+        {
+            Show(ref cell, entry.Block, !cell.Gone && switches.IsOn(cell.Line));
+        }
+    }
+
+    /// <summary>Whether a row was made from exactly these lines. True for all of them after a click on a switch.</summary>
+    private static bool HoldsAll(Entry entry, ReadOnlySpan<Line> lines)
     {
         var usable = 0;
         foreach (var line in lines)
@@ -210,7 +260,7 @@ internal sealed unsafe class RowStore(IGameHeap heap)
 
         foreach (ref readonly var cell in entry.Cells.AsSpan())
         {
-            if (!cell.Shown || Array.IndexOf(lines, cell.Line) < 0)
+            if (cell.Gone || !Contains(lines, cell.Line))
             {
                 return false;
             }
@@ -219,38 +269,67 @@ internal sealed unsafe class RowStore(IGameHeap heap)
         return usable == entry.Cells.Length;
     }
 
+    private static bool Contains(ReadOnlySpan<Line> lines, Line sought)
+    {
+        foreach (var line in lines)
+        {
+            if (ReferenceEquals(line, sought))
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    private static Line? SameText(ReadOnlySpan<Line> lines, Line sought)
+    {
+        foreach (var line in lines)
+        {
+            if (line.Offset == sought.Offset && line.Replacement.SequenceEqual(sought.Replacement))
+            {
+                return line;
+            }
+        }
+
+        return null;
+    }
+
     /// <summary>Gives every row its own text back and lets go of them. The game frees the blocks as usual.</summary>
     public void Release()
     {
-        foreach (var (row, entry) in Live())
+        SafeMemory.Forget();
+        foreach (var (row, entry) in _rows.ToArray())
         {
-            foreach (ref var cell in entry.Cells.AsSpan())
+            if (IsLive(row, entry))
             {
-                Show(ref cell, entry.Block, false);
+                LetGo(row, entry);
             }
-
-            Drop(row, entry);
         }
+
+        (_changing, _changed) = ([], 0);
     }
 
-    /// <summary>The rows that still point at our block. The others are dropped without being touched.</summary>
-    private List<KeyValuePair<nint, Entry>> Live()
+    private void LetGo(nint row, Entry entry)
     {
-        SafeMemory.Forget();
-        List<KeyValuePair<nint, Entry>> live = new(_rows.Count);
-        foreach (var held in _rows.ToArray())
+        foreach (ref var cell in entry.Cells.AsSpan())
         {
-            if (SafeMemory.Readable(held.Key, sizeof(nint)) && *(nint*)held.Key == held.Value.Block)
-            {
-                live.Add(held);
-            }
-            else
-            {
-                Drop(held.Key, held.Value);
-            }
+            Show(ref cell, entry.Block, false);
         }
 
-        return live;
+        Drop(row, entry);
+    }
+
+    /// <summary>Whether a row still points at our block. If not, it is dropped without being touched.</summary>
+    private bool IsLive(nint row, Entry entry)
+    {
+        if (SafeMemory.Readable(row, sizeof(nint)) && *(nint*)row == entry.Block)
+        {
+            return true;
+        }
+
+        Drop(row, entry);
+        return false;
     }
 
     private void Drop(nint row, Entry entry)
@@ -262,12 +341,12 @@ internal sealed unsafe class RowStore(IGameHeap heap)
             if (cell.Shown)
             {
                 cell.Shown = false;
-                cell.Line.InUse--;
+                Count(cell.Line, -1);
             }
         }
     }
 
-    private static void Show(ref Cell cell, nint block, bool replaced)
+    private void Show(ref Cell cell, nint block, bool replaced)
     {
         if (cell.Shown == replaced)
         {
@@ -276,7 +355,14 @@ internal sealed unsafe class RowStore(IGameHeap heap)
 
         Volatile.Write(ref *(uint*)(block + cell.Line.Offset), replaced ? cell.Replacement : cell.Original);
         cell.Shown = replaced;
-        cell.Line.InUse += replaced ? 1 : -1;
+        Count(cell.Line, replaced ? 1 : -1);
+    }
+
+    private void Count(Line line, int rows)
+    {
+        var before = line.InUse;
+        line.InUse += rows;
+        LinesShown += (line.InUse > 0 ? 1 : 0) - (before > 0 ? 1 : 0);
     }
 
     private static byte* TextAt(byte* cell) => cell + (*(uint*)cell & DistanceMask);

@@ -25,6 +25,7 @@ internal sealed unsafe class GameHooks : IGameHeap, IDisposable
     private readonly Hook<StoreRowDelegate> _storeTable;
     private readonly Hook<StoreRowDelegate> _storeRing;
     private readonly Hook<ClearDelegate> _clear;
+    private bool _showing;
 
     public GameHooks(GameLayout layout, ExcelLanguage language, IGameInteropProvider interop, IPluginLog log)
     {
@@ -37,23 +38,23 @@ internal sealed unsafe class GameHooks : IGameHeap, IDisposable
 
     public LoadedRows Rows { get; }
 
-    /// <summary>Framework thread. With no lines, the rows get their own text back and the hooks are switched off.</summary>
+    /// <summary>
+    /// Framework thread. With no lines, the rows get their own text back during the next calls of <see cref="Search"/>,
+    /// and then the hooks are switched off.
+    /// </summary>
     public void Show(LineIndex lines)
     {
-        if (lines.Count > 0)
+        _showing = lines.Count > 0;
+        if (_showing)
         {
             // Clear first: a row must never be held without its release being watched.
             _clear.Enable();
             _storeTable.Enable();
             _storeRing.Enable();
-            Rows.Show(lines);
-            return;
         }
 
-        _storeTable.Disable();
-        _storeRing.Disable();
-        Rows.Release();
-        _clear.Disable();
+        Rows.Show(lines);
+        StopIfDone();
     }
 
     /// <summary>Framework thread, once per frame while <see cref="LoadedRows.Searching"/>.</summary>
@@ -63,7 +64,24 @@ internal sealed unsafe class GameHooks : IGameHeap, IDisposable
         if (framework != null && framework->ExdModule != null && framework->ExdModule->ExcelModule != null)
         {
             Rows.Search((byte*)framework->ExdModule->ExcelModule, SearchBudgetMs);
+            StopIfDone();
         }
+    }
+
+    private void StopIfDone()
+    {
+        if (!_showing && !Rows.Searching)
+        {
+            Stop();
+        }
+    }
+
+    private void Stop()
+    {
+        _storeTable.Disable();
+        _storeRing.Disable();
+        Rows.Release();
+        _clear.Disable();
     }
 
     public nint Allocate(int size)
@@ -81,7 +99,7 @@ internal sealed unsafe class GameHooks : IGameHeap, IDisposable
     /// <summary>Framework thread.</summary>
     public void Dispose()
     {
-        Show(LineIndex.Empty);
+        Stop();
         _storeTable.Dispose();
         _storeRing.Dispose();
         _clear.Dispose();
