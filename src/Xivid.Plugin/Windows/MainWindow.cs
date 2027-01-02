@@ -1,331 +1,326 @@
 // Copyright (C) 2026 nabil. SPDX-License-Identifier: AGPL-3.0-only
 
 using System;
-using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Numerics;
 using Dalamud.Bindings.ImGui;
-using Dalamud.Interface.Colors;
+using Dalamud.Interface;
 using Dalamud.Interface.Utility.Raii;
 using Dalamud.Interface.Windowing;
+using Glasswork;
+using Glasswork.Backend;
 using Xivid.Packs;
 
 namespace Xivid.Windows;
 
-/// <summary>The switches, the state of the plugin, and every line with its English beside it.</summary>
+/// <summary>
+/// What a player needs: everything on or off in the title bar, one switch per part of the game, and the state of the plugin.
+/// It folds down to the title bar. Drawn with Glasswork, so it only draws inside a Glasswork frame.
+/// </summary>
 internal sealed class MainWindow : Window
 {
-    private static readonly (TextKind Kind, string Label)[] Kinds =
+    /// <summary>A part of the game and the types of text in it.</summary>
+    internal sealed record Part(FontAwesomeIcon Icon, string Title, string About, TextKind[] Kinds, string? Help = null);
+
+    internal static readonly Part[] Parts =
     [
-        (TextKind.Dialogue, "Dialogue"),
-        (TextKind.Choice, "Choices"),
-        (TextKind.Journal, "Journal"),
-        (TextKind.Objective, "Objectives"),
-        (TextKind.System, "System messages"),
-        (TextKind.QuestTitle, "Quest titles"),
-        (TextKind.SkillDescription, "Skill descriptions"),
-        (TextKind.SkillLabel, "Skill types, range, cast and recast"),
-        (TextKind.ActionsWindow, "Actions & Traits window, commands"),
-        (TextKind.TraitDescription, "Trait descriptions"),
-        (TextKind.StatusDescription, "Buffs and debuffs"),
-        (TextKind.Spellbook, "Blue magic spellbook"),
-        (TextKind.Interface, "Other windows and menus"),
-        (TextKind.Notification, "Notifications and errors"),
-        (TextKind.DutyDescription, "Duty descriptions"),
-        (TextKind.DutyText, "Texts inside duties"),
-        (TextKind.Cutscene, "Cutscenes"),
-        (TextKind.Conversation, "NPC talk outside quests"),
-        (TextKind.Shout, "Shouts and speech balloons"),
-        (TextKind.Fate, "FATEs"),
-        (TextKind.Levequest, "Levequests"),
-        (TextKind.ItemDescription, "Item descriptions"),
-        (TextKind.Achievement, "Achievements and collections"),
+        new(FontAwesomeIcon.Scroll, "Quest & cerita", "Dialog, jurnal, objective, dan cutscene",
+            [TextKind.Dialogue, TextKind.Choice, TextKind.Journal, TextKind.Objective, TextKind.System, TextKind.QuestTitle, TextKind.Cutscene]),
+        new(FontAwesomeIcon.Comments, "NPC & dunia", "Obrolan NPC, FATE, dan levequest",
+            [TextKind.Conversation, TextKind.Shout, TextKind.Fate, TextKind.Levequest]),
+        new(FontAwesomeIcon.Bolt, "Skill & efek", "Deskripsi skill, pasif, buff, dan debuff",
+            [TextKind.SkillDescription, TextKind.SkillLabel, TextKind.TraitDescription, TextKind.StatusDescription, TextKind.Spellbook]),
+        new(FontAwesomeIcon.Dungeon, "Duty", "Deskripsi, objective, dan dialog di dalamnya",
+            [TextKind.DutyDescription, TextKind.DutyText]),
+        new(FontAwesomeIcon.BoxOpen, "Item & koleksi", "Deskripsi item, achievement, dan koleksi",
+            [TextKind.ItemDescription, TextKind.Achievement]),
+        new(FontAwesomeIcon.WindowMaximize, "Menu & notifikasi", "Window, tombol, pesan, dan error",
+            [TextKind.Interface, TextKind.ActionsWindow, TextKind.Notification]),
     ];
 
-    private const int KindColumns = 3;
+    /// <summary>Only for a client that is not in English. An English one has these names already.</summary>
+    internal static readonly Part SkillNames = new(FontAwesomeIcon.Language, "Nama skill Inggris", "Supaya macro berbahasa Inggris jalan",
+        [TextKind.SkillName], "Macro mencari skill dari nama yang tampil di game. Selama ini aktif, macro harus memakai nama Inggrisnya.");
 
-    /// <summary>The table draws every row it is given, on every frame, and a pack can have more than a thousand.</summary>
-    private const int MostRows = 200;
+    private const ImGuiWindowFlags Style = ImGuiWindowFlags.NoTitleBar | ImGuiWindowFlags.NoResize | ImGuiWindowFlags.NoMove
+        | ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse;
 
-    private static readonly string[] Expansions = ["A Realm Reborn", "Heavensward", "Stormblood", "Shadowbringers", "Endwalker", "Dawntrail"];
+    // Lengths before the player's UI scale.
+    private const float HeaderHeight = 52;
+    private const float Edge = 20;
+    private const float Gap = 14;
+    private const float Tile = 32;
+    private const float RowPadding = 8;
+    private const float FoldSeconds = 0.22f;
+
+    private static readonly NumberFormatInfo Numbers = new() { NumberGroupSeparator = "." };
 
     private readonly Translation _translation;
     private readonly Configuration _configuration;
-    private object? _sources;
-    private string _source = "";
-    private string _search = "";
-    private (IGrouping<string, Line>? Source, List<Row> Rows) _chosen = (null, []);
-    private (object? Rows, string Search, List<Row> Lines) _found = (null, "", []);
-
-    private sealed record Row(Line Line, string English, string Indonesian);
+    private float _height = 480;
+    private bool _folded;
+    private float _fold;
+    private IDisposable? _chrome;
 
     public MainWindow(Translation translation, Configuration configuration)
-        : base("xivid")
+        : base("xivid###XividMain", Style)
     {
         _translation = translation;
         _configuration = configuration;
-        Size = new Vector2(860, 640);
-        SizeCondition = ImGuiCond.FirstUseEver;
-        SizeConstraints = new WindowSizeConstraints { MinimumSize = new Vector2(560, 360), MaximumSize = new Vector2(float.MaxValue) };
+        SizeCondition = ImGuiCond.Always;
+        AllowPinning = false;
+        AllowClickthrough = false;
+    }
+
+    private static Look Look => Frame.Look;
+
+    /// <summary>Everything fits beside a switch up to text of 18 pixels. Larger text gets a wider window.</summary>
+    private static float Width => 400 * MathF.Max(1, Look.Type.Size(TextRole.Body) * Look.Type.TextScale / 18);
+
+    public override void PreDraw()
+    {
+        _fold = Look.ReduceMotion
+            ? (_folded ? 1 : 0)
+            : Math.Clamp(_fold + ((_folded ? 1 : -1) * Frame.DeltaSeconds / FoldSeconds), 0, 1);
+        Size = new Vector2(Width, float.Lerp(_height, HeaderHeight, Folded()));
+
+        var style = ImRaii.PushStyle(ImGuiStyleVar.WindowRounding, Px(Look.RadiusLarge))
+            .Push(ImGuiStyleVar.WindowBorderSize, 0)
+            .Push(ImGuiStyleVar.WindowPadding, Vector2.Zero)
+            .Push(ImGuiStyleVar.WindowMinSize, Vector2.One)
+            .Push(ImGuiStyleVar.ItemSpacing, Vector2.Zero);
+        var colour = ImRaii.PushColor(ImGuiCol.WindowBg, Look.Background.ToVector4());
+        _chrome = new Both(style, colour);
+    }
+
+    public override void PostDraw()
+    {
+        _chrome?.Dispose();
+        _chrome = null;
     }
 
     public override void Draw()
     {
-        Switch("Show Indonesian text", _configuration.Enabled, on => _configuration.Enabled = on);
+        var origin = ImGui.GetWindowPos();
+        DrawHeader(origin);
+        if (_fold >= 1)
+        {
+            return;
+        }
+
+        using var fade = ImRaii.PushStyle(ImGuiStyleVar.Alpha, MathF.Max(0.001f, ImGui.GetStyle().Alpha * (1 - Folded())));
+        ImGui.SetCursorScreenPos(origin + new Vector2(0, Px(HeaderHeight)));
+        using (ImRaii.Disabled(!_configuration.Enabled))
+        {
+            foreach (var part in Parts)
+            {
+                DrawPart(part);
+            }
+
+            if (_translation.SkillNames.Count > 0)
+            {
+                DrawPart(SkillNames);
+            }
+
+            DrawOffElsewhere();
+        }
+
+        DrawState();
+        _height = (ImGui.GetCursorScreenPos().Y - origin.Y) / Frame.Scale;
+    }
+
+    /// <summary>The name, the switch for everything, and the buttons to fold and close. The rest of the bar moves the window.</summary>
+    private void DrawHeader(Vector2 origin)
+    {
+        var middle = origin.Y + Px(HeaderHeight / 2);
+        var button = Px(Look.ControlHeight);
+        var right = origin.X + Px(Width - Edge + 8);
+        var fold = right - (button * 2);
+        var toggle = fold - Px(8 + Look.SwitchSize.X);
+
+        ImGui.SetCursorScreenPos(origin);
+        ImGui.InvisibleButton("##move", new Vector2(toggle - origin.X - Px(Gap), Px(HeaderHeight)));
+        if (ImGui.IsItemActive() && ImGui.GetIO().MouseDelta != Vector2.Zero)
+        {
+            ImGui.SetWindowPos(origin + ImGui.GetIO().MouseDelta, ImGuiCond.Always);
+        }
+
+        if (ImGui.IsItemHovered() && ImGui.IsMouseDoubleClicked(ImGuiMouseButton.Left))
+        {
+            _folded = !_folded;
+        }
+
+        Text("xivid", TextRole.Headline, Look.Label, new Vector2(origin.X + Px(Edge), middle - (LineHeight(TextRole.Headline) / 2)), Px(120));
+
+        ImGui.SetCursorScreenPos(new Vector2(toggle, middle - (ItemHeight(Px(Look.SwitchSize.Y)) / 2)));
+        var on = _configuration.Enabled;
+        if (Gw.Toggle(ref on, "##everything"))
+        {
+            _configuration.Enabled = on;
+            _translation.SwitchesChanged(reread: false);
+        }
+
+        Gw.Tooltip(on ? "Kembalikan semua teks ke bahasa game" : "Tampilkan teks Indonesia");
+
+        var top = middle - (ItemHeight(button) / 2);
+        ImGui.SetCursorScreenPos(new Vector2(fold, top));
+        if (Gw.IconButton((_folded ? FontAwesomeIcon.ChevronDown : FontAwesomeIcon.ChevronUp).ToIconString(), ButtonStyle.Plain, ButtonSize.Regular, _folded ? "Buka" : "Lipat", Look.SecondaryLabel))
+        {
+            _folded = !_folded;
+        }
+
+        ImGui.SetCursorScreenPos(new Vector2(right - button, top));
+        if (Gw.IconButton(FontAwesomeIcon.Times.ToIconString(), ButtonStyle.Plain, ButtonSize.Regular, "Tutup", Look.SecondaryLabel))
+        {
+            IsOpen = false;
+        }
+    }
+
+    private void DrawPart(Part part)
+    {
+        // The detail window can switch off some types of a part. Then the switch is off here, and one click completes the part.
+        var off = part.Kinds.Count(_configuration.KindsOff.Contains);
+        var about = off == 0 || off == part.Kinds.Length ? part.About : $"Sebagian aktif: {part.Kinds.Length - off} dari {part.Kinds.Length} jenis teks";
+        if (!Row(part.Icon, part.Title, about, off == 0, part.Help))
+        {
+            return;
+        }
+
+        if (off == 0)
+        {
+            _configuration.KindsOff.UnionWith(part.Kinds);
+        }
+        else
+        {
+            _configuration.KindsOff.ExceptWith(part.Kinds);
+        }
+
+        _translation.SwitchesChanged(reread: false);
+    }
+
+    /// <summary>Text can also be missing because of a switch that only the detail window has. That must not stay a riddle.</summary>
+    private void DrawOffElsewhere()
+    {
+        var packs = _configuration.PacksOff.Count == 0 ? 0 : _translation.Packs.Count(pack => _configuration.PacksOff.Contains(pack.Id));
+        if (packs == 0 && !_configuration.ReviewedOnly)
+        {
+            return;
+        }
+
+        var about = packs == 0 ? "Hanya yang sudah direview. Klik untuk menampilkan semua" : $"{packs} pack dari /xivid detail. Klik untuk menyalakan";
+        if (Row(FontAwesomeIcon.Filter, "Sebagian teks dimatikan", about, null))
+        {
+            _configuration.PacksOff.Clear();
+            _configuration.ReviewedOnly = false;
+            _translation.SwitchesChanged(reread: true);
+        }
+    }
+
+    private void DrawState()
+    {
+        var (ink, text) = State();
+        var start = ImGui.GetCursorScreenPos() + new Vector2(Px(Edge), Px(10));
+        var line = LineHeight(TextRole.Footnote);
+        var left = start.X + Px(Tile + Gap);
+        var box = new Rect(new Vector2(left, start.Y), new Vector2(ImGui.GetWindowPos().X + Px(Width - Edge), start.Y + (line * 6)));
+        var height = TextPaint.MeasureWrapped(text, TextRole.Footnote, Look, Frame.Scale, box.Width, 6).Y;
+        var list = ImGui.GetWindowDrawList();
+        Paint.Circle(list, new Vector2(start.X + Px(Tile / 2), start.Y + (line / 2)), Px(3), Faded(ink));
+        TextPaint.DrawWrapped(list, box, text, TextRole.Footnote, Faded(Look.SecondaryLabel), Look, Frame.Scale, 6);
+        ImGui.Dummy(new Vector2(1, height + Px(10 + Edge)));
+    }
+
+    private (Color Ink, string Text) State()
+    {
         if (_translation.Failure is { } failure)
         {
-            Wrapped(failure, ImGuiColors.DalamudRed);
-        }
-        else
-        {
-            Wrapped(_translation.Status, ImGuiColors.DalamudGrey);
+            return (Look.Warning, $"Game memakai teks aslinya. {failure}");
         }
 
-        DrawPacks();
-        DrawKinds();
-        DrawReview();
-        DrawProblems();
-        DrawLines();
+        if (!_configuration.Enabled)
+        {
+            return (Look.ToggleOff, "Mati. Game memakai teks aslinya.");
+        }
+
+        if (_translation.Reading)
+        {
+            return (Look.TertiaryLabel, "Membaca teks...");
+        }
+
+        var on = _translation.LinesOn;
+        var text = on == 0 ? "Semua bagian dimatikan." : $"{on.ToString("N0", Numbers)} teks aktif";
+        return (on == 0 ? Look.ToggleOff : Look.Success, _translation.Problems.Count == 0 ? text : $"{text}, {_translation.Problems.Count.ToString("N0", Numbers)} bermasalah (lihat /xivid detail)");
     }
 
-    private void DrawPacks()
+    /// <summary>One line of the window. All of it can be clicked.</summary>
+    /// <param name="on">The state of its switch, or null for a row without one.</param>
+    private bool Row(FontAwesomeIcon icon, string title, string about, bool? on, string? help = null)
     {
-        Header("Text packs");
-        foreach (var expansion in _translation.Packs.GroupBy(pack => pack.Expansion).OrderBy(packs => Array.IndexOf(Expansions, packs.Key)))
+        var start = ImGui.GetCursorScreenPos();
+        var (titleHeight, aboutHeight) = (LineHeight(TextRole.Body), LineHeight(TextRole.Footnote));
+        var size = new Vector2(Px(Width), MathF.Max(Px(Tile), titleHeight + aboutHeight) + Px(RowPadding * 2));
+        var middle = start.Y + (size.Y / 2);
+        var track = on is null ? 0 : Px(Look.SwitchSize.X);
+        var right = start.X + size.X - Px(Edge);
+
+        // The switch lies on the button of the row, and both do the same.
+        using var id = ImRaii.PushId(title);
+        var clicked = ImGui.InvisibleButton("##row", new Vector2(right - track - start.X, size.Y));
+        var list = ImGui.GetWindowDrawList();
+        if (_configuration.Enabled && ImGui.IsWindowHovered(ImGuiHoveredFlags.AllowWhenBlockedByActiveItem) && ImGui.IsMouseHoveringRect(start, start + size))
         {
-            using var outer = Fold(expansion.Key, expansion);
-            if (!outer)
-            {
-                continue;
-            }
-
-            foreach (var group in expansion.GroupBy(pack => pack.Group))
-            {
-                using var inner = Fold(group.Key, group);
-                if (!inner)
-                {
-                    continue;
-                }
-
-                foreach (var pack in group)
-                {
-                    var share = pack.Lines.Count == 0 ? "off" : $"{pack.Reviewed} of {pack.Lines.Count} lines reviewed";
-                    Switch(
-                        $"{pack.Name} ({share})###{pack.Id}",
-                        !_configuration.PacksOff.Contains(pack.Id),
-                        on => Set(_configuration.PacksOff, pack.Id, on),
-                        reread: true);
-                }
-            }
+            var wash = new Rect(start, start + size).Inset(new Vector2(Px(8), Px(1)));
+            Paint.Fill(list, wash, Corners.All(Px(Look.RadiusMedium)), Look.CornerStyle, Look.SecondaryFill);
         }
+
+        if (help is not null)
+        {
+            Gw.Tooltip(help);
+        }
+
+        var tile = Rect.FromSize(new Vector2(start.X + Px(Edge), middle - Px(Tile / 2)), new Vector2(Px(Tile)));
+        Paint.Fill(list, tile, Corners.All(Px(Look.RadiusMedium)), Look.CornerStyle, Faded(Look.TertiaryBackground));
+        TextPaint.Icon(list, tile.Center, icon.ToIconString(), Px(14), Faded(on == false ? Look.TertiaryLabel : Look.Label), Look);
+
+        var left = tile.Max.X + Px(Gap);
+        var room = right - track - Px(Gap) - left;
+        var top = middle - ((titleHeight + aboutHeight) / 2);
+        Text(title, TextRole.Body, Look.Label, new Vector2(left, top), room);
+        Text(about, TextRole.Footnote, Look.SecondaryLabel, new Vector2(left, top + titleHeight), room);
+
+        if (on is { } now)
+        {
+            ImGui.SetCursorScreenPos(new Vector2(right - track, middle - (ItemHeight(Px(Look.SwitchSize.Y)) / 2)));
+            clicked |= Gw.Toggle(ref now, "##switch");
+        }
+
+        ImGui.SetCursorScreenPos(start + new Vector2(0, size.Y));
+        return clicked;
     }
 
-    /// <summary>A fold over some packs. While it is open, it starts with two buttons for all of them.</summary>
-    private ImRaii.TreeNodeDisposable Fold(string name, IEnumerable<Pack> packs)
+    private static void Text(string text, TextRole role, Color ink, Vector2 at, float room)
+        => TextPaint.DrawInBox(ImGui.GetWindowDrawList(), Rect.FromSize(at, new Vector2(room, LineHeight(role))), text, role, Faded(ink), Look, Frame.Scale);
+
+    /// <summary>Glasswork's controls follow ImGui's alpha, which is lower while folding and for what is disabled. Its texts and shapes do not.</summary>
+    private static Color Faded(Color colour) => colour.WithAlpha(colour.ToVector4().W * ImGui.GetStyle().Alpha);
+
+    private static float LineHeight(TextRole role) => TextPaint.LineHeight(role, Look, Frame.Scale);
+
+    private static float Px(float length) => length * Frame.Scale;
+
+    /// <summary>Glasswork gives a control at least the height that is easy to hit, with the drawing in the middle.</summary>
+    private static float ItemHeight(float drawn) => MathF.Max(drawn, Px(Look.MinHit));
+
+    /// <summary>From 0, open, to 1, only the title bar, slower at both ends.</summary>
+    private float Folded() => _fold * _fold * (3 - (2 * _fold));
+
+    private sealed class Both(IDisposable first, IDisposable second) : IDisposable
     {
-        var fold = ImRaii.TreeNode($"{name} ({packs.Count(pack => !_configuration.PacksOff.Contains(pack.Id))} of {packs.Count()} on)###{name}");
-        if (!fold)
+        public void Dispose()
         {
-            return fold;
+            second.Dispose();
+            first.Dispose();
         }
-
-        foreach (var (label, on) in new[] { ("All on", true), ("All off", false) })
-        {
-            if (ImGui.SmallButton(label))
-            {
-                foreach (var pack in packs)
-                {
-                    Set(_configuration.PacksOff, pack.Id, on);
-                }
-
-                _translation.SwitchesChanged(reread: true);
-            }
-
-            ImGui.SameLine();
-        }
-
-        ImGui.NewLine();
-        return fold;
-    }
-
-    private void DrawKinds()
-    {
-        Header("Types of text");
-        var style = ImGui.GetStyle();
-        var left = 0f;
-        for (var i = 0; i < Kinds.Length; i++)
-        {
-            // Each column starts after the longest label of the one before it.
-            var column = i % KindColumns;
-            if (column == 0)
-            {
-                left = style.WindowPadding.X;
-            }
-            else
-            {
-                left += ImGui.GetFrameHeight() + style.ItemInnerSpacing.X + (style.ItemSpacing.X * 2)
-                    + Kinds.Where((_, at) => at % KindColumns == column - 1).Max(kind => ImGui.CalcTextSize(kind.Label).X);
-                ImGui.SameLine(left);
-            }
-
-            var (kind, label) = Kinds[i];
-            Switch(label, !_configuration.KindsOff.Contains(kind), on => Set(_configuration.KindsOff, kind, on));
-        }
-
-        // An English game has these names already.
-        if (_translation.SkillNames is { Count: > 0 } names)
-        {
-            Switch(
-                $"English skill names ({names.Count(name => name.InUse > 0):N0} of {names.Count:N0} in use)###{TextKind.SkillName}",
-                !_configuration.KindsOff.Contains(TextKind.SkillName),
-                on => Set(_configuration.KindsOff, TextKind.SkillName, on));
-            Wrapped("Macros find a skill by the name the game shows, so they need the English name while this is on.", ImGuiColors.DalamudGrey);
-        }
-    }
-
-    private void DrawReview()
-    {
-        Header("Review");
-        Switch("Reviewed lines only", _configuration.ReviewedOnly, on => _configuration.ReviewedOnly = on);
-        Switch($"Mark drafts on screen with {Corpus.DraftMark}", _configuration.MarkDrafts, on => _configuration.MarkDrafts = on, reread: true);
-        if (ImGui.Button("Reload text files"))
-        {
-            _translation.Reload();
-        }
-
-        ImGui.SameLine();
-        ImGui.AlignTextToFramePadding();
-        ImGui.TextDisabled("Text already on screen changes when the game draws it again.");
-    }
-
-    private void DrawProblems()
-    {
-        if (_translation.Problems is not { Count: > 0 } problems)
-        {
-            return;
-        }
-
-        Header($"Problems in the text files: {problems.Count}. These lines are not translated.");
-        foreach (var problem in problems.Take(10))
-        {
-            Wrapped(problem, ImGuiColors.DalamudOrange);
-        }
-    }
-
-    private void DrawLines()
-    {
-        var sources = _translation.Sources;
-        if (sources.Count == 0)
-        {
-            return;
-        }
-
-        Header("Lines");
-        var chosen = _chosen.Source;
-        if (chosen is null || chosen.Key != _source || !ReferenceEquals(_sources, sources))
-        {
-            // The lines hold no text that can be shown, so it is made once for those chosen.
-            chosen = sources.FirstOrDefault(source => source.Key == _source) ?? sources[0];
-            (_sources, _source) = (sources, chosen.Key);
-            _chosen = (chosen, [.. chosen.Select(line => new Row(line, _translation.English(line), Corpus.Readable(line.Replacement)))]);
-        }
-
-        ImGui.SetNextItemWidth(-1);
-        using (var combo = ImRaii.Combo("##source", chosen.Key))
-        {
-            if (combo)
-            {
-                foreach (var source in sources)
-                {
-                    if (ImGui.Selectable(source.Key, source == chosen))
-                    {
-                        _source = source.Key;
-                    }
-                }
-            }
-        }
-
-        ImGui.SetNextItemWidth(-1);
-        ImGui.InputTextWithHint("##search", "Search these lines by name, English or Indonesian", ref _search, 100);
-
-        // Searching again in every frame would leave a megabyte of garbage each time.
-        if (_found.Rows != _chosen.Rows || _found.Search != _search)
-        {
-            _found = (_chosen.Rows, _search, _chosen.Rows.FindAll(Matches));
-        }
-
-        var lines = _found.Lines;
-        if (lines.Count > MostRows)
-        {
-            ImGui.TextDisabled($"The first {MostRows} of {lines.Count:N0} lines. Search to see the others.");
-        }
-
-        // Open folds can take the whole window. It scrolls then, instead of leaving no room for the lines.
-        var height = Math.Max(ImGui.GetContentRegionAvail().Y, 200 * ImGui.GetIO().FontGlobalScale);
-        using var table = ImRaii.Table("lines", 5, ImGuiTableFlags.Borders | ImGuiTableFlags.RowBg | ImGuiTableFlags.ScrollY | ImGuiTableFlags.Resizable, new Vector2(-1, height));
-        if (!table)
-        {
-            return;
-        }
-
-        ImGui.TableSetupScrollFreeze(0, 1);
-        ImGui.TableSetupColumn("Type", ImGuiTableColumnFlags.WidthStretch, 0.8f);
-        ImGui.TableSetupColumn("English", ImGuiTableColumnFlags.WidthStretch, 3);
-        ImGui.TableSetupColumn("Indonesian", ImGuiTableColumnFlags.WidthStretch, 3);
-        ImGui.TableSetupColumn("Status", ImGuiTableColumnFlags.WidthStretch, 0.6f);
-        ImGui.TableSetupColumn("In game", ImGuiTableColumnFlags.WidthStretch, 0.7f);
-        ImGui.TableHeadersRow();
-        foreach (var (line, english, indonesian) in lines.Take(MostRows))
-        {
-            Cell(line.Label.Length > 0 ? line.Label : Array.Find(Kinds, kind => kind.Kind == line.Kind).Label);
-            Cell(english);
-            Cell(indonesian);
-            Cell(line.Status.ToString());
-            Cell(line.InUse > 0 ? "Shown" : line.Differs ? "Text differs" : "Not loaded");
-        }
-    }
-
-    private bool Matches(Row row)
-        => new[] { row.Line.Label, row.English, row.Indonesian }.Any(text => text.Contains(_search, StringComparison.OrdinalIgnoreCase));
-
-    private static void Header(string text)
-    {
-        ImGui.Spacing();
-        ImGui.Separator();
-        Wrapped(text, ImGuiColors.DalamudViolet);
-    }
-
-    private void Switch(string label, bool on, Action<bool> set, bool reread = false)
-    {
-        if (ImGui.Checkbox(label, ref on))
-        {
-            set(on);
-            _translation.SwitchesChanged(reread);
-        }
-    }
-
-    private static void Set<T>(HashSet<T> off, T item, bool on)
-    {
-        if (on)
-        {
-            off.Remove(item);
-        }
-        else
-        {
-            off.Add(item);
-        }
-    }
-
-    private static void Cell(string text)
-    {
-        ImGui.TableNextColumn();
-        Wrapped(text);
-    }
-
-    private static void Wrapped(string text, Vector4? color = null)
-    {
-        using var _ = ImRaii.PushColor(ImGuiCol.Text, color ?? default, color is not null);
-        using var wrap = ImRaii.TextWrapPos(0);
-        ImGui.TextUnformatted(text);
     }
 }

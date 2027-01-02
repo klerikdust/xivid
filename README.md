@@ -28,6 +28,6 @@ sekitar **70%** dari seluruh teks game, semuanya masih draf. nama skill, item, d
 
 ### kredit
 
-terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher), yang mesin pengganti teksnya diadaptasi untuk xivid.
+terima kasih kepada **arka** ([jade arkadian](https://github.com/JadeArkadian)) dan para kontributor [ffxiv-spanish-patcher](https://github.com/JadeArkadian/FFXIV-Spanish-Patcher), yang mesin pengganti teksnya diadaptasi untuk xivid. jendela pengaturannya digambar dengan [glasswork](https://github.com/XeldarAlz/FFXIV-Glasswork).
 
 <sub>[catatan teknis](docs/first-build-spec.md) · [panduan gaya](docs/style-guide.md) · [lisensi agpl-3.0-only](LICENSE)</sub>

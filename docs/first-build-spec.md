@@ -179,6 +179,20 @@ Not included:
 
 ## Switches
 
+Players get a few switches with `/xivid`. Each part stands for several types of text:
+
+| Part | Types of text |
+|---|---|
+| Quest & cerita | dialogue, choices, journal, objectives, system messages, quest titles, cutscenes |
+| NPC & dunia | NPC talk outside quests, shouts and speech balloons, FATEs, levequests |
+| Skill & efek | skill descriptions, skill types and tooltip labels, trait descriptions, buffs and debuffs, the blue magic spellbook |
+| Duty | duty descriptions, texts inside duties |
+| Item & koleksi | item descriptions, achievements and collections |
+| Menu & notifikasi | windows and menus, the Actions & Traits window, notifications and errors |
+| Nama skill Inggris | English skill names, only on a client that is not in English |
+
+A new type of text needs a place in this list, which is `Parts` in `Windows/MainWindow.cs`. For testing and reviewing, `/xivid detail` has every switch there is:
+
 1. Everything on or off.
 2. **Packs**, which decide what content is translated, such as *A Realm Reborn / Main story / Limsa Lominsa*. Each job's skills are a pack of their own, under the expansion that added the job, and its PvP skills are another. Buffs and debuffs are one pack per expansion, and so are the descriptions of duties. The window folds the packs by expansion and by group.
 3. **Types of text**: dialogue, choices, journal, objectives, system messages, quest titles, skill descriptions, skill types and tooltip labels, the Actions & Traits window with the commands it lists, trait descriptions, buffs and debuffs, the blue magic spellbook, the other windows and menus, notifications and errors, duty descriptions, texts inside duties, cutscenes, NPC talk outside quests, shouts and speech balloons, FATEs, levequests, item descriptions, achievements and collections. A client that is not in English has one more: English skill names.
@@ -328,7 +342,8 @@ On a Japanese, German or French client the engine also puts the English names in
 
 ## Windows
 
-- **Settings** (`/xivid`): the switches above, the reviewed share of each pack, and one line of status. The status shows translated rows, memory used, time spent in hooks, and any problem.
+- **Settings** (`/xivid`): one small window in Indonesian. Its title bar has the switch for everything, and a double click or the arrow folds the window down to that bar. Under it are the parts and one line of status. When text is missing because of a pack or "reviewed lines only", which only the detail window can switch, one more line says so and switches it on again with a click. The window is drawn with [Glasswork](https://github.com/XeldarAlz/FFXIV-Glasswork) in the greys of [dududeshu](https://github.com/klerikdust/dududeshu), with green for a switch that is on. Glasswork starts when the window is opened for the first time and does nothing while it is closed.
+- **Details** (`/xivid detail`): all switches, the reviewed share of each pack, problems in the text files, a status with translated rows, memory used and time spent in hooks, and every line with its English beside it.
 - **Line viewer** (`/xivid lines`): for the dialogue line on screen, it shows the English, the Indonesian, the speaker, the status and the key. You can copy the key or flag the line, and the next review export lists flagged lines first. You can also browse by quest.
 
 ## Testing
