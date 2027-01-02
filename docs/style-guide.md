@@ -164,6 +164,28 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Dragons and Ea of Ultima Thule | aku | engkau; kau | Archaic; detached and weary |
 | Professors of the Studium | saya | Anda | Learned. Students aku / kau |
 | Island mammets | saya | Anda | Cheerful, dutiful servants |
+| **Dawntrail** | | | |
+| Wuk Lamat | aku | kau; *kalian* to the people | Hearty, loud, open; boasts to hide fear. As Dawnservant simple and sincere. Her brothers are *Kak Koana*, *Kak Zoraal Ja*, her father *Ayah* |
+| Koana | aku (saya in office) | kau (Anda) | Cool, exact, well-mannered; warmth shows late |
+| Zoraal Ja | aku | kau | Cold, flat, few words |
+| Bakool Ja Ja | aku; *kami* for both heads | kau | Loud bully, later gruff, ashamed and loyal |
+| Gulool Ja Ja | aku | kau, *kalian* | One head roaring and big-hearted, the other calm and wise |
+| Gulool Ja | aku | kamu | Small boy, short sentences. Wuk Lamat is *Lamaty'i* |
+| Sphene | saya in office, aku to friends | Anda; kau | Gentle, gracious, with anguish beneath |
+| Cahciua | aku | kau | Playful, clear mother; calls Erenville *Nak* |
+| Otis | aku | kau | Old-fashioned knight in a robot's body; *Ratuku* |
+| Calyx | aku | kau | Polite, clever, chilling |
+| Ketenramm | aku | kau | Legendary seafarer who laughs easily |
+| Yok Huy, Hanuhanu, Xbr'aal, Mamool Ja | aku | kau | Grave and slow; cheerful; quiet and blunt; proud and wary |
+| Pelupelu | aku; saya to customers | kau; Anda | Quick, good-natured traders |
+| Moblins | their own name, or aku | kau | Cheerful compounds: *tangan-bantu*, *sesumpah-periuk*, *hidup-nyaman* |
+| People of Shaaloani | aku | kau | Dry, plain frontier talk |
+| People of Solution Nine and Living Memory | saya; aku among each other | Anda; kau | Smooth and friendly, also about death |
+| Fighters of the Arcadion, Metem, Yaana | aku | kau | Each a stage persona; glib host; spirited fan |
+| Prishe, Alxaal | aku | kau | Brash and fearless; gentle and puzzled |
+| Shantotto in the Echoes of Vana'diel | aku | kau | She rhymes, in Indonesian too |
+| Hardiboiled | aku | kau | Parody of a hard-boiled detective; egg puns |
+| Tiisol Ja | aku | kamu | Warm aunt of the taco stall, *Bibi Tii* |
 | **Later quests in Ishgard** | | | |
 | Myste | aku | kau | Gentle, sad boy |
 | Radovan, Sophie | aku | kau | Gruff, tired mercenary; quick, stubborn girl |

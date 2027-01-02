@@ -21,10 +21,19 @@ butuh [xivlauncher](https://goatcorp.github.io/) dengan dalamud aktif.
 
 ### progres terjemahan
 
-sekitar **83%** dari seluruh teks game, semuanya masih draf. nama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris.
+sekitar **94%** dari seluruh teks game, semuanya masih draf. nama skill, item, dan sejenisnya sengaja tetap dalam bahasa inggris.
 
-- **selesai:** a realm reborn, heavensward, stormblood, shadowbringers, endwalker
-- **baru sebagian kecil:** dawntrail
+| ekspansi | teks quest |
+|---|---|
+| a realm reborn | 98,8% |
+| heavensward | 99,3% |
+| stormblood | 99,3% |
+| shadowbringers | 99,2% |
+| endwalker | 99,4% |
+| dawntrail | 99,3% |
+| evercold | (soon) |
+
+sisanya nama, seruan, dan catatan developer yang tidak perlu diterjemahkan.
 
 ### kredit
 

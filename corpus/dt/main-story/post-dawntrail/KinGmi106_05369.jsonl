@@ -1,0 +1,256 @@
+{"key":"TITLE","src":"8dc398839bf6456d","status":"draft","text":"Evolusi Penuh Perhitungan"}
+{"key":"TEXT_KINGMI106_05369_SEQ_00","src":"fa3595acb86b2ded","status":"draft","text":"Shale sedang memeriksa pemindai kartu."}
+{"key":"TEXT_KINGMI106_05369_TODO_00","src":"cc62adf9ee5834cb","status":"draft","text":"Cari kartu keamanan Level 3."}
+{"key":"TEXT_KINGMI106_05369_TODO_01","src":"4a2b761b158f7f78","status":"draft","text":"Bicara dengan Shale."}
+{"key":"TEXT_KINGMI106_05369_TODO_02","src":"992a020db3313e33","status":"draft","text":"Gunakan kartu keamanan Level 3 pada perangkat pemindai kantor direktur."}
+{"key":"TEXT_KINGMI106_05369_TODO_03","src":"4a2b761b158f7f78","status":"draft","text":"Bicara dengan Shale."}
+{"key":"TEXT_KINGMI106_05369_TODO_04","src":"a7d7473ef0685e50","status":"draft","text":"Kumpulkan informasi di kantor direktur."}
+{"key":"TEXT_KINGMI106_05369_TODO_05","src":"ddd629c766fe94b0","status":"draft","text":"Serahkan catatan kusut kepada Shale."}
+{"key":"TEXT_KINGMI106_05369_TODO_06","src":"862446d1c73a0a85","status":"draft","text":"Gunakan terminal direktur dan pilih kata sandi yang benar."}
+{"key":"TEXT_KINGMI106_05369_TODO_07","src":"4a2b761b158f7f78","status":"draft","text":"Bicara dengan Shale."}
+{"key":"TEXT_KINGMI106_05369_TODO_08","src":"d0af6aa39d76de62","status":"draft","text":"Bicara dengan Shale di Backroom."}
+{"key":"TEXT_KINGMI106_05369_SHALE_100_020","src":"58a44e220ebf9553","status":"draft","text":"Oke, akan kubuka pintunya."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_020","src":"17aeb78e49c1efc1","status":"draft","text":"Fiuh... Mulus sekali. Ayo masuk dan lihat apa yang menanti."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_021","src":"c8bd780726108b84","status":"draft","text":"Demi para dewa, bukankah itu...?"}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_022","src":"39fcc90e90a44053","status":"draft","text":"Kunci fusi antardimensi!?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_023","src":"a9cf999da2b84744","status":"draft","text":"Yang di monitor itu tampaknya skema rancangannya."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_024","src":"6f5691de4dc9f681","status":"draft","text":"Dan mereka memakainya untuk membuat kunci lain. Tapi kok di dalamnya nggak ada pecahan seperti di kunci milik <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_025","src":"626a6134aef62f3b","status":"draft","text":"Ah... Mungkin selama ini kita salah paham!"}
+{"key":"TEXT_KINGMI106_05369_KRILE_100_025","src":"b02798812b3a2336","status":"draft","text":"“Kunci” itu aslinya relik Milalla. Setelah harta itu jatuh ke tangannya, Preservation mulai berupaya memanfaatkan kekuatan untuk menyeberangi dimensi."}
+{"key":"TEXT_KINGMI106_05369_KRILE_110_025","src":"69f80fb47855ffed","status":"draft","text":"Selain kristalnya, semua komponen wadahnya jelas dibuat di sini. Jadi, apa artinya itu bagi kita...?"}
+{"key":"TEXT_KINGMI106_05369_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGMI106_05369_A1_000_001","src":"d5b648e6dce5f43b","status":"draft","text":"Kristal itu sendirilah kuncinya."}
+{"key":"TEXT_KINGMI106_05369_A1_000_002","src":"5768fe2cbf349b66","status":"draft","text":"Ini cuma alat buatan mereka untuk mengendalikannya."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_027","src":"dbe13ff03208d2d1","status":"draft","text":"Ya, itulah kesimpulan yang masuk akal. Persis seperti yang dijelaskan orang tuaku..."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_028","src":"067b2e25a0d81b7b","status":"draft","text":"Kunci itu tetap terselubung misteri. Preservation melengkapinya dengan electrope, tapi tak pernah memahami prinsip yang mendasari teknologinya."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_029","src":"1afd0fc8711fb778","status":"draft","text":"Sampai hari ini, tak seorang pun memahami cara kerja fusi antardimensi─tak ada yang tahu siapa yang menanamkan kekuatan pada kunci itu, kapan, ataupun mengapa."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_030","src":"4ac27995dec0eeb2","status":"draft","text":"Sekarang masuk akal. Calyx bisa melacak kunci itu karena wadahnya buatan Preservation."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_031","src":"32d53ca7a63c6ee9","status":"draft","text":"Kurasa banyak yang bisa kita pelajari di ruangan ini. Pada kunjungan berikutnya, aku harus meminta bantuan Y'shtola untuk penyelidikan menyeluruh."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_032","src":"57841e8b70a72173","status":"draft","text":"Aku pun ingin tahu tentang banyak hal, tapi yang utama adalah memastikan keberadaan Calyx. Semoga ada kartu keamanan di sini yang memberi akses ke kantor direktur..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_033","src":"0eff2345555300d1","status":"draft","text":"Penelitian di lab ini tampaknya sangat rahasia. Sebagian personelnya pasti petinggi organisasi, dan itu berarti izin keamanan yang lebih tinggi."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_034","src":"7de3047e80866241","status":"draft","text":"Kita sebaiknya berpencar dan mencari kartu yang mereka tinggalkan. Ingat: yang di bawah Level 3 tak ada gunanya bagi kita."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_035","src":"8b866e5c43149c26","status":"draft","text":"Aku akan memeriksa laci-laci ini. Salah satu dari kita pasti menemukan sesuatu, aku yakin!"}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_040","src":"23a2916dfe304761","status":"draft","text":"Mungkin ada yang meninggalkan kartu di rak entah di mana..."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_045","src":"306299c02c02c6aa","status":"draft","text":"Aku terus berharap menemukan jejak orang tuaku di sini, meski tahu itu tak ada."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_055","src":"e7080c5b774e8669","status":"draft","text":"Kalau melihat kamera-kamera itu, lab ini diawasi terus-menerus. Akan kupindai rekamannya dan kucari di mana orang-orang meninggalkan kartu keamanan mereka. Siapa tahu kita beruntung."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_060","src":"b80233bd638f2bbb","status":"draft","text":"Kenapa mereka membuat wadah sebanyak ini? Apa yang lain nggak berfungsi dengan benar?"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_070","src":"bdd45f3b585e70e7","status":"draft","text":"Kamu menemukan kartu keamanan di laci lemari!"}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_071","src":"d6696afab61bf9fd","status":"draft","text":"Oh, kau baru saja menemukan kartu keamanan? Wah, beruntung sekali."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_072","src":"00e1b162fbe826f2","status":"draft","text":"Ayo minta Shale memeriksanya untuk memastikan!"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_074","src":"761676e27cca1cf7","status":"draft","text":"Peti penyimpanan satu-satunya ini penuh map dokumen dan berbagai benda lain...dan tak satu pun kartu keamanan."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_075","src":"347e83c2afa193c2","status":"draft","text":"Rak yang tampak kokoh ini memuat peti penyimpanan dan tong-tong tersegel. Tak ada tanda-tanda kartu keamanan..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_080","src":"f5d63b24a0d01ffd","status":"draft","text":"Wah, wah, persis yang kita butuhkan. Kerja bagus, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_081","src":"22f621722683ab28","status":"draft","text":"Oh, Level 3! Dengan ini kita pasti bisa masuk ke kantor direktur!"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_082","src":"7c03640d112322a7","status":"draft","text":"Jadi, apa sebenarnya yang ingin kautemukan di sana, Shale?"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_100_082","src":"63cf47b57297608e","status":"draft","text":"Katamu ada “perangkat tertentu” yang akan membantu kita..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_083","src":"35c6c2140226c3a0","status":"draft","text":"Benar, aku belum menjelaskannya dengan baik, ya? Aku mencari relai data."}
+{"key":"TEXT_KINGMI106_05369_SHALE_100_083","src":"8295897a427ea800","status":"draft","text":"Setelah kami menemukan kompleks yang katanya “terbengkalai” ini, aku melakukan penyelidikan singkat dan mendeteksi sambungan ke jaringan luar."}
+{"key":"TEXT_KINGMI106_05369_SHALE_110_083","src":"af206d1f9e8d1ace","status":"draft","text":"Ketika kulacak rute datanya, terbukti ada lalu lintas dari jejaring kamera keamanan Everkeep."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_084","src":"77cc5e15d2a8bd32","status":"draft","text":"Mengingat Calyx selalu selangkah di depan kita, kita harus menganggap dia diam-diam telah menguasai sistem pengawasan kota dan memakainya untuk memantau gerak-gerik kita."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_085","src":"1fdfcc84eea15e92","status":"draft","text":"Untuk memantau apa yang kaurencanakan, sebagai pemegang kunci."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_086","src":"1365679cc5548199","status":"draft","text":"Tapi karena Calyx-lah penerima akhir kiriman itu, aliran datanya seperti sungai yang bisa kita susuri sampai kepadanya."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_087","src":"2e50cca773838e88","status":"draft","text":"Karena itulah aku butuh relai datanya. Kalau aku bisa menganalisis perangkat itu, dan melihat ke mana semua data pengawasan ini dialihkan..."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_088","src":"1d9fcde55d6e09d8","status":"draft","text":"...Maka kau bisa memastikan posisi Calyx."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_089","src":"212c0decf608d138","status":"draft","text":"Meski begitu, dia sama sekali tak menghalangi kita. Aku jadi berpikir, jangan-jangan aku salah jalur sepenuhnya."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_090","src":"99a3dfddae55b5a9","status":"draft","text":"Mungkin dia nggak menghentikan kita...karena memang nggak bisa."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_100_090","src":"4f2aed0247c691dd","status":"draft","text":"Di kastel lama, Calyx bilang dia sedang mengukur kekuatan <split(<string(gstr1)>, ,1)>. Memangnya dia bisa menciptakan apa yang lebih kuat dari orang ini?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_091","src":"8fe1e49b6aeef19e","status":"draft","text":"Oh, soal kamera, ada satu hal lagi yang mau kusampaikan. Aku menemukan bukti bahwa seseorang sengaja mematikan pengawasan di ruangan ini."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_092","src":"108c2c1cc4ebc919","status":"draft","text":"Rekaman terakhirnya juga dihapus secara kasar. Tapi datanya berhasil kupulihkan, kalau kalian mau melihatnya...?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_093","src":"7ef2ddcd4d5f8dc6","status":"draft","text":"Baiklah, pertunjukannya kumulai."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_094","src":"72839130ea103a08","status":"draft","text":"Perempuan itu hanya ingin pergi, tapi dia malah <italic(1)>mengeksekusinya<italic(0)>..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_095","src":"3c8f11e37aadb151","status":"draft","text":"Sudah kucocokkan gambarnya dengan data personel, dan orang yang menarik pelatuknya adalah Direktur Demetrius sendiri. Semua yang kutemukan tentangnya menunjukkan dia tergila-gila pada “Master Calyx”."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_096","src":"feacad9b4fda462f","status":"draft","text":"Kamera di ruangan ini tak berfungsi sejak kejadian itu. Karena rekamannya dihapus, kurasa dia berusaha menyembunyikan perbuatan kejinya dari para peneliti lain..."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_097","src":"cd8a54d5fb23b519","status":"draft","text":"Aku tak terkejut, mengingat cerita orang tuaku tentang pembelotan mereka dari lembaga itu."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_099","src":"8f34fa4d9d225b2c","status":"draft","text":"Kata mereka, aku dibawa bergegas melewati portal, sementara agen-agen Preservation sudah hampir menyergap mereka."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_100","src":"8122678fd3180c69","status":"draft","text":"Aku tak berani menanyakan nasib mereka setelah itu. Tapi kalau ternyata mereka tertangkap oleh para pengejarnya..."}
+{"key":"TEXT_KINGMI106_05369_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGMI106_05369_A2_000_001","src":"8ebb4240c2dbb6e7","status":"draft","text":"Aku yakin mereka berhasil lolos."}
+{"key":"TEXT_KINGMI106_05369_A2_000_002","src":"067871b7b7409c6b","status":"draft","text":"Mereka tak menyesali tindakan mereka."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_102","src":"412a8f66da217209","status":"draft","text":"Aku ingin percaya begitu. Dan kalaupun tidak, kuharap setidaknya mereka menikmati waktu yang mereka miliki sebagai Endless."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_103","src":"11dcfd054330dcb5","status":"draft","text":"Benar juga, Echo... Karena kau melihat mereka sebagaimana adanya dulu, kata-katamu sangat menghiburku."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_105","src":"adcfba3f200a553e","status":"draft","text":"Oh, Krile..."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_106","src":"7182948975d01c22","status":"draft","text":"Jangan khawatir, Sphene. Berkat Living Memory, setidaknya aku sempat bertemu orang tuaku dan tahu apa yang mereka perjuangkan."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_107","src":"9552aced9b13cee7","status":"draft","text":"Itu...cukup bagiku untuk terus melangkah."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_108","src":"dc57d3b8505d7e56","status":"draft","text":"Sampai sekarang pun kita tak tahu bagaimana konflik antara orang tuamu dan Preservation berlangsung."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_109","src":"4c790a7f87e84a68","status":"draft","text":"Tapi yang kita tahu, ibu dan ayahmu dengan cerdik menghapus setiap jejak pergerakan mereka sampai tuntas."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_110","src":"db210b6c0284ecf8","status":"draft","text":"Mereka memastikan tak seorang pun bisa menyeberang ke Source atau mengancam keselamatan anak mereka."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_111","src":"144888754308d6b6","status":"draft","text":"...Baiklah, kita lanjutkan? Kisah di balik kunci ini berhak mendapat akhir yang pantas."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_112","src":"c10bccac9148f4aa","status":"draft","text":"Ke kantor direktur!"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_140","src":"ad6f4caf5e3223a5","status":"draft","text":"Sebuah perangkat pemindai. Ia menunggu dalam diam kartu keamanan dengan tingkat izin yang sesuai..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_141","src":"bc241c75ee46a0de","status":"draft","text":"Kamu menempelkan kartu keamanan Level 3 ke pemindai."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_142","src":"f568e50a842793b1","status":"draft","text":"Nah, ini dia! Ayo masuk!"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_143","src":"6c500eb4f05b6b69","status":"draft","text":"Sekarang tinggal mencari relai datanya... Dan jangan sungkan, semuanya─bilang saja kalau ada yang tampak aneh."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_144","src":"9a446a40377b6ec3","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ikut aku. Mungkin aku butuh kartu keamanan itu."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_145","src":"91d68c26040e1d7d","status":"draft","text":"Ini laporan tentang mengurai manusia menjadi aether, dan berapa banyak energi yang bisa dipanen dari tiap orang..."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_150","src":"5d0c9165352121a8","status":"draft","text":"Hm? Oh, maafkan aku! Aku sedang memikirkan kunci itu..."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_155","src":"6b97281403868bdd","status":"draft","text":"Huh, “Direktur Demetrius” ini pilih-pilih sekali soal dekorasi kantornya. Ada dupa, vas, dan...semacam pajangan permata?"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_160","src":"272b7bb660fa2c1c","status":"draft","text":"Yang aneh, yang aneh..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_170","src":"98259a9a3bc18c31","status":"draft","text":"Sial. Terminal ini tak tersambung ke jaringan luar mana pun, jadi tak mungkin ini relai data yang kucari."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_171","src":"8a0acd55303aa179","status":"draft","text":"Kantor ini juga lebih kecil daripada di peta."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_172","src":"6a65124b1483dc77","status":"draft","text":"Aku yakin ini ruangan yang benar. Apa yang terlewat...?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_173","src":"d2fab826ecac2ffb","status":"draft","text":"Maaf, <split(<string(gstr1)>, ,1)>, bisa kuminta kau dan yang lain menggeledah kantor ini untuk mencari petunjuk atas teka-teki menyebalkan ini?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_175","src":"f222feed9e75951d","status":"draft","text":"Kabari aku kalau kau menemukan sesuatu. Aku akan memeriksa ulang pekerjaanku dua-tiga kali, siapa tahu ada yang salah..."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_176","src":"89787b5cce9c319d","status":"draft","text":"Kata Shale ruangan ini terlalu kecil? Kok bisa begitu, ya...?"}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_177","src":"cd75e4575fe5fc92","status":"draft","text":"Ada yang aneh dengan dinding ini─aku berani sumpah tadi ia sempat berkedip. Sekarang tampaknya cukup padat..."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_178","src":"887a529e1719f20c","status":"draft","text":"Hmmm. Apa pajangan ini bisa melakukan hal lain...?"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_179","src":"0a52ff657afdea41","status":"draft","text":"Laci-laci ini isinya cuma buku besar dan berat. Kalau aku, pasti kuisi camilan."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_100_179","src":"8f2c92ed5e62b812","status":"draft","text":"...Oh, tapi mungkin ada yang disembunyikan di balik bukunya! Kuperiksa!"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_180","src":"4140e23f5af4636d","status":"draft","text":"Kamu menemukan catatan kusut terselip di antara map-map berkas."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_181","src":"b5d0c7d9f881c959","status":"draft","text":"(-Crumpled Scrap of Paper-)<italic(1)>Akses Lift Ruang Aman:<br>Kata sandi harus dimasukkan secara bersamaan pada terminal di <colortype(582)><edgecolortype(581)>protolab<edgecolortype(0)><colortype(0)>, <colortype(582)><edgecolortype(581)>deuterolab<edgecolortype(0)><colortype(0)>, dan <colortype(582)><edgecolortype(581)>kantor direktur<edgecolortype(0)><colortype(0)>.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_182","src":"a97c7939e2428304","status":"draft","text":"Mungkin temuan ini akan menarik bagi Shale..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_183","src":"6b214b3dcb82d934","status":"draft","text":"Setelah bertahun-tahun mati, mesin kopi yang kini menyala ini langsung masuk siklus membersihkan diri. Tampaknya kegunaannya hanya menyeduh kopi, meski entah kapan ia bisa melakukannya lagi..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_184","src":"7b921886c6d43e26","status":"draft","text":"Kumpulan soul cell ini mungkin dulu milik sang direktur. Semuanya tampak kosong..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_185","src":"913249178d8bbf7b","status":"draft","text":"Di antara barang-barang pribadi lain, kamu menemukan tablet data yang sepertinya milik sang direktur. Di sebelah meja berdiri loker yang tertutup."}
+{"key":"TEXT_KINGMI106_05369_Q3_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_KINGMI106_05369_A3_000_001","src":"7f96a7797dee36d4","status":"draft","text":"Periksa tablet data."}
+{"key":"TEXT_KINGMI106_05369_A3_000_002","src":"38421513ceccff77","status":"draft","text":"Geledah loker."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_187","src":"867442abb08a9530","status":"draft","text":"Kamu mengambil tablet data itu dan mulai membaca sekilas isinya..."}
+{"key":"TEXT_KINGMI106_05369_Q3_110_000","src":"1e081ca2df1e8b09","status":"draft","text":"Bagian mana yang ingin kamu baca?"}
+{"key":"TEXT_KINGMI106_05369_A3_110_001","src":"3a4e426c97f51de3","status":"draft","text":"Laporan harian."}
+{"key":"TEXT_KINGMI106_05369_A3_110_002","src":"d2b85c9647de15da","status":"draft","text":"Protokol penutupan."}
+{"key":"TEXT_KINGMI106_05369_A3_110_003","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_188","src":"8c712f0eed3a3cbb","status":"draft","text":"(-General Daily Report-)<italic(1)>Tidak ada yang penting. Misteri syarat aktivasi kunci masih belum terpecahkan.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_189","src":"511df37d8a7c6ed2","status":"draft","text":"(-General Daily Report-)<italic(1)>Hari ini kunci memicu ledakan. Portal antardimensi sementara terverifikasi. Lanjutkan upaya menstabilkan reaksi energi intinya.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_190","src":"2f32d2662f932521","status":"draft","text":"(-General Daily Report-)<italic(1)>Tiga belas peneliti menderita luka fatal dalam ledakan. Fungsi ingatan empat personel cukup utuh untuk diubah menjadi Endless. Sembilan sisanya dialokasikan untuk pemrosesan reklamasi aether.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_191","src":"0c80b1089a87904d","status":"draft","text":"(-General Daily Report-)<italic(1)>Tidak ada yang penting. Menolak pengunduran diri dua peneliti Milalla.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_192","src":"3c899bdaec873bd2","status":"draft","text":"(-General Daily Report-)<italic(1)>Insiden besar. Rincian dalam laporan lengkap.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_193","src":"1dc6b394c3847540","status":"draft","text":"(-Draft Document-)<italic(1)>Kedua Milalla tak becus itu membelot dari Preservation dan melarikan kunci. Para buronan memang telah ditangkap dan dilenyapkan, tetapi kami terlambat untuk merebut kembali relik itu.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_194","src":"065a8be17257c9a5","status":"draft","text":"(-Draft Document-)<italic(1)>Satu-satunya alasan kami mempertahankan raga adalah untuk mengabdi kepada Master Calyx sebagai alat jasmani dalam menjalankan eksperimennya.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_195","src":"a7299898dbc3c072","status":"draft","text":"(-Draft Document-)<italic(1)>Tanpa objek penelitian kami, keberadaan kami tak lagi berguna. Tak berani kubayangkan betapa dalam kekecewaannya kepadaku.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_196","src":"34186cd4e3cb3d36","status":"draft","text":"(-Draft Document-)<italic(1)>Kompleks ini akan ditutup. Raga seluruh personel akan diurai menjadi aether, yang akan dialokasikan untuk eksperimen selanjutnya.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_197","src":"dd0528ebd4661fce","status":"draft","text":"(-Draft Document-)<italic(1)>Data ingatan akan diarsipkan. Pengubahan menjadi Endless sepenuhnya bergantung pada pertimbangan Master Calyx. Kalau beliau menganggap kami tak layak, maka kami memang tak pantas mendapat hidup abadi.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_100_197","src":"b6c8e2a9a36449eb","status":"draft","text":"(-Shutdown Protocols-)<italic(1)>Seluruh personel telah diproses. Setelah protokol penutupan selesai, aku akan melanjutkan dengan penguraian ragaku sendiri.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_110_197","src":"a9d427cefef5059c","status":"draft","text":"(-Shutdown Protocols-)<italic(1)>Selama kunci masih ada di dunia fisik, kompleks ini harus dijaga dalam kondisi sempurna. Baik untuk eksperimen maupun hal lain, tempat ini harus siap mendukung operasi mendatang dalam bentuk apa pun yang diperlukan Master Calyx.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_120_197","src":"07eb40052c7d3bf9","status":"draft","text":"(-Shutdown Protocols-)<italic(1)>Untuk itu, peralatan fasilitas akan dipertahankan dalam mode “stasis”. Selain itu, satu komponen penting untuk akses ruang aman akan disimpan terpisah guna mencegah masuknya pihak tak berwenang.<italic(0)>"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_198","src":"cc1fd2443e594822","status":"draft","text":"Pintu loker terbuka dengan mudah..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_199","src":"f446e5a3ba7b3b59","status":"draft","text":"...Tak ada yang penting di dalamnya. Kamu menutup pintu loker pelan-pelan."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_200","src":"134e824979dab8f3","status":"draft","text":"Kamu menemukan tablet data pribadi dan loker Direktur Demetrius. Lihat sekali lagi?"}
+{"key":"TEXT_KINGMI106_05369_Q3_100_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_KINGMI106_05369_A3_100_001","src":"7f96a7797dee36d4","status":"draft","text":"Periksa tablet data."}
+{"key":"TEXT_KINGMI106_05369_A3_100_002","src":"1c571a4b2fc358a8","status":"draft","text":"Buka loker."}
+{"key":"TEXT_KINGMI106_05369_A3_100_003","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_210","src":"c4077e0449ca08db","status":"draft","text":"Kau menemukan sesuatu?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_211","src":"7ea379591596efc1","status":"draft","text":"Terima kasih. Catatan yang tercecer, ya...?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_212","src":"2d70d0739c3bf6ea","status":"draft","text":"Dengan petunjuk akses ke ruang aman pula. Sepertinya kita harus memasukkan kata sandi di tiga terminal berbeda pada saat yang sama."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_213","src":"673a3a4fed31674a","status":"draft","text":"Ruangan seperti itu tak ada di peta, bukan?"}
+{"key":"TEXT_KINGMI106_05369_SHALE_100_214","src":"abd5a1c83c956535","status":"draft","text":"Tak ada─pasti demi kehati-hatian. Dan kalau sampai pakai kata sandi, kurasa lift aksesnya sendiri juga disembunyikan."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_214","src":"093d4d61c153f2a3","status":"draft","text":"Disembunyikan? Dengan electrope, maksudmu?"}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_215","src":"a38968d4e16edf1d","status":"draft","text":"Ah, jangan-jangan dinding itu!? Pantas terasa aneh waktu aku lewat!"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_216","src":"de1719026398ac4c","status":"draft","text":"Ingat yang dulu sering dibilang Cahciua, Shale? “Jangan pernah percaya permukaan electrope.”"}
+{"key":"TEXT_KINGMI106_05369_Q4_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGMI106_05369_A4_000_001","src":"b34ff34bad460b3f","status":"draft","text":"Electrope tak selalu seperti kelihatannya."}
+{"key":"TEXT_KINGMI106_05369_A4_000_002","src":"6678769ae2bd32ed","status":"draft","text":"Electrope bisa ditembus begitu saja!"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_218","src":"e896e72c44e655be","status":"draft","text":"Oh, tentu saja! Dengan electrope-lah kalian mengubah tampilan semua lantai dan dinding Solution Nine, bukan?"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_219","src":"82733734c67781d9","status":"draft","text":"Sungguh!? Di zamanku electrope tak punya sifat seperti itu..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_220","src":"b93e9590c689f8dd","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)> cuma bercanda, kurasa. Maksud kami, electrope bisa memproyeksikan tampilan palsu."}
+{"key":"TEXT_KINGMI106_05369_SHALE_100_220","src":"dd30b8ff94aeafd9","status":"draft","text":"Kalau begitu, mestinya tak terlalu sulit dimatikan..."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_110_220","src":"b632bded58bbe495","status":"draft","text":"Ada pintu lagi!"}
+{"key":"TEXT_KINGMI106_05369_SHALE_120_220","src":"96faebe6c1614efa","status":"draft","text":"Proyeksinya berhasil kumatikan, tapi kuncinya lain cerita."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_130_220","src":"18ab2993fba94b7d","status":"draft","text":"Bukannya di catatan itu ada cara memasukkan kata sandinya? Menurutku, langsung saja kita coba."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_221","src":"02eb92d10ee92dd4","status":"draft","text":"Aku setuju. Dua orang sebaiknya menyiapkan terminal di kedua lab, sementara sisanya mencari kata sandinya di kantor ini."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_222","src":"58744abfda754e55","status":"draft","text":"Aku ambil protolab!"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_223","src":"2d246e86cf760e34","status":"draft","text":"Kalau begitu, aku ambil deuterolab."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_224","src":"9ee5e8647f33d9d9","status":"draft","text":"Eh... Mungkin lebih baik kau tinggal di sini, Sphene. Pengetahuanmu soal Alexandria dan rakyatnya bisa dibutuhkan."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_227","src":"cbfac40cbb1eca31","status":"draft","text":"Ya, kau benar. Kalau kata sandinya tersembunyi di balik petunjuk, mungkin aku bisa membantu."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_228","src":"cea7863f72f255c7","status":"draft","text":"Aku juga bisa bantu! Aku kan seumur hidup tinggal di Alexandria."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_229","src":"4f730d1d0f325de6","status":"draft","text":"Kalau begitu, biar aku yang bertugas di deuterolab. Kita bisa tetap berhubungan lewat komunikator untuk menyamakan waktu."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_230","src":"52a35bf0002cec86","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kau mendapat kehormatan memasukkan kata sandi kantor ini."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_231","src":"850904c2e24e5474","status":"draft","text":"Begitu kita tahu apa yang harus dimasukkan, ambil posisimu di terminal ini. Aku akan siaga memandu Wuk Lamat dan Krile."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_232","src":"2feb137bb99a4910","status":"draft","text":"Oh ya, tadi ada pelat pajangan di sana... Yang ada permatanya itu. Karena terbuat dari electrope, kupikir mungkin ada kegunaan lain."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_233","src":"ebf215ff9d4e0703","status":"draft","text":"Tapi aku nggak menemukan sakelar atau tombol untuk menjalankannya. Mungkin kau bisa memecahkannya!"}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_235","src":"4eb2b9842bff3556","status":"draft","text":"Jadi...tinggal kutekan ini? Lalu yang itu, 'kan? Hei, ternyata nggak susah!"}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_240","src":"a967a2910648f037","status":"draft","text":"Aku mengerti, Shale. Tapi sebelumnya aku harus mencari bangku, atau mungkin kotak yang kokoh..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_245","src":"39e03d1f86990227","status":"draft","text":"Tetap tenang dan semuanya akan beres. Kalian berdua cepat belajar."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_250","src":"a9ff62a4c4a6fa98","status":"draft","text":"Aku terus cari di laci yang ada bukunya dan menemukan puzzle kubus dari electrope! Mungkin cuma mainan, tapi siapa tahu...?"}
+{"key":"TEXT_KINGMI106_05369_Q5_000_000","src":"df8c13edb3978f90","status":"draft","text":"Apa yang akan kamu minta dari Gulool Ja?"}
+{"key":"TEXT_KINGMI106_05369_A5_000_001","src":"fb60b93a7b60825b","status":"draft","text":"Pecahkan puzzle itu."}
+{"key":"TEXT_KINGMI106_05369_A5_000_002","src":"6baca87d9e2678d5","status":"draft","text":"Tak ada untuk saat ini."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_265","src":"4010c34b1e435368","status":"draft","text":"Siap!"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_270","src":"29dd998652c1f5c5","status":"draft","text":"Coba kita lihat...kalau yang ini digeser...terus sirkuit ini disambung ke yang itu... Nah!"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_100_270","src":"2b194fc5484775d2","status":"draft","text":"Hah? Ada sesuatu di dalamnya."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_275","src":"ad0249179101489e","status":"draft","text":"Oh, batu hijau yang cantik... Kurasa ini <colortype(582)><edgecolortype(581)>alexandrite<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_277","src":"5b07fc51d475398d","status":"draft","text":"Katanya permata ini dulu begitu berharga sampai kerajaannya dinamai dari batu ini. Nih, kamu saja yang pegang, buat jaga-jaga!"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_285","src":"0aeb27aa7e71b83c","status":"draft","text":"Oke. Tapi bilang ya kalau nanti butuh!"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_290","src":"6284e4891c054e37","status":"draft","text":"Pasti ada yang menyembunyikan <colortype(582)><edgecolortype(581)>alexandrite<edgecolortype(0)><colortype(0)> itu di dalam puzzle. Akan kulihat apa ada benda menarik lainnya!"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_295","src":"f0b25cc35357336c","status":"draft","text":"Aku sebaiknya melihat laporan-laporan ini lebih teliti. Salah satunya mungkin memuat petunjuk kata sandinya..."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_305","src":"1dfbe892b905f191","status":"draft","text":"...Ya? Kalau ada pertanyaan, tanyakan saja!"}
+{"key":"TEXT_KINGMI106_05369_Q6_000_000","src":"e1793a1db4501194","status":"draft","text":"Apa yang akan kamu tanyakan?"}
+{"key":"TEXT_KINGMI106_05369_A6_000_001","src":"af5e3f390d601bc3","status":"draft","text":"Makna alexandrite."}
+{"key":"TEXT_KINGMI106_05369_A6_000_002","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_315","src":"5b01ffa6808c3ccf","status":"draft","text":"Nah, aku diajari bahwa alexandrite melambangkan <colortype(582)><edgecolortype(581)>perlindungan<edgecolortype(0)><colortype(0)>. Kebetulan, dari situ pula asal nama Alexandria."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_316","src":"0c089267d0941b02","status":"draft","text":"Oh! Menurutmu ini ada hubungannya dengan kata sandinya!?"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_317","src":"65d1e95f3830fbf5","status":"draft","text":"Safir dan garnet juga, katamu? Ya, semuanya punya makna..."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_320","src":"bc7307f89c634114","status":"draft","text":"Seperti kataku, alexandrite itu <colortype(582)><edgecolortype(581)>perlindungan<edgecolortype(0)><colortype(0)>. Safir melambangkan <colortype(582)><edgecolortype(581)>kejujuran<edgecolortype(0)><colortype(0)>. Dan garnet melambangkan <colortype(582)><edgecolortype(581)>pengabdian<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_325","src":"26266d3bcd5bd612","status":"draft","text":"Kita coba kata-kata ini di terminal dan lihat apakah diterima! Semoga saja kita benar..."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_330","src":"1aebad38d7f6b42d","status":"draft","text":"Sekali lagi untuk memastikan? Alexandrite melambangkan <colortype(582)><edgecolortype(581)>perlindungan<edgecolortype(0)><colortype(0)>, safir <colortype(582)><edgecolortype(581)>kejujuran<edgecolortype(0)><colortype(0)>, dan garnet <colortype(582)><edgecolortype(581)>pengabdian<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_335","src":"fb27aab9f8501680","status":"draft","text":"Baiklah. Aku di sini kalau kau perlu sesuatu!"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_340","src":"d42117d14aff2d75","status":"draft","text":"Dua permata tertanam di pelat electrope ini. Kamu mengenali permata biru sebagai <colortype(582)><edgecolortype(581)>safir<edgecolortype(0)><colortype(0)>, dan permata merah sebagai <colortype(582)><edgecolortype(581)>garnet<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_345","src":"8d6ec546349962f7","status":"draft","text":"Tampaknya ada pula satu celah kosong untuk permata lain..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_350","src":"b30717893224abf4","status":"draft","text":"Coba pasang alexandrite di celah kosong?"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_355","src":"dd3063111721a3c8","status":"draft","text":"Permata itu terpasang pas di tempatnya. Nyaris seketika, garis-garis diagram yang berpendar muncul di pelat pajangan, disertai sebuah kalimat pendek."}
+{"key":"TEXT_KINGMI106_05369_Q7_000_000","src":"2d9681eeea8d696b","status":"draft","text":"Mungkinkah ini menggambarkan..."}
+{"key":"TEXT_KINGMI106_05369_A7_000_001","src":"1c6a04072a88d578","status":"draft","text":"...hiasan belaka?"}
+{"key":"TEXT_KINGMI106_05369_A7_000_002","src":"745413dc9c476892","status":"draft","text":"...sirkuit arcana?"}
+{"key":"TEXT_KINGMI106_05369_A7_000_003","src":"9fe6e66ed2755c3c","status":"draft","text":"...denah kompleks ini?"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_365","src":"d1c27d9515f3532a","status":"draft","text":"Kamu mengamati tampilan di hadapanmu. Setelah dipikir lagi, mungkin bentuk-bentuk ini dipilih bukan demi keindahan semata."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_370","src":"1bb4357d16a2832d","status":"draft","text":"Kamu mengamati tampilan di hadapanmu. Setelah dipikir lagi, mungkin bentuk-bentuk ini terlalu sederhana untuk sirkuit electrope..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_375","src":"9d986b882d564d6b","status":"draft","text":"Saat terus mempelajari tampilan itu, kamu menyadari bahwa bentuk-bentuknya sesuai dengan ruangan di kompleks tempatmu berada sekarang. Mungkin ini berkaitan dengan kata sandi yang kamu cari..."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_380","src":"d0866982ce0925d2","status":"draft","text":"Celah ini berisi <colortype(582)><edgecolortype(581)>safir<edgecolortype(0)><colortype(0)>. Letaknya pada denah sesuai dengan <colortype(582)><edgecolortype(581)>protolab<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_385","src":"62992aaa3b12a8b9","status":"draft","text":"Celah ini berisi <colortype(582)><edgecolortype(581)>garnet<edgecolortype(0)><colortype(0)>. Letaknya pada denah sesuai dengan <colortype(582)><edgecolortype(581)>deuterolab<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_390","src":"17995af721226ad5","status":"draft","text":"Celah ini berisi <colortype(582)><edgecolortype(581)>alexandrite<edgecolortype(0)><colortype(0)>. Letaknya pada denah sesuai dengan <colortype(582)><edgecolortype(581)>kantor direktur<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_395","src":"986d395b7b5185dc","status":"draft","text":"Kata-kata yang berpendar itu tampaknya ditulis tangan..."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_100_395","src":"f7945507809aa6b6","status":"draft","text":"Tuh, kan, permata itu pasti berguna! Coba kulihat..."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_110_395","src":"1e65458763ffc5e5","status":"draft","text":"“Simaklah batu-batunya”...? Ini pasti soal <colortype(582)><edgecolortype(581)>makna khusus<edgecolortype(0)><colortype(0)> permata bagi orang Alexandria."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_115_395","src":"f6ca923af40f6f50","status":"draft","text":"Kurasa ini kepercayaan lama, tiap jenis permata punya arti yang berbeda."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_120_395","src":"3b2ff7b13bd32a28","status":"draft","text":"Kalau kamu tanya <colortype(582)><edgecolortype(581)>Sphene<edgecolortype(0)><colortype(0)>, pasti dia bisa cerita lebih banyak. Soalnya, namanya saja diambil dari nama permata!"}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_396","src":"e74a7eec6d45f4ff","status":"draft","text":"Kalimat yang tergores itu berbunyi, “Simaklah batu-batunya.” Mungkinkah <colortype(582)><edgecolortype(581)>permata<edgecolortype(0)><colortype(0)> itu punya makna yang lebih dalam? Mungkin <colortype(582)><edgecolortype(581)>Sphene<edgecolortype(0)><colortype(0)> bisa menjelaskannya."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_400","src":"03174e6e2f17e0c4","status":"draft","text":"Petunjukmu belum cukup untuk menebak kata sandinya. Coba telusuri sekitar sini atau berunding dengan rekan-rekanmu sampai kamu punya lebih banyak informasi."}
+{"key":"TEXT_KINGMI106_05369_SYSTEM_000_401","src":"7fc2110f47c8e4ed","status":"draft","text":"Informasimu sudah cukup untuk mencoba memasukkan kata sandi..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_402","src":"f17619a4081a6503","status":"draft","text":"Di sini semua siap─Wuk Lamat dan Krile tinggal menunggu kata sandi mereka."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_403","src":"34104cef044247bd","status":"draft","text":"Kita mulai dari Wuk Lamat di protolab. Kata apa yang harus dia masukkan?"}
+{"key":"TEXT_KINGMI106_05369_Q8_000_000","src":"0b42ad468501e45a","status":"draft","text":"Apa kata sandi untuk protolab?"}
+{"key":"TEXT_KINGMI106_05369_A8_000_001","src":"b3d8c3ccfeb25697","status":"draft","text":"Safir."}
+{"key":"TEXT_KINGMI106_05369_A8_000_004","src":"3c9006faf856663f","status":"draft","text":"Perlindungan."}
+{"key":"TEXT_KINGMI106_05369_A8_000_005","src":"ba275fa075a8dd1a","status":"draft","text":"Kejujuran."}
+{"key":"TEXT_KINGMI106_05369_A8_000_006","src":"ae61cef9fb2d2305","status":"draft","text":"Pengabdian."}
+{"key":"TEXT_KINGMI106_05369_A8_000_007","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_405","src":"c83cde9f9cc3b000","status":"draft","text":"Dan kata sandi untuk Krile di deuterolab?"}
+{"key":"TEXT_KINGMI106_05369_Q9_000_000","src":"ebf1992ed1bbd825","status":"draft","text":"Apa kata sandi untuk deuterolab?"}
+{"key":"TEXT_KINGMI106_05369_A9_000_001","src":"b3d8c3ccfeb25697","status":"draft","text":"Safir."}
+{"key":"TEXT_KINGMI106_05369_A9_000_004","src":"3c9006faf856663f","status":"draft","text":"Perlindungan."}
+{"key":"TEXT_KINGMI106_05369_A9_000_005","src":"ba275fa075a8dd1a","status":"draft","text":"Kejujuran."}
+{"key":"TEXT_KINGMI106_05369_A9_000_006","src":"ae61cef9fb2d2305","status":"draft","text":"Pengabdian."}
+{"key":"TEXT_KINGMI106_05369_A9_000_007","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_407","src":"9b0db2001585d1c4","status":"draft","text":"Dan terakhir, apa yang kita masukkan untuk kantor direktur?"}
+{"key":"TEXT_KINGMI106_05369_Q10_000_000","src":"2b3940b010a614d3","status":"draft","text":"Apa kata sandi untuk kantor direktur?"}
+{"key":"TEXT_KINGMI106_05369_A10_000_001","src":"b3d8c3ccfeb25697","status":"draft","text":"Safir."}
+{"key":"TEXT_KINGMI106_05369_A10_000_004","src":"3c9006faf856663f","status":"draft","text":"Perlindungan."}
+{"key":"TEXT_KINGMI106_05369_A10_000_005","src":"ba275fa075a8dd1a","status":"draft","text":"Kejujuran."}
+{"key":"TEXT_KINGMI106_05369_A10_000_006","src":"ae61cef9fb2d2305","status":"draft","text":"Pengabdian."}
+{"key":"TEXT_KINGMI106_05369_A10_000_007","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_409","src":"1e056bc2a83581bc","status":"draft","text":"Oke, ketiga kata sandi sudah siap. Sekarang masukkan semuanya ke sistem secara bersamaan..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_410","src":"e08d838727516fba","status":"draft","text":"Muncul galat... Pasti ada kepingan teka-teki yang kurang. Mungkin <colortype(582)><edgecolortype(581)>Sphene<edgecolortype(0)><colortype(0)> atau <colortype(582)><edgecolortype(581)>Gulool Ja<edgecolortype(0)><colortype(0)> menyadari sesuatu, atau barangkali <colortype(582)><edgecolortype(581)>pelat pajangan<edgecolortype(0)><colortype(0)> itu bisa memberi kita petunjuk lebih."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_411","src":"0335f1043000be6c","status":"draft","text":"Hm... Muncul galat. Kurasa kesimpulanmu masuk akal berdasarkan informasi yang ada, tapi mungkin kita salah memilih kata sandi atau urutannya tertukar."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_412","src":"8c4872546b7aea2f","status":"draft","text":"Akan kujalankan diagnosis untuk menemukan letak masalahnya..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_413","src":"bfbdb957bce32387","status":"draft","text":"Protolab. Galat."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_414","src":"aab0c6add34ba1ac","status":"draft","text":"Deuterolab. Galat."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_415","src":"ceeb34922e55fef4","status":"draft","text":"Kantor direktur. Galat."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_416","src":"0f9ff460659d790c","status":"draft","text":"Nah, begitulah hasilnya. Kita coba lagi?"}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_417","src":"8aff5108a050bcfa","status":"draft","text":"Ya!"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_418","src":"7bf602303ea937c3","status":"draft","text":"Oh, syukurlah itu berhasil..."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_419","src":"b359028c9694c69e","status":"draft","text":"Ruang aman itu satu-satunya tempat yang belum kita geledah. Kalau relai datanya memang ada, pasti di sana."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_420","src":"443489136f2c6237","status":"draft","text":"Kita masuk begitu Wuk Lamat dan Krile kembali bergabung."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_450","src":"e04b38baea501cc1","status":"draft","text":"Baiklah, semuanya. Saatnya naik lift dan melihat apa yang menanti kita."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_451","src":"c2bf6919bf30ca00","status":"draft","text":"Fiuh... Wah, itu tadi petualangan sungguhan."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_452","src":"e3a29c872e415b14","status":"draft","text":"Caranya mungkin nggak seperti yang diharapkan Shale, tapi setidaknya sekarang kita tahu di mana Calyx dan apa yang harus kita lakukan berikutnya."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_453","src":"3ffceab6d94e4ab1","status":"draft","text":"Benar. Aku memang masih penasaran dengan penelitian Preservation tentang kunci itu, tapi penyelidikan itu untuk lain hari."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_454","src":"6fc91000669e9a55","status":"draft","text":"Kalau begitu, langsung saja ke Backroom. Semua orang harus tahu duduk perkaranya dulu sebelum kita bergerak..."}
+{"key":"TEXT_KINGMI106_05369_GULOOLJA_000_455","src":"139cc810e1a653a7","status":"draft","text":"Shale murung terus sejak kita pulang. Kayaknya dia nggak suka omongan Calyx... Tapi tenang, aku akan berusaha menghiburnya!"}
+{"key":"TEXT_KINGMI106_05369_ORIGINALSPHENE_000_460","src":"afcaad32c834ca12","status":"draft","text":"Diriku yang satu lagilah yang memercayakan kunci itu kepadamu. Meski dia tak bisa mengubah siapa dirinya, buah dari pilihan terakhirnya masih terasa, dan memberi kita kekuatan untuk menentukan masa depan sendiri..."}
+{"key":"TEXT_KINGMI106_05369_KRILE_000_465","src":"4382127847e958a8","status":"draft","text":"Ringkasan kejadiannya sudah kusampaikan kepada rekan-rekan kita, supaya kita semua bisa bersiap menghadapi tantangan di depan."}
+{"key":"TEXT_KINGMI106_05369_WUKLAMAT_000_470","src":"9f6ca73f3c4d951b","status":"draft","text":"Sudah waktunya kita akhiri ini. Calyx nggak akan berhenti sampai <italic(1)>kita<italic(0)> menghentikannya."}
+{"key":"TEXT_KINGMI106_05369_ERENVILLE_000_475","src":"022bb6aa7bb830e1","status":"draft","text":"Keadaan di luar sana kurang baik... Tapi setidaknya kalian kembali dengan selamat."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_480","src":"7726f0352a601106","status":"draft","text":"Calyx bajingan itu! Dia menunggu sampai aku <italic(1)>sedekat ini<italic(0)>, lalu merampas momen kemenanganku!"}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_481","src":"703f8f4b0574ecf4","status":"draft","text":"Dan cara bicaranya yang menyebalkan dan merendahkan itu... Kita lihat waktu siapa yang habis, dasar musang sok pintar."}
+{"key":"TEXT_KINGMI106_05369_SHALE_100_481","src":"f2e183b8e716699b","status":"draft","text":"Yah, sudahlah. Memang tak berjalan sesuai rencana, tapi kita belajar banyak tentang Preservation. Pengetahuan itu bisa berguna di hari-hari mendatang."}
+{"key":"TEXT_KINGMI106_05369_SHALE_000_482","src":"a3df65d075ae2fbd","status":"draft","text":"Mungkin tak banyak yang bisa kusumbangkan dalam pertarungan langsung, tapi aku akan mengawal ini sampai selesai bersama kalian, dengan bantuan apa pun yang bisa kuberikan."}

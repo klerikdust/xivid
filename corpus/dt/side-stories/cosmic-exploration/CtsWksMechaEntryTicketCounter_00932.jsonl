@@ -1,0 +1,24 @@
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_EXCHANGE_CONFIRM","src":"17798ebde9231771","status":"draft","text":"Satu lamaran pilot harganya <kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,1,1)>. Bagaimana?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_NOT_ENOUGH_POINT","src":"8350368d5252888d","status":"draft","text":"Maaf, tapi aku perlu <kilo(lnum2,\\,)> <ennoun(Item,3,lnum1,1,1)> darimu sebelum bisa memberimu lamaran pilot. Semoga beruntung di luar sana!"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_FIRST_TALK","src":"0dbb5f76875fe5bf","status":"draft","text":"Aku mengurus mech dan menerbitkan lamaran pilot untuk para kolaborator inisiatif. Kamu perlu apa?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TICKET_GET","src":"b2fc9bb7e993ac57","status":"draft","text":"Ini dia, <split(<string(gstr1)>, ,1)>. Kirim lamaran ini saat mech op dimulai, dan kalau beruntung, kamu akan terpilih untuk diterjunkan!"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TICKET_GETED","src":"e19cf1b79bafa747","status":"draft","text":"Kamu sudah punya lamaran pilot, <split(<string(gstr1)>, ,1)>! Kalau siap mengirimnya, lakukan lewat exotablet-mu saat directive mech op dimulai."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TICKET_QUESTION","src":"058531ff8fe5be8f","status":"draft","text":"Minta lamaran pilot?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_QUESTION","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_CHOICES1","src":"b752b9c54260834b","status":"draft","text":"Minta lamaran pilot."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_CHOICES2","src":"3235651e27afc98d","status":"draft","text":"Pergi ke zona dukungan darat."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_CHOICES3","src":"3e7dbd8a0a3cb7c6","status":"draft","text":"Pelajari dukungan darat."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_CHOICES4","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_SUPPORTER1","src":"b5d48b5330652da2","status":"draft","text":"Tim pendukung darat membantu di area tempat mech dikerahkan. Dengan peralatan portabel khusus, kamu akan menangani masalah yang tak cocok untuk mesin raksasa."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_SUPPORTER2","src":"d03ec4841e4e691d","status":"draft","text":"Di banyak operasi, kamu akan menemukan perangkat analisis bernama “field scanner” di dalam zona dukungan darat."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_WARP_TALK1","src":"33606f3bc747d865","status":"draft","text":"Ini bukan latihan─sebuah mech op sedang berlangsung! Kalau kamu mau jadi pendukung darat, akan kukirim sekarang juga!"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_QUESTION","src":"5e788921158aed21","status":"draft","text":"Pergi ke zona dukungan darat?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_WARP_TALK2","src":"8ca485d6eb33a5bd","status":"draft","text":"Sudah tak sabar, ya? Begitu directive mech op berikutnya keluar, dengan senang hati kukirim kamu ke sana."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_BEFORE_QUEST_TALK","src":"59dc39db994b295d","status":"draft","text":"Baru di sini, ya? Sudah bicara dengan Searchingway?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_CHOICES5","src":"07e06f842671cf44","status":"draft","text":"Pelajari jenis-jenis lamaran."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TICKET_KINDS_TALK1","src":"78261d459a02d9c9","status":"draft","text":"Sebelum kuterbitkan lamaran pilot, kamu akan kuminta menentukan lokasi operasi yang kamu inginkan."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TICKET_KINDS_TALK2","src":"698fd2b8423115cf","status":"draft","text":"Bayarnya juga harus dengan mata uang setempat, jadi pastikan kamu datang dengan bekal cukup!"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_BEFORE_QUEST_TALK_C1W2","src":"39de6781bdde7842","status":"draft","text":"Selamat datang di Phaenna! Sudah bicara dengan Searchingway?"}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_BEFORE_QUEST_TALK_C1W3","src":"3febde8b0b9dd190","status":"draft","text":"Selamat datang di Oizys! Kusarankan kamu bicara dengan Searchingway untuk mengenal operasi kami di bintang ini."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_BEFORE_QUEST_TALK_C1W4","src":"725b443d5d4ac1a6","status":"draft","text":"Selamat datang di Auxesia! Bicaralah dengan Searchingway, dan dia akan menjelaskan operasi kami yang sedang berjalan di sini."}
+{"key":"TEXT_CTSWKSMECHAENTRYTICKETCOUNTER_00932_TALK_SUPPORTER3","src":"272f25d2503d9567","status":"draft","text":"Semua bahan yang dikumpulkan harus diserahkan ke field scanner ini. Dekati saja salah satunya, dan alat itu akan mengurus sisanya."}

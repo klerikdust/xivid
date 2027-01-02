@@ -1,0 +1,160 @@
+{"key":"TITLE","src":"00c2f2873be525fa","status":"draft","text":"Semua Bermula dari Sebongkah Batu"}
+{"key":"TEXT_KINGEA102_05234_SEQ_00","src":"22c83d7931094fc9","status":"draft","text":"Prishe nyaris pasti yakin, mungkin, bahwa kalian sedang berdiri di Jeuno."}
+{"key":"TEXT_KINGEA102_05234_SEQ_01","src":"45d3d353736d79f9","status":"draft","text":"Prishe tampaknya sudah kembali seperti semula, tetapi dia tak ingat bentrokan kalian sebelumnya, dan tak ingat pula siapa yang pertama kali membawanya ke Jeuno. Karena tak ada petunjuk tentang bagaimana dan mengapa kalian tiba di sana, Prishe mengusulkan untuk berbicara dengan segelintir penghuni yang berkeliaran di kota.<br><br>※Kalau meninggalkan Lower Jeuno, kamu bisa masuk lagi lewat portal di Gok Draak Descent."}
+{"key":"TEXT_KINGEA102_05234_SEQ_02","src":"279cd2e600c983aa","status":"draft","text":"Ditemani Prishe, kamu berangkat mencari jawaban. Dia berharap setidaknya satu tempat, yang bernama Tenshodo, akan membuahkan hasil.<br><br>※Kamu harus ditemani Prishe untuk menyelesaikan tugas ini. Kalau terpisah, bicaralah lagi dengannya."}
+{"key":"TEXT_KINGEA102_05234_SEQ_03","src":"e32746e12bd363a5","status":"draft","text":"Kamu dan Prishe berbicara dengan sejumlah penghuni, tetapi sama seperti kalian berdua, mereka semua tampak bingung dengan keadaan Jeuno saat ini. Karena tak ada petunjuk lain, kalian memutuskan kembali kepada Bakool Ja Ja."}
+{"key":"TEXT_KINGEA102_05234_SEQ_04","src":"43208615312171ec","status":"draft","text":"Kamu kembali kepada Bakool Ja Ja dengan lebih yakin bahwa kalian berada di Jeuno, tetapi hampir tak ada hal lain yang kamu ketahui. Pengembara berzirah datang tak lama kemudian lewat portal, dan kecewa mendengar Prishe sama sekali tak mengenalnya. Sampai sekarang pun dia masih sulit mengingat namanya sendiri, maka Bakool Ja Ja memberinya nama─Alxaal. Pembicaraan berputar-putar saja, sampai Bakool Ja Ja yang jengkel berteriak frustrasi. Di luar dugaan semua orang, teriakannya dijawab oleh Sareel Ja.<br><br>Dia mengaku sebagai perancang kota ini beserta penghuninya, dengan memakai kekuatan gema dari tempat di luar ruang dan waktu. Tujuannya menciptakan penguasa baru bagi Tural, bahkan mungkin bagi dunia, dengan menggabungkan kekuatan sosok-sosok perkasa dari dunia lain─Vana'diel. Keyakinan Sareel Ja pada rencananya begitu terasa saat dia menghilang ke dalam aether, meninggalkan janji bahwa dia akan kembali setelah persiapan berikutnya selesai."}
+{"key":"TEXT_KINGEA102_05234_SEQ_05","src":"8a6e9e8d8881b6e0","status":"draft","text":"Akhirnya kamu mendapat jawaban, tetapi sama sekali bukan yang kamu harapkan. Prishe terutama tampak terpukul oleh pengungkapan Sareel Ja. Satu-satunya pertanyaan mendesak sekarang: kapan Sareel Ja akan kembali, dan apakah kamu akan siap menghadapinya?"}
+{"key":"TEXT_KINGEA102_05234_TODO_00","src":"07c5811353573578","status":"draft","text":"Bicara dengan Prishe dan ajak dia menemanimu."}
+{"key":"TEXT_KINGEA102_05234_TODO_01","src":"a7e92b8c3c502fc6","status":"draft","text":"Kumpulkan informasi selagi ditemani Prishe."}
+{"key":"TEXT_KINGEA102_05234_TODO_02","src":"bcd30442b2b6496a","status":"draft","text":"Bicara dengan Bakool Ja Ja selagi ditemani Prishe."}
+{"key":"TEXT_KINGEA102_05234_TODO_03","src":"121271f3d391fc74","status":"draft","text":"Bicara dengan Bakool Ja Ja."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_001","src":"86ab96629ac21a88","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Semoga gadis ini bisa memberi kita jawaban."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_010","src":"81c2fa5475fbabae","status":"draft","text":"Siapa tadi nama kalian?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_011","src":"870f7e4e734e07bd","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Dan...Bakool Ja Ja, 'kan?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_012","src":"682186065bc926b6","status":"draft","text":"Kau kelihatan seperti Hume. Yang lebih penting, kau kelihatan seperti petualang."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_013","src":"62c34de4a6031a4b","status":"draft","text":"Kau kelihatan seperti Elvaan, sama sepertiku. Yang lebih penting, kau kelihatan seperti petualang."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_014","src":"86edda6509ae376c","status":"draft","text":"Tarutaru. Kau <italic(1)>memang<italic(0)> Tarutaru, 'kan? Kukira bakal...lebih pendek."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_015","src":"c1180e9931f32664","status":"draft","text":"Kau kelihatan seperti Mithra. Yang lebih penting, kau kelihatan seperti petualang."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_016","src":"10f289c4a663c806","status":"draft","text":"Tunggu... Mithra <italic(1)>laki-laki<italic(0)>!? Wah, sekarang aku sudah lihat segalanya!"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_017","src":"3a83fed4f2c446b9","status":"draft","text":"Kau <italic(1)>kelihatan<italic(0)> seperti Galka, tapi mana ekormu? Pasti putus ditebas dalam petualangan seru, ya."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_018","src":"2195b33ebabe973b","status":"draft","text":"Aku nggak tahu kau dari mana, tapi yang jelas aku ingin sekali ke sana. Rasanya belum pernah aku lihat orang sepertimu."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_019","src":"4a68b4bbfbd1bfba","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Kalau basa-basinya sudah selesai, bisa kaujelaskan kenapa kau menyerang kami?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_020","src":"1232df74bc7af0f9","status":"draft","text":"Kau ini ngomong apa, sih?"}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_021","src":"fd865236350627a2","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Jangan pura-pura bodoh. Kau meracau bahwa kami “taurus”, dan nyaris membunuh orang saat mengamuk."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_022","src":"7572b0ac7172a323","status":"draft","text":"Yah, aku memang ingat belum lama ini melawan taurus. Buat melindungi Ulmia."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_024","src":"26d11ff307eafa07","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Temannya, katamu? Itu sih tak masalah, tapi dia memanggil bayangan Gulool Ja Ja dengan nama itu."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_025","src":"eec67fb458d5fac6","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Hmmm... Konon mantra untuk memanggilnya berasal dari sihir yang jauh lebih tua, yang mampu mengaburkan pikiran orang. Kalau musuh kita cukup lihai untuk memanggil Gulool Ja Ja, masuk akal kalau tipuan semacam itu pun dia kuasai."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_026","src":"a18aecb194f86229","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Artinya, si Prishe ini kemungkinan besar diperdaya agar percaya bahwa bayangan itu si Ulmia."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_027","src":"e824f4c1007678af","status":"draft","text":"Jadi semuanya cuma ilusi, ya."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_028","src":"bb9fb2b2e62d876a","status":"draft","text":"Aku mulai ingat. Ada orang yang memperingatkanku bahwa seorang sahabat butuh perlindunganku."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_029","src":"56a115718b1055d0","status":"draft","text":"Dia biru seperti kepala kirimu, dan dia memberiku weapon-weapon aneh ini."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_100_029","src":"5d37e4054d6a29f8","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Biru sepertiku?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_030","src":"4fbd6dc4df9475e3","status":"draft","text":"Biasanya aku bertarung pakai tinju, tapi waktu itu langsung kuterima saja pemberiannya. Pasti gara-gara sihirnya."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_031","src":"1cd33925f5fefdd8","status":"draft","text":"Yang jelas, semoga Ulmia yang asli nggak ikut terseret dalam semua ini."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_032","src":"8139af804a514324","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Ada yang bisa kauceritakan tentang sosok yang kaukira Ulmia itu? Mungkin tempat persembunyiannya?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_033","src":"aadb3f5509e4276c","status":"draft","text":"Maunya sih begitu, tapi waktu sampai di sini, aku cuma sendirian."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_034","src":"f3424b800fb7acdd","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Di sini itu di mana, tepatnya?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_035","src":"c5c0f5c24969ee00","status":"draft","text":"Jeuno. Setidaknya, kurasa ini Jeuno. Tapi dulu nggak pernah ada yang seperti itu di sini."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_037","src":"e0dcfad7f8e68d4b","status":"draft","text":"Kotanya hampir kosong, tapi masih ada beberapa orang, asal tahu harus cari di mana. Mungkin mereka bisa memberi tahu sesuatu."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_038","src":"10893e9786b43275","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Pergilah dengan Prishe, dan cari tahu sebisamu tentang tempat ini dan keberadaan bayangan itu."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_100_038","src":"327204f67c257a8c","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Kami akan tetap di sini dan mengawasi celah ini."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_040","src":"92b5bab56c2a467c","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Ada sesuatu yang busuk di udara sini. Makin cepat kita pergi dari tempat ini, makin baik."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_100","src":"c5f8081ec9ca2fbe","status":"draft","text":"Oke, kalau begitu. Ayo lihat-lihat."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_101","src":"6dd6994b72dfb90f","status":"draft","text":"Oh, dan sebaiknya kita mampir ke Tenshodo juga. Tempatnya di bagian belakang Neptune's Spire, di seberang air mancur."}
+{"key":"TEXT_KINGEA102_05234_SYSTEM_000_102","src":"d960d5c417312471","status":"draft","text":"Prishe kini menemanimu. Pastikan dia tetap di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_KINGEA102_05234_SYSTEM_000_103","src":"f7b5f3d98186f830","status":"draft","text":"Kamu bisa meninggalkan Prishe dengan memasuki area lain, atau dengan berbicara dengannya dan memilih untuk berpisah."}
+{"key":"TEXT_KINGEA102_05234_SYSTEM_000_104","src":"6771d3a84e9b2c3a","status":"draft","text":"Kalau ingin ditemani Prishe lagi, kembalilah dan bicara dengannya di tempat semula."}
+{"key":"TEXT_KINGEA102_05234_SYSTEM_000_200","src":"aeb18cb5cb74c9b3","status":"draft","text":"Kamu harus ditemani Prishe dan dia harus berada di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_KINGEA102_05234_SYSTEM_000_201","src":"6d459ba8c61cc67b","status":"draft","text":"Prishe belum tiba. Pastikan dia ada di sisimu sebelum mencoba melanjutkan."}
+{"key":"TEXT_KINGEA102_05234_Q4_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_KINGEA102_05234_A4_000_001","src":"b541efe842efdfa7","status":"draft","text":"Bicara."}
+{"key":"TEXT_KINGEA102_05234_A4_000_002","src":"e99db771f619340e","status":"draft","text":"Berpisah."}
+{"key":"TEXT_KINGEA102_05234_A4_000_003","src":"081281ea79aa9fff","status":"draft","text":"<colortype(548)>Bahas jendela yang tertutup.<colortype(0)>"}
+{"key":"TEXT_KINGEA102_05234_A4_000_004","src":"def7c0754efb4c5c","status":"draft","text":"<colortype(548)>Bahas pintu yang dipalang.<colortype(0)>"}
+{"key":"TEXT_KINGEA102_05234_A4_000_005","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_203","src":"144e28f7e131ab63","status":"draft","text":"Aku baru beberapa kali ke Jeuno, waktu butuh tempat bersembunyi, dan mungkin sekali dua kali buat mengobati luka."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_204","src":"1a1310d2ff9fa935","status":"draft","text":"Tapi aku selalu senang di sini. Aku ketemu banyak orang menarik."}
+{"key":"TEXT_KINGEA102_05234_Q5_000_000","src":"f30a7eae640fbe52","status":"draft","text":"Apakah kamu yakin ingin berpisah dengan rekanmu?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_205","src":"836b3bae47e2c057","status":"draft","text":"Oh. Yah, kalau kau sibuk, jangan sampai aku menahanmu. Si besar itu bisa menemaniku sampai kau kembali."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_206","src":"c80634ad0c2a79d8","status":"draft","text":"Sudah siap? Kalau begitu, ayo jalan!"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_207","src":"553495de70148820","status":"draft","text":"Petualang dari segala penjuru dunia berkumpul di sini buat jual beli hasil buruan. Pajaknya bikin kesal, tapi sepadan dengan banyaknya pilihan. Tapi ini antara kita saja, ya, katanya kau bisa dapat harga bagus dari pedagang yang berjualan di luar kota."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_208","src":"274bad32a265a663","status":"draft","text":"Tapi kenapa tutup? Balai lelang <italic(1)>nggak pernah<italic(0)> tutup..."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_209","src":"10b8f3e501f170a0","status":"draft","text":"Mungkin mereka menunggu keadaan di sini normal lagi. Kalau sudah buka, sebaiknya kau mampir. Siapa tahu kau beruntung dan dapat barang yang jauuuh di bawah harga pasar."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_210","src":"25ed3c2f84b7f99f","status":"draft","text":"Apa!? Kenapa ini ditutup?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_211","src":"70f77c41ca51bc70","status":"draft","text":"Mestinya ada tangga di sini, yang naik ke kawasan permukiman."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_212","src":"f7da5765f119955f","status":"draft","text":"\\<menghela napas> Sumpah, tempat ini makin lama makin aneh."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234A_000_213","src":"7ac54f94a67dd346","status":"draft","text":"Ah, syukurlah. Saya memang berharap bertemu kalian berdua."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234A_000_214","src":"04fea9e4978ce89e","status":"draft","text":"Saya tak bermaksud lancang, tapi kenapa tadi Anda berbicara dengan Mamool Ja itu? Lebih penting lagi, sedang apa dia di sini?"}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234A_000_215","src":"442ca47e733c9a1e","status":"draft","text":"Mereka takkan pernah berani keluar dari pesisir Aradjiah, kecuali... Demi para dewa, apakah Gulool Ja Ja sudah mengepung Aht Urhgan? Apakah Jeuno berikutnya yang akan jatuh!?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_216","src":"2e9218801979d4bb","status":"draft","text":"Aku nggak tahu soal pengepungan atau serbuan, tapi Mamool Ja di sana itu temanku. Nggak ada yang perlu kaucemaskan."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_217","src":"002d5fec9f81e729","status":"draft","text":"Kasihan, dia mungkin lebih bingung daripada kita soal semua ini."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234A_000_220","src":"af97c54dfb14be39","status":"draft","text":"Semoga Serpent General Aliapoh baik-baik saja..."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234B_000_230","src":"1206fc7b956b49b7","status":"draft","text":"<switch(gnum71,Wah\\, wah\\, kukira aku kenal semua Hume yang belakangan ini lewat sini.,Wah\\, wah\\, kukira aku kenal semua Elvaan yang belakangan ini lewat sini.,Wah\\, wah\\, kukira aku kenal semua Tarutaru yang belakangan ini lewat sini.,Wah\\, wah\\, kukira aku kenal semua Mithra yang belakangan ini lewat sini.,Wah\\, wah\\, kukira aku kenal semua Galka yang belakangan ini lewat sini.,Hmmm. Rasanya belum pernah aku melihat kaummu di sekitar sini.,Hmmm. Rasanya belum pernah aku melihat kaummu di sekitar sini.,Hmmm. Rasanya belum pernah aku melihat kaummu di sekitar sini.)> Dari mana asalmu, orang asing?"}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234B_100_230","src":"9aad999398ae2c0e","status":"draft","text":"Hmmm. Rasanya belum pernah aku melihat kaummu di sekitar sini. Dari mana asalmu, orang asing?"}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234B_000_231","src":"7d82568c82935817","status":"draft","text":"<switch(gnum70,Limsa Lominsa,Gridania,Ul'dah)>? Belum pernah dengar."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234B_000_232","src":"1e1321da4baf3584","status":"draft","text":"Kebanyakan orang yang lewat sini berasal dari San d'Oria, Bastok, atau Windurst."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234B_000_233","src":"6008233509469acc","status":"draft","text":"Tapi melihat keadaan Jeuno sekarang, rupanya yang aneh-aneh sudah jadi hal biasa."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_234","src":"53641bbc0b75d8ed","status":"draft","text":"Bohong kalau kubilang aku pernah dengar kampung halamanmu, tapi itu nggak penting sekarang. Di saat begini, kita perlu tahu siapa yang bisa dipercaya."}
+{"key":"TEXT_KINGEA102_05234_VANAADVENTURER05234B_000_235","src":"18ad18e8fd9116bd","status":"draft","text":"Omong-omong, <switch(gnum70,Limsa Lominsa,Gridania,Ul'dah)> itu tempat seperti apa? Siapa tahu aku bisa berkunjung kapan-kapan."}
+{"key":"TEXT_KINGEA102_05234_VANAADV05234C_000_240","src":"cff7833ec091e2d1","status":"draft","text":"Kau baru di Jeuno, ya? Kelihatan dari caramu memandangi sekeliling."}
+{"key":"TEXT_KINGEA102_05234_VANAADV05234C_000_241","src":"71fc9c7ee4520396","status":"draft","text":"Kota ini dibangun di atas Heavens Bridge, yang menghubungkan dua benua besar, Quon dan Mindartia."}
+{"key":"TEXT_KINGEA102_05234_VANAADV05234C_000_242","src":"5d5baa248f79be4a","status":"draft","text":"Ada bagian atas dan bagian bawah, pelabuhan, dan alun-alun pemerintahan di Ru'Lude Gardens."}
+{"key":"TEXT_KINGEA102_05234_VANAADV05234C_000_243","src":"6a2abe07b6602339","status":"draft","text":"Setidaknya, dulu ada. Semua jalan keluar masuk Lower Jeuno tampaknya tertutup atau terputus."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_244","src":"abc930c82b9cc548","status":"draft","text":"Keadaan di sini lebih parah dari yang kukira."}
+{"key":"TEXT_KINGEA102_05234_VANAADV05234C_000_245","src":"b114fc58fe7016ec","status":"draft","text":"Bahkan mantra teleport dan recall pun tak mempan. Menurutmu, apa yang mengurung kita di sini?"}
+{"key":"TEXT_KINGEA102_05234_SYSTEM_000_250","src":"25f51acde1ae8f93","status":"draft","text":"Kamu mendorong pintunya, tetapi pintu itu tak bergeming."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_251","src":"52a3abb596175b0b","status":"draft","text":"Nggak mau terbuka? \\<menghela napas> Yah, berarti kita nggak bisa ketemu Aldo."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_252","src":"b8d95201a413efce","status":"draft","text":"Dia pemimpin Tenshodo. Kalau dunia dalam bahaya, dia selalu ada buat membantuku."}
+{"key":"TEXT_KINGEA102_05234_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGEA102_05234_A2_000_001","src":"f6e0a146dc77aa0f","status":"draft","text":"Mengingatkanku pada teman-temanku─para Scion."}
+{"key":"TEXT_KINGEA102_05234_A2_000_002","src":"a7bbdf8430e2d8d6","status":"draft","text":"Sayang aku tak bisa bertemu dengannya."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_254","src":"181e38687d978520","status":"draft","text":"Scion, ya? Kedengarannya mereka hebat. Sayangnya, di sini kita cuma bisa mengandalkan diri sendiri..."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_255","src":"de142721b3628ee3","status":"draft","text":"Padahal kalian berdua pasti bakal cepat akrab. Sayangnya, di sini kita cuma bisa mengandalkan diri sendiri..."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_270","src":"20e8512442b66f97","status":"draft","text":"Apa pun yang terjadi di sini, orang-orang ini sama bingungnya dengan kita. Sebaiknya kita balik ke Bakool Ja Ja. Siapa tahu dia menemukan sesuatu."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_300","src":"adbc2368097b1396","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Akhirnya kembali. Membawa jawaban, kuharap."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_301","src":"3e3478c275297ee4","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Jadi kita memang berada di “Jeuno” ini, seperti katanya."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_302","src":"a81db465b0e0ccab","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Tapi aku sudah menjelajahi seluruh Tural, dan belum pernah mendengar “Jeuno” atau “San d'Oria” atau tempat-tempat lain itu."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_303","src":"cd85a30eea4bf1fa","status":"draft","text":"Demi Altana, Tural itu apa? Kukira semua Mamool Ja berasal dari Aradjiah."}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_304","src":"f671eee3f40c5858","status":"draft","text":"(-Armor-clad Wanderer-)Prishe! Kau selamat!"}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_305","src":"9e1eb03cd067fe2a","status":"draft","text":"(-Armor-clad Wanderer-)Dan aku yakin itu berkat kau."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_306","src":"ed26b7947215c8a1","status":"draft","text":"Eh, makasih sudah peduli. Kayaknya... Tapi kau ini siapa, ya?"}
+{"key":"TEXT_KINGEA102_05234_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGEA102_05234_A3_000_001","src":"78378e85a3e2b4d2","status":"draft","text":"Kukira dia temanmu."}
+{"key":"TEXT_KINGEA102_05234_A3_000_002","src":"2a23f1dbfa414b5b","status":"draft","text":"Dialah yang memintaku mencarimu."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_308","src":"caf70ebe412f8607","status":"draft","text":"Apa? Seumur hidup aku belum pernah melihatnya."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_309","src":"7b7fbfffce23c341","status":"draft","text":"Aku hargai perhatiannya, tapi seumur hidup aku belum pernah melihatnya."}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_310","src":"d7fc3d02044dad17","status":"draft","text":"(-Armor-clad Wanderer-)Bagaimana kau bisa bilang begitu!?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_311","src":"94ff089336221d59","status":"draft","text":"Yah, kau <italic(1)>memang<italic(0)> kelihatan seperti orang yang mungkin kukenal, tapi aku nggak ingat apa-apa. Siapa namamu, Tuan...?"}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_312","src":"9c257ae7cc67255f","status":"draft","text":"(-Armor-clad Wanderer-)Ah, namaku... Namaku..."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_313","src":"8b18cbcb6636a32d","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Kau pasti orang yang ditemukan terluka di Skydeep Cenote. Yah, kami harus memanggilmu dengan <italic(1)>suatu<italic(0)> nama."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_314","src":"ed7d6f1bbeebada9","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Bagaimana kalau...Alxaal?"}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_315","src":"69b5b35419c44eb0","status":"draft","text":"(-Bakool Ja Ja the Mystic-)“Pengelana” dalam bahasa Mamool Ja."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_316","src":"4de1b8dea0a8d52b","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Meski dalam bahasa Eorzea milik <split(<string(gstr1)>, ,1)>, mungkin lebih dekat ke “petualang”. Pilihan bagus, Kak."}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_317","src":"3f4f089d1f596fab","status":"draft","text":"Enak juga didengar. Baiklah, Alxaal."}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_318","src":"915d1642c4d03204","status":"draft","text":"Jadi, di mana kita sebenarnya?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_319","src":"cb85493e7d6e8d29","status":"draft","text":"Jeuno. Setidaknya, tiruan yang mirip sekali. Kau pasti ingat tempat ini, 'kan?"}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_320","src":"80a15cd088e19c67","status":"draft","text":"Memang terasa tak asing."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_322","src":"2df72c788dd344c7","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Apa istimewanya tempat ini, sih? Dan ke mana perginya bayangan sialan itu? Bah, semuanya tak masuk akal!"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_400","src":"8f778ce0b6d0e94e","status":"draft","text":"(-Familiar Voice-)Wah, wah, sungguh keadaan yang memusingkan."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_100_400","src":"d53c1e407f334b1a","status":"draft","text":"Hei! Itu dia yang menyihirku, aku yakin!"}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_401","src":"a48132e869f40f0d","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Jadi penjilat Boonewa itu masih hidup. Apa maumu di sini!?"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_402","src":"79f81ee88a324944","status":"draft","text":"Kebetulan hatiku sedang murah, jadi kupikir tak ada salahnya kujelaskan hakikat tempat ini. Untuk itulah kalian datang, bukan?"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_403","src":"10a5ed247d3a3c40","status":"draft","text":"Nona muda itu benar. Inilah Grand Duchy of Jeuno."}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_404","src":"a4c3396bd291a2a7","status":"draft","text":"Jadi kita memang di Jeuno. Tapi ada sesuatu yang terasa...janggal."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_405","src":"a95da58d47615535","status":"draft","text":"Aku tak pernah bilang ini yang <italic(1)>asli<italic(0)>. Ini tiruan─yang cukup meyakinkan, kalau boleh kubilang─yang kuciptakan berdasarkan penglihatan akan dunia lain."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_406","src":"08210223e6a490a8","status":"draft","text":"(-Bakool Ja Ja the Mystic-)<italic(1)>Kau<italic(0)> yang membangun ini?"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_407","src":"f4d2440ba3512d6d","status":"draft","text":"Benar. Selagi kalian sibuk dengan penobatan para Dawnservant, Zoraal Ja dan aku pergi ke gerbang kota emas."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_408","src":"072d2b6675a149ea","status":"draft","text":"Semua berjalan sesuai rencana─kunci gerbang ada di tangan kami, kekuatan untuk membentuk ulang dunia sudah dalam genggaman. Atau begitulah kukira."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_409","src":"26feb7a310b53f63","status":"draft","text":"Di mata Resilient Son, aku hanya perkakas tak berguna yang layak dibuang."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_410","src":"ab95f0b2959dec4b","status":"draft","text":"Mestinya aku mati saat dia menebasku, tapi begitu ruangan itu kosong─sementara gerbangnya masih terbuka─aku melihat peluangku."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_411","src":"51ae5fda70b8377a","status":"draft","text":"Yang kutemukan setelah menyeret diri melewati ambangnya adalah kehampaan. Ruang di luar waktu. Di hamparan gelap itulah aku melihat dunia lain."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_412","src":"2b7e6b69f6d8e959","status":"draft","text":"Nama dunia itu...Vana'diel."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_413","src":"dc280251bebab414","status":"draft","text":"Omong kosong. Memangnya ada yang percaya kalau semua benda dan semua orang di sini cuma mainanmu?"}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_414","src":"b0c89fac9f69ee57","status":"draft","text":"Dia jadi batu!"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_415","src":"01757d9015cf4cd5","status":"draft","text":"Seperti kubilang, semua yang kalian lihat di sini ciptaanku."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_416","src":"f591d5a6ec054546","status":"draft","text":"Sama seperti saat kami membentuk bayangan Gulool Ja Ja untuk Ujian Persaudaraan, aku memakai peralatan ritual kami untuk mengembuskan kehidupan ke dalam penglihatanku akan Vana'diel."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_417","src":"61f80a4b1868d8a5","status":"draft","text":"Biasanya, makhluk panggilanku hanya kuat untuk bentrokan singkat. Tapi dengan batu itu, sihirku mampu melakukan jauh lebih banyak."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_418","src":"d8beb01e6df5ae28","status":"draft","text":"(-Bakool Ja Ja the Mystic-)Bukankah itu yang dipakai Zoraal Ja untuk membangun pasukannya? Dia menyebutnya electrope."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_419","src":"9baafc78b067f808","status":"draft","text":"Electrope, katamu?"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_420","src":"8b8933fbbd289739","status":"draft","text":"Kalau kalian tahu namanya, tentu kalian tahu pula bahwa batu-batu ini menyimpan kekuatan luar biasa. Cukup untuk membuat ciptaanku bertahan selama yang kukehendaki."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_421","src":"83616ab4dd73547c","status":"draft","text":"Untunglah dunia di antara dunia-dunia itu penuh bangunan dari electrope. Lebih banyak daripada yang pernah kuharapkan."}
+{"key":"TEXT_KINGEA102_05234_PRISHE_000_422","src":"4acec904b1d26f05","status":"draft","text":"Tunggu! Kalau semua yang kita lihat di sini─semua yang kita kira berasal dari Vana'diel─itu buatanmu, berarti...aku juga...?"}
+{"key":"TEXT_KINGEA102_05234_ALXAAL_000_423","src":"32301f4252fc2fec","status":"draft","text":"Demi para dewa, berarti aku juga."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_424","src":"55e86c5b755d78b5","status":"draft","text":"Kalian...? Ya, begitulah...hanya seutas benang remeh dalam permadani rancangan agungku."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_425","src":"26f2a3fa54e6f257","status":"draft","text":"Dan betapa menakjubkan tenunannya nanti, berkat kemungkinan tak terbatas yang kupetik dari Walk of Echoes!"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_426","src":"ec5f0ee014fbac38","status":"draft","text":"Ingatan yang terkubur di sana─sisa-sisa gema itu─akan mewujudkan impianku."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_427","src":"170e361bf34b7c1b","status":"draft","text":"Dulu aku percaya impian itu ada pada Resilient Son, tapi bagiku bajingan itu sudah mati. Lewat tanganku, Tural akan memiliki penguasa terbesar yang pernah dikenal dunia!"}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_428","src":"cc5d3649763f2aaa","status":"draft","text":"Awalnya sudah mengagumkan, tapi karyaku masih jauh dari selesai."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_429","src":"f96bde1cc352bbb1","status":"draft","text":"Tak lama lagi, aku akan menimba dari gema-gema itu sekali lagi dan memanggil sosok-sosok terhebat Vana'diel, lalu kekuatan mereka akan dilebur dengan bayangan yang megah ini."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_430","src":"d427bc21a4ff4f9c","status":"draft","text":"Akal dan tekad yang membangun negeri Tuliyollal, dipadukan dengan tirani tanpa ampun yang memimpin kaum Mamool Ja di dunia sana."}
+{"key":"TEXT_KINGEA102_05234_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGEA102_05234_A1_000_001","src":"b409faa5f49c8f47","status":"draft","text":"Kau takkan lolos. Akan kupastikan itu!"}
+{"key":"TEXT_KINGEA102_05234_A1_000_002","src":"848ec63438a0bbc5","status":"draft","text":"Takkan kubiarkan kau menodai kenangan Vana'diel!"}
+{"key":"TEXT_KINGEA102_05234_A1_000_003","src":"01d02c81e9dacd92","status":"draft","text":"Kalau kau tak mau mendengar akal sehat, mungkin kau mau mendengar tinjuku."}
+{"key":"TEXT_KINGEA102_05234_SAREELJA_000_432","src":"1d50e20552a21375","status":"draft","text":"Nah, begitu semangatnya! Persiapanku tentu butuh waktu, tapi kalau aku sudah siap, yakinlah aku akan memanggilmu. Untuk menyaksikan kebesaranku."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_100_432","src":"abbb9fac974b7717","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Sareel Ja, tunggu!"}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_100_500","src":"b7e8b95a168662c5","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Sialan!"}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_500","src":"dab26c8a35bdf3bb","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Kukira keadaan sudah tak mungkin lebih rumit lagi. Memahami Alexandria saja sudah susah, sekarang kita harus mengurus Vana'diel ini pula."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_501","src":"434012bd899faa29","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Aku cuma bisa membayangkan perasaan Prishe dan Alxaal."}
+{"key":"TEXT_KINGEA102_05234_BAKOOLJAJA_000_502","src":"6b28e56d47af7167","status":"draft","text":"(-Bakool Ja Ja the Mighty-)Apa yang harus kaulakukan kalau keberadaanmu sendiri dipertanyakan?"}

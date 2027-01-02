@@ -43,6 +43,21 @@ internal sealed class MainWindow : Window
     internal static readonly Part SkillNames = new(FontAwesomeIcon.Language, "Nama skill Inggris", "Supaya macro berbahasa Inggris jalan",
         [TextKind.SkillName], "Macro mencari skill dari nama yang tampil di game. Selama ini aktif, macro harus memakai nama Inggrisnya.");
 
+    /// <summary>How much of the quest text of each expansion is translated. Measured with a scan of the game's files, and the same as in the README.</summary>
+    internal static readonly (string Expansion, string Share)[] Coverage =
+    [
+        ("A Realm Reborn", "98,8%"),
+        ("Heavensward", "99,3%"),
+        ("Stormblood", "99,3%"),
+        ("Shadowbringers", "99,2%"),
+        ("Endwalker", "99,4%"),
+        ("Dawntrail", "99,3%"),
+        ("Evercold", Soon),
+    ];
+
+    private const string Soon = "(soon)";
+    private const string CoverageAbout = "Teks quest. Seluruh teks game: sekitar 94%";
+
     private const ImGuiWindowFlags Style = ImGuiWindowFlags.NoTitleBar | ImGuiWindowFlags.NoResize | ImGuiWindowFlags.NoMove
         | ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse;
 
@@ -126,6 +141,7 @@ internal sealed class MainWindow : Window
             DrawOffElsewhere();
         }
 
+        DrawCoverage();
         DrawState();
         _height = (ImGui.GetCursorScreenPos().Y - origin.Y) / Frame.Scale;
     }
@@ -215,6 +231,32 @@ internal sealed class MainWindow : Window
             _configuration.ReviewedOnly = false;
             _translation.SwitchesChanged(reread: true);
         }
+    }
+
+    /// <summary>One short line per expansion, under the titles of the switches.</summary>
+    private static void DrawCoverage()
+    {
+        var start = ImGui.GetCursorScreenPos();
+        var left = start.X + Px(Edge + Tile + Gap);
+        var right = start.X + Px(Width - Edge);
+        var y = start.Y + Px(RowPadding);
+        var list = ImGui.GetWindowDrawList();
+        TextPaint.Icon(list, new Vector2(start.X + Px(Edge + (Tile / 2)), y + (LineHeight(TextRole.Body) / 2)), FontAwesomeIcon.ChartBar.ToIconString(), Px(14), Faded(Look.SecondaryLabel), Look);
+
+        Text("Progres terjemahan", TextRole.Body, Look.Label, new Vector2(left, y), right - left);
+        y += LineHeight(TextRole.Body);
+        Text(CoverageAbout, TextRole.Footnote, Look.SecondaryLabel, new Vector2(left, y), right - left);
+        y += LineHeight(TextRole.Footnote) + Px(6);
+
+        foreach (var (expansion, share) in Coverage)
+        {
+            var width = TextPaint.MeasureWrapped(share, TextRole.Footnote, Look, Frame.Scale, right - left, 1).X + Px(1);
+            Text(expansion, TextRole.Footnote, Look.SecondaryLabel, new Vector2(left, y), right - width - Px(Gap) - left);
+            Text(share, TextRole.Footnote, share == Soon ? Look.TertiaryLabel : Look.Label, new Vector2(right - width, y), width);
+            y += LineHeight(TextRole.Footnote) + Px(3);
+        }
+
+        ImGui.SetCursorScreenPos(new Vector2(start.X, y));
     }
 
     private void DrawState()

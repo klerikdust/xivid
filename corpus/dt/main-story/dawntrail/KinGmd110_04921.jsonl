@@ -1,0 +1,40 @@
+{"key":"TITLE","src":"73ccdee8eb4846b0","status":"draft","text":"Memungut Kepingan"}
+{"key":"TEXT_KINGMD110_04921_SEQ_00","src":"6dad19f2aa8b38e2","status":"draft","text":"Alisaie mengamati prajurit yang tumbang itu sambil berpikir."}
+{"key":"TEXT_KINGMD110_04921_TODO_00","src":"920a4753349d0999","status":"draft","text":"Periksa prajurit yang tumbang."}
+{"key":"TEXT_KINGMD110_04921_TODO_01","src":"e3c7d064c060f686","status":"draft","text":"Bicara dengan Alisaie."}
+{"key":"TEXT_KINGMD110_04921_TODO_02","src":"e3c7d064c060f686","status":"draft","text":"Bicara dengan Alisaie."}
+{"key":"TEXT_KINGMD110_04921_TODO_03","src":"9d81e6bc62c30cd1","status":"draft","text":"Bicara dengan Wuk Lamat di Sunperch."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_001","src":"c600a45973da538b","status":"draft","text":"Ini jelas bukan manusia, tapi juga tak mirip automaton atau weapon magitek mana pun yang pernah kulihat."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_002","src":"48ee2ada7e2a3bb5","status":"draft","text":"Tapi kau sudah berkelana ke mana-mana. Mungkin kau pernah menemui yang serupa."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_003","src":"c181e44195b41fb1","status":"draft","text":"Bisa kaulihat lebih dekat? Mungkin ada petunjuk tentang kekuatan baru Zoraal Ja."}
+{"key":"TEXT_KINGMD110_04921_SYSTEM_000_010","src":"81fc74fbca014e61","status":"draft","text":"Periksa prajurit yang tumbang itu. Kamu bisa menggerakkan kamera serta memperbesar dan memperkecil tampilan. Bidik suatu tempat dan periksa dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_011","src":"8b265ebee7ac003b","status":"draft","text":"Jadi, bagaimana menurutmu?"}
+{"key":"TEXT_KINGMD110_04921_Q1_100_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGMD110_04921_A1_100_001","src":"6705c4781c991bf3","status":"draft","text":"Aku belum pernah melihat yang seperti ini."}
+{"key":"TEXT_KINGMD110_04921_A1_100_002","src":"1fc38eb37953e845","status":"draft","text":"Mirip manusia, tapi jelas-jelas mesin."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_012","src":"336ff4f107d805a1","status":"draft","text":"Benar... Meski mirip manusia, ada ciri-ciri yang membuatnya ganjil, terutama karena tak punya wajah. Kau melihat tanda-tanda sumber tenaganya?"}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_013","src":"69eeca3a3cef35da","status":"draft","text":"Jadi kemungkinan ia tak digerakkan ceruleum atau bahan bakar lazim lainnya."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_014","src":"4c7b499748312924","status":"draft","text":"Tadi kucoba mengalirkan aether ke dalamnya, tapi tak ada reaksi. Berarti sepertinya ia juga bukan makhluk sihir."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_015","src":"fff1027f9e5c4d42","status":"draft","text":"Sekarang ia sama sekali tak bernyawa─jauh berbeda dari musuh tak terbendung yang kita hadapi di pertempuran..."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_016","src":"6276ef5f30358818","status":"draft","text":"Bahannya pun misteri. Bukan logam, malah lebih mirip batu... Tunggu. Bukankah kita baru-baru ini melihatnya di suatu tempat?"}
+{"key":"TEXT_KINGMD110_04921_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGMD110_04921_A1_000_001","src":"1c9fc5e0b00493b7","status":"draft","text":"Benar─di Skydeep Cenote."}
+{"key":"TEXT_KINGMD110_04921_A1_000_002","src":"43303f343e322791","status":"draft","text":"Istana juga terbuat dari batu!"}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_018","src":"967df723944d7ae0","status":"draft","text":"Benar! Batu bercahaya di ruangan tempat gerbang menuju kota emas!"}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_019","src":"f64f830faa9b36a1","status":"draft","text":"Eh, ya, memang. Tapi sama sekali tak seperti bahan pembuat mesin ini."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_020","src":"7f894db443f4dc25","status":"draft","text":"Batunya halus dan bercahaya─seperti yang kita lihat di ruangan tempat gerbang menuju kota emas."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_021","src":"eb872c97d0d79f62","status":"draft","text":"Dan meski warna prajuritnya berbeda, kapal perangnya sehitam batu gerbang itu sendiri."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_022","src":"ae88a0e704bce7e8","status":"draft","text":"Pasti ada hubungannya. Mari sampaikan pengamatan kita kepada yang lain saat berkumpul di Sunperch."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_023","src":"bb513504d6be348a","status":"draft","text":"Makin cepat misteri ini terungkap, makin baik."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_025","src":"8752233e36d6213d","status":"draft","text":"Awalnya kukira mereka prajurit berzirah. Tapi begitu kutebas, jelas bukan begitu kenyataannya."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_030","src":"2271a75542e21e6b","status":"draft","text":"Sepertinya semua sudah di sini."}
+{"key":"TEXT_KINGMD110_04921_ALISAIE_000_040","src":"fa3359723dcae740","status":"draft","text":"Kita akan menemukan cara menembus kubah itu, dan memastikan semua orang di dalamnya selamat."}
+{"key":"TEXT_KINGMD110_04921_ALPHINAUD_000_045","src":"809f959df1cae1fc","status":"draft","text":"Kurasa kita perlu tahu lebih banyak kalau ingin bertahan dari serangan berikutnya."}
+{"key":"TEXT_KINGMD110_04921_YSHTOLA_000_050","src":"2ac2eb8fe3182c49","status":"draft","text":"Cerminan lain merangsek ke dunia kita, tapi bagaimana, dan kenapa sekarang?"}
+{"key":"TEXT_KINGMD110_04921_GRAHATIA_000_055","src":"f2a63c91fac3bee9","status":"draft","text":"Aku berutang budi pada Ojika yang mengawasi pekerjaan kami selama aku pergi. Aku akan berusaha seberguna mungkin di sini."}
+{"key":"TEXT_KINGMD110_04921_KRILE_000_060","src":"1da551d9aabb419a","status":"draft","text":"Sulit kupercaya bahwa aku berasal dari cerminan lain. Apa itu berarti jiwaku lebih tipis daripada penduduk asli Source?"}
+{"key":"TEXT_KINGMD110_04921_KRILE_000_065","src":"d8128a373b612cc4","status":"draft","text":"Pasti tidak. Y'shtola tentu akan menyadarinya. Demi para dewa, banyak sekali yang tak kumengerti, kepalaku serasa mau pecah..."}
+{"key":"TEXT_KINGMD110_04921_ERENVILLE_000_070","src":"5c500b3c544be849","status":"draft","text":"Kumohon, berhati-hatilah..."}
+{"key":"TEXT_KINGMD110_04921_WUKLAMAT_000_090","src":"d9f8a65f9f56e5d3","status":"draft","text":"Sekarang aku tahu apa yang harus kulakukan."}
+{"key":"TEXT_KINGMD110_04921_SUNPERCHGATEKEEPER_000_100","src":"7c8ff0a313fa21cc","status":"draft","text":"Vow Wuk Lamat dan yang lain sudah menunggu Anda. Silakan, lewat sini."}
+{"key":"TEXT_KINGMD110_04921_SYSTEM_000_101","src":"d9604bafbe945f56","status":"draft","text":"Masuk ke Sunperch?"}

@@ -1,0 +1,68 @@
+{"key":"2901","src":"bac2d6ce9a06072d","status":"draft","text":"Minta elixir! Kasih satu, nanti kubalas dengan setimpal!"}
+{"key":"2902","src":"d92570446fb9423c","status":"draft","text":"Makasih elixir-nya! Hati-hati, dan semoga beruntung!"}
+{"key":"2903","src":"8d034ca34eab49f7","status":"draft","text":"Masih punya elixir? Kalau ada, mungkin bisa kucarikan harta lagi..."}
+{"key":"3000","src":"f4866c5b71133239","status":"draft","text":"Gilded Cactuar"}
+{"key":"3001","src":"f167e139996570d1","status":"draft","text":"Silver Cactuar"}
+{"key":"3002","src":"b2f57122bbaf6952","status":"draft","text":"Bronze Cactuar"}
+{"key":"3003","src":"3a9c9b4fb2a25f02","status":"draft","text":"Lompatlah sampai garis akhir!"}
+{"key":"3100","src":"eca32a3a22dcc712","status":"draft","text":"<if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>, sepertinya <pcname(lnum1)> datang berkunjung!"}
+{"key":"3101","src":"b1594f39127cce08","status":"draft","text":"Coba tebak, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>! <pcname(lnum1)> ada di sini!"}
+{"key":"3102","src":"0aedbb29b1a57c87","status":"draft","text":"<if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>, sebuah bangunan sudah selesai! Tinggal akses papan log yang sesuai untuk pemeriksaan terakhir!"}
+{"key":"3200","src":"9c094ff9666ed54d","status":"draft","text":"Taklukkan Herpetology Forum"}
+{"key":"3201","src":"9c6efadda6ef0030","status":"draft","text":"Taklukkan dasar menara"}
+{"key":"3202","src":"1ec7a00928bb514f","status":"draft","text":"Taklukkan Choreology Room"}
+{"key":"3203","src":"644891b99ab4b939","status":"draft","text":"Taklukkan Agnoiology Room"}
+{"key":"3204","src":"ca85557fa048999d","status":"draft","text":"Taklukkan Thanatology Room"}
+{"key":"3205","src":"b025d528727a3bbb","status":"draft","text":"Taklukkan Horology Room"}
+{"key":"3206","src":"ff5aba997fad8d8a","status":"draft","text":"Taklukkan Epistemology Theater"}
+{"key":"3207","src":"f60d8bd884f34532","status":"draft","text":"Aktivitas musuh terdeteksi. Memulai pemusnahan..."}
+{"key":"3208","src":"c3d0400b8f162129","status":"draft","text":"Target terkunci. Menjalankan penyelarasan astral..."}
+{"key":"3209","src":"f5e3b4f2ff0d095e","status":"draft","text":"Mode penghancur sisik aktif. Pemusnahan segera dimulai."}
+{"key":"3210","src":"69b9831c01e614d2","status":"draft","text":"Perintah rotasi diterima.<br>Mencoba serangan fisik."}
+{"key":"3211","src":"4203aaebe4da71fa","status":"draft","text":"Perintah rotasi tambahan diterima.<br>Bersiaplah untuk pemusnahan total."}
+{"key":"3212","src":"224040bc0dc38b4a","status":"draft","text":"Penyusup terdeteksi.<br>Menyiapkan tindakan balasan sihir."}
+{"key":"3213","src":"8c4c1fbaee954cb7","status":"draft","text":"Setel waktu yang benar sebelum hitung mundur habis."}
+{"key":"3214","src":"d7df4cb99a43aed5","status":"draft","text":"Hitung mundur habis dalam 120 detik..."}
+{"key":"3215","src":"3c8beb4c3a6ce6dc","status":"draft","text":"Hitung mundur habis dalam 60 detik..."}
+{"key":"3216","src":"e4a85947f2a07364","status":"draft","text":"Hitung mundur habis dalam 30 detik..."}
+{"key":"3217","src":"faa9095dcc45d245","status":"draft","text":"Hitung mundur habis dalam 10 detik!"}
+{"key":"3224","src":"720b264bbe93c289","status":"draft","text":"Waktu yang benar dikonfirmasi.<br>Tindakan balasan sihir dinonaktifkan..."}
+{"key":"3225","src":"7b104e2844143db3","status":"draft","text":"Merangsang pertumbuhan pohon...<br>Penyusup boleh maju ke sektor berikutnya."}
+{"key":"3229","src":"f299ab166799058d","status":"draft","text":"Waktu yang salah terdeteksi.<br>Menjalankan tindakan balasan sihir."}
+{"key":"3230","src":"435800c92c2036bf","status":"draft","text":"Mengaktifkan sihir waktu.<br>Terima kasih atas partisipasi para penyusup."}
+{"key":"3231","src":"67bd2ade720cef6e","status":"draft","text":"H-Harus...makan s-sayur lagi..."}
+{"key":"3232","src":"e9391fe18f693b4b","status":"draft","text":"K-Kau jadi...santapanku...berikutnya..."}
+{"key":"3233","src":"f6af56af133b13c4","status":"draft","text":"S-Sayur di perutku... Jadi t-tenaga kutukan!"}
+{"key":"3234","src":"8a5ef6176bb0351d","status":"draft","text":"K-Kau berikutnya..."}
+{"key":"3235","src":"19805c96ad39bd5e","status":"draft","text":"M-Masih...lapar..."}
+{"key":"3236","src":"3481e8ac3711b8a1","status":"draft","text":"B-Banyak sekali s-sayurnya... Guhuhu..."}
+{"key":"3237","src":"465d3782cb4afc0a","status":"draft","text":"A-Aku tak tahan... Pestanya...b-berlanjut!"}
+{"key":"3238","src":"f694e7e45c16c72f","status":"draft","text":"Nyam nyam nyam..."}
+{"key":"3239","src":"65440c8912b2dff5","status":"draft","text":"P-Perutku penuh... Kutukannya m-makin kuat!"}
+{"key":"3241","src":"2b5fffbfb998d4e0","status":"draft","text":"P-Perutku k-keroncongan..."}
+{"key":"3242","src":"b441228ecf1a481d","status":"draft","text":"L-Lagi, lagi, lagi!"}
+{"key":"3243","src":"53261219a499ce8c","status":"draft","text":"Pengetahuan terlarang... Harus dilindungi..."}
+{"key":"3244","src":"e8f0ca6bff78153e","status":"draft","text":"Mengaktifkan sihir anti-pemahaman skala terbatas..."}
+{"key":"3245","src":"09b9969a462fe53e","status":"draft","text":"Mengaktifkan sihir anti-pemahaman..."}
+{"key":"3246","src":"21053ec31069d04d","status":"draft","text":"Pengetahuan adalah landasan segala kemungkinan..."}
+{"key":"3247","src":"66b235bac08abb9f","status":"draft","text":"Kalian yang menerobos benteng pengetahuan ini... Saksikan seni kuno dalam segala kejayaannya!"}
+{"key":"3248","src":"c10bebcfde99d377","status":"draft","text":"Ingatan yang tertidur, isilah wujud ini dengan kekuatan tak terbendung!"}
+{"key":"3249","src":"c50f66f98923653b","status":"draft","text":"Sihir dalam bentuk termurninya... Lihatlah elemen-elemen menari!"}
+{"key":"3250","src":"0a7bfd592df2042c","status":"draft","text":"Elemen, menyatulah... Sekarang, pecahlah!"}
+{"key":"3251","src":"f3bb3a32274016c1","status":"draft","text":"Aku takkan menyerah... Tidak sebelum potensi sejati pengetahuan ini terlepas!"}
+{"key":"3252","src":"9fd8bee146a01fe9","status":"draft","text":"Setelah semua pengetahuan yang kalian dapat, kalian masih tak rela berbagi kearifan ini dengan dunia!?"}
+{"key":"3254","src":"4c770912689876c1","status":"draft","text":"MuSuH tErDeTeKsI! aNaK bUaH, bErKuMpUl!"}
+{"key":"3255","src":"c103451e6e17a7a6","status":"draft","text":"BeRsAtU, kItA kUaT!"}
+{"key":"3256","src":"80137a1f4fe396c1","status":"draft","text":"PaYaH sEkAlI!"}
+{"key":"3258","src":"b9b970f10333691b","status":"draft","text":"YaNg SeMaNgAt!"}
+{"key":"3259","src":"e2cf3f913783daed","status":"draft","text":"KuNcInYa KoOrDiNaSi!"}
+{"key":"3260","src":"72ad318cbad3fde6","status":"draft","text":"TaK aDa PiLiHaN lAiN! bErSiApLaH dIgEmPuR!"}
+{"key":"3262","src":"1bd7ce0b56c5dae9","status":"draft","text":"RaSaKaN sElUrUh KeKuAtAnKu!"}
+{"key":"3263","src":"8825b83ce388d3c9","status":"draft","text":"MeTeOr NaN mEgAh, MeWuJuDlAh!"}
+{"key":"3264","src":"f4a67f9ef2a9b46e","status":"draft","text":"MuSuH mAsIh BeRtAhAn! AnAk BuAh, JaNgAn BeRi AmPuN!"}
+{"key":"3265","src":"dc891c08dab28019","status":"draft","text":"TuNdUkLaH pAdA kEkUaTaNkU!"}
+{"key":"3266","src":"783568c7be47d3b8","status":"draft","text":"Hohoho... Datang untuk menyaksikan keagungan seni perubahanku?"}
+{"key":"3267","src":"24f7443f0e573822","status":"draft","text":"Metamorfosis!"}
+{"key":"3268","src":"734c278cccdbb9f3","status":"draft","text":"Dan kembali lagi!"}
+{"key":"3269","src":"26e1fd2813d7e9c3","status":"draft","text":"Fiuh, berubah terus begini lelah juga..."}
+{"key":"3270","src":"f218c23cdc8ef7f2","status":"draft","text":"Apa yang ada di ujung kearifan? Semuanya akan terungkap!"}

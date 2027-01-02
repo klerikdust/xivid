@@ -1,0 +1,11 @@
+{"key":"TITLE","src":"2261db659031ef41","status":"draft","text":"Semua Lawan Semua"}
+{"key":"TEXT_JOBXBM191_05500_SYSTEM_100_000","src":"01e55eccb4138f75","status":"draft","text":"Untuk menjalankan quest ini, kamu harus memenuhi syarat berikut:"}
+{"key":"TEXT_JOBXBM191_05500_SYSTEM_110_000","src":"db03ff6e2319131d","status":"draft","text":"1. FINAL FANTASY XIV: Dawntrail harus terdaftar di akun layananmu.<br>2. Kamu harus seorang beastmaster.<br>3. Kamu harus sudah berteman dengan setidaknya dua puluh lima beast."}
+{"key":"TEXT_JOBXBM191_05500_SYLMOND_000_000","src":"87cd3963bff7ba42","status":"draft","text":"<if(gnum4,Lady,Ser)> <split(<string(gstr1)>, ,1)>! Saya punya kabar seru tentang Crucible."}
+{"key":"TEXT_JOBXBM191_05500_SYLMOND_000_001","src":"0c88c0f004bad426","status":"draft","text":"Papan baru sudah ditambahkan! Papan yang hanya pantas untuk ahli tarung paling berbakat."}
+{"key":"TEXT_JOBXBM191_05500_SYLMOND_000_002","src":"ea4a781286d14298","status":"draft","text":"Lady Lauda tampak lebih bahagia daripada kapan pun. Katanya, jiwa-jiwa di Crucible berkembang pesat, dan papan baru ini memberi ruang bagi beast yang ambisius untuk melebarkan sayap─secara harfiah, bagi yang punya!"}
+{"key":"TEXT_JOBXBM191_05500_SYLMOND_000_003","src":"79f153f2344c2b0a","status":"draft","text":"Selain itu, saya <italic(1)>jelas-jelas<italic(0)> mendengar beliau menyebut bahwa penantang terakhirnya seekor naga yang amat tangguh, dikenal sebagai “Borgny the Venomous”."}
+{"key":"TEXT_JOBXBM191_05500_SYLMOND_000_004","src":"c03e9cd72110a3e8","status":"draft","text":"Bagaimana, jeli bukan? Saya mungkin masih anak bawang di bidang ini, tapi akuilah, mata saya tajam untuk hal-hal kecil!"}
+{"key":"TEXT_JOBXBM191_05500_SYLMOND_000_005","src":"bfb2d90729a283c4","status":"draft","text":"Suatu hari nanti saya akan melangkah ke Crucible di samping Anda, <if(gnum4,Lady,Ser)> <split(<string(gstr1)>, ,1)>! Oh, betapa indahnya hari itu... Sampai saat itu tiba, teruslah membuat kami bangga!"}
+{"key":"TEXT_JOBXBM191_05500_SYSTEM_000_020","src":"72d22a605ae94e11","status":"draft","text":"First Master's Board kini terbuka. Untuk menantangnya, bicaralah dengan Lauda di Bentbranch Meadows."}
+{"key":"TEXT_JOBXBM191_05500_SYSTEM_000_021","src":"15ccd407361274b3","status":"draft","text":"Selain itu, barang dagangan baru kini tersedia di Kornago merchant."}

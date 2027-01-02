@@ -1,0 +1,6 @@
+{"key":"TEXT_LOTTERYEXCHANGESHOPWKSTREASURE_UI_TITLE","src":"3eda69cb18573947","status":"draft","text":"Penaksiran Catatan Kuno"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPWKSTREASURE_UI_NOITEM","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"TEXT_LOTTERYEXCHANGESHOPWKSTREASURE_RESULT_UI_TITLE","src":"e1f27044cd25073e","status":"draft","text":"Imbalan"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPWKSTREASURE_RESULT_UI_NEXT","src":"1ff57a29d7c9d11b","status":"draft","text":"Lanjut"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPWKSTREASURE_CONFIRM_SINGLE","src":"455b14eb87d2b9d5","status":"draft","text":"Taksir <ennoun(Item,3,lnum1,1,1)>?<br><br>Sisa <ennoun(Item,3,lnum1,1,1)>: <num(lnum3)><br>Sisa kesempatan: <num(lnum2)>"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPWKSTREASURE_CONFIRM_MULTI","src":"e177516457e4e622","status":"draft","text":"Taksir <num(lnum4)> <ennoun(Item,3,lnum1,1,1)>?<br><br>Sisa <ennoun(Item,3,lnum1,1,1)>: <num(lnum3)><br>Sisa kesempatan: <num(lnum2)>"}

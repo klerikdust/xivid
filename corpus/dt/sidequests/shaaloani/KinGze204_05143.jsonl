@@ -1,0 +1,46 @@
+{"key":"TITLE","src":"41607a8b3396b341","status":"draft","text":" Nilai Sebuah Keluarga"}
+{"key":"TEXT_KINGZE204_05143_SEQ_00","src":"8b070ad5e8151e3c","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Zitekkwa sudah menunjukkan segala sisi pekerjaannya sebagai pemberi pinjaman."}
+{"key":"TEXT_KINGZE204_05143_SEQ_01","src":"33f330b4bc210871","status":"draft","text":"Rencana Tawmezi untuk mempromosikan pertunjukannya ternyata berhasil, dan sementara Zitekkwa menunggunya di luar balai tari, dia menyarankanmu pergi berbicara dengan kakeknya. Karena kamu sudah banyak melihat pekerjaannya dan kebaikan yang dihasilkannya, dia percaya kamu bisa memberi pendapat jujur dan adil yang perlu didengar kakeknya.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_KINGZE204_05143_SEQ_02","src":"ea65dc59118a9354","status":"draft","text":"Toanzohe terkejut mendengar ceritamu. Dia kini bertekad memastikannya dengan mata kepala sendiri, dan berangkat ke balai tari."}
+{"key":"TEXT_KINGZE204_05143_SEQ_03","src":"0c390b4941606866","status":"draft","text":"Toanzohe menjaga jarak dari balai tari dan mendengar Tawmezi menghujani Zitekkwa dengan ucapan terima kasih. Dia terharu oleh percakapan itu dan lega melihat cucunya tumbuh menjadi orang yang baik hati. Dia ingin tahu lebih banyak tentang pekerjaan Zitekkwa, maka keduanya sepakat mengobrol sambil minum di saloon. Namun sebelum itu, Zitekkwa ingin berbicara sebentar denganmu."}
+{"key":"TEXT_KINGZE204_05143_SEQ_04","src":"c084031028647111","status":"draft","text":"Zitekkwa berterima kasih atas semua bantuanmu menyelesaikan perselisihannya dengan sang kakek. Dia berharap kamu akan mengingatnya kalau suatu hari kesulitan uang. "}
+{"key":"TEXT_KINGZE204_05143_TODO_00","src":"da95af498c3bda40","status":"draft","text":"Bicara dengan Toanzohe."}
+{"key":"TEXT_KINGZE204_05143_TODO_01","src":"7eac79724f4d203e","status":"draft","text":"Tunggu di tempat yang ditentukan."}
+{"key":"TEXT_KINGZE204_05143_TODO_02","src":"f28cbaad2d8d0bb1","status":"draft","text":"Bicara dengan Zitekkwa."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_000","src":"53a3335bc60a98dc","status":"draft","text":"Kelihatannya masih agak lama, jadi kau tak perlu ikut menunggu Tawmezi di sini."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_001","src":"a5ced2c7a6f56222","status":"draft","text":"Lagi pula, bukankah sudah waktunya kau kembali bicara dengan kakekku? Kurasa sekarang kau sudah melihat semua sisi pekerjaanku."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_002","src":"c1cc0ad8a44e5b2b","status":"draft","text":"Aku cukup yakin tadi melihatnya di dekat saloon. Jadi pergilah dan sampaikan pendapat jujurmu soal pekerjaanku."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_005","src":"de414671266ea4e2","status":"draft","text":"Pergilah, <split(<string(gstr1)>, ,1)>. Aku percaya kau tahu harus bilang apa kepada kakekku."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_009","src":"a38773fa6e4ab293","status":"draft","text":"Kau kembali. Katakan yang sebenarnya, pengelana─cucuku terlibat masalah apa?"}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_010","src":"cff5a57604ad3930","status":"draft","text":"Meminjamkan uang!? Dan pasti menipu orang sampai habis pel-nya. Ya dewa, kukira kami mendidiknya lebih baik dari itu."}
+{"key":"TEXT_KINGZE204_05143_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGZE204_05143_A1_000_000","src":"678487a5428d8011","status":"draft","text":"Bukan, kau salah paham. Dia menolong orang."}
+{"key":"TEXT_KINGZE204_05143_A1_000_001","src":"d4814e6a9ba55663","status":"draft","text":"Dia cuma mau meneruskan warisan orang tuanya."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_011","src":"34ab2c4666d4dffe","status":"draft","text":"Dia <italic(1)>menolong<italic(0)> orang dengan gil?"}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_012","src":"84b7d1f60a449d31","status":"draft","text":"Mereka berdua orang paling lembut hati yang pernah kukenal. Dan katamu dia ingin mengikuti jejak mereka?"}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_013","src":"e1fcb5e71753b996","status":"draft","text":"Kelihatannya kata-kata tak cukup untuk menggambarkan apa yang kausaksikan."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_014","src":"840cb277b3d7a18e","status":"draft","text":"Katamu dia ada di balai tari, 'kan?"}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_016","src":"343e636c4f68825a","status":"draft","text":"Sudah kuputuskan. Aku harus melihat dengan mata kepalaku sendiri, jadi orang seperti apa cucuku itu. Aku harus tahu dia baik-baik saja..."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_017","src":"b6b1d15ab817b9da","status":"draft","text":"Mestinya tak apa-apa kalau aku mengamati dari jauh. Tapi tulang tua ini tak lagi secepat dulu. Kau duluan saja. Aku menyusul di belakangmu."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_018","src":"6ae9ccb95902d246","status":"draft","text":"Aku butuh sedikit waktu untuk sampai ke balai tari, tapi aku pasti datang. Jangan khawatir."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_019","src":"5cf0dcbccd24253a","status":"draft","text":"Sudah bicara dengan Kakek?"}
+{"key":"TEXT_KINGZE204_05143_TAWMEZI_000_020","src":"1ef372fc00780c01","status":"draft","text":"Pertunjukannya sukses besar, dan itu juga berkat bantuan kalian. Ini─sesuai janji."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_021","src":"415e2684f536c4b2","status":"draft","text":"Ini jauh lebih banyak dari kesepakatan kita. Aku tak bisa menerimanya."}
+{"key":"TEXT_KINGZE204_05143_TAWMEZI_000_022","src":"c2358e4955468704","status":"draft","text":"Ah, jangan konyol. Malah aku berharap bisa memberi lebih."}
+{"key":"TEXT_KINGZE204_05143_TAWMEZI_000_023","src":"1164165affa63208","status":"draft","text":"Aku tak mungkin sanggup membeli obat dari Tuliyollal itu, dan aku sudah ikhlas menerima akibatnya. Kedengarannya memang suram..."}
+{"key":"TEXT_KINGZE204_05143_TAWMEZI_000_024","src":"a534157f1c20b0ce","status":"draft","text":"Tapi kau tak mau dengar. Kau meminjamiku uang untuk berobat, dan lihatlah aku sekarang, naik panggung lagi. Benar-benar mimpi yang jadi nyata!"}
+{"key":"TEXT_KINGZE204_05143_TAWMEZI_000_025","src":"4545daf3c1d87f7a","status":"draft","text":"Kau memberiku kesempatan hidup kedua, dan untuk itu aku berterima kasih selamanya."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_026","src":"ec620b423a3d4ae8","status":"draft","text":"Kurasa aku sudah cukup melihat."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_027","src":"7e522eedbc105d3b","status":"draft","text":"Kakek! Sedang apa di sini?"}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_028","src":"f387924cd60dbe00","status":"draft","text":"Aku ingin melihat cucuku tumbuh jadi orang baik macam apa, dan berkat kalian berdua, hatiku tenang."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_029","src":"2a07980a62608649","status":"draft","text":"Dendamku kepada para rentenir itu begitu besar, sampai aku langsung berprasangka buruk waktu mendengar pekerjaanmu. Aku jadi buta terhadap kebaikan yang bisa kaulakukan, dan orang-orang yang bisa kautolong. Seperti ibumu dulu menolongku dan ayahmu."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_030","src":"5305c6e1edbc5e5f","status":"draft","text":"Kau mengulurkan tangan kepada mereka yang berada di tepi jurang. Dan dengan penuh kehati-hatian, kau menarik mereka kembali."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_032","src":"2c17446b5a2ade38","status":"draft","text":"A... Aku rasa begitu..."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_033","src":"8ff75c81eed87b87","status":"draft","text":"Tapi maaf aku tak bicara lebih awal. Aku yakin Kakek bakal marah, dan aku tak tahu cara membicarakannya tanpa membuat Kakek kesal."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_034","src":"76198965227d595b","status":"draft","text":"Selalu saja memikirkan perasaan orang. Kota ini perlu lebih banyak orang seperti itu."}
+{"key":"TEXT_KINGZE204_05143_TOANZOHE_000_035","src":"0263bdce59a7d0a4","status":"draft","text":"Aku ingin mendengar lebih banyak soal pekerjaanmu, kalau boleh. Setelah kau selesai kerja hari ini, tentu saja."}
+{"key":"TEXT_KINGZE204_05143_TAWMEZI_000_036","src":"dac9778e40ae3e54","status":"draft","text":"Nah, urusan kita di sini sudah selesai, jadi jangan sampai aku menahan kalian! Sana, pakai kelebihan gil dariku itu untuk bersenang-senang di saloon."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_037","src":"5febc61d5cc69ddb","status":"draft","text":"Kau bersikeras supaya kusimpan, ya? Yah, kurasa aku dan Kakek memang harus banyak mengobrol."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_038","src":"c7745ec053cf00f5","status":"draft","text":"Kakek duluan saja ke saloon. Aku perlu bicara sebentar dengan <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_039","src":"1ce991646228a74b","status":"draft","text":"Sekali lagi, terima kasih atas semua bantuanmu. Aku kaget bukan main melihatmu di sini bersama Kakek, tapi aku senang akhirnya kami bisa bicara."}
+{"key":"TEXT_KINGZE204_05143_ZITEKKWA_000_040","src":"2052b498492c8a77","status":"draft","text":"Aku berutang besar kepadamu, <split(<string(gstr1)>, ,1)>, dan aku akan berusaha mati-matian untuk membalasnya suatu hari nanti. Kalau kau sampai kesulitan uang, semoga kau ingat untuk mencariku."}

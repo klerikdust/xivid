@@ -4521,7 +4521,7 @@
 {"key":"10804","src":"76ca02a9a38b1b98","status":"draft","text":"Kamu mendapat skor <if([lnum2>0],<kilo(lnum1,\\,)>\\(+<num(lnum2)>%\\),<kilo(lnum1,\\,)>)>."}
 {"key":"10805","src":"d360bfc53139681d","status":"draft","text":"Skormu berubah menjadi <if([lnum2>0],<num(lnum1)>\\(+<num(lnum2)>%\\),<num(lnum1)>)>."}
 {"key":"10806","src":"4f32a28372751be8","status":"draft","text":"Di sini kamu bisa menjalani berbagai stellar mission.<br>Selengkapnya ada di “<sheet(DescriptionString,1290,0,24)>” pada exotablet-mu."}
-{"key":"10807","src":"fff92a2d9502be75","status":"draft","text":"Moongate Hub mengeluarkan red alert, sehingga kamu bisa menjalani misi kritis.<br>Selengkapnya ada di “<sheet(DescriptionString,1315,0,24)>” pada exotablet-mu."}
+{"key":"10807","src":"fff92a2d9502be75","status":"draft","text":"Moongate Hub mengeluarkan red alert, sehingga kamu bisa menjalani critical mission.<br>Selengkapnya ada di “<sheet(DescriptionString,1315,0,24)>” pada exotablet-mu."}
 {"key":"10810","src":"618491521fa7b432","status":"draft","text":"Berkat kontribusimu untuk misi eksplorasi, kamu kini bisa memakai Cosmoliner.<br>Selengkapnya ada di “<sheet(DescriptionString,1306,0,24)>” pada exotablet-mu."}
 {"key":"10811","src":"77660b6ae013cc67","status":"draft","text":"Berkat kontribusimu, hologram Starward Standings kini berdiri di Moongate Hub.<br>Selengkapnya ada di “<sheet(DescriptionString,1300,0,24)>” pada exotablet-mu."}
 {"key":"10815","src":"cd8795f0c0fa5373","status":"draft","text":"Misi berurutan kini tersedia lewat jendela Stellar Missions."}
@@ -4674,7 +4674,7 @@
 {"key":"11026","src":"62bbb5239d2a1a32","status":"draft","text":"Martial Memories: Semua tujuan dalam kategori <string(lstr1)> selesai!"}
 {"key":"11027","src":"4c8f0bea7ce716b8","status":"draft","text":"Kamu tidak terpilih untuk memasuki Forked Tower: Magic."}
 {"key":"11028","src":"fbc9503c8500acc2","status":"draft","text":"Serbuk sarinya memancing serangga berbisa..."}
-{"key":"11029","src":"a18601ceee134b21","status":"draft","text":"Knowledge crystal terisi penuh dengan martial memories!"}
+{"key":"11029","src":"a18601ceee134b21","status":"draft","text":"Knowledge crystal terisi penuh dengan kenangan bertarung!"}
 {"key":"11030","src":"06decd9ef42fa4e0","status":"draft","text":"“<sheet(DescriptionString,1654,0,23)>” ditambahkan ke panduan Occult Crescent."}
 {"key":"11031","src":"c8f92896ef36d9be","status":"draft","text":"“<sheet(DescriptionString,1657,0,23)>” ditambahkan ke panduan Occult Crescent."}
 {"key":"11033","src":"f7bab7ba44bb61f6","status":"draft","text":"“<sheet(DescriptionString,1659,0,23)>” ditambahkan ke panduan Occult Crescent."}
@@ -4846,8 +4846,8 @@
 {"key":"11330","src":"7fb1b079688bfcb2","status":"draft","text":"Misi dibatalkan. Gold count-mu di bintang ini direset."}
 {"key":"11331","src":"82e9031b5a36640a","status":"draft","text":"Kamu mendapat <if([lnum1>1],<kilo(lnum1,\\,)><if([lnum3>0],\\(+<num(lnum3)>\\),)> <ennoun(Item,3,lnum2,1,1)>,<ennoun(Item,3,lnum2,1,1)>)>."}
 {"key":"11333","src":"053c04fea64c34a0","status":"draft","text":"Multihook menarik ikan tambahan!"}
-{"key":"11334","src":"8b1f045edddc20d2","status":"draft","text":"Red alert telah dikeluarkan, dan misi kritis kini tersedia.<br>Misi ini bisa dijalani lewat bagian Stellar Missions di exotablet."}
-{"key":"11335","src":"c23ff9157e82b3e6","status":"draft","text":"Red alert sedang berlaku, dan misi kritis tersedia saat ini.<br>Misi ini bisa dijalani lewat bagian Stellar Missions di exotablet."}
+{"key":"11334","src":"8b1f045edddc20d2","status":"draft","text":"Red alert telah dikeluarkan, dan critical mission kini tersedia.<br>Misi ini bisa dijalani lewat bagian Stellar Missions di exotablet."}
+{"key":"11335","src":"c23ff9157e82b3e6","status":"draft","text":"Red alert sedang berlaku, dan critical mission tersedia saat ini.<br>Misi ini bisa dijalani lewat bagian Stellar Missions di exotablet."}
 {"key":"11336","src":"ce1501677f404754","status":"draft","text":"Kamu mendapat <ennoun(EventItem,3,lnum2,1,1)>! Gunakan untuk memasok aether ke <ennoun(EObj,3,lnum1,1,1)>."}
 {"key":"11337","src":"43a00bb3d9603ccd","status":"draft","text":"<head(<ennoun(EObj,3,lnum1,1,1)>)> telah menyerap <ennoun(EventItem,3,lnum2,1,1)>! Cari <ennoun(EObj,3,lnum3,1,1)> untuk mendapat lagi!"}
 {"key":"11339","src":"7a8865a89533e017","status":"draft","text":"Gunakan aetheric stimulant untuk memulihkan kristal yang memudar."}

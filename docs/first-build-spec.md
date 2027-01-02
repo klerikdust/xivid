@@ -192,7 +192,26 @@ And outside the quests:
 | Duty actions | 93 |
 | Sightseeing log | 92 |
 
-The lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and the older texts that name one of these quests now use its Indonesian title. The quests of Cosmic Exploration carry the tag of Endwalker and are translated; the lists of its missions and windows belong to Dawntrail and are not.
+The lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and the older texts that name one of these quests now use its Indonesian title. The quests of Cosmic Exploration carry the tag of Endwalker and are translated; the lists of its missions and windows belong to Dawntrail (see there).
+
+### Dawntrail
+
+Dawntrail is complete in the same way, from 7.0 to the game version of 2026.11.25, as drafts. 572 quests, besides those that start in the lands of older expansions (see below):
+
+| Group | Quests | Lines | English words |
+|---|---|---|---|
+| Main story | 138 | 11,330 | 184,700 |
+| Chronicles of a New Era (The Arcadion, Echoes of Vana'diel) | 28 | 2,491 | 47,900 |
+| Side stories (Hildibrand, phantom weapons, Occult Crescent, Cosmic Exploration, collaborations) | 41 | 3,360 | 64,400 |
+| Class and job quests (role quests, viper, pictomancer, beastmaster, Wachumeqimeqi) | 76 | 5,980 | 122,800 |
+| Allied societies (Pelupelu, Mamool Ja, Yok Huy and their shared quests) | 104 | 3,808 | 83,100 |
+| Sidequests | 179 | 5,828 | 123,500 |
+| Quests the journal does not list | 6 | 74 | 1,600 |
+| **Total** | **572** | **32,871** | **627,800** |
+
+And outside the quests, 23,545 lines: NPC talk, services, shouts and speech balloons (8,997), subtitles of voiced cutscenes (5,379), the missions, windows and announcements of Cosmic Exploration, the lore and jobs of the Occult Crescent, talk and objectives in duties (2,294), items and fish (819), help pages (645), the list of quests in the Unending Journey (567), FATEs (457), the texts of the beastmaster (327), duty actions (272), levequests (190), the sightseeing log (90) and the Unending Codex.
+
+The lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and the older texts that name one of these quests now use its Indonesian title. The plugin reads lists without an entry of their own in `Packs/Corpus.cs` as texts of the interface, so Cosmic Exploration (`WKS*`), the Occult Crescent (`MKD*`) and the beastmaster (`XBM*`) needed no change there.
 
 ### Later quests in finished lands
 
@@ -204,14 +223,15 @@ And 23 later quests start in Norvrandt, 1,802 lines under `corpus/ew` and `corpu
 
 In the lands of Endwalker, 13 quests of Dawntrail start, 1,024 lines under `corpus/dt`: the role quests in Thavnair, a quest at the start of its main story and four after it, and three of the variant dungeons. The subtitles of their voiced cutscenes are 312 lines more.
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 419,830 lines in 350 packs.
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 476,230 lines in 388 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of Dawntrail, apart from the quests that start in the lands of the older expansions. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward, Stormblood, Shadowbringers, Endwalker and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward, Stormblood, Shadowbringers and Endwalker are packs of their own;
-- large separate features of Dawntrail, such as the missions and windows of Cosmic Exploration;
+- short calls, sounds, names and notes of the developers that are the same in Indonesian or never seen;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.
+
+The packs follow the expansions. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of the later expansions are packs of their own.
 
 ## Switches
 

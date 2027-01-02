@@ -1,0 +1,19 @@
+{"key":"TITLE","src":"8b99973068577277","status":"draft","text":" Pandangan yang Tersuling"}
+{"key":"TEXT_KINGZE008_05126_SEQ_00","src":"0487d6dca64af666","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Dari semua keahlianmu, pengetahuan soal kilang ceruleum mungkin yang paling tak kamu sangka akan diuji."}
+{"key":"TEXT_KINGZE008_05126_TODO_00","src":"314c6b3ced23f32d","status":"draft","text":"Pergi ke tempat yang ditentukan dan periksa kilang ceruleum."}
+{"key":"TEXT_KINGZE008_05126_TODO_01","src":"7e3f0560aaff307e","status":"draft","text":"Bicara dengan Kepayuwte."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_000","src":"834d337563a2d682","status":"draft","text":"Salam. Kelihatan kalau kau bukan orang sini, dan itu malah bagus."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_001","src":"c8700cd9e2166b73","status":"draft","text":"Kau dari seberang lautan, 'kan? Kutebak nggak terlalu jauh dari tempat lahir teknologi ceruleum. Kebetulan ada sedikit pekerjaan yang harus diurus, dan kaulah calon paling cocok."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_003","src":"e96d5263500a135f","status":"draft","text":"Begini, kami punya banyak peralatan yang menyedot atau memakai ceruleum, tapi sebagian besar baru dibangun beberapa tahun lalu. Dibanding orang sini, orang yang tumbuh besar di dekat mesin macam ini pasti bisa menemukan segala cacatnya. Bisa kauperiksa sebentar?"}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_004","src":"8f13efd66e36dc71","status":"draft","text":"Di sini, merawat peralatan itu urusan hidup dan mati, jadi nggak usah sungkan-sungkan kalau mau mengkritik!"}
+{"key":"TEXT_KINGZE008_05126_SYSTEM_000_100","src":"093e486720367058","status":"draft","text":"Periksa kilang ceruleum dan cari cacatnya. Bidik bagian tertentu, lalu periksa dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_005","src":"2c62e93aff050e8e","status":"draft","text":"Jadi? Bagaimana pemeriksaannya? Nggak usah ditutup-tutupi!"}
+{"key":"TEXT_KINGZE008_05126_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGZE008_05126_A1_000_001","src":"4807113d54bb7a12","status":"draft","text":"Pompa menara bor mungkin perlu diperbaiki beberapa tahun lagi."}
+{"key":"TEXT_KINGZE008_05126_A1_000_002","src":"a7cbd692b199f87f","status":"draft","text":"Katup pembuang gas berlebih bekerja dengan baik."}
+{"key":"TEXT_KINGZE008_05126_A1_000_003","src":"cf2f5a08a0f46ea1","status":"draft","text":"Sebaiknya jangan simpan ceruleum dalam tong kayu."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_006","src":"0b70e70257dad3fc","status":"draft","text":"Aku mengerti...semua bagian yang bergerak memang pasti aus. Walau sekarang kelihatan baik-baik saja, besar kemungkinan rusak nanti."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_007","src":"f448f64bfd7a44ff","status":"draft","text":"Syukurlah. Mengingat susahnya membangun semua ini, aku senang katupnya belum perlu diperbaiki."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_008","src":"a94c2f8ccb6773cd","status":"draft","text":"Kau benar, tongnya memang terlalu berat. Ceruleum olahan kami diangkut dengan rroneek, jadi makin ringan tongnya, makin ringan pula beban mereka."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_009","src":"518b0807147de50f","status":"draft","text":"Pokoknya, aku senang sudah minta bantuanmu! Sekarang tinggal menjalankan saranmu."}
+{"key":"TEXT_KINGZE008_05126_KEPAYUWTE_000_010","src":"dbcdd2d174e72feb","status":"draft","text":"Berat mengakuinya, tapi kami masih harus banyak belajar soal merawat dan menyempurnakan peralatan. Tapi berkat kau, kami selangkah lebih dekat untuk jadi sebaik yang kami bisa. Sering-sering mampir, ya?"}

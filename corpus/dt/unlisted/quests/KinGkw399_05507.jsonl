@@ -1,0 +1,14 @@
+{"key":"TEXT_KINGKW399_05507_SYSTEM_000_000","src":"90d97dc96abb0ab2","status":"draft","text":"Brigid bisa menyesuaikan ulang atribut phantom weapon-mu."}
+{"key":"TEXT_KINGKW399_05507_BRIGID_000_001","src":"0fb5db07bd0e15fb","status":"draft","text":"Apakah Anda ingin mengubah atribut phantom weapon Anda? Tugas yang cukup mudah, asalkan bahannya memadai."}
+{"key":"TEXT_KINGKW399_05507_Q1_000_100","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_KINGKW399_05507_A1_000_100","src":"d7ac65cd241b5311","status":"draft","text":"Sesuaikan ulang atribut phantom weapon."}
+{"key":"TEXT_KINGKW399_05507_A2_000_100","src":"74954b0a2daf5de4","status":"draft","text":"Pelajari penyesuaian ulang atribut phantom weapon."}
+{"key":"TEXT_KINGKW399_05507_A3_000_100","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_KINGKW399_05507_SYSTEM_000_010","src":"bd971be4617e9970","status":"draft","text":"Tiga atribut yang kamu tambahkan pada phantom weapon-mu bisa dipilih ulang atau diseimbangkan ulang. Seperti pada peningkatan awal, salah satu atribut akan bernilai lebih rendah daripada dua lainnya."}
+{"key":"TEXT_KINGKW399_05507_SYSTEM_000_011","src":"6517446a3556876f","status":"draft","text":"Setelah nilainya kamu sesuaikan seperti yang kamu inginkan, pilih “Konfirmasi” untuk menetapkan keputusanmu."}
+{"key":"TEXT_KINGKW399_05507_SYSTEM_000_012","src":"66fe477391faec09","status":"draft","text":"Mengatur ulang atribut weapon membutuhkan satu bongkah ecliptic arcanite lagi, jadi pertimbangkan pilihanmu baik-baik."}
+{"key":"TEXT_KINGKW399_05507_BRIGID_000_020","src":"a456654333ec9273","status":"draft","text":"Saya memerlukan sebongkah ecliptic arcanite untuk penyesuaian ulang ini. Pengadaannya saya serahkan kepada tangan Anda yang cakap."}
+{"key":"TEXT_KINGKW399_05507_SYSTEM_000_021","src":"78240f60d05532f4","status":"draft","text":"Ecliptic arcanite bisa didapat dari Ermina di phantom village."}
+{"key":"TEXT_KINGKW399_05507_BRIGID_000_030","src":"ea38d0a51aa1639d","status":"draft","text":"Sayangnya, proses ini dirancang khusus untuk phantom weapon. Bolehkah saya meminta Anda memakai weapon yang sesuai sebelum kita mulai?"}
+{"key":"TEXT_KINGKW399_05507_BRIGID_000_040","src":"fa9bf1c80af1c0b4","status":"draft","text":"Penyesuaian ulang yang sepenuhnya berhasil! Tentu saja, kalau kelak Anda ingin menjajaki susunan yang sedikit berbeda, Anda tinggal meminta."}
+{"key":"TEXT_KINGKW399_05507_SYSTEM_000_106","src":"ced937c0a6170cab","status":"draft","text":"Phantom weapon-mu (<if([gnum68<8],<sheet(ClassJob,gnum68,0)>,<if([gnum68>18],<sheet(ClassJob,gnum68,0)>,)>)>) telah disesuaikan ulang."}

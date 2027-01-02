@@ -1,0 +1,29 @@
+{"key":"TITLE","src":"589367bb875f33ca","status":"draft","text":"Pertama-tama, Seorang Ayah"}
+{"key":"TEXT_KINGMB104_04883_SEQ_00","src":"016bd22b7db68e1f","status":"draft","text":"Wuk Lamat perlu mampir ke istana."}
+{"key":"TEXT_KINGMB104_04883_SEQ_01","src":"cd6324d810ec472d","status":"draft","text":"Wuk Lamat berangkat ke Vollok Shoonsa, dan kamu bebas melakukan apa saja. Namun, sarannya untuk kembali ke For'ard Cabins dan beristirahat sejenak terdengar sangat menggoda..."}
+{"key":"TEXT_KINGMB104_04883_SEQ_02","src":"77732412274f38b4","status":"draft","text":"Kamu kembali ke kabin dan mendapati seorang prajurit Landsguard menunggu kedatanganmu. Rupanya sang Dawnservant memanggilmu ke istana, dan kamu harus melapor kepada penjaga gerbang di luar Sunperch."}
+{"key":"TEXT_KINGMB104_04883_SEQ_03","src":"44c577c37a145362","status":"draft","text":"Mengikuti saran prajurit itu, kamu memenuhi panggilan dengan perlengkapan tempur. Namun, untuk apa persiapan semacam itu diperlukan?"}
+{"key":"TEXT_KINGMB104_04883_SEQ_04","src":"9b4190515a33a350","status":"draft","text":"Begitu kamu memasuki Sunperch, Gulool Ja Ja segera menjelaskan bahwa panggilannya adalah ajakan berduel. Kamu bertarung melawan Mamool Ja bertubuh raksasa itu, dan pukulannya yang kuat serta secepat ular berbisa membuatmu terus siaga, sampai dia akhirnya puas dengan kemampuanmu. Terkesan oleh kepiawaianmu bertempur, sang Dawnservant mengakhiri duel itu dengan permintaan tulus seorang ayah agar kamu menjaga putrinya. Saat itulah Wuk Lamat datang. Dia mengomeli Gulool Ja Ja karena mencuri jagoannya, lalu meninggalkan ruang takhta bersamamu."}
+{"key":"TEXT_KINGMB104_04883_SEQ_05","src":"b446f545ca846f0e","status":"draft","text":"Kesal dengan ulah ayahnya, Wuk Lamat bertanya-tanya apakah Gulool Ja Ja merepotkanmu dengan hal lain selain duel─pertanyaan yang kamu tepis dengan jawaban seadanya. Namun, permohonan sang Dawnservant terus terngiang di benakmu saat kamu menemani Third Promise melanjutkan perjalanannya."}
+{"key":"TEXT_KINGMB104_04883_TODO_00","src":"bbd527cb157d7650","status":"draft","text":"Bicara dengan Peshekwa."}
+{"key":"TEXT_KINGMB104_04883_TODO_01","src":"7d6cb4e6b950fcab","status":"draft","text":"Bicara dengan Sunperch guard."}
+{"key":"TEXT_KINGMB104_04883_TODO_02","src":"7d6cb4e6b950fcab","status":"draft","text":"Bicara dengan Sunperch guard."}
+{"key":"TEXT_KINGMB104_04883_TODO_03","src":"954a3c80753f45ce","status":"draft","text":"Bicara dengan Wuk Lamat."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_002","src":"c8759dc0fe6eb117","status":"draft","text":"Nah, ada beberapa hal yang harus kuurus di istana."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_003","src":"24dec20b7fb77b10","status":"draft","text":"Kau bebas menghabiskan waktu sesukamu, tapi saranku, kembalilah ke kabin."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_004","src":"844a097fa3d000e1","status":"draft","text":"Pahlawan pun perlu istirahat, dan perjalanan kita masih panjang!"}
+{"key":"TEXT_KINGMB104_04883_MESSENGER04883_000_010","src":"01efd1f9fbaa29f0","status":"draft","text":"Akhirnya..."}
+{"key":"TEXT_KINGMB104_04883_PESHEKWA_000_011","src":"2f8607883a6115de","status":"draft","text":"Selamat datang kembali, <if(gnum4,Nona,Tuan)>. Seorang kurir Landsguard sudah menunggu Anda dengan gelisah."}
+{"key":"TEXT_KINGMB104_04883_MESSENGER04883_100_012","src":"e6aa0b6eeaf0bd53","status":"draft","text":"Anda <split(<string(gstr1)>, ,1)> dari rombongan Third Promise? Saya sudah mencari Anda ke seluruh penjuru kota."}
+{"key":"TEXT_KINGMB104_04883_MESSENGER04883_000_012","src":"3e3525a25279a082","status":"draft","text":"Sang Dawnservant memanggil Anda ke istana. Silakan melapor kepada penjaga gerbang di luar Sunperch secepat mungkin."}
+{"key":"TEXT_KINGMB104_04883_MESSENGER04883_000_013","src":"f3a1d846879e1370","status":"draft","text":"Oh, satu hal lagi: jangan ceritakan kunjungan ini kepada Wuk Lamat."}
+{"key":"TEXT_KINGMB104_04883_GATEKEEPER4883_000_021","src":"21ad4ef573f08320","status":"draft","text":"Sang Dawnservant menunggu Anda di dalam. Saya tidak diberi tahu alasan pertemuan ini, tetapi soal pakaian, saya sarankan perlengkapan tempur lengkap."}
+{"key":"TEXT_KINGMB104_04883_SYSTEM_000_030","src":"eb3e191bc563d0f1","status":"draft","text":"Kamu harus menjadi Disciple of War atau Magic level 92 ke atas untuk melanjutkan."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_040","src":"5c70dfcd6ff92435","status":"draft","text":"Kalau menuruti maunya, Papa akan terus berduel sampai hari kematiannya."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_041","src":"8c294e31754bff9d","status":"draft","text":"Sampai sekarang pun, cuma tiga orang yang kutahu tak perlu digotong setelah bertarung dengannya: Zoraal Ja, kawanmu si pengguna tombak, Estinien, dan kau sendiri."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_042","src":"d6e66d84d8c133dd","status":"draft","text":"Kau memang sehebat reputasimu yang menakutkan itu!"}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_043","src":"e85181641852bef4","status":"draft","text":"Tapi aku penasaran. Apa Papa meminta hal lain darimu?"}
+{"key":"TEXT_KINGMB104_04883_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_KINGMB104_04883_A1_000_001","src":"6db1fefef7fc73e5","status":"draft","text":"Cuma satu permintaan kecil."}
+{"key":"TEXT_KINGMB104_04883_A1_000_002","src":"1469062f27fb207a","status":"draft","text":"Cuma lawan latih tanding."}
+{"key":"TEXT_KINGMB104_04883_WUKLAMAT_000_045","src":"a4f07b5d63b9208c","status":"draft","text":"Yah, kalau cuma itu, sih..."}
