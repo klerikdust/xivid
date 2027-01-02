@@ -1,0 +1,25 @@
+{"key":"TITLE","src":"6e67271f6358940f","status":"draft","text":" Tanda Persahabatan"}
+{"key":"TEXT_BANQIQ108_03813_SEQ_00","src":"64044fc12ff6b6a7","status":"draft","text":"Qhoterl Pasol tahu bahwa satu atau tiga hadiah tak pernah salah.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANQIQ108_03813_TODO_00","src":"34efe7228e1ec765","status":"draft","text":"Antarkan perhiasan giok kepada penghuni Fanow."}
+{"key":"TEXT_BANQIQ108_03813_TODO_01","src":"86ab2b5e03a51366","status":"draft","text":"Lapor kepada Qhoterl Pasol."}
+{"key":"TEXT_BANQIQ108_03813_QHOTERLPASOL_000_000","src":"b29c9ea1861cf27d","status":"draft","text":"Dalam salah satu penjelajahan kami belakangan ini, kami menemukan beberapa perhiasan giok yang cantik. Setiap batunya berukir gambar Viis, tanda bahwa itu peninggalan Kekaisaran Ronka."}
+{"key":"TEXT_BANQIQ108_03813_QHOTERLPASOL_100_001","src":"f61cae50a5bb3315","status":"draft","text":"Sebagai tanda persahabatan, aku berniat menghadiahkannya kepada warga Fanow, tapi kurasa hadiah itu akan jauh lebih bermakna kalau datang darimu, sang sekutu Ronka."}
+{"key":"TEXT_BANQIQ108_03813_QHOTERLPASOL_000_001","src":"b1946948d1005979","status":"draft","text":"Aku akan sangat berterima kasih kalau kau mau mengantarkan ketiga perhiasan ini menggantikanku, <if(gnum4,Nona,Tuan)> yang budiman."}
+{"key":"TEXT_BANQIQ108_03813_TILMET_000_010","src":"fe44315ae6878d5d","status":"draft","text":"Salam, sekutu Ronka. Ada yang kauperlukan? ...Hadiah untukku, katamu?"}
+{"key":"TEXT_BANQIQ108_03813_TILMET_000_020","src":"6871640cb0a5497c","status":"draft","text":"Wah, ini sungguh kejutan. Di masa kekaisaran, perhiasan giok seperti ini melambangkan keperkasaan sihir."}
+{"key":"TEXT_BANQIQ108_03813_TILMET_000_021","src":"8140600fc940e723","status":"draft","text":"Ini benda yang sangat dihargai, dan aku merasa terhormat menerimanya. Sampaikan salamku kepada kawan-kawan Qitari kami."}
+{"key":"TEXT_BANQIQ108_03813_TILMET_000_030","src":"209cc200deadc280","status":"draft","text":"Oh, satu perhiasan lagi? Entah apa jasaku sampai pantas menerima kebaikan seperti ini, tapi aku tetap berterima kasih."}
+{"key":"TEXT_BANQIQ108_03813_OLMET_000_040","src":"b3647040ae124fed","status":"draft","text":"Senang berjumpa, sekutu yang terhormat. Apa yang membawamu ke Fanow hari ini?"}
+{"key":"TEXT_BANQIQ108_03813_OLMET_000_050","src":"7a6aa6afb8c61565","status":"draft","text":"...Hm. Kalau aku tak keliru, perhiasan ini dibuat di zaman kuno untuk memperingati persahabatan antara kaum kami dan kaum Qitari."}
+{"key":"TEXT_BANQIQ108_03813_OLMET_000_051","src":"da793d20b4356626","status":"draft","text":"Pola pusaran yang melingkari sosok Viis ini melambangkan keabadian─pasti sebuah doa bagi kerukunan yang langgeng."}
+{"key":"TEXT_BANQIQ108_03813_OLMET_000_052","src":"714704d0e5a62842","status":"draft","text":"Hadiah ini tak kurang dari sepotong sejarah, dan aku sungguh berterima kasih. Terima kasihku yang tulus untuk kawan-kawan Qitari kami."}
+{"key":"TEXT_BANQIQ108_03813_OLMET_000_060","src":"0deafc095427a9fc","status":"draft","text":"Oh, kau ingin memberiku satu lagi? Mana mungkin kutolak kemurahan hati kawan-kawan Qitari kami. Terima kasih."}
+{"key":"TEXT_BANQIQ108_03813_SHOINA_000_070","src":"8402123cbae0e792","status":"draft","text":"Hm? Kau punya sesuatu untukku, katamu?"}
+{"key":"TEXT_BANQIQ108_03813_SHOINA_000_080","src":"a974b75e9cd58d90","status":"draft","text":"Wah, perhiasan ini cantik sekali. Memandangnya saja membuatku merasa lebih dekat dengan para leluhur kami."}
+{"key":"TEXT_BANQIQ108_03813_SHOINA_000_081","src":"34c33f119b0eeffd","status":"draft","text":"Sampaikan terima kasihku kepada kaum Qitari, dan katakan bahwa mereka boleh memanggilku kapan pun mereka membutuhkan."}
+{"key":"TEXT_BANQIQ108_03813_SHOINA_000_090","src":"04982a9848c2bdf0","status":"draft","text":"Oh, satu lagi perhiasan cantik ini. Sampaikan terima kasihku kepada kaum Qitari, dan katakan bahwa mereka boleh memanggilku kapan pun mereka membutuhkan."}
+{"key":"TEXT_BANQIQ108_03813_TILMET_000_100","src":"2632336d66a11d17","status":"draft","text":"Aku merasa terhormat atas hadiah ini. Sampaikan salamku kepada kawan-kawan Qitari kami."}
+{"key":"TEXT_BANQIQ108_03813_OLMET_000_101","src":"901f29b0430a4682","status":"draft","text":"Hadiah ini tak kurang dari sepotong sejarah. Terima kasihku yang tulus untuk kawan-kawan Qitari kami."}
+{"key":"TEXT_BANQIQ108_03813_SHOINA_000_102","src":"34c33f119b0eeffd","status":"draft","text":"Sampaikan terima kasihku kepada kaum Qitari, dan katakan bahwa mereka boleh memanggilku kapan pun mereka membutuhkan."}
+{"key":"TEXT_BANQIQ108_03813_QHOTERLPASOL_000_110","src":"7ca0d8de016421bc","status":"draft","text":"Ah, selamat datang kembali, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>. Boleh kutahu bagaimana perhiasannya diterima?"}
+{"key":"TEXT_BANQIQ108_03813_QHOTERLPASOL_000_111","src":"d12b6b2e4a15f39a","status":"draft","text":"...Hebat, hebat. Kalau kami kebetulan menggali lebih banyak lagi, pasti akan kujadikan hadiah juga."}

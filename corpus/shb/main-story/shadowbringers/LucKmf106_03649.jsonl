@@ -1,0 +1,59 @@
+{"key":"TITLE","src":"9601e80a44f4999a","status":"draft","text":"Kota Kaum Purba"}
+{"key":"TEXT_LUCKMF106_03649_SEQ_00","src":"67600ea1a5baed2b","status":"draft","text":"Y'shtola tampak tenggelam dalam pikiran."}
+{"key":"TEXT_LUCKMF106_03649_TODO_00","src":"aeb0b1f6f5cfdbee","status":"draft","text":"Bicara dengan Y'shtola."}
+{"key":"TEXT_LUCKMF106_03649_TODO_01","src":"bcad78c9e59a1586","status":"draft","text":"Amati Ondo Cups dari titik pengamatan."}
+{"key":"TEXT_LUCKMF106_03649_TODO_02","src":"299718e13270d5f3","status":"draft","text":"Gunakan mythril knife untuk mengambil kerikan dari dinding sisa bangunan."}
+{"key":"TEXT_LUCKMF106_03649_TODO_03","src":"aeb0b1f6f5cfdbee","status":"draft","text":"Bicara dengan Y'shtola."}
+{"key":"TEXT_LUCKMF106_03649_TODO_04","src":"f934237ace5cb69b","status":"draft","text":"Temukan bangunan yang mirip dengan gambar di salinan mural Qitana Ravel, lalu amati dari titik pengamatan."}
+{"key":"TEXT_LUCKMF106_03649_TODO_05","src":"aeb0b1f6f5cfdbee","status":"draft","text":"Bicara dengan Y'shtola."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_000","src":"8c15e2c6caca1476","status":"draft","text":"...Ah, <split(<string(gstr1)>, ,1)>. Ada hal penting yang kauketahui?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_001","src":"75bc2abcc6a5dd95","status":"draft","text":"Menarik...dan justru keterangan semacam itulah yang kuharapkan."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_002","src":"d705108de2cae6f6","status":"draft","text":"Malah, kalau kau ada waktu, aku ingin meminjam matamu untuk memastikan teori yang sedang kususun. Ayo."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_010","src":"f6c22068e3683fac","status":"draft","text":"Nah, ada dua tugas yang kuminta darimu."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_011","src":"5bcfe9c87ddf2776","status":"draft","text":"Yang pertama, amati bangunan-bangunan yang mengelilingi permukiman Ondo, dan perhatikan ciri-cirinya yang paling menonjol."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_012","src":"074c710569779356","status":"draft","text":"Yang kedua, pakailah pisau ini untuk mengambil kerikan dari salah satu dinding yang tersisa."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_013","src":"4fb01eeb42999fdb","status":"draft","text":"Lakukan seteliti mungkin. Aku akan menunggu hasil penyelidikanmu di sini."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_020","src":"42524dfb095bd716","status":"draft","text":"Aneh juga berada di sini, di dasar laut. Rasanya sudah seumur hidup yang lalu kita berdiri di antara pepohonan Rak'tika..."}
+{"key":"TEXT_LUCKMF106_03649_SYSTEM_000_030","src":"e495c0f560b2ebec","status":"draft","text":"Amati bangunan-bangunan di Ondo Cups untuk mencari ciri yang menonjol. Kamu bisa menggerakkan kamera serta memperbesar dan memperkecil tampilan. Bidik sebuah bangunan dan periksa dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_LUCKMF106_03649_SYSTEM_000_040","src":"9ba57ca7163cebe9","status":"draft","text":"Kamu menekankan ujung pisau ke dinding, tetapi sekuat apa pun kamu menekan, tak secuil pun batu terlepas."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_050","src":"37946c24bc76ca6b","status":"draft","text":"Jadi, apa yang kautemukan?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_051","src":"c42e0c6ef599df5c","status":"draft","text":"Ya, aku setuju, jendelanyalah yang paling menonjol. Rupanya bangunan-bangunan itu tampak sama di matamu dan di mataku..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_052","src":"4def039b65846b46","status":"draft","text":"Dan katamu, dindingnya bahkan tak tergores? Padahal kau sudah mengerahkan seluruh tenagamu?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_053","src":"a7eeb640796796fc","status":"draft","text":"<split(<string(gstr1)>, ,1)>, ke mana pun aku menoleh di tempat ini, pandanganku tertarik pada bahan-bahan ganjil yang tak kuketahui namanya."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_054","src":"4fd9851612a2d714","status":"draft","text":"Bangunan yang kuminta kauselidiki itu contoh terbaiknya. Kelihatannya terbuat dari batu biasa, tapi percayalah, sama sekali bukan..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_055","src":"4dafab8e89f5053a","status":"draft","text":"Kalau harus menjelaskannya, aku akan menyebutnya gabungan sifat beberapa mineral, dipadukan menjadi bahan dengan ketahanan yang tiada tara."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_056","src":"ca6cccd868b50cfd","status":"draft","text":"Bahkan Kekaisaran Ronka, yang dulu kekuatan terbesar di Norvrandt, tak pernah menghasilkan apa pun yang mendekati kesempurnaan ini."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_057","src":"3289e58fef4bc2c4","status":"draft","text":"Tapi kalau bukan orang Ronka, lalu siapa? Siapakah kaum purba yang menurut kaum Ondo membangun tempat suci mereka?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_058","src":"e45e70e546d8a393","status":"draft","text":"Kuduga jawabannya terletak pada alasan Emet-Selch mengundurkan diri ke Tempest ini."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_059","src":"598d2a6fff948d31","status":"draft","text":"Mungkin dia sekadar ingin menyingkir ke tempat yang sulit dijangkau makhluk fana...tapi tempat terpencil semacam itu banyak. Kenapa justru di sini?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_060","src":"b8058b5f968f31d9","status":"draft","text":"Emet-Selch setia pada perannya, jadi boleh kita anggap pilihan markasnya melayani rencana para Ascian dengan cara tertentu."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_061","src":"5fecef228fab39b3","status":"draft","text":"Atau barangkali...tempat ini lebih berharga baginya daripada tempat mana pun."}
+{"key":"TEXT_LUCKMF106_03649_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKMF106_03649_A1_000_001","src":"48af550230bcc9cd","status":"draft","text":"Maksudmu ini dibangun para Ascian purba...?"}
+{"key":"TEXT_LUCKMF106_03649_A1_000_002","src":"946e5974d0fe4687","status":"draft","text":"Mungkinkah tempat ini memberi Emet-Selch kekuatan?"}
+{"key":"TEXT_LUCKMF106_03649_A1_000_003","src":"b08f9e8065455ddd","status":"draft","text":"Aku tak bisa memastikan..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_062","src":"48cb94a666fcf5a4","status":"draft","text":"Itulah teoriku, bahwa bangunan ini peninggalan zaman sebelum sejarah─dari sebuah bintang yang masih utuh, belum terpecah."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_063","src":"59ff0db1db6d5cd4","status":"draft","text":"Itu juga yang mula-mula kupikirkan. Tapi sehebat apa pun bahannya, reruntuhan tetaplah reruntuhan. Takkan menentukan hasil sebuah pertempuran."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_064","src":"6abce4e3aefb2546","status":"draft","text":"Dan itu membawaku pada teori kedua: bahwa dia punya hubungan lain yang lebih pribadi dengan tempat ini. Bagaimana kalau bangunan ini peninggalan zaman sebelum sejarah─dari sebuah bintang yang masih utuh, belum terpecah?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_065","src":"7f0fc9578116bbf0","status":"draft","text":"Menurut teoriku, bangunan ini peninggalan zaman sebelum sejarah─dari sebuah bintang yang masih utuh, belum terpecah."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_066","src":"70521ff0af5994c1","status":"draft","text":"Di Source, jejak seperti ini pasti sudah musnah oleh Umbral Calamity yang datang silih berganti, tapi di First sini mungkin tetap tak tersentuh selama ribuan tahun..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_067","src":"a798c5c7cc18627a","status":"draft","text":"...Salinan mural di Qitana Ravel. Almet memberikannya kepadaku waktu aku berkunjung ke Fanow, setelah kemenangan kita di Kholusia."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_068","src":"ff665596bc1f6f2a","status":"draft","text":"Ini, di adegan pertama...<br>Menurut kata-kata Emet-Selch sendiri, inilah kota dari masa yang teramat silam dan bencana yang menimpanya."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_069","src":"c54e58c4a715b0be","status":"draft","text":"Gambarnya memang sangat disederhanakan, tapi kaulihat kemiripan menara-menaranya dengan yang baru saja kauamati?"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_070","src":"2f985d1c913e936f","status":"draft","text":"Kurasa kita sudah dekat dengan kebenaran. Mari kita cari menara lain di sekitar sini─yang cukup mirip dengan gambarnya untuk menghapus segala keraguan."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_071","src":"07210e59a614dd53","status":"draft","text":"Dari yang kulihat, di timur hanya ada pasir dan pasir lagi, dan di selatan tak ada bangunan semacam itu. Kusarankan kita mencoba peruntungan lebih jauh ke barat laut."}
+{"key":"TEXT_LUCKMF106_03649_SYSTEM_000_072","src":"ab1acb67d64156ef","status":"draft","text":"Kamu bisa melihat mural Qitana Ravel kapan saja selama quest ini dengan menggunakan item terkait di menu <colortype(500)><edgecolortype(501)>Item Penting<edgecolortype(0)><colortype(0)>."}
+{"key":"TEXT_LUCKMF106_03649_SYSTEM_000_073","src":"6f92253614d0b9a6","status":"draft","text":"Tujuan quest tidak akan ditampilkan di peta. Kamu harus mencari bangunan yang mirip dengan bangunan di mural, lalu mengamatinya dari titik pengamatan. Titik pengamatan ada di dekatnya, di tempat yang memperlihatkan bangunan itu seutuhnya."}
+{"key":"TEXT_LUCKMF106_03649_SYSTEM_000_075","src":"4fb94ac58cf78b6b","status":"draft","text":"Cari bangunan yang mirip dengan salah satu bangunan di mural ini, lalu amati dari titik pengamatan. Titik pengamatan ada di dekatnya, di tempat yang memperlihatkan bangunan itu seutuhnya."}
+{"key":"TEXT_LUCKMF106_03649_SYSTEM_000_076","src":"722205a0a68421f3","status":"draft","text":"Menurut penyelidikan Y'shtola, daerah lebih jauh ke barat laut dari Ondo Cups mungkin tempat yang bagus untuk memulai."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_080","src":"477c283458a0d2fe","status":"draft","text":"Ya... Inilah mural itu dalam ukuran aslinya..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_081","src":"c7ba9a7660058893","status":"draft","text":"Aku tak bisa menebak kegunaannya, tapi dulu pasti tampak megah sekali. Berapa banyak dari tinggi menara ini yang terkubur di bawah tanah, ya..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_082","src":"12958ab83d52965b","status":"draft","text":"Berabad-abad sejarah kita telah mengendap di atas reruntuhan seperti ini. Lapisan debu dan endapan yang tak terhitung..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_083","src":"754d0a20ba4dd7b1","status":"draft","text":"...Sebuah peradaban utuh, yang keberadaannya dilupakan semua orang kecuali segelintir Ascian."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_084","src":"bdf38aa4bfeb4b33","status":"draft","text":"Tapi peradaban itu pernah ada. Mereka hidup di sini, di kota ini..."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_085","src":"91a8f23302c60a7c","status":"draft","text":"Tapi mari pusatkan perhatian pada yang sudah kita ketahui. Kepala suku Ondo bicara tentang misteri yang bergerak─tentang negeri yang bercahaya."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_086","src":"5f72e3cfecb7a5ca","status":"draft","text":"Dari kata-katanya, dia percaya gejala ini berhubungan dengan kembalinya kaum purba."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_087","src":"14f7833a78458388","status":"draft","text":"Jadi bisa kita simpulkan, yang dilihat kaum Ondo bersinar di jurang laut itu, kemungkinan besar, adalah sisa lain dari peradaban kuno ini."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_088","src":"093519aefe046806","status":"draft","text":"Dan siapa lagi yang akan “menyalakan lentera”, seperti kata Ryne, kalau bukan Emet-Selch sendiri? Hampir pasti dia ada di sana!"}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_090","src":"36f57dc393d0da57","status":"draft","text":"Tapi kalau kita ingin menemukan markasnya secepatnya, sepertinya meraih kepercayaan kaum Ondo tetap jalan tercepat."}
+{"key":"TEXT_LUCKMF106_03649_YSHTOLA_000_091","src":"3ed6b40923996792","status":"draft","text":"Aku hanya berharap perbuatan kita cukup untuk memenangkan hati mereka..."}

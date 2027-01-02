@@ -1,0 +1,71 @@
+{"key":"TITLE","src":"fc4694d79448ccac","status":"draft","text":"Dan Penonton pun Menguap"}
+{"key":"TEXT_JOBAOZ702_04773_SEQ_00","src":"d1a007391d586832","status":"draft","text":"Martyn senang melihat wajah yang dikenalnya."}
+{"key":"TEXT_JOBAOZ702_04773_SEQ_01","src":"25a7df99e373142e","status":"draft","text":"Selagi kamu bertukar kabar dengan Martyn, Royse dan P'yandih datang membawa berita yang mencemaskan─penonton Celestium terus berkurang. Demi mengungkap sebabnya, Royse mengusulkan bicara langsung dengan warga Ul'dah. Dia memintamu menanyai orang-orang di Gold Court, sementara dia dan yang lain bertanya-tanya di distrik sekitarnya."}
+{"key":"TEXT_JOBAOZ702_04773_SEQ_02","src":"e027db4a6dcfd36f","status":"draft","text":"Beberapa warga bersedia bicara denganmu, dan alasan ketidakpuasan mereka terhadap Celestium bermacam-macam. Namun, tampaknya ada satu pendapat yang sama: para blue mage yang tampil butuh tantangan yang lebih besar. Kamu hanya bisa bertanya-tanya apakah ini sejalan dengan yang didengar Royse dan yang lain."}
+{"key":"TEXT_JOBAOZ702_04773_SEQ_03","src":"11d8cf0a3c755d27","status":"draft","text":"Semua orang mendengar hal yang kurang lebih sama, dan setelah berpikir sejenak, Royse menarik kesimpulan: kamu butuh musuh bebuyutan untuk dilawan di Celestium. Martyn ditugasi mencari penantang ini, dan supaya pasti layak menjadi sainganmu, orang itu harus terbukti lebih kuat bahkan dari dirinya sendiri. Ini tugas berat yang akan makan banyak waktu, jadi sang blue mage menyarankanmu terus berlatih sebagai persiapan. Sampai kabar tentang calon yang cocok tiba pada P'yandih di guild, dia menyarankan agar kamu menguasai spell Goblin Punch."}
+{"key":"TEXT_JOBAOZ702_04773_TODO_00","src":"2b88650ff133e79d","status":"draft","text":"Kumpulkan informasi di Gold Court."}
+{"key":"TEXT_JOBAOZ702_04773_TODO_01","src":"01d798deaf8e677c","status":"draft","text":"Bicara dengan Royse."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_000","src":"cae4319711a347ed","status":"draft","text":"Senang melihatmu, <split(<string(gstr1)>, ,1)>. Kau kelihatan sehat."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_001","src":"4e25a4226b5ce999","status":"draft","text":"Malah lebih dari sehat. Habis ngapain saja kau sampai langkahmu seringan itu?"}
+{"key":"TEXT_JOBAOZ702_04773_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_JOBAOZ702_04773_A1_000_001","src":"62c0aaec7e6cdb4b","status":"draft","text":"Aku pergi ke dunia lain─First."}
+{"key":"TEXT_JOBAOZ702_04773_A1_000_002","src":"f537110f13b8c692","status":"draft","text":"Oh, biasalah. Menyelamatkan satu dunia lagi dari kemusnahan total..."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_002","src":"66a13dc4efd05d6f","status":"draft","text":"Dunia apa!?"}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_003","src":"8e0f1bd1af6ff83e","status":"draft","text":"Nggak kusangka kau suka mengarang cerita, <split(<string(gstr1)>, ,1)>... Habis ini, jangan-jangan kau bakal bilang pernah diterima menghadap raja peri segala."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_010","src":"fe87a3ffba7e4612","status":"draft","text":"Wah, wah, lihat siapa yang datang!"}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_011","src":"724dc54db03aee83","status":"draft","text":"Siegfried dan Zirnberk cerita padaku bagaimana kau menyelamatkan bintang kita! Aku bangga padamu, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_012","src":"de7aff1c954859b9","status":"draft","text":"Walau harusnya kau memanggilku. Pasti kuhajar musuh-musuhmu sampai babak belur, seperti yang cuma bisa dilakukan seorang master blue magic."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_013","src":"4c2581851af62caa","status":"draft","text":"Bukan berarti <italic(1)>kau<italic(0)> bukan master, lho. Toh kita semua masih di sini, masih bernapas."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_020","src":"306b40508e021097","status":"draft","text":"Ehem. Aku nggak punya kabar sedahsyat itu, tapi ada yang dari tadi mau kuceritakan."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_021","src":"99c2042949e5cc48","status":"draft","text":"Karena anggota guild sekarang banyak sekali─petualang dari segala jenis, yang pengin menjelajahi setiap sudut negeri─kami menemukan cukup banyak spell baru, dan aku yakin kau pasti mau menambahkannya ke buku spell blue magic-mu."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_022","src":"b5551034dcd83c0b","status":"draft","text":"Pelengkap yang bagus buat segudang pengetahuan di log blue mage-mu, tapi selalu ada ruang buat berkembang. Kau masih rajin mengisinya, 'kan?"}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_000_023","src":"e57001ef593a6348","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kejutan yang menyenangkan!"}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_024","src":"45607a10e1b2204c","status":"draft","text":"Kebetulan sekali, aku jadi tak perlu repot-repot mencarimu."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_025","src":"b1c3c374307ad27b","status":"draft","text":"Kalau kalian berdua datang, kutebak bukan buat basa-basi."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_026","src":"d98f9986c8f02b68","status":"draft","text":"Sayangnya bukan, Sayang."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_027","src":"45edbf2d4ea3c7d2","status":"draft","text":"Penampilanmu yang mengesankan di Masked Carnivale telah membantu Celestium berjaya."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_028","src":"cff201e4a30ab323","status":"draft","text":"Namun...beberapa hari terakhir, penjualan tiket terus menurun."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_029","src":"3de9bfd9c8b2e87f","status":"draft","text":"Kalau dipikir-pikir, belakangan ini memang makin banyak kursi kosong di tribun."}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_000_030","src":"126b548e03d5d258","status":"draft","text":"Dan penonton yang <italic(1)>berhasil<italic(0)> kita tarik pun kelihatannya kurang bergairah menonton pertunjukannya."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_031","src":"0301ae3b2b67122d","status":"draft","text":"Kalau ini berlanjut, aku takut Amajina & Sons akan menarik dukungan dananya."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_100_032","src":"7cf37a72c7a44bfb","status":"draft","text":"Yah, pasti ada yang bisa kita lakukan."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_033","src":"2d6e384850b0af69","status":"draft","text":"Untuk mencari tahu apa itu, aku butuh bantuan kalian. Pertama-tama, kurasa sebaiknya kita bicara langsung dengan warga Ul'dah, dan menggali apa yang tiba-tiba mereka rasa kurang dari Celestium."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_034","src":"5816d3d5bf50de7c","status":"draft","text":"<split(<string(gstr1)>, ,1)>, tolong selidiki Gold Court, sementara kami yang lain mulai dari distrik sekitarnya lalu menyebar dari sana."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_036","src":"01ab122f7316f199","status":"draft","text":"Kalau semua sudah selesai, kita berkumpul lagi di sini. Nah, ayo, berangkat!"}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENA04773_100_040","src":"fb73d95068461fe0","status":"draft","text":"Masked Carnivale? Belum pernah ke sana. Jujur saja, aku nggak begitu tertarik."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENA04773_100_041","src":"8ee353336b30414b","status":"draft","text":"Kalau Gold Saucer─nah, <italic(1)>itu<italic(0)> baru seru."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENB04773_100_042","src":"e308f3831a6d42ff","status":"draft","text":"Hm? Masked Carnivale? Kalau dipikir-pikir, memang sudah lumayan lama aku nggak nonton pertunjukannya."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENB04773_100_043","src":"80960ffd8a75b3d4","status":"draft","text":"Lama-lama semuanya terasa...begitu-begitu saja. Pertandingan gladiator jauh lebih menarik─paling nggak penantangnya bukan orang tolol berotak marmot."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENC04773_100_044","src":"113a8c8d7eb55326","status":"draft","text":"Eh, bukankah kau blue mage itu, Azuro the Second? Aku penggemar beratmu!"}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENC04773_100_045","src":"364c9945566c4a81","status":"draft","text":"Setelah penampilan perdanamu, hampir tiap hari aku ke Celestium. Tapi sudah lumayan lama aku nggak ke sana lagi."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENC04773_100_046","src":"425e6e9abc546b43","status":"draft","text":"Sepertinya sudah nggak ada lagi yang benar-benar jadi tantangan buatmu. Yang mereka butuhkan itu lawan yang lebih mengancam, macam Azulmagia dan Gogo."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENA04773_100_050","src":"bbd4f54340157c35","status":"draft","text":"Buatku, pemandangan dan suara di Gold Saucer jauh lebih menarik daripada apa pun di Celestium."}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENB04773_100_051","src":"be28224308be53f0","status":"draft","text":"Bertarung melawan binatang di Celestium memang asyik, tapi adu otot <italic(1)>sekaligus<italic(0)> adu otak pasti jauh lebih menarik, bukan?"}
+{"key":"TEXT_JOBAOZ702_04773_ULDAHNCITIZENC04773_100_052","src":"bd3b4fbc81cea1eb","status":"draft","text":"Nggak semua lawan bisa semenakutkan Azulmagia. \\<menghela napas> Tapi bermimpi 'kan boleh..."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_060","src":"80bba8a7b0007270","status":"draft","text":"Sudah selesai bertanya di Gold Court? Bagus. Kurasa Martyn dan P'yandih sebentar lagi datang."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_061","src":"4af37f7db441ed95","status":"draft","text":"...Begitu. Kalau begitu, jawaban masalah kita sudah jelas."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_062","src":"2c1373c595958876","status":"draft","text":"Azuro the Second butuh musuh bebuyutan!"}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_063","src":"df97e311ff512fe9","status":"draft","text":"Tapi bagaimana dengan orang-orang yang bilang mereka minta Azuro the Third tampil lebih sering?"}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_064","src":"15e397a03a2d4de8","status":"draft","text":"Maksudmu orang. Satu orang. Dan apalah arti satu pendapat dibanding lautan penggemar yang menuntut penantang sepadan bagi Azuro the Second?"}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_000_065","src":"a96d148489d58adf","status":"draft","text":"Kalau harus bersaing dengan <split(<string(gstr1)>, ,1)>, kita butuh orang sekelas Siegfried atau Azulmagia."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_066","src":"34931279a986d8d0","status":"draft","text":"Betul sekali. Lalu keduanya akan beradu di Masked Carnivale, dan Celestium dibanjiri penggemar yang bersorak minta tambah."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_067","src":"be1810a9bcf3d5ff","status":"draft","text":"Baiklah. Martyn─kamu harus mencarikan musuh bebuyutan untuk <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_068","src":"bb8493cf6e53c779","status":"draft","text":"Dan supaya pasti pantas memainkan peran itu, calon saingan ini harus lebih kuat bahkan darimu."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_069","src":"40e499d65d0a9eec","status":"draft","text":"Karena itu mustahil secara fisik, sayangnya aku harus menolak."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_070","src":"fa54eb7170fb2da1","status":"draft","text":"Begitu, ya? Sayang sekali. Padahal kalau berhasil, kamu mau kuangkat jadi kepala pertunjukan."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_071","src":"f4c512293442b4bc","status":"draft","text":"Tentu saja, itu termasuk tiga persen keuntungan dari semua penampilan si musuh bebuyutan di Celestium, tapi kalau kamu tak berminat..."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_072","src":"96f85be00b360eb4","status":"draft","text":"Kepala pertunjukan, katamu? Jadikan lima persen, dan kita sepakat."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_074","src":"1711c52e505fe77d","status":"draft","text":"...Empat persen?"}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_075","src":"96a1ab00c9911330","status":"draft","text":"Tiga setengah."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_076","src":"c88aa4fe5897f9cf","status":"draft","text":"Sepakat! Musuh bebuyutannya pasti kudapat, tunggu saja."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_077","src":"d1b3f9a9539c3515","status":"draft","text":"Kalau begitu, aku akan mengurus persiapan penampilan perdananya."}
+{"key":"TEXT_JOBAOZ702_04773_ROYSE_000_078","src":"9aed39058c8b9d1c","status":"draft","text":"Kamu tak pantas tampil dengan pakaian lama yang sudah kusam itu, tapi jangan khawatir─akan kupastikan kamu berdandan sesuai acaranya. Nah, permisi, masih banyak yang harus dikerjakan."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_079","src":"6b07e86915e5d1c5","status":"draft","text":"Selama aku pergi, kau yang jaga guild, P'yandih. Kira-kira sanggup?"}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_000_080","src":"fb823d1183fee874","status":"draft","text":"Aku tahu betul bagaimana caramu mengurus guild, Martyn. Aku yakin kami akan baik-baik saja."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_081","src":"99136db25d8f9742","status":"draft","text":"Karena ini calon sainganmu, <split(<string(gstr1)>, ,1)>, aku mengandalkanmu buat memberi cap setuju pada orangnya."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_082","src":"7ce937cadd03ae5e","status":"draft","text":"Kalau sudah kutemukan calon yang cocok, P'yandih yang bakal kukabari, jadi sering-seringlah mampir."}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_083","src":"8930982bc0131e2a","status":"draft","text":"Sementara itu, kurasa sebaiknya kau terus berlatih. Musuh bebuyutan nggak pantas dapat kurang dari yang terbaik darimu. Bagaimana kalau kaupelajari Goblin Punch selama aku pergi?"}
+{"key":"TEXT_JOBAOZ702_04773_MARTYN_000_084","src":"18f65b89fcdf66bd","status":"draft","text":"Pasti bakal berguna di pertarungan nanti. Sampai jumpa!"}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_000_085","src":"ded44e62517a01ed","status":"draft","text":"Baru terpikir olehku setelah dia pergi, tapi...aku cukup yakin bayaran umum kepala pertunjukan itu <italic(1)>lima<italic(0)> persen. Mungkin lebih baik dia jangan sampai tahu."}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_100_085","src":"9878942c0180d148","status":"draft","text":"\\<menghela napas> Andai saja kemampuannya menawar sehebat penguasaannya atas blue magic..."}
+{"key":"TEXT_JOBAOZ702_04773_PYANDIH_000_086","src":"6704c3e83c77c5ee","status":"draft","text":"Omong-omong, kurasa ada tugas menunggumu─menguasai Goblin Punch. Aku akan menjaga guild sampai kamu kembali."}

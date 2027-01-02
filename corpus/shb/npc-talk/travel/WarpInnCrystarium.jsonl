@@ -1,0 +1,21 @@
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_1","src":"41acda3f4b7706fc","status":"draft","text":"Selamat datang di Pendants."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_2","src":"649c129b92322dde","status":"draft","text":"Kalau Anda mencari penginapan, dengan menyesal saya beritahukan bahwa saat ini tak ada kamar kosong."}
+{"key":"TEXT_WARPINNCRYSTARIUM_Q1_000_1","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_WARPINNCRYSTARIUM_A1_000_1","src":"da5e31614a2f5c86","status":"draft","text":"Tanya soal Pendants."}
+{"key":"TEXT_WARPINNCRYSTARIUM_A1_000_2","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_3","src":"0b56e13dc9a0d4ec","status":"draft","text":"Pendants merupakan sebagian kecil dari kawasan hunian di Crystarium sini."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_4","src":"de6e70f5679fcb9e","status":"draft","text":"Seperti yang bisa Anda lihat, kami punya beberapa lantai, masing-masing berisi deretan demi deretan kamar. Bukan hanya bagian luarnya yang seragam, bagian dalamnya pun hampir sama semua."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_5","src":"2afd3575852db923","status":"draft","text":"Kami senang sekali bisa menyediakan rumah bagi begitu banyak warga, tapi kami pun punya batas, dan sayangnya batas itu sudah tercapai."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_10","src":"966bb8d63998286d","status":"draft","text":"Salam. Apakah Anda akan beristirahat di kamar?"}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_11","src":"32f9a3531ec96043","status":"draft","text":"Warrior of Darkness kembali! Apakah tamu kami yang paling terhormat akan memakai kamarnya?"}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_12","src":"4251da0943247a59","status":"draft","text":"Selamat datang kembali, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>. Kamar Anda masih seperti saat Anda tinggalkan, dan akan selalu tersedia untuk Anda."}
+{"key":"TEXT_WARPINNCRYSTARIUM_Q2_000_1","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_WARPINNCRYSTARIUM_A2_000_1","src":"5facce07e5a408c7","status":"draft","text":"Beristirahat di kamarmu."}
+{"key":"TEXT_WARPINNCRYSTARIUM_A2_000_2","src":"da5e31614a2f5c86","status":"draft","text":"Tanya soal Pendants."}
+{"key":"TEXT_WARPINNCRYSTARIUM_A2_000_3","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_20","src":"aca0000a3c249c7a","status":"draft","text":"Kalau ada yang Anda perlukan, jangan ragu untuk meminta."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_30","src":"0b56e13dc9a0d4ec","status":"draft","text":"Pendants merupakan sebagian kecil dari kawasan hunian di Crystarium sini."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_31","src":"de6e70f5679fcb9e","status":"draft","text":"Seperti yang bisa Anda lihat, kami punya beberapa lantai, masing-masing berisi deretan demi deretan kamar. Bukan hanya bagian luarnya yang seragam, bagian dalamnya pun hampir sama semua."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_32","src":"7e84cec747cb871f","status":"draft","text":"Karena kini kita tak lagi terus-menerus dibanjiri Cahaya, kami merasa perlu menyediakan penerangan bagi para penghuni. Tampaknya kembalinya siang dan malam silih berganti membawa kesulitannya sendiri."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_33","src":"11a1d4125d589577","status":"draft","text":"Sayang, upaya menyediakan penerangan itu jadi sia-sia! Seperti yang jelas Anda lihat, Pendants sama sekali tak butuh lebih banyak cahaya."}
+{"key":"TEXT_WARPINNCRYSTARIUM_GUIDEOFTHEPENDANTS_000_34","src":"35f48ca941c18b32","status":"draft","text":"Berkat upaya Mean, Crystarium tak perlu lagi tenggelam dalam gelap saat malam tiba! Pencapaian yang luar biasa, Anda pasti setuju."}

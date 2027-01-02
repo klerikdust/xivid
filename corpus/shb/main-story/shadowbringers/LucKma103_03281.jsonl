@@ -1,0 +1,35 @@
+{"key":"TITLE","src":"34e1f7ee03d17269","status":"draft","text":"Pengelana Norvrandt"}
+{"key":"TEXT_LUCKMA103_03281_SEQ_00","src":"65168df61bfaa761","status":"draft","text":"Crystal Exarch akhirnya siap membicarakan keberadaan rekan-rekanmu."}
+{"key":"TEXT_LUCKMA103_03281_TODO_00","src":"dc706cccbab59719","status":"draft","text":"Bicara dengan Crystarium gatekeep."}
+{"key":"TEXT_LUCKMA103_03281_TODO_01","src":"e5829deeab5f0590","status":"draft","text":"Bicara dengan Crystal Exarch."}
+{"key":"TEXT_LUCKMA103_03281_TODO_02","src":"e5829deeab5f0590","status":"draft","text":"Bicara dengan Crystal Exarch."}
+{"key":"TEXT_LUCKMA103_03281_TODO_03","src":"e5829deeab5f0590","status":"draft","text":"Bicara dengan Crystal Exarch."}
+{"key":"TEXT_LUCKMA103_03281_TODO_04","src":"6ff117c63f6bdd8d","status":"draft","text":"Bicara dengan manager of suites di Pendants."}
+{"key":"TEXT_LUCKMA103_03281_TODO_05","src":"a6d0eb0690be7edc","status":"draft","text":"Bicara dengan Crystal Exarch di Ocular."}
+{"key":"TEXT_LUCKMA103_03281_GARLONDMAN03279_100_000","src":"0e9faebe623f66d3","status":"draft","text":"Alat yang kautemukan itu kujaga baik-baik. Kau mau memakainya lagi...?"}
+{"key":"TEXT_LUCKMA103_03281_Q0_100_000","src":"e2e109ae98a24757","status":"draft","text":"Sentuh suar dan pergi ke First?"}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_000","src":"884c7553973b74f4","status":"draft","text":"Kau telah memenuhi permintaanku, dan mengenal sedikit dunia tempatmu kini berada. Sekarang giliranku memenuhi janji dan menjelaskan apa yang menimpa rekan-rekanmu."}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_001","src":"3b771f8b8caff9c4","status":"draft","text":"Hanya saja, aku lebih suka membicarakannya di ruang pribadiku. Aku harus pergi lebih dulu ke menara untuk menyiapkan beberapa hal, tapi akan kupastikan penjaga mengizinkanmu masuk."}
+{"key":"TEXT_LUCKMA103_03281_Q1_000_002","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKMA103_03281_A1_000_003","src":"90c64dde2bea5d4f","status":"draft","text":"Jadi gerbang menara itu terbuka?"}
+{"key":"TEXT_LUCKMA103_03281_A1_000_004","src":"214b966a9dabdf30","status":"draft","text":"Semudah itu? Kalau begitu...G'raha Tia...?"}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_005","src":"c060ede36f4018e4","status":"draft","text":"Ya, tentu saja. Gerbangnya bisa dibuka dan ditutup seperti gerbang lain. Apa itu aneh bagimu?"}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_006","src":"5f02946be44d19ea","status":"draft","text":"Aku tak tahu bagaimana menara itu bekerja di zamanmu, tapi kujamin tak ada bahaya kita terkunci di dalam."}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_007","src":"43fe0237b1c9fb82","status":"draft","text":"...Nama itu tak kukenal. Apa ada sesuatu yang perlu kuketahui?"}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_008","src":"f45f5f0fdfb3d869","status":"draft","text":"Kisah yang luar biasa. Tapi sayangnya, aku tak menemukan orang seperti itu di dalam menara ketika menara itu jatuh ke tanganku. Mungkin lain kali kita bisa membahas misteri itu lagi. Untuk saat ini, sebaiknya kita pusatkan perhatian pada masa kini."}
+{"key":"TEXT_LUCKMA103_03281_CRYSTALGATEKEEPER_000_010","src":"bb914de38b641ec1","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)>. Exarch menunggu Anda di dalam."}
+{"key":"TEXT_LUCKMA103_03281_Q2_000_011","src":"e56bb5fe9c37acb1","status":"draft","text":"Masuk ke Crystal Tower?"}
+{"key":"TEXT_LUCKMA103_03281_CRYSTALGATEKEEPER_000_020","src":"eb6a6878e61b8ce2","status":"draft","text":"Keliling kota bersama Exarch, ya? Tak ada pemandu yang lebih baik!"}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_030","src":"22a77ce9fe0fac16","status":"draft","text":"Crystarium punya sejumlah kawasan hunian, tapi aku mendapat kabar bahwa baru saja ada kamar kosong di Pendants."}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_031","src":"e039055b0b74a31c","status":"draft","text":"Dan kebetulan, itu sempurna. Jalan ke sana melewati pasar, dan aku memang ingin memperkenalkan sendiri barang-barang dagangannya kepadamu. Ayo."}
+{"key":"TEXT_LUCKMA103_03281_SYSTEM_000_035","src":"405f2e923de0805e","status":"draft","text":"Berkat perjanjianmu dengan Feo Ul, kini kamu bisa memakai moogle pengantar, market board, dan summoning bell selama berada di First."}
+{"key":"TEXT_LUCKMA103_03281_GUIDEOFTHEPENDANTS_000_040","src":"3d0e5a4d6769d844","status":"draft","text":"Selamat datang di Pendants, <if(gnum4,Nona,Tuan)>. Anda datang bersama Exarch...?"}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_050","src":"8ca6fde64fe598b8","status":"draft","text":"Ah, kau sudah datang─aku baru saja merampungkan urusan tempat tinggalmu. Kau mendapat kamar pribadi di Pendants selama berada di sini, untuk kaupakai sesukamu."}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_051","src":"2e793e393b2722b7","status":"draft","text":"Kalau kau sudah siap beristirahat, manajer akan mengantarmu ke kamar. Beristirahatlah dan pulihkan tenagamu, dan nanti kita berkumpul lagi di Ocular."}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_052","src":"d24711039b142ac8","status":"draft","text":"Kurasa semua urusan praktis sudah beres..."}
+{"key":"TEXT_LUCKMA103_03281_MYSTERYVOICE_000_053","src":"314b54ab760fb9f6","status":"draft","text":"...Terima kasih sudah menjawab panggilanku, <split(<string(gstr1)>, ,1)>. Kita tak lagi punya selimut malam yang menenangkan, tapi semoga mimpi damai tetap menemanimu."}
+{"key":"TEXT_LUCKMA103_03281_GUIDEOFTHEPENDANTS_000_060","src":"00b5ccce866baa2d","status":"draft","text":"Senang berkenalan dengan Anda, <if(gnum4,Nona,Tuan)>, dan selamat datang di rumah baru Anda di Pendants."}
+{"key":"TEXT_LUCKMA103_03281_GUIDEOFTHEPENDANTS_000_061","src":"7ce04c3f109c21e3","status":"draft","text":"Kamar Anda sudah siap, kalau Anda ingin beristirahat."}
+{"key":"TEXT_LUCKMA103_03281_Q3_000_062","src":"85ed4cb1e6f0d0f6","status":"draft","text":"Beristirahat di kamarmu?"}
+{"key":"TEXT_LUCKMA103_03281_CRYSTALGATEKEEPER_000_070","src":"92f374d385ec3052","status":"draft","text":"<if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>. Exarch menunggu Anda di dalam."}
+{"key":"TEXT_LUCKMA103_03281_Q4_000_071","src":"efebe2077e6345f3","status":"draft","text":"Masuk ke Ocular?"}

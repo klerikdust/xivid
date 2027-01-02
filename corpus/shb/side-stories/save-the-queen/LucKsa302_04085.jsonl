@@ -1,0 +1,50 @@
+{"key":"TITLE","src":"26f456c192d23648","status":"draft","text":"Tekad Tak Tergoyahkan"}
+{"key":"TEXT_LUCKSA302_04085_SEQ_00","src":"189f86013ec9a744","status":"draft","text":"Sorot mata Mikoto yang penuh arti menandakan mungkin sudah waktunya bekerja."}
+{"key":"TEXT_LUCKSA302_04085_TODO_00","src":"3d8df01c3285df33","status":"draft","text":"Selidiki lokasi yang ditentukan."}
+{"key":"TEXT_LUCKSA302_04085_TODO_01","src":"597f77df1b2d7b8f","status":"draft","text":"Bicara dengan Mikoto."}
+{"key":"TEXT_LUCKSA302_04085_TODO_02","src":"d1fe8df21fd7f10d","status":"draft","text":"Bicara dengan Lilja."}
+{"key":"TEXT_LUCKSA302_04085_TODO_03","src":"7fc89d56713fee0a","status":"draft","text":"Bicara dengan Bajsaljen."}
+{"key":"TEXT_LUCKSA302_04085_TODO_04","src":"d1fe8df21fd7f10d","status":"draft","text":"Bicara dengan Lilja."}
+{"key":"TEXT_LUCKSA302_04085_SYSTEM_100_000","src":"efd694d8a0f10127","status":"draft","text":"Resistance rank <num(lnum1)> diperlukan untuk melanjutkan quest ini."}
+{"key":"TEXT_LUCKSA302_04085_SYSTEM_105_000","src":"06f618dbe45bd436","status":"draft","text":"Keputusan tertentu yang diambil selama quest ini akan memengaruhi cerita di quest-quest berikutnya. Keputusan itu tidak bisa diubah setelah quest ini selesai."}
+{"key":"TEXT_LUCKSA302_04085_SYSTEM_105_001","src":"5598b2d5c79f5782","status":"draft","text":"Namun, keputusan tersebut tidak memengaruhi hadiah yang diterima saat quest selesai."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_000","src":"92a3e2e2a7210ff4","status":"draft","text":"Maaf membuatmu menunggu, <split(<string(gstr1)>, ,1)>. Akhirnya kami menemukan lokasi yang cocok untuk alat Ironworks."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_001","src":"4b52efd60a784da1","status":"draft","text":"Dan kabar baiknya, D.A.M.-nya sudah siap. Salah satu karya terbaik kami sejauh ini, kalau boleh kubilang sendiri."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_002","src":"72039c8b4038650a","status":"draft","text":"Setelah terpasang, Bajsaljen meminta kita membelokkan aether current ke pos yang baru direbut."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_003","src":"eaa465cc9edb1936","status":"draft","text":"Akan kutandai di petamu lokasi pemasangan alatnya."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_004","src":"dc089a2090c827fa","status":"draft","text":"Kalau sudah selesai, hubungi kami lewat linkpearl ini, dan sisanya kami yang tangani."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_005","src":"0f64f1a6cdf1e77a","status":"draft","text":"Aku akan berdoa supaya kau kembali dengan selamat, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_020","src":"dc44ae91ffe52779","status":"draft","text":"(-Mikoto-)D.A.M. sudah siap, <split(<string(gstr1)>, ,1)>. Menyiapkan protokol transmisi sekarang."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_021","src":"568fe243db0d7c21","status":"draft","text":"(-Mikoto-)Semua sistem tampaknya normal. Bisa kaupastikan D.A.M.-nya sudah menggali masuk ke tanah?"}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_022","src":"dbe89fd8f3db57c7","status":"draft","text":"(-Mikoto-)Kalau begitu, semuanya sesuai rencana. Kau boleh kembali ke kamp."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_100","src":"4f0bba995d716910","status":"draft","text":"Selamat datang kembali. D.A.M. tampaknya bekerja sesuai rencana, meski perlu waktu sampai aether current-nya selesai dibelokkan."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_101","src":"1993d1a4c5efdc52","status":"draft","text":"Kami akan terus memantau keadaan dari sini. Tapi kalau D.A.M. perlu disetel lagi, mungkin kami harus meminta bantuanmu sekali lagi."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_102","src":"e15dc0e69322bdaa","status":"draft","text":"Sensor menangkap jejak tipis aether yang mengalir ke lokasi tujuan, dan jejak energinya makin kuat. Tak lama lagi kita sudah membuat arus baru yang langsung menuju pos!"}
+{"key":"TEXT_LUCKSA302_04085_CID_000_110","src":"bd8e8ffa687aab24","status":"draft","text":"Mikoto, tidaaak!!!"}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_120","src":"d4dd7355bf9c64e7","status":"draft","text":"Mikoto...? Penglihatan lagi, ya?"}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_121","src":"8e9dda12550e8509","status":"draft","text":"Dan kau melihatnya juga, 'kan? Apa itu? Apa yang kaulihat?"}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_122","src":"b5b3df92388d4d96","status":"draft","text":"Bukan apa-apa, Lilja. Sungguh. Cuma pusing sebentar. Aku akan baik-baik saja setelah istirahat sejenak."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_123","src":"24d0311e706a4c4a","status":"draft","text":"Mikoto, kau tak perlu berpura-pura tegar. Dulu kau bilang penglihatanmu itu tak bisa diubah, tapi... Itu bukan berarti kami tak bisa membantu."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_124","src":"0f4697ca8888380e","status":"draft","text":"Kau baik sekali, Lilja, tapi sungguh, aku baik-baik saja. Untuk saat ini, mari kita pusatkan perhatian pada tugas di depan mata."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_125","src":"e6b13af5c3d3ec86","status":"draft","text":"Baiklah... Tapi kalau kau butuh teman bicara, aku ada di sini."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_126","src":"bb83929234109d15","status":"draft","text":"Aku mengerti kekhawatiranmu, sungguh. Tapi andai kita memberi tahu yang lain pun, tak ada yang bisa mereka lakukan untuk mengubah apa yang kulihat─yang <italic(1)>kita<italic(0)> lihat."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_127","src":"8001226dead1cb95","status":"draft","text":"Tak ada pertempuran yang dimenangkan tanpa pengorbanan, dan aku sudah berdamai dengan apa yang akan terjadi."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_128","src":"aa6f44f8a78353cd","status":"draft","text":"Kurasa Moenbryda pun begitu pada saat-saat terakhirnya. Dia tak pernah memalingkan mata dari kebenaran, dari yang tak terelakkan, sepahit apa pun itu. Kau dan dia sama-sama memiliki sifat itu, dan aku berusaha meneladaninya."}
+{"key":"TEXT_LUCKSA302_04085_MIKOTO_000_129","src":"c10e63e0ceb288b2","status":"draft","text":"Sudahlah, <split(<string(gstr1)>, ,1)>, jangan membayangkan yang terburuk. Lagi pula, kita tak tahu apa yang terjadi sebelum atau sesudah kilasan singkat masa depan itu."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_150","src":"f8f714b693390885","status":"draft","text":"Sekali lagi, terima kasih sudah membantu soal D.A.M. Begitu pos barunya aman, kami pasti langsung mendirikan penghalangnya."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_151","src":"8cbbd0805c0e77a7","status":"draft","text":"Sementara itu, mungkin kau mau menceritakan apa yang kaulihat bersama Mikoto...?<br>Ah, lupakan saja. Seperti katanya, semuanya baik-baik saja. Ayo kerja lagi, ya?"}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_152","src":"d8faa7d3e8f4c24d","status":"draft","text":"Ah, bicara soal kerja, kurasa Bajsaljen tadi mencarimu. Mungkin mau membahas strategi sebelum misi berikutnya."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_170","src":"80c7c8ad1a9d17c9","status":"draft","text":"Blade <split(<string(gstr1)>, ,2)>. Terima kasih sudah datang. Aku ingin bicara denganmu tentang Misija."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_171","src":"b50d3fc2a6d14499","status":"draft","text":"Mungkin kau ingat, aku berniat mengadilinya setelah IVth Legion dipukul mundur dan tanah Bozja aman. Tapi ada yang menuntut agar dia dijadikan contoh, dan seruan untuk mengeksekusinya makin lantang setiap hari."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_172","src":"14e87492d60d0a7c","status":"draft","text":"Aku percaya kita harus lebih dulu menegakkan hukum, agar mereka yang dituduh berbuat jahat mendapat pengadilan yang adil. Untuk tawanan kekaisaran, pertukaran tawanan patut dipertimbangkan sebagai jalan lain."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_173","src":"19ec169286696b87","status":"draft","text":"Aku tak menyangkal kejahatannya memang berat. Tapi kenyataannya, Misija seorang prajurit yang bekerja di bawah perintah Gabranth dan IVth Legion. Berat bagiku menjatuhkan hukuman sekeras itu, padahal para atasannyalah yang seharusnya bertanggung jawab."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_174","src":"548ae02e38521bf2","status":"draft","text":"Tapi begitulah perang... Prajurit dipaksa melakukan hal-hal yang amat mengerikan atas kehendak segelintir orang. Sebagai komandan, aku tahu betul beratnya perintahku. Mungkin akan tiba hari ketika aku harus mempertanggungjawabkan perbuatan yang dilakukan atas namaku."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_175","src":"43c90da88c5534d9","status":"draft","text":"Tapi hari ini, Misija-lah terdakwanya. Gabranth belum tertangkap, dan rakyat menuntut keadilan ditegakkan, bagaimanapun caranya."}
+{"key":"TEXT_LUCKSA302_04085_Q1_000_100","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKSA302_04085_A1_000_100","src":"37689439a3c33079","status":"draft","text":"Aku tahu masa lalunya kelam, tapi kalau terserah aku...dia akan kuhukum mati."}
+{"key":"TEXT_LUCKSA302_04085_A2_000_100","src":"613178354a328a6a","status":"draft","text":"Aku setuju denganmu, Bajsaljen. Yang salah Menenius dan Gabranth."}
+{"key":"TEXT_LUCKSA302_04085_A3_000_100","src":"99c3214d44c0d8a0","status":"draft","text":"Aku tak berhak memberi nasihat soal hal seberat ini, tapi aku percaya keputusanmu akan tepat."}
+{"key":"TEXT_LUCKSA302_04085_BAISHAEN_000_180","src":"c7e8e76329e5f381","status":"draft","text":"Saat waktunya tiba, akan kuingat kata-katamu. Terima kasih, Blade <split(<string(gstr1)>, ,2)>."}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_200","src":"d1ec636680001a4f","status":"draft","text":"Kenapa keningmu berkerut begitu? Karena ucapan Bajsaljen tadi?"}
+{"key":"TEXT_LUCKSA302_04085_LILJA_000_201","src":"3ba47c566f08df85","status":"draft","text":"...Maaf, aku tak seharusnya ikut campur. Aku kembali bekerja dulu."}
+{"key":"TEXT_LUCKSA302_04085_SYSTEM_000_205","src":"0dcc56ac1e5344c7","status":"draft","text":"Quest berikutnya bisa diterima dengan berbicara kepada Dmitar setelah mencapai Resistance rank <num(lnum1)> atau lebih tinggi."}

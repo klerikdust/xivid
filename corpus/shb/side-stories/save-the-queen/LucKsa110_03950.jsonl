@@ -1,0 +1,88 @@
+{"key":"TITLE","src":"5228bf30f3a166a1","status":"draft","text":"Mengendus Jejak"}
+{"key":"TEXT_LUCKSA110_03950_SEQ_00","src":"3ca32fb3f65ac5f5","status":"draft","text":"Lilja tampak tenggelam dalam pikirannya, tetapi kamu yakin hanya ada satu hal di benaknya."}
+{"key":"TEXT_LUCKSA110_03950_TODO_00","src":"3d8df01c3285df33","status":"draft","text":"Selidiki lokasi yang ditentukan."}
+{"key":"TEXT_LUCKSA110_03950_TODO_01","src":"3d8df01c3285df33","status":"draft","text":"Selidiki lokasi yang ditentukan."}
+{"key":"TEXT_LUCKSA110_03950_TODO_02","src":"d1fe8df21fd7f10d","status":"draft","text":"Bicara dengan Lilja."}
+{"key":"TEXT_LUCKSA110_03950_TODO_03","src":"d1fe8df21fd7f10d","status":"draft","text":"Bicara dengan Lilja."}
+{"key":"TEXT_LUCKSA110_03950_SYSTEM_100_000","src":"efd694d8a0f10127","status":"draft","text":"Resistance rank <num(lnum1)> diperlukan untuk melanjutkan quest ini."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_000","src":"7c5cd13510b0fb6f","status":"draft","text":"Dengar, <split(<string(gstr1)>, ,1)>. Aku tak mau membuatmu terlalu berharap, tapi sepertinya aku tahu cara menemukan Mikoto."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_001","src":"ddb47f7ee0888965","status":"draft","text":"Katamu Misija menunggu sampai fokus kristalnya menyerap aether dari sekitarnya, baru membawanya kabur bersama Mikoto, 'kan?"}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_002","src":"bd17c627368f35b6","status":"draft","text":"Nah, kalau alat ini bisa kita pakai untuk melacak jejak aether dari fokus kristal yang sudah terisi, mungkin kita juga akan dituntun ke Mikoto. Itu kalau mereka disimpan di tempat yang sama, tentunya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_003","src":"cbc31540001d2b59","status":"draft","text":"Kita perlu mencakup seluruh front selatan, dan untuk itu, setidaknya dua sensor lagi harus dipasang di luar sana. Kau sanggup?"}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_004","src":"f7b5b0799344f1a3","status":"draft","text":"Aku menemukan dua titik yang jangkauannya paling luas. Sini, kutandai di petamu. Aku tahu peluangnya tipis, tapi kita harus mencoba...kan?"}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_005","src":"2702efae54825ef2","status":"draft","text":"Demi para dewa, semoga ini berhasil..."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_030","src":"157e3213a2bdef38","status":"draft","text":"(-Lilja-)Sudah siap? Kalau begitu, kunyalakan pemindai jarak jauhnya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_035","src":"0e087f9a80704442","status":"draft","text":"(-Lilja-)Nah, beres. Satu lagi, dan kalau mujur kita akan menemukan fokus kristal dan Mikoto."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_040","src":"7fa8808dca78d998","status":"draft","text":"(-Lilja-)Sempurna! Kembalilah ke markas, dan akan kucoba melacak fokus kristalnya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_060","src":"157e3213a2bdef38","status":"draft","text":"(-Lilja-)Sudah siap? Kalau begitu, kunyalakan pemindai jarak jauhnya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_065","src":"0e087f9a80704442","status":"draft","text":"(-Lilja-)Nah, beres. Satu lagi, dan kalau mujur kita akan menemukan fokus kristal dan Mikoto."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_070","src":"7fa8808dca78d998","status":"draft","text":"(-Lilja-)Sempurna! Kembalilah ke markas, dan akan kucoba melacak fokus kristalnya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_100","src":"c92a7e92d4d81b56","status":"draft","text":"...Ah. Kau sudah kembali."}
+{"key":"TEXT_LUCKSA110_03950_Q1_000_100","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKSA110_03950_A1_000_100","src":"03bf49f1c5683e23","status":"draft","text":"Sulit melacak fokus kristalnya?"}
+{"key":"TEXT_LUCKSA110_03950_A2_000_100","src":"1836f93b97527577","status":"draft","text":"Ada apa? Kita butuh sensor lagi?"}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_105","src":"3ae793b990b18564","status":"draft","text":"Tidak. Tidak, semuanya berjalan sesuai rencana. Aku berhasil menemukan fokus kristalnya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_106","src":"61e8a46c15ddbcc7","status":"draft","text":"Masalahnya..."}
+{"key":"TEXT_LUCKSA110_03950_MARSHAK_000_107","src":"6c3afd424d87df01","status":"draft","text":"Persis seperti yang kami takutkan. Fokus kristalnya disimpan di castrum."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_108","src":"d4c1a197232ace4c","status":"draft","text":"Masuk akal kalau dipikir-pikir, itu kan benteng utama musuh. Maaf sudah membuang waktumu di luar sana, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKSA110_03950_MARSHAK_000_109","src":"a773d01dc071bd49","status":"draft","text":"Jangan bicara begitu, Lilja. Bisa saja fokusnya sudah dipindahkan ke Dalmasca."}
+{"key":"TEXT_LUCKSA110_03950_MARSHAK_000_110","src":"77cbafdb2b48ee23","status":"draft","text":"Tapi berkat kau dan Blade <split(<string(gstr1)>, ,2)>, kini tak ada keraguan lagi tentang keberadaannya."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_111","src":"b16b7560826d12aa","status":"draft","text":"Benar juga, ya."}
+{"key":"TEXT_LUCKSA110_03950_MARSHAK_000_112","src":"bef5bb8a7f655c8b","status":"draft","text":"Alasan pengkhianatan Misija masih gelap bagi kami, tapi orang Garlean kemungkinan besar tak tahu cara memakai fokus kristal. Kecuali ada yang membantu."}
+{"key":"TEXT_LUCKSA110_03950_MARSHAK_000_113","src":"b5c2c2f2218864d1","status":"draft","text":"Artinya, hampir pasti Mikoto juga ditahan di castrum itu."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_114","src":"884002314b861e7d","status":"draft","text":"Jadi masih ada kesempatan menyelamatkannya..."}
+{"key":"TEXT_LUCKSA110_03950_SYSTEM_000_299","src":"33f4e94891e48aaa","status":"draft","text":"Sementara itu, di Castrum Lacus Litore..."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_300","src":"2e6feb7cb0d6cb62","status":"draft","text":"Ya, di sebelah sana."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_301","src":"8b52abaab3b4775e","status":"draft","text":"\\<mengerang>"}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_302","src":"da09caa5542665fc","status":"draft","text":"Misija...? Di mana...?"}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_303","src":"8a0b856d5b0183d5","status":"draft","text":"Kau akan menjawab beberapa pertanyaanku. Kita mulai dari bagaimana kau bisa mengintip masa depan."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_304","src":"99ec9fdd75fca962","status":"draft","text":"Misija... Kenapa? Kenapa kau membantu Kekaisaran?"}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_305","src":"e2ca016dc6164a9f","status":"draft","text":"Akulah yang bertanya di sini. Jawab!"}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_306","src":"24da682f9f87ebbe","status":"draft","text":"Tidak. Tidak sebelum kau memberitahuku alasannya."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_307","src":"178517d6c9b4d5a1","status":"draft","text":"Sepertinya kau tak mengerti posisimu. Atau kau memang sepolos itu?"}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_308","src":"251b8065c1f50467","status":"draft","text":"Apa demi kekuasaan? Kemasyhuran? Apa sejak dulu kau di pihak mereka?"}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_309","src":"64bf24c0031a5703","status":"draft","text":"Aku mengenalmu, Misija. Kau perempuan yang teguh pada keyakinan, dan kau takkan melakukan hal seperti ini tanpa alasan kuat."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_310","src":"1748eefa6ea1c898","status":"draft","text":"Kalau kau mengenalku sebaik itu, kurasa kau sudah tahu jawabannya."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_311","src":"a7a17263db016a83","status":"draft","text":"...Kau benar-benar menaruh kepercayaan pada Noah van Gabranth?"}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_312","src":"2c1025ab7ce45132","status":"draft","text":"Aku pernah membaca tentang dia dan ayahnya, kesatria termasyhur dari Republic of Landis. Konon dia orang yang berpandangan jauh."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_313","src":"f9b97f35bde12b68","status":"draft","text":"Dia diangkat menjadi legatus IVth Imperial Legion, dan dari keterangan yang bisa kukumpulkan, dia tak memandang ras, keturunan, atau kepercayaan pengikutnya."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_314","src":"b2ff58a8a22805fb","status":"draft","text":"Dan kalau aku tak salah, keadilan yang sama berlaku di provinsi-provinsi yang dikuasainya. Tempat berlindung bagi mereka yang mencari hidup tanpa prasangka dan kebencian."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_315","src":"9ae6b2a5b0066d63","status":"draft","text":"Tapi apa kau sungguh percaya kesetaraan bisa ditemukan di bawah panji kekaisaran?"}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_316","src":"11af71d9ab4cda70","status":"draft","text":"Wah, wah. Si kutu buku yang rajin ini ternyata <italic(1)>bisa<italic(0)> membaca yang tersirat. Mungkin aku terlalu meremehkanmu."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_317","src":"7d7731b871a6372b","status":"draft","text":"Aku hanya bisa berteori dan menduga, sebab aku takkan pernah sungguh tahu penghinaan yang diderita keluargamu. Aku juga tak bisa bicara banyak soal jurang mengerikan antara bangsawan dan rakyat jelata, bahkan sebelum Bozja takluk kepada Kekaisaran."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_100_317","src":"d5ca385eb8601143","status":"draft","text":"Sepemahamanku, di negeri itu kepentingan segelintir orang lebih berat daripada kepentingan orang banyak. Yang kaya bebas menempa masa depannya sendiri, sedangkan yang miskin hanya bebas untuk mati kalau gagal bertahan hidup dari hari ke hari."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_101_317","src":"86aeee13c9f0d6a5","status":"draft","text":"Dan kalaupun ada segelintir bangsawan yang menentang pemerintahan oligarki, sesamanya takkan pernah mau melepaskan kekuasaan dan kekayaan demi kepentingan bersama."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_102_317","src":"a170f0800ecb27f6","status":"draft","text":"Bozja yang itu memang sudah tiada, tapi aku sadar di dalam Resistance ada yang merindukan masa jaya leluhur mereka, yang akan menilaimu dari garis keturunan, bukan dari watakmu."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_103_317","src":"38d800f84a48481a","status":"draft","text":"Suara mereka hanyalah gema masa lalu yang tercela. Kau semestinya paling mengerti masa depan yang hendak dibangun Bajsaljen dan Marsak, jalan ke depan yang beralaskan martabat dan kesetaraan. Zaman berubah, Misija. Orang berubah."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_318","src":"26917a37eda9de7a","status":"draft","text":"Tidak, orang tak pernah berubah. Mereka hanya menipu diri sendiri bahwa mereka bisa."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_319","src":"8fb71479b0d2addc","status":"draft","text":"Aku diejek, dipinggirkan, dianggap “bukan golongan mereka.” Hanya karena berdarah bangsawan, jalan merekalah yang benar, dan jalanku yang nista."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_320","src":"c18eec22073f9738","status":"draft","text":"Bajsaljen dan Marsak mengaku ingin mengakhiri pembedaan itu, tapi mereka takkan bisa lari dari sifat asli mereka."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_321","src":"ba06f0c980b8ac19","status":"draft","text":"Kebencian mereka harus diusir dengan paksa."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_322","src":"e9595cec2180cd60","status":"draft","text":"Apa memercayai mereka seburuk itu?"}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_323","src":"29cc22cef4dd5698","status":"draft","text":"Oh, andai kau tahu sedalam apa kedengkian mereka. Kelicikan mereka."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_324","src":"717ad00fbd726eb3","status":"draft","text":"Mungkin sebaiknya kuceritakan tragedi Ratu Gunnhildr, dan pengkhianatan besar para pengikutnya."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_325","src":"80e4ff7870c437d7","status":"draft","text":"Aku yakin kau pernah mendengar legenda Save the Queen."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_326","src":"34608aade57653e9","status":"draft","text":"Bilah terberkati yang hanya bisa digunakan Ratu Gunnhildr. Ya, aku pernah mendengar kisahnya."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_327","src":"9336a49814fa442f","status":"draft","text":"Ketika kerajaannya diserang semasa Fourth Umbral Calamity, dia mengerahkan seluruh kekuatan bilah itu untuk menyelamatkan rakyatnya, dan dengan begitu mengorbankan nyawanya sendiri."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_328","src":"df395050bf724cd2","status":"draft","text":"Akhir yang getir sekaligus indah bagi pemerintahannya, tapi aku tak melihat apa hubungannya dengan semua ini."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_329","src":"c7931c61e68be4c2","status":"draft","text":"Sebelum Fourth Umbral Calamity, Gunnhildr's Blades meramalkan kehancuran yang akan datang. Sebagai badan pemerintahan kerajaan, mereka merasa wajib menyelamatkan rakyat dengan harga apa pun, maka mereka menyusun rencana menyelamatkan Bozja dengan kekuatan bilah suci itu."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_330","src":"09cbdaf003e5acfc","status":"draft","text":"Tubuh sang ratu akan menjadi saluran bagi kekuatan bilah itu, sehingga mereka bisa memanggil dewa."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_331","src":"2551a8b0aeb97f47","status":"draft","text":"Tidak... Maksudmu...?"}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_332","src":"5979e33500ca8b3f","status":"draft","text":"Pemanggilan primal, ya. Meski mungkin lebih tepat disebut eikon. Lagi pula, bilah itu aslinya relik yang dicuri dari bangsa Allag."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_333","src":"8fbe9bfa7cbf2ff8","status":"draft","text":"Eikon...jangan sampai."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_334","src":"b506eb3b223927a5","status":"draft","text":"Tapi ada satu masalah. Sang ratu tahu, begitu dia menerima kekuatan dewa ini, takkan ada jalan kembali. Dia pengecut, dan meski wajib melindungi rakyatnya, dia lebih memilih nyawanya sendiri daripada nyawa mereka."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_335","src":"6e9c5eaa39223f4a","status":"draft","text":"Tapi Gunnhildr's Blades tak mau upaya mereka sia-sia. Tak lama kemudian mereka sadar bahwa yang dikorbankan tak harus ratu yang sedang bertakhta. Bahkan tak harus berdarah bangsawan."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_336","src":"45c813a821368fde","status":"draft","text":"Maka seorang gadis kuil dari kalangan jelata dipilih untuk naik takhta. Karena terlampau patuh, tanpa ragu dia menyerahkan nyawanya demi mencegah Calamity yang akan datang."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_337","src":"695cd7d929fa4d11","status":"draft","text":"Andai kisah tragis ini berakhir di situ, tapi sayangnya kelanjutannya agak berdarah."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_338","src":"cad3fcfbd5ef7a69","status":"draft","text":"Begini, meski mengorbankan diri demi menyelamatkan Bozja, ratu baru itu tak mati, dan tak pula ditelan kekuatan eikon."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_339","src":"e3d307e8e68def68","status":"draft","text":"Di Ishgard ada seorang perempuan, Ysayle, yang mampu melakukannya. Tapi merangkul kekuatan eikon tanpa kehilangan jati diri...berarti ratu ini memiliki Echo."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_340","src":"9a085a1808382a71","status":"draft","text":"Dan kekuatannya menebar ketakutan di hati Gunnhildr's Blades, sebab kini ada dewa yang berjalan di antara mereka."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_341","src":"11001958921c9a7e","status":"draft","text":"Tapi dia bukan boneka seperti yang diinginkan para Blades. Dia murni dan bebas, dan karena itulah dia dibunuh."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_342","src":"3a03d59267975692","status":"draft","text":"Para Blades tak mau─tak bisa─membiarkannya sampai tahu kebenaran di balik kenaikan takhtanya. Bahwa dia hanyalah domba kurban demi menyelamatkan sesama mereka yang berdarah biru."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_343","src":"1f54e2d047c66bd2","status":"draft","text":"Mereka berdalih sang ratu sudah gila, mabuk kekuatan dewa, sehingga tak ada pilihan selain membunuhnya. Lalu dia dikuburkan, bersama bilah itu, dan kebenarannya."}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_344","src":"95f67d195b0386af","status":"draft","text":"Dari mana kau mendengar ini?"}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_345","src":"bd1a71e70441171e","status":"draft","text":"Anggap saja sepotong sejarah keluarga."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_346","src":"c4b149fdf14df50c","status":"draft","text":"Sekarang, jawab pertanyaanku─bagaimana kau bisa melihat masa depan?"}
+{"key":"TEXT_LUCKSA110_03950_MIKOTO_000_347","src":"9abf09e85851c52e","status":"draft","text":"Aku... Aku tak tahu. Aku tak pernah bisa memakainya sekehendakku."}
+{"key":"TEXT_LUCKSA110_03950_MEESIYA_000_348","src":"2663ab809fb20161","status":"draft","text":"Kurasa itu tak penting. Sebentar lagi juga kami akan memerasnya darimu."}
+{"key":"TEXT_LUCKSA110_03950_LILJA_000_400","src":"75dfcc215c0825f3","status":"draft","text":"Membayangkan apa yang mungkin mereka lakukan pada Mikoto saja, aku... aku...<br>Kumohon, kau harus menyelamatkannya!"}

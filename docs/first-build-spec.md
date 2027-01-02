@@ -14,7 +14,7 @@ Play the quests of A Realm Reborn in Bahasa Indonesia, with every part of the te
 | Translation | Drafted by AI, reviewed by nabil. Unreviewed lines are marked |
 | Tone | Neutral narration, characters in their own style. See the [style guide](style-guide.md) |
 | Names | Actions, items, jobs, places and characters stay in English, on every client |
-| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then all of Heavensward and Stormblood |
+| First content | Limsa Lominsa's main story, from "Coming to Limsa Lominsa" to "The Lominsan Envoy". All other quests of A Realm Reborn followed, then all of Heavensward, Stormblood and Shadowbringers |
 | Holding a key to see English | Not in this build |
 
 ## Content
@@ -127,16 +127,53 @@ And outside the quests:
 
 The descriptions of its duties, its effects and the skills of its jobs were there before. The 101 lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and 54 older texts that name one of these quests now use its Indonesian title.
 
+### Shadowbringers
+
+Shadowbringers is complete in the same way, from 5.0 to 5.55, as drafts. 717 quests, besides those that start in Ishgard or in the lands of Stormblood (see below):
+
+| Group | Quests | Lines | English words |
+|---|---|---|---|
+| Main story | 154 | 9,927 | 179,900 |
+| Chronicles of a New Era (Eden, YoRHa: Dark Apocalypse, the Sorrow of Werlyt, Tales from the Shadows) | 40 | 3,328 | 63,300 |
+| Side stories (Save the Queen and the quests of the void) | 40 | 2,164 | 44,400 |
+| Class and job quests (role quests, jobs, Crystalline Mean, blue mage) | 72 | 6,285 | 145,400 |
+| Allied societies (Pixies, Qitari, Dwarves) | 108 | 4,044 | 96,100 |
+| Sidequests | 265 | 7,517 | 148,800 |
+| Quests the journal does not list | 38 | 327 | 6,200 |
+| **Total** | **717** | **33,592** | **684,000** |
+
+And outside the quests:
+
+| Content | Lines |
+|---|---|
+| NPC talk, services, shouts and speech balloons, travel | 9,890 |
+| Subtitles of voiced cutscenes | 4,940 |
+| Items and fish | 2,042 |
+| Talk and objectives in duties, texts of the look-around camera, Stone, Sky, Sea, the YoRHa archive | 1,823 |
+| Talk, records and menus of the Bozjan front | 1,596 |
+| List of quests in the Unending Journey, copies of the titles | 708 |
+| FATEs | 476 |
+| Levequests | 311 |
+| Duty actions | 148 |
+| Sightseeing log | 84 |
+| **Total** | **22,018** |
+
+The 89 lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and the older texts that name one of these quests now use its Indonesian title. The lists of critical engagements, duels, field records and Stone, Sky, Sea needed entries of their own in `Packs/Corpus.cs`. The names of critical engagements stay English, like those of FATEs.
+
+### Later quests in finished lands
+
 Later expansions also have quests that start in Ishgard. These 36 are translated too, 3,102 lines in six packs under `corpus/sb`, `corpus/shb` and `corpus/dt`: the job quests of machinists, dark knights, astrologians, samurai, red mages and gunbreakers that begin there, the Skysteel tools, the later quests of the Firmament, and the tank role quests of Dawntrail.
 
 The same is true of the lands of Stormblood. The 39 later quests that start there are translated too, 4,278 lines under `corpus/shb`, `corpus/ew` and `corpus/dt`: the Sorrow of Werlyt, the opening of Save the Queen, the last samurai quest, the role quests of Endwalker in Ala Mhigo and Doma and of Dawntrail in Kugane and Gyr Abania, and single quests of the main story, Myths of the Realm, the variant dungeons, pictomancers and the sidequests of the Lochs. Five of these quests have voiced cutscenes; their subtitles are in two packs of their own, 308 lines.
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 297,940 lines in 265 packs.
+And 23 later quests start in Norvrandt, 1,802 lines under `corpus/ew` and `corpus/dt`: the Splendorous tools, Pilgrim's Traverse, three sidequests, one of Hildibrand's and four of the main story of Endwalker and its patches. Three of them have voiced cutscenes; their subtitles are translated too, 188 lines.
+
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 355,625 lines in 306 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of the expansions after Stormblood, apart from the quests that start in Ishgard or in the lands of Stormblood. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward, Stormblood and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward and Stormblood are packs of their own;
-- large separate features of later expansions, such as the island sanctuary, Cosmic Exploration, Eureka Orthos and the Bozjan front;
+- the quests, cutscenes, NPCs, items and duties of the expansions after Shadowbringers, apart from the quests that start in Ishgard, in the lands of Stormblood or in Norvrandt. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward, Stormblood, Shadowbringers and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward, Stormblood and Shadowbringers are packs of their own;
+- large separate features of later expansions, such as the island sanctuary, Cosmic Exploration and Eureka Orthos;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.
 

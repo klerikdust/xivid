@@ -1,0 +1,24 @@
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_Q1_000_000","src":"2e1d7f63c3dc6d25","status":"draft","text":"Pilih salah satu."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A1_000_004","src":"2abfb628d995697c","status":"draft","text":"Periksa Resistance rank dan mettle."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A1_000_005","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_Q2_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A2_000_000","src":"21ca022d0459786e","status":"draft","text":"Masuk ke Delubrum Reginae."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A2_000_001","src":"17f5b4f425e5f462","status":"draft","text":"Tanyakan tentang Delubrum Reginae."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A2_000_005","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_Q3_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A3_000_000","src":"e91cb8e232cdddaa","status":"draft","text":"Masuk ke <if([lnum1==735],Bozjan southern front,Zadnor)>."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A3_000_001","src":"e7802e0b5f04c755","status":"draft","text":"Tanyakan keadaan di Bozjan southern front."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A3_000_005","src":"231350c888af3fa5","status":"draft","text":"Kembali."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_SERAOUSH_000_000","src":"9845203af99ec1e5","status":"draft","text":"Kurasa tak seorang pun prajurit di seluruh Resistance yang belum mendengar sepak terjangmu di front selatan."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_SYSTEM_000_001","src":"a86ee9d1add0117c","status":"draft","text":"Resistance rank-mu <num(lnum1)>, dan kamu telah mengumpulkan <kilo(lnum2,\\,)> mettle."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_SYSTEM_000_005","src":"c22dce05ee142c39","status":"draft","text":"Kamu sudah mencapai Resistance rank maksimum."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_SYSTEM_000_010","src":"968512e83f1b5b75","status":"draft","text":"Diperlukan <kilo(lnum1,\\,)> mettle untuk mencapai Resistance rank berikutnya."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_SYSTEM_000_015","src":"c50dfe1a21848109","status":"draft","text":"Mettle-mu sudah cukup untuk menaikkan Resistance rank. Lapor kepada komandan Resistance di Bozjan southern front."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_Q4_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A4_000_000","src":"21ca022d0459786e","status":"draft","text":"Masuk ke Delubrum Reginae."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A4_000_001","src":"17f5b4f425e5f462","status":"draft","text":"Tanyakan tentang Delubrum Reginae."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A4_000_002","src":"d2daf48ac66b1ace","status":"draft","text":"Mengobrol."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_A4_000_005","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_MIKOTO_000_100","src":"c260006a77479aa9","status":"draft","text":"Andai saja aku lebih cepat ingat apa yang dilakukan Misija terhadapku. Yang kuingat cuma sebuah alat aneh dan tubuhku diikat, tapi sayangnya selebihnya kabur..."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_MIKOTO_000_101","src":"917738e8455ee010","status":"draft","text":"Kalau dia sampai berbuat sejauh itu demi menguasai reruntuhan tersebut, artinya hanya satu─di dalamnya pasti tersimpan kristal yang mampu memberi tenaga kepada Save the Queen."}
+{"key":"TEXT_CTSMYCENTRANCENORMAL_00705_MIKOTO_000_102","src":"ede4ab84a596b512","status":"draft","text":"Kumohon, kau harus menghentikannya! Kalau dia sampai mengerahkan seluruh kekuatan bilah itu, pupuslah semua harapan!"}

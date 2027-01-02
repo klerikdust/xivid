@@ -3770,19 +3770,16 @@
 {"key":"13788","src":"9709653fc80ceb83","status":"draft","text":"Tukar"}
 {"key":"13800","src":"3e78dfab958097aa","status":"draft","text":"Bertarung"}
 {"key":"13801","src":"0e27279b3302db04","status":"draft","text":"Peserta"}
-{"key":"13802","src":"c2cf460b409579e5","status":"draft","text":"Catatan Lapangan"}
 {"key":"13805","src":"feddcf308625463b","status":"draft","text":"Kelangkaan"}
 {"key":"13807","src":"52645663158a6e69","status":"draft","text":"Tidak ada catatan"}
 {"key":"13815","src":"40eaa6202d4131d5","status":"draft","text":"Sisa Waktu: <if([lnum1<1],Kurang dari 1m,<num(lnum1)>m)>"}
 {"key":"13819","src":"70f4d3f615bc6ced","status":"draft","text":"Rank Berikutnya"}
-{"key":"13821","src":"7c169893487a2aaa","status":"draft","text":"Perekrutan Resistance"}
 {"key":"13823","src":"05320a0cd9f2254a","status":"draft","text":"Pertarungan di hadapanmu bukan untuk yang berhati lemah. Siapkah kamu menguji tekadmu?"}
 {"key":"13824","src":"32904530b79699ea","status":"draft","text":"Terima Tantangan"}
 {"key":"13825","src":"164546a9c5481480","status":"draft","text":"Ambil"}
 {"key":"13826","src":"dd82b5515d5d2cd5","status":"draft","text":"Merekrut Petarung: <num(lnum1)>:<sec(lnum2)>"}
 {"key":"13827","src":"36bfed3cc5de0a3a","status":"draft","text":"Bersiap Bertarung: <num(lnum1)>:<sec(lnum2)>"}
 {"key":"13828","src":"144abb36035bd6e3","status":"draft","text":"Pertarungan Berlangsung: <num(lnum1)>:<sec(lnum2)><if([lnum3<0],,<br>Progres: <num(lnum3)>%)>"}
-{"key":"13829","src":"7c169893487a2aaa","status":"draft","text":"Perekrutan Resistance"}
 {"key":"13831","src":"a0d55310f82a122e","status":"draft","text":"Merekrut"}
 {"key":"13832","src":"753c765a0bfb0b60","status":"draft","text":"Sedang Bertarung"}
 {"key":"13834","src":"802c6c18d6574c1b","status":"draft","text":"Lawan:"}
@@ -3835,7 +3832,6 @@
 {"key":"13895","src":"6fbe27daa96c1be2","status":"draft","text":"Hapus Set"}
 {"key":"13896","src":"6fbe27daa96c1be2","status":"draft","text":"Hapus Set"}
 {"key":"13897","src":"0676fa7ce4745048","status":"draft","text":"Buang perubahan dan tutup lost finds holster?"}
-{"key":"13898","src":"e3be9a27fc17c893","status":"draft","text":"Serbuan Skala Besar"}
 {"key":"13899","src":"abb8df971d2ba1d2","status":"draft","text":"Kembali ke titik awal<br><string(lstr1)>? <br><br><colortype(500)><edgecolortype(501)>※Kamu akan kembali secara otomatis 10 menit setelah KO.<edgecolortype(0)><colortype(0)>"}
 {"key":"13900","src":"48c4150a834a9f3e","status":"draft","text":"Menyerah"}
 {"key":"13901","src":"143b270a32602d41","status":"draft","text":"Selesai"}

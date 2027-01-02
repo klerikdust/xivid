@@ -1,0 +1,9 @@
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_RESISTANCESUPPLY_000_000","src":"896b387ab8f96b56","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, tapi kami harus mendata persediaan dulu sebelum meminta sumbangan lagi."}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_Q1_000_000","src":"dee1049aa20dc538","status":"draft","text":"Apa yang akan kamu lakukan? (Bozjan Cluster: <num(lnum1)>)"}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_A1_000_000","src":"14a4d19d4847517e","status":"draft","text":"Minta pengerahan prioritas dalam critical engagement.<br>(Bozjan Cluster yang Diperlukan: <num(lnum1)>)"}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_A1_000_001","src":"79ad6bf53eb1f191","status":"draft","text":"Tukar Bozjan cluster dengan item."}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_A1_000_002","src":"4984dc4f2d26854b","status":"draft","text":"Tanyakan tentang Bozjan cluster."}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_A1_000_003","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_Q2_000_000","src":"94d521cfce62ee68","status":"draft","text":"Minta pengerahan prioritas dalam critical engagement?<br>(Bozjan Cluster: <num(lnum1)>)"}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_RESISTANCESUPPLY_000_001","src":"ebff013fb9b034dc","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, tapi pengerahan prioritas memerlukan sumbangan sedikitnya <num(lnum1)> Bozjan cluster."}
+{"key":"TEXT_CTSMYCEXORCISMTRADE_00679_RESISTANCESUPPLY_000_002","src":"6b01fdb69c73aff5","status":"draft","text":"Baiklah. Kalau ancaman tingkat tinggi berikutnya terlihat, Anda akan segera kami hubungi untuk dikerahkan."}

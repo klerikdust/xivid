@@ -1,0 +1,143 @@
+{"key":"TITLE","src":"511273211f23d72e","status":"draft","text":"Menyembuhkan Luka Lama"}
+{"key":"TEXT_LUCKLA303_03235_SEQ_00","src":"a509907dccd6ccd5","status":"draft","text":"Bethric berharap kamu mampir."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_01","src":"f3f8ab38924124ee","status":"draft","text":"Setelah lama menimbang-nimbang, Knem Cheleim-In ingin bicara dengan Bethric tentang Skip dan kemungkinan dia menetap di Crystarium. Mengingat besarnya jasamu dalam pemulihan Skip, Bethric merasa sudah sepantasnya kamu ikut hadir, dan mengajakmu menemaninya ke Temenos Rookery."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_02","src":"ce7bf82e902103f1","status":"draft","text":"Knem Cheleim-In meminta Skip lulus dua ujian untuk memastikan dia layak tinggal di Crystarium. Yang pertama tampaknya sederhana: memakan pakan yang biasa diberikan kepada amaro di kandang itu. Karena Skip berbeda ras, dia ingin yakin pakan itu cocok baginya. Bethric tahu pakan itulah yang belum lama ini dipakai untuk meracuni Skip, dan khawatir traumanya terlalu berat untuk diatasi secepat ini. Namun, keputusan Knem Cheleim-In sudah bulat, dan dia tak mau melonggarkan aturan demi seekor amaro. Bethric lalu memintamu menyiapkan makanan Skip, dengan harapan kepekaannya terhadap aether dan ikatannya denganmu bisa meredakan kecemasannya.<br><br>※Jika bahannya hilang atau proses crafting gagal, kamu bisa mencoba lagi dengan berbicara kepada Knem Cheleim-In."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_03","src":"de591a37e0dd4c1a","status":"draft","text":"Meski perutnya memprotes, Skip mencicipi masakanmu, dan tak lama kemudian melahapnya dengan penuh semangat. Puas dengan hasil ujian pertama, Knem Cheleim-In beralih ke ujian berikutnya: terbang dari Belt di Lakeland ke Amaro Launch sambil membawa penumpang. Bethric tampak setuju, sampai dia tahu bahwa dialah penumpangnya. Karena tak bisa mengubah keputusan Knem Cheleim-In, dengan waswas dia berangkat ke Belt."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_04","src":"3b0dbe31cbd31ccc","status":"draft","text":"Bethric dan Skip sudah siap terbang ketika tiba-tiba mereka berhadapan dengan kedua pemburu liar itu. Keduanya mengenali teman amaro-mu dan tampak berniat menuntaskan apa yang mereka mulai pada pertemuan pertama. Bethric punya rencana untuk menghalau mereka, mungkin cukup lama untuk memanggil bantuan, tetapi dia butuh bantuan Skip, yang lumpuh ketakutan. Namun, dengan sedikit dorongan, kamu berhasil menyadarkannya.<br>Bethric pun menjalankan rencananya, yang nyaris gagal ketika salah satu pemburu melepaskan anak panah yang hanya meleset beberapa ilm dari Skip. Bethric naik pitam, mengejutkan kawan maupun lawan, dan menghujani para pemburu dengan peledak. Mereka akhirnya terpukul mundur, dan Skip bisa menuntaskan ujiannya saat kalian semua terbang santai ke Crystarium."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_05","src":"77b2d970594ee3a7","status":"draft","text":"Bethric dan Skip mendarat dengan selamat di Amaro Launch, dan Knem Cheleim-In menyaksikan semua yang terjadi sebelum mereka tiba. Kalian bertiga bergegas ke rookery, tak sabar mendengar apa yang akan dia katakan."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_06","src":"5b60adf2e133347e","status":"draft","text":"Bersama Bethric dan Skip, kamu tiba di rookery dan mendapati Knem Cheleim-In dengan raut kagum. Mengingat keberanian Skip menghadapi bahaya dan keberhasilannya lulus ujian, dia menyambut Skip di rookery dengan tangan terbuka. Akhirnya sang Tupaq Amaro menemukan rumah, dan pengalaman ini memperbarui tekad Bethric untuk menjadi dokter yang lebih baik. Dia bahkan langsung kembali ke Mean untuk mulai belajar."}
+{"key":"TEXT_LUCKLA303_03235_SEQ_07","src":"b2d3f3ab6b13ac18","status":"draft","text":"Tak ada kata yang cukup untuk mengungkapkan terima kasih Bethric atas semua yang kamu lakukan, bukan hanya untuknya, tetapi untuk semua amaro di Crystarium. Kini Skip aman dan para pemburu liar sudah kabur, dan dia bersumpah akan berusaha sekuat tenaga menjaga para amaro tetap sehat dan jauh dari bahaya."}
+{"key":"TEXT_LUCKLA303_03235_TODO_00","src":"ac41985211c5f252","status":"draft","text":"Bicara dengan Bethric."}
+{"key":"TEXT_LUCKLA303_03235_TODO_01","src":"7ec658cf767a0794","status":"draft","text":"<if([lnum1<lnum2],Buat Zun-style amaro feed <sheet(Addon,9,0)>,Antarkan Zun-style amaro feed <sheet(Addon,9,0)> kepada Bethric)>."}
+{"key":"TEXT_LUCKLA303_03235_TODO_02","src":"80f12764dac6c140","status":"draft","text":"Bicara dengan Bethric di Belt, Lakeland."}
+{"key":"TEXT_LUCKLA303_03235_TODO_03","src":"25a369fcadd18613","status":"draft","text":"Bicara dengan Bethric di Amaro Launch, Crystarium."}
+{"key":"TEXT_LUCKLA303_03235_TODO_04","src":"ac41985211c5f252","status":"draft","text":"Bicara dengan Bethric."}
+{"key":"TEXT_LUCKLA303_03235_TODO_05","src":"ac41985211c5f252","status":"draft","text":"Bicara dengan Bethric."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_000","src":"da07a19928d14888","status":"draft","text":"Di situ kau rupanya. Seperti yang kubilang, Knem ingin bicara denganku soal Skip yang akan tinggal di Crystarium."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_001","src":"1bdf86bfcf4d3d09","status":"draft","text":"Kalau kau juga mau mendengar apa katanya, temui kami di rookery."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_002","src":"4091f6e3baf9832c","status":"draft","text":"Terima kasih sudah datang. Aku ingin kau juga mendengar ini."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_003","src":"c67ba29aa64e0621","status":"draft","text":"Kira-kira apa yang mau dia katakan?"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_100_010","src":"d684fa8533f838ac","status":"draft","text":"Kau datang. Bagus. Sebelum kita mulai, sekali lagi terima kasih atas pakan Berube yang kausiapkan untuk para amaro."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_110_010","src":"56e5b770681e0956","status":"draft","text":"Sungguh lezat, dan amaro lain pun menyukainya."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_010","src":"e8e098ba7d8e656f","status":"draft","text":"Ehem. Tapi aku melantur. Nah, mungkin kau sudah tahu, mungkin belum, Knem adalah kepala kandang di rookery ini."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_011","src":"f4db25b8b605d441","status":"draft","text":"Hatiku hangat melihatmu sehat lagi, Skip."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_012","src":"f04c07d92562190d","status":"draft","text":"Sudah kupikirkan masak-masak soal kau tinggal di sini, dan tak bisa disangkal, kehadiranmu berharga bagi Crystarium."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_013","src":"819a263f81dff30e","status":"draft","text":"Jadi aku kauizinkan tinggal?"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_014","src":"fe18095711c6fd3c","status":"draft","text":"Singkatnya, ya."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_015","src":"8e181457b9d8a3f5","status":"draft","text":"Tapi semua orang di sini harus ikut bekerja. Untuk memastikan kau pun sanggup menyumbang tenaga, aku ingin kau menjalani ujian."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_016","src":"a102ae512f712601","status":"draft","text":"Ujian?"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_017","src":"a9d0cfbbacb24a3e","status":"draft","text":"Ya. Tepatnya dua. Pertama, aku ingin kau memakan pakan yang kami berikan kepada amaro lain di kandang ini. Karena kau berbeda ras, kami harus yakin pakan kami cocok untuk tubuhmu."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_018","src":"b58205bb6bd4c6d4","status":"draft","text":"Kedengarannya masuk akal."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_019","src":"c5734a7bc79397b0","status":"draft","text":"Bukan maksudku menakutimu, tapi pakan pokok amaro kami sama dengan yang dipakai pemburu liar untuk meracunimu."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_020","src":"1874818bc85eb15f","status":"draft","text":"Haruskah dia menjalani ini sekarang? Yang kucemaskan bukan tubuhnya, tapi trauma dari pengalamannya."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_021","src":"504c903e551461c0","status":"draft","text":"Ada batasnya kami bisa menyesuaikan diri demi satu dari sekian banyak amaro. Menyimpan persediaan pakan terpisah khusus untuknya tidaklah praktis."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_022","src":"fc6f93904f0d0e56","status":"draft","text":"Kalau dia terbukti bisa memakannya dengan tenang, baru kita bicarakan ujian berikutnya."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_023","src":"2826762998230391","status":"draft","text":"Kalau tak ada cara lain, aku harus mencobanya."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_024","src":"477788eacf38429f","status":"draft","text":"Aku percaya padamu, Skip!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_025","src":"afe6b6d264df25e3","status":"draft","text":"<split(<string(gstr1)>, ,1)>, maukah kau menyiapkan pakannya? Mungkin takutnya reda kalau dia merasakan itu buatan tanganmu."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_026","src":"8569efc4ed5a6273","status":"draft","text":"Terima kasih."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_027","src":"7a33640ddb4f5512","status":"draft","text":"Kalau butuh bahan, kau tinggal minta. Setelah selesai, bawa pakannya kepada Bethric."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_028","src":"1d536d055ba20da7","status":"draft","text":"Butuh bahan lagi? Ini, ambillah."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_029","src":"25d78dcca87aa4f6","status":"draft","text":"Membayangkan para pemburu dan racun mereka saja sudah membuat perutku mual, tapi kalau ini syaratnya agar aku bisa tinggal di Crystarium, akan kukerahkan segalanya."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_030","src":"f18ba3d92848b2bd","status":"draft","text":"Hasil kerjamu bagus, kawan. Semoga Skip menyukainya."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_100_030","src":"aa47bc8ffd486f1a","status":"draft","text":"Kami mengandalkanmu untuk pakan itu."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_030","src":"88ecd5c6cf848cff","status":"draft","text":"Mahakarya kuliner lagi. Kelihatannya luar biasa!"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_031","src":"86a1ceae948c899f","status":"draft","text":"Kau sungguh terampil, bisa menguasai resep kami secepat ini. Mutu seperti ini biasanya butuh latihan bertahun-tahun."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_032","src":"14c11ddc91ecceaf","status":"draft","text":"Yakin tak ada cara lain? Sudah terasa perutku bergolak memprotes."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_033","src":"7e792036d2e450b3","status":"draft","text":"Kau pasti bisa, Skip. Ingat: <split(<string(gstr1)>, ,1)> menyiapkan ini khusus untukmu."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_034","src":"bca3fc740d12765f","status":"draft","text":"Ini...enak..."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_035","src":"3270d14cfb858668","status":"draft","text":"Bukan cuma enak─ini lezat sekali! Aku menyesal tak memakannya dari tadi!"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_036","src":"2127a7d8603fb908","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_037","src":"a4668511983adf6e","status":"draft","text":"Nah, begitu dong. Dan bayangkan betapa lebih nikmatnya nanti, makan bersama amaro lainnya."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_038","src":"15a50714ca68d2f7","status":"draft","text":"Bagus. Kalau begitu, kita bisa lanjut ke ujian berikutnya."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_039","src":"962e8695118bcf31","status":"draft","text":"Ya, tentu. Apa yang harus kulakukan?"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_040","src":"3736dfd5f14b4ff7","status":"draft","text":"Kau harus terbang dari Belt ke Amaro Launch, membawa penumpang."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_041","src":"394fba2b7d8201bb","status":"draft","text":"Ah, tentu. Untuk menyiapkannya bagi pekerjaan yang dilakukan amaro lain, ya?"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_042","src":"d18fdcda0d13c89e","status":"draft","text":"Tepat. Semua penghuni Crystarium harus ikut menopang masyarakat kita. Bagimu, caranya dengan mengangkut barang dan orang."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_043","src":"3137df80b19afe63","status":"draft","text":"Aku tak punya penunggang lagi sejak Flood... Tapi, aku tetap amaro. Tugas seperti itu seharusnya mudah."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_044","src":"5a4904ea7757896b","status":"draft","text":"Ayo, <split(<string(gstr1)>, ,1)>. Kita berangkat."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_045","src":"095c3a9a89ae1dcd","status":"draft","text":"Tidak. Kau harus membawa Bethric."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_046","src":"581bc366e5656efe","status":"draft","text":"Aku!?"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_047","src":"e9fe831a82e943e2","status":"draft","text":"Jelas kau sudah menjalin ikatan kuat dengan <split(<string(gstr1)>, ,1)>, Skip. Tapi dalam pekerjaan sehari-hari, kecil kemungkinan kau punya ikatan seperti itu dengan penunggangmu."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_048","src":"d007d438e220b537","status":"draft","text":"T-Tapi... Aku sudah terlalu lama tak menunggang amaro. Lagi pula, Skip baru saja sembuh. Mungkin salah satu pengurus kandangmu, yang mahir─"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_049","src":"89050d10a94ee175","status":"draft","text":"Keterampilan seperti itu tak mudah dilupakan. Kau yang akan menungganginya, Bethric. Keputusanku sudah final."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_050","src":"34428c0cfc5a3712","status":"draft","text":"Kau boleh ikut mengamati, kalau mau. Mungkin kehadiranmu bisa menenangkan mereka."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_051","src":"e8348224637ae239","status":"draft","text":"Kalau kau menonton, aku tak boleh gagal."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_052","src":"3a3a04c9eb056e31","status":"draft","text":"Asalkan aku tak mengacaukan semuanya, tentu. Aku akan berusaha tak mengecewakan Skip."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_053","src":"19afbf01817dedb1","status":"draft","text":"Mendarat di Amaro Launch lebih sulit daripada yang dikira orang, tapi akan kupandu dia sebaik mungkin."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_054","src":"4c0a2d702a65b47e","status":"draft","text":"Kami menunggumu di Belt."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_055","src":"b105cd9cfdac166b","status":"draft","text":"Kau akan hadir di ujian ini, 'kan? Aku tahu itu akan sangat berarti bagi Bethric dan Skip."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_056","src":"244bca4ee3d60625","status":"draft","text":"Tempat ini lagi..."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_060","src":"35ff217ee51d3d20","status":"draft","text":"Inilah saatnya, Skip. Bagaimana perasaanmu?"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_061","src":"b611f5000f362f0c","status":"draft","text":"Sama-sama takut dan bersemangat. Di sinilah para pemburu itu menyerangku, tapi begitu kita mengudara dan terbang pulang ke Crystarium, kenangan pahit itu akan kutinggalkan di belakang."}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_062","src":"9da38ffcbd41be16","status":"draft","text":"Tunggu sebentar. Bukannya itu...?"}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_063","src":"7a4f27b57f169e00","status":"draft","text":"Wah, wah! Itu amaro yang bisa ngomong, yang lolos dari kita tempo hari."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_064","src":"aa6b38f88b3e954b","status":"draft","text":"Tidak... Tidak, tak mungkin!"}
+{"key":"TEXT_LUCKLA303_03235_FTHIEF03235_000_065","src":"09f4e2f74e2a1384","status":"draft","text":"Kalian berdua jangan bergerak, dengar? Kami nggak mau ribut. Cuma mau teman berbulu kalian itu."}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_066","src":"01a12a2217ceacad","status":"draft","text":"Katanya lidah amaro macam itu bisa menyembuhkan segala penyakit. Pasti laku mahal di kalangan orang-orang sok penting yang kekenyangan di Eulmore!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_067","src":"459cc8fdcf439dac","status":"draft","text":"Lidah Tupaq Amaro tak pernah terbukti punya khasiat menyembuhkan semacam itu!"}
+{"key":"TEXT_LUCKLA303_03235_FTHIEF03235_000_068","src":"859a2aa716fec9f8","status":"draft","text":"Yah, pendapat <italic(1)>kami<italic(0)> sih nggak penting. Kalau mereka rela menghamburkan gil demi seiris lidah itu, masa kami mau membantah?"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_069","src":"56392e1f358af7b9","status":"draft","text":"Kita harus memberi tahu penjaga, entah bagaimana. Kalau mereka bisa ditangkap dan diinterogasi, mungkin kita bisa menemukan sarangnya, dan mengakhiri seluruh kegiatan mereka."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_070","src":"9e502c0065a17c93","status":"draft","text":"Agak untung-untungan, tapi aku punya ide."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_071","src":"bd94626668af6ac2","status":"draft","text":"Skip, apa kau bisa membawaku naik ke udara?"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_072","src":"8344ebbc43a06042","status":"draft","text":"Tidak... Tidak, jangan lagi. Aku tak bisa!"}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_073","src":"5f958518b4937a3c","status":"draft","text":"Apa katamu? Mending bicara sekarang selagi kau masih bisa."}
+{"key":"TEXT_LUCKLA303_03235_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKLA303_03235_A1_000_001","src":"ea53f91bae3cf884","status":"draft","text":"Kau harus percaya pada kami."}
+{"key":"TEXT_LUCKLA303_03235_A1_000_002","src":"ac122df3d783dc4b","status":"draft","text":"Tegar, Skip. Kita pasti bisa melewatinya."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_074","src":"bfd627a1c7488e59","status":"draft","text":"Kau... Kau benar. Aku tak boleh menyia-nyiakan semua yang telah kau dan yang lain lakukan untukku."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_075","src":"bfd627a1c7488e59","status":"draft","text":"Kau... Kau benar. Aku tak boleh menyia-nyiakan semua yang telah kau dan yang lain lakukan untukku."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_076","src":"42981e762f0db5a5","status":"draft","text":"Bethric! Cepat!"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_077","src":"074e74a51b1b4b29","status":"draft","text":"Tunggu di sini, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_078","src":"2176367fadb42fac","status":"draft","text":"Mau apa lagi kalian sekarang?"}
+{"key":"TEXT_LUCKLA303_03235_FTHIEF03235_000_079","src":"5c49198d86aeb773","status":"draft","text":"Minggir, belatung!"}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_080","src":"62333c717895f9db","status":"draft","text":"Lidah itu bakal jadi milik kami!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_081","src":"05a0571720846d56","status":"draft","text":"Dasar cucuran kencing nggak berguna!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_082","src":"e0d0aee08eca98e2","status":"draft","text":"Dasar onggokan tahi Mord dungu! Jangan berani-berani menyentuh Skip-ku!"}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_083","src":"5a9517a30cfe631c","status":"draft","text":"A-Apa-apaan ini?"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_084","src":"4455be73df06b0d1","status":"draft","text":"Ayo!"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_085","src":"2cdc35913fb7b6c0","status":"draft","text":"B-Baik!"}
+{"key":"TEXT_LUCKLA303_03235_FTHIEF03235_000_086","src":"662cabde883aed80","status":"draft","text":"Aaah! Kakiku! Kakiku mati rasa!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_087","src":"43106c1415baf157","status":"draft","text":"Minggir, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_LUCKLA303_03235_MTHIEF03235_000_088","src":"0f6d86f3a8fd3391","status":"draft","text":"Sialan. Kalian bakal bayar mahal!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_089","src":"d2e5bf397c1c25b6","status":"draft","text":"Fiuh. Akhirnya mereka pergi. Kau tak apa-apa?"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_090","src":"89bca77bfdd905b0","status":"draft","text":"Rencananya berhasil, dan semua ini berkat kau, Skip. Kau berani sekali di atas sana!"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_091","src":"f1f046e90cbbaa6d","status":"draft","text":"Berterima kasihlah kepada <split(<string(gstr1)>, ,1)>, bukan aku. Dia membantuku menemukan kekuatan untuk membuang rasa takutku."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_092","src":"5b16af85eae96653","status":"draft","text":"Dan sekarang aku siap menuntaskan ujian Knem. Ke Crystarium!"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_093","src":"7561ebee40c4212b","status":"draft","text":"Knem pasti terkesan."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_100","src":"193e05533980102d","status":"draft","text":"Skip menguasai langit seolah itu miliknya, dan Knem menyaksikan semuanya, dari lepas landas sampai mendarat."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_101","src":"ba790e002b4b60e9","status":"draft","text":"Awalnya aku sempat ragu, tapi dia tumbuh begitu pesat dalam waktu singkat."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_102","src":"c4a9993f5b865210","status":"draft","text":"Khrrr! Sebentar lagi Crystarium akan menjadi rumahku!"}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_103","src":"8675393ef83ccb7a","status":"draft","text":"Dan setelah kulaporkan pertemuan kita dengan para pemburu liar itu kepada penjaga, kuharap kita takkan mendengar tentang mereka lagi."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_104","src":"712087ffc97aa47d","status":"draft","text":"Ayo kembali ke rookery."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_105","src":"6476d6dede1c6d6c","status":"draft","text":"Akhirnya pulang."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_106","src":"f855eba40049c154","status":"draft","text":"Senang melihat kalian kembali dengan selamat."}
+{"key":"TEXT_LUCKLA303_03235_LYSSANA_000_107","src":"165def8d341dcecb","status":"draft","text":"Bethric bercerita panjang lebar soal bentrokan kalian dengan para pemburu itu, dan kedengarannya mereka belum pergi jauh. Tinggal tunggu waktu sampai mereka ditemukan."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_110","src":"7e13dd1ff7bd31bc","status":"draft","text":"Di situ kau rupanya. Aku bersikeras kami menunggumu datang dulu sebelum Knem mengumumkan keputusannya."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_111","src":"5dc115a078cc5653","status":"draft","text":"Setelah menyaksikan penerbangan Skip dari Belt, dan keberaniannya yang luar biasa menghadapi bahaya, dengan ini kunyatakan dia layak bergabung dengan para amaro di Temenos Rookery."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_112","src":"bb9271e269a184e8","status":"draft","text":"Terima kasih! Terima kasih banyak, kalian semua!"}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_113","src":"3d3dc5e7bad081e0","status":"draft","text":"Aku berjanji akan berusaha sekuat tenaga agar karuniaku ini mendekatkan manusia dan amaro, seperti dahulu pada zaman Ronka."}
+{"key":"TEXT_LUCKLA303_03235_LYSSANA_000_114","src":"89376aaf2a3ecaf2","status":"draft","text":"Dari ceritamu tadi, kau juga tak kalah hebat, Bethric."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_115","src":"76d00a38611d9026","status":"draft","text":"Yah, aku hanya bersyukur mendapat kesempatan mengatasi kegelisahanku menunggang amaro. Beruntung sekali kau memilihku, bukan salah satu pengurus kandangmu..."}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_116","src":"9e12680476421570","status":"draft","text":"Aku kurang paham apa yang kausiratkan."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_117","src":"7312770321cafad8","status":"draft","text":"Yang lebih penting, seluruh cobaan ini mengajariku bahwa untuk mahir dalam ilmu pengobatan, pengetahuan saja tak cukup."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_118","src":"d0bbb4ae97cb4da1","status":"draft","text":"Kalau mau menjadi dokter hewan yang benar-benar hebat, aku harus melepaskan masa lalu dan rasa takutku akan kegagalan. Itulah yang menahanku mengabdi sepenuhnya pada perawatan amaro, meski aku mencintai mereka, dan kurasa mereka bisa merasakan keraguanku."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_119","src":"77344b277fefc8e3","status":"draft","text":"Pelajaran yang menurutku patut kita semua petik."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_120","src":"6977de46405bc124","status":"draft","text":"Sekali lagi terima kasih, <split(<string(gstr1)>, ,1)>, atas semua bantuanmu."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_100_120","src":"a061411822501236","status":"draft","text":"Dan kau juga, Bethric."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_121","src":"67a650514a0ca983","status":"draft","text":"Kalau kau berniat lebih mengabdi pada perawatan amaro, kuharap itu berarti kami bisa mengandalkanmu untuk menyiapkan makanan kami nanti."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_123","src":"e152296dea546258","status":"draft","text":"Untukmu, Skip, apa saja."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_124","src":"0cb54db0d0f8f61b","status":"draft","text":"Bagaimana kalau kita kembali ke Mean, <split(<string(gstr1)>, ,1)>? Obat-obatan amaro perlu diracik, dan takkan meracik dirinya sendiri."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_125","src":"059b2df68fc64023","status":"draft","text":"Masa depan tampak cerah, kawan lama..."}
+{"key":"TEXT_LUCKLA303_03235_SKIP_000_126","src":"bb2c5c6919f21a0f","status":"draft","text":"Kau akan datang menengok lagi, 'kan?"}
+{"key":"TEXT_LUCKLA303_03235_KNEMCHELEIMIN_000_127","src":"96a44e36ae86ff84","status":"draft","text":"Skip akan menjadi penghuni baru yang menarik di rookery ini. Para pengurus kandang pasti senang dengan kemampuannya bicara dengan amaro lain."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_130","src":"638829c0986e5498","status":"draft","text":"Oh, <split(<string(gstr1)>, ,1)>. Kau sudah berbuat begitu banyak untukku dan para amaro, aku bingung bagaimana membalas kebaikanmu."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_131","src":"502de29c7b83c96b","status":"draft","text":"Tanpa kau, Skip takkan selamat... Dan kemungkinan besar, aku akan menyalahkan siapa saja kecuali diriku sendiri."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_132","src":"6777e93a19321ea5","status":"draft","text":"Semua itu berakhir sekarang. Akan kulakukan apa pun agar para amaro tak pernah lagi kekurangan pertolongan."}
+{"key":"TEXT_LUCKLA303_03235_BETHRIC_000_133","src":"80b833892956875d","status":"draft","text":"Masih banyak pekerjaan menantiku, tapi sering-seringlah mampir, ya? Mungkin sekali-sekali aku yang bisa membantumu."}
+{"key":"TEXT_LUCKLA303_03235_SYSTEM_000_140","src":"c4a09fac99180c41","status":"draft","text":"Bethric sangat tersentuh oleh usahamu. Kini Bethric menganggapmu <colortype(500)><edgecolortype(501)>Penyelamat Para Amaro<edgecolortype(0)><colortype(0)>!"}
+{"key":"TEXT_LUCKLA303_03235_SYSTEM_000_150","src":"81e1eb451165c361","status":"draft","text":"Mungkin ada orang lain di Crystalline Mean yang membutuhkan bantuan perajin berbakat. Bertanyalah, dan cari tahu siapa yang memerlukan keahlianmu."}
+{"key":"TEXT_LUCKLA303_03235_SYSTEM_000_160","src":"f6d5b5824583d46b","status":"draft","text":"Kamu telah menyelesaikan semua pengantaran yang tersedia saat ini. Kalau ada waktu luang, Katliss tampaknya ingin bicara denganmu."}
+{"key":"TEXT_LUCKLA303_03235_SYSTEM_000_161","src":"83bcf5d2de90d3bc","status":"draft","text":"Kunjungi lagi Crystalline Mean setelah kamu menyelesaikan quest skenario utama “Shadowbringers”."}
+{"key":"TEXT_LUCKLA303_03235_SYSTEM_000_170","src":"f6d5b5824583d46b","status":"draft","text":"Kamu telah menyelesaikan semua pengantaran yang tersedia saat ini. Kalau ada waktu luang, Katliss tampaknya ingin bicara denganmu."}
+{"key":"TEXT_LUCKLA303_03235_SYSTEM_000_171","src":"245d1d50b101d335","status":"draft","text":"Temui dia di meja resepsionis utama Crystalline Mean."}

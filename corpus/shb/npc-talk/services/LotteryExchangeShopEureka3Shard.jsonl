@@ -1,0 +1,6 @@
+{"key":"TEXT_LOTTERYEXCHANGESHOPEUREKA3SHARD_UI_TITLE","src":"f6b37919843c7e73","status":"draft","text":"Penaksiran Logogram"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPEUREKA3SHARD_UI_NOITEM","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"TEXT_LOTTERYEXCHANGESHOPEUREKA3SHARD_RESULT_UI_TITLE","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPEUREKA3SHARD_RESULT_UI_NEXT","src":"1ff57a29d7c9d11b","status":"draft","text":"Lanjut"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPEUREKA3SHARD_CONFIRM_SINGLE","src":"455b14eb87d2b9d5","status":"draft","text":"Taksir <ennoun(Item,3,lnum1,1,1)>?<br><br>Sisa <ennoun(Item,3,lnum1,1,1)>: <num(lnum3)><br>Sisa kesempatan: <num(lnum2)>"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPEUREKA3SHARD_CONFIRM_MULTI","src":"e177516457e4e622","status":"draft","text":"Taksir <num(lnum4)> <ennoun(Item,3,lnum1,1,1)>?<br><br>Sisa <ennoun(Item,3,lnum1,1,1)>: <num(lnum3)><br>Sisa kesempatan: <num(lnum2)>"}

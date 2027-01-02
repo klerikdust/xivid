@@ -1,0 +1,75 @@
+{"key":"TITLE","src":"67b0aa1c3e40f8bc","status":"draft","text":"Nu Mou Susah Lagi"}
+{"key":"TEXT_LUCKLA102_03228_SEQ_00","src":"1600843b2f622cee","status":"draft","text":"Iola tampak tenggelam dalam pikirannya."}
+{"key":"TEXT_LUCKLA102_03228_TODO_00","src":"6e060c89307f01e4","status":"draft","text":"Bicara dengan Iola di Weathering."}
+{"key":"TEXT_LUCKLA102_03228_TODO_01","src":"3cd79b050ad516a8","status":"draft","text":"Bicara dengan Iola di Voeburtenburg."}
+{"key":"TEXT_LUCKLA102_03228_TODO_02","src":"3d2a403a5353501b","status":"draft","text":"Bicara dengan Iola di Pla Enni."}
+{"key":"TEXT_LUCKLA102_03228_TODO_03","src":"e0b2e8aae7b250c0","status":"draft","text":"Bicara dengan Iola di Crystalline Mean."}
+{"key":"TEXT_LUCKLA102_03228_TODO_04","src":"e456b63ba81516d2","status":"draft","text":"<if([lnum1<lnum2],Buat intricate censer <sheet(Addon,9,0)>,Antarkan intricate censer <sheet(Addon,9,0)> kepada Iola)>."}
+{"key":"TEXT_LUCKLA102_03228_SYSTEM_100_001","src":"cb36e79bbe982b0f","status":"draft","text":"Untuk menjalankan quest ini, kamu harus menyelesaikan quest skenario utama “Acht-la Ormh Inn” lebih dulu."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_001","src":"0c5e83f2a10bb930","status":"draft","text":"Bagaimana, ya, bagaimana..."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_002","src":"96fb03812fdea269","status":"draft","text":"Oh, <split(<string(gstr1)>, ,1)>! Aku butuh teman bicara, kalau kau punya waktu untuk mendengarkan..."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_003","src":"4c2e2f43807fb9b2","status":"draft","text":"Jadi, berkat karyamu dan negosiasiku, kita berhasil mendapat kontrak dengan kaum Zun, kaum Mord, bahkan kaum Ondo. Dibanding daftar klien dulu yang isinya cuma satu pelanggan, usaha ini sudah maju pesat."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_004","src":"d9ee16c0ec95bb59","status":"draft","text":"Hanya saja...setelah membayar upah tetap Eismon dan mengeluarkan uang untuk mempekerjakan lagi Colana dan Sue-Rend, kas bengkel sepertinya hampir kosong lagi."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_005","src":"6d9fe05b0e424bd8","status":"draft","text":"Cuma ada dua jalan keluar yang terpikir olehku: satu, kita cari klien baru dengan pesanan besar dan dompet tebal; atau dua, kubayar Eismon kurang dari yang pantas dia terima."}
+{"key":"TEXT_LUCKLA102_03228_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKLA102_03228_A1_000_001","src":"89470907f6439c39","status":"draft","text":"Mari terus menambah daftar klienmu."}
+{"key":"TEXT_LUCKLA102_03228_A1_000_002","src":"061c514b19c2d85a","status":"draft","text":"Eismon mungkin takkan mengeluh..."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_007","src":"417a1fdaaa32de3f","status":"draft","text":"Ya, mungkin itu pilihan terbaik. Terima kasih, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_008","src":"0ac637adfe197bfe","status":"draft","text":"Memang tidak! Bisa saja kuminta dia hidup dengan separuh penghasilannya sekarang!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_009","src":"5ab15662cf3ee000","status":"draft","text":"...Lalu aku akan merasa bersalah sekali karena memanfaatkannya. Aku tahu orang itu tampaknya memang doyan makan cacing, tapi mungkin mencari klien baru lebih baik."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_010","src":"26996421bdb6e706","status":"draft","text":"Sejujurnya, aku sudah punya calon di benakku: kaum Nu Mou dari Il Mheg. Konon mereka bersahabat dengan rakyat Voeburt...setidaknya selagi kerajaan itu masih ada."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_011","src":"ef7d18a35ea9c99e","status":"draft","text":"Soal tawar-menawar, katanya, kalau kau adil kepada mereka, mereka pun akan adil kepadamu. Yang paling kukhawatirkan justru bahayanya memasuki wilayah para pixie."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_012","src":"98ac5730525a8888","status":"draft","text":"Yang kita butuhkan adalah pengantar ke meja perundingan─seseorang yang sudah dikenal dan dipercaya para pixie. Kau tak kebetulan kenal orang seperti itu, 'kan...?"}
+{"key":"TEXT_LUCKLA102_03228_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKLA102_03228_A2_000_001","src":"1b2e47921dda4ee4","status":"draft","text":"Kaum Nu Mou mengenalku."}
+{"key":"TEXT_LUCKLA102_03228_A2_000_002","src":"1c286cdd8bf0c195","status":"draft","text":"Aku bisa bicara dengan pixie."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_014","src":"e3a659df4d3cb532","status":"draft","text":"A-Apa!? Kau!? Tak kusangka duta yang sempurna untuk Bellows selama ini ada di depan hidungku!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_015","src":"d7c42dcb23d49f62","status":"draft","text":"Kalau begitu, jangan buang waktu lagi. Aku berkemas dulu, lalu kita bertemu di jalan menuju Il Mheg!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_050","src":"3970aaa0c47da898","status":"draft","text":"Il Mheg sudah di depan mata. Kaum peri mungkin akan menakut-nakuti kita, tapi tekadku sekuat besi! Sekali aku memilih jalan, tak ada yang bisa menghentikanku!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_051","src":"ca9ac2b222dd3405","status":"draft","text":"Klien baru yang menguntungkan, kami datang!"}
+{"key":"TEXT_LUCKLA102_03228_EISMON_000_055","src":"e6e1c27386fd818c","status":"draft","text":"Apa tadi kudengar Iola bilang mau memotong separuh upahku? Dia tidak serius...kan?"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_100","src":"0448993d7dd675d8","status":"draft","text":"Aaargh! Ada yang menyentuh mukaku! Singkirkan! Singkirkan!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_101","src":"1cdabd8c56db24e2","status":"draft","text":"Cepat, <split(<string(gstr1)>, ,1)>! Kita harus sampai ke tempat Nu Mou!"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_151","src":"5820f51695519b30","status":"draft","text":"Aku mengenalmu... Kau yang memenangkan tongkat itu dari tetua."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_153","src":"dcd0770130c0a031","status":"draft","text":"Dan nona muda ini temanmu...?"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_159","src":"92bd03d2ee69ccd4","status":"draft","text":"Aku... Ya! Aku datang untuk berdagang! Kaummu dulu mengabdi pada Kerajaan Voeburt, dan kuharap aku bisa menyediakan barang supaya simpanan emas Voeburt kalian ada gunanya! Kalian...punya emas, 'kan?"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_160","src":"1ccdaec9fdaee173","status":"draft","text":"Ah, kau ingin bertukar─memang begitulah cara Nu Mou, menukar satu benda dengan benda lain. Tapi harta emas kami takkan kami lepas kalau kalian tak punya sesuatu yang kami anggap senilai dengannya."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_161","src":"f10d159d1563c2cd","status":"draft","text":"\\<mengendus> ...Bau besikah ini? Kalian perajin logam?"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_162","src":"1249316cf9279651","status":"draft","text":"Kalau begitu, mungkin ada juga yang bisa kalian tawarkan. Sejak Voeburt runtuh dan rakyatnya tercerai-berai, kami kesulitan mendapatkan pedupaan baru."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_163","src":"fc5e331dad72d4ae","status":"draft","text":"Pedupaan? Kami bisa menempa pedupaan! Iron Bellows akan membuatkan pedupaan terbagus yang pernah kalian lihat! Maksudku, setelah perajin kami memutuskan rancangannya..."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_165","src":"0b4316e8794399c5","status":"draft","text":"Bagus sekali. Aku akan mendatangi kalian setelah yang pertama selesai."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_166","src":"dc81bbedd7290e3b","status":"draft","text":"Baiklah, <split(<string(gstr1)>, ,1)>, kita harus langsung bekerja. Ayo kembali ke Mean!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_200","src":"385b413c217b4d0a","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_201","src":"95bbcfa21a105076","status":"draft","text":"Kau tahu, aku sering dengar cerita tentang Nu Mou, tapi baru tadi aku melihatnya langsung. Ternyata mereka sedikit lebih menyeramkan daripada orang-orang anjing menggemaskan yang kubayangkan."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_202","src":"7c3fd97a8f4ee621","status":"draft","text":"Tapi kalau semuanya lancar, kita bakal meraup setumpuk dua tumpuk Voeburtite honor! Itu akan meringankan keuangan Bellows untuk waktu yang lama."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_203","src":"aea32087e19bdde7","status":"draft","text":"Jadi, ayo kita buat satu pedupaan yang spektakuler!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_204","src":"a1fa3a2e4e2855b2","status":"draft","text":"Kalau kau butuh bahan tambahan, Eismon akan menyediakannya!"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_205","src":"4d0a3fb6d864bb2a","status":"draft","text":"Hanya mahakarya yang pantas ditukar dengan emas Voeburt. Aku penasaran apa yang bisa kalian ciptakan."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_250","src":"8dd5c67794700649","status":"draft","text":"Kalau aku mau menambal lubang yang kugali sendiri di keuangan kami, kesepakatan dengan Nu Mou ini harus berhasil. Bawakan aku pedupaan terbaik yang bisa kaubuat!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_251","src":"6d91133202fa87ba","status":"draft","text":"Wah, ini indah sekali, sampai-sampai aku tergoda menyimpannya sendiri! Klien kita pasti senang."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_252","src":"105abcf6b47d09cc","status":"draft","text":"Sekarang kita tinggal menunggu Nee Marn datang memeriksa pedupaannya...<br>Mau main kartu?"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_253","src":"9f5badb251bc5675","status":"draft","text":"(-???-)Oho, jadi inilah Crystarium. Begitu hidup dan ramai!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_254","src":"962f77804cdff82d","status":"draft","text":"Cepat! Siapa pun, cubit aku pakai tang! Entah aku sedang bermimpi, atau itu babi terbang yang bisa <italic(1)>bicara<italic(0)>."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_255","src":"b12ca6ac1493c5d6","status":"draft","text":"Percayalah, kau benar-benar terjaga. Ini aku, Nee Marn, dan babi ini familiar-ku."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_256","src":"d06cf52e3831bd7a","status":"draft","text":"Kami kaum Nu Mou terikat kuat pada sihir Il Mheg, dan keluar dari batasnya sungguh membuat gelisah. Semoga kalian tak keberatan pedupaannya kuperiksa lewat perantara...?"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_257","src":"6babc2fafc4df5ff","status":"draft","text":"Hm. Hmmm. \\<mendengus><br>Rancangannya asing, tapi memikat."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_258","src":"b91dd242b5d6ca7c","status":"draft","text":"Dan karena dari logam, pasti cukup awet. Ya, hama-hama menjengkelkan itu akan mendapat kejutan berasap."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_259","src":"dd45307e1b516ed2","status":"draft","text":"Hama menjengkelkan!? Apa kalian sedang diserbu sesuatu?"}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_260","src":"f5fc3c0f20f045ca","status":"draft","text":"Rumah kami, Pla Enni, tempat yang lembap, dan mengundang kawanan agas dan sejenisnya. Saking banyaknya pengganggu bersayap itu, dengungnya mengusik semadi kami."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_261","src":"4fb131a2c8f972b5","status":"draft","text":"Tapi dengan pedupaan seperti ini, yang memenuhi udara dengan asap harum, kedamaian dan ketenangan akan segera kembali kepada kami."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_262","src":"267c168c9013e475","status":"draft","text":"Dahulu, masalah begini akan kami bawa kepada orang Voeburt... Kini tak ada lagi perajin di dekat kami yang mau menerima koin berkilau kami."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_263","src":"d4be63eba169e296","status":"draft","text":"Jadiii, maksudmu koin-koin emas itu cuma menumpuk di pojok, memenuhi tempat? Aku <italic(1)>yakin<italic(0)> bengkelku bisa membantu kalian menyingkirkan sebagian tumpukan itu."}
+{"key":"TEXT_LUCKLA102_03228_NEEMARN_000_264","src":"0919aa282ad92854","status":"draft","text":"\\<mendengus> Kepedulianmu pada kerapian rumah kami sungguh mengharukan! Asalkan kalian bisa menyediakan lebih banyak barang istimewa seperti ini, dengan senang hati kami puaskan rasa laparmu akan emas. Sampai jumpa lagi!"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_265","src":"dd44efa2e50317ad","status":"draft","text":"Sepertinya kita memberi kesan baik pada Nee Marn─dia tampaknya terhibur olehku, dan karyamu yang menuntaskan kesepakatannya."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_266","src":"b9e14f0e9ac2e2d5","status":"draft","text":"Dengan kaum Nu Mou sebagai klien, Iron Bellows bisa kujalankan seperti dulu lagi! Tak perlu lagi pusing soal upah! Semuanya kembali ke tempat semestinya!"}
+{"key":"TEXT_LUCKLA102_03228_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKLA102_03228_A3_000_001","src":"828ad225abbf8fd4","status":"draft","text":"Lalu cincin yang kauceritakan itu?"}
+{"key":"TEXT_LUCKLA102_03228_A3_000_002","src":"c2278575dd679aa2","status":"draft","text":"Semuanya...?"}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_268","src":"9b1aac92eb9c77f3","status":"draft","text":"Oke, mungkin tidak <italic(1)>semuanya<italic(0)>. Tapi aku harus menjaga tempat ini tetap berjalan demi para perajinku─bukan membuang uang untuk pernak-pernik kenangan..."}
+{"key":"TEXT_LUCKLA102_03228_COLANA_000_269","src":"0af25483d6613296","status":"draft","text":"Kita pergi waktu keadaan sulit, membiarkan dia membangun lagi Bellows sendirian... Sudah waktunya kita membalas budi."}
+{"key":"TEXT_LUCKLA102_03228_SUEREND_000_270","src":"7fa3264f86578423","status":"draft","text":"Klise, tetapi benar. Barangkali ada sesuatu yang bisa kita lakukan..."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_271","src":"1eac6283a8a36774","status":"draft","text":"Aku siap memulai tahap berikutnya dari rencana kebangkitan kita. Kalau ini berjalan lancar, sisa kekhawatiran bahwa Bellows akan gulung tikar akhirnya bisa kita kubur."}
+{"key":"TEXT_LUCKLA102_03228_IOLA_000_272","src":"baaf60fd2cc01251","status":"draft","text":"Sebenarnya kliennya sudah kupilih, tapi aku perlu menyiapkan beberapa hal dulu. Nanti kuceritakan rinciannya..."}
+{"key":"TEXT_LUCKLA102_03228_SYSTEM_000_273","src":"9a52ac95f0d7f156","status":"draft","text":"Permintaan berikutnya dari Iola akan tersedia setelah kamu mencapai level 78 sebagai blacksmith, armorer, atau goldsmith."}
+{"key":"TEXT_LUCKLA102_03228_EISMON_000_280","src":"e77648274ded7219","status":"draft","text":"Oh, hasil karyamu itu harusnya diantarkan ke Iola, bukan ke aku."}
+{"key":"TEXT_LUCKLA102_03228_EISMON_000_285","src":"75d55a0a01bc735e","status":"draft","text":"Kalau bahanmu habis, aku bisa carikan di persediaan kami. Ada beberapa sisa yang tergeletak di sana-sini..."}

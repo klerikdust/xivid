@@ -1,0 +1,5 @@
+{"key":"TEXT_LOTTERYEXCHANGESHOPMYCTEMPORARYITEM_UI_NOITEM","src":"2ab74d830ecb6c98","status":"draft","text":"Tidak ada yang bisa ditampilkan."}
+{"key":"TEXT_LOTTERYEXCHANGESHOPMYCTEMPORARYITEM_RESULT_UI_TITLE","src":"219c4a6c86a716e9","status":"draft","text":"Hasil"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPMYCTEMPORARYITEM_RESULT_UI_NEXT","src":"1ff57a29d7c9d11b","status":"draft","text":"Berikutnya"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPMYCTEMPORARYITEM_CONFIRM_SINGLE","src":"455b14eb87d2b9d5","status":"draft","text":"Taksir <ennoun(Item,3,lnum1,1,1)>?<br><br>Sisa <ennoun(Item,3,lnum1,1,1)>: <num(lnum3)><br>Sisa kesempatan: <num(lnum2)>"}
+{"key":"TEXT_LOTTERYEXCHANGESHOPMYCTEMPORARYITEM_CONFIRM_MULTI","src":"e177516457e4e622","status":"draft","text":"Taksir <num(lnum4)> <ennoun(Item,3,lnum1,1,1)>?<br><br>Sisa <ennoun(Item,3,lnum1,1,1)>: <num(lnum3)><br>Sisa kesempatan: <num(lnum2)>"}

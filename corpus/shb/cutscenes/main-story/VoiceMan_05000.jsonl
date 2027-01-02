@@ -1,0 +1,613 @@
+{"key":"TEXT_VOICEMAN_05000_000010_TATARU","src":"364a37fdc6d32a4e","status":"draft","text":"Lihat, ramai sekali orangnya!"}
+{"key":"TEXT_VOICEMAN_05000_000020_TATARU","src":"fea9934d7d9ce9f1","status":"draft","text":"Kita mulai saja, ya? Ambil apa pun yang kira-kira mirip “alat”, lalu kita kumpulkan jadi satu tumpukan."}
+{"key":"TEXT_VOICEMAN_05000_000030_BIGGS","src":"2e7bffae74762378","status":"draft","text":"Wah, ini dia pahlawan kita! Siapa tahu kau bawa hoki─tanpa kau, kami nggak dapat apa-apa."}
+{"key":"TEXT_VOICEMAN_05000_000050_BIGGS","src":"0f1a032bdc1eaaf4","status":"draft","text":"Ya, ya, mana mungkin kami menolak kalau para Scion minta tolong."}
+{"key":"TEXT_VOICEMAN_05000_000060_BIGGS","src":"843d5cac589d2e20","status":"draft","text":"Jessie menyeret Bos buat urusan lain, jadi kami bakal kerja dua kali lebih keras buat menggantikan dia."}
+{"key":"TEXT_VOICEMAN_05000_000070_WEDGE","src":"964b8c15418194bf","status":"draft","text":"Tiga kali lebih keras, malah!"}
+{"key":"TEXT_VOICEMAN_05000_000080_TATARU","src":"683dfcd1f247eccf","status":"draft","text":"Terima kasih─kalian berdua! Aku yakin suarnya pasti cepat ketemu!"}
+{"key":"TEXT_VOICEMAN_05000_000090_BIGGS","src":"2dfc9918fd52631c","status":"draft","text":"Hm. Di sini nggak kelihatan apa-apa."}
+{"key":"TEXT_VOICEMAN_05000_000100_BIGGS","src":"380a421d03a65bca","status":"draft","text":"Menurutmu kau muat masuk ke situ, Wedge?"}
+{"key":"TEXT_VOICEMAN_05000_000110_WEDGE","src":"078ddcd0b02c7c06","status":"draft","text":"Lalu tersangkut di tengah jalan!? Tidak, terima kasih."}
+{"key":"TEXT_VOICEMAN_05000_000120_TATARU","src":"b6ec1f54f48e557c","status":"draft","text":"Biar aku yang coba, kalau kalian mau!"}
+{"key":"TEXT_VOICEMAN_05000_000130_WEDGE","src":"b231b67f8309fc2e","status":"draft","text":"Jangan, Tataru! Mana tega kami menyuruhmu!"}
+{"key":"TEXT_VOICEMAN_05000_000140_TATARU","src":"422c2a8d8f157ddc","status":"draft","text":"Ah, tak apa-apa! Resepsionis yang satu ini tidak takut kotor!"}
+{"key":"TEXT_VOICEMAN_05000_000150_BIGGS","src":"e9c5ea89157283b6","status":"draft","text":"Maaf, m-maksudku─para cendekiawan belum selesai memeriksa tempat ini, jadi kita nggak boleh masuk terlalu jauh."}
+{"key":"TEXT_VOICEMAN_05000_000160_BIGGS","src":"e35246f5070f26c5","status":"draft","text":"...Hm, apa itu yang kaupegang?"}
+{"key":"TEXT_VOICEMAN_05000_000170_BIGGS","src":"101c625824d5d5fd","status":"draft","text":"Nah, yang <italic(1)>itu<italic(0)> kelihatannya menjanjikan!"}
+{"key":"TEXT_VOICEMAN_05000_000180_WEDGE","src":"ae8f179bb12ca20f","status":"draft","text":"Uhh...bukankah itu lambang Ironworks? ...Ulah pemalsu?"}
+{"key":"TEXT_VOICEMAN_05000_000190_MYSTERYVOICE","src":"a99f58d13ed8cc6d","status":"draft","text":"Kini...<italic(1)>kini<italic(0)> kau kudapatkan!"}
+{"key":"TEXT_VOICEMAN_05000_000200_BIGGS","src":"1befca2781e2d9f6","status":"draft","text":"Kau nggak apa-apa?"}
+{"key":"TEXT_VOICEMAN_05000_000210_WEDGE","src":"895937794a4e507c","status":"draft","text":"Apa yang terjadi!?"}
+{"key":"TEXT_VOICEMAN_05000_000230_MYSTERYVOICE","src":"329b898b0f980280","status":"draft","text":"Bertahanlah! Pusatkan pikiranmu pada suaraku!"}
+{"key":"TEXT_VOICEMAN_05000_000240_MYSTERYVOICE","src":"42d5cf0ff7380ecf","status":"draft","text":"Biar bentangan mengerut, kala menjadi sekejap..."}
+{"key":"TEXT_VOICEMAN_05000_000250_TATARU","src":"19bdcb18ce1672a7","status":"draft","text":"...Tunggu, pasti ini dia! Alatnya! Ini memang <italic(1)>seharusnya<italic(0)> terjadi!"}
+{"key":"TEXT_VOICEMAN_05000_000260_MYSTERYVOICE","src":"beb8a092fb72f9e7","status":"draft","text":"Bukalah gerbang lebar-lebar, agar kita dapat melintas!"}
+{"key":"TEXT_VOICEMAN_05000_000270_TATARU","src":"86348c064d7a6f88","status":"draft","text":"Selamat jalan, Warrior of Light. Temukan teman-teman kita, dan bawa mereka pulang!"}
+{"key":"TEXT_VOICEMAN_05000_000280_MINFILIA","src":"4c921dbd1577cda5","status":"draft","text":"Waktumu belum tiba."}
+{"key":"TEXT_VOICEMAN_05000_000290_WARRIOROFDARKNESS","src":"b0c1776064d87f2d","status":"draft","text":"Dari mimpi tak berujung, aku terjaga."}
+{"key":"TEXT_VOICEMAN_05000_000300_WARRIOROFDARKNESS","src":"c206d522fbdbb7c4","status":"draft","text":"Sesuatu yang samar...tapi mendesak...memanggilku untuk bangkit sekali lagi."}
+{"key":"TEXT_VOICEMAN_05000_000310_PEDDLEROFNORVRANDT","src":"18859f560e484d3e","status":"draft","text":"Jarang-jarang ketemu orang di sini yang bukan pedagang keliling juga. Ngapain kau di alam liar malam-malam begini?"}
+{"key":"TEXT_VOICEMAN_05000_Q1_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A1_000_001_NONE_VOICE","src":"e9a45975f1326a10","status":"draft","text":"Apa maksudmu, “malam-malam begini”?"}
+{"key":"TEXT_VOICEMAN_05000_A1_000_002_NONE_VOICE","src":"40ff5a023bfa4c0e","status":"draft","text":"Tapi ini terang benderang..."}
+{"key":"TEXT_VOICEMAN_05000_000330_PEDDLEROFNORVRANDT","src":"b197c853580ca9a1","status":"draft","text":"Wah, lelucon paling basi sedunia. Kakekku─semoga dia tenang di sana─dulu suka bilang begitu ke penjaga kedai tiap kali kedainya mau tutup."}
+{"key":"TEXT_VOICEMAN_05000_000340_PEDDLEROFNORVRANDT","src":"4b34cdf48e001993","status":"draft","text":"“Terus, kapan terakhir kali kita punya malam yang gelap? Dasar tua bangka pemabuk!” begitu jawabnya."}
+{"key":"TEXT_VOICEMAN_05000_000350_PEDDLEROFNORVRANDT","src":"3355ac70eba8a3d4","status":"draft","text":"“Seratus tahun lebih yang lalu, sialan, itu jawabannya!”"}
+{"key":"TEXT_VOICEMAN_05000_000360_PEDDLEROFNORVRANDT","src":"45526002e5e676f1","status":"draft","text":"Hm! Tampang bingungmu itu pas betul. Hampir kukira kau sungguhan..."}
+{"key":"TEXT_VOICEMAN_05000_000370_PEDDLEROFNORVRANDT","src":"8f0abbe499dd7148","status":"draft","text":"Ahhh, kau habis diserang mereka, ya? Kasihan. Pantas saja."}
+{"key":"TEXT_VOICEMAN_05000_000380_PEDDLEROFNORVRANDT","src":"12b9ef8aad556fbf","status":"draft","text":"Nah, aku masih harus jalan dan jualan, tapi kau─sebaiknya kau cepat-cepat ke kota dekat sini."}
+{"key":"TEXT_VOICEMAN_05000_000390_PEDDLEROFNORVRANDT","src":"00834e8761cc2715","status":"draft","text":"Jalan saja ke timur lewat pepohonan, tuju menara yang berkilau itu. Sebentar juga sampai. Itu permukiman terbesar di sekitar sini."}
+{"key":"TEXT_VOICEMAN_05000_000400_PEDDLEROFNORVRANDT","src":"afa363c8abef63a7","status":"draft","text":"Nah, pergilah, Kawan. Di Crystarium kau bakal dirawat baik-baik."}
+{"key":"TEXT_VOICEMAN_05000_000410_WARRIOROFDARKNESS","src":"cb369ed8ffb54b3f","status":"draft","text":"Menjulang setinggi langit, menara yang berkilau itu, puncaknya seakan hendak menembus tudung cahaya yang menyilaukan."}
+{"key":"TEXT_VOICEMAN_05000_000420_WARRIOROFDARKNESS","src":"c1d19ff24fadb3d4","status":"draft","text":"Di sanalah semua akan bermula lagi. Antara Kegelapan dan Cahaya, yang murni dan yang cemar─satu-satunya pertarungan sejati..."}
+{"key":"TEXT_VOICEMAN_05000_000430_LYNA","src":"ea6102b5b844a042","status":"draft","text":"(-???-)Berhenti."}
+{"key":"TEXT_VOICEMAN_05000_000440_LYNA","src":"7388b0fb48b93c33","status":"draft","text":"(-Curt Gateguard-)Semua wajah di kota ini saya kenal. Wajah Anda tidak."}
+{"key":"TEXT_VOICEMAN_05000_000450_LYNA","src":"5b685cb45fd69bce","status":"draft","text":"(-Curt Gateguard-)Ini ambang Crystarium, orang asing, dan sayalah penjaga gerbangnya. Kalau ingin masuk, jawab pertanyaan saya."}
+{"key":"TEXT_VOICEMAN_05000_000460_LYNA","src":"16078759102c4cba","status":"draft","text":"(-Curt Gateguard-)Dari mana asal Anda?"}
+{"key":"TEXT_VOICEMAN_05000_Q2_000_001_NONE_VOICE","src":"63265a7977435046","status":"draft","text":"Dari mana asalmu?"}
+{"key":"TEXT_VOICEMAN_05000_A2_000_004_NONE_VOICE","src":"21920c622325b0e1","status":"draft","text":"Source."}
+{"key":"TEXT_VOICEMAN_05000_000470_LYNA","src":"22e4b5581df5344e","status":"draft","text":"(-Curt Gateguard-)Anda kira saya bodoh? Tempat itu tidak ada."}
+{"key":"TEXT_VOICEMAN_05000_000480_LYNA","src":"ca3abd389d92811a","status":"draft","text":"(-Curt Gateguard-)“Source”? Teka-teki konyol apa ini?"}
+{"key":"TEXT_VOICEMAN_05000_000490_LYNA","src":"0ab5213d5ca5e694","status":"draft","text":"(-Curt Gateguard-)Tidak mau menjawab? Kalau begitu, makin tak ada alasan bagi saya untuk percaya."}
+{"key":"TEXT_VOICEMAN_05000_000500_LYNA","src":"e94e0b8e2a2688be","status":"draft","text":"(-Curt Gateguard-)Andai Anda menjawab jujur, saya takkan menghalangi─di sini asal-usul orang tidak kami persoalkan. Tapi Anda memilih menutupinya, dan saya takkan membiarkan Anda lewat..."}
+{"key":"TEXT_VOICEMAN_05000_000510_LYNA","src":"6d51b920e6089789","status":"draft","text":"(-Curt Gateguard-)Yang ini sudah makan. Tangannya pasti ditelan utuh, berikut cincinnya..."}
+{"key":"TEXT_VOICEMAN_05000_000520_MYSTERYVOICE","src":"14c0c5259da5698c","status":"draft","text":"(-???-)Semua baik-baik saja, Kapten?"}
+{"key":"TEXT_VOICEMAN_05000_000530_LYNA","src":"4b597caab92b9118","status":"draft","text":"(-Curt Gateguard-)Baik, Tuanku. Cuma seekor sin eater yang tersesat, itu pun yang lemah."}
+{"key":"TEXT_VOICEMAN_05000_000540_MYSTERYVOICE","src":"c4e7fd213f790f77","status":"draft","text":"Begitu. Lemah atau tidak, kita harus waspada kalau-kalau ada yang lain."}
+{"key":"TEXT_VOICEMAN_05000_000550_MYSTERYVOICE","src":"a5485c833d88326f","status":"draft","text":"Kulihat kau sudah bertemu tamuku. Biar aku sendiri yang mengantarnya ke Crystarium...kalau kau tak keberatan?"}
+{"key":"TEXT_VOICEMAN_05000_000560_LYNA","src":"6b0e8055834d66f9","status":"draft","text":"(-Curt Gateguard-)Satu lagi kawan misterius Tuanku, ya? Seharusnya sudah saya duga."}
+{"key":"TEXT_VOICEMAN_05000_000570_LYNA","src":"4bf1be841932babb","status":"draft","text":"(-Curt Gateguard-)Baiklah. Akan saya kabarkan kepada yang lain bahwa tamu Tuanku bebas berkeliling kota."}
+{"key":"TEXT_VOICEMAN_05000_000580_LYNA","src":"c332ac885badb5c0","status":"draft","text":"(-Curt Gateguard-)Maafkan sambutan saya yang kurang ramah. Semoga selebihnya Anda betah bersama kami."}
+{"key":"TEXT_VOICEMAN_05000_000590_MYSTERYVOICE","src":"0baff77ea9f4024d","status":"draft","text":"Ikutlah denganku. Semua pertanyaanmu akan kujawab begitu kita berada di tempat yang lebih tertutup."}
+{"key":"TEXT_VOICEMAN_05000_000600_MYSTERYVOICE","src":"238a7cbc64512ad4","status":"draft","text":"Baiklah. Sebelum kita menyelami perkara di mana dan mengapa, izinkan aku berterima kasih karena kau telah menjawab panggilanku."}
+{"key":"TEXT_VOICEMAN_05000_000610_MYSTERYVOICE","src":"a01722da54a6cd9b","status":"draft","text":"Tadinya aku ingin membawamu langsung ke ruang pribadiku, tapi rupanya bidikanku...agak meleset. Bahwa kau tetap menyeberang dengan selamat...sungguh melegakan."}
+{"key":"TEXT_VOICEMAN_05000_000620_MYSTERYVOICE","src":"343822b6ae75cd41","status":"draft","text":"Nah, pertama, soal di mana. Negeri tempatmu berada kini termasuk salah satu dari tiga belas cerminan atau pecahan─tepatnya, First─meski sebagian besar penghuninya tak menyadari hal itu."}
+{"key":"TEXT_VOICEMAN_05000_000630_MYSTERYVOICE","src":"5636e1b29d13127b","status":"draft","text":"Lalu, mengapa... Aku, yang dianugerahi title agak muluk “Crystal Exarch”─selaku pengurus Crystarium─ingin meminta bantuanmu dan rekan-rekanmu."}
+{"key":"TEXT_VOICEMAN_05000_Q3_000_001_NONE_VOICE","src":"8e6274f364d6624e","status":"draft","text":"Apa yang akan kamu tanyakan?"}
+{"key":"TEXT_VOICEMAN_05000_A3_000_001_NONE_VOICE","src":"6d943929f23431ec","status":"draft","text":"Apa para Scion lain ada di sini?"}
+{"key":"TEXT_VOICEMAN_05000_A3_000_002_NONE_VOICE","src":"f17defe4e6f8d1db","status":"draft","text":"Kau sadar berapa banyak masalah yang kautimbulkan?"}
+{"key":"TEXT_VOICEMAN_05000_000640_MYSTERYVOICE","src":"a5d444f8d98e7022","status":"draft","text":"Ah. Itu...pertanyaan yang tak punya jawaban sederhana. Tapi semuanya akan dijelaskan pada waktunya, aku berjanji."}
+{"key":"TEXT_VOICEMAN_05000_000650_MYSTERYVOICE","src":"650c2c1f7b113806","status":"draft","text":"...Sedikit banyak, ya. Aku hanya bisa memohon maaf─keadaan di sini memaksaku. Tapi semuanya akan dijelaskan pada waktunya, aku berjanji."}
+{"key":"TEXT_VOICEMAN_05000_000660_MYSTERYVOICE","src":"3373042030182d4f","status":"draft","text":"Mari kita mulai dari langit yang menyilaukan di atas sana."}
+{"key":"TEXT_VOICEMAN_05000_000670_MYSTERYVOICE","src":"df52029875d63afc","status":"draft","text":"Di First ini, dunia nyaris habis ditelan Cahaya purba."}
+{"key":"TEXT_VOICEMAN_05000_000680_MYSTERYVOICE","src":"1aeb261a4f09a306","status":"draft","text":"Semuanya bermula seabad lalu, menurut hitungan negeri ini. Banjir bercahaya yang melahap segala di jalannya. Lebih dari sembilan persepuluh bintang ini lenyap."}
+{"key":"TEXT_VOICEMAN_05000_000690_MYSTERYVOICE","src":"659bd6227b0e7a34","status":"draft","text":"Dan segelintir yang beruntung selamat diburu sampai kini oleh makhluk mengerikan yang lahir dari bencana itu."}
+{"key":"TEXT_VOICEMAN_05000_000700_MYSTERYVOICE","src":"cadc816fbf92ee61","status":"draft","text":"“Sin eater”, begitu kami menyebutnya. Makhluk yang kaulihat tadi salah satunya."}
+{"key":"TEXT_VOICEMAN_05000_000710_MYSTERYVOICE","src":"9490e68cb13aee85","status":"draft","text":"Demi menyelamatkan First dari ancaman inilah aku belajar menjembatani celah dimensi─supaya bisa memanggil bantuan dari pahlawan terhebat."}
+{"key":"TEXT_VOICEMAN_05000_000720_MYSTERYVOICE","src":"6b6565ee65edc066","status":"draft","text":"Meski itu berarti merenggut sang pahlawan dari dunianya, aku harus mencoba─sebab dengan menyelamatkan First, kau pun akan membawa keselamatan bagi Source."}
+{"key":"TEXT_VOICEMAN_05000_000730_MYSTERYVOICE","src":"9e66688525c4a87b","status":"draft","text":"Tapi tuan rumah macam apa yang menceramahi tamunya di tengah jalan? Mari kita lanjutkan pembicaraan ini di dalam Crystarium."}
+{"key":"TEXT_VOICEMAN_05000_000740_WARRIOROFDARKNESS","src":"7ce5c378b85f96c0","status":"draft","text":"Kota yang begitu gagah dan semarak..."}
+{"key":"TEXT_VOICEMAN_05000_000750_WARRIOROFDARKNESS","src":"d12ef5e446077fef","status":"draft","text":"Satu-satunya suaka bagi yang hidup, di dunia yang nyaris pasrah pada kepunahan."}
+{"key":"TEXT_VOICEMAN_05000_000760_WARRIOROFDARKNESS","src":"9b59ca4be1aa9b56","status":"draft","text":"Tiap batu diletakkan dengan harapan; kotanya sendiri sebuah lambang, monumen perlawanan di hadapan maut."}
+{"key":"TEXT_VOICEMAN_05000_000770_WARRIOROFDARKNESS","src":"a5fccafa0b64dbb7","status":"draft","text":"Tak ada calon pahlawan yang sanggup mengabaikan panggilannya. Sebab siapa di antara kita yang tak merindukan keselamatan?"}
+{"key":"TEXT_VOICEMAN_05000_000780_MYSTERYVOICE","src":"bd68cd09e8ebf15d","status":"draft","text":"Selamat datang di Ocular, ruang kerja pribadiku. Di sini kita bisa bicara tanpa takut terdengar orang."}
+{"key":"TEXT_VOICEMAN_05000_000790_MYSTERYVOICE","src":"5aa5156e3f34d8ff","status":"draft","text":"Banyak yang harus kujelaskan, tapi kebenaran yang mesti kusinggung hanya akan membuat penduduk dunia ini resah dan bingung. Tolong ingatlah itu."}
+{"key":"TEXT_VOICEMAN_05000_000800_MYSTERYVOICE","src":"509cb5692e5344ff","status":"draft","text":"Nah, kau pasti sudah tak sabar ingin tahu nasib rekan-rekan Scion-mu."}
+{"key":"TEXT_VOICEMAN_05000_000810_MYSTERYVOICE","src":"04d00d976f0c7845","status":"draft","text":"Singkatnya, mereka ada di sini, di First..."}
+{"key":"TEXT_VOICEMAN_05000_000820_MYSTERYVOICE","src":"e1373591c8e54ca8","status":"draft","text":"Tapi kedatangan mereka tak sebaru yang mungkin kaukira. Di sini, waktu mengalir dengan laju yang berbeda dari Source."}
+{"key":"TEXT_VOICEMAN_05000_000830_MYSTERYVOICE","src":"42debd9a7483a344","status":"draft","text":"Dalam satu jam di dunia asalmu, di First bisa saja berlalu setahun penuh─dan bisa juga sebaliknya. Lajunya naik turun tanpa pola, dan tak bisa diramalkan."}
+{"key":"TEXT_VOICEMAN_05000_000840_MYSTERYVOICE","src":"76224160befa8b6a","status":"draft","text":"Meski begitu, kita tampaknya memasuki masa ketika keduanya nyaris setara. Jadi untuk saat ini, kau tak perlu terlalu merisaukan berlalunya waktu."}
+{"key":"TEXT_VOICEMAN_05000_000850_MYSTERYVOICE","src":"02da715d17081512","status":"draft","text":"Tapi rekan-rekanmu lain lagi... Y'shtola dan Urianger sudah tiga tahun tinggal di sini, sedangkan Thancred sudah lima tahun."}
+{"key":"TEXT_VOICEMAN_05000_000860_MYSTERYVOICE","src":"db41af726cd3da39","status":"draft","text":"Bahkan yang datang “belakangan”, Alphinaud dan Alisaie, sudah hampir setahun hidup di First."}
+{"key":"TEXT_VOICEMAN_05000_000870_MYSTERYVOICE","src":"3691b757c549f975","status":"draft","text":"Niatku hanya memanggilmu seorang, tapi seni menjangkau lintas dunia ternyata luar biasa sulit dikuasai. Maka tanganku yang <italic(1)>meraba-raba<italic(0)> ikut menggenggam mereka yang takdirnya paling erat terjalin denganmu."}
+{"key":"TEXT_VOICEMAN_05000_000880_MYSTERYVOICE","src":"69f77e737981e3f6","status":"draft","text":"Karena bukan mereka yang kupanggil...perpindahannya...tak sempurna. Mereka memang tampak beraga, tapi sejatinya mereka hanyalah jiwa yang bisa dilihat dan disentuh."}
+{"key":"TEXT_VOICEMAN_05000_000890_MYSTERYVOICE","src":"7ce9f37b77cd9140","status":"draft","text":"Akibatnya, kau sendiri bisa berpindah antardunia dengan cukup bebas, tapi mereka tidak. Betapa pun pedihnya bagiku...mereka terdampar di sini, tak bisa pulang."}
+{"key":"TEXT_VOICEMAN_05000_Q4_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A4_000_001_NONE_VOICE","src":"78d15d1c28120ce6","status":"draft","text":"Kalau begitu, cari cara memulangkan mereka."}
+{"key":"TEXT_VOICEMAN_05000_A4_000_002_NONE_VOICE","src":"2e48b01a33981a74","status":"draft","text":"Apa saja yang mereka lakukan selama ini?"}
+{"key":"TEXT_VOICEMAN_05000_000900_MYSTERYVOICE","src":"7192bdc6c64d3549","status":"draft","text":"Setiap saat kami terjaga, kami mencari cara membalikkan pemanggilan itu. Setidaknya, pada mulanya..."}
+{"key":"TEXT_VOICEMAN_05000_000910_MYSTERYVOICE","src":"4ccf87b4392f90f9","status":"draft","text":"Tapi seperti yang mungkin sudah kauduga, usaha kami tak banyak berhasil. Lalu kami nyaris meninggalkannya sama sekali, setelah Urianger menceritakan penglihatan yang dia saksikan saat melintasi celah."}
+{"key":"TEXT_VOICEMAN_05000_000920_MYSTERYVOICE","src":"650dff1097cf811e","status":"draft","text":"Di wilayah kacau tak bertuan antardunia itu, ruang dan waktu melengkung dan berbaur secara...tak terduga. Yang dilihat Urianger...adalah masa depan. Yang kelak akan terjadi."}
+{"key":"TEXT_VOICEMAN_05000_000930_MYSTERYVOICE","src":"6a9d06e81ce4e03c","status":"draft","text":"Dalam penglihatannya akan hari esok, First menyatu kembali dengan Source..."}
+{"key":"TEXT_VOICEMAN_05000_000940_MYSTERYVOICE","src":"9b19eb023c85597c","status":"draft","text":"Tumbukan dua dunia ini memicu Eighth Umbral Calamity, dan kematian yang tak terhitung jumlahnya."}
+{"key":"TEXT_VOICEMAN_05000_000950_MYSTERYVOICE","src":"f63a64b1e5c2bc2c","status":"draft","text":"Di antara mereka yang tewas, Urianger melihat jelas gugurnya pahlawan terhebat para Scion. Dia menyaksikan kau mati."}
+{"key":"TEXT_VOICEMAN_05000_000960_MYSTERYVOICE","src":"4e970010d29b7494","status":"draft","text":"Maka para Scion pun menerima pengasingan mereka, dan mulai menjelajahi dunia ini demi mencegah bencana yang akan menimpa duniamu."}
+{"key":"TEXT_VOICEMAN_05000_000970_MYSTERYVOICE","src":"1672eefff1f80b50","status":"draft","text":"Jiwa mereka memang terdampar di First, tapi mereka terus berjuang, mati-matian ingin menyelamatkan rumah mereka─dan kau─dari kehancuran."}
+{"key":"TEXT_VOICEMAN_05000_000980_MYSTERYVOICE","src":"390290af9da6d235","status":"draft","text":"Dan usaha mereka tak sia-sia: merekalah yang akhirnya memastikan bahwa memusnahkan para sin eater memang akan mencegah bencana itu."}
+{"key":"TEXT_VOICEMAN_05000_000990_MYSTERYVOICE","src":"fc94a2e5b2babd27","status":"draft","text":"Mengingat...cara kita bertemu, wajar kalau kau meragukan ceritaku."}
+{"key":"TEXT_VOICEMAN_05000_001000_MYSTERYVOICE","src":"72c642e94265212a","status":"draft","text":"Karena itu, sebelum yang lain-lain, kusarankan kau mencari rekan-rekanmu, dan mendengar kisahnya dari mulut mereka sendiri."}
+{"key":"TEXT_VOICEMAN_05000_001010_MYSTERYVOICE","src":"028aaa57f2cafcb8","status":"draft","text":"Tentu dengan senang hati aku akan membantu mempertemukan kalian─dan kau tak perlu memutuskan soal keterlibatanmu sampai kau yakin di mana kau berpijak."}
+{"key":"TEXT_VOICEMAN_05000_001020_MYSTERYVOICE","src":"9bcba4a607b98dd5","status":"draft","text":"Sementara itu, aku berjanji takkan beristirahat sebelum menemukan cara memulangkan kawan-kawanmu."}
+{"key":"TEXT_VOICEMAN_05000_001030_MYSTERYVOICE","src":"3f80c6e815c8627e","status":"draft","text":"Bagaimana? Sudahkah aku mendapat kepercayaanmu, setidaknya untuk saat ini?"}
+{"key":"TEXT_VOICEMAN_05000_Q5_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A5_000_001_NONE_VOICE","src":"7222cf64a35efe33","status":"draft","text":"Untuk saat ini."}
+{"key":"TEXT_VOICEMAN_05000_A5_000_002_NONE_VOICE","src":"38ed8f1ab589cf52","status":"draft","text":"Ya, tapi akan kupastikan kau menepati janji itu."}
+{"key":"TEXT_VOICEMAN_05000_A5_000_003_NONE_VOICE","src":"5970c0b17cc1a91d","status":"draft","text":"Karena tak ada pilihan yang lebih baik..."}
+{"key":"TEXT_VOICEMAN_05000_001040_MYSTERYVOICE","src":"14de56bc96a712ce","status":"draft","text":"Bagus sekali. Kau takkan menyesal."}
+{"key":"TEXT_VOICEMAN_05000_001050_MYSTERYVOICE","src":"8c52e571a5eed0ab","status":"draft","text":"Nah, kalau begitu, kita harus menyiapkanmu untuk perjalanan."}
+{"key":"TEXT_VOICEMAN_05000_001060_MYSTERYVOICE","src":"b16abe491d9c1e73","status":"draft","text":"Melintasi celah pasti membuatmu lelah─akan kusiapkan kamar supaya kau bisa beristirahat dengan nyaman. Sambil menunggu, bagaimana kalau kuajak kau berkeliling?"}
+{"key":"TEXT_VOICEMAN_05000_001070_MYSTERYVOICE","src":"45c65b79b808e4df","status":"draft","text":"Ini Musica Universalis, jantung perniagaan Crystarium. Apa pun yang kauperlukan untuk perjalananmu bisa dibeli di sini."}
+{"key":"TEXT_VOICEMAN_05000_001080_MYSTERYVOICE","src":"51f45447d3bc93fb","status":"draft","text":"Ah, ya─kau pasti bertanya-tanya soal mata uangnya. Jangan khawatir! Gil yang kaubawa bisa kaupakai di sini."}
+{"key":"TEXT_VOICEMAN_05000_001090_MYSTERYVOICE","src":"a4c6f478b311bf09","status":"draft","text":"Dulu tiap negeri mencetak koinnya sendiri, tapi setelah Flood semuanya jadi kacau-balau."}
+{"key":"TEXT_VOICEMAN_05000_001100_MYSTERYVOICE","src":"419f27319d1da7db","status":"draft","text":"Setelah perdebatan panjang, para pedagang setempat akhirnya memilih kembali ke cara lama: nilai koin ditentukan oleh harga logamnya."}
+{"key":"TEXT_VOICEMAN_05000_001110_MYSTERYVOICE","src":"638f8838e216ad4d","status":"draft","text":"Untuk satuannya, kami menyepakati istilah “gil”. Kata yang dipinjam dari koin-koin yang ditemukan di dalam Crystal Tower ini."}
+{"key":"TEXT_VOICEMAN_05000_001120_MYSTERYVOICE","src":"e927a1c5b935dd7a","status":"draft","text":"Dan seiring para pedagang kami menjajakan dagangan ke seluruh penjuru, pemakaian gil pun menjadi lazim."}
+{"key":"TEXT_VOICEMAN_05000_001130_MYSTERYVOICE","src":"b3a9e5cb80f99947","status":"draft","text":"Menurut Y'shtola, sekeping koin biasa dari Source setara persis dengan satu gil di sini─atau cukup dekat sampai tak ada bedanya."}
+{"key":"TEXT_VOICEMAN_05000_001140_MYSTERYVOICE","src":"c2f7de5404fecba5","status":"draft","text":"Kehidupan kami sangat terbantu oleh artefak-artefak yang kami temukan di menara..."}
+{"key":"TEXT_VOICEMAN_05000_001150_MYSTERYVOICE","src":"a1a9fca3b302ffa1","status":"draft","text":"...Beberapa di antaranya mungkin tak asing bagimu."}
+{"key":"TEXT_VOICEMAN_05000_001160_MYSTERYVOICE","src":"8583dc41fe0baf00","status":"draft","text":"Tapi sayangnya kami tak mungkin menyediakan <italic(1)>segala<italic(0)> yang biasa kaupakai. Kau perlu cara untuk mendapatkan barang-barang dari dunia asalmu..."}
+{"key":"TEXT_VOICEMAN_05000_001170_MYSTERYVOICE","src":"e29ebe9b2b9c6ec0","status":"draft","text":"[Kau di sana, kawanku?]"}
+{"key":"TEXT_VOICEMAN_05000_001180_FEOUL","src":"e31611de0b1604d1","status":"draft","text":"(-???-)Ya, aku di sini, tentu saja aku di sini! Hiburan apa yang kamu punya untukku hari ini?"}
+{"key":"TEXT_VOICEMAN_05000_001190_MYSTERYVOICE","src":"a02f87ad3392839a","status":"draft","text":"Feo Ul yang baik, teladan kaum pixie. Untukmu, ada tugas yang teramat penting."}
+{"key":"TEXT_VOICEMAN_05000_001200_MYSTERYVOICE","src":"9536abc6c238fa9d","status":"draft","text":"Tuan yang budiman ini kawanku dari negeri yang jauh."}
+{"key":"TEXT_VOICEMAN_05000_001210_MYSTERYVOICE","src":"f7f4c1a61c32f783","status":"draft","text":"Nona yang budiman ini kawanku dari negeri yang jauh."}
+{"key":"TEXT_VOICEMAN_05000_001220_MYSTERYVOICE","src":"bfd5b1b73e9d46d1","status":"draft","text":"Dan kami perlu cara mengantar barang bolak-balik dari kampung halamannya. Mungkinkah kau...membantu kami dalam hal ini?"}
+{"key":"TEXT_VOICEMAN_05000_001230_FEOUL","src":"e3d5f37510724489","status":"draft","text":"Kamu datang dari seberang, 'kan!? Dari seberang celah!"}
+{"key":"TEXT_VOICEMAN_05000_001240_FEOUL","src":"7f504775c74124cb","status":"draft","text":"Seru sekali! Betapa berani dan nekat dan menakjubkan perbuatanmu! Hatimu hati pixie, sungguh!"}
+{"key":"TEXT_VOICEMAN_05000_001250_FEOUL","src":"90d6a46ed3382f1c","status":"draft","text":"Setelah kupertimbangkan masak-masak, kuputuskan untuk membantumu. Buatlah ikatan denganku, dan kesenangan pun dimulai!"}
+{"key":"TEXT_VOICEMAN_05000_001260_FEOUL","src":"2b8522cddc09894e","status":"draft","text":"Tapi jawab dulu, pengelana: apa pakaianmu ikut terbawa saat kamu menyeberang? Gigimu? Kukumu?"}
+{"key":"TEXT_VOICEMAN_05000_001270_FEOUL","src":"8e06b637fc520720","status":"draft","text":"Sudah kuduga! Berarti ikatanmu dengan rumahmu bagus dan kokoh, dan lewat situ semua barangmu, besar dan kecil, bisa lalu-lalang dengan mudah."}
+{"key":"TEXT_VOICEMAN_05000_001280_FEOUL","src":"0b6c8ac7a788badd","status":"draft","text":"Mulai saat ini, aku menjadi [dahanmu yang cantik], dan kamu [tunasku yang menggemaskan]. Seperti dahan yang tumbuh dari tunas, ikatan kita akan mengalir tanpa putus dari satu ke yang lain!"}
+{"key":"TEXT_VOICEMAN_05000_001290_FEOUL","src":"04b94f4ce187b7d1","status":"draft","text":"Angkat tanganmu."}
+{"key":"TEXT_VOICEMAN_05000_001300_FEOUL","src":"48cc95192f04ec11","status":"draft","text":"Selesai! Kini kita terikat, tunasku tersayang."}
+{"key":"TEXT_VOICEMAN_05000_001310_FEOUL","src":"06ccc9a8d55ecd8b","status":"draft","text":"Ayo, ayo! Sampaikan permintaanmu! Katakan keinginanmu! Aku ingin mengunjungi duniamu itu!"}
+{"key":"TEXT_VOICEMAN_05000_001320_MYSTERYVOICE","src":"11b249873ddb2c64","status":"draft","text":"Barangkali sebuah pesan untuk kawan-kawanmu di Source, supaya mereka tahu kau tiba dengan selamat?"}
+{"key":"TEXT_VOICEMAN_05000_Q6_000_001_NONE_VOICE","src":"1566eec1bbba9e8b","status":"draft","text":"Siapa yang akan kamu hubungi?"}
+{"key":"TEXT_VOICEMAN_05000_A6_000_001_NONE_VOICE","src":"3768db3288ce29da","status":"draft","text":"Kirim pesan kepada Tataru."}
+{"key":"TEXT_VOICEMAN_05000_A6_000_002_NONE_VOICE","src":"446f3b03a5dce4fc","status":"draft","text":"Kirim pesan kepada Krile."}
+{"key":"TEXT_VOICEMAN_05000_001330_FEOUL","src":"1088a97d4e806947","status":"draft","text":"Anggap saja beres!"}
+{"key":"TEXT_VOICEMAN_05000_001340_MYSTERYVOICE","src":"ace6af085047f553","status":"draft","text":"Seperti yang kaudengar, itu Feo Ul dari kaum pixie. Kedekatan mereka dengan sihir serupa dengan makhluk arcane."}
+{"key":"TEXT_VOICEMAN_05000_001350_MYSTERYVOICE","src":"2da78194839c664f","status":"draft","text":"Mereka jarang muncul di tempat ramai, tapi Feo luar biasa penasaran, bahkan untuk ukuran pixie, dan tampaknya sudah menyukai Crystarium."}
+{"key":"TEXT_VOICEMAN_05000_001360_MYSTERYVOICE","src":"b0dbf7d41491d82c","status":"draft","text":"Nah, tadi kita mau menyiapkan kamar untukmu, 'kan? Mari."}
+{"key":"TEXT_VOICEMAN_05000_001380_WARRIOROFDARKNESS","src":"b8c2dec6cf424941","status":"draft","text":"(-???-)...Kau...?"}
+{"key":"TEXT_VOICEMAN_05000_001390_WARRIOROFDARKNESS","src":"4ff838ee25d8e43a","status":"draft","text":"(-???-)Aku kenal kau... Kau Warrior of Light dari Source!"}
+{"key":"TEXT_VOICEMAN_05000_Q7_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A7_000_001_NONE_VOICE","src":"b3fd6ae981550e2a","status":"draft","text":"Warrior of Darkness...?"}
+{"key":"TEXT_VOICEMAN_05000_A7_000_002_NONE_VOICE","src":"e45610eae6ef85a8","status":"draft","text":"Kau sendiri siapa?"}
+{"key":"TEXT_VOICEMAN_05000_001400_WARRIOROFDARKNESS","src":"9e8a826d11d8c5a4","status":"draft","text":"(-???-)Apa? Barusan kau... Kau bisa mendengarku!?"}
+{"key":"TEXT_VOICEMAN_05000_001410_WARRIOROFDARKNESS","src":"989f52add5d80a69","status":"draft","text":"(-???-)Oh, demi para dewa, sudah berapa lama...?"}
+{"key":"TEXT_VOICEMAN_05000_001420_WARRIOROFDARKNESS","src":"a314ce626158b84e","status":"draft","text":"(-???-)...Ya...ya, begitulah aku menyebut diriku di duniamu... “Warrior of Darkness”."}
+{"key":"TEXT_VOICEMAN_05000_001430_WARRIOROFDARKNESS","src":"b74c80178e542eed","status":"draft","text":"Nama asliku Ardbert. Di Source aku memakai nama samaran. Konyol juga, kalau diingat-ingat..."}
+{"key":"TEXT_VOICEMAN_05000_001440_WARRIOROFDARKNESS","src":"cae606342f2d21fa","status":"draft","text":"(-???-)...“Kau sendiri siapa?” katanya. Rupanya musuh yang tak layak diingat..."}
+{"key":"TEXT_VOICEMAN_05000_001450_WARRIOROFDARKNESS","src":"dd271a58ca05f5ff","status":"draft","text":"Namaku Ardbert. Di First, aku seorang Warrior of Light, tapi di Source kau mengenalku sebagai Warrior of Darkness."}
+{"key":"TEXT_VOICEMAN_05000_001460_WARRIOROFDARKNESS","src":"1c18c2cdf34de427","status":"draft","text":"Kalau kau ingat kisahku, aku dan rekan-rekankulah penyebab Flood."}
+{"key":"TEXT_VOICEMAN_05000_001470_WARRIOROFDARKNESS","src":"f73b41e0e6c1ad83","status":"draft","text":"Kami kira dunia kami sudah tamat. Maka kami dengarkan para Ascian─kami biarkan mereka menuntun kami ke Source, dan kami coba mempercepat Ardor terkutuk mereka."}
+{"key":"TEXT_VOICEMAN_05000_001480_WARRIOROFDARKNESS","src":"1624c4ebf346f16e","status":"draft","text":"Aku ingat saat kami tumbang, dikalahkan kau dan rekan-rekanmu. Aku ingat pertemuan kami dengan Minfilia─dia mendengarkan permohonan kami, dan mengembalikan jiwa kami ke First."}
+{"key":"TEXT_VOICEMAN_05000_001490_WARRIOROFDARKNESS","src":"4956913f6ed115fd","status":"draft","text":"Flood sudah siap menelan Norvrandt..."}
+{"key":"TEXT_VOICEMAN_05000_001500_WARRIOROFDARKNESS","src":"a1eee54ee0317fd2","status":"draft","text":"Minfilia dan teman-temanku, mereka...mereka menyerahkan sedikit yang masih tersisa untuk menahannya. Lalu lenyap begitu saja...meninggalkanku sebagai saksi."}
+{"key":"TEXT_VOICEMAN_05000_001510_WARRIOROFDARKNESS","src":"a3436c7ef970d8e3","status":"draft","text":"Katakan, kau tahu sekarang tahun berapa? Sudah berapa lama sejak kami menyebabkan Flood?"}
+{"key":"TEXT_VOICEMAN_05000_001520_WARRIOROFDARKNESS","src":"fe743ead0ac4168e","status":"draft","text":"Seratus tahun... Seratus tahun yang panjang..."}
+{"key":"TEXT_VOICEMAN_05000_001530_WARRIOROFDARKNESS","src":"750bfef0716cd3a6","status":"draft","text":"Tanganku tak bisa menggenggam apa pun. Gerakku tak tertangkap mata siapa pun. Dan permohonanku, kubisikkan ataupun kuteriakkan, tak sampai ke satu telinga pun..."}
+{"key":"TEXT_VOICEMAN_05000_001540_WARRIOROFDARKNESS","src":"db1ba222153b7628","status":"draft","text":"Aku ini arwah, dikutuk untuk hanyut tanpa arah."}
+{"key":"TEXT_VOICEMAN_05000_001550_WARRIOROFDARKNESS","src":"2e92cda8a14b7979","status":"draft","text":"Rasanya aku sudah berjalan selamanya... Hampir tak kusadari saat pikiran dan tubuhku mulai terurai sedikit demi sedikit."}
+{"key":"TEXT_VOICEMAN_05000_001560_WARRIOROFDARKNESS","src":"57e7ebcc53d6720a","status":"draft","text":"Lalu “dor”, indraku tajam lagi. Rasanya seperti ikan yang ditarik kail, dan tahu-tahu aku sudah ada di kamar ini."}
+{"key":"TEXT_VOICEMAN_05000_001570_WARRIOROFDARKNESS","src":"d0e9c817dc67605e","status":"draft","text":"Kenapa <italic(1)>kau<italic(0)> bisa melihatku? Dan omong-omong, sedang apa kau di sini?"}
+{"key":"TEXT_VOICEMAN_05000_001580_WARRIOROFDARKNESS","src":"e54d384e5294db34","status":"draft","text":"Kau dipanggil untuk menyelamatkan First?"}
+{"key":"TEXT_VOICEMAN_05000_001590_WARRIOROFDARKNESS","src":"0f76eed83fa33eb5","status":"draft","text":"Buang-buang waktu. Dunia ini sudah tak tertolong─sama seperti mereka yang mencoba menolongnya."}
+{"key":"TEXT_VOICEMAN_05000_001600_WARRIOROFDARKNESS","src":"705cb177b59f93ac","status":"draft","text":"Sekacau apa pun pikiranku, itu belum kulupakan."}
+{"key":"TEXT_VOICEMAN_05000_001610_WARRIOROFDARKNESS","src":"196ffe77a9608e4c","status":"draft","text":"Tapi kalau takdir membawaku kepadamu─satu-satunya orang di dunia terkutuk ini yang bisa melihat dan mendengarku─mungkin ada alasan kenapa aku bertahan."}
+{"key":"TEXT_VOICEMAN_05000_001620_WARRIOROFDARKNESS","src":"c9ecfb1c28845a05","status":"draft","text":"Kalau aku bisa tahu kenapa aku ditinggalkan, mungkin...mungkin perjalananku ini bisa kuakhiri..."}
+{"key":"TEXT_VOICEMAN_05000_001630_WARRIOROFDARKNESS","src":"fb16cee24e952b9f","status":"draft","text":"Yah. Akan kuawasi kau, Warrior of Light."}
+{"key":"TEXT_VOICEMAN_05000_001640_WARRIOROFDARKNESS","src":"b3ca09c6d0f216a1","status":"draft","text":"Tapi kuminta satu hal. Hati-hatilah di luar sana. Dunia ini sudah kenyang dengan pahlawan."}
+{"key":"TEXT_VOICEMAN_05000_001650_MYSTERYVOICE","src":"63d3a4dced466fb4","status":"draft","text":"Ah, bagaimana kamar barumu? Kau bisa beristirahat, 'kan?"}
+{"key":"TEXT_VOICEMAN_05000_Q8_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A8_000_001_NONE_VOICE","src":"a7222728ac5002d5","status":"draft","text":"Cukup nyaman, terima kasih."}
+{"key":"TEXT_VOICEMAN_05000_A8_000_002_NONE_VOICE","src":"ce1e749c18f1c032","status":"draft","text":"Aku kedatangan tamu hantu..."}
+{"key":"TEXT_VOICEMAN_05000_001660_MYSTERYVOICE","src":"4c81de83842c9ab5","status":"draft","text":"Syukurlah. Kalau perlu apa-apa, tolong beri tahu aku."}
+{"key":"TEXT_VOICEMAN_05000_001670_MYSTERYVOICE","src":"fbc4b35639482ef0","status":"draft","text":"Aku...tak tahu kamar itu berhantu. Dan...kau <italic(1)>memang<italic(0)> agak kelelahan... Yah, kalau tamu itu datang lagi, pastikan kau memberitahuku."}
+{"key":"TEXT_VOICEMAN_05000_001680_MYSTERYVOICE","src":"bbcae594c2de42af","status":"draft","text":"Nah, mari kita kembali ke soal keberadaan para Scion."}
+{"key":"TEXT_VOICEMAN_05000_001690_MYSTERYVOICE","src":"ff702fdbb317c5b3","status":"draft","text":"Peta ini menggambarkan negeri-negeri Norvrandt, satu-satunya wilayah yang luput dari Flood of Light."}
+{"key":"TEXT_VOICEMAN_05000_001700_MYSTERYVOICE","src":"4947f6830ea842ed","status":"draft","text":"Crystarium ada di sini, di wilayah bernama Lakeland."}
+{"key":"TEXT_VOICEMAN_05000_001710_MYSTERYVOICE","src":"831500352125130c","status":"draft","text":"Di utara ada kerajaan peri, Il Mheg. Di sanalah kau akan menemukan Urianger."}
+{"key":"TEXT_VOICEMAN_05000_001720_MYSTERYVOICE","src":"f048a7bc8fe7b417","status":"draft","text":"Di timur terbentang Rak'tika, peradaban yang dulu makmur. Y'shtola bertugas di sana, di jantung hutan."}
+{"key":"TEXT_VOICEMAN_05000_001730_MYSTERYVOICE","src":"7641d37e95a98411","status":"draft","text":"Sayangnya, kedua tempat itu tak bisa dicapai tanpa kesulitan besar."}
+{"key":"TEXT_VOICEMAN_05000_001740_MYSTERYVOICE","src":"a56f8ac1e57b0771","status":"draft","text":"Karena itu, kusarankan kau lebih dulu mencari salah satu dari si kembar─tempat tugas keduanya bisa dicapai dengan terbang sebentar dari Crystarium."}
+{"key":"TEXT_VOICEMAN_05000_001750_MYSTERYVOICE","src":"26c66fe3929aef4d","status":"draft","text":"Alphinaud ada di Kholusia, pulau di lepas pantai barat. Di sana berdiri kota bernama Eulmore, tempat kaum kaya dan istimewa menghabiskan hari dalam kemalasan."}
+{"key":"TEXT_VOICEMAN_05000_001760_MYSTERYVOICE","src":"29c9f793a820c517","status":"draft","text":"Demi tujuan kita, Alphinaud pergi ke sana untuk menemui warganya dan menjalin persekutuan. Dari yang kudengar, sejak itu dia sibuk mengumpulkan kabar di sekitar permukiman utama."}
+{"key":"TEXT_VOICEMAN_05000_001770_MYSTERYVOICE","src":"9ef0a02e6868f99b","status":"draft","text":"Sementara Alisaie pergi ke selatan, ke gurun gersang Amh Araeng."}
+{"key":"TEXT_VOICEMAN_05000_001780_MYSTERYVOICE","src":"085e0063740fa9d2","status":"draft","text":"Letaknya di ujung dunia yang bisa dihuni, tempat Flood of Light terhenti. Penduduknya hidup dalam ketakutan akan serangan sin eater."}
+{"key":"TEXT_VOICEMAN_05000_001790_MYSTERYVOICE","src":"a02d751a534e93f1","status":"draft","text":"Berbeda dari kakaknya, Alisaie merasa tenaganya lebih berguna untuk mempelajari musuh. Maka dia menawarkan jasa sebagai penjaga, sambil mengasah kemampuan dan mengumpulkan keterangan tentang lawan kita."}
+{"key":"TEXT_VOICEMAN_05000_001800_MYSTERYVOICE","src":"69776d35217217a3","status":"draft","text":"Jadi, Kholusia atau Amh Araeng? Yang mana pun yang kaukunjungi lebih dulu tak jadi soal."}
+{"key":"TEXT_VOICEMAN_05000_001810_MYSTERYVOICE","src":"ad6b37783451072b","status":"draft","text":"Beri tahu saja aku setelah kau memutuskan, dan akan kupastikan kau mendapat tunggangan yang layak."}
+{"key":"TEXT_VOICEMAN_05000_001820_MYSTERYVOICE","src":"c36eb8552631b2fb","status":"draft","text":"Ah, tapi kau pasti bertanya-tanya soal Thancred. Dia kini bersama...seorang rekan baru, dan sedang mengembara memburu sin eater."}
+{"key":"TEXT_VOICEMAN_05000_001830_MYSTERYVOICE","src":"618f2873dcfdd744","status":"draft","text":"Karena dia selalu berpindah-pindah, keberadaannya sering sulit dipastikan. Tapi aku yakin tak lama lagi jalan kalian akan bertemu."}
+{"key":"TEXT_VOICEMAN_05000_001840_WARRIOROFDARKNESS","src":"8a61a5b398ada894","status":"draft","text":"Desir angin, bisu. Debur ombak, beku. Waktu sendiri menahan napas..."}
+{"key":"TEXT_VOICEMAN_05000_001850_WARRIOROFDARKNESS","src":"b7515425d9403126","status":"draft","text":"Di tepi Cahaya, segalanya diam sempurna. Dunia yang terkurung dalam lukisan; terkunci dalam sekejap."}
+{"key":"TEXT_VOICEMAN_05000_001860_WARRIOROFDARKNESS","src":"807ce310f40cc6e6","status":"draft","text":"Musik, sayup dan sekilas, hanyut ke pantai dibawa udara yang mati..."}
+{"key":"TEXT_VOICEMAN_05000_001870_WARRIOROFDARKNESS","src":"de8157959b37e42a","status":"draft","text":"Dan di kejauhan, di seberang bumi yang retak, sebuah kota memanggil..."}
+{"key":"TEXT_VOICEMAN_05000_001880_ALPHINAUD","src":"0739d86adc234eaf","status":"draft","text":"(-???-)Bagaimana dagangannya hari ini, Nona Theva?"}
+{"key":"TEXT_VOICEMAN_05000_001890_THEVA","src":"86950c923d923b31","status":"draft","text":"Oh, ramai bukan main. Lihat. Aku dapat pelanggan baru."}
+{"key":"TEXT_VOICEMAN_05000_001900_ALPHINAUD","src":"1d19d5775d80605b","status":"draft","text":"...Senang bertemu denganmu, kawanku."}
+{"key":"TEXT_VOICEMAN_05000_001910_ALPHINAUD","src":"a17d33c12c1da5d0","status":"draft","text":"Ini benih jelai yang kauminta. Panennya mestinya lebih bagus daripada yang lalu."}
+{"key":"TEXT_VOICEMAN_05000_001920_THEVA","src":"ecd2d25986fd53aa","status":"draft","text":"Lho, begitu saja? Oh, Alphinaud, kamu ini baik sekali."}
+{"key":"TEXT_VOICEMAN_05000_001930_THEVA","src":"b58e76fac1a6fea3","status":"draft","text":"Yah, sebaiknya kubereskan gubuk-gubuk kosong itu sebelum hama masuk. Jaga tempat ini selama aku pergi, ya?"}
+{"key":"TEXT_VOICEMAN_05000_001940_ALPHINAUD","src":"7acd6a2c333e29b3","status":"draft","text":"Rasanya sudah lama sekali sejak kita terakhir bicara. Sejak pertukaran tawanan di Doma. Dan Yotsuyu..."}
+{"key":"TEXT_VOICEMAN_05000_001950_ALPHINAUD","src":"f3021928336d9949","status":"draft","text":"Bagiku lebih lama lagi, tentu, kalau dihitung hari-hariku di sini. Tapi waktu hanya menambah rasa legaku melihatmu selamat dan sehat."}
+{"key":"TEXT_VOICEMAN_05000_Q9_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A9_000_001_NONE_VOICE","src":"b10d4d2ca2e89ed3","status":"draft","text":"Aku? Justru aku yang mencemaskanmu."}
+{"key":"TEXT_VOICEMAN_05000_A9_000_002_NONE_VOICE","src":"cb226a8e57010889","status":"draft","text":"Kami kira kami sudah kehilangan kau."}
+{"key":"TEXT_VOICEMAN_05000_001960_ALPHINAUD","src":"e470a895c0c8aaa1","status":"draft","text":"Hah! Alisaie juga bilang begitu. Rasanya belum pernah aku dimarahi sehebat itu."}
+{"key":"TEXT_VOICEMAN_05000_001970_ALPHINAUD","src":"1c7d66cc36a7a4a8","status":"draft","text":"Tapi kurasa kita perlu bertukar kabar. Ayo─ceritakan kedatanganmu, dan semua yang terjadi sebelumnya!"}
+{"key":"TEXT_VOICEMAN_05000_001980_ALPHINAUD","src":"0c8f733a400eeff2","status":"draft","text":"Begitu. Sang Exarch dan Alisaie sudah menceritakan yang mereka tahu, tapi aku bersikeras memelihara harapan bahwa perang besar masih bisa dihindari..."}
+{"key":"TEXT_VOICEMAN_05000_001990_ALPHINAUD","src":"8a6adef3f1679e34","status":"draft","text":"Dan Tataru yang malang─dia pasti cemas setengah mati. Kita harus berusaha pulang secepatnya..."}
+{"key":"TEXT_VOICEMAN_05000_001991_ALPHINAUD","src":"dd5789ed4e46be44","status":"draft","text":"Alangkah senangnya kalau sekali-sekali kita membawakannya kabar baik."}
+{"key":"TEXT_VOICEMAN_05000_002000_ALPHINAUD","src":"f070df429aa27b89","status":"draft","text":"Tapi sebelum berpamitan dengan dunia ini, kita harus memastikan ia tidak menyatu kembali dengan Source. Kita harus mencegah Eighth Umbral Calamity."}
+{"key":"TEXT_VOICEMAN_05000_002010_ALPHINAUD","src":"7a0a664f6eda5a7c","status":"draft","text":"Aku khawatir penglihatan Urianger tentang masa depan sangat mungkin menjadi kenyataan."}
+{"key":"TEXT_VOICEMAN_05000_002020_ALPHINAUD","src":"f1394f8ee19e05f9","status":"draft","text":"Menurut penuturannya, pemicu Calamity itu sebuah weapon mematikan tanpa wujud yang dipakai Garlean Empire."}
+{"key":"TEXT_VOICEMAN_05000_002030_ALPHINAUD","src":"f5171f4400f237cc","status":"draft","text":"Artinya hanya satu: Black Rose. Gaius berkata jujur kepadamu. Saat melacak para Ascian, kami melihat bukti bahwa gas itu diproduksi lagi."}
+{"key":"TEXT_VOICEMAN_05000_002040_ALPHINAUD","src":"0b6d42892b1e92b7","status":"draft","text":"Gaius berkeras proyek itu sudah dihentikan. Tapi selama masih ada perang, selalu akan ada yang bertekad menang dengan segala cara."}
+{"key":"TEXT_VOICEMAN_05000_002050_ALPHINAUD","src":"ef13b1ea10d6ef35","status":"draft","text":"Jadi sekadar menghancurkan persediaan Black Rose yang ada takkan banyak mengubah arah takdir."}
+{"key":"TEXT_VOICEMAN_05000_002060_ALPHINAUD","src":"b2eef5c62a98790f","status":"draft","text":"Dalam hal itu, perjalanan kami ke First yang tak disengaja ini ada berkahnya juga."}
+{"key":"TEXT_VOICEMAN_05000_002070_ALPHINAUD","src":"7198267223c680e4","status":"draft","text":"Bersama sang Exarch, kami menyusun teori tentang bagaimana Rejoining itu akan dipicu."}
+{"key":"TEXT_VOICEMAN_05000_002080_ALPHINAUD","src":"cd9d9db7974d4ca8","status":"draft","text":"Urianger sendiri pasti akan menjelaskannya lebih rinci..."}
+{"key":"TEXT_VOICEMAN_05000_002090_ALPHINAUD","src":"d2561c2b5fe516ba","status":"draft","text":"Tapi bisa kukatakan, prosesnya menuntut kedua dunia─Source dan First─sama-sama menghadapi ancaman kepunahan."}
+{"key":"TEXT_VOICEMAN_05000_002100_ALPHINAUD","src":"fc475632bdd92945","status":"draft","text":"Salah satunya, tentu saja, sin eater."}
+{"key":"TEXT_VOICEMAN_05000_002110_ALPHINAUD","src":"a334c973e0133acc","status":"draft","text":"Mereka ancaman yang ingin sekali kuenyahkan, dan bukan hanya demi mencegah Calamity."}
+{"key":"TEXT_VOICEMAN_05000_002120_ALPHINAUD","src":"4b873b4c33b459f9","status":"draft","text":"Aku memang orang asing di dunia ini, tapi aku takkan berpangku tangan membiarkan orang tak bersalah dibantai."}
+{"key":"TEXT_VOICEMAN_05000_002130_ALPHINAUD","src":"91aeb4575f7519f1","status":"draft","text":"Itulah yang membawaku ke gerbang Eulmore. Lepas dari lagaknya sebagai ibu kota bagi sisa dunia ini, kota itu tetap pusat kuasa dan wewenang."}
+{"key":"TEXT_VOICEMAN_05000_002140_ALPHINAUD","src":"9b292375ed0b8c03","status":"draft","text":"Kalau memang ada jalan keluar, kurasa pencarian kita harus dimulai di sana. Bagaimana, sahabat lama? Siap bertualang lagi?"}
+{"key":"TEXT_VOICEMAN_05000_002150_ALPHINAUD","src":"4b5c424539df506c","status":"draft","text":"Maka kita pun kembali menempuh jalan!"}
+{"key":"TEXT_VOICEMAN_05000_002160_ALPHINAUD","src":"3e8e33ded66e437f","status":"draft","text":"Gerbang di depan itu disebut “Open Arms”, dan di baliknya terletak Eulmore."}
+{"key":"TEXT_VOICEMAN_05000_002170_ALPHINAUD","src":"ef470133c82efa02","status":"draft","text":"Sedangkan ini “Gatetown”, nama yang memang tepat. Tempat tinggal banyak jiwa putus asa yang berharap terpilih untuk hidup di dalam kota."}
+{"key":"TEXT_VOICEMAN_05000_002180_GATETOWNMIDDLEAGE","src":"77326b392087c70b","status":"draft","text":"Oh! Pantas rasanya kenal. Bawa teman baru, ya?"}
+{"key":"TEXT_VOICEMAN_05000_002190_GATETOWNMIDDLEAGE","src":"b189bd7ba7eeb592","status":"draft","text":"Heh heh heh heh... Pasti kau punya satu-dua keahlian. Mungkin malah <italic(1)>tiga<italic(0)>! Mau kautunjukkan padaku?"}
+{"key":"TEXT_VOICEMAN_05000_002200_ALPHINAUD","src":"b86c100c79a21cb7","status":"draft","text":"Dia tak datang untuk bersaing. Jangan ganggu dia."}
+{"key":"TEXT_VOICEMAN_05000_002210_ALPHINAUD","src":"4329c4db8d0da269","status":"draft","text":"Dia tak datang untuk bersaing. Jangan ganggu dia."}
+{"key":"TEXT_VOICEMAN_05000_002220_GATETOWNMIDDLEAGE","src":"6f023acba96114af","status":"draft","text":"Apa!? Aku cuma mengajak ngobrol!"}
+{"key":"TEXT_VOICEMAN_05000_002230_CLOWNOFBLUE","src":"965b2d00f8e26b57","status":"draft","text":"(-???-)Tuan-tuan dan nyonya-nyonya! Mohon perhatiannyaaa!"}
+{"key":"TEXT_VOICEMAN_05000_002240_CLOWNOFRED","src":"727b19170e527f9c","status":"draft","text":"Salam bagi para pemohon yang penuh asa! Eulmore menyambut dengan hangat, semuanya!"}
+{"key":"TEXT_VOICEMAN_05000_002250_CLOWNOFRED","src":"5fdbc944b15765f2","status":"draft","text":"Ketahuilah, seorang nyonya ternama ingin bersantap ikan kelas utama!"}
+{"key":"TEXT_VOICEMAN_05000_002260_CLOWNOFBLUE","src":"eac39a188aa1ae76","status":"draft","text":"Kami cari juru masak ulung, yang hidangan lautnya agung! Pukau sang nyonya dengan masakan lezatmu, dan hidup di dalam kota jadi milikmu. Juga di hari tanpa ikan di menu!"}
+{"key":"TEXT_VOICEMAN_05000_002270_CLOWNOFRED","src":"e80018fbec5fc150","status":"draft","text":"Siapa di antara kalian menjawab panggilan? Ajukan diri atau orang lain, kami tak keberatan!"}
+{"key":"TEXT_VOICEMAN_05000_002280_GATETOWNMIDDLEAGE","src":"4d9291c7684aae89","status":"draft","text":"Ikan, ya?"}
+{"key":"TEXT_VOICEMAN_05000_002290_GATETOWNMAN","src":"1067ce477916d8c4","status":"draft","text":"Ada yang bisa, tidak?"}
+{"key":"TEXT_VOICEMAN_05000_002300_GATETOWNWOMAN","src":"a9992cd016476217","status":"draft","text":"Bagaimana kalau gadis itu?"}
+{"key":"TEXT_VOICEMAN_05000_002310_ALPHINAUD","src":"8078ac40dacff658","status":"draft","text":"Ingat kataku tadi, Eulmore pusat kuasa dan wewenang? Nah, bukan cuma itu yang membuatnya terkenal."}
+{"key":"TEXT_VOICEMAN_05000_002320_ALPHINAUD","src":"8e1a90f2168378ec","status":"draft","text":"Kota ini juga dikenal sebagai “kota kenikmatan terakhir”. Kaum bangsawan dan hartawan yang selamat dari Flood berkumpul di sini, menghabiskan sisa hari mereka dengan berfoya-foya."}
+{"key":"TEXT_VOICEMAN_05000_002330_ALPHINAUD","src":"5d216231354d1325","status":"draft","text":"Orang miskin lebih mudah menembus lubang jarum daripada gerbang Eulmore. Rakyat jelata hanya bisa memasuki surga bejat ini kalau memenuhi selera salah seorang kaum istimewa. Maka mereka dipilah-pilah bagai sayuran di pasar..."}
+{"key":"TEXT_VOICEMAN_05000_002340_CLOWNOFRED","src":"ddb1422ee4e19dde","status":"draft","text":"Ohoho! Tangkapan besar! Yang ini takkan kami lempar kembali!"}
+{"key":"TEXT_VOICEMAN_05000_002350_CLOWNOFRED","src":"46edf0a65c05dd85","status":"draft","text":"Melihat pesonamu yang begitu nyata, kami sambut kau dengan tangan terbuka! Mari bergabung di kota gemilang, dan berkaryalah seumur hidup sampai mabuk kepayang!"}
+{"key":"TEXT_VOICEMAN_05000_002360_CLOWNOFBLUE","src":"9d51f61ce1a80910","status":"draft","text":"Ah, lihat wajah-wajah penuh harap itu! Apa <italic(1)>gerangan<italic(0)> yang kalian tunggu!?"}
+{"key":"TEXT_VOICEMAN_05000_002370_CLOWNOFBLUE","src":"3e756be1c0707ea2","status":"draft","text":"Wah, wah, apa ini!? Jatah meol tambahan untuk merayakan warga terbaru kita!"}
+{"key":"TEXT_VOICEMAN_05000_002380_CLOWNOFRED","src":"5be9d07e2e19a321","status":"draft","text":"Untukmu!"}
+{"key":"TEXT_VOICEMAN_05000_002390_CLOWNOFBLUE","src":"b8f291487a0c82eb","status":"draft","text":"Selamat menikmati!"}
+{"key":"TEXT_VOICEMAN_05000_002391_GATETOWNMIDDLEAGE","src":"4d330c99760b9906","status":"draft","text":"Ah, akhirnya!"}
+{"key":"TEXT_VOICEMAN_05000_002392_GATETOWNMAN","src":"7f7dca2dde0df630","status":"draft","text":"Syukurlah."}
+{"key":"TEXT_VOICEMAN_05000_002393_GATETOWNWOMAN","src":"9cef5641ca460407","status":"draft","text":"Sebelah sini!"}
+{"key":"TEXT_VOICEMAN_05000_002400_ALPHINAUD","src":"0cd76fc0e2d39710","status":"draft","text":"“Meol” itu makanan yang rutin dibagikan Eulmore kepada penduduk Gatetown, dan rupanya juga makanan pokok warganya sendiri."}
+{"key":"TEXT_VOICEMAN_05000_002410_ALPHINAUD","src":"e72c1457fe042054","status":"draft","text":"Banyak orang di sini bergantung padanya untuk bertahan hidup di masa paceklik ini. Tapi semua ini rasanya..."}
+{"key":"TEXT_VOICEMAN_05000_002411_ALPHINAUD","src":"ced184ce76c2acff","status":"draft","text":"Yah, sebut saja meninggalkan rasa pahit di mulutku."}
+{"key":"TEXT_VOICEMAN_05000_002420_ALPHINAUD","src":"02b965b1a52a1473","status":"draft","text":"Di sini kau rupanya!"}
+{"key":"TEXT_VOICEMAN_05000_002430_ALPHINAUD","src":"3aff74a6cb69642d","status":"draft","text":"Si pencuri yang mengambil hasil panen atas nama<italic(1)>ku<italic(0)>. Serahkan."}
+{"key":"TEXT_VOICEMAN_05000_002440_KAISHIRR","src":"9438edce52002d08","status":"draft","text":"(-Blue-haired Mystel-)Ap─ Aku...aku..."}
+{"key":"TEXT_VOICEMAN_05000_002450_KAISHIRR","src":"456b0c191f2b49ad","status":"draft","text":"(-Blue-haired Mystel-)Maafkan aku, aku cuma─ Aku harus bisa masuk ke kota!"}
+{"key":"TEXT_VOICEMAN_05000_002460_KAISHIRR","src":"0fba4a07523f1ee6","status":"draft","text":"(-Blue-haired Mystel-)Aku tak punya keluarga, dan semua temanku sudah terpilih."}
+{"key":"TEXT_VOICEMAN_05000_002470_KAISHIRR","src":"d3d378c8685fad08","status":"draft","text":"(-Blue-haired Mystel-)Tak ada yang peduli padaku di sini. Kalau meol dibagikan, dapat baunya saja aku sudah untung!"}
+{"key":"TEXT_VOICEMAN_05000_002480_KAISHIRR","src":"29a40719391bf3fd","status":"draft","text":"(-Blue-haired Mystel-)Apa pun yang kulakukan, namaku tak pernah dipanggil! Aku capek─aku lapar <italic(1)>setengah mati<italic(0)>..."}
+{"key":"TEXT_VOICEMAN_05000_002490_KAISHIRR","src":"f5a2c6ab86221669","status":"draft","text":"(-Blue-haired Mystel-)Kupikir mungkin aku bisa mencuri idemu─lalu masuk dengan cara itu..."}
+{"key":"TEXT_VOICEMAN_05000_002500_ALPHINAUD","src":"e65654a1363b884a","status":"draft","text":"...Siapa namamu?"}
+{"key":"TEXT_VOICEMAN_05000_002520_ALPHINAUD","src":"e7178e331d989d58","status":"draft","text":"Kalau begitu katakan, Kai-Shirr─apa memang harus Eulmore, tak ada yang lain?"}
+{"key":"TEXT_VOICEMAN_05000_002530_ALPHINAUD","src":"90f338b599fa800f","status":"draft","text":"Bagaimana dengan Crystarium? Mereka memang tak memberi derma, tapi kau akan dibayar pantas untuk setiap kerjamu."}
+{"key":"TEXT_VOICEMAN_05000_002540_KAISHIRR","src":"704688980a8b2c5f","status":"draft","text":"Tidak, tidak, harus Eulmore!"}
+{"key":"TEXT_VOICEMAN_05000_002550_KAISHIRR","src":"33c6899a4cb587cb","status":"draft","text":"Semua temanku ada di sana. Kami sudah berjanji akan hidup bersama di surga..."}
+{"key":"TEXT_VOICEMAN_05000_002560_ALPHINAUD","src":"d1c8883894026fc3","status":"draft","text":"...Rencananya aku akan bertransaksi dengan kaum Ondo di Clave. Dengar baik-baik, akan kujelaskan rencana usahaku, dan cara terbaik memancing minat orang Eulmore."}
+{"key":"TEXT_VOICEMAN_05000_002570_KAISHIRR","src":"e00823d6f4e63fe7","status":"draft","text":"Kau memberikan tempatmu padaku? Begitu saja?"}
+{"key":"TEXT_VOICEMAN_05000_002580_ALPHINAUD","src":"ee2c8ec54f69bb7a","status":"draft","text":"Aku memberimu kesempatan, tak lebih. Hasilnya sepenuhnya tergantung padamu."}
+{"key":"TEXT_VOICEMAN_05000_002590_KAISHIRR","src":"c35fa620c0762a74","status":"draft","text":"...Aku mengerti! Oh, terima kasih, terima kasih!"}
+{"key":"TEXT_VOICEMAN_05000_002600_ALPHINAUD","src":"667eaa1450244fd6","status":"draft","text":"Ini hanya satu jalan─masih akan ada yang lain. Tapi bagi Kai-Shirr, ini perbedaan antara hidup dan mati."}
+{"key":"TEXT_VOICEMAN_05000_002610_ALPHINAUD","src":"90f073bebd21138d","status":"draft","text":"Aku tak menyesali keputusanku...tapi kuakui, sebagian diriku bertanya-tanya apakah itu yang terbaik."}
+{"key":"TEXT_VOICEMAN_05000_002620_ALPHINAUD","src":"ead26bc9c370718d","status":"draft","text":"Kita berjuang secepatnya menyelamatkan dunia ini, supaya tak terhitung banyaknya nyawa tertolong─termasuk nyawamu sendiri. Meski harus mengorbankan satu orang, haruskah aku jalan terus...?"}
+{"key":"TEXT_VOICEMAN_05000_Q10_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A10_000_001_NONE_VOICE","src":"8ff6db52d79735f1","status":"draft","text":"Itu bukan dirimu."}
+{"key":"TEXT_VOICEMAN_05000_A10_000_002_NONE_VOICE","src":"c8b7ca938989aec2","status":"draft","text":"Mungkin saja. Artinya, kita harus cepat-cepat memikirkan rencana baru."}
+{"key":"TEXT_VOICEMAN_05000_002630_ALPHINAUD","src":"04b1c714220a0fa9","status":"draft","text":"Kurasa memang bukan... Andai Estinien di sini, dia pasti mencibir hatiku yang lembek. “Tetap Alphinaud yang dulu. Selalu jadi budak perasaan.”"}
+{"key":"TEXT_VOICEMAN_05000_002640_ALPHINAUD","src":"6e2846cba4de332a","status":"draft","text":"Tapi terima kasih atas kata-kata baikmu. Mari kita pastikan kedua kisah ini berakhir bahagia."}
+{"key":"TEXT_VOICEMAN_05000_002650_ALPHINAUD","src":"5e1c5be8c4cb7251","status":"draft","text":"Benar. Kita akan menemukan cara lain, aku berjanji."}
+{"key":"TEXT_VOICEMAN_05000_002660_ALPHINAUD","src":"52e34be78485cbdd","status":"draft","text":"Kalau begitu, kita kembali ke Wright?"}
+{"key":"TEXT_VOICEMAN_05000_002670_ALPHINAUD","src":"227c16a1bd120d99","status":"draft","text":"Apa itu...?"}
+{"key":"TEXT_VOICEMAN_05000_002680_ALPHINAUD","src":"7378f39f78f71c6f","status":"draft","text":"Aku tak yakin, tapi s-sepertinya ada yang dalam bahaya!"}
+{"key":"TEXT_VOICEMAN_05000_002690_ALPHINAUD","src":"775ab2d2184ae62a","status":"draft","text":"Ayo, mungkin mereka butuh bantuan kita!"}
+{"key":"TEXT_VOICEMAN_05000_002700_WARRIOROFDARKNESS","src":"10053644f37ffcb1","status":"draft","text":"Penebusan sudah di luar jangkauan kita."}
+{"key":"TEXT_VOICEMAN_05000_002710_WARRIOROFDARKNESS","src":"ab70e298995aeb78","status":"draft","text":"Itulah ratapan semua orang, kecuali orang suci dan orang dungu...dan penghiburan bagi para tuan dan nyonya di tempat terkutuk ini."}
+{"key":"TEXT_VOICEMAN_05000_002720_WARRIOROFDARKNESS","src":"7cc78522e66800c0","status":"draft","text":"Dulu mereka bertahan melawan kegilaan, lalu malah memeluk bencana yang mendekat, dan bersuka ria di ujung zaman."}
+{"key":"TEXT_VOICEMAN_05000_002730_WARRIOROFDARKNESS","src":"4b37119c6551162c","status":"draft","text":"Mungkin dalam kenikmatan mereka ingin melupakan diri, dan nestapa yang mereka tanggung bersama..."}
+{"key":"TEXT_VOICEMAN_05000_002740_WARRIOROFDARKNESS","src":"87d96e815919d0f9","status":"draft","text":"Atau mungkin, bagi mereka saja, janji kenikmatan abadi itu sungguh nyata."}
+{"key":"TEXT_VOICEMAN_05000_002750_DULIACHAI","src":"4c1352221900acbb","status":"draft","text":"Ooh? Siapa ini?"}
+{"key":"TEXT_VOICEMAN_05000_002760_ALPHINAUD","src":"0b1b0d06feeb4fad","status":"draft","text":"Lord dan Lady Chai, maafkan kelancangan kami. Saya dengar Tuan dan Nyonya sedang mencari...seorang <italic(1)>seniman<italic(0)>?"}
+{"key":"TEXT_VOICEMAN_05000_002770_CHAINUZZ","src":"0195d2afe0e005c8","status":"draft","text":"Ahh, kau pasti, eh, yang baru itu..."}
+{"key":"TEXT_VOICEMAN_05000_002780_DULIACHAI","src":"c99cb59e25e8bfac","status":"draft","text":"Oh, astaga! Anak yang menggemaskan!"}
+{"key":"TEXT_VOICEMAN_05000_002790_DULIACHAI","src":"8b06c3123c2c7d6d","status":"draft","text":"Rambut sehalus sutra, pipi seputih mutiara...oh, dan baumu pun harum─seperti hamparan bunga!"}
+{"key":"TEXT_VOICEMAN_05000_002800_DULIACHAI","src":"357daf3e835b2842","status":"draft","text":"Aku setuju yang ini, Sayang! Aku <italic(1)>yakin<italic(0)> dia akan melukiskan gambar-gambar terindah untuk kita."}
+{"key":"TEXT_VOICEMAN_05000_002810_CHAINUZZ","src":"f6066223b039862f","status":"draft","text":"Aku, um, eh, y-ya... Ahem. Yah, asal lukisannya lebih bagus daripada si payah tak berbakat yang kita usir minggu lalu..."}
+{"key":"TEXT_VOICEMAN_05000_002820_DULIACHAI","src":"942cffb9d7f98da8","status":"draft","text":"Bagus, bagus! Selamat datang di Eulmore...um, eh..."}
+{"key":"TEXT_VOICEMAN_05000_002830_ALPHINAUD","src":"ec21e01dfe8e6218","status":"draft","text":"Alphinaud, kalau berkenan, Nyonya. Dan ini...asisten saya."}
+{"key":"TEXT_VOICEMAN_05000_002840_CHAINUZZ","src":"381d7d367755879a","status":"draft","text":"Asisten...mu? Aku pernah dengar orang membawa keluarga, tapi yang ini agak tak lazim. Bukankah kau terlalu muda untuk punya anak didik?"}
+{"key":"TEXT_VOICEMAN_05000_002850_ALPHINAUD","src":"da353d881735f6ea","status":"draft","text":"Kami ini sudah seperti keluarga sendiri, Tuan. Meski tak sedarah, kami saling mendampingi melewati segala cobaan hidup, bertekad menang bersama─atau tidak sama sekali."}
+{"key":"TEXT_VOICEMAN_05000_002860_ALPHINAUD","src":"aa68a4a8df6ac0b7","status":"draft","text":"Dialah yang paling memahami karya saya. Dengan wawasannya yang unik menuntun tangan saya, karya saya pasti akan memenuhi harapan Tuan dan Nyonya."}
+{"key":"TEXT_VOICEMAN_05000_002870_ALPHINAUD","src":"bed03b9dd69f8c66","status":"draft","text":"Dialah yang paling memahami karya saya. Dengan wawasannya yang unik menuntun tangan saya, karya saya pasti akan memenuhi harapan Tuan dan Nyonya."}
+{"key":"TEXT_VOICEMAN_05000_002880_ALPHINAUD","src":"df40e1b5ab625c91","status":"draft","text":"Tentu saja, begitu lukisan dimulai, saya tak perlu terus-menerus disemangati."}
+{"key":"TEXT_VOICEMAN_05000_002890_ALPHINAUD","src":"229b0a0b72bbcb05","status":"draft","text":"Maka saya berpikir, daripada mengganggu Tuan dan Nyonya, bolehkah kiranya asisten saya menjelajahi kota yang sudah lama ingin dia lihat?"}
+{"key":"TEXT_VOICEMAN_05000_002900_ALPHINAUD","src":"c59ac992e70c702c","status":"draft","text":"Sebagai rasa terima kasih atas sumbangsihnya yang <italic(1)>tak ternilai<italic(0)> bagi karya saya, rasanya pantas saya mengajukan permohonan kecil ini untuknya."}
+{"key":"TEXT_VOICEMAN_05000_002910_DULIACHAI","src":"ce15f0e03c208015","status":"draft","text":"Oooh, belum pernah kudengar kesetiaan seperti itu! <italic(1)>Tentu saja<italic(0)> keinginan asistenmu harus dikabulkan! Dia boleh berkeliaran sepuas hatinya!"}
+{"key":"TEXT_VOICEMAN_05000_002920_DULIACHAI","src":"06a5734b8cb972c8","status":"draft","text":"...Iya kan, Sayang?"}
+{"key":"TEXT_VOICEMAN_05000_002930_CHAINUZZ","src":"4ca72d3e3de891ed","status":"draft","text":"Uh... Oh, ya. Ya, tentu saja, Sayang. B-Benar sekali."}
+{"key":"TEXT_VOICEMAN_05000_002940_ALPHINAUD","src":"7a48bb33ebf27ebe","status":"draft","text":"Itu dia. Itu Vauthry!"}
+{"key":"TEXT_VOICEMAN_05000_002950_ALPHINAUD","src":"789c2c42cf17ec76","status":"draft","text":"Dia didampingi sin eater...? Tapi bagaimana caranya supaya mereka tak menyerang?"}
+{"key":"TEXT_VOICEMAN_05000_002960_KAISHIRR","src":"b98cb5d7dc71c211","status":"draft","text":"(-???-)Ampun... Ampun..."}
+{"key":"TEXT_VOICEMAN_05000_002970_ALPHINAUD","src":"bd9327d09025928f","status":"draft","text":"Demi the Twelve!"}
+{"key":"TEXT_VOICEMAN_05000_002980_ALPHINAUD","src":"2c2d4d367c9dbd13","status":"draft","text":"Kai-Shirr! Apa yang terjadi padamu!?"}
+{"key":"TEXT_VOICEMAN_05000_002990_VAUTHRY","src":"fff1db69ed5647a1","status":"draft","text":"Siapa orang-orang kurang ajar ini? Seingatku aku tak meminta mereka hadir."}
+{"key":"TEXT_VOICEMAN_05000_003000_ALPHINAUD","src":"11e5beac3199a5bb","status":"draft","text":"Lord Vauthry! Apa artinya ini? Kenapa orang malang ini berdarah sampai sekarat di lantai Anda!?"}
+{"key":"TEXT_VOICEMAN_05000_003010_VAUTHRY","src":"3f9b126f0d8b2dcd","status":"draft","text":"Kenapa? Kau tanya kenapa? Karena penjahat harus dihukum, dan orang ini bersalah atas penipuan."}
+{"key":"TEXT_VOICEMAN_05000_003020_VAUTHRY","src":"d518a771fe21338a","status":"draft","text":"Dia datang mengaku sebagai pengusaha, tapi kelakuannya sesudah itu sama sekali tak menunjukkannya!"}
+{"key":"TEXT_VOICEMAN_05000_003030_VAUTHRY","src":"2362d30a0dd8af31","status":"draft","text":"Eulmore itu kota yang dibangun atas cinta kepada sesama. Mereka yang tak punya apa-apa untuk diberikan dan hidup hanya untuk mengambil adalah borok masyarakat kami!"}
+{"key":"TEXT_VOICEMAN_05000_003040_VAUTHRY","src":"47218a86be5c986c","status":"draft","text":"Untuk menebus kejahatannya, kuperintahkan dia melompat dari balkon."}
+{"key":"TEXT_VOICEMAN_05000_003050_VAUTHRY","src":"ebf8bff046295d7d","status":"draft","text":"Dan <italic(1)>lancangnya<italic(0)>, dia menangis! “Kumohon, Tuanku! Apa saja asal jangan itu!”"}
+{"key":"TEXT_VOICEMAN_05000_003060_VAUTHRY","src":"b180b032fe568a28","status":"draft","text":"Lalu apa yang bisa dilakukan orang berbelas kasih, selain menawari si pendosa cara lain untuk bertobat?"}
+{"key":"TEXT_VOICEMAN_05000_003070_ALPHINAUD","src":"352b295f80b69d47","status":"draft","text":"“Cara lain” apa maksud Anda, tepatnya!?"}
+{"key":"TEXT_VOICEMAN_05000_003080_VAUTHRY","src":"557f6620b492ab7b","status":"draft","text":"Sin eater bagian dari masyarakat Eulmore. Tapi mereka harus diberi makan aether─aether yang <italic(1)>hidup<italic(0)>."}
+{"key":"TEXT_VOICEMAN_05000_003090_VAUTHRY","src":"ecbfd01d5d082ddd","status":"draft","text":"Jadi─kutuntut persembahan daging! Disayat dengan tangannya sendiri, dari tubuhnya sendiri!"}
+{"key":"TEXT_VOICEMAN_05000_003100_VAUTHRY","src":"babf625d93e9189f","status":"draft","text":"Dan tetap saja! <italic(1)>Tetap saja<italic(0)>, dia tak sanggup melakukan yang kuminta!"}
+{"key":"TEXT_VOICEMAN_05000_003110_VAUTHRY","src":"e3287a2cf2db26fe","status":"draft","text":"Penampilan yang sungguh mengecewakan!"}
+{"key":"TEXT_VOICEMAN_05000_003120_ALPHINAUD","src":"1a2681debad51827","status":"draft","text":"Memang benar Kai-Shirr mendapat tempatnya di sini dengan menipu. Tapi dia hanya terdorong keinginan ikut menikmati surga Anda."}
+{"key":"TEXT_VOICEMAN_05000_003130_ALPHINAUD","src":"7ac72a891f74146e","status":"draft","text":"Kalau Anda mengusirnya, itu hampir bisa saya terima. Tapi menghinakannya begini? Menuntut <italic(1)>nyawanya<italic(0)>!? Benarkah begini cara Eulmore!?"}
+{"key":"TEXT_VOICEMAN_05000_003140_VAUTHRY","src":"10a364a44023baab","status":"draft","text":"Oh, anak dungu yang tersesat... Pernahkah kau berpikir apa yang dibutuhkan untuk menjaga surga seperti ini di dunia kita yang tandus dan hancur?"}
+{"key":"TEXT_VOICEMAN_05000_003150_VAUTHRY","src":"2007c384b4b38dc8","status":"draft","text":"Jaminan rasa aman dan ketenteraman. Keyakinan bahwa selama orang menaati aturan, tak ada yang perlu ditakuti."}
+{"key":"TEXT_VOICEMAN_05000_003160_VAUTHRY","src":"360d891a6b8afb9c","status":"draft","text":"Hanya aku yang bisa memberikan semua itu, sebab hanya aku yang bisa memerintah para sin eater."}
+{"key":"TEXT_VOICEMAN_05000_003170_VAUTHRY","src":"3349a77a5feaaec3","status":"draft","text":"Maka hanya akulah suara keadilan─dan siapa pun yang menentangku, penjahat yang harus dihukum!"}
+{"key":"TEXT_VOICEMAN_05000_003180_ALPHINAUD","src":"c94632c8ceec81b5","status":"draft","text":"Dan orang menyebut ini surga..."}
+{"key":"TEXT_VOICEMAN_05000_003190_VAUTHRY","src":"e09820ef744b9dbb","status":"draft","text":"<italic(1)>Kau<italic(0)> diberi tempat di kotaku karena suatu keahlian. Apa itu?"}
+{"key":"TEXT_VOICEMAN_05000_003200_ALPHINAUD","src":"8a908c5efc7aa835","status":"draft","text":"...Melukis."}
+{"key":"TEXT_VOICEMAN_05000_003210_VAUTHRY","src":"ce19ad4898b45e17","status":"draft","text":"Oho, seorang seniman! Kalau begitu, lukiskan sebuah gambar untukku. Gambar Eulmore."}
+{"key":"TEXT_VOICEMAN_05000_003220_VAUTHRY","src":"000ee30550395d08","status":"draft","text":"Kalau karyamu <italic(1)>menyenangkan<italic(0)>, mungkin akan kumaafkan kekurangajaran ini."}
+{"key":"TEXT_VOICEMAN_05000_003230_VAUTHRY","src":"e6ba2bedc1a04b69","status":"draft","text":"Siapa yang mengizinkanmu merawat luka penjahat itu!? Kusuruh kau melukis gambar untukku!"}
+{"key":"TEXT_VOICEMAN_05000_003240_ALPHINAUD","src":"f0bab6c39c299b79","status":"draft","text":"Yang Anda butuhkan cermin, bukan lukisan. Cermin akan menangkap kengerian di depan mata saya ini jauh lebih baik daripada lukisan saya."}
+{"key":"TEXT_VOICEMAN_05000_003250_ALPHINAUD","src":"271e010b00cc2c91","status":"draft","text":"Kau bisa berjalan?"}
+{"key":"TEXT_VOICEMAN_05000_003260_KAISHIRR","src":"3010eeb10d643095","status":"draft","text":"Kurasa bisa..."}
+{"key":"TEXT_VOICEMAN_05000_003270_VAUTHRY","src":"1490fed405df1cf9","status":"draft","text":"Apa...apa cacing kecil itu barusan menghinaku?"}
+{"key":"TEXT_VOICEMAN_05000_003290_VAUTHRY","src":"b689580a6447196b","status":"draft","text":"Aku─aku─aku akan membunuh mereka! Akan─akan kubunuh mereka semua!"}
+{"key":"TEXT_VOICEMAN_05000_003300_VAUTHRY","src":"87c7c825195501ae","status":"draft","text":"Akan kuperbudak pikiran mereka! Akan─akan kusiksa mereka─kuaniaya mereka! Lalu kucabik jantung mereka!"}
+{"key":"TEXT_VOICEMAN_05000_003310_WARRIOROFDARKNESS","src":"9aca9f8ffd6726ec","status":"draft","text":"Amh Araeng. Dari tanah yang terpanggang ini, negeri Nabaath Areng pernah bangkit."}
+{"key":"TEXT_VOICEMAN_05000_003320_WARRIOROFDARKNESS","src":"bb829cc64eb2991b","status":"draft","text":"Dulu sekali, saat berkelana kemari, aku bicara dengan tetua yang legam oleh matahari."}
+{"key":"TEXT_VOICEMAN_05000_003330_WARRIOROFDARKNESS","src":"59a9370244773511","status":"draft","text":"Katanya, dalam bahasa kaumnya, Amh Araeng berarti “tanah yang megah”."}
+{"key":"TEXT_VOICEMAN_05000_003340_WARRIOROFDARKNESS","src":"14870bc34b6c6c7d","status":"draft","text":"Dan mungkin masih begitu...andai bukan karena gempuran Cahaya yang tak kenal henti..."}
+{"key":"TEXT_VOICEMAN_05000_Q11_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A11_000_001_NONE_VOICE","src":"c995de18a12cb079","status":"draft","text":"Jadi ini orang Mord...?"}
+{"key":"TEXT_VOICEMAN_05000_A11_000_002_NONE_VOICE","src":"0f5263a97cb0d27c","status":"draft","text":"Itu kobold!"}
+{"key":"TEXT_VOICEMAN_05000_A11_000_003_NONE_VOICE","src":"7ffbfe26c19ae3c3","status":"draft","text":"Matanya kecil dan bulat..."}
+{"key":"TEXT_VOICEMAN_05000_003350_CASSARD","src":"11fc12c3dda361ba","status":"draft","text":"Tuan Ghen Gen, ini teman sang Exarch yang kuceritakan itu."}
+{"key":"TEXT_VOICEMAN_05000_003360_GHENGEN","src":"9321eb0c83b910db","status":"draft","text":"Bagus, bagus sekali! Tapi teman atau bukan, semua disambut di Mord Souq."}
+{"key":"TEXT_VOICEMAN_05000_003370_CASSARD","src":"4c186f21ed86bec5","status":"draft","text":"“Souq” itu bahasa Mord untuk “kota”. Saat ini, souq inilah yang punya pasar terbesar dan teramai di seluruh Amh Araeng."}
+{"key":"TEXT_VOICEMAN_05000_003380_CASSARD","src":"ccd74a7f17a199a1","status":"draft","text":"Di sini ada bijih dari tambang, tentu, tapi juga segala macam barang lain─banyak yang langka."}
+{"key":"TEXT_VOICEMAN_05000_003390_CASSARD","src":"a53a4ad051900347","status":"draft","text":"Seperti kubilang, tak banyak orang datang ke Amh Araeng atas kemauan sendiri, tapi Mord Souq lain cerita. Pedagang dari jauh berdatangan untuk membeli peninggalan yang digali orang Mord."}
+{"key":"TEXT_VOICEMAN_05000_003400_GHENGEN","src":"5c350b3e6d6fa35c","status":"draft","text":"Ya, memang, sebab orang Mord tak menyia-nyiakan hasil bumi. Kami bersihkan, kami gosok, dan kami tunjukkan pada dunia nilai aslinya!"}
+{"key":"TEXT_VOICEMAN_05000_003410_GHENGEN","src":"c056c2c1c7035473","status":"draft","text":"Makanya mereka datang ke sini! Datang dari jauh! Datang bawa banyak uang!"}
+{"key":"TEXT_VOICEMAN_05000_003420_GHENGEN","src":"8d8895cfb114cffd","status":"draft","text":"Makanya souq kami selalu ramai, ramai, ramai! Tak ada barang yang tak dibutuhkan orang!"}
+{"key":"TEXT_VOICEMAN_05000_003430_CASSARD","src":"57105b10c0c3bb2e","status":"draft","text":"Tiap kali kau bilang begitu, Tuan Ghen Gen! Semboyan keluarga atau apa, ya?"}
+{"key":"TEXT_VOICEMAN_05000_003440_CASSARD","src":"32e4a4be2b820c19","status":"draft","text":"Atau barangkali falsafah orang Mord─dan kita semua patut berterima kasih untuk itu. Andai saja semua orang begitu rela menampung pengungsi, tanpa memandang ras atau keyakinan."}
+{"key":"TEXT_VOICEMAN_05000_003450_CASSARD","src":"18fc5816aab51604","status":"draft","text":"Nah─kalau kau berniat tinggal sebentar di sini, kau perlu merebut kepercayaan warga setempat."}
+{"key":"TEXT_VOICEMAN_05000_003460_CASSARD","src":"41c1816f101528dc","status":"draft","text":"Dan ada kebiasaan kecil yang wajib dijalani semua pendatang baru..."}
+{"key":"TEXT_VOICEMAN_05000_003470_GHENGEN","src":"91ed71e7fc679b08","status":"draft","text":"Buka kantong koin! Kau beli satu barang dari pasar. Harga boleh murah, boleh mahal, asal kau beli!"}
+{"key":"TEXT_VOICEMAN_05000_003480_CASSARD","src":"7bf867c85bb1578e","status":"draft","text":"...Seperti kata orang Mord yang baik ini. Malah, sang Exarch menitipkan sedikit bekal untuk biaya ini."}
+{"key":"TEXT_VOICEMAN_05000_003490_CASSARD","src":"4fbb378727b06b45","status":"draft","text":"Koin emas Voeburt, tak kurang! Sudah bertahun-tahun aku tak memegangnya."}
+{"key":"TEXT_VOICEMAN_05000_003500_MORDMERCHANTA","src":"4acd9d6382d8e6d0","status":"draft","text":"Emas Voeburt!? Emas Voeburt <italic(1)>asli<italic(0)>!?"}
+{"key":"TEXT_VOICEMAN_05000_003510_MORDMERCHANTB","src":"31ff68b1058bb02d","status":"draft","text":"Sini, pendatang! Buka kantong koinmu di tempatku!"}
+{"key":"TEXT_VOICEMAN_05000_003520_MORDMERCHANTC","src":"2496696fb5726903","status":"draft","text":"Jangan, jangan, barangku saja, pendatang! Aku punya guci dan periuk, semua mulus dan mengilap!"}
+{"key":"TEXT_VOICEMAN_05000_003530_MORDMERCHANTA","src":"9cef5641ca460407","status":"draft","text":"Sebelah sini!"}
+{"key":"TEXT_VOICEMAN_05000_003540_MORDMERCHANTB","src":"817c8c81ea54be22","status":"draft","text":"Ayo lihat!"}
+{"key":"TEXT_VOICEMAN_05000_003550_MORDMERCHANTC","src":"76ee95697f545b04","status":"draft","text":"Kau beli! Kau beli!"}
+{"key":"TEXT_VOICEMAN_05000_003560_GHENGEN","src":"98edfbdbccf86efa","status":"draft","text":"Cukup, cukup! Tenang, kubilang!"}
+{"key":"TEXT_VOICEMAN_05000_003570_GHENGEN","src":"deac72b56d612690","status":"draft","text":"Yang ini masih harus menempuh gurun. Jangan yang besar! Jangan yang berat! Jangan <italic(1)>periuk<italic(0)>!"}
+{"key":"TEXT_VOICEMAN_05000_003580_GHENGEN","src":"84ae2d8228ebaf1b","status":"draft","text":"Bekal terbaik di jalan itu perut kenyang. Habiskan koin itu di tempat Rhon Ron, ya? Makan untuk tiga orang sebelum berangkat!"}
+{"key":"TEXT_VOICEMAN_05000_003590_ALISAIE","src":"69ab9d1aa802d774","status":"draft","text":"(-???-)Kembali kau!"}
+{"key":"TEXT_VOICEMAN_05000_003600_ALISAIE","src":"0314b73196ced294","status":"draft","text":"Itu kan!? Tak mungkin..."}
+{"key":"TEXT_VOICEMAN_05000_Q12_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A12_000_001_NONE_VOICE","src":"3144bf14d80e0607","status":"draft","text":"Hebat!"}
+{"key":"TEXT_VOICEMAN_05000_A12_000_002_NONE_VOICE","src":"a71db8745ff47d8d","status":"draft","text":"Hampir saja kau kalah."}
+{"key":"TEXT_VOICEMAN_05000_003620_ALISAIE","src":"ecc097c346dc30d6","status":"draft","text":"Cuma sin eater kelas rendah. Tak ada yang istimewa."}
+{"key":"TEXT_VOICEMAN_05000_003630_ALISAIE","src":"1325bb836ad27536","status":"draft","text":"Aku menguasai keadaan! ...Sampai tiba-tiba tidak lagi. Lain kali akan kulakukan lebih baik."}
+{"key":"TEXT_VOICEMAN_05000_003640_ALISAIE","src":"fe017d439229c63e","status":"draft","text":"Aku tahu cepat atau lambat kau akan muncul, tapi aku berharap yang <italic(1)>cepat<italic(0)>."}
+{"key":"TEXT_VOICEMAN_05000_003650_ALISAIE","src":"df287dfc1406ed2b","status":"draft","text":"Apa kabar?"}
+{"key":"TEXT_VOICEMAN_05000_003660_ALISAIE","src":"00b7ad8d664177b0","status":"draft","text":"Jadi kita berhasil menahan mereka sampai buntu..."}
+{"key":"TEXT_VOICEMAN_05000_003670_ALISAIE","src":"88084079b90df275","status":"draft","text":"Sang Exarch memang bilang Kekaisaran tampaknya sudah mundur saat terakhir dia menengok Source. Tapi karena tak tahu pasti secepat apa waktu berlalu di sana, aku terus khawatir banyak yang sudah terjadi sejak itu."}
+{"key":"TEXT_VOICEMAN_05000_003680_ALISAIE","src":"132b218a0809816f","status":"draft","text":"Aku lega sekali mendengar ternyata tidak─Alphinaud pasti juga begitu. Bisa kaubayangkan, dia dan Urianger haus sekali akan kabar dari rumah waktu aku tiba."}
+{"key":"TEXT_VOICEMAN_05000_003690_ALISAIE","src":"37be20fbda56f57d","status":"draft","text":"Aku sendiri belum bertemu Thancred dan Y'shtola, tapi sekarang mereka pasti sudah mendengar semua kabar terbaru dari sang Exarch─atau setidaknya, seharusnya sudah."}
+{"key":"TEXT_VOICEMAN_05000_003700_ALISAIE","src":"92a6e8cdc8313bcb","status":"draft","text":"Kalau membayangkan betapa paniknya Tataru dan yang lain, ingin rasanya aku segera pulang dan menenangkan mereka..."}
+{"key":"TEXT_VOICEMAN_05000_003710_ALISAIE","src":"79de2a5956a0720d","status":"draft","text":"Tapi kami belum menemukan cara membalikkan pemanggilan itu. Dan seandainya sudah pun, kita tak bisa begitu saja mengabaikan penglihatan Urianger."}
+{"key":"TEXT_VOICEMAN_05000_003720_ALISAIE","src":"ebe661471f10c639","status":"draft","text":"Dia memang suka memakai sepuluh kata padahal satu saja cukup─dan sering kali yang tertutupi sama banyaknya dengan yang terungkap..."}
+{"key":"TEXT_VOICEMAN_05000_003730_ALISAIE","src":"bb54e58c2d69eba2","status":"draft","text":"Tapi dalam hal ini, ucapannya sejernih siang. Sedikit pun aku tak ragu dia melihat apa yang dikatakannya."}
+{"key":"TEXT_VOICEMAN_05000_003740_ALISAIE","src":"6c338882ac3cab02","status":"draft","text":"Aku juga tahu betapa berat baginya untuk membicarakannya. Eighth Umbral Calamity dan kematianmu bukan bahan obrolan santai."}
+{"key":"TEXT_VOICEMAN_05000_003750_ALISAIE","src":"7b8e7e21740ecb29","status":"draft","text":"Seingin apa pun aku pulang, aku tak mau pulang ke masa depan seperti itu. Rejoining tak boleh terjadi, artinya kita harus menyelamatkan First dari para sin eater."}
+{"key":"TEXT_VOICEMAN_05000_003760_ALISAIE","src":"7b319188164a0cb5","status":"draft","text":"Dinding putih raksasa itu sisa dari Flood."}
+{"key":"TEXT_VOICEMAN_05000_003770_ALISAIE","src":"6cb4d09f7a837234","status":"draft","text":"Seratus tahun lalu, keseimbangan di First condong telak ke arah Cahaya. Sejak saat itu Cahaya terus naik dan membengkak dari hari ke hari─lalu, tanpa peringatan, meledak bagai air dari bendungan yang jebol."}
+{"key":"TEXT_VOICEMAN_05000_003780_ALISAIE","src":"e58f6f21a96c9aba","status":"draft","text":"...Gelombang raksasa Cahaya murni, menenggelamkan segala yang dilaluinya. Hanya Norvrandt yang luput."}
+{"key":"TEXT_VOICEMAN_05000_003790_ALISAIE","src":"e3a4198b9355dc59","status":"draft","text":"Pada umumnya, makhluk hidup tersusun dari aether dengan beragam aspek."}
+{"key":"TEXT_VOICEMAN_05000_003800_ALISAIE","src":"f69cf6434e7d2b9d","status":"draft","text":"Tapi begitu terpapar banjir seperti itu, keselarasan aether mereka hancur, dan wujud alami mereka pun runtuh."}
+{"key":"TEXT_VOICEMAN_05000_003810_ALISAIE","src":"4c45539b20c0adfc","status":"draft","text":"Lalu mereka mati...atau berubah menjadi makhluk mengerikan tanpa akal."}
+{"key":"TEXT_VOICEMAN_05000_003820_ALISAIE","src":"8766df239d35f3e9","status":"draft","text":"Ya, begitulah asal mula sin eater. Dulunya mereka makhluk hidup─atau manusia─yang terseret arus Flood."}
+{"key":"TEXT_VOICEMAN_05000_003830_ALISAIE","src":"15d589c81991d068","status":"draft","text":"Sekali berubah, tak ada jalan kembali. Seketika itu juga mereka dicengkeram rasa lapar tak terpuaskan akan aether, dan dengan rakus melahap makhluk hidup apa pun dalam jangkauan."}
+{"key":"TEXT_VOICEMAN_05000_003840_ALISAIE","src":"25e9d6f5676b5aa9","status":"draft","text":"Tapi itu pun belum yang terburuk. Sin eater yang lebih kuat bisa menanam Cahaya dalam diri kita seperti benih di tanah, mencemari aether kita, dan melahirkan monster baru."}
+{"key":"TEXT_VOICEMAN_05000_003850_ALISAIE","src":"209250ad3be8e520","status":"draft","text":"Mereka makhluk naluri rendah yang hidup hanya untuk makan dan berbiak. Mereka tak kenal iba, tak kenal sesal, dan sama sekali tuli terhadap nalar. Karena itu mereka harus dimusnahkan. Sampai yang terakhir."}
+{"key":"TEXT_VOICEMAN_05000_003860_ALISAIE","src":"9c3fdc8ee5448500","status":"draft","text":"Balai pengobatan itu penuh korban sin eater, ditinggalkan di sini untuk melewatkan jam-jam terakhir mereka, menunggu perubahan itu menguasai mereka..."}
+{"key":"TEXT_VOICEMAN_05000_003870_ALISAIE","src":"7c6cc9cc2e1f4f4e","status":"draft","text":"Lihat, di sana─di bagian dinding yang jebol."}
+{"key":"TEXT_VOICEMAN_05000_003880_ALISAIE","src":"208e0e1556fa64f1","status":"draft","text":"Kau lihat apa yang ada di baliknya?"}
+{"key":"TEXT_VOICEMAN_05000_003890_ALISAIE","src":"24f3b9d74489b953","status":"draft","text":"Begitulah jadinya tanah itu setelah Cahaya membanjirinya. Kehampaan putih yang kosong."}
+{"key":"TEXT_VOICEMAN_05000_003900_ALISAIE","src":"ec56d0de023b9668","status":"draft","text":"Kehidupan tak bisa ada dalam keadaan seperti itu. Cahaya purba akan memporak-porandakan keseimbangan aether dalam tubuh."}
+{"key":"TEXT_VOICEMAN_05000_003910_ALISAIE","src":"7188c212324e72de","status":"draft","text":"Nektarin yang kaubeli...itu buah kesukaan Halric."}
+{"key":"TEXT_VOICEMAN_05000_003920_ALISAIE","src":"6aef385fc0bccdf3","status":"draft","text":"Kebanyakan pasien, termasuk Halric, selamat dari serangan sin eater yang kuat."}
+{"key":"TEXT_VOICEMAN_05000_003930_ALISAIE","src":"4664581bf12b29e8","status":"draft","text":"Tapi nasib mereka tetap sudah tergaris. Cemaran monster itu telah masuk ke tubuh mereka, dan hakikat diri mereka perlahan ditelan Cahaya."}
+{"key":"TEXT_VOICEMAN_05000_003940_ALISAIE","src":"e75d76268fbcd903","status":"draft","text":"Keadaan dunia yang sudah melenceng memperburuknya. Biasanya aether seseorang secara alami kembali seimbang, tapi bagi jiwa-jiwa malang ini, yang terjadi sebaliknya."}
+{"key":"TEXT_VOICEMAN_05000_003950_ALISAIE","src":"84c32925d6f0a11c","status":"draft","text":"Cepat atau lambat, mereka semua akan berubah."}
+{"key":"TEXT_VOICEMAN_05000_003960_ALISAIE","src":"f42256f01ebd1e4b","status":"draft","text":"Tesleen dan para pasien, mereka semua tahu. Mereka tahu apa yang harus dilakukan sebelum perubahannya terlalu jauh─sebelum sin eater di dalam diri mengambil alih."}
+{"key":"TEXT_VOICEMAN_05000_003970_ALISAIE","src":"a0c507bb2ec09bd7","status":"draft","text":"Cara yang biasa dipilih, mencampurkan racun ke makanan kesukaan mereka. Selama di sini, aku sudah menyaksikan banyak santapan terakhir."}
+{"key":"TEXT_VOICEMAN_05000_003980_ALISAIE","src":"2f02423cca915a84","status":"draft","text":"Aku merasa sama tak berdayanya seperti dulu. Sekeras apa pun aku berjuang, tak pernah cukup."}
+{"key":"TEXT_VOICEMAN_05000_003990_ALISAIE","src":"70499cdec8bb0e70","status":"draft","text":"Tapi perang ini tetap akan kujalani. ...Bicara soal perang, kau ingat waktu aku memintamu berjanji tak meninggalkanku, lalu aku sendiri langsung ambruk?"}
+{"key":"TEXT_VOICEMAN_05000_004000_ALISAIE","src":"dceb38e49ac37b8d","status":"draft","text":"Yah, anggap saja aku menyampaikan beberapa kata pedas kepada sang Exarch soal waktu pemanggilannya..."}
+{"key":"TEXT_VOICEMAN_05000_004010_ALISAIE","src":"00c6bdd403b5913f","status":"draft","text":"Tapi meski itu salah orang lain, aku tak bisa mengusir perasaan bahwa aku telah meninggalkanmu di medan perang."}
+{"key":"TEXT_VOICEMAN_05000_004020_ALISAIE","src":"ac7bf826405b8f2e","status":"draft","text":"Jadi aku bersumpah akan menebus ketiadaanku di sana dengan berbuat sesuatu yang berarti di sini."}
+{"key":"TEXT_VOICEMAN_05000_004030_ALISAIE","src":"457b9380ef8a2078","status":"draft","text":"Dan itulah yang membuatku terus melangkah...bahkan saat semuanya terasa sia-sia."}
+{"key":"TEXT_VOICEMAN_05000_004040_ALISAIE","src":"3ed241eaad2b6910","status":"draft","text":"Nah, sudah waktunya kita kembali. Makin lama Tesleen menunggu, makin berat ini baginya..."}
+{"key":"TEXT_VOICEMAN_05000_004050_TESLEEN","src":"d7ec20265d2ce271","status":"draft","text":"Bilang saja kalau mau tambah. Hari ini aku masak sedikit lebih banyak dari biasanya."}
+{"key":"TEXT_VOICEMAN_05000_004060_ALISAIE","src":"e70c6f373bdc8071","status":"draft","text":"Dan kalau tak salah, kau menambahkan sesuatu yang istimewa ke dalam kaldunya?"}
+{"key":"TEXT_VOICEMAN_05000_004070_TESLEEN","src":"753d47b4681457a9","status":"draft","text":"Ya, soalnya jarang ada tamu dari Crystarium, jadi mungkin kumasukkan sedikit ini dan itu."}
+{"key":"TEXT_VOICEMAN_05000_Q13_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A13_000_001_NONE_VOICE","src":"56edab5d65579c80","status":"draft","text":"Kau tak perlu repot-repot."}
+{"key":"TEXT_VOICEMAN_05000_A13_000_002_NONE_VOICE","src":"f99296e679b4b550","status":"draft","text":"Kalau begitu, aku tambah semangkuk lagi!"}
+{"key":"TEXT_VOICEMAN_05000_004080_TESLEEN","src":"759f680a3cd3a003","status":"draft","text":"Ah, bukan apa-apa, sungguh! Lagi pula jarang sekali kami kedatangan tamu."}
+{"key":"TEXT_VOICEMAN_05000_004090_TESLEEN","src":"5c9038b2a0e1ddd8","status":"draft","text":"Nah, itu yang ingin kudengar! Sebentar, kuhangatkan dulu pancinya."}
+{"key":"TEXT_VOICEMAN_05000_004100_TESLEEN","src":"267a78c95f6f8e86","status":"draft","text":"Di tempat seperti ini, kita belajar memetik kebahagiaan sekecil apa pun yang ada."}
+{"key":"TEXT_VOICEMAN_05000_004110_TESLEEN","src":"d6eb907e79642c20","status":"draft","text":"Aku ingat waktu pertama kali datang kemari bersama ibuku. Tanda-tanda awalnya sudah tampak..."}
+{"key":"TEXT_VOICEMAN_05000_004120_TESLEEN","src":"bdd693670337a9a0","status":"draft","text":"Aku tahu dia tak mungkin diselamatkan, tapi aku tak sanggup menghadapi apa yang harus dilakukan. Kebanyakan orang begitu─karena itulah mereka menempuh bermalm-malm demi tinggal di sini."}
+{"key":"TEXT_VOICEMAN_05000_004130_TESLEEN","src":"e84eea7463bc13ed","status":"draft","text":"Jiwa-jiwa yang remuk dan patah datang menantikan yang tak terelakkan. Menerima belas kasih berupa kematian tanpa rasa sakit."}
+{"key":"TEXT_VOICEMAN_05000_004140_TESLEEN","src":"8b4e1f605742fe45","status":"draft","text":"Ketika ibuku akhirnya meninggalkan dunia ini, aku gila karena duka, tapi juga bersyukur dia pergi dengan tenang."}
+{"key":"TEXT_VOICEMAN_05000_004150_TESLEEN","src":"db6dfd40dc3e0090","status":"draft","text":"Tak pernah mudah, mengakhiri hidup orang yang kita rawat. Bahkan kalau kita percaya mereka pergi ke tempat yang lebih baik."}
+{"key":"TEXT_VOICEMAN_05000_004160_TESLEEN","src":"3d1700e7121cfc8d","status":"draft","text":"Sering aku berharap Warrior of Darkness datang dan melakukan bagian itu untukku."}
+{"key":"TEXT_VOICEMAN_05000_004170_ALISAIE","src":"b3fd6ae981550e2a","status":"draft","text":"Warrior of Darkness...?"}
+{"key":"TEXT_VOICEMAN_05000_004180_TESLEEN","src":"0483d8aaff9b9025","status":"draft","text":"Kamu belum pernah dengar kisahnya? Entah dari mana asalnya, tapi semua anak di Norvrandt bisa menceritakan salah satu versinya."}
+{"key":"TEXT_VOICEMAN_05000_004190_TESLEEN","src":"17f301fa7d246f7b","status":"draft","text":"“Warrior of Darkness, pelayan sang maut,<br>jagalah jiwa kami saat napas tercabut..."}
+{"key":"TEXT_VOICEMAN_05000_004200_TESLEEN","src":"531e610cc2ee57dd","status":"draft","text":"“Pendosa dan pemakan dosa, bawalah pergi,<br>agar semua pulang ke laut tanpa matahari.”"}
+{"key":"TEXT_VOICEMAN_05000_004210_TESLEEN","src":"d41383ff1388c37c","status":"draft","text":"...Yah, setidaknya begitu versi yang diajarkan padaku. Itu cuma dongeng pengantar tidur─dia sendiri tak pernah sudi mampir kemari."}
+{"key":"TEXT_VOICEMAN_05000_004220_ALISAIE","src":"22f658aff79bb463","status":"draft","text":"Bukankah itu malah bagus? Kedengarannya dia agak mengerikan."}
+{"key":"TEXT_VOICEMAN_05000_004230_TESLEEN","src":"343c67c90b34d2c8","status":"draft","text":"Begitukah menurutmu? Aku selalu suka gagasan bahwa dia memperlakukan semua jiwa sama, bahkan para sin eater."}
+{"key":"TEXT_VOICEMAN_05000_004240_JOURNEYSHEADPATIENT","src":"5ce6cb30c0bab1e7","status":"draft","text":"Mereka datang..."}
+{"key":"TEXT_VOICEMAN_05000_004260_JOURNEYSHEADNURSE","src":"f0b5ddb8fa6143a7","status":"draft","text":"Kamu lihat Halric!? Sumpah, aku cuma lengah sebentar..."}
+{"key":"TEXT_VOICEMAN_05000_004270_ALISAIE","src":"c67f9f2ad09c78cc","status":"draft","text":"Ada jejaknya!?"}
+{"key":"TEXT_VOICEMAN_05000_004280_ALISAIE","src":"c46aefb6e054a21f","status":"draft","text":"Tak ada, rupanya. Tapi dia pasti belum jauh."}
+{"key":"TEXT_VOICEMAN_05000_004290_ALISAIE","src":"f4c865b55415d9cb","status":"draft","text":"Kita harus terus mencari. Sin eater sedang banyak berkeliaran, dan kalau kita tak segera menemukannya, merekalah yang akan menemukannya."}
+{"key":"TEXT_VOICEMAN_05000_004300_ALISAIE","src":"10982b24cd7ec6ee","status":"draft","text":"Kau lihat sebesar apa makhluk itu? Pasti salah satu yang ganas."}
+{"key":"TEXT_VOICEMAN_05000_004310_ALISAIE","src":"ffdb366a6a2b7f2f","status":"draft","text":"Ke mana pun perginya, pasti membawa celaka. Kejar!"}
+{"key":"TEXT_VOICEMAN_05000_004320_ALISAIE","src":"b0eb1045b1ef5a88","status":"draft","text":"Itu dia!"}
+{"key":"TEXT_VOICEMAN_05000_004330_ALISAIE","src":"eb5067ad46990a1a","status":"draft","text":"Itu kan─ Oh...oh, tidak!"}
+{"key":"TEXT_VOICEMAN_05000_004350_TESLEEN","src":"30f1b01e84b25b16","status":"draft","text":"Kita harus lari!"}
+{"key":"TEXT_VOICEMAN_05000_004360_ALISAIE","src":"43fae6a2b1001f02","status":"draft","text":"Tesleen, jangan!"}
+{"key":"TEXT_VOICEMAN_05000_004370_TESLEEN","src":"0bbeffd0eb3fd31c","status":"draft","text":"Kita semua berhak bahagia...di mana pun itu bisa ditemukan..."}
+{"key":"TEXT_VOICEMAN_05000_004380_TESLEEN","src":"522d8ccf3cda3ea5","status":"draft","text":"Waktu yang tersisa bagimu...sangat berharga... Tak seorang pun patut mati...dalam kesakitan..."}
+{"key":"TEXT_VOICEMAN_05000_004390_TESLEEN","src":"8d3a2ea57275fd5c","status":"draft","text":"Ibu...Ibu, aku..."}
+{"key":"TEXT_VOICEMAN_05000_004420_ALISAIE","src":"d7814280dba1f1ec","status":"draft","text":"Oh tidak, tidak... Tidak, tidak, tidak, tidak, tidak!"}
+{"key":"TEXT_VOICEMAN_05000_004430_TESLEEN","src":"0a3ea4bd99110d63","status":"draft","text":"Maafkan aku...Alisaie..."}
+{"key":"TEXT_VOICEMAN_05000_004440_MYSTERYVOICE","src":"ca755f9e57f21387","status":"draft","text":"Kalian kembali."}
+{"key":"TEXT_VOICEMAN_05000_004450_MYSTERYVOICE","src":"3aa682af7cda3100","status":"draft","text":"Sudahkah kalian memahami lebih baik krisis yang dihadapi First?"}
+{"key":"TEXT_VOICEMAN_05000_004460_ALISAIE","src":"26967c509abf98a3","status":"draft","text":"“Lebih baik” bukan kata yang akan kupakai."}
+{"key":"TEXT_VOICEMAN_05000_004470_ALISAIE","src":"a43d8698a1729b51","status":"draft","text":"Beberapa negeri mungkin luput dari Flood, tapi yang selamat hidup hanya untuk menderita. Kengerian yang ditimbulkan para sin eater seakan tak ada habisnya."}
+{"key":"TEXT_VOICEMAN_05000_004480_MYSTERYVOICE","src":"ec01194c5daab59f","status":"draft","text":"Benar. Makhluk-makhluk itu sendiri sudah merupakan bencana. Dan bisa kubayangkan betapa mustahilnya tugas membasmi mereka di mata kalian."}
+{"key":"TEXT_VOICEMAN_05000_004490_MYSTERYVOICE","src":"6039270ceb8b3e05","status":"draft","text":"Tapi setelah pertempuran dan pengorbanan yang tak terhitung, kami menemukan apa yang mungkin menjadi kelemahan mereka."}
+{"key":"TEXT_VOICEMAN_05000_004500_MYSTERYVOICE","src":"23d5a87780cca4fb","status":"draft","text":"Sin eater tertarik untuk mengabdi kepada yang terkuat di antara mereka─golongan makhluk yang kami sebut “Lightwarden”. Dan sejauh yang bisa kami pastikan, jumlahnya hanya segelintir."}
+{"key":"TEXT_VOICEMAN_05000_004510_MYSTERYVOICE","src":"dfdba09d1d0222fd","status":"draft","text":"Seperti koloni semut yang binasa tanpa ratunya, kami percaya kematian seekor Lightwarden akan membuat makhluk-makhluk rendah dalam lingkup pengaruhnya tercerai-berai."}
+{"key":"TEXT_VOICEMAN_05000_004520_ALPHINAUD","src":"50ddb7e478aeed0a","status":"draft","text":"Firasatku, Eulmore takkan tinggal diam kalau kita bertindak bersama melawan monster-monster itu."}
+{"key":"TEXT_VOICEMAN_05000_004530_ALPHINAUD","src":"085309a80790f4d3","status":"draft","text":"Kuasa Vauthry atas para sin eater menjadi tiang masyarakat Eulmore. Dengan seolah menjamin keselamatan rakyatnya, kuasa itu menjamin kepatuhan mereka."}
+{"key":"TEXT_VOICEMAN_05000_004540_ALPHINAUD","src":"1a85bbd663cd5a58","status":"draft","text":"Dia takkan senang kalau sekutu yang begitu berguna kita rampas darinya."}
+{"key":"TEXT_VOICEMAN_05000_004550_MYSTERYVOICE","src":"02d2724942849608","status":"draft","text":"Setuju. Karena itu, pasukannya harus kita sibukkan atau kita alihkan, sementara kita membasmi para Warden."}
+{"key":"TEXT_VOICEMAN_05000_004560_MYSTERYVOICE","src":"cdbc80a437bdd0c2","status":"draft","text":"Sampai itu selesai, segala pertimbangan lain harus dikesampingkan kalau kita ingin mencegah Eighth Umbral Calamity."}
+{"key":"TEXT_VOICEMAN_05000_Q14_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A14_000_001_NONE_VOICE","src":"0dbb21efd6fd93fa","status":"draft","text":"Kau yakin membasmi para Warden sudah cukup?"}
+{"key":"TEXT_VOICEMAN_05000_A14_000_002_NONE_VOICE","src":"92398b85e5bd7df6","status":"draft","text":"Aku kurang mengerti..."}
+{"key":"TEXT_VOICEMAN_05000_004570_MYSTERYVOICE","src":"e640a1491fb286e1","status":"draft","text":"Keraguanmu bisa dimaklumi, mengingat keadaannya. Barangkali perlu penjelasan yang lebih rinci. Kalau begitu, dari awal..."}
+{"key":"TEXT_VOICEMAN_05000_004580_MYSTERYVOICE","src":"f1fae57de01ed3c9","status":"draft","text":"Pada zaman purba, sebuah bintang terbelah menjadi empat belas dunia."}
+{"key":"TEXT_VOICEMAN_05000_004590_MYSTERYVOICE","src":"95fcadaddec4cd6e","status":"draft","text":"Ini Source─rumahmu. Yang lain ini ketiga belas pecahan, dan First termasuk di antaranya."}
+{"key":"TEXT_VOICEMAN_05000_004600_MYSTERYVOICE","src":"71a8593d3f8e39dc","status":"draft","text":"Meski terpisah secara fisik, semuanya tetap terhubung satu sama lain, terutama dengan Source."}
+{"key":"TEXT_VOICEMAN_05000_004610_MYSTERYVOICE","src":"15f5587b50467012","status":"draft","text":"Nah, andaikan sebuah elemen di salah satu pecahan menjadi luar biasa dominan."}
+{"key":"TEXT_VOICEMAN_05000_004620_MYSTERYVOICE","src":"5e0d171fb136f232","status":"draft","text":"Seperti air mengalir dari tempat tertinggi ke yang terendah, kelebihan energinya akan mulai merembes ke Source..."}
+{"key":"TEXT_VOICEMAN_05000_004630_MYSTERYVOICE","src":"79cf31635f0c47d8","status":"draft","text":"Dan masuknya aether sebanyak itu tentu akan menimbulkan pengaruh yang nyata."}
+{"key":"TEXT_VOICEMAN_05000_004640_MYSTERYVOICE","src":"d884893a84502f91","status":"draft","text":"Kalau elemen itu api, bisa timbul kekeringan dan kebakaran hutan. Kalau es, cuaca bisa berubah dingin menggigit."}
+{"key":"TEXT_VOICEMAN_05000_004650_MYSTERYVOICE","src":"36699a4244bf08bc","status":"draft","text":"Selama aether terus mengalir masuk, gejala-gejala itu makin lama makin hebat, sampai akhirnya satu peristiwa nahas memicu bencana yang “meretakkan” penghalang di antara kedua dunia."}
+{"key":"TEXT_VOICEMAN_05000_004660_MYSTERYVOICE","src":"fd7f138ca620e4e8","status":"draft","text":"Yang tadinya rembesan kini menjadi air bah, menyeret pecahan itu untuk menyatu kembali dengan Source."}
+{"key":"TEXT_VOICEMAN_05000_004670_MYSTERYVOICE","src":"81e2d6562274554f","status":"draft","text":"Pada saat yang sama, elemen yang berkuasa di pecahan itu terlepas sepenuhnya, dan energinya melipatgandakan bencana semula menjadi malapetaka yang sesungguhnya."}
+{"key":"TEXT_VOICEMAN_05000_004680_MYSTERYVOICE","src":"6fe6ead80797f742","status":"draft","text":"Gempa yang diperkuat seperti itu bisa menghantam sampai meremukkan benua; gelombang pasang bisa membesar sampai menenggelamkan seluruh negeri."}
+{"key":"TEXT_VOICEMAN_05000_004690_MYSTERYVOICE","src":"c2b06be2d18843a9","status":"draft","text":"Peristiwa dahsyat inilah yang kita sebut “Umbral Calamity”."}
+{"key":"TEXT_VOICEMAN_05000_004700_MYSTERYVOICE","src":"3b8f22ff07966ffd","status":"draft","text":"Tujuh kali Calamity menimpa Source; tujuh kali pula sebuah pecahan terserap."}
+{"key":"TEXT_VOICEMAN_05000_004710_MYSTERYVOICE","src":"d5e7c74ea423285c","status":"draft","text":"Saat ini, First yang tenggelam dalam Cahaya sudah di ambang memenuhi syarat bagi Rejoining."}
+{"key":"TEXT_VOICEMAN_05000_004720_MYSTERYVOICE","src":"83d864d2feb0f41b","status":"draft","text":"Para sin eater-lah yang membuat Cahaya terus berkuasa."}
+{"key":"TEXT_VOICEMAN_05000_004730_MYSTERYVOICE","src":"2eee00dc7cfa95a1","status":"draft","text":"Selain menarik kerabatnya yang lebih rendah, para Lightwarden yang kusebut tadi memancarkan aether, membanjiri setiap sudut wilayahnya dengan Cahaya."}
+{"key":"TEXT_VOICEMAN_05000_004740_MYSTERYVOICE","src":"37546692fe382c03","status":"draft","text":"Di Norvrandt yang luput dari Flood pun, pengaruh mereka cukup kuat untuk mengusir malam dari langit."}
+{"key":"TEXT_VOICEMAN_05000_004750_MYSTERYVOICE","src":"c1b1ec17c5fc7235","status":"draft","text":"Maka, kalau kita ingin memulihkan keseimbangan First dan mencegah Calamity, setiap Lightwarden mutlak harus kita tumbangkan."}
+{"key":"TEXT_VOICEMAN_05000_004760_ALISAIE","src":"648233c1b76d4438","status":"draft","text":"Kami sudah berusaha sebisanya melawan musuh sejak pertama kali mendengar penjelasan sang Exarch."}
+{"key":"TEXT_VOICEMAN_05000_004770_ALPHINAUD","src":"9d1e7a468c777204","status":"draft","text":"Meski, sejujurnya, kami belum meraih kemenangan yang berarti."}
+{"key":"TEXT_VOICEMAN_05000_004780_ALPHINAUD","src":"b07f65178c5a3d8e","status":"draft","text":"Selain sulitnya bukan main ditemukan, para Lightwarden punya sifat merepotkan yang memaksa kami menunda rencana sampai kau tiba."}
+{"key":"TEXT_VOICEMAN_05000_004790_LYNA","src":"dc1ab83c603867cd","status":"draft","text":"Maaf menyela, Tuanku, tapi Holminster Switch meminta bala bantuan!"}
+{"key":"TEXT_VOICEMAN_05000_004800_LYNA","src":"468b3ee1c704392b","status":"draft","text":"Kata mereka, sin eater menyerang besar-besaran, dan desa itu bisa jatuh tak lama lagi."}
+{"key":"TEXT_VOICEMAN_05000_004810_MYSTERYVOICE","src":"a7ec0d4b172ee94b","status":"draft","text":"Siagakan para penjaga. Kita harus bersiap kalau-kalau pertempuran sampai ke Crystarium."}
+{"key":"TEXT_VOICEMAN_05000_004820_MYSTERYVOICE","src":"8aae8b69e1d57007","status":"draft","text":"Pasukan di medan kupercayakan kepadamu, Kapten, tapi jangan masuk ke desa sebelum aku tiba. Ini berlaku juga bagi Alphinaud dan Alisaie."}
+{"key":"TEXT_VOICEMAN_05000_004830_LYNA","src":"5dc9779b3aece92e","status":"draft","text":"Siap, Tuanku!"}
+{"key":"TEXT_VOICEMAN_05000_004840_MYSTERYVOICE","src":"df08a9b3c49eea15","status":"draft","text":"Kumohon, pinjami kami kekuatanmu. Pertempuran ini akan memberimu pemahaman yang jauh lebih dalam daripada penjelasan apa pun dariku."}
+{"key":"TEXT_VOICEMAN_05000_004850_LYNA","src":"48556eded5b5cad8","status":"draft","text":"Dia melepaskan aether-nya. Mundur!"}
+{"key":"TEXT_VOICEMAN_05000_004860_LYNA","src":"88528032618b8396","status":"draft","text":"Jangan sampai kita tersentuh. Lekas, Tuanku, kita harus mundur!"}
+{"key":"TEXT_VOICEMAN_05000_004870_MYSTERYVOICE","src":"26014b4bde411b47","status":"draft","text":"Itu takkan perlu, Kapten."}
+{"key":"TEXT_VOICEMAN_05000_004880_MYSTERYVOICE","src":"f6f565bcd8f0b287","status":"draft","text":"...Tapi aku menghargai kecemasanmu. Hampir seratus tahun Cahaya abadi makhluk-makhluk ini membuat kita kehabisan akal. Tiap kali satu kita tumbangkan, yang lain bangkit menggantikannya, lahir dari aether yang dilepaskan pendahulunya."}
+{"key":"TEXT_VOICEMAN_05000_004890_MYSTERYVOICE","src":"3101d6488a12efbf","status":"draft","text":"Tapi kini kita punya cara membendung cemaran itu."}
+{"key":"TEXT_VOICEMAN_05000_004900_MYSTERYVOICE","src":"67f4e56995ea6adf","status":"draft","text":"Berkah Cahaya! Dan pahlawan yang memilikinya kini berdiri di hadapan kalian!"}
+{"key":"TEXT_VOICEMAN_05000_004910_MYSTERYVOICE","src":"67f4e56995ea6adf","status":"draft","text":"Berkah Cahaya! Dan pahlawan yang memilikinya kini berdiri di hadapan kalian!"}
+{"key":"TEXT_VOICEMAN_05000_004920_MYSTERYVOICE","src":"608489f85bba477f","status":"draft","text":"Lihatlah! Kekuatan monster itu telah patah! Dan dunia yang dirusak sentuhannya kembali ke wujud sejatinya!"}
+{"key":"TEXT_VOICEMAN_05000_004930_CRYSTARIUMMAN","src":"cdab20388d6adc6d","status":"draft","text":"Langitnya!"}
+{"key":"TEXT_VOICEMAN_05000_004940_CRYSTARIUMWOMAN","src":"9a8d46247d6cfc4c","status":"draft","text":"Tak mungkin..."}
+{"key":"TEXT_VOICEMAN_05000_004950_CRYSTARIUMOLDMAN","src":"967aff6f22535161","status":"draft","text":"Apa yang terjadi...?"}
+{"key":"TEXT_VOICEMAN_05000_004960_CRYSTARIUMGIRL","src":"04e070e72198df13","status":"draft","text":"Indah sekali..."}
+{"key":"TEXT_VOICEMAN_05000_004970_MOREN","src":"ff5434c343a719bc","status":"draft","text":"Laut tanpa matahari..."}
+{"key":"TEXT_VOICEMAN_05000_004980_MOREN","src":"842e544f9a9ad583","status":"draft","text":"Warrior of Darkness telah datang!"}
+{"key":"TEXT_VOICEMAN_05000_004990_LYNA","src":"7125037da5d44e7d","status":"draft","text":"Apakah itu...seperti yang saya kira?"}
+{"key":"TEXT_VOICEMAN_05000_005000_ALPHINAUD","src":"dbf3836f55de5684","status":"draft","text":"Langit malam, sebagaimana mestinya."}
+{"key":"TEXT_VOICEMAN_05000_005010_LYNA","src":"10553512b0cd9013","status":"draft","text":"<italic(1)>Siapa<italic(0)> sebenarnya kalian ini?"}
+{"key":"TEXT_VOICEMAN_05000_005020_LYNA","src":"05715dca04c93b8b","status":"draft","text":"Anda membunuh Warden, lalu bermandikan aether-nya seolah itu gerimis musim semi, dan sekarang langitnya...? Legenda itu benar!"}
+{"key":"TEXT_VOICEMAN_05000_005030_LYNA","src":"352d3db13f5d9d51","status":"draft","text":"Tuanku...?"}
+{"key":"TEXT_VOICEMAN_05000_005040_MYSTERYVOICE","src":"72b5b991ec8e5fc5","status":"draft","text":"Berapa tahun sudah kunantikan saat ini..."}
+{"key":"TEXT_VOICEMAN_05000_005050_MYSTERYVOICE","src":"077bb10909a7f5df","status":"draft","text":"Menantikan dia yang memiliki berkah-Nya. Menantikanmu."}
+{"key":"TEXT_VOICEMAN_05000_005060_MYSTERYVOICE","src":"aa943501903e7ff9","status":"draft","text":"Kau telah menaklukkan Lightwarden di Lakeland, dan untuk pertama kali dalam seabad, kegelapan kembali menyelimuti malam."}
+{"key":"TEXT_VOICEMAN_05000_005070_MYSTERYVOICE","src":"a6777d6f50b59a5e","status":"draft","text":"Tanpa Cahaya yang selalu hadir menopang mereka, para sin eater tak punya pilihan selain mundur."}
+{"key":"TEXT_VOICEMAN_05000_005080_MYSTERYVOICE","src":"c2266071e6e06ad5","status":"draft","text":"...Tapi kemenangan kita masih jauh dari tuntas."}
+{"key":"TEXT_VOICEMAN_05000_005090_MYSTERYVOICE","src":"15492c784a52f7c6","status":"draft","text":"Meski gelap telah turun di sini, para Warden lain masih berjemur di bawah langit yang membara, melahap sedikit kehidupan yang tersisa."}
+{"key":"TEXT_VOICEMAN_05000_005100_MYSTERYVOICE","src":"7a68a11baffccca9","status":"draft","text":"Sekalipun harus kubayar dengan segala yang kupunya, akan kulihat mereka semua tumbang, agar dunia ini luput dari kepunahan!"}
+{"key":"TEXT_VOICEMAN_05000_005110_MYSTERYVOICE","src":"d723144108f56791","status":"draft","text":"Bukan hanya demi First, tapi juga demi Source! Selamatkan yang satu, dan yang lain pun selamat! Tapi...walau begitu...kuakui aku bersalah memanggilmu ke pertarungan ini tanpa kehendakmu."}
+{"key":"TEXT_VOICEMAN_05000_005120_MYSTERYVOICE","src":"2caa31986cb97572","status":"draft","text":"Aku bersumpah demi nyawaku, suatu hari perbuatan itu akan kutebus. Tapi untuk saat ini..."}
+{"key":"TEXT_VOICEMAN_05000_005130_MYSTERYVOICE","src":"0bb3c9ce3063e753","status":"draft","text":"Kumohon, tinggallah dan tuntaskan pertarungan ini. Tumbangkan para Warden, dan pulihkan Kegelapan di First!"}
+{"key":"TEXT_VOICEMAN_05000_Q15_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A15_000_001_NONE_VOICE","src":"d28ff57e51f8c6c0","status":"draft","text":"Aku akan menjadi Warrior yang kaubutuhkan."}
+{"key":"TEXT_VOICEMAN_05000_A15_000_002_NONE_VOICE","src":"1cb3f2ce81d0cccc","status":"draft","text":"Kedengarannya seperti petualangan gemilang!"}
+{"key":"TEXT_VOICEMAN_05000_A15_000_003_NONE_VOICE","src":"40acf5c60cd59e9a","status":"draft","text":"Tampaknya aku tak punya pilihan selain bertarung."}
+{"key":"TEXT_VOICEMAN_05000_005140_MYSTERYVOICE","src":"22cd5ab6d0902125","status":"draft","text":"Atas nama First, kusampaikan terima kasihku yang sedalam-dalamnya."}
+{"key":"TEXT_VOICEMAN_05000_005150_ALISAIE","src":"d12b244f146aae0e","status":"draft","text":"Aku paham banyak yang dipertaruhkan di sini, Exarch, tapi kenapa kau begitu rela membahayakan dirimu? Memanggil satu orang saja melintasi celah pasti menguras aether-mu sampai taraf berbahaya."}
+{"key":"TEXT_VOICEMAN_05000_005160_MYSTERYVOICE","src":"889c81e7e156e3b6","status":"draft","text":"Demi rakyatku, tentu saja─demi memberi Crystarium hari esok yang layak mereka dapatkan."}
+{"key":"TEXT_VOICEMAN_05000_005170_ALISAIE","src":"21315884fe43c0c8","status":"draft","text":"Itu benar <italic(1)>sekarang<italic(0)>, ya─tapi kota ini belum dibangun ketika kau pertama kali memanggil Crystal Tower."}
+{"key":"TEXT_VOICEMAN_05000_005180_ALISAIE","src":"939c486fdc7494a0","status":"draft","text":"Aku hanya ingin tahu, apa yang mendorongmu mengabdikan diri begitu penuh pada jalan yang satu ini."}
+{"key":"TEXT_VOICEMAN_05000_005190_MYSTERYVOICE","src":"ca4a696b33bf4d33","status":"draft","text":"Ada...hal-hal yang tak boleh sampai hilang dari kita."}
+{"key":"TEXT_VOICEMAN_05000_005200_MYSTERYVOICE","src":"3e21525850babea6","status":"draft","text":"Dan...sejak awal aku merasa punya peran dalam menjaganya."}
+{"key":"TEXT_VOICEMAN_05000_005210_MYSTERYVOICE","src":"3f7321d09ddb64c4","status":"draft","text":"Maafkan aku. Rupanya kejadian hari ini cukup menguras tenagaku."}
+{"key":"TEXT_VOICEMAN_05000_005220_MYSTERYVOICE","src":"e59956ab3cd7edf9","status":"draft","text":"Terlepas dari penampilanku, aku sudah tua─dan terbebani banyak...kenangan pahit, sebagian terlalu pedih untuk diingat."}
+{"key":"TEXT_VOICEMAN_05000_005230_ALISAIE","src":"49b5b78ef23d649f","status":"draft","text":"Kalau begitu, maaf aku mendesakmu. Ini penyakit keluarga, sayangnya."}
+{"key":"TEXT_VOICEMAN_05000_005240_ALPHINAUD","src":"0a708c7d310dca5d","status":"draft","text":"Hmph. Penyakit yang lebih sering membawa untung. Tak perlu dikatakan lagi, kami akan terus berjuang di sisimu sampai sin eater terakhir ditumpas."}
+{"key":"TEXT_VOICEMAN_05000_005250_MYSTERYVOICE","src":"00b9cb0df0dbc9eb","status":"draft","text":"Kalau begitu ayo, para Warrior of Darkness-ku─mari kita kumpulkan penduduk desa yang selamat, lalu pulang ke Crystarium."}
+{"key":"TEXT_VOICEMAN_05000_005260_WARRIOROFDARKNESS","src":"ccb05b9411cee565","status":"draft","text":"Jadi sekarang giliran kalian jadi Warrior of Darkness, ya? Lucu juga jalannya nasib."}
+{"key":"TEXT_VOICEMAN_05000_Q16_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_05000_A16_000_001_NONE_VOICE","src":"746ec0b4e81f7163","status":"draft","text":"Dari tadi kau mengawasi, ya?"}
+{"key":"TEXT_VOICEMAN_05000_A16_000_002_NONE_VOICE","src":"6862603f87715c1b","status":"draft","text":"Ini kamar “pribadi”-ku..."}
+{"key":"TEXT_VOICEMAN_05000_005270_WARRIOROFDARKNESS","src":"2fe3c0eba53a7c4d","status":"draft","text":"Yah, sudah kuperingatkan. Aku mengikutimu ke Eulmore, lalu ke Amh Araeng. Dan aku ada di sana saat kau membunuh Lightwarden itu."}
+{"key":"TEXT_VOICEMAN_05000_005280_WARRIOROFDARKNESS","src":"398fafc7ca75ac07","status":"draft","text":"Ya, aku tahu. Justru tempat yang pas."}
+{"key":"TEXT_VOICEMAN_05000_005290_WARRIOROFDARKNESS","src":"3214fcec121bc8aa","status":"draft","text":"Kalau kau lupa, hanya kau yang bisa melihatku. Kalau kita mengobrol di muka umum, nanti orang mengira kau sudah tak waras."}
+{"key":"TEXT_VOICEMAN_05000_005300_WARRIOROFDARKNESS","src":"12179c1f153882f5","status":"draft","text":"Si kembar berambut putih yang bersamamu itu... Aku ingat mereka dari pertarungan kita di Source."}
+{"key":"TEXT_VOICEMAN_05000_005310_WARRIOROFDARKNESS","src":"94e9e9df08d28d8a","status":"draft","text":"Jadi mereka temanmu? Dalam suka dan duka?"}
+{"key":"TEXT_VOICEMAN_05000_005320_WARRIOROFDARKNESS","src":"cc66b9eb5f1ea00b","status":"draft","text":"Ya..."}
+{"key":"TEXT_VOICEMAN_05000_005330_WARRIOROFDARKNESS","src":"e14d68e9b2b3dad8","status":"draft","text":"Kalau begitu, jaga mereka tetap dekat. Justru saat kau menerjang maju demi menyelamatkan orang lain, kau kehilangan mereka yang kausayangi."}
+{"key":"TEXT_VOICEMAN_05000_005340_WARRIOROFDARKNESS","src":"529d5798bf834b53","status":"draft","text":"Tapi kau pasti tak perlu diberi tahu. Kau pun tentu sudah banyak kehilangan. Hanya saja...kali ini apa yang harus kaubayar?"}
+{"key":"TEXT_VOICEMAN_05000_005350_WARRIOROFDARKNESS","src":"1fa8a7d45f458215","status":"draft","text":"Aku tak ingat lagi kapan aku belajar bahwa penyesalan tak ada gunanya."}
+{"key":"TEXT_VOICEMAN_05000_005360_WARRIOROFDARKNESS","src":"252ce5a8a801cfcd","status":"draft","text":"Lama-lama semuanya jadi kebas. Kawan yang gugur, janji yang diingkari, prinsip yang dibuang─cuma beban lain yang merecoki, tinggal diabaikan."}
+{"key":"TEXT_VOICEMAN_05000_005370_RYNE","src":"ae2d6fffac495f1f","status":"draft","text":"(-???-)Jadi ini yang disembunyikan Cahaya..."}
+{"key":"TEXT_VOICEMAN_05000_005380_RYNE","src":"9a34c0b4ef8a1229","status":"draft","text":"(-???-)Dia di sini. Aku harus menemuinya."}
+{"key":"TEXT_VOICEMAN_05000_005390_SYSTEM_NONE_VOICE","src":"d734891f07bf82da","status":"draft","text":"Sementara itu, di dalam fasilitas magitek kekaisaran di Source..."}
+{"key":"TEXT_VOICEMAN_05000_005400_GARLEANGENERAL","src":"b2b14c4c5b5fd952","status":"draft","text":"(-Imperial Pilus Prior-)Penyusup! Menyebar dan temukan mereka!"}
+{"key":"TEXT_VOICEMAN_05000_005410_ESTINIEN","src":"044c5f12a558cce2","status":"draft","text":"Minggir!"}
+{"key":"TEXT_VOICEMAN_05000_005420_SHADOWHUNTER","src":"5ee3895d4aeb1d7d","status":"draft","text":"(-???-)Turunkan weapon-mu. Kami bukan musuhmu."}
+{"key":"TEXT_VOICEMAN_05000_005430_SHADOWHUNTER","src":"71c14506b3d2cd9a","status":"draft","text":"Ketika tanda bahaya berbunyi, aku heran apa yang membuat kami ketahuan. Ternyata penyusupnya bukan hanya kami."}
+{"key":"TEXT_VOICEMAN_05000_005440_SHADOWHUNTER","src":"1c82e2426fc4ead2","status":"draft","text":"Ser Estinien, kurasa─dragoon yang merenggut Warrior of Light dari rahang maut. Zirahmu mudah dikenali."}
+{"key":"TEXT_VOICEMAN_05000_005450_ESTINIEN","src":"6e437f690751c5cb","status":"draft","text":"Seperti zirahmu dulu. Tapi tanpa itu pun, mantan legatus rupanya masih punya mata dan telinga di tempat tak terduga."}
+{"key":"TEXT_VOICEMAN_05000_005460_ESTINIEN","src":"f6396bc6dc41ef39","status":"draft","text":"“Van” Baelsar sendiri. Tapi kudengar kau lebih suka “Shadowhunter”?"}
+{"key":"TEXT_VOICEMAN_05000_005470_SHADOWHUNTER","src":"d26bc65a2e560039","status":"draft","text":"Hmph. Kau berhubungan dengan para Scion, rupanya."}
+{"key":"TEXT_VOICEMAN_05000_005480_ESTINIEN","src":"5722d7b46aebef7e","status":"draft","text":"Hmph. Bukan kemauanku. Mereka melacakku, lalu menyeretku ke dalam perjuangan mereka."}
+{"key":"TEXT_VOICEMAN_05000_005490_ESTINIEN","src":"2bb3b8b969f61925","status":"draft","text":"Aku berani sumpah resepsionis mereka itu terlatih sebagai mata-mata. Lagi pula tak ada yang bisa lolos dari perempuan Baldesion itu, sekali dia mencium aether-mu..."}
+{"key":"TEXT_VOICEMAN_05000_005500_SHADOWHUNTER","src":"c1613598db2a19f3","status":"draft","text":"Kalau sampai memakai tenaga lepas, berarti upaya mereka membangunkan para korban telah gagal..."}
+{"key":"TEXT_VOICEMAN_05000_005510_SHADOWHUNTER","src":"8b39eb50162c0cea","status":"draft","text":"Dan bagaimana dengan pahlawan mereka?"}
+{"key":"TEXT_VOICEMAN_05000_005520_ESTINIEN","src":"d01f5753735d9421","status":"draft","text":"...Pergi untuk urusan lain. Jadi akulah yang kebagian melacak weapon baru Kekaisaran."}
+{"key":"TEXT_VOICEMAN_05000_005530_SHADOWHUNTER","src":"c14a11df32082c00","status":"draft","text":"Kalau Black Rose yang kaucari, kau terlambat. Orang-orangku sudah menuntaskan misimu di sini."}
+{"key":"TEXT_VOICEMAN_05000_005540_SHADOWHUNTER","src":"92355661ede7a79e","status":"draft","text":"Tapi ini hanya satu pabrik dari sekian banyak. Begitu mencium upaya kami, mereka membangun fasilitas tambahan supaya produksi terus berjalan."}
+{"key":"TEXT_VOICEMAN_05000_005550_SHADOWHUNTER","src":"b412faec9ff46d12","status":"draft","text":"Takkan ada yang tersisa di negeri-negeri yang mereka taklukkan. Tak ada warga untuk dijadikan prajurit, tak ada keahlian untuk diperas, tak ada yang dibutuhkan Kekaisaran. Dan itu akan mereka sebut <italic(1)>kemenangan<italic(0)>."}
+{"key":"TEXT_VOICEMAN_05000_005560_ESTINIEN","src":"783318430d182357","status":"draft","text":"...Apa sebenarnya yang dilakukan Black Rose ini?"}
+{"key":"TEXT_VOICEMAN_05000_005570_SHADOWHUNTER","src":"a2523e958fbe5e39","status":"draft","text":"Gas itu disebut racun, tapi cara kerjanya lebih bersifat gaib."}
+{"key":"TEXT_VOICEMAN_05000_005580_SHADOWHUNTER","src":"2595bd2d72f6a078","status":"draft","text":"Ia dibuat untuk mengacaukan aether dalam makhluk hidup─menghentikan aliran energi kehidupan mereka."}
+{"key":"TEXT_VOICEMAN_05000_005590_SHADOWHUNTER","src":"0af3363d85acc085","status":"draft","text":"Menghirup sedikit saja akan menghentikan semua fungsi tubuh, seperti racun ular menghentikan jantung manusia."}
+{"key":"TEXT_VOICEMAN_05000_005600_SHADOWHUNTER","src":"1e6c020c10b633ae","status":"draft","text":"Kalau dilepaskan di atas sebuah kota, Black Rose bisa membunuh semua penghuninya, tanpa merusak satu bangunan pun."}
+{"key":"TEXT_VOICEMAN_05000_005610_GARLEANGENERAL","src":"17fd29affce4adc2","status":"draft","text":"(-Imperial Pilus Prior-)Geledah setiap sudut! Bangunkan seisi barak kalau perlu! Aku mau fasilitas ini diamankan!"}
+{"key":"TEXT_VOICEMAN_05000_005620_ESTINIEN","src":"3cb8b2a8919e3cfe","status":"draft","text":"Aku masih punya pertanyaan, tapi ini bukan waktunya."}
+{"key":"TEXT_VOICEMAN_05000_005630_SHADOWHUNTER","src":"bbd8370048e353a4","status":"draft","text":"Ser Estinien. Aku punya tawaran untukmu, tapi hanya akan kusampaikan sekali."}
+{"key":"TEXT_VOICEMAN_05000_005640_SHADOWHUNTER","src":"f38eeb43af5f24b2","status":"draft","text":"Karena tampaknya kita mencari jawaban yang sama...kau boleh bergabung dengan kami."}
+{"key":"TEXT_VOICEMAN_05000_005650_ESTINIEN","src":"8f2746258ef74d88","status":"draft","text":"Hah! Dari yang kudengar, kau butuh semua bantuan yang bisa kaudapat."}
+{"key":"TEXT_VOICEMAN_05000_005660_ESTINIEN","src":"88e06822e9038285","status":"draft","text":"Kalau kau belum tahu, Varis sendiri mengakui kekaisaranmu itu ciptaan para Ascian."}
+{"key":"TEXT_VOICEMAN_05000_005670_SHADOWHUNTER","src":"134f11da04d42c7a","status":"draft","text":"Aku tahu apa yang dikatakan Yang Mulia di perundingan itu."}
+{"key":"TEXT_VOICEMAN_05000_005680_SHADOWHUNTER","src":"2dedbd493c70abc6","status":"draft","text":"Karena itu aku hendak kembali ke ibu kota, untuk menyaksikan kebusukan ini dengan mataku sendiri."}
+{"key":"TEXT_VOICEMAN_05000_005690_SHADOWHUNTER","src":"2a467406e6a98e96","status":"draft","text":"Jalanku menuju Garlemald."}

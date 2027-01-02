@@ -1,0 +1,39 @@
+{"key":"TITLE","src":"12ae738b8d46a272","status":"draft","text":"Kota Kaum Mord"}
+{"key":"TEXT_LUCKMA302_03292_SEQ_00","src":"3f14d4ca702ec7b1","status":"draft","text":"Cassard berdiri di gerbang masuk Mord Souq dengan senyum penuh semangat."}
+{"key":"TEXT_LUCKMA302_03292_TODO_00","src":"6ab382902298f573","status":"draft","text":"Bicara dengan Ghen Gen."}
+{"key":"TEXT_LUCKMA302_03292_TODO_01","src":"88a3effa7a9f6460","status":"draft","text":"Bicara dengan Rhon Ron, lalu lihat-lihat dagangannya."}
+{"key":"TEXT_LUCKMA302_03292_TODO_02","src":"6ab382902298f573","status":"draft","text":"Bicara dengan Ghen Gen."}
+{"key":"TEXT_LUCKMA302_03292_CASSARD_000_000","src":"77dacee191f1eb73","status":"draft","text":"Mord Souq... Bukan cuma penuh Mord, tapi juga Hume dan segala macam orang! Sejak lama kota ini jadi tempat berlindung orang-orang yang terusir Flood, jadi penduduknya pasti beragam."}
+{"key":"TEXT_LUCKMA302_03292_CASSARD_000_001","src":"b2d3e9dcfcd26182","status":"draft","text":"Oh, apa kau pernah bertemu Mord? Tampangnya memang seperti bajingan kecil yang mencurigakan, tapi tak ada orang yang lebih ramah dari mereka!"}
+{"key":"TEXT_LUCKMA302_03292_CASSARD_000_002","src":"1b48ed14c39eb7cf","status":"draft","text":"Omong-omong, kita harus memberi salam kepada Tuan Ghen Gen. Aku duluan, biar kuberi tahu dia kita sudah datang."}
+{"key":"TEXT_LUCKMA302_03292_CASSARD_000_005","src":"b17bea27356af566","status":"draft","text":"Ayo! Perkenalkan dirimu kepada Tuan Ghen Gen!"}
+{"key":"TEXT_LUCKMA302_03292_CASSARD_000_010","src":"69eb111b9158619f","status":"draft","text":"Sekeping penuh Voeburtite honor rasanya terlalu mewah untuk membeli panci penyok atau semangkuk cacing. Apa Exarch kalah main kartu darimu atau bagaimana!?"}
+{"key":"TEXT_LUCKMA302_03292_GHENGEN_000_015","src":"64038df170bf794b","status":"draft","text":"Toko Rhon Ron paling enak buat makan! Bongkar dompetmu dan lahaplah hidangan lezatnya!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_020","src":"e6a71505df981fd1","status":"draft","text":"Selamat datang di tempat Rhon Ron, pengelana! Aku punya dagangan yang akan mengosongkan dompetmu dan mengisi perutmu!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_021","src":"45c205165d518a01","status":"draft","text":"Santai saja! Tatap dan endus dulu sebelum memilih! Tapi jangan meneteskan liur ke dagangan, ya?"}
+{"key":"TEXT_LUCKMA302_03292_SYTEM_000_022","src":"c3de804531d632fa","status":"draft","text":"Lihat-lihat dagangan Rhon Ron. Kamu bisa menggerakkan kamera serta memperbesar dan memperkecil tampilan. Bidik sebuah makanan dan periksa dengan <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>."}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_040","src":"9c05eba9f0b51edc","status":"draft","text":"Semuanya tampak enak, ya? Pilih yang mana, pilih yang mana!"}
+{"key":"TEXT_LUCKMA302_03292_Q1_000_000","src":"8a24521346eb27bc","status":"draft","text":"Pilih yang mana?"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_041","src":"a7ed0e9c42aa3ec1","status":"draft","text":"Ah, pilihan sangat bijak! Kau takkan layu di padang pasir kalau perutmu penuh isian buah kaktus!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_042","src":"9543b8169c07ad22","status":"draft","text":"Emasnya ada...?"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_043","src":"91da721dd894c6da","status":"draft","text":"...Dan selesai! Dengan satu Voeburtite honor, kau dapat empat puluh potong roti!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_044","src":"16ed5df29c28d15f","status":"draft","text":"Ya, beri bumbu pada langkahmu! Kau takkan merasa dingin malam ini...dan mungkin malam berikutnya juga!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_045","src":"9543b8169c07ad22","status":"draft","text":"Emasnya ada...?"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_046","src":"f94f1d6a94f664b3","status":"draft","text":"...Dan selesai! Dengan satu Voeburtite honor, kau dapat sepuluh potong besar daging kadal!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_047","src":"81ea60457995b194","status":"draft","text":"Mmm, kenyal! Santapan cepat dan mudah untuk bekal menyeberangi gurun!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_048","src":"9543b8169c07ad22","status":"draft","text":"Emasnya ada...?"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_049","src":"c00da98381c38560","status":"draft","text":"...Dan selesai! Dengan satu Voeburtite honor, kau dapat enam puluh lima tusuk sate!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_050","src":"370033dc54b8fbae","status":"draft","text":"Terlalu lezat untuk ditolak, ya? (Aku juga bakal pilih yang itu!)"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_051","src":"9543b8169c07ad22","status":"draft","text":"Emasnya ada...?"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_052","src":"85d65d8b1c0dc685","status":"draft","text":"...Dan selesai! Dengan satu Voeburtite honor, kau dapat lima belas stoples!"}
+{"key":"TEXT_LUCKMA302_03292_Q2_000_000","src":"c9487ff8287e0dba","status":"draft","text":"Kau mau makan semuanya?"}
+{"key":"TEXT_LUCKMA302_03292_A2_000_001","src":"9947871d61cfd6bd","status":"draft","text":"Sampai suapan terakhir!"}
+{"key":"TEXT_LUCKMA302_03292_A2_000_002","src":"c28f9e02c8b5436d","status":"draft","text":"Kurasa aku...m-mau berbagi...sisanya..."}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_053","src":"428719785d16926e","status":"draft","text":"Nafsu makan yang hebat! Perut yang hebat! Legenda baru lahir di Mord Souq!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_054","src":"958d4d486e2f1e31","status":"draft","text":"Tamu kita mengundang kita semua berpesta! Mari berterima kasih atas kemurahan hatinya yang besar─dan perutnya yang kecil!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_055","src":"557f752cd54c34e5","status":"draft","text":"Dompetmu sah terbongkar! Aku senang menerimamu sebagai pelanggan, dan Ghen Gen akan senang kau menghormati adat kami!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_056","src":"883db6b830c75021","status":"draft","text":"...Dagangannya tak bakal keluar lagi, 'kan? Tak bisa dikembalikan!"}
+{"key":"TEXT_LUCKMA302_03292_RHONRON_000_060","src":"a9583abbd941a7c8","status":"draft","text":"Suatu kehormatan kau memilih tokoku! Temui Ghen Gen! Katakan kepadanya dompetmu sudah benar-benar terbongkar."}
+{"key":"TEXT_LUCKMA302_03292_CASSARD_000_065","src":"cb578ac4dc7018ce","status":"draft","text":"Belum pernah kulihat orang makan “masakan” Rhon Ron sebanyak itu dalam sekali duduk... Perutmu lebih kuat dari perutku!"}
+{"key":"TEXT_LUCKMA302_03292_GHENGEN_000_070","src":"ae9a8e5ecdeedf5e","status":"draft","text":"Aku menonton dari sini, <split(<string(gstr1)>, ,1)>! Kau menghormati adat kami, dan dengan begitu lahap!"}
+{"key":"TEXT_LUCKMA302_03292_GHENGEN_000_071","src":"246e26c673ba1cd9","status":"draft","text":"Kau akan selalu diterima di Mord Souq─kalau kau butuh apa pun di Amh Araeng, kami siap menyediakan!"}

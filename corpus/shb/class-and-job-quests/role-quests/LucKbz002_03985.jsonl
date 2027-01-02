@@ -1,0 +1,72 @@
+{"key":"TITLE","src":"6129b2e6b32359a3","status":"draft","text":"Titipan Berharga"}
+{"key":"TEXT_LUCKBZ002_03985_SEQ_00","src":"1136d12d7aa8f711","status":"draft","text":"Cyella tampak terkejut─meski bukannya tak senang─melihatmu."}
+{"key":"TEXT_LUCKBZ002_03985_SEQ_01","src":"30d6360cb812796b","status":"draft","text":"Cyella sempat khawatir kamu sudah kembali ke Source untuk selamanya dan membawa serta kristal milik para Warriors of Light dari First. Dia memintamu mempertimbangkan untuk menitipkan kristal-kristal itu kepadanya, supaya tetap berada di dunia yang dulu mati-matian dilindungi para pahlawan itu. Karena ini bukan keputusan yang bisa diambil sembarangan, kamu bertekad menanyakan pendapat para penerus semangat mereka─para pemburu bayaran yang membantu mengalahkan para Cardinal Virtue─sebelum memutuskan."}
+{"key":"TEXT_LUCKBZ002_03985_SEQ_02","src":"5f48aa5dd302d628","status":"draft","text":"Giott hanya beberapa langkah dari situ, sedang menikmati hobinya yang biasa, yaitu minum-minum, jadi kamu mulai dengan meminta pendapatnya. Dia tampak gentar karena harus ikut menentukan nasib kristal Lamitt, sekaligus girang karena ada kesempatan membuat Lue-Reeq membayari minumannya. Maka dia melesat menjemput Lue-Reeq dan Granson, sementara kamu berbicara dengan Cerigg dan Taynor."}
+{"key":"TEXT_LUCKBZ002_03985_SEQ_03","src":"cc79140cba329164","status":"draft","text":"Setelah para pemburu bayaran berkumpul, kamu menjelaskan riwayat Cyella dan alasan untuk mempertimbangkan menitipkan kristal-kristal itu kepadanya. Wajar saja mereka terkejut mendengar mantan Shadowkeeper sedang menuang ale di dekat mereka, tetapi semuanya sepakat bahwa sisa-sisa para Warriors of Light dari First sebaiknya tetap di Norvrandt─lalu mereka mabuk berat. Setelah itu, kamu mewujudkan keinginan mereka dengan menyerahkan kristal-kristal itu kepada Cyella, yang terharu ketika tahu bahwa mantan rekan-rekannya, tanpa kecuali, menganggapnya sahabat sampai akhir."}
+{"key":"TEXT_LUCKBZ002_03985_SEQ_04","src":"88d2dad5999d4579","status":"draft","text":"Kamu menemui Cyella lagi setelah dia punya sedikit waktu untuk menenangkan perasaannya. Dia bersumpah akan terus menceritakan kebenaran tentang para Warriors of Light, supaya warisan mereka tetap hidup."}
+{"key":"TEXT_LUCKBZ002_03985_TODO_00","src":"6f972ca995a3de3c","status":"draft","text":"Bicara dengan Giott."}
+{"key":"TEXT_LUCKBZ002_03985_TODO_01","src":"d18bf9fd21a1229a","status":"draft","text":"Bicara dengan Cerigg."}
+{"key":"TEXT_LUCKBZ002_03985_TODO_02","src":"b1a8cadfad28d109","status":"draft","text":"Bicara dengan Cyella."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_001","src":"a1352507fdc50f1a","status":"draft","text":"Lho, ini kan <split(<string(gstr1)>, ,1)>, nongkrong di Stairs seperti <if([gnum11<12],<if([gnum11<4],malam,hari)>,<if([gnum11<17],hari,malam)>)> biasa saja."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_002","src":"9041631c7af3bb0c","status":"draft","text":"Padahal aku sudah khawatir kau kembali ke duniamu untuk selamanya, dan aku terlambat."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_003","src":"0110323abf97558f","status":"draft","text":"Soalnya, belakangan ini aku memikirkan kristal milik para Warriors of Light."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_004","src":"a2fd525f73d3c70b","status":"draft","text":"Kudengar kristal-kristal itu jatuh ke tanganmu, setelah kalian mengalahkan para Virtue. Kurasa milik Ardbert juga ada padamu?"}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_005","src":"9c38460016dc2ff4","status":"draft","text":"Benar─itu memang pantas. Ikatannya dengan Seto dalam dan tak lekang."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_006","src":"168219f51c1eef5d","status":"draft","text":"Soal yang lain...aku berharap kau mau menitipkannya kepadaku."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_007","src":"2357678abc6047ea","status":"draft","text":"Memang sudah sepantasnya mereka, seperti Ardbert, menemanimu dalam perjalanan mengembalikan dunia ini ke jalurnya yang benar."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_008","src":"9cb9cf5fc8d6db61","status":"draft","text":"Tapi sekarang kau punya rumah tempat kau harus pulang, sedangkan rumah mereka adalah First. Setelah semua yang mereka lakukan untuk melindunginya, mereka pantas berada di sini untuk melihat masa depannya."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_009","src":"9fdfe57ec538a83f","status":"draft","text":"Ah, jangan pasang muka begitu. Aku tahu ini keputusan besar, tapi kau tak harus menanggungnya sendirian. Ada orang-orang lain di sini yang peduli pada para Warriors of Light sebesar kau, bukan?"}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_050","src":"f4a338ac94f1d687","status":"draft","text":"\\<glek> \\<glek> \\<glek> Ahhh..."}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_051","src":"da4a33004539a124","status":"draft","text":"Nah, ini baru ale yang mantap! Mau kupesankan berapa buatmu? Aku tahu kau nggak terlalu kuat minum, jadi... Enam? Tujuh?"}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_052","src":"52ac0ff08412616d","status":"draft","text":"Apa? Kau mau dibantu memutuskan nasib kristal Lamitt? Dan yang lain juga? ...Di sini ada gelas yang lebih besar nggak?"}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_053","src":"489eaf8e51cc130e","status":"draft","text":"Yah, kalau kau memaksa... Lue-Reeq utang minuman padaku─bukan cuma satu─jadi bakal kupastikan dia ikut. Sekalian kucari Granson juga, deh."}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_054","src":"d9ec071abb2b53cb","status":"draft","text":"Kau tunggu saja bareng Cerigg dan Taynor. Pesankan satu putaran selagi aku pergi, dengar?"}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_055","src":"d5767236f1718bde","status":"draft","text":"Sekarang kau tahu kenapa aku bekerja di sini. Orang-orang selalu ada dalam jangkauan saat kubutuhkan."}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_100","src":"3ec0455fad9c77fc","status":"draft","text":"Senang bertemu kau, <split(<string(gstr1)>, ,1)>. Kau bilang apa sampai Giott heboh begitu?"}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_101","src":"6b0636af9070344f","status":"draft","text":"Soal kristal, ya? Memang pantas kalau semua orang dikumpulkan untuk membicarakannya."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_102","src":"67b0f89daffc27f0","status":"draft","text":"Apa Lue-Reeq benar-benar berjanji membayari minuman Giott? Itu sih cari bencana..."}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_103","src":"4529d1c6ea23bb89","status":"draft","text":"Bukan cuma dia─minuman untuk kita semua! Rupanya anak itu masih harus belajar satu-dua hal soal koin dan betapa langkanya koin itu."}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_104","src":"b9556376aa6e0e34","status":"draft","text":"Meski begitu, aku tak akan menolak kemurahan hatinya. Sana, bilang kepada pemilik kedai, kita butuh makanan dan ale untuk meja ini."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_105","src":"97ca1726a7d490d3","status":"draft","text":"Baiklah... Tapi tolong coba sedikit menahan diri. Aku tak mau menggotongmu ke kamar lagi."}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_106","src":"973a1f88c10111ea","status":"draft","text":"Kami datang! Kalian sudah minum seberapa banyak duluan? Perlu kusuruh mereka keluarkan tongnya?"}
+{"key":"TEXT_LUCKBZ002_03985_GRANSON_000_107","src":"b68955efc69b2fd3","status":"draft","text":"Kurasa kita dengarkan <split(<string(gstr1)>, ,1)> dulu."}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_108","src":"92814448296c1908","status":"draft","text":"Jadi...maksudmu pelayan kedai itu salah satu rekan Nyelbert, sekaligus sang Shadowkeeper? <italic(1)>Dan<italic(0)> berasal dari dunia lain? Agak berlebihan, ah."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_109","src":"19f00598c1c6de29","status":"draft","text":"Ini memang menimbulkan banyak pertanyaan."}
+{"key":"TEXT_LUCKBZ002_03985_LUEREEQ_000_110","src":"8885469196d20688","status":"draft","text":"Betul sekali! Misalnya, bagaimana dia menjaga parasnya tetap awet muda..."}
+{"key":"TEXT_LUCKBZ002_03985_GRANSON_000_111","src":"d4a0e8464928a2fa","status":"draft","text":"Bukan itu."}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_112","src":"af4f0e28c9ffcbf2","status":"draft","text":"...Aku memang sudah curiga sama dia. Malam itu aku di meja bar─menenggak ale, lagi asyik-asyiknya─eh, tahu-tahu aku sudah di luar tanpa segil pun di kantong. Dan itu bukan yang pertama kali!"}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_113","src":"0b122a4e5c351340","status":"draft","text":"Ini pasti kekuatan sang Shadowkeeper..."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_114","src":"ab9f957a25dafe96","status":"draft","text":"...Dan bukan karena minummu cukup untuk menumbangkan sepasukan kecil."}
+{"key":"TEXT_LUCKBZ002_03985_GRANSON_000_115","src":"e46b292b0eb0a747","status":"draft","text":"Kalau <split(<string(gstr1)>, ,1)> bilang itu benar, aku cenderung percaya. Tinggal soal menitipkan kristal-kristal itu kepadanya."}
+{"key":"TEXT_LUCKBZ002_03985_GRANSON_000_116","src":"829de04f53903cd1","status":"draft","text":"Dia benar bahwa ini rumah Branden─dan rumah yang lain juga. Di sini pula tempat kenangan terpenting mereka. Mungkin tak semuanya indah, tapi...semua orang yang mereka cintai dimakamkan di sini."}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_117","src":"db513092b12de96c","status":"draft","text":"Aku setuju. Tempat Nyelbert memang di sini."}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_118","src":"78f048cdfab7b8ee","status":"draft","text":"Kristal Ardbert ada bersama Seto, di dunia ini. Lamitt pasti mau di dekatnya."}
+{"key":"TEXT_LUCKBZ002_03985_LUEREEQ_000_119","src":"26e428c5d5c16264","status":"draft","text":"Renda-Rae juga, kurasa. Dia pasti ingin bersama teman-temannya, di tempat yang dia cintai."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_120","src":"2a36c02efa68d9e0","status":"draft","text":"Sepertinya kita semua sepakat."}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_121","src":"643494bf08ea87dd","status":"draft","text":"Kalau begitu, bersulang! Untuk para Warriors of Light!"}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_122","src":"27790575ac13644f","status":"draft","text":"(-Hunters-)Untuk para Warriors of Light!"}
+{"key":"TEXT_LUCKBZ002_03985_LUEREEQ_000_123","src":"4adb6a492c26110e","status":"draft","text":"Ayo minum! Aku yang bayar, dan sebagai pemburu bayaran, kuharap kalian semua memanfaatkannya sebaik-baiknya."}
+{"key":"TEXT_LUCKBZ002_03985_GRANSON_000_124","src":"9b80c86e6c68cdfe","status":"draft","text":"Maaf mengecewakan, tapi aku tak begitu suka alkohol. Tapi jus ini kelihatannya enak..."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_125","src":"14a627139df1bda6","status":"draft","text":"Ah, itu bukan─"}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_126","src":"414858db9287169e","status":"draft","text":"Bagaimana kalian bisa begini? Sumpah, dua kali lebih berantakan daripada pelanggan biasa, dalam separuh waktunya."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_127","src":"03aeacbfb5371d35","status":"draft","text":"Omong-omong, aku mendengar pembicaraan kalian tadi. Kau sependapat dengan teman-temanmu?"}
+{"key":"TEXT_LUCKBZ002_03985_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKBZ002_03985_A1_000_001","src":"30af5313312f46e0","status":"draft","text":"Kristal ini milikmu...penjaga kisah."}
+{"key":"TEXT_LUCKBZ002_03985_A1_000_002","src":"130fc5da12caf183","status":"draft","text":"Merekalah yang paling tahu."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_129","src":"aba8f21b9f7822e0","status":"draft","text":"Warisan mereka aman bersamaku, pegang janjiku."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_130","src":"feb92986748f34fc","status":"draft","text":"Akan kupastikan aku tak mengecewakan mereka."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_131","src":"8569efc4ed5a6273","status":"draft","text":"Terima kasih."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_133","src":"cdf40e6fb50c8785","status":"draft","text":"Aku bisa merasakan mereka... Kenangan mereka..."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_134","src":"3c18b69c3fcda9ee","status":"draft","text":"Kenapa? <italic(1)>Kenapa<italic(0)>, sialan!?"}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_135","src":"10c29592d4c3692d","status":"draft","text":"Kalian semua persis seperti Ardbert. Aku mengkhianati kalian, memperalat kalian, tapi tetap saja..."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_136","src":"da866069f4f03ea3","status":"draft","text":"Kalian menganggapku rekan─sahabat─sampai akhir."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_140","src":"eae111ca592b9af5","status":"draft","text":"Giott kelihatannya bersemangat sekali. Apa aku perlu khawatir?"}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_150","src":"d303633839db9e39","status":"draft","text":"Akhirnya kami selesai membersihkan bekas kalian...sebagian besarnya, sih. Lain kali mungkin sebaiknya kami bentangkan terpal dulu."}
+{"key":"TEXT_LUCKBZ002_03985_CYELLA_000_151","src":"7d2148452674bf19","status":"draft","text":"Bagaimanapun, aku berterima kasih karena kau memercayakan ini kepadaku. Dan selama aku hidup, aku takkan berhenti menceritakan kisah sejati para Warriors of Light─kisah sahabat-sahabatku."}
+{"key":"TEXT_LUCKBZ002_03985_SYSTEM_000_160","src":"702c398920e8feb5","status":"draft","text":"Quest “Perjalanan Sang Pahlawan” kini tersedia."}
+{"key":"TEXT_LUCKBZ002_03985_SYSTEM_000_161","src":"4bacd131dd229362","status":"draft","text":"Untuk menerimanya, kamu harus sudah menyelesaikan quest Kisah Era Baru “Thok, Thok, Siapa di Sana?”, “Bismarck sang Angkara”, “Kembaran sang Durjana”, “Tiruan sang Dewi”, dan “Duplikat sang Iblis”."}
+{"key":"TEXT_LUCKBZ002_03985_GRANSON_000_155","src":"989d9c552b205c73","status":"draft","text":"Ini...\\<mual> Ini sebabnya aku tak minum..."}
+{"key":"TEXT_LUCKBZ002_03985_LUEREEQ_000_160","src":"2de6e954cfb59df1","status":"draft","text":"Penghasilan sepekan! Kok bisa begini?"}
+{"key":"TEXT_LUCKBZ002_03985_GIOTT_000_165","src":"d8db61ef5061f100","status":"draft","text":"Fiuh! Nggak ingat kapan terakhir kali aku semabuk itu. ...Yang sebelum-sebelumnya juga nggak ingat, sih, tapi itu nggak penting. Keberhasilan mabuk harus dirayakan dengan ale!"}
+{"key":"TEXT_LUCKBZ002_03985_CERIGG_000_170","src":"d992fa56ef583db8","status":"draft","text":"Kepalaku..."}
+{"key":"TEXT_LUCKBZ002_03985_TAYNOR_000_175","src":"60ff4562cfc4ced9","status":"draft","text":"Sudah kuperingatkan..."}

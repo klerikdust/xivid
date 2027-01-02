@@ -1,0 +1,16 @@
+{"key":"TITLE","src":"56e0af387d76e788","status":"draft","text":" Hidup Sayuran!"}
+{"key":"TEXT_BANQIQ105_03810_SEQ_00","src":"3bd29ad8bbe06370","status":"draft","text":"Qhoterl Pasol ingin mengutusmu ke Slitherbough.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANQIQ105_03810_TODO_00","src":"e37f991d23a88e66","status":"draft","text":"Gunakan pupuk di petak-petak sayuran."}
+{"key":"TEXT_BANQIQ105_03810_TODO_01","src":"178a8e0eb371245f","status":"draft","text":"Bicara dengan Ersabel."}
+{"key":"TEXT_BANQIQ105_03810_TODO_02","src":"8f2c52dd48d17f94","status":"draft","text":"Antarkan sayurannya kepada Qhoterl Pasol."}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_000","src":"2af3e22490d6f8d4","status":"draft","text":"Berkat Master Valan yang berbaik hati memperkenalkan kami, kami bisa menjalin hubungan baik dengan warga Slitherbough."}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_001","src":"b9401ed15d86c474","status":"draft","text":"Untuk merayakannya, kami menghadiahkan pupuk istimewa kami kepada mereka. Mereka begitu senang dengan hadiah itu sampai bertanya apakah boleh minta lagi!"}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_002","src":"2b947b151420d232","status":"draft","text":"Oh ya, sekarang kami punya kesepakatan: kami memasok pupuk untuk permukiman mereka, dan sebagai gantinya kami mendapat sayuran segar."}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_003","src":"7ea77c56403fc463","status":"draft","text":"Kalau kau sedang tidak sibuk, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,1)>, maukah kau membawa pupuk ini dan memakainya pada tanaman di Slitherbough? Kalau sudah selesai, tolong lapor kepada perempuan bernama Ersabel."}
+{"key":"TEXT_BANQIQ105_03810_ERSABEL_000_010","src":"62c1127bb63d21c6","status":"draft","text":"Qhoterl Pasol mengutusmu untuk memupuk tanaman kami, ya? Terima kasih sudah repot-repot."}
+{"key":"TEXT_BANQIQ105_03810_ERSABEL_000_011","src":"7b720afb844bb17f","status":"draft","text":"Entah bagaimana kaum Qitari membuatnya, tapi seumur hidupku, belum pernah kulihat pupuk semanjur buatan mereka."}
+{"key":"TEXT_BANQIQ105_03810_ERSABEL_000_012","src":"1df27ceefdfb780c","status":"draft","text":"Sayuran kami jadi tumbuh subur bagai kena jimat, dan dengan senang hati kami berbagi hasil panen dengan kawan-kawan Qitari kami. Tolong antarkan ini kepada mereka."}
+{"key":"TEXT_BANQIQ105_03810_ERSABEL_000_020","src":"8f0859d98c1af93a","status":"draft","text":"Sekali lagi terima kasih atas pupuknya. Tolong antarkan sayurannya kepada Qhoterl Pasol."}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_030","src":"5ca7433ceac33787","status":"draft","text":"Selamat datang kembali, <if(gnum4,Nona,Tuan)> yang budiman. Boleh kutahu apa kau membawa sayurannya?"}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_031","src":"a8f0c78269d30631","status":"draft","text":"Wah, sayurannya hebat sekali, seakan sarat dengan daya hidup bumi! Ini berkah dari Dalan sendiri!"}
+{"key":"TEXT_BANQIQ105_03810_QHOTERLPASOL_000_032","src":"ca2595e5701adf6d","status":"draft","text":"Semua akan senang sekali dengan hidangan ini─terutama suamiku tersayang!"}

@@ -1,0 +1,19 @@
+{"key":"TITLE","src":"c78ffedfc6fc1330","status":"draft","text":"Biar Kusarungkan Untukmu"}
+{"key":"TEXT_LUCKSA213_04029_SEQ_00","src":"b12f66695e5011ad","status":"draft","text":"Kriv yakin dia tahu cara memperbanyak persediaan lost action-mu."}
+{"key":"TEXT_LUCKSA213_04029_TODO_00","src":"343459a6ba1f4977","status":"draft","text":"<if([lnum1<lnum2],Dapatkan Garlean synthetic fabric,Antarkan Garlean synthetic fabric kepada Kriv)>."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_000","src":"f17091e2e11f5a99","status":"draft","text":"Blade <split(<string(gstr1)>, ,2)>, ya? Saya rasa kita belum pernah bertemu. Nama saya Kriv. Kabarnya Anda sudah akrab dengan hasil penelitian saya tentang ingatan."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_001","src":"8629025cdc9662df","status":"draft","text":"Sebenarnya, para juru perbekalan kami banyak bercerita tentang temuan Anda di garis depan."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_002","src":"b5cd6dfb62f4cd85","status":"draft","text":"Dan berkat temuan itu, kami yakin lost finds holster kini bisa diperbesar lebih jauh daripada yang kami kira sebelumnya."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_003","src":"8080e4929ce03fd5","status":"draft","text":"Tapi rasanya adil kalau orang Garlean juga kita beri pujian, walau dengan berat hati."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_004","src":"cb77826cbb5904e9","status":"draft","text":"Begini, saat memunguti perlengkapan dan perbekalan dari medan, kami menemukan bahwa seragam mereka dibuat dari serat sintetis yang luar biasa sulit menghantarkan aether. Kami yakin bahan itu cocok untuk melapisi holster, sehingga kapasitasnya bisa kami tambah dengan aman."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_005","src":"953d0e64b0ed0dfb","status":"draft","text":"Sayangnya, kami kesulitan mendapatkan cukup bahan untuk menguji teori kami. Tapi dengan bantuan Anda, saya yakin kami bisa membuktikannya."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_006","src":"4f0474acc512da13","status":"draft","text":"Kami perlu lebih banyak kain sintetis mereka untuk merampungkan pekerjaan ini. Kalau Anda menemukannya saat berangkat lagi ke garis depan, tolong bawakan kepada kami."}
+{"key":"TEXT_LUCKSA213_04029_SYSTEM_000_007","src":"1a92f6e7b11f5150","status":"draft","text":"Garlean synthetic fabric bisa didapat dengan mengikuti skirmish dan critical engagement di area Save the Queen."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_010","src":"076d2afefa97398a","status":"draft","text":"Tolong, Blade <split(<string(gstr1)>, ,2)>, kalau Anda bisa mengambil kain mereka─berapa pun─itu akan sangat membantu penelitian kami."}
+{"key":"TEXT_LUCKSA213_04029_SYSTEM_000_011","src":"1a92f6e7b11f5150","status":"draft","text":"Garlean synthetic fabric bisa didapat dengan mengikuti skirmish dan critical engagement di area Save the Queen."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_020","src":"ec2030e9726a1b58","status":"draft","text":"Begitu sampel yang diperlukan ada di tangan, kami bisa memulai pengujian."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_025","src":"cf679d80cd396d74","status":"draft","text":"Ya, ya, ini sudah bagus sekali. Nah, boleh saya periksa holster Anda?"}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_026","src":"95d1a3f1aa9eb6a0","status":"draft","text":"Dan...sudah. Semuanya tampak beres."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_027","src":"cf30d5bdc2aacc57","status":"draft","text":"Silakan. Semoga persediaan lost action Anda yang kini bertambah membantu membalikkan keadaan perang ini untuk kita."}
+{"key":"TEXT_LUCKSA213_04029_KRIV_000_028","src":"57ba63aacc410a61","status":"draft","text":"Dengan bantuan Nona Mikoto dan Tuan Gerolt, kami pasti bisa menawarkan lebih banyak lagi kepada Anda nanti. Selamat jalan, Blade <split(<string(gstr1)>, ,2)>."}
+{"key":"TEXT_LUCKSA213_04029_SYSTEM_000_030","src":"7dc6b99c953f884c","status":"draft","text":"Kapasitas maksimum lost finds holster bertambah 10."}

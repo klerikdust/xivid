@@ -1,0 +1,112 @@
+{"key":"TITLE","src":"eb73f8adf158ed75","status":"draft","text":"Sang Puan Bilah"}
+{"key":"TEXT_LUCKSA111_03951_SEQ_00","src":"82c0e4940cce619a","status":"draft","text":"Bajsaljen bertekad merebut Castrum Lacus Litore, dan ingin kamu bergabung dengannya."}
+{"key":"TEXT_LUCKSA111_03951_SEQ_01","src":"d5092d49adf94054","status":"draft","text":"Resistance telah bertempur dengan gagah berani dan memaksa pasukan kekaisaran mundur ke dalam castrum. Akhirnya Operasi Sarang Elang bisa dituntaskan. Bajsaljen siap memimpin Gunnhildr's Blades ke dalam mulut harimau, dan baginya tak ada prajurit yang lebih tepat daripada kamu untuk menyertai mereka.<br><br>※Pemain bisa memasuki Castrum Lacus Litore lewat critical engagement yang terkait."}
+{"key":"TEXT_LUCKSA111_03951_SEQ_02","src":"16a732440375f023","status":"draft","text":"Kamu mengalahkan prajurit kekaisaran nyaris tanpa kesulitan. Namun sebelum kamu sempat merancang langkah berikutnya, Misija muncul bersama Mikoto, fokus kristal, dan bilah legendaris Save the Queen. Dengan Mikoto sebagai sandera, Misija memaksamu mengaktifkan fokus kristal untuk menjelajahi ingatan bilah suci itu. Niatnya segera jelas ketika, beberapa saat kemudian, Ratu Gunnhildr muncul sebagai wujud menyerupai primal dan memperbudak pikiran para prajurit yang menyandang nama pengawalnya. Ancaman sang ratu terlalu besar, dan Resistance terpaksa mundur dari castrum."}
+{"key":"TEXT_LUCKSA111_03951_SEQ_03","src":"c4d8e37a9a66941e","status":"draft","text":"Setelah berkumpul kembali di Utya's Aegis, kalian membahas kejadian di castrum. Mikoto menjelaskan bahwa Misija menemukan cara mengubah ingatan Save the Queen, sehingga dia bisa memanggil Ratu Gunnhildr dengan cara yang mirip pemanggilan primal. Setelah kehilangan castrum sekaligus Gunnhildr's Blades, Resistance harus berpikir panjang dan matang tentang langkah selanjutnya."}
+{"key":"TEXT_LUCKSA111_03951_SEQ_04","src":"a8456ae7f64943b0","status":"draft","text":"Resistance menderita kekalahan pahit di Castrum Lacus Litore, tetapi mereka tak patah semangat. Marsak mengabarimu bahwa bala bantuan dari Dalmasca baru saja tiba, dan pasukan dari aliansi Timur akan menyusul. Meski akan makan waktu, Resistance takkan beristirahat sampai Bozja bebas dari kekuasaan Kekaisaran."}
+{"key":"TEXT_LUCKSA111_03951_TODO_00","src":"3a776853a1b3af5d","status":"draft","text":"Selesaikan critical engagement “the Battle of Castrum Lacus Litore”."}
+{"key":"TEXT_LUCKSA111_03951_TODO_01","src":"7fc89d56713fee0a","status":"draft","text":"Bicara dengan Bajsaljen."}
+{"key":"TEXT_LUCKSA111_03951_TODO_02","src":"6efecefb22f32f64","status":"draft","text":"Bicara dengan Marsak."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_100_000","src":"efd694d8a0f10127","status":"draft","text":"Resistance rank <num(lnum1)> diperlukan untuk melanjutkan quest ini."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_000","src":"9b97afeaba2440e0","status":"draft","text":"Waktunya telah tiba, <split(<string(gstr1)>, ,1)>. Hari ini, kita akan merebut Castrum Lacus Litore!"}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_001","src":"f4875d5fb5b67015","status":"draft","text":"Atas nama Resistance, kuucapkan terima kasih yang setulusnya. Tanpa bantuanmu, kami takkan sampai sejauh ini."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_002","src":"42bee120f3f50930","status":"draft","text":"Bagaimana, kawan? Siap memorak-porandakan pasukan Garlean?"}
+{"key":"TEXT_LUCKSA111_03951_Q1_000_100","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKSA111_03951_A1_000_100","src":"8a6975b6255b5235","status":"draft","text":"Dicegah pun aku takkan berhenti."}
+{"key":"TEXT_LUCKSA111_03951_A2_000_100","src":"53d7d2ece54930c3","status":"draft","text":"Sepertinya kalian bisa sendiri, tapi kalau kau memaksa."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_005","src":"23404ba5f2f60568","status":"draft","text":"Pertempuran merebut castrum ini pasti yang paling sengit sejauh ini, tapi jangan lupakan latihan kalian. Jangan lupakan semua yang telah kita perjuangkan. Kalian adalah Gunnhildr's Blades, dan dengan restu sang ratu, hari ini kita akan menang. Sekarang, mari bersiap tempur. Demi Bozja!"}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_006","src":"488efecfad1bd82d","status":"draft","text":"Menurut laporan, seorang mage kuat kini memimpin castrum itu, dan Lyon sas Helsos yang masih berada di sana pasti akan merepotkan. Itu pun kalau dikatakan secara halus."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_007","src":"50411138022fa343","status":"draft","text":"Meski begitu, dengan kau di sisi kami, aku yakin pada akhirnya kita akan menang."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_100_008","src":"b21c9a9ade202038","status":"draft","text":"Kamu sekarang bisa mengikuti critical engagement “the Battle of Castrum Lacus Litore”."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_101_008","src":"4cf9870435a5f54e","status":"draft","text":"Critical engagement ini akan dimulai kalau cukup banyak pemain yang memiliki akses ke Castrum Lacus Litore berada di front selatan."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_111_008","src":"20ecc6d0f6972cc5","status":"draft","text":"Selain itu, menyelesaikan skirmish dan critical engagement lain akan mempersingkat waktu tunggu sampai the Battle of Castrum Lacus Litore bisa dimulai lagi."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_102_008","src":"16998d7f80a5fda3","status":"draft","text":"Pastikan kamu menyiapkan lost action dari lost finds cache, karena bisa menjadi kunci untuk membalikkan jalannya pertempuran."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_010","src":"0b0fc95d539e7e04","status":"draft","text":"Kalau kita berhasil, Bozja selatan sangat mungkin terbebas dari cengkeraman Kekaisaran. Dengan kau di sisi kami, aku hampir tak ragu kita akan keluar sebagai pemenang."}
+{"key":"TEXT_LUCKSA111_03951_TODO_000_100","src":"7fc89d56713fee0a","status":"draft","text":"Bicara dengan Bajsaljen."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_300","src":"ad1b09d5d538e57d","status":"draft","text":"Ada yang mengganjal di hati Anda?"}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_301","src":"1ba42d4561acd5dc","status":"draft","text":"Prajurit mereka tumbang begitu mudah, lari begitu cepat. Semua ini terasa...terlalu gampang."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_302","src":"4c2bc5be2b1941a2","status":"draft","text":"Kita menyerang sebelum bala bantuan mereka tiba, sesuai rencana, dan prajurit kita bertempur gagah berani. Kalau kemenangan ini terasa mudah, itu karena rencana Anda dijalankan sampai ke titik komanya, Komandan."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_303","src":"94e896fd449de073","status":"draft","text":"Mungkin..."}
+{"key":"TEXT_LUCKSA111_03951_LILJA_000_305","src":"d4d4ff6bbef80514","status":"draft","text":"Apa... \\<terengah> \\<terengah> Apa Mikoto...baik-baik saja?"}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_306","src":"98bd6f45b2f728af","status":"draft","text":"Kita harus berpencar dan mencarinya."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_307","src":"8a9790878f8dcf12","status":"draft","text":"(-Misija-)Kurasa itu tak perlu."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_308","src":"559b7d90a9da1ee5","status":"draft","text":"Kau kalah jumlah dan kalah kuat, Misija. Lepaskan dia, dan mungkin kami masih bisa bermurah hati kepadamu."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_309","src":"a4a19ee225cb813c","status":"draft","text":"Aku kemari bukan untuk tawar-menawar, Bajsaljen."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_310","src":"3e3ad5a94f18ab1c","status":"draft","text":"Kumohon, Misija. Apa pun keluhanmu, aku yakin kita bisa menemukan jalan keluarnya. Tapi kau harus melepaskannya."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_311","src":"255b74fa10204748","status":"draft","text":"Kita bisa membangun Bozja yang lebih baik, Misija. Bersama-sama."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_312","src":"477dfe349b685824","status":"draft","text":"Selalu optimistis. Dan mungkin yang pertama mati kalau semua ini usai."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_313","src":"7e8791b2306bef25","status":"draft","text":"<split(<string(gstr1)>, ,1)>. Kalau kau ingin dia selamat, kemarilah. Pelan-pelan saja."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_314","src":"a566443155078ae4","status":"draft","text":"(Siagakan para Blades, dan tunggu sampai ada celah.)"}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_315","src":"6e490a7ddd1242de","status":"draft","text":"Betapa lama kunantikan saat ini."}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_316","src":"a285f57cf218846d","status":"draft","text":"<split(<string(gstr1)>, ,1)>, maafkan aku..."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_317","src":"b4ad935522a14c03","status":"draft","text":"Hati-hati. Sayang sekali kalau aku terpaksa menodai relik suci seperti ini."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_318","src":"c0a0166455af955d","status":"draft","text":"Maukah kau menerangkan sejarahnya kepada teman kita ini?"}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_319","src":"144bbb9cae6492c0","status":"draft","text":"Apa yang dia rencanakan? Dan bilah aneh apa itu?"}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_320","src":"2e25cc8c6bc71f7e","status":"draft","text":"Ini."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_321","src":"68252551351e7054","status":"draft","text":"Kita akan melakukan perjalanan kecil ke dalam ingatan bilah ini. Itu kalau kau mau Mikoto tetap utuh."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_323","src":"9e7b1dfc570ca6e3","status":"draft","text":"Lakukan! Lakukan sekarang!"}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_324","src":"d4c5a2f9e33fb434","status":"draft","text":"Misija berniat menjelajahi ingatan bilah itu? Mungkin selagi dia sibuk kita bisa─"}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_325","src":"e6efdf923dfa1d74","status":"draft","text":"Tidak. Kedengarannya Mikoto dan <split(<string(gstr1)>, ,1)> akan ikut dengannya. Mengusik mereka bisa berakibat fatal. Kita harus menunggu saat yang tepat."}
+{"key":"TEXT_LUCKSA111_03951_BLADESOFGUNNHILDR_000_350","src":"1c6ad1f8a0d68038","status":"draft","text":"Jadi, sudah selesai?"}
+{"key":"TEXT_LUCKSA111_03951_BLADESOFGUNNHILDR_000_351","src":"f9c0e7b8eda489cb","status":"draft","text":"Dia tak bernapas, dan nadinya telah berhenti."}
+{"key":"TEXT_LUCKSA111_03951_BLADESOFGUNNHILDR_000_352","src":"da4621f8fe017340","status":"draft","text":"Kita beruntung menyergapnya saat lengah. Andai murka bilah itu sampai tersulut, mungkin dia sudah membinasakan kita semua."}
+{"key":"TEXT_LUCKSA111_03951_BLADESOFGUNNHILDR_000_353","src":"dd02796074aca5c3","status":"draft","text":"Kematian yang cepat, tanpa rasa sakit. Kemungkinan besar dia bahkan tak sadar apa yang terjadi."}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_354","src":"88e264a3c6c8a8fa","status":"draft","text":"Inikah...ingatan ratu yang terakhir?"}
+{"key":"TEXT_LUCKSA111_03951_QUEENGUNNHILDR_000_355","src":"51b495b04adfdc44","status":"draft","text":"Benar, bilah itu menyimpan kekuatan yang mengerikan. Tapi inikah satu-satunya jalan?"}
+{"key":"TEXT_LUCKSA111_03951_QUEENGUNNHILDR_000_356","src":"6d3531930226f820","status":"draft","text":"Kukira aku mampu mengendalikannya, memanfaatkan kekuatannya demi kebaikan. Namun...rupanya aku tak cukup layak."}
+{"key":"TEXT_LUCKSA111_03951_QUEENGUNNHILDR_000_357","src":"b7d86d21f025f951","status":"draft","text":"Setidaknya, hatiku terhibur mengetahui rakyatku selamat."}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_358","src":"874fee074c8a6d8b","status":"draft","text":"Dusta dan tipu daya belaka. Mereka memanfaatkanmu, mengkhianatimu, membantaimu, dan menyeret namamu di lumpur.<br>Kini, bangkitlah, ratuku. Balaskan dendammu, hapus warisan terkutuk mereka dari lembaran sejarah!"}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_359","src":"2c466db53c7181e7","status":"draft","text":"Jangan! Biarkan dia tenang!"}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_400","src":"e947c4cf6b65dd06","status":"draft","text":"Pergilah! Ambil apa yang menjadi milikmu!"}
+{"key":"TEXT_LUCKSA111_03951_STANIK_000_401","src":"989c424b4a741bf7","status":"draft","text":"Matilah para penipu... Demi nama sang ratu..."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_402","src":"6d76826aa060674d","status":"draft","text":"Mundur!"}
+{"key":"TEXT_LUCKSA111_03951_LILJA_000_403","src":"51b3865826f754f6","status":"draft","text":"Mikoto, jangan!"}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_405","src":"950b5418b41855ed","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Kita harus mundur dan menyusun barisan lagi!"}
+{"key":"TEXT_LUCKSA111_03951_BWAGI_000_405","src":"bd0a6d54385dcbe5","status":"draft","text":"Kalian semua, lari!"}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_410","src":"7c1b4ebd6c17c414","status":"draft","text":"Misija selalu tampak begitu baik dan peduli. Kenapa harus jadi begini?"}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_411","src":"7f4b5278ec68cac4","status":"draft","text":"Aku ingin percaya Kekaisaran entah bagaimana telah menipunya, tapi... Aku tahu tak sesederhana itu. Kita harus menghentikannya, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_LUCKSA111_03951_LILJA_000_412","src":"71a557b62494dc44","status":"draft","text":"Kalau tak melihatnya dengan mata kepalaku sendiri, aku takkan percaya..."}
+{"key":"TEXT_LUCKSA111_03951_BWAGI_000_414","src":"6f637c40d428d4d0","status":"draft","text":"Denganmu, tak pernah ada yang sederhana, ya? Aku kemari cuma untuk menyampaikan pesan dari Lady Fran."}
+{"key":"TEXT_LUCKSA111_03951_BWAGI_000_415","src":"8e275b4d35058cfa","status":"draft","text":"Aku tak paham apa yang terjadi di sini, tapi aku tak berniat tinggal cukup lama untuk mencari tahu. Kusarankan kau juga jangan lama-lama di sini."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_416","src":"1c7d80f4b8655f4e","status":"draft","text":"Kita sudah begitu dekat. Dekat sekali, sialan... Misija <italic(1)>pasti<italic(0)> akan membayar ini."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_500","src":"f017268cefa18416","status":"draft","text":"Jadi legenda tentang kekuatannya itu benar. Kami kira itu cuma dongeng."}
+{"key":"TEXT_LUCKSA111_03951_BWAGI_000_501","src":"900e6f8c27ca4da8","status":"draft","text":"Bukan pertama kalinya dongeng ternyata nyata. Percayalah padaku."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_502","src":"0ea6680a0f8b2578","status":"draft","text":"Tapi dia pelindung Bozja! Kenapa sang ratu berbuat seperti itu...?"}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_503","src":"619fc663b8daaf20","status":"draft","text":"Misija. Dia menanam benih kebencian di dalam diri sang ratu."}
+{"key":"TEXT_LUCKSA111_03951_LILJA_000_504","src":"24dfaf7e090a5c29","status":"draft","text":"Jadi ingatan sang ratu diubah?"}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_505","src":"8177cda52b25366a","status":"draft","text":"Kebencian itu tampaknya makin menjadi saat sang ratu melihat prajurit yang membawa weapon para pengawalnya. Misija mungkin sudah memperkirakan reaksi itu."}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_506","src":"0979c0f4b068443e","status":"draft","text":"Matilah para penipu, kata mereka... Demi para dewa, apa yang terjadi bertahun-tahun silam?"}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_507","src":"a7af46368e483d03","status":"draft","text":"Jangan berlarut-larut memikirkan masa lalu. Para Blades harus diselamatkan."}
+{"key":"TEXT_LUCKSA111_03951_MIKOTO_000_508","src":"0d098c54470eb39c","status":"draft","text":"Sayangnya, efek tempering tak bisa dipulihkan... Atau lebih tepatnya, obatnya belum ditemukan."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_509","src":"439f235681c238f5","status":"draft","text":"Terkutuk. Apa ini juga bagian dari rencananya?"}
+{"key":"TEXT_LUCKSA111_03951_BAISHAEN_000_510","src":"a50883bd933fdb4b","status":"draft","text":"Mari kita kembali ke Gangos. Masih banyak yang harus kita bicarakan."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_511","src":"334328a126b2f6fb","status":"draft","text":"Dimengerti."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_550","src":"44c816bafdeb00ab","status":"draft","text":"Kehilangan castrum dan Gunnhildr's Blades sekaligus... Pukulan yang berat, dan sama sekali tak terduga."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_551","src":"de2e0bf8b7b16d42","status":"draft","text":"Rupanya, alih-alih mengandalkan jumlah pasukan, sejak awal Menenius menyimpan siasat yang jauh lebih licik. Dan kita masuk tepat ke dalam perangkapnya."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_552","src":"b4cd2f3313c1ab6a","status":"draft","text":"Untungnya, bala bantuan dari Dalmasca baru saja tiba, dan pasukan dari aliansi Timur juga akan segera bergabung."}
+{"key":"TEXT_LUCKSA111_03951_MARSHAK_000_553","src":"59ec7e31e9064f63","status":"draft","text":"Sampai saat itu, tak ada yang bisa dilakukan selain menunggu dan merancang langkah berikutnya. Sekarang waktunya beristirahat, kawan. Kau sangat pantas mendapatkannya."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_000_599","src":"33f4e94891e48aaa","status":"draft","text":"Sementara itu, di Castrum Lacus Litore..."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_600","src":"439e78dac614c2b5","status":"draft","text":"Wah, wah! Kabarnya kau memanggil primal, benar begitu? Kau memang pandai memberi kesan pertama yang bagus, ya, Nona?"}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_601","src":"c8ef1d771f74e756","status":"draft","text":"Aku pernah melihat yang mirip dari Albeleo dan auracite-nya, tapi memanggil primal? Itu butuh aether jauh lebih banyak, 'kan? Dan kurasa mengendalikannya butuh lebih banyak lagi."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_602","src":"cd46b3683f90da2c","status":"draft","text":"Kerjamu bagus. Sekarang, pergilah. Rawat lukamu."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_603","src":"bbaeab5e0d3fb9a3","status":"draft","text":"Itu perintah. Masih ada banyak waktu sebelum Resistance kembali, dan saat itu tiba, aku akan membutuhkanmu lagi. Mengerti?"}
+{"key":"TEXT_LUCKSA111_03951_MEESIYA_000_604","src":"c8f858c119db9abf","status":"draft","text":"Siap, Komandan."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_605","src":"384135c6fa344cf7","status":"draft","text":"Kasihan. Andai saja dia bisa belajar melepaskan, itu akan lebih baik bagi semua orang. Yah, bagi sebagian orang lebih baik lagi..."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_606","src":"cf8e4793ede451ec","status":"draft","text":"...Apa maumu?"}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_607","src":"38e75ee2f2ff9228","status":"draft","text":"Kau tentu tahu soal permintaan IIIrd Legion agar kita kembali ke ibu kota?"}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_608","src":"520094098e6637b4","status":"draft","text":"Tentu saja. Tapi Gabranth tak dalam posisi untuk memenuhi perintah seperti itu."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_609","src":"b6e6d17992ece5b6","status":"draft","text":"Sudah kuduga. Bukan berarti itu penting. Nerva persis seperti ayahnya, Titus, lemah dan pengecut. Tak layak memberi perintah, apalagi memimpin negeri."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_610","src":"09840305c0d95625","status":"draft","text":"Aku pernah mengabdi di bawah Basch, jadi aku mengerti betul kekesalanmu, tapi Garlemald yang kaurindukan itu tinggal masa lalu."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_611","src":"a1dc99a54a65a207","status":"draft","text":"Tapi harus kuakui, rencanamu mengulur waktu terbukti cukup ampuh. Semoga saja kau sesiap Noah kesayangan kita untuk menghadapi kelanjutannya."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_612","src":"8c54c418942fb540","status":"draft","text":"Apa sebenarnya yang hendak kaukatakan?"}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_613","src":"b94faef99b7e3f9a","status":"draft","text":"Prajurit berbakat seperti dia bukan barang yang dipakai lalu dibuang seperti sepatu butut."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_614","src":"6ed3ad58646707a2","status":"draft","text":"Aku... Kami tak pernah menganggap dia boleh dikorbankan begitu saja. Dia aset berharga."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_615","src":"b08878ebc63d395a","status":"draft","text":"Untuk sekarang, setidaknya. Seperti yang selalu kubilang, maut punya cara sendiri untuk menyiangi mereka yang biasa-biasa saja dan yang bernasib sial."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_616","src":"7deb487e2c8d99f9","status":"draft","text":"\\<menghela napas> Aku hampir iri padamu dan sikap masa bodohmu itu. Meski kau takkan pernah mendengarkan nasihatku dalam soal seperti ini, apalagi nasihat Gabranth."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_617","src":"dc0742e021e17259","status":"draft","text":"Kata orang yang mengabaikan nasihat rekan maupun atasannya demi mempertahankan Bozja."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_618","src":"6da9d45d121769f7","status":"draft","text":"Tapi aku benar-benar harus memujimu. Memperbudak prajurit Resistance itu gagasan yang cemerlang. Buat apa repot membujuk kalau kau punya kekuatan untuk memperbudak pikiran? Hahaha!"}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_619","src":"263476211d4815f0","status":"draft","text":"Sanjungan tak cocok untukmu, Lyon, sekalipun palsu."}
+{"key":"TEXT_LUCKSA111_03951_RIAN_000_620","src":"13e1dece86732757","status":"draft","text":"Mungkin, tapi tipu muslihat kotor seperti itu cocok sekali denganmu, 'kan? Dari dulu kau memang bajingan culas. Ular berbisa di balik rumput."}
+{"key":"TEXT_LUCKSA111_03951_MENENIUS_000_621","src":"33e60e32e48d6bbd","status":"draft","text":"<italic(1)>Yang itu<italic(0)> kuanggap sebagai pujian."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_000_800","src":"8157828d9e990eb5","status":"draft","text":"Bozjan coin kini bisa ditukar dengan perlengkapan. Bicaralah dengan pemasok Resistance di Utya's Aegis."}
+{"key":"TEXT_LUCKSA111_03951_SYSTEM_000_801","src":"f99619a2189042f8","status":"draft","text":"Perlengkapan dari pemasok Resistance memiliki atribut khusus yang hanya berlaku saat bertempur di Bozjan Southern Front."}

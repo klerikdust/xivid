@@ -120,6 +120,32 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Shatotto | aku | kau | Tiny, haughty, cutting, amused by her own brilliance. She does not rhyme, and jokes about it |
 | Lalai, Da Za | aku | kau | Earnest mage; a kobold, so words come in threes |
 | The Four Lords | aku | kau | Genbu old and dignified, Byakko cheeky: *nggak*, *'kan* |
+| **Shadowbringers** | | | |
+| Crystal Exarch, later G'raha Tia | aku | kau | Gentle, wise, slightly old-fashioned; *kawan*, *sahabatku*. Young again he is eager, learned and adoring |
+| Ryne (first "Minfilia") | aku | kamu | Shy, careful girl who grows brave. No slang |
+| Ardbert | aku | kau | Weary, dry, comradely ghost |
+| Lyna | saya | Anda (*kau* to her soldiers) | Disciplined captain of the guard |
+| Emet-Selch | aku | kau | Bored, theatrical, sarcastic: *ya, ya*, *ah, astaga*. Serious and simple when he speaks of his lost world |
+| Elidibus, Hythlodaeus, Fandaniel | aku | kau | Calm and cold; light and amused; giddy, mocking nihilist, who says a false *Anda* |
+| Vauthry, Ran'jit | aku | kau | Booming, childish tyrant; iron old general of few words |
+| Feo Ul and the pixies | aku | kamu | Vain, doting, jealous: *tunasku yang menggemaskan*, *dahanmu yang cantik*. Giggling, cruel pranks |
+| Fuath, nu mou, amaro | aku | kau | Wet and mocking; humble lovers of bargains; kind and old |
+| Chai-Nuzz, Dulia-Chai | aku | kau (Dulia-Chai kamu) | Fussy, nervous husband; big-hearted, gushing wife |
+| Runar, the Night's Blessed, the Viis | aku | kau | Warm and devoted; gentle mourners; proud, curt guardians |
+| Magnus and the miners of Amh Araeng | aku | kau | Rough and mournful, then hearty: *nggak*, *sialan* |
+| Moren, Chessamile, clerks of the Crystarium | saya | Anda | Polite, on duty |
+| Dwarves | aku | kau | Loud, stubborn, merry: *nggak*. *Lali-ho!* stays |
+| Ondo | aku | kau | Dignified fish people; the *sss* stays in one or two words of a line |
+| Qitari | aku | kau | Wordy, polite scholars. Chaqurl mangles hard words, so an Indonesian word is mangled the same way |
+| Shades of Amaurot | aku | kamu (officials saya) | Huge, slow, kindly, as to a child |
+| Granson, Giott, Lue-Reeq, Cerigg, Taynor, Cyella | aku | kau | Grim hunter; brash dwarf; hopeless braggart; gruff veteran; polite boy; wry barmaid |
+| Gaia | aku | kau | Spoiled, sharp-tongued: *Hmph*; softens for Ryne |
+| Anogg, Konogg, 2B, 2P, 9S | aku | kau | Reckless sister, timid brother; the androids flat and factual, 9S lively. Pods: *saya*, *Anda*, *Peringatan:* |
+| Misija, Menenius, Zlatan | aku | kau | Warm, later fanatic; courteous and ruthless; grave smith |
+| Ranaa Mihgo, Nashmeira | aku | kau (Nashmeira kamu) | Quick, sultry leader; gentle and naive |
+| Fourchenault | saya (*aku* to his children) | Anda (*kau*) | Cold, learned politician. The twins say *Ayah* |
+| Grenoldt, Chora-Zoi, Mowen | aku; saya; saya | kau; Anda; Anda | Rough smith, *nggak*; excited young crafter; courteous merchant, *Nyonya Mowen* |
+| Tyr Marn, Aenc Daen | aku | kau | Scheming nu mou; fae storyteller who mocks and rhymes |
 | **Later quests in Ishgard** | | | |
 | Myste | aku | kau | Gentle, sad boy |
 | Radovan, Sophie | aku | kau | Gruff, tired mercenary; quick, stubborn girl |

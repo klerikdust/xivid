@@ -1,0 +1,55 @@
+{"key":"TITLE","src":"ba47a0f0b05891f7","status":"draft","text":" Belajar Ber-Lali-ho"}
+{"key":"TEXT_LUCKZI104_03559_SEQ_00","src":"b5ca77099bdf1dc2","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Ronitt siap kembali ke Tomra."}
+{"key":"TEXT_LUCKZI104_03559_SEQ_01","src":"1b0631825bca0a0a","status":"draft","text":"Ronitt telah mengumpulkan keberaniannya, dan berniat menyapa orang ramah pertama yang dia lihat sekembalinya ke desa. Dia memintamu mengikutinya ke Tomra, dan menyaksikan usahanya menyapa dengan benar.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_LUCKZI104_03559_SEQ_02","src":"21ed3baba0d60488","status":"draft","text":"Percobaan pertama Ronitt gagal karena serangan gugup, dan orang yang disapanya lari karena kaget. Tak mau menyerah, Ronitt beralih ke sasaran kedua..."}
+{"key":"TEXT_LUCKZI104_03559_SEQ_03","src":"c0d484c6aa0cbf7a","status":"draft","text":"Sekali lagi, kegugupan mengalahkan Ronitt. Sesaat dia dilanda keraguan, tetapi melihatmu di sisinya memberinya keberanian untuk terus maju. Mungkin kali ini..."}
+{"key":"TEXT_LUCKZI104_03559_SEQ_04","src":"d6777062413b18cd","status":"draft","text":"Dwarf muda itu menghampiri Xemutt, mengerahkan segenap tenaga, dan melepaskan “lali-ho” yang menggelegar. Saking kerasnya, beberapa warga desa berkumpul, terkejut melihat sisi Ronitt yang tak pernah mereka ketahui. Girang dengan keberhasilannya, Ronitt mengajakmu mengunjungi ibunya, Beott, dan berbagi kabar gembira itu."}
+{"key":"TEXT_LUCKZI104_03559_SEQ_05","src":"b412f7cd86bd173b","status":"draft","text":"Beott gembira bukan main menyaksikan perubahan putranya, dan menghujanimu dengan terima kasih. Ronitt sendiri tampak bersemangat untuk terus menyerukan lali-ho dan memupuk persahabatan barunya."}
+{"key":"TEXT_LUCKZI104_03559_TODO_00","src":"dc67a1d2205f2d0f","status":"draft","text":"Bicara dengan Ronitt."}
+{"key":"TEXT_LUCKZI104_03559_TODO_01","src":"dc67a1d2205f2d0f","status":"draft","text":"Bicara dengan Ronitt."}
+{"key":"TEXT_LUCKZI104_03559_TODO_02","src":"dc67a1d2205f2d0f","status":"draft","text":"Bicara dengan Ronitt."}
+{"key":"TEXT_LUCKZI104_03559_TODO_03","src":"3c891864b911ab60","status":"draft","text":"Bicara dengan Beott."}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_000","src":"6efb175208acf33f","status":"draft","text":"Aku siap! Kau siap!?"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_001","src":"4541e678bb459e6d","status":"draft","text":"A-Aku bakal balik ke desa itu dan memberi mereka “lali-ho” terbaikku!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_002","src":"146853fa9db7b488","status":"draft","text":"...K-Kau <italic(1)>ikut<italic(0)> denganku, 'kan?"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_003","src":"ae8325f9ba2f4dc1","status":"draft","text":"\\<glek> Bagus. Aku m-mulai dari orang yang ramah. Ayo!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERA03559_000_012","src":"225f5d67f020f1f2","status":"draft","text":"Demi hobgoblin muntah, Ronitt! Kau marah kepadaku atau bagaimana!?"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_013","src":"93f67221951fd0ee","status":"draft","text":"\\<menggerutu> Belum boleh menyerah! Mungkin yang lebih pendiam. Pelan-pelan, sekarang..."}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERA03559_000_014","src":"715e8437a9ae0399","status":"draft","text":"Ya? Ada yang bisa kubantu, <if(gnum4,Nona,Bung)>?"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERB03559_000_021","src":"3744f065de37252f","status":"draft","text":"Iiik!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERB03559_000_022","src":"c54821f101024173","status":"draft","text":"S-Sudah kukembalikan, Ronitt, sumpah! Palumu nggak ada padaku!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_023","src":"56c7ebeef7791ec6","status":"draft","text":"\\<menghela napas> Aku selalu kalah sama gugupku. Mungkin aku sebaiknya mengurus automaton saja..."}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_024","src":"c62fa91d2faf69da","status":"draft","text":"Nggak! Aku bisa! Aku nggak bakal mengecewakanmu setelah semua yang kaulakukan buatku!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERB03559_000_025","src":"783b58340c55ff65","status":"draft","text":"M-Mau apa kau denganku!?"}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_031","src":"f5481de2d5842f4d","status":"draft","text":"Halo, Ronitt. Kau butuh sesuatu?"}
+{"key":"TEXT_LUCKZI104_03559_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_LUCKZI104_03559_A2_000_001","src":"8606f5c87d83f98f","status":"draft","text":"Kau bisa, Ronitt!"}
+{"key":"TEXT_LUCKZI104_03559_A2_000_002","src":"987af5b38bc0e8ce","status":"draft","text":"Jadilah dwarf yang kauinginkan!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_035","src":"7e005bb97a2ee8bf","status":"draft","text":"\\<menarik napas> LALI-HOOOOOO!!!"}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_037","src":"30c7920943415f45","status":"draft","text":"Nah, itu baru namanya sapaan, Nak. Bagus sekali!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERA03559_000_038","src":"e54b138c3b4db324","status":"draft","text":"Belum pernah aku dengar “lali-ho” seperti itu, Ronitt! Aku sampai hampir terjengkang!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERB03559_000_039","src":"d8ae8126a12f89a2","status":"draft","text":"Ya! Kukira tadi kau mau memukul Xemutt tua!"}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_040","src":"f513a707718fb9f3","status":"draft","text":"Mana mungkin. Ronitt kami nggak akan pernah berbuat begitu."}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_041","src":"fb39157b0a666b7e","status":"draft","text":"Dia memang agak meledak-ledak, kuakui, tapi kata-kata marahnya nggak mencerminkan hatinya yang manis. Menurut kalian siapa yang merancang dan membuat automaton pembantuku ini? Dia bahkan cukup kuat buat menggendong <italic(1)>aku<italic(0)> kalau perlu!"}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_042","src":"76a8889561151251","status":"draft","text":"Nah, Ronitt, kau sudah menunjukkan kemampuanmu. Bagaimana kalau kausapa juga orang-orang baik ini?"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERA03559_000_044","src":"bd032062bc0b687d","status":"draft","text":"Lali-ho, Ronitt! Rupanya aku salah menilaimu..."}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERB03559_000_045","src":"23f075d10fb91dc7","status":"draft","text":"Lali-hooo! Ah, sapaan yang baik itu menenangkan sekali! Padahal kukira kau nggak suka aku!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERA03559_000_046","src":"c9ca1bb9464f3ddc","status":"draft","text":"Aku juga! Kalau kau ada waktu, aku mau lihat rancangan pembantu buatanmu itu. Automaton yang kuat menggendong dwarf dewasa...luar biasa!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_047","src":"d84bce57f883bb79","status":"draft","text":"T-Tentu saja aku suka kalian semua! Dan aku senang berbagi cara membuat ciptaan-ciptaanku!"}
+{"key":"TEXT_LUCKZI104_03559_VILLAGERB03559_000_048","src":"c613a39435dfaf54","status":"draft","text":"Janji, ya! Sampai ketemu, Ronitt!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_049","src":"196a1882256bf109","status":"draft","text":"A-Aku... Aku nggak percaya ini..."}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_050","src":"247b0eeb53fa87da","status":"draft","text":"Bagus, Nak.<br>Kurasa temanmu ini pantas menerima sedikit terima kasih, hmmm? Nah, permisi dulu, perempuan tua ini punya banyak urusan dan nyaris nggak punya waktu..."}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_051","src":"637775ad3f366cbf","status":"draft","text":"Kau lihat itu!?"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_052","src":"4749ef2798605b7d","status":"draft","text":"Aku <italic(1)>menyapa<italic(0)> orang...dengan benar! Dan mereka membalas sapaanku! Baru kali ini seumur hidupku orang mau bicara denganku, dan semua ini berkat kau!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_053","src":"bd5ce817d2cc1b70","status":"draft","text":"Oh! Kau harus ikut menemui ibuku lagi─supaya aku bisa memperkenalkan temanku kepadanya!"}
+{"key":"TEXT_LUCKZI104_03559_XEMUTT_000_071","src":"4060d980743a189f","status":"draft","text":"Ya, Nak?"}
+{"key":"TEXT_LUCKZI104_03559_BEOTT_000_060","src":"c460535ab9a6c29a","status":"draft","text":"Oh, halo, kalian berdua! Lali-ho!"}
+{"key":"TEXT_LUCKZI104_03559_BEOTT_000_062","src":"e4bd1a95912e0a1e","status":"draft","text":"Wah, gosok helmku dan kilapkan tandukku! Ronitt, kau sudah bisa menyapa dengan benar!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_063","src":"74cbb335115bd63a","status":"draft","text":"Heh heh, gampang, kok! Yah, ehm, ada sedikit bantuan dari teman, sih!"}
+{"key":"TEXT_LUCKZI104_03559_BEOTT_000_064","src":"75f6a29eba09508c","status":"draft","text":"Wah, wah, wah...<br>Apa kubilang, eh? Aku tahu kau bakal berpengaruh baik pada Ronitt-ku!"}
+{"key":"TEXT_LUCKZI104_03559_BEOTT_000_065","src":"5ebe647cf4858b34","status":"draft","text":"Kau sudah melakukan apa yang ibunya sendiri nggak sanggup lakukan, dan aku sangat berterima kasih. Nggak pernah kusangka hari ini bakal datang..."}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_066","src":"42050092aac33635","status":"draft","text":"Ya, aneh sekali. Setelah berhasil dengan “lali-ho” pertama, yang berikutnya jadi lebih gampang...dan sekarang aku nggak mau berhenti!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_067","src":"add2472beeaa6846","status":"draft","text":"Yah, kurasa kau harus pergi ke tempat lain. Tapi kapan-kapan main lagi ke sini, ya! ...B-Bukannya aku bakal kesepian atau apa!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_068","src":"6d680057a1892477","status":"draft","text":"Sampai ketemu lagi, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_LUCKZI104_03559_RONITT_000_072","src":"93c00c16ccc0b74e","status":"draft","text":"Heh heh! Belum pernah aku sebahagia ini!"}
+{"key":"TEXT_LUCKZI104_03559_SYSTEM_000_080","src":"7ca54db206bbea39","status":"draft","text":"Kamu telah mempelajari emote <colortype(500)><edgecolortype(501)>Lali-ho<edgecolortype(0)><colortype(0)>!"}

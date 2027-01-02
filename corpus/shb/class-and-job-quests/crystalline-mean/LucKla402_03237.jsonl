@@ -1,0 +1,63 @@
+{"key":"TITLE","src":"4d5bf77ffbc0e8a2","status":"draft","text":"Mengupas Tuntas Sang Mitos"}
+{"key":"TEXT_LUCKLA402_03237_SEQ_00","src":"23557db037dae3d7","status":"draft","text":"Seperti biasa, Qeshi-Rae ingin membahas samiel denganmu."}
+{"key":"TEXT_LUCKLA402_03237_TODO_00","src":"9d1c831b59d5dfd7","status":"draft","text":"Kumpulkan informasi di Lydha Lran."}
+{"key":"TEXT_LUCKLA402_03237_TODO_01","src":"25defc0a461d0cda","status":"draft","text":"Bicara dengan Qeshi-Rae."}
+{"key":"TEXT_LUCKLA402_03237_TODO_02","src":"6c0f037843a34a72","status":"draft","text":"Cari Mao-Ladd."}
+{"key":"TEXT_LUCKLA402_03237_TODO_03","src":"d7e238332deae92f","status":"draft","text":"<if([lnum1<lnum2],Ambil shred of ancient animal skin di Timh Gyeus,Antarkan shred of ancient animal skin kepada Qeshi-Rae)>."}
+{"key":"TEXT_LUCKLA402_03237_TODO_04","src":"d9f01bd26d076e40","status":"draft","text":"Bicara dengan Qeshi-Rae di Crystalline Mean."}
+{"key":"TEXT_LUCKLA402_03237_SYSTEM_000_900","src":"cb36e79bbe982b0f","status":"draft","text":"Untuk menjalankan quest ini, kamu harus menyelesaikan quest skenario utama “Acht-la Ormh Inn” lebih dulu."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_000","src":"ea6ed6115171c514","status":"draft","text":"Ya, ini benar-benar misteri... Kita <italic(1)>tahu<italic(0)> samiel ada di luar sana─bukti jejaknya berlimpah. Jadi kenapa kita tidak bisa menemukannya?"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_001","src":"b47ca0841a67e1f0","status":"draft","text":"\\<terengah> \\<tersengal> K-Ketua! Ada masalah!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_002","src":"c9cb8bfe303755bf","status":"draft","text":"Yalana, mestinya kamu tahu jangan lari sekencang itu! Kamu itu akademisi─bisa-bisa kamu mati!"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_004","src":"f5a187dd93de54a0","status":"draft","text":"J-Jangan pikirkan saya! Mao─dia pergi ke Il Mheg untuk mencari samiel...sendirian!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_005","src":"713aba306f784e25","status":"draft","text":"Dia apa!?"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_006","src":"1af459b32da8f7da","status":"draft","text":"Peneliti yang lain menyalahkannya karena menjejalkan soal samiel ke kepala Anda. “Gara-gara kau, Ketua mengejar mitos konyol,” ejek mereka."}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_007","src":"e2951d3707343e9c","status":"draft","text":"Mao tak tahan dengan sindiran mereka, dan saking marahnya, dia pergi nyaris hanya membawa baju di badan!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_008","src":"c78f16aa52e657fd","status":"draft","text":"Tak ada waktu lagi! Kita harus menemukannya sebelum dia celaka di tangan kaum peri!"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_009","src":"ff8e9a3b5fabd58c","status":"draft","text":"T-Tapi, Ketua! Bagaimana kalau <italic(1)>kita<italic(0)> yang celaka di tangan kaum peri?"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_010","src":"6c7bd7356ddd119e","status":"draft","text":"Kita ditemani <split(<string(gstr1)>, ,1)>. Dia punya teman di kalangan pixie. Benar, 'kan?"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_011","src":"f2091e9ce082dfef","status":"draft","text":"Begitu rupanya... Ya, kami akan sangat tenang kalau Anda bisa menanyakan keberadaan Mao kepada para pixie di Lydha Lran."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_012","src":"4caf7983ea95c6d9","status":"draft","text":"Sementara kamu mengurus itu, aku dan Yalana akan mencari di sekitar pintu masuk. Temui kami setelah kamu selesai bertanya. Nah, ayo bergegas!"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237A_000_020","src":"ac54b7097bdd5bb2","status":"draft","text":"Orang yang telinganya besar? Ooh, ya, aku tahu! Malah tadi aku mengejar-ngejarnya!"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237A_000_021","src":"2c8fb405656c17e0","status":"draft","text":"Sayang, aku kehilangan dia di sebelah barat danau. Kalau ketemu lagi, akan kuubah dia jadi leafman yang imut! Hihihi!"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237B_000_022","src":"36aadab86e22fb71","status":"draft","text":"Apa!? Ada makhluk fana datang main ke sini!? Kok tak ada yang bilang! Tidak adil! Aku bosan sekali! Bosan, bosan, bosan! Aku juga mau main dengannya!"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237C_000_023","src":"265da243c8920d3a","status":"draft","text":"Hmmm? Makhluk fana itu temanmu, katamu? Kalau saja aku tahu, pasti sudah kusambut dengan dorongan ke danau! Hihihihi!"}
+{"key":"TEXT_LUCKLA402_03237_SYSTEM_000_024","src":"2b0d16ffd3734460","status":"draft","text":"Tampaknya Mao-Ladd ada di dekat Longmirror Lake. Saatnya mengabari yang lain, yang menunggumu di Timh Gyeus."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_025","src":"72264d6f87f1ee13","status":"draft","text":"Aku baru beberapa kali berani menginjakkan kaki di Il Mheg. Tempat ini indah sekaligus mengerikan."}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_026","src":"7fac936af7ed79e0","status":"draft","text":"Oh, Mao, kau di mana?"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237A_000_027","src":"fef39f6f8c43c50e","status":"draft","text":"Aku kehilangan orang yang telinganya besar itu di sebelah barat danau."}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237A_000_028","src":"af66680270e3487f","status":"draft","text":"Kalau ketemu lagi, akan kuubah dia jadi leafman yang imut! Hihihi!"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237B_000_029","src":"e2ff2c358cef4ca3","status":"draft","text":"Tak ada yang memberitahuku soal makhluk fana itu! Tidak adil! Aku bosan sekali! Bosan, bosan, bosan! Aku juga mau main dengannya!"}
+{"key":"TEXT_LUCKLA402_03237_PIXIE03237C_100_029","src":"1360b8b257f4f8a6","status":"draft","text":"Kalau saja aku tahu makhluk fana itu temanmu, pasti sudah kusambut dengan dorongan ke danau! Hihihihi!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_030","src":"cd63879a401cb6ad","status":"draft","text":"Kamu datang juga. Apa kamu dapat kabar soal keberadaan Mao?"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_031","src":"ecc47a6f1898c596","status":"draft","text":"Sungguh? Terima kasih, <split(<string(gstr1)>, ,1)>! Tanpa bantuanmu, kami tak mungkin bisa melacaknya!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_032","src":"ae6014255a4f96f9","status":"draft","text":"Ayo, kita bergegas ke Longmirror Lake. Cepat dan jangan berisik..."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_035","src":"50a0ac8efdb63e00","status":"draft","text":"Apa yang kamu pikirkan, Nak? Kamu bisa saja terbunuh, atau lebih parah!"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_036","src":"37da47e85950a248","status":"draft","text":"Syukurlah, dia selamat. Ajaib dia bisa sampai sejauh ini tanpa terluka."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_040","src":"2050ee0b0463d55f","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Maaf sekali sudah merepotkan!"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_041","src":"92f5c33ac04ec564","status":"draft","text":"Memang sepantasnya kau minta maaf! Mengurus Ketua saja saya sudah kewalahan─mana bisa saya mengejar-ngejar kau juga!"}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_042","src":"1229d7a1778d62c6","status":"draft","text":"T-Tapi mereka menjelek-jelekkan Ketua. Aku tak bisa diam saja menerimanya."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_043","src":"92523f60aa47b66e","status":"draft","text":"Aku tahu nekat sekali datang ke sini sendirian...tapi berkat itu, aku menemukan bagian tubuh asli samiel!"}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_044","src":"99ffd1b88cb528eb","status":"draft","text":"Cuma...eh, ada satu masalah─saking terburu-buru, aku lupa membawa alat. <split(<string(gstr1)>, ,1)>, sepertinya kau membawa alatmu. Bisakah kau yang mengambilnya untukku?"}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_045","src":"84324c258f606359","status":"draft","text":"Kalau kau penasaran, itu secarik kulit bersisik. Aku melihatnya di daerah ini, Timh Gyeus, setelah menyadari ada bekas gesekan di pohon dan batu."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_050","src":"bc5a20ce69e24734","status":"draft","text":"Aku melihat kulit itu di daerah ini, Timh Gyeus, setelah menyadari ada bekas gesekan di pohon dan batu. Tolong ambilkan untukku."}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_052","src":"0bcd5fbdc7f1b8af","status":"draft","text":"Kotoran memang bisa bercerita banyak tentang suatu makhluk, tapi tak ada yang bisa menggantikan potongan tubuh aslinya. Harus saya akui, saya jadi ikut bersemangat!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_060","src":"f1eeb868957f8be4","status":"draft","text":"Jadi, apa kamu menemukan secarik kulit itu?"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_061","src":"c43e0bbd5c92b738","status":"draft","text":"Mmm-hmmm! Agak kisut memang, tapi ini benar kulit makhluk itu. Kemungkinan dia sedang berganti kulit."}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_062","src":"5492ad30887f4342","status":"draft","text":"Makhluk yang berganti kulit! Bertambah satu lagi yang kita ketahui tentangnya! Saya tak sabar ingin tahu apa lagi yang bisa diungkap spesimen ini!"}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_063","src":"548f7c655edad51d","status":"draft","text":"S-S-Samiel! Di b-b-belakang kalian!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_064","src":"2a176e23ba0380b8","status":"draft","text":"Hm? Aku tidak melihat apa-apa."}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_065","src":"00ac6596249c135c","status":"draft","text":"Saya juga tidak."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_066","src":"3b5b13666550d3a1","status":"draft","text":"A-Aneh... Padahal barusan ada di sana. Dan bentuknya─berani sumpah, sama dengan bayangan yang kulihat di Amh Araeng."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_067","src":"9cb651a3df7bb2fb","status":"draft","text":"Entah bagaimana, tapi dia benar-benar lenyap dalam sekejap mata."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_068","src":"dfdfaa18a927a739","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kau juga melihatnya, 'kan? Bukan cuma khayalanku?"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_069","src":"4bfc8a98783a58d3","status":"draft","text":"Sungguh!? Tadi ada di sana, dan aku melewatkannya!? Aduh, sial betul!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_070","src":"d66abbd61d48cac4","status":"draft","text":"Katakan, seperti apa rupanya? Warnanya? Baunya? Ukurannya?"}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_071","src":"0b8857ca56cfc7e1","status":"draft","text":"Ketua, mungkin pertanyaannya disimpan dulu sampai kita meninggalkan tempat ini. Biarpun ada <split(<string(gstr1)>, ,1)>, belum tentu kita sepenuhnya aman di sini."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_072","src":"50b8ff2d17b5b147","status":"draft","text":"Ya, kamu benar. Gawat kalau spesimen berharga kita jatuh ke tangan kaum peri. Ayo, kita kembali ke Crystarium."}
+{"key":"TEXT_LUCKLA402_03237_YALANA_000_075","src":"75d2f819199f7294","status":"draft","text":"Terima kasih sudah membantu kami menemukan Mao-Ladd. Saya ngeri membayangkan apa yang bisa menimpanya."}
+{"key":"TEXT_LUCKLA402_03237_MAOLADD_000_076","src":"eaf3a1b53bff2bbc","status":"draft","text":"Kemarahan membawa langkahku ke Il Mheg, tapi dengan cepat berganti jadi ketakutan. Aku berutang budi kepadamu."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_080","src":"b1dd4fc7c0e77819","status":"draft","text":"Yah, perjalanan tadi memang menegangkan, tapi ada buahnya─sepotong tubuh samiel! Ahhh, merasakan tekstur sisiknya di tanganku dan menghirup baunya yang misterius... Sungguh, nikmat tiada tara!"}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_081","src":"6c7a0241c4c05892","status":"draft","text":"Sayang, Yalana merebutnya sebelum aku sempat mencicipi sedikit..."}
+{"key":"TEXT_LUCKLA402_03237_QESHIRAE_000_082","src":"17528f263d1e3b01","status":"draft","text":"Yah, untuk sekarang kita biarkan dia bekerja. Aku yakin tak lama lagi dia punya informasi baru untuk kita, jadi jangan pergi jauh-jauh!"}
+{"key":"TEXT_LUCKLA402_03237_SYSTEM_000_090","src":"adaf9ddc7a20c02b","status":"draft","text":"Permintaan berikutnya akan tersedia dari Qeshi-Rae setelah kamu mencapai level 78 sebagai miner atau botanist."}

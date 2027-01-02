@@ -1,0 +1,24 @@
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_ERROR_DISABLE","src":"abd5dd11035f48c2","status":"draft","text":"Mohon maaf, <if(gnum4,Nona,Tuan)>, tapi saat ini kami belum bisa menerima pelanggan baru."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_ERROR_RETAINER_COUNT","src":"d2284369eead31c6","status":"draft","text":"Sepertinya saat ini tidak ada retainer yang bekerja untuk Anda."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_ERROR_RETAINER_CHARGE","src":"50260ae87eba827c","status":"draft","text":"Kamu tidak bisa melakukan tindakan ini sebelum membeli jasa retainer tambahan."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_DEFAULT_TALK_01","src":"58a66aa3cc1fe38b","status":"draft","text":"Ah, <string(gstr1)>. Selamat datang di Musica Universalis. Ada yang bisa saya bantu?"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_REGISTER_TALK_01","src":"b431ae2cbe2a92da","status":"draft","text":"Boleh saya tahu nama retainer yang ingin Anda kirim? Sang Crystal Exarch telah meminta Feo Ul menjadi perantara mereka. Bagaimana caranya, yah... Saya pikir lebih baik tidak bertanya."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_REGISTER_ASK","src":"a40c8df106dbf93a","status":"draft","text":"Kirim <head(<string(lstr1)>)> ke Crystarium?"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_REGISTER_SUCCESS","src":"e645d2f136ef41e4","status":"draft","text":"Baiklah. Akan saya pastikan Feo Ul segera menghubungi mereka."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_REGISTER_ALREADY","src":"5b260c3fdfbfb527","status":"draft","text":"Sepertinya retainer itu sudah dikirim ke Crystarium."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_REGISTER_FAILED","src":"eca18ce09cf5c8a3","status":"draft","text":"Retainer itu tidak berhasil menemui Feo Ul."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_TITLE","src":"fb0d95c2d7d534e6","status":"draft","text":"Apa yang mau kamu lakukan?"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_REGISTER","src":"d84766fcefbf6cd6","status":"draft","text":"Kirim retainer ke Crystarium."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_ABOUT","src":"0d001dc9738dd2bf","status":"draft","text":"Tanya soal market Crystarium."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_CASHBACK","src":"e4a6396eaf1f1e47","status":"draft","text":"Lihat tarif pajak market."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_CANCEL","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_ABOUT_01","src":"042048055e3220f2","status":"draft","text":"Market Crystarium memang tidak besar, tapi Anda dipersilakan menjual barang di sini."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_MAIN_MENU_ABOUT_02","src":"4b2cee75b4682aab","status":"draft","text":"Kata sang Crystal Exarch, Feo Ul ditugaskan mengambil barang-barang Anda, dari...Anda berasal dari mana, tepatnya?"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK_ASK_TITLE","src":"54eab8b37981eeb1","status":"draft","text":"Tarif Pajak Market Saat Ini:"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK_ASK","src":"b53f7b7d57b0f14c","status":"draft","text":"<sheet(Town,lnum1,0)>: Diturunkan"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK_ASK_ABOUT","src":"aecc9374f9dd0156","status":"draft","text":"Pelajari soal Pajak Market"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK_ASK_CANCEL","src":"6b0143d03864993f","status":"draft","text":"Kembali"}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_NO_CASHBACK","src":"f7ffe212bc535247","status":"draft","text":"Pajak barang yang dijual di market <sheet(Town,lnum1,0)> memakai tarif normal, yaitu <num(lnum2)>%."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK","src":"b78b4940ff70c6fc","status":"draft","text":"Pajak barang yang dijual di market <sheet(Town,lnum1,0)> diturunkan menjadi <num(lnum4)>% sampai <settime(lnum2)><if([gnum77==3], <num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)> (tanggal Bumi)."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK_ABOUT_01","src":"02e0049e6094449b","status":"draft","text":"Supaya pasarnya lebih menarik bagi calon penjual, setiap kota sering menurunkan persentase pajak yang dipungut dari tiap penjualan."}
+{"key":"TEXT_CMNDEFRETAINERMARKETREGISTER_00581_CASHBACK_ABOUT_02","src":"2a07787884f28189","status":"draft","text":"Masa penurunan pajak bisa berakhir lebih cepat dari yang tertera kalau area perlu pemeliharaan."}

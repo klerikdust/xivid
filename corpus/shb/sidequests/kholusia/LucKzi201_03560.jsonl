@@ -1,0 +1,104 @@
+{"key":"TITLE","src":"7c18e24a75a697b3","status":"draft","text":" Ronitt Datang Menolong"}
+{"key":"TEXT_LUCKZI201_03560_SEQ_00","src":"0f33b7383a6e7493","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Ronitt tampak senang melihatmu."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_01","src":"8cb518e9a1d28d38","status":"draft","text":"Ronitt sekali lagi berterima kasih karena kamu membantunya memperbaiki sopan santun dwarf-nya yang kurang mengesankan. Namun kini, pandai besi yang ambisius itu ingin menemukan grog berkualitas untuk menyulut semangat ciptanya. Ceritamu tentang Wright ale menggugah minatnya, dan dia memintamu menemaninya berbicara dengan kepala desa itu.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_02","src":"360523b333b74e31","status":"draft","text":"Permintaan Ronitt akan ale terbaik Wright berujung kekecewaan saat Sai-Lewq dan Eueliss menjelaskan buruknya keadaan ladang mereka. Namun, dwarf itu mengaku mungkin bisa membantu, dan kamu pun diseret kembali ke desa Tomra."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_03","src":"25eeb5dcdcbe82bd","status":"draft","text":"Rupanya salah satu cerita lama Xemutt menyimpan petunjuk untuk mengatasi masalah tanah Wright yang kurang subur─mineral yang dikenal sebagai batu fosfat. Xemutt mengarahkan Ronitt ke Amity, bekas kota dagang, tempat contoh batu fosfat mungkin masih bisa ditemukan."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_04","src":"089ba9ac5a54c2c8","status":"draft","text":"Kedatangan kalian di Amity menimbulkan sedikit kehebohan, tetapi sopan santun Ronitt yang baik membuat kalian disambut hangat. Tak lama kemudian, seorang warga mengizinkanmu mencari bongkahan batu fosfat di peti-peti dagang tua."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_05","src":"ced2984cb1a872f1","status":"draft","text":"Kamu mencongkel kotak kayu lapuk dan menemukan benda kekuningan yang kamu cari. Antarkan contoh mineral itu kepada Ronitt."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_06","src":"61f23d553391a3ee","status":"draft","text":"Dengan girang Ronitt menerima bongkahan batu fosfat dan menjelaskan rencananya membuat automaton pelacak mineral. Selagi dia sibuk membangun ciptaannya, dia memintamu mengunjungi kepala desa Wright untuk mengatur pertemuan."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_07","src":"abf55f62bb6f8af0","status":"draft","text":"Kamu menyampaikan rencana Ronitt kepada Sai-Lewq dan Eueliss. Meski agak ragu, keduanya setuju menemanimu ke tempat pertemuan yang ditentukan di Tomra."}
+{"key":"TEXT_LUCKZI201_03560_SEQ_08","src":"5637d69ad992cbad","status":"draft","text":"Kamu dan para tamu dari Wright tiba tepat saat Ronitt hendak memperagakan kemampuan automaton-nya mencari fosfat. Betapa terkejutnya Sai-Lewq dan Eueliss ketika “Orehound Ogre” segera kembali dengan segerobak penuh batu kuning itu. Mesin yang menggelinding itu─dan keributan yang menyusul─menarik perhatian Kepala Xamott, yang menghujani kerabat Tholl-nya yang rajin dengan pujian. Sai-Lewq lalu membuat kesepakatan dengan sang tetua tertinggi: batu fosfat itu menjadi milik Wright, dengan imbalan kiriman Wright ale terbaik di masa depan. Tampaknya kamu dan Ronitt telah membantu menjalin ikatan baru antara desa Wright dan Tomra, dan kedua pihak sepakat bahwa bantuanmu yang tepat waktu telah mengubah nasib mereka menjadi lebih baik."}
+{"key":"TEXT_LUCKZI201_03560_TODO_00","src":"85e22a3b47e0ee85","status":"draft","text":"Bicara dengan Sai-Lewq."}
+{"key":"TEXT_LUCKZI201_03560_TODO_01","src":"dc67a1d2205f2d0f","status":"draft","text":"Bicara dengan Ronitt."}
+{"key":"TEXT_LUCKZI201_03560_TODO_02","src":"dc67a1d2205f2d0f","status":"draft","text":"Bicara dengan Ronitt."}
+{"key":"TEXT_LUCKZI201_03560_TODO_03","src":"a87800b86d8e0f59","status":"draft","text":"Selidiki peti dagang yang lapuk."}
+{"key":"TEXT_LUCKZI201_03560_TODO_04","src":"c1ba44c80f998821","status":"draft","text":"Antarkan bongkahan batu fosfat kepada Ronitt."}
+{"key":"TEXT_LUCKZI201_03560_TODO_05","src":"85e22a3b47e0ee85","status":"draft","text":"Bicara dengan Sai-Lewq."}
+{"key":"TEXT_LUCKZI201_03560_TODO_06","src":"62365126c3a15055","status":"draft","text":"Bicara dengan Ronitt di dekat Tomra."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_000","src":"c3795d27d8c1c6d6","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Aku sudah berharap kau kembali menemuiku!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_003","src":"fbb4500c6d08289e","status":"draft","text":"Setelah kau pergi, aku mengucapkan “lali-ho” kepada setiap orang yang kutemui, dan sekarang seisi desa mulai bicara denganku!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_004","src":"ea1abc986bde8648","status":"draft","text":"Beberapa teman malah membantuku menciptakan automaton baru. Ya, sebentar lagi aku jadi pandai besi paling terkenal di Tomra!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_005","src":"9582038578ab0bf2","status":"draft","text":"Tapi kalau mau jadi pandai besi yang <italic(1)>sungguh<italic(0)> legendaris, masih ada satu hal kecil yang kurang..."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_010","src":"8c3c6bde12b4f145","status":"draft","text":"Grog yang enak!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_011","src":"9f45b711068d9a98","status":"draft","text":"Bukannya minuman Tomra jelek, tapi kalau aku bisa dapat minuman fermentasi yang luar biasa enak, kurasa karyaku bakal benar-benar melejit!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_012","src":"df24a29b1d3b57d4","status":"draft","text":"Jadi! Tahu di mana aku bisa menemukan satu tong yang mantap?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_013","src":"11cd7fd802325845","status":"draft","text":"Wright ale...? Dan minuman ini dulu bikin desa mereka terkenal, eh? Kalau begitu, aku harus turun ke bawah tebing dan mengobrol dengan pemimpin mereka!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_014","src":"955862541b979f2e","status":"draft","text":"...K-Kau ikut denganku, 'kan!?"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_020","src":"a8cd9e996b1ac107","status":"draft","text":"Wah, lihat siapa yang datang!"}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_021","src":"f4937e8b2d10db2a","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Senang sekali bertemu denganmu lagi!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_022","src":"c1bdb2682097d101","status":"draft","text":"Sejak terakhir kau kemari, aku sudah resmi diangkat menjadi kepala desa Wright. Karena itu, hari-hariku kini sibuk mengunjungi permukiman tetangga untuk mengenal kembali urusan politik wilayah ini. Tulang tuaku memprotes, belum lagi otakku yang sudah berkarat..."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_023","src":"47ff3558a4188698","status":"draft","text":"Omong-omong soal kunjungan, rupanya kau datang bersama seorang teman...?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_024","src":"02a3128fec0f8269","status":"draft","text":"Y-Ya! Aku Ronitt, dari desa Tomra! Jangan kira cuma karena aku lebih kecil dari kalian─! Eh, maksudku..."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_026","src":"e51b3016f45e2348","status":"draft","text":"Lali...ho? Oh! Aku pernah dengar! Itu sapaan tradisional dwarf, bukan?"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_027","src":"ca4fd2fa1fcb2319","status":"draft","text":"Begitu. Nah, jangan kita abaikan adat tamu kita."}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_028","src":"f88f47eb125368f9","status":"draft","text":"Ehem. ...Lali-ho!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_030","src":"55969b51684f46d8","status":"draft","text":"Heh. Heh heh heh!<br>Lumayan buat pemula! Lumayan banget! Semua orang senang kalau “lali-ho” dibalas “lali-ho”!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_031","src":"39ce3d8016204bfb","status":"draft","text":"Nah, sekarang mana satu tong grog kalian yang paling lezat!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_032","src":"34639136c02c57cb","status":"draft","text":"M-Maaf...bagaimana!?"}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_033","src":"92398b85e5bd7df6","status":"draft","text":"Aku kurang mengerti..."}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_033","src":"8c9a05caf057e0fd","status":"draft","text":"Ah... Sayangnya kami masih berjuang memperbaiki kesuburan tanahnya. Sampai sekarang, kami belum bisa menanam jelai yang cukup banyak dan cukup bagus untuk membuat ale yang dulu memasyhurkan kami."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_034","src":"c5c87850755253cd","status":"draft","text":"Ya, saat ini kami masih coba-coba. Maaf sudah mengecewakan kalian..."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_035","src":"c4d421ced50c2004","status":"draft","text":"Eh, kenapa pada cemberut begitu!? Kalian cuma butuh sesuatu buat menghidupkan tanahnya, 'kan!?"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_037","src":"aef1cdecca8b23b6","status":"draft","text":"Anda punya pengalaman menggarap ladang, Tuan Ronitt?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_038","src":"7f18060cf1c779c0","status":"draft","text":"Heh, nggak juga...tapi kurasa aku tetap bisa membantu!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_039","src":"52ca67a158dc2d10","status":"draft","text":"Ayo, <split(<string(gstr1)>, ,1)>! Kita harus balik sebentar ke Tomra!"}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_040","src":"f946df25e665ea21","status":"draft","text":"Benarkah dia bisa membantu kami menyuburkan ladang? Kedengarannya terlalu indah untuk jadi kenyataan..."}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_041","src":"d4b759f77aac7f47","status":"draft","text":"Aku tak tahu apa rencana Tuan Ronitt, tapi karena kau ikut serta, setidaknya kami bisa tenang bahwa tak akan ada akibat buruknya."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_041","src":"237d33c9fa1d5d4c","status":"draft","text":"Rasanya semua orang memandangiku. Mungkin ini bukan ide bagus..."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_042","src":"4dff98b4e7eb959e","status":"draft","text":"Tamu dwarf...? Jarang sekali."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_050","src":"3f60d014352f11ab","status":"draft","text":"Akhirnya kau datang juga! Nah, aku ingat sesuatu yang pernah diceritakan Xemutt."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_051","src":"374a9a5010fb1831","status":"draft","text":"Xemutt! Bisa ceritakan lagi kisah soal Amity itu? Bagian barang dagangannya?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_052","src":"0da4f2439a1528b4","status":"draft","text":"Warga Wright kesulitan bercocok tanam di ladang mereka yang gersang, dan aku mau melakukan sesuatu buat membantu."}
+{"key":"TEXT_LUCKZI201_03560_XEMUTT_000_053","src":"5ecd264080b552b9","status":"draft","text":"Hmmm. Maksudmu batu fosfat yang dulu kami jual ke Eulmore?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_054","src":"e443f925842cffd3","status":"draft","text":"Batu...fosfat? Itu pupuknya, ya?"}
+{"key":"TEXT_LUCKZI201_03560_XEMUTT_000_055","src":"b3e4d4586fedba33","status":"draft","text":"Ya. Kalau dihancurkan jadi serpihan kecil, bisa ditebar di ladang buat menyuburkan tanah. Tapi urat lamanya sudah habis digali bertahun-tahun lalu, dan aku belum dengar apa kita menemukan yang baru..."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_056","src":"d7b2685ed3666c59","status":"draft","text":"Kedengarannya sempurna...yah, kecuali bagian nggak ada yang tersisa. Jadi nggak ada yang menyimpan persediaannya?"}
+{"key":"TEXT_LUCKZI201_03560_XEMUTT_000_057","src":"83568c9449bcde5b","status":"draft","text":"Yah, mungkin masih ada satu dua bongkah di Amity. Dulu rumah dagangnya berdiri di sana─wilayah netral, soalnya."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_058","src":"a2c60ad324e6b776","status":"draft","text":"Baik! Aku berangkat ke Amity! K-Kurasa kau sebaiknya ikut!"}
+{"key":"TEXT_LUCKZI201_03560_XEMUTT_000_059","src":"ffdb615f55c1bffa","status":"draft","text":"Anak itu berubah jauh dalam waktu singkat, dan aku tahu kira-kira sebabnya. Ronitt kami beruntung punya teman sepertimu."}
+{"key":"TEXT_LUCKZI201_03560_XEMUTT_100_059","src":"55898b00bfe9c311","status":"draft","text":"Main sama Ronitt lagi, ya?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_060","src":"2cdc35913fb7b6c0","status":"draft","text":"B-Baik!"}
+{"key":"TEXT_LUCKZI201_03560_AMITYVILLAGER03560_000_062","src":"be0fd38ead8ef0bb","status":"draft","text":"Wah, ada orang Tholl datang berkunjung rupanya. “Lali-ho” juga untukmu, Tuan!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_063","src":"952e0546d57bba5e","status":"draft","text":"A-Aku datang mencari batu fosfat! Aku cuma butuh segenggam...kalau kalian punya!"}
+{"key":"TEXT_LUCKZI201_03560_AMITYVILLAGER03560_000_064","src":"47dc4cce2c67d94c","status":"draft","text":"Pupuk yang kekuningan itu? Hm, kurasa dulu kami menyimpannya entah di mana."}
+{"key":"TEXT_LUCKZI201_03560_AMITYVILLAGER03560_000_065","src":"1d04d88f36952ba4","status":"draft","text":"Mungkin kau bisa menemukan sebongkah terselip di salah satu peti dagang tua. Silakan ambil segenggam, kalau cuma itu yang kaumau."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_066","src":"e6fa8da108eded2e","status":"draft","text":"Boleh kuambil begitu saja!? B-Baik sekali kalian!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_068","src":"694b065db516b6b9","status":"draft","text":"Fiuh! Untung ada kau─aku masih agak gugup menyapa orang luar."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_069","src":"2aea3b5f001ab2cd","status":"draft","text":"Pokoknya, ayo kita bongkar peti-peti ini. Cari apa saja yang kuning dan menggumpal!"}
+{"key":"TEXT_LUCKZI201_03560_AMITYVILLAGER03560_100_069","src":"48cc9985cc25d100","status":"draft","text":"Kalau tidak salah, itu orang Tholl."}
+{"key":"TEXT_LUCKZI201_03560_SYSTEM_000_070","src":"8b3e1884330428a7","status":"draft","text":"Kamu menemukan bongkahan kecil batu kekuningan! Tampaknya cocok dengan gambaran batu fosfat."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_072","src":"a875b54b61438772","status":"draft","text":"Kalau aku ini sebongkah batu fosfat, aku bakal ada di mana...?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_080","src":"594fcab44afbca3e","status":"draft","text":"Ada hasil di tempatmu?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_081","src":"3e72b75d69abac3e","status":"draft","text":"Ya, lihat saja warnanya─pasti ini barangnya!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_082","src":"b285adb0161db08a","status":"draft","text":"Sekarang aku punya contoh yang cukup besar, aku bisa bikin automaton buat mengendus urat fosfat baru. Ini bakal jadi salah satu ciptaan terbaikku!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_083","src":"2c11bc1cd4cfa87a","status":"draft","text":"Selagi aku merakitnya, tolong balik ke Wright dan suruh mereka menemuiku di sisi barat Tomra. Kupastikan semuanya sudah terpasang dan siap sebelum kalian tiba!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_090","src":"7e664479106fc6f7","status":"draft","text":"...Pupuk mineral, katamu? Namanya memang samar-samar terdengar akrab."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_091","src":"4134629a501ea79d","status":"draft","text":"Selama bertahun-tahun kami mencoba segala macam kompos, tapi aku mau mencoba apa saja demi menghidupkan kembali ladang kami! Mungkinkah masih ada urat lain dari batu berharga ini..."}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_092","src":"26c77aed5ae2fa68","status":"draft","text":"Kita hanya bisa percaya kepada Tuan Ronitt. Ayo, jangan sampai kita terlambat."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_093","src":"fc8323b897e36903","status":"draft","text":"Seandainya ini tidak membuahkan apa-apa pun, aku ingin kau tahu kami menghargai semua yang telah kaulakukan!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_100","src":"5fd034d51e358366","status":"draft","text":"Oh, bagus, aku baru saja selesai menguji model baruku!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_101","src":"6246c53280570719","status":"draft","text":"Saksikanlah keajaiban pencari mineral, sang Orehound Ogre!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_102","src":"4ce205a4011e5f41","status":"draft","text":"N-Nama yang...<italic(1)>semarak<italic(0)> sekali. Dan mesin ini akan mengendus fosfat untuk kami, ya?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_104","src":"8fe40951a7c40d23","status":"draft","text":"Heh heh, lihat saja nanti!"}
+{"key":"TEXT_LUCKZI201_03560_AUTOMAN03560_000_103","src":"bf62b2481df88fc5","status":"draft","text":"\\<bzzzt> \\<klik> Sensor aktif."}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_105","src":"048cfd1c3a7fdc8f","status":"draft","text":"Itu...benar seperti yang kupikirkan!?"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_106","src":"aab9a356d34bca52","status":"draft","text":"Menakjubkan! Anda menciptakan pelayan yang bukan hanya bisa melacak batu fosfat, tapi juga menggali dan mengangkutnya kemari!? Bagaimana Anda bisa melakukannya?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_107","src":"c30e143f550a955c","status":"draft","text":"Heh heh! Banyak yang kita pelajari kalau mau jadi pandai besi terbaik yang pernah ada di desa ini!"}
+{"key":"TEXT_LUCKZI201_03560_XAMOTT_000_107","src":"62e1b43bdc7e564d","status":"draft","text":"Sudah kuduga ember baut yang menggelinding itu bakal membawaku kepadamu, Ronitt!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_108","src":"4a9d14faf26ae6bd","status":"draft","text":"T-Tetua tertinggi!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_109","src":"aa5adb96453e7608","status":"draft","text":"Ah, Anda pasti Kepala Xamott. Aku Sai-Lewq, kepala desa Wright. Tuan Ronitt ini baru saja─"}
+{"key":"TEXT_LUCKZI201_03560_XAMOTT_000_110","src":"6620b8d957d285c6","status":"draft","text":"Nggak usah dijelaskan─Xemutt sudah menceritakan semuanya kepadaku!"}
+{"key":"TEXT_LUCKZI201_03560_XAMOTT_000_111","src":"7ffbc8ff8167cd81","status":"draft","text":"Kabarnya kau bekerja sampai jenggotmu rontok demi warga Wright dan masalah panen mereka, eh? Contoh ketekunan Tholl yang bagus, Nak!"}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_113","src":"8ef629a1f49011df","status":"draft","text":"Tuan Ronitt, kami sungguh berterima kasih atas segala jerih payah Anda menolong kami di saat sulit..."}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_112","src":"3397a1d137466944","status":"draft","text":"T-Tunggu dulu! Aku melakukan ini cuma supaya bisa minum ale enak..."}
+{"key":"TEXT_LUCKZI201_03560_XAMOTT_000_114","src":"ba2353e8ff6aa5e4","status":"draft","text":"Ale!? Kau masih terlalu muda buat minum, dasar bocah ingusan! Apa salahnya mengaku kau cuma mau menolong!?"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_115","src":"210e43b7dd158af0","status":"draft","text":"Kepala Xamott! Jangan diomongkan terang-terangan begitu, dong! Aku lagi membangun <italic(1)>citra<italic(0)>, nih!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_117","src":"495990429fd8ee5e","status":"draft","text":"Dengan seizin Anda, Kepala Xamott, kami ingin membawa batu fosfat ini ke desa kami."}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_118","src":"63455bace1eefdf4","status":"draft","text":"Kami berjanji akan memanfaatkannya dengan baik...dan kelak membalas budi dengan satu tong Wright ale terbaik kami."}
+{"key":"TEXT_LUCKZI201_03560_XAMOTT_000_119","src":"99401700bcfed4a5","status":"draft","text":"Nah, itu kesepakatan yang kusuka! Ya, kurasa sudah waktunya kami para Tholl berdagang lagi dengan para tetangga!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_120","src":"e3caeddda5cc9c08","status":"draft","text":"Heh heh! Serahkan pengirimannya kepadaku! Tapi aku harus bicara dulu dengan teman-temanku dan membuat beberapa Orehound lagi!"}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_121","src":"84109b0550275352","status":"draft","text":"Anda dengar itu, Pak? Alih-alih Talos, sebentar lagi sederet automaton yang akan menggelinding ke desa kita!"}
+{"key":"TEXT_LUCKZI201_03560_SAILEWQ_000_122","src":"e0f90ec7ddd6ab40","status":"draft","text":"Sekali lagi kau menunjukkan jalan ke depan bagi kami. Dan bukan itu saja alasanku berterima kasih kepadamu─rasanya sudah berbulan-bulan aku tidak tertawa selepas ini!"}
+{"key":"TEXT_LUCKZI201_03560_EUELISS_000_123","src":"25a0880e99d5bab5","status":"draft","text":"Aku mensyukuri hari ketika kau hadir dalam hidup kami dan mengubah nasib kami menjadi lebih baik. Kebaikan ini tak akan kami lupakan!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_124","src":"2368e0ab78f88c80","status":"draft","text":"D-Dan aku juga bisa bilang begitu! Aku pasti masih sendirian dengan automaton-ku kalau kau nggak datang waktu itu. Semua orang yang dulu mengernyit curiga kepadaku sekarang menyapaku sambil tersenyum!"}
+{"key":"TEXT_LUCKZI201_03560_RONITT_000_125","src":"11e8dc2c07a280b4","status":"draft","text":"Nah, aku harus pergi! Kalau mau dikenal sebagai “Tuan Ronitt, Pandai Besi Terhebat Sepanjang Masa”, kerjaanku masih banyak! Sampai ketemu lagi, <split(<string(gstr1)>, ,1)>!"}

@@ -1,0 +1,80 @@
+{"key":"TITLE","src":"72f06f6e6f5e06ce","status":"draft","text":"Demi Sebuah Kenangan"}
+{"key":"TEXT_LUCKLA202_03231_SEQ_00","src":"82de348d170f3f80","status":"draft","text":"Thiuna tampak tenggelam dalam pikirannya."}
+{"key":"TEXT_LUCKLA202_03231_TODO_00","src":"e115ad520531f06a","status":"draft","text":"Bicara dengan Thiuna."}
+{"key":"TEXT_LUCKLA202_03231_TODO_01","src":"e115ad520531f06a","status":"draft","text":"Bicara dengan Thiuna."}
+{"key":"TEXT_LUCKLA202_03231_TODO_02","src":"ca85a4c6020f0169","status":"draft","text":"<if([lnum1<lnum2],Buat workshop sign <sheet(Addon,9,0)>,Antarkan workshop sign <sheet(Addon,9,0)> kepada Thiuna)>."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_000","src":"ba09123b351a05c5","status":"draft","text":"Hmmm... Harus bagaimana aku ini..."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_001","src":"bcfd24796dff2750","status":"draft","text":"Uwaaah! S-Sejak kapan kau berdiri di situ? Saking dalamnya aku berpikir, aku tak menyadarimu."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_002","src":"928e8fc502ebb65f","status":"draft","text":"Begini, aku sedang menimbang-nimbang apakah harus bicara denganmu soal Owell. Kau muncul tepat saat ini, pasti itu pertanda. Dengarkanlah aku."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_003","src":"e1566c9c7f7915ed","status":"draft","text":"Seperti yang kautahu, Owell dan aku yatim piatu yang diasuh Master Harig."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_004","src":"b4bf54eb61328982","status":"draft","text":"Kami sahabat dekat, kadang bermain, kadang bertengkar, dan bersama-sama kami berlatih menjadi perajin. Tapi semua itu berubah saat Master Harig menghilang."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_005","src":"4216b262e6e57fae","status":"draft","text":"Karena waktu itu kami masih kecil, tak ada yang memberi tahu kami apa yang menimpanya. Tapi kemungkinan besar, seperti banyak orang lain, dia dibunuh sin eater."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_006","src":"477c59d4755e8b3f","status":"draft","text":"Sejak saat itu, Owell dan aku makin menjauh. Akhirnya kami tak saling bicara sama sekali. Baru ketika kuumumkan niatku membuka bengkel, dia bicara lagi padaku, dan kata-katanya jauh dari ramah. “Kau tak mengerti apa-apa,” semburnya marah."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_007","src":"4a0999f1bda17f43","status":"draft","text":"Yah, soal satu hal dia benar. Aku tak mengerti kenapa dia begitu membenci pekerjaanku. Ini lebih dari sekadar tak setuju. Dia menganggapnya urusan pribadi, seolah aku pernah menyinggungnya."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_008","src":"da2db1a0e16e4cbb","status":"draft","text":"Ini takkan jadi masalah kalau saja Owell tak punya pengaruh besar di Mean. Satu kata buruk darinya, dan kita takkan dapat pelanggan lagi. Cepat atau lambat, perselisihan kami harus kuselesaikan, tapi membayangkannya saja sudah bikin tegang. Ah, apa pun akan kuberikan demi segelas minuman keras..."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_009","src":"dbc5df70c1c4abcd","status":"draft","text":"\\<plip> Perintah diterima. \\<plup> Instruksi untuk Thiuna: pergi ke Wandering Stairs."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_010","src":"40a2c1a109b8d244","status":"draft","text":"A...apa katamu?"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_011","src":"d4ef978b77a08e21","status":"draft","text":"Gawat, Noddy mau memanggil Owell!"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_012","src":"233461d631aab7f6","status":"draft","text":"\\<menghela napas> Rupanya bukan lambat, tapi cepat... <split(<string(gstr1)>, ,1)>, boleh kuminta kau ikut ke Wandering Stairs? Aku butuh dukungan."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_100_020","src":"0f4b037d68d31eed","status":"draft","text":"Owell belum datang. Aku takkan heran kalau dia tak datang sama sekali."}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_020","src":"fce599c4aaaa9c31","status":"draft","text":"Thiuna. Jadi kau “urusan mendesak” yang membuatku harus meninggalkan semua pekerjaan."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_021","src":"16e495405edfa423","status":"draft","text":"Benar! \\<bzzt> Thiuna mau membuat perhitungan dengan Anda!"}
+{"key":"TEXT_LUCKLA202_03231_OWELL_100_021","src":"3f6e14822311aec9","status":"draft","text":"Apa katanya?"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_022","src":"4043c9ab48d58384","status":"draft","text":"B-Bukan apa-apa. Diam dulu, Noddy."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_023","src":"824ea5afc1508c04","status":"draft","text":"\\<bip> Penghentian paksa dimulai. \\<bzzzzzzt>"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_024","src":"9e7b5bf291ee2c40","status":"draft","text":"Ada yang perlu kutanyakan padamu, Owell."}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_025","src":"6520e92188745781","status":"draft","text":"Cepat saja. Tak seperti kau, aku punya tanggung jawab."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_026","src":"adb67c6cdff5c0bf","status":"draft","text":"Baiklah. Tak semua orang setuju dengan pekerjaanku. Aku paham. Yang tak kupahami, kenapa kau begitu marah padaku."}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_027","src":"f6efdbffc71203e2","status":"draft","text":"Kau memanggilku kemari hanya untuk menanyakan <italic(1)>itu<italic(0)>? Hah, memang mendesak sekali! Enak benar hidup kalau hari-harimu isinya bermain saja!"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_028","src":"4782120e4e6b742b","status":"draft","text":"Pekerjaan kami bukan main-main! Kami memugar barang-barang yang penuh kenangan bagi warga Crystarium!"}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_029","src":"c9a3c7d52b5b7150","status":"draft","text":"Dengar baik-baik."}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_030","src":"7cc60b6253354ea6","status":"draft","text":"Berkat jerih payah leluhur kita, kita bisa menikmati hidup yang lumayan normal. Tapi kekurangan masih kita rasakan setiap hari."}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_031","src":"cf7247d597b0329c","status":"draft","text":"Kekurangan yang tak kauringankan sedikit pun! Selama kau memugar satu set barding amaro yang sudah bobrok, aku membuat selusin yang baru!"}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_032","src":"befafcaf0ef794e7","status":"draft","text":"Setelah Master Harig tiada, akulah yang harus menopang Mean."}
+{"key":"TEXT_LUCKLA202_03231_OWELL_000_033","src":"1c62d659b3b656a7","status":"draft","text":"Harus aku, karena Master pergi demi memuaskan obsesi yang sia-sia...dan kau malah menirunya!"}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_034","src":"f8dd9c07d9b4a279","status":"draft","text":"\\<plip> Node selesai dimulai ulang."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_035","src":"2f4af66c3ccfae6c","status":"draft","text":"\\<plup> Melanjutkan operasi yang tertunda. Owell tidak terdeteksi. Perlukah saya menjemputnya?"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_036","src":"17cf84ee0281b05d","status":"draft","text":"Tidak, Noddy. Biarkan dia."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_037","src":"da52ec9daad0ecf3","status":"draft","text":"Maaf kau harus menyaksikan itu, <split(<string(gstr1)>, ,1)>. Owell...dulu dia tak begitu."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_038","src":"86d6cac3fe207f46","status":"draft","text":"Aku percaya pada pekerjaan kita, tapi tak bisa kusangkal ada benarnya kata-kata dia. Tapi, hmmm... “Pergi demi memuaskan obsesi”..."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_039","src":"86cc0b2f4f822b06","status":"draft","text":"Pada hari Master Harig menghilang, dia pergi mencari bahan. Barang yang ingin dipugarnya adalah... Ah."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_040","src":"3ab9edfcba0a7234","status":"draft","text":"<split(<string(gstr1)>, ,1)>, aku tak suka menyeretmu ke masalah pribadiku, tapi aku butuh bantuanmu. Bisakah kau kuandalkan?"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_041","src":"6f8967981aff8a92","status":"draft","text":"Aku sungguh berterima kasih. Ayo kembali ke Crystalline Mean. Di sana akan kujelaskan semuanya."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_042","src":"32d9f6546ff6bea0","status":"draft","text":"\\<plip> Mengambil profil Owell. \\<plup> Owell, pria Hume, adalah perajin Facet of Crafting. Status pernikahan: lajang. Minuman favorit: susu hangat."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_050","src":"41f7f49f7be71f41","status":"draft","text":"Kalau Cherished Memories mau bertahan, kita harus berbuat sesuatu untuk meredam kecaman Owell."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_051","src":"78cf2373869a90d9","status":"draft","text":"Melihat usaha kita yang belakangan sepi, dia sudah merusak nama baik kita."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_052","src":"5b0ff9991930ba83","status":"draft","text":"Entah bagaimana, kita harus merebut hatinya. Meyakinkannya bahwa Cherished Memories usaha yang serius, dan membuatnya melihat nilai sejati pemugaran."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_053","src":"393cadc46f86a114","status":"draft","text":"Untuk yang terakhir, aku punya gagasan. Ada satu barang yang, kalau dipugar, pasti akan memetik senar di hati Owell."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_054","src":"23c965b9fb4b2de8","status":"draft","text":"Tapi aku bingung bagaimana menunjukkan padanya bahwa kita sungguh-sungguh..."}
+{"key":"TEXT_LUCKLA202_03231_Q1_000_000","src":"a095fa9da8576cc6","status":"draft","text":"Apa saranmu?"}
+{"key":"TEXT_LUCKLA202_03231_A1_000_001","src":"7a37056ec2bfe37b","status":"draft","text":"Abaikan kecaman, biar karya yang bicara."}
+{"key":"TEXT_LUCKLA202_03231_A1_000_002","src":"565922319666a672","status":"draft","text":"Perindah tampilan bengkel."}
+{"key":"TEXT_LUCKLA202_03231_A1_000_003","src":"f0a0025997f2313f","status":"draft","text":"Jaga kelakuan si bola karat."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_055","src":"f4f0608d517acb27","status":"draft","text":"Andai bisa, tapi pengaruh Owell terlalu besar. Kita harus melakukan sesuatu agar pandangannya tentang kita berubah."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_056","src":"a174d4f93ba7f4ea","status":"draft","text":"Hmmm, kalau dipikir-pikir, bengkel kita memang tak punya banyak yang menarik mata. Mungkin penampilan yang meyakinkan ada gunanya juga..."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_057","src":"17ee7450e94fe78a","status":"draft","text":"Hmmm? Coba jelaskan, apa maksudmu soal asistenku yang menggemaskan ini?"}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_058","src":"962b5b87606e6190","status":"draft","text":"\\<plip> Untuk mengiklankan keberadaannya, toko lazim menggunakan papan nama. Saat ini, Cherished Memories tidak memilikinya."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_059","src":"0bf0a9f6eb0da849","status":"draft","text":"Tentu saja! Papan nama! Kenapa tak terpikir olehku?"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_060","src":"e77cc89d1ef0c880","status":"draft","text":"<split(<string(gstr1)>, ,1)>, maukah kau membuatkan papan nama untuk bengkel kita?"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_061","src":"9bd06584fccbff0d","status":"draft","text":"Mengingat semua bantuanmu kepada kami, rasanya memang kau yang pantas mendapat kehormatan itu."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_062","src":"2e916ef9a60d6e90","status":"draft","text":"Terima kasih banyak! Aku tak sabar melihat hasilnya. Oh, dan kalau bahanmu habis, Noddy akan memberimu lagi."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_063","src":"c0ee4a75f799dded","status":"draft","text":"\\<plip> Saya punya bahan tambahan jika Anda membutuhkannya."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_064","src":"00c2dd3c34f193a6","status":"draft","text":"\\<plip> Menganalisis papan nama... \\<bzzt> Mmm-hmmm, bagus sekali. Saya tidak tahu banyak tentang papan nama, tetapi saya tahu apa yang diprogram untuk saya sukai."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_070","src":"9de80f53c7719389","status":"draft","text":"Bagaimana papan namanya? Aku tak sabar melihatnya!"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_071","src":"ffdcbd13029993ef","status":"draft","text":"Demi malam yang diberkati, megah sekali papan nama ini! Semua teknik pemugaran kita ada di dalamnya─cerminan sempurna jati diri kita! Dari rancangan sampai detailnya, semuanya luar biasa!"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_072","src":"f7000e38179ce00f","status":"draft","text":"Papan nama ini bukan hanya akan menarik pelanggan, tapi juga mengingatkanku pada tujuanku untuk meneladani keahlianmu. Tak cukup rasanya terima kasihku."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_073","src":"a839dd1f416af3f5","status":"draft","text":"Dengan ini, akhirnya kita bisa menunjukkan pada Owell bahwa kita sungguh-sungguh."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_100_074","src":"9ad64cf4c5f1a60a","status":"draft","text":"Papan nama ini akan kupasang secepatnya. Perajin lain pasti iri!"}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_074","src":"e26b862609809dfa","status":"draft","text":"Sekarang tinggal menyadarkan Owell akan nilai sejati pemugaran. Untuk itu, ada sesuatu yang mau kutunjukkan padamu."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_075","src":"a06647457f80cda3","status":"draft","text":"Lute ini hadiah dari sang Exarch untuk Master Harig. Sejak dia meninggalkan kami, lute ini tergeletak di sana, rusak dan bisu."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_076","src":"e91d63e36b3055d1","status":"draft","text":"Katanya, ini dulu alat musik bersihir yang kekuatannya sudah lama pudar, tapi nadanya tak berkurang indahnya."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_077","src":"5296b74426385d0b","status":"draft","text":"Master sering memainkan lute ini di kedai, dan Owell dan aku selalu datang mendengarkan. Melihat kami begitu tertarik, dia bahkan mengajari kami."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_078","src":"f6e2b23e69fe4337","status":"draft","text":"Kami menyukai suaranya yang kaya dan menenangkan, dan bukan cuma kami. Setiap kali Master Harig bermain, kedai selalu penuh."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_079","src":"9a8961ce8a57bb75","status":"draft","text":"Seribut apa pun pengunjungnya, begitu akor pertama dipetik, semuanya langsung hening. Musiknya menyentuh mereka, mengisi hati mereka dengan kedamaian, dalam suka maupun duka."}
+{"key":"TEXT_LUCKLA202_03231_RECORDSYSTEM_000_080","src":"9b6a229a2d134888","status":"draft","text":"\\<plip> Namun, setelah Harig menghilang, lute tersebut hanya mengumpulkan debu."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_081","src":"374d60e976ae4d06","status":"draft","text":"Y-Yah, itu karena tak ada yang bisa memugarnya dengan benar selain Master sendiri. Alat musik menuntut keahlian tertinggi. Dulu itu jauh di luar kemampuanku, dan sekarang pun aku merasa belum sanggup."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_082","src":"a70e6968d4660818","status":"draft","text":"Tapi aku harus mencoba. Master takkan mau melihat Owell dan aku bertengkar. Tidak, dia pasti ingin kami bergandengan tangan dan mengabdi pada Crystarium dan warganya."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_083","src":"619965791f9c74f8","status":"draft","text":"Sama seperti bagiku, lute ini menyimpan kenangan manis bagi Owell. Dengan memugarnya, kuharap kita bisa menyentuh hatinya."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_084","src":"2b87904b245e48eb","status":"draft","text":"<split(<string(gstr1)>, ,1)>, kali ini permintaanku bersifat pribadi. Aku butuh bantuanmu agar lute ini bernyanyi lagi."}
+{"key":"TEXT_LUCKLA202_03231_THIUNA_000_085","src":"d32c80f5dc2fea84","status":"draft","text":"Terima kasih. Dukunganmu membesarkan hatiku. Akan kusiapkan pemugarannya, lalu kukabari apa yang kubutuhkan."}
+{"key":"TEXT_LUCKLA202_03231_SYSTEM_000_086","src":"9e7e88c76995ede7","status":"draft","text":"Permintaan berikutnya dari Thiuna akan tersedia setelah kamu mencapai level 78 sebagai carpenter, leatherworker, atau weaver."}
