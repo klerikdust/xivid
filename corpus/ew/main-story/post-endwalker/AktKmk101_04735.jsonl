@@ -1,0 +1,79 @@
+{"key":"TITLE","src":"d818ba3fe21301b9","status":"draft","text":"Kari Perhatian"}
+{"key":"TEXT_AKTKMK101_04735_SEQ_00","src":"84ec0d274365eda1","status":"draft","text":"Mata Varshahn berbinar saat melihatmu."}
+{"key":"TEXT_AKTKMK101_04735_SEQ_01","src":"65aa8dacae95c040","status":"draft","text":"Meski tak sabar ingin kembali ke void dan melanjutkan pencarian kakaknya, Varshahn terpaksa menunggu upaya Y'shtola membuahkan hasil. Saat dia mengaku gelisah karena tak ada kabar baik, Zero muncul─walau hanya berniat mampir sebentar, sebab dia hendak pergi “mengisi ulang aether”. Agak mengejutkan, dia mengajakmu dan sang satrap ikut, dan kalian bertiga pun menuju bazar."}
+{"key":"TEXT_AKTKMK101_04735_SEQ_02","src":"1bd3f44539186d67","status":"draft","text":"Ternyata urusan Zero di bazar adalah membeli bumbu tambahan yang dibutuhkan Mehryde untuk memuaskan selera Zero yang khas. Senang melihat pelanggan tetapnya datang bersama orang lain, sang pedagang gembira berkenalan denganmu dan dengan riang menyarankanmu memilih satu bumbu lagi untuk dicampurkan ke pesanan hari ini."}
+{"key":"TEXT_AKTKMK101_04735_SEQ_03","src":"74ef29f85ae0ad7b","status":"draft","text":"Setelah menimbang lama, kamu menjatuhkan pilihan. Tinggal mencicipinya...dan berdoa semoga lidahmu sanggup menghadapi badai yang akan datang."}
+{"key":"TEXT_AKTKMK101_04735_SEQ_04","src":"4eb46a058b2e3fa4","status":"draft","text":"Puas dengan reaksimu yang heboh, Zero menerima bumbu pilihanmu dan tanpa ragu melangkah ke Mehryde's Meyhane. Tentu dia berharap kamu menyusul, begitu kamu sudah bisa menguasai diri."}
+{"key":"TEXT_AKTKMK101_04735_SEQ_05","src":"077e19f63b8737d6","status":"draft","text":"Dengan restu Zero, Mehryde membuat satu kuali penuh kari yang luar biasa pedas dan menawarkannya kepada seisi meyhane. Korban berjatuhan, tetapi orang-orang tetap menikmati siksaan yang lezat itu. Setelah melihatmu dan Zero menyantap kari, Varshahn mengusulkan mengantar makanan kepada Estinien, yang menurut dugaannya sudah kembali ke kamarnya di Meghaduta."}
+{"key":"TEXT_AKTKMK101_04735_SEQ_06","src":"f60c657075868deb","status":"draft","text":"Masala sudah diantar dan kesalahpahaman sudah dihindari ketika Y'shtola dan Urianger tiba membawa kabar baik. Tampaknya kalian bisa mencapai Golbez dan Azdaja di bulan Thirteenth lewat gerbang yang dibuka dari Mare Lamentorum. Namun membuka gerbang itu bukan perkara kecil, sebab aether dalam jumlah sangat besar harus disalurkan ke bulan lewat Tower of Babil. Banyak sekali yang harus disiapkan untuk menjalankan rencana ini, maka kawan-kawanmu berpencar mengurus tugas masing-masing─Y'shtola ke bulan untuk persiapan, dan Estinien mengawal Nidhana serta serombongan alkemis untuk menemuinya di sana. Urianger ingin kamu membantu menyiapkan kebutuhan lain, yang rinciannya sudah tak sabar dia sampaikan..."}
+{"key":"TEXT_AKTKMK101_04735_TODO_00","src":"69650563080ee545","status":"draft","text":"Bicara dengan Zero."}
+{"key":"TEXT_AKTKMK101_04735_TODO_01","src":"4bdfba6372d848fd","status":"draft","text":"Pilih bumbu."}
+{"key":"TEXT_AKTKMK101_04735_TODO_02","src":"3e1f41212b8707eb","status":"draft","text":"Cicipi bumbu di hadapan Zero."}
+{"key":"TEXT_AKTKMK101_04735_TODO_03","src":"69650563080ee545","status":"draft","text":"Bicara dengan Zero."}
+{"key":"TEXT_AKTKMK101_04735_TODO_04","src":"cd49d9e7bb68d643","status":"draft","text":"Bicara dengan Meghaduta attendant."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_000","src":"9fe798dde04290fb","status":"draft","text":"<split(<string(gstr1)>, ,1)>, senang bertemu denganmu. Apakah kau membawa kabar dari Old Sharlayan?"}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_001","src":"f846eb4e51d78f6c","status":"draft","text":"Kami belum mendengar kabar dari Y'shtola soal upayanya mencari jalan kembali ke void. Harus kuakui, tak adanya kabar membuatku...gelisah."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_002","src":"81a7cec83ad20878","status":"draft","text":"Dan bukan aku saja─Estinien begitu kelebihan tenaga sampai dia membantu melatih prajurit kami tanpa menggerutu sedikit pun."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_003","src":"2ce7eaf9a44a674c","status":"draft","text":"Sedangkan Zero..."}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_005","src":"abe983e2047c8a06","status":"draft","text":"Ada masalah?"}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_006","src":"3e27f40755b12aa2","status":"draft","text":"Tidak, tidak. <split(<string(gstr1)>, ,1)> datang berkunjung, jadi aku sedang menceritakan perkembangan terakhir─atau ketiadaannya."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_100_006","src":"d7926b11e505f7ff","status":"draft","text":"Apakah kau mau pergi?"}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_007","src":"941034cac23c2f47","status":"draft","text":"Ya. Mengisi ulang aether-ku."}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_008","src":"37c0a598b43afa6e","status":"draft","text":"...Kalian mau ikut?"}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_009","src":"3d7bbab9a87006fe","status":"draft","text":"Ajakan yang langka, tapi sangat kusambut! Waktunya juga pas."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_010","src":"ff55b9df4a896c29","status":"draft","text":"Aku sendiri memang berpikir untuk keluar ke kota. Dengan senang hati aku ikut denganmu."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_011","src":"03711b2374556b9f","status":"draft","text":"Kau ikut dengan kami, tentu saja?"}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_012","src":"5690b3e6a088c07a","status":"draft","text":"Ayo, kalau begitu. Aku ada urusan dulu di bazar."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_020","src":"fa6d71db832b08de","status":"draft","text":"Kalau ingin mengukur kemakmuran kota, tak ada cara yang lebih pasti selain mengunjungi bazar dan mengamati orang-orangnya. Ini kupelajari dari Ahewann dan para pendahulunya."}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_025","src":"1b1c16734697923b","status":"draft","text":"Anda datang bersama Nona Zero? Jarang sekali saya melihatnya dengan orang lain!"}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_030","src":"3397c52c5e018267","status":"draft","text":"Aku mau mengambil bumbu lagi. Mehryde menyuruhku begitu sebelum kunjunganku berikutnya."}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_032","src":"b207e8b00284251e","status":"draft","text":"Nona Zero ini tahan pedas sekali, lho. Para Sister tahu kami orang Radz-at-Han gemar makanan pedas, tapi saya ragu ada di antara kami yang bisa menandinginya."}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_033","src":"d8e22ad41154ba6f","status":"draft","text":"Dengan bumbu yang biasa mereka sediakan, meyhane itu tak cukup memuaskannya. Makanya saya senang memasok yang mereka perlukan untuk rasa yang lebih dahsyat!"}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_034","src":"b4d919496791a8ff","status":"draft","text":"Nah, karena keragaman adalah <italic(1)>bumbu<italic(0)> kehidupan, mungkin Anda mau memilih satu tambahan untuk dicampurkan ke pesanan Nona Zero yang biasa?"}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_035","src":"993e90aa019a432a","status":"draft","text":"Biar tidak membosankan! Bagaimana?"}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_036","src":"ed02e7a07c60e547","status":"draft","text":"Aku tak keberatan. Kurasa kau jauh lebih bisa menghargai kehalusan rasa makanan dunia ini daripada aku."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_040","src":"128b3ee55d9ce017","status":"draft","text":"Pilihan yang mengesankan. Tak akan kautemukan yang lebih lengkap atau lebih bagus di seluruh dunia."}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_045","src":"c60416d165f5b57d","status":"draft","text":"Asalkan menggigit, aku tak peduli apa yang kaupilih."}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_050","src":"2e2503d368cd1d71","status":"draft","text":"Silakan cicipi bumbunya, tapi ingat, yang saya sarankan untuk Nona Zero ini <italic(1)>dahsyat<italic(0)>!"}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_060","src":"c38e0564b1002238","status":"draft","text":"Beraneka bumbu berwarna-warni mengintip dari dalam karung goni."}
+{"key":"TEXT_AKTKMK101_04735_Q1_000_000","src":"ae3cfa4822580178","status":"draft","text":"Mana yang akan kamu pertimbangkan?"}
+{"key":"TEXT_AKTKMK101_04735_A1_000_001","src":"c7e95e2d4179ea44","status":"draft","text":"Bubuk merah tua yang berkilau."}
+{"key":"TEXT_AKTKMK101_04735_A1_000_002","src":"64c1ab75ca48b4c4","status":"draft","text":"Butiran hitam yang harum."}
+{"key":"TEXT_AKTKMK101_04735_A1_000_003","src":"c0f62f6fdafa7b85","status":"draft","text":"Kulit biji merah yang mungil."}
+{"key":"TEXT_AKTKMK101_04735_A1_000_004","src":"9b7f0f5687eeed5a","status":"draft","text":"Serpihan kuning yang kasar."}
+{"key":"TEXT_AKTKMK101_04735_A1_000_005","src":"7bb8184155cd76aa","status":"draft","text":"Tidak jadi."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_061","src":"bcf2ada4293a7f71","status":"draft","text":"Merahnya menyala; melihat bubuk ini saja sudah terasa pedas. Kalau dimakan, mungkin akan membuatmu bermandi keringat."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_062","src":"6b2aefcdc02da87e","status":"draft","text":"Aroma butiran ini tajam tetapi menggoda, menggelitik hidungmu. Bisa dibayangkan ia memberi sentuhan yang menggugah selera pada masakan."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_063","src":"46fbc19d31cdacf8","status":"draft","text":"Kulit biji mungil ini beraroma seperti jeruk. Mungkin akan memberi rasa segar yang menggigit pada masakan."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_064","src":"63a7d3d94789d918","status":"draft","text":"Serpihan ini tampaknya diparut dari akar yang tebal. Aromanya yang tajam menjanjikan rasa yang menyengat."}
+{"key":"TEXT_AKTKMK101_04735_Q1_000_065","src":"5b219f71402f312a","status":"draft","text":"Pilih bumbu ini?"}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_067","src":"ad005cc323fb8dd8","status":"draft","text":"Ah, pilihan yang bagus. Tapi jangan cuma percaya kata saya─ini, silakan cicipi!"}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_068","src":"bd8109515fd19d26","status":"draft","text":"Zero mungkin ingin melihat reaksimu. Sebaiknya cicipi bumbunya di hadapannya."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_070","src":"932beebf15b7700f","status":"draft","text":"Kurasa tak perlu kuingatkan, tapi hati-hati jangan mengambil terlalu banyak sekaligus..."}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_075","src":"8a0a68ff967e4a16","status":"draft","text":"Jadi?"}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_080","src":"424f3f49cba831fe","status":"draft","text":"Ayo, silakan! Cicipi dan rasakan sendiri."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_090","src":"bd8109515fd19d26","status":"draft","text":"Zero mungkin ingin melihat reaksimu. Sebaiknya cicipi bumbunya di hadapannya."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_091","src":"87c97463592cea91","status":"draft","text":"Dengan ragu-ragu kamu menaruh sedikit bumbu di lidahmu..."}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_092","src":"b0a24c73bd077134","status":"draft","text":"Kobaran api melahap mulutmu!"}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_093","src":"54e483ac34cf9324","status":"draft","text":"Panas yang kuat dan harum memenuhi hidungmu!"}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_094","src":"59bb13f83f60e3c5","status":"draft","text":"Rasa kebas yang menggelitik dan masam mencengkeram mulutmu!"}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_095","src":"3ca8dc6bc850dc4d","status":"draft","text":"Sengatan api menjalar ke seluruh tubuhmu!"}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_096","src":"a2cb3b852cc95e7a","status":"draft","text":"Reaksimu sudah menjelaskan semuanya."}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_100_096","src":"9155a36f114ae60a","status":"draft","text":"Kalau begitu, ini cukup."}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_097","src":"605bbf91c3c9f4f9","status":"draft","text":"Selalu senang melayani Anda, Nona Zero! Dan titip salam untuk Mehryde."}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_100","src":"2686ad0823915b86","status":"draft","text":"Aku senang melihat Zero sudah menjadi pelanggan tetap di sini, sampai-sampai dia membawa bumbunya sendiri."}
+{"key":"TEXT_AKTKMK101_04735_SPICEMERCHANT04735_000_105","src":"7af22cb2f9040e13","status":"draft","text":"Titip salam untuk Mehryde!"}
+{"key":"TEXT_AKTKMK101_04735_MEHRYDE_000_110","src":"0d15143ffd546c5c","status":"draft","text":"Selamat datang di Mehryde's Meyhane!"}
+{"key":"TEXT_AKTKMK101_04735_SYSTEM_000_115","src":"88cf21223262c9e8","status":"draft","text":"Kari pedas itu membuat wajahmu agak memerah dan jantungmu berdebar. Apa pun tantangan yang menanti, kamu siap menghadapinya langsung─dengan membara!"}
+{"key":"TEXT_AKTKMK101_04735_VARSHAHN_000_120","src":"53ffededdb572e11","status":"draft","text":"Aku tak menyangka begitu banyak yang menerima tantangan ini, tapi aku senang melihat semua orang menikmatinya."}
+{"key":"TEXT_AKTKMK101_04735_MYSTERIOUSPERSON_000_125","src":"4cb3dd8c58edea3b","status":"draft","text":"Aku puas."}
+{"key":"TEXT_AKTKMK101_04735_MEHRYDE_000_130","src":"92439118789c3dfe","status":"draft","text":"Wah, ternyata acaranya seru sekali! Saya yakin kabar tentang kari istimewa Zero akan menarik lebih banyak pengunjung ke tempat kami."}
+{"key":"TEXT_AKTKMK101_04735_MIHLEEL_000_135","src":"ef707629dfb3ce08","status":"draft","text":"Kari yang luar biasa! Saya harus mencoba semangkuk juga─kalau keberanian saya sudah terkumpul!"}
+{"key":"TEXT_AKTKMK101_04735_RHULMEIRA_000_140","src":"e994c0d18a5cdcde","status":"draft","text":"Pengunjung kita hari ini nekat-nekat. Beberapa gelas minuman memang bisa membuat orang begitu. Entah untung atau rugi..."}
+{"key":"TEXT_AKTKMK101_04735_ARDARACA_000_145","src":"20e264df90e18b71","status":"draft","text":"Kau pengelana, ya? Hei, aku bukan pemalas. Aku cuma sedang memulihkan diri dari malapetaka berapi itu, mengerti kan."}
+{"key":"TEXT_AKTKMK101_04735_DARFIYE_000_150","src":"8715e349d4bf9eb2","status":"draft","text":"Minum, joget, dan kari yang enaknya kelewatan! Di Radz-at-Han tak mungkin ada yang lebih nikmat dari ini!"}
+{"key":"TEXT_AKTKMK101_04735_HANNISHMAN04735B_000_155","src":"66e55b0a4629e108","status":"draft","text":"Demi para Sister, kukira kari itu akan jadi ajalku. Aku...aku harus memakannya lagi."}
+{"key":"TEXT_AKTKMK101_04735_HANNISHMAN04735A_000_160","src":"c0d90ed0f4a40367","status":"draft","text":"Aduh, hidungku... Masih perih..."}
+{"key":"TEXT_AKTKMK101_04735_EGHADUTAEMPLOYEE_000_180","src":"dfdbca16342fc231","status":"draft","text":"Selamat datang kembali."}
+{"key":"TEXT_AKTKMK101_04735_EGHADUTAEMPLOYEE_000_181","src":"bbd8e9ab48662e47","status":"draft","text":"Tuan Estinien? Ya, beliau sudah kembali ke kamarnya. Dengan senang hati saya antar Anda."}
+{"key":"TEXT_AKTKMK101_04735_Q2_000_182","src":"42dbccf348ebc35a","status":"draft","text":"Menuju kamar Estinien?"}

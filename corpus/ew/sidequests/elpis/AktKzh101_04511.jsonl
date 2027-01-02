@@ -1,0 +1,33 @@
+{"key":"TITLE","src":"98a208ac772e6f0a","status":"draft","text":" Tamu yang Dinanti"}
+{"key":"TEXT_AKTKZH101_04511_SEQ_00","src":"a7d72dfcbed96418","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Maira tampak agak gelisah."}
+{"key":"TEXT_AKTKZH101_04511_SEQ_01","src":"58f34ac8fb851df4","status":"draft","text":"Setelah tahu kamu ternyata bukan pembawa pesan dari tamu yang ditunggunya, Maira memintamu melacak tamu itu. Soal di mana kamu harus mencari tamu bernama “Kleon” ini, Maira hanya menunjuk samar ke arah Zephyrneus di selatan.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_AKTKZH101_04511_SEQ_02","src":"4ca655ec360148ae","status":"draft","text":"Kamu menyelamatkan seorang pria yang kamu kira adalah Kleon, tamu yang ditunggu Maira. Dia berdiri di tempat kamu menemukannya, dengan wajah kaget bercampur rasa terima kasih..."}
+{"key":"TEXT_AKTKZH101_04511_SEQ_03","src":"9d5d76906e51a104","status":"draft","text":"Kamu bicara dengan pria itu dan memastikan bahwa dia memang “Kleon” yang kamu cari. Kembalilah bersamanya kepada Maira yang sedang menunggu."}
+{"key":"TEXT_AKTKZH101_04511_SEQ_04","src":"bc6338842d3b025e","status":"draft","text":"Maira akhirnya bertemu dengan Kleon, dan mereka membicarakan alasan kunjungannya: rupanya tamu dari Amaurot itu khawatir apakah konsep-konsep yang didaftarkannya layak dilepas ke alam bebas. Terkesan oleh kehebatanmu bertarung saat menyelamatkannya, Kleon berkeras agar kamu ikut menilai keadaan “anak-anaknya”."}
+{"key":"TEXT_AKTKZH101_04511_TODO_00","src":"560efb8056cc0183","status":"draft","text":"Temukan Kleon, dan kalahkan monster yang mengancamnya."}
+{"key":"TEXT_AKTKZH101_04511_TODO_01","src":"b48b86f95e7407e4","status":"draft","text":"Bicara dengan Kleon."}
+{"key":"TEXT_AKTKZH101_04511_TODO_02","src":"7b187a11acfadb61","status":"draft","text":"Bicara dengan Maira."}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_000","src":"a5e0df34c265bb34","status":"draft","text":"Wah, gawat juga ini. Apa yang harus ku─hm?"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_001","src":"15a10beb2b9d402f","status":"draft","text":"Tolong katakan kau datang membawa pesan dari Kleon. Kau <italic(1)>memang<italic(0)> familiar, 'kan?"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_002","src":"6df62c7b391762e1","status":"draft","text":"Familiar Azem!? Oh, dan aku suka namanya...“<split(<string(gstr1)>, ,1)>”!"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_003","src":"f2c83c93a0f43c84","status":"draft","text":"Tapi kalau kau milik Azem, lalu apa yang terjadi dengan tamu kami dari Amaurot? Mestinya dia sudah tiba sejak tadi."}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_004","src":"a163428430577271","status":"draft","text":"Satwa yang kami teliti sudah terbiasa dengan pengamat yang lama tinggal di sini, tapi kalau ada orang luar yang berkunjung ke Elpis, reaksinya agak sulit ditebak...dan kadang ganas!"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_005","src":"73092f95570f3364","status":"draft","text":"Maukah kau berbaik hati melacak Kleon dan memastikan dia tak celaka? Tamu tak memakai topeng, jadi mestinya dia mudah dikenali!"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_006","src":"feba348dc0d5353a","status":"draft","text":"Dan kalau kau kebetulan menemukannya sedang dicabik-cabik, kau kuizinkan menghabisi subjek yang bersalah. Keselamatan nomor satu!"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_010","src":"1d2a7aacc76cc29a","status":"draft","text":"Aku akan tetap di sini dan mencari di sekitar, kalau-kalau tamu kami tiba sementara itu. Tolong arahkan dia kemari kalau kau yang lebih dulu menemukannya."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_020","src":"ed69ec0e23e77a42","status":"draft","text":"Terima kasih sudah mengambil tindakan! Aku tak yakin apakah sopan membinasakan makhluk yang sedang diamati..."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_021","src":"ab037caa429bd539","status":"draft","text":"Aku Kleon, baru saja tiba dari Amaurot. Kurasa Maira yang mengirimmu menjemputku?"}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_022","src":"47f025e70c55148e","status":"draft","text":"Begitu. Nah, sebaiknya jangan kita buat dia menunggu lebih lama. Jangan takut─aku tak akan mengusik penghuni setempat lagi!"}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_030","src":"406e275c99bbe869","status":"draft","text":"Ini Maira, ya?"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_040","src":"5bbf14888e1345de","status":"draft","text":"<split(<string(gstr1)>, ,1)>, terima kasih sudah menjaga keselamatan tamu kami."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_041","src":"3cc349dc4a12b4e2","status":"draft","text":"Benar, keraguanku bertindak pasti berakhir buruk kalau utusanmu tak ada di sana untuk melindungiku."}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_042","src":"d2818eae81062818","status":"draft","text":"Dan aku sungguh lega dia ada di sana. Nah, mari kita ke urusan hari ini. Kudengar kau punya kekhawatiran soal ciptaan pribadimu..."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_043","src":"949f0b4873ee1236","status":"draft","text":"Ya. Meski malu mengakuinya, aku khawatir konsep-konsep yang kudaftarkan ke Bureau of the Architect mungkin tak layak dilepas ke alam bebas."}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_044","src":"1c69a1a4de6e2083","status":"draft","text":"Oh, kau tak perlu malu. Kau bukan tamu pertama yang mengaku berat membantu “anak-anaknya” meninggalkan sarang."}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_045","src":"13166da23e37dc28","status":"draft","text":"Kita bisa menengok mereka sekarang juga, kalau kau mau?"}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_046","src":"0dd806e59c58f27c","status":"draft","text":"Aku mau sekali, tapi aku punya satu permintaan..."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_047","src":"bd84ff2582105980","status":"draft","text":"Waktu kau menerjang menyelamatkanku dari hewan buas itu, aku disuguhi kehebatan bertarung yang mengesankan."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_048","src":"16f2f1b49a74ba18","status":"draft","text":"Makhluk dengan kekuatan dan naluri sepertimu adalah calon yang sempurna untuk menilai mutu ciptaan-ciptaan sederhanaku!"}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_049","src":"e9662ed9680e3161","status":"draft","text":"Pokoknya kau harus ikut kami!"}
+{"key":"TEXT_AKTKZH101_04511_MAIRA_000_050","src":"57097e9f4b463532","status":"draft","text":"Gagasan yang menarik sekali... Ya, aku sepenuhnya setuju dengan penilaianmu."}
+{"key":"TEXT_AKTKZH101_04511_KLEON_000_051","src":"5686a643635ef4b3","status":"draft","text":"Kalau begitu, kita pergi bersama-sama. Kapan pun kau siap, <split(<string(gstr1)>, ,1)>!"}

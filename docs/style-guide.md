@@ -146,6 +146,24 @@ Narration is neutral. Characters speak in their own style. Names stay in English
 | Fourchenault | saya (*aku* to his children) | Anda (*kau*) | Cold, learned politician. The twins say *Ayah* |
 | Grenoldt, Chora-Zoi, Mowen | aku; saya; saya | kau; Anda; Anda | Rough smith, *nggak*; excited young crafter; courteous merchant, *Nyonya Mowen* |
 | Tyr Marn, Aenc Daen | aku | kau | Scheming nu mou; fae storyteller who mocks and rhymes |
+| **Endwalker** | | | |
+| Venat | aku | kau | Warm, curious wanderer who asks more than she says. As Hydaelyn *engkau*, solemn and tender |
+| Meteion | aku | kamu | Small, simple, joyful, in broken sentences. The other Meteia and the Endsinger: *kami*, *kalian*, flat and despairing |
+| Hermes, Fandaniel | aku | kau | Gentle, troubled scholar; giddy, mocking nihilist |
+| Emet-Selch and Hythlodaeus in Elpis | aku | kau | Proud, grumbling, easily teased; light and amused |
+| Themis, Erichthonios, Lahabrea, Athena | aku | kau | Composed boy; earnest warder; cold and exact; silky and mad (*putraku*) |
+| Vrtra, Varshahn | aku | kau; *engkau* where the English says *thou* | Deep, gentle guardian; a wise ruler in a boy's shape |
+| Officials and alchemists of Radz-at-Han | saya | Anda | Courteous. Nidhana warm and motherly |
+| Matsya | aku | kau (saya / Anda to people of rank) | Timid, good-hearted fisherman who grows brave |
+| Jullus, Quintus | aku | kau | Bitter young soldier; cold, broken legatus |
+| Ameliance | aku | kamu | Tender and elegant. The twins say *Ibu* |
+| Erenville | aku | kau | Dry, unsmiling gleaner |
+| Loporrits | aku | kamu, kalian | Eager, chatty, literal-minded; *nggak* is allowed |
+| Omicrons, N-7000, Stigma-4 | unit ini | kau | Machine reports: *\<drrr>*, *Analisis selesai* |
+| Zero, Golbez | aku | kau | Flat and blunt, few words; solemn and tragic |
+| Dragons and Ea of Ultima Thule | aku | engkau; kau | Archaic; detached and weary |
+| Professors of the Studium | saya | Anda | Learned. Students aku / kau |
+| Island mammets | saya | Anda | Cheerful, dutiful servants |
 | **Later quests in Ishgard** | | | |
 | Myste | aku | kau | Gentle, sad boy |
 | Radovan, Sophie | aku | kau | Gruff, tired mercenary; quick, stubborn girl |

@@ -1,0 +1,101 @@
+{"key":"TITLE","src":"7b3ecb4814190358","status":"draft","text":"Ditemani Para Dewa"}
+{"key":"TEXT_AKTKEA202_04667_SEQ_00","src":"38ce907ccc19a7d0","status":"draft","text":"Menphina nyaris melompat-lompat karena tak sabar berangkat."}
+{"key":"TEXT_AKTKEA202_04667_SEQ_01","src":"43a93731a430bf45","status":"draft","text":"Didesak Menphina yang tak sabaran, rombongan kalian yang beraneka ragam berangkat menuju tanda the Twelve bagian kalian. Yang pertama adalah tanda Thaliak, yang menghadap Silvertear Lake di tempat bernama Rathefrost."}
+{"key":"TEXT_AKTKEA202_04667_SEQ_02","src":"d01b48808b770506","status":"draft","text":"Setibanya di batu Thaliak, kamu segera merekam keterangan di dalamnya ke alatmu. Menphina dan Halone lalu bercerita tentang batu-batu itu: semuanya tercipta karena cinta manusia kepada dewa, dan cinta dewa kepada bintang ini. Setelah urusan di tempat pertama selesai, kalian berangkat ke tujuan berikutnya─tanda Halone, di Fury's Gaze, Coerthas Central Highlands."}
+{"key":"TEXT_AKTKEA202_04667_SEQ_03","src":"fcc06f1a05000dfa","status":"draft","text":"Selagi Deryk mengambil keterangan dari batu Halone, kamu menceritakan kepada kedua dewi apa yang kamu ketahui tentang pemujaan sang Fury. Dengan penuh semangat, Menphina lalu mendahului rombongan menuju tanda ketiga dan terakhir─tandanya sendiri, di dekat tebing sebelah barat Steel Vigil."}
+{"key":"TEXT_AKTKEA202_04667_SEQ_04","src":"f4fec791a11a362b","status":"draft","text":"Saat mendekati tanda sang Lover, kalian bertemu seorang lelaki yang hendak beranjak dari sana. Ternyata dia mantan anggota Lambs of Dalamud, sekte kiamat yang muncul sebelum Calamity. Meski tak sepaham dengan fanatisme rekan-rekannya, dia ikut menderita akibat pembunuhan yang mereka lakukan, dan kehilangan kepercayaan pada imannya. Namun berkat kata-kata Deryk yang menuntunnya, dia menemukan harapan baru di tengah keputusasaan."}
+{"key":"TEXT_AKTKEA202_04667_SEQ_05","src":"267124e1d1fa3432","status":"draft","text":"Atas permintaan Deryk, kamu mengambil keterangan dari batu terakhir. Menphina lalu mencurahkan isi hatinya tentang iman manusia kepada para dewa. Para dewa tak ingin mendatangkan duka bagi manusia, katanya, tetapi mereka menjadi seperti ini karena orang-orang yang percaya kepada mereka. Dan meski mereka tidak mahakuasa, dia meyakinkanmu bahwa doa manusia selalu didengar."}
+{"key":"TEXT_AKTKEA202_04667_TODO_00","src":"ab6084d80910f46d","status":"draft","text":"Bicara dengan Deryk di Rathefrost."}
+{"key":"TEXT_AKTKEA202_04667_TODO_01","src":"25fceb3cd871be8c","status":"draft","text":"Bicara dengan Deryk di Fury's Gaze."}
+{"key":"TEXT_AKTKEA202_04667_TODO_02","src":"416d3c649aec34f7","status":"draft","text":"Cari Menphina."}
+{"key":"TEXT_AKTKEA202_04667_TODO_03","src":"355ee0c766efe351","status":"draft","text":"Bicara dengan Deryk."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_000","src":"6b747aa7c9fb00ec","status":"draft","text":"\\<menghela napas> Benar-benar semaunya sendiri..."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_005","src":"5e156ef08152f656","status":"draft","text":"Menphina itu menawan, bukan? Kami semua menganggapnya adik bungsu kami."}
+{"key":"TEXT_AKTKEA202_04667_BABYOPOOPO_000_010","src":"9dbe710e1a6e5491","status":"draft","text":"Uk! Uk!"}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_020","src":"8af01057d2ded52b","status":"draft","text":"Nah, tunggu apa lagi? Ayo segera kita cari tanda-tandanya!"}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_021","src":"977fdf9a30f00538","status":"draft","text":"Ya, ya... Tak perlu terburu-buru."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_100_021","src":"83ff05ec10d40220","status":"draft","text":"Mari kita berangkat, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_022","src":"e3b08c1dc7742aa6","status":"draft","text":"Tanda terdekat milik Thaliak, di luar sini, di Mor Dhona. Kalau tak salah ingat, letaknya menghadap danau di tempat bernama Rathefrost."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_025","src":"05ff19ad674e7581","status":"draft","text":"Memang inilah tempatnya."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_026","src":"5d2b67df2540ddfc","status":"draft","text":"Engkau suka bepergian, <split(<string(gstr1)>, ,1)>? Aku <italic(1)>senang sekali<italic(0)>, dan bukan semata-mata demi perjalanannya."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_027","src":"df7f2e78222a1b12","status":"draft","text":"Sebab itulah cara penting untuk menjalankan salah satu tugas utama kami─menyelami hati makhluk fana."}
+{"key":"TEXT_AKTKEA202_04667_BABYOPOOPO_000_028","src":"803a610d41ca6730","status":"draft","text":"Uk..."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_030","src":"c1b26f6a1cd1560e","status":"draft","text":"Nah, kita harus mengacungkan alatnya ke batu itu. Maukah kau yang melakukannya di sini, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_AKTKEA202_04667_SYSTEM_000_031","src":"657dae0a42c299e7","status":"draft","text":"Alat itu bergetar cepat!"}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_032","src":"2f575f6184e99a3e","status":"draft","text":"Selesai. Keterangan di dalam batu itu telah terukir."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_033","src":"8eff56027902cbb7","status":"draft","text":"Seperti kata Althyk, batu-batu ini abadi. Apa pun bentuknya, di mana pun letaknya, hakikatnya tak berubah."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_034","src":"f6ac9382c596b1d7","status":"draft","text":"Bersama monumen di Omphalos, mereka tetap sama sejak zaman purba."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_035","src":"f0a6136a7aa505c6","status":"draft","text":"Cinta manusia kepada kami, dan cinta kami kepada bintang ini, itulah yang mendorong kami menciptakan monumen dan batu-batu itu."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_036","src":"934a818c709160ab","status":"draft","text":"Dan meski manusia tak tahu kebenaran tentang batu itu, mereka memanjatkan doa kepadanya."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_100_036","src":"abbc985d615bf1ba","status":"draft","text":"Perbuatan itu adalah perwujudan ikatan kalian dengan kami."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_110_036","src":"acc31c3902569574","status":"draft","text":"Sedangkan batu-batu itu perwujudan ikatan kami dengan bintang ini."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_037","src":"4cc7263f64bb7662","status":"draft","text":"Jadi, dengan berdoa kepada batu itu, kalian sebenarnya memupuk ikatan antara kalian, kami, <italic(1)>dan<italic(0)> bintang ini! Indah, bukan?"}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_038","src":"117884cc96887284","status":"draft","text":"Ehem. Kami menghargai semangat kalian bercerita, tapi mungkin sebaiknya sebagian disimpan untuk tujuan berikutnya."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_039","src":"a60c619d86865c59","status":"draft","text":"Kalau terlalu lama di satu tempat, bisa-bisa kita terlambat berkumpul dengan yang lain."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_040","src":"bec18a2dc09ae8e8","status":"draft","text":"Kalau begitu, mari ke Coerthas Central Highlands. Di Fury's Gaze, tandaku sendiri menanti."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_050","src":"1e331f5ffe65899c","status":"draft","text":"Di negeri ini, tempat iman manusia kepadaku begitu kuat, mau tak mau semangatku terangkat."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_055","src":"490e32c1de6d8a04","status":"draft","text":"Tiada yang menyamai bepergian bersama teman yang menyenangkan, bukankah begitu?"}
+{"key":"TEXT_AKTKEA202_04667_BABYOPOOPO_000_060","src":"588001a4b2803573","status":"draft","text":"U-Uk! U-Uk!"}
+{"key":"TEXT_AKTKEA202_04667_SYSTEM_000_060","src":"948ffc5922ab465a","status":"draft","text":"Bayi opo-opo itu menggigil hebat kedinginan..."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_070","src":"0bc4279b44e358c4","status":"draft","text":"Itu dia─tanda sang Fury."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_071","src":"ca842a653fd45de9","status":"draft","text":"Tak pantas membebanimu terus-menerus. Kali ini biar aku yang mengambil keterangannya."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_072","src":"cafa3bc820a8b2ee","status":"draft","text":"Kalau diingat-ingat, Halone, seribu tahun belakangan ini kau jadi jauh lebih gagah. Patung di Surga Es juga bertambah banyak..."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_073","src":"115e23ec965ee3b1","status":"draft","text":"Ooh, aku jadi dapat ide! <split(<string(gstr1)>, ,1)>─kali ini aku ingin <italic(1)>engkau<italic(0)> yang bercerita, apa yang engkau tahu tentang pemujaan Halone."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_074","src":"32776136f9ccf02e","status":"draft","text":"Pasti menarik mendengar bagaimana manusia memandangnya dari sudut pandangmu!"}
+{"key":"TEXT_AKTKEA202_04667_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKEA202_04667_A1_000_001","src":"47649a2f75c9d5a9","status":"draft","text":"Ishgardian Orthodox Church adalah jantung iman kepada sang Fury."}
+{"key":"TEXT_AKTKEA202_04667_A1_000_002","src":"162cfcd714a26f86","status":"draft","text":"Nama Halone sering diserukan dalam pertempuran."}
+{"key":"TEXT_AKTKEA202_04667_A1_000_003","src":"1f03342c09d6acf7","status":"draft","text":"Gereja kembali ke akarnya, dan mulai memisahkan diri dari negara."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_100_074","src":"852fc0640d6f71fc","status":"draft","text":"Ah, ya. Doa umat memang membara, dan lewat gereja doa itu berkembang─perubahan yang kurasakan dengan segenap diriku."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_110_074","src":"aa6c9573899d9fc8","status":"draft","text":"Ah, ya. Selalu kurasakan hasrat umat yang membara untuk menjadi kuat, agar dapat melindungi apa yang mereka sayangi."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_120_074","src":"223bdef3b64af5b0","status":"draft","text":"Ah, jadi iman umat terus berkembang. Kalian manusia selalu bergerak, melangkah maju tanpa bisa dihentikan. Sifat yang kukagumi."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_075","src":"309910946a77f72d","status":"draft","text":"Wah, menarik sekali! Sungguh menyenangkan mendengarnya langsung dari makhluk fana."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_100_075","src":"669a8cc6ab43dfb6","status":"draft","text":"Tetapi...sebesar apa pun cinta Halone kepada anak-anaknya, dia risau melihat mereka berperang dengan para naga. Melihat mereka yang berbagi bintang ini saling menumpahkan darah."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_076","src":"339b8b4d7b7ad538","status":"draft","text":"Kau tahu betul, Menphina, bukan hak kita menghakimi iman makhluk fana."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_100_076","src":"305bc24c059e87f0","status":"draft","text":"Sekalipun kita memberi mereka pertolongan, kita harus menahan diri dari mencampuri urusan mereka."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_077","src":"74b2da59bc9453e5","status":"draft","text":"Agar tiada keraguan: iman manusia kepada kami adalah milik manusia semata."}
+{"key":"TEXT_AKTKEA202_04667_HALONE_100_077","src":"5cab21bf84192aaa","status":"draft","text":"Lewat doa kalianlah wujud kami menjadi seperti yang dibutuhkan."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_078","src":"d2ce12772df70e5a","status":"draft","text":"Maaf membuat kalian menunggu."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_079","src":"a5191d897ddaef14","status":"draft","text":"Keterangannya sudah didapat? Bagus. Ayo lanjut ke tanda berikutnya─tandaku!"}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_080","src":"ddfc4d62dd093a3e","status":"draft","text":"Seingatku, letaknya dekat Steel Vigil, di tebing sebelah barat pintu masuknya. Ikuti aku!"}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_090","src":"35ad9a35a7254736","status":"draft","text":"Wah, kita cepat sekali, ya? Tandaku ada tepat di depan. Mari tunggu yang lain, lalu jalan lagi bersama."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_100","src":"e41fc4380e4d3f98","status":"draft","text":"Oh, lihat, ada yang sedang berdoa. Hehe, senangnya melihat salah satu anakku yang setia!"}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_101","src":"289d2accfbe11315","status":"draft","text":"(-Red-robed Man-)Wahai dewi yang pemurah... Lepaskanlah aku dari derita ini, kumohon. Selamatkanlah jiwaku..."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_102","src":"930feb3c1c61bd5b","status":"draft","text":"(-Red-robed Man-)K-Kau! Kau yang dulu memburu Lambs of Dalamud!"}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_103","src":"5d0b523b1bc3b342","status":"draft","text":"(-Red-robed Man-)Sudah kuduga─kau takkan berhenti sebelum kami semua dihabisi. Dan sekarang giliranku... Ah, jadi inilah kehendak-Nya..."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_104","src":"bda7226b69f46af2","status":"draft","text":"Lambs of Dalamud..."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_105","src":"de34c599321da287","status":"draft","text":"Sekte yang muncul sebelum Seventh Umbral Calamity, bukan? Atas nama iman, mereka menculik dan mengorbankan orang-orang tak berdosa, dan tak takut mati."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_106","src":"71d29b5fb0907f29","status":"draft","text":"Aku tak pernah berbuat kejahatan, sumpah! Menphina saksiku!"}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_107","src":"f4eeb969e6a11bac","status":"draft","text":"Awalnya, kami hanya berdoa kepada bulan kembar─agar Dalamud kelak menggembalakan jiwa kami ke pangkuan majikan-Nya."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_108","src":"81448a2b4c250310","status":"draft","text":"Tapi semuanya berubah ketika Dalamud mulai memerah. Makin banyak dari kami yang percaya Dialah juru selamat kami. Bahwa kami harus membuktikan kesetiaan dengan nyawa, atau menderita dalam kutukan abadi..."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_109","src":"5b3ce29c536e9f94","status":"draft","text":"Jadi begitu caranya kelompokmu menjadi fanatik, dan akhirnya dicap sekte berbahaya."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_110","src":"255b198101e07125","status":"draft","text":"Dan kemudian, kurasa, kaulah yang ditugasi memburu mereka."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_111","src":"4b657202b8bf76a1","status":"draft","text":"Dulu aku pedagang di Ul'dah. Tapi aku ini penakut, sulit bagiku bertahan di dunia yang sekejam itu."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_112","src":"beb05a5916ca82c1","status":"draft","text":"Karena itulah aku berpaling kepada Menphina. Aku ingin berteduh dalam penerimaan-Nya yang lembut, dan mendapat keberanian dari anjing-Nya yang kuat dan setia. Merekalah penghiburku─satu-satunya cara aku bisa berdamai dengan diriku."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_113","src":"7b4451d223bc71d7","status":"draft","text":"Tapi semua itu dirampas dariku! Oleh rekan-rekanku yang melakukan perbuatan keji itu, dan oleh mereka yang mencaciku sebagai bagian darinya! Mereka merampasnya!"}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_114","src":"b79ed1437f04055b","status":"draft","text":"K-Kau kuat, 'kan? Lepaskan aku dari ini, kumohon! Hakimi aku, dan tunjukkan jalannya!"}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_115","src":"533f2fb35130994b","status":"draft","text":"\\<terisak> Aku sudah tak sanggup lagi... Apa gunanya dewi yang tak bisa kulihat, yang tak memberiku setetes pun pertolongan, sebanyak apa pun aku berdoa?"}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_116","src":"860c587443cfb178","status":"draft","text":"...Jangan mencari pada manusia apa yang kaucari pada dewa."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_117","src":"504f164f7c9ec03d","status":"draft","text":"Sekuat apa pun orang ini, dia tetap manusia fana. Sama sepertimu, dia terbuat dari darah dan daging, dan punya kehendaknya sendiri. Tak lebih, tak kurang."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_118","src":"5368ef34ad4c5b2c","status":"draft","text":"Tak ada gunanya meninggikan orang lain sambil merendahkan dirimu. Kau adalah dirimu sendiri, dengan jalanmu sendiri. Sekalipun keputusasaan menguasaimu, kau ada di sini sekarang, dan dalam hal itu kau tak berbeda dari orang ini."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_119","src":"1da2e978e9e89ad8","status":"draft","text":"Jadi percayalah, semuanya akan baik-baik saja. Jagalah imanmu kepada Menphina─percayalah pada cinta dan kemurahan-Nya─dan kau pasti akan belajar mencintai orang lain, juga dirimu sendiri."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_120","src":"eb5f4e28fcffaa71","status":"draft","text":"Maafkan luapan perasaanku yang memalukan tadi... Aku merasa tersesat, dan semua kepedihanku tumpah begitu saja."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_121","src":"29b78ad34ee88652","status":"draft","text":"Aku yakin Menphina sendiri yang membawa kalian kemari. Untuk menyemangati dan menuntunku. Akan kucamkan kata-katamu, dan kucoba mencari jalan baru."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_122","src":"0eb27a3986d9708b","status":"draft","text":"Kalau kau merasa tersesat lagi─mengembaralah. Lihat apa yang ada di luar sana. Pelajari bagaimana orang lain hidup dan berpikir. Kau pasti akan menemukan jalanmu."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_123","src":"882774b4a6a9b9d9","status":"draft","text":"Semoga berkah menyertaimu di jalan yang terbentang, anakku sayang."}
+{"key":"TEXT_AKTKEA202_04667_REDROBEMAN04668_000_124","src":"f7c01411df3e1f34","status":"draft","text":"Apa kau bilang sesuatu?"}
+{"key":"TEXT_AKTKEA202_04667_HALONE_000_130","src":"a4fc5ff07a50a488","status":"draft","text":"Iman kalian kepada kami bisa melukai, bisa pula menyembuhkan, tetapi jangan pernah lupa: iman itu milik manusia, dan hanya milik manusia."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_135","src":"82e54b7fc44d058a","status":"draft","text":"Anak itu akan baik-baik saja, aku yakin."}
+{"key":"TEXT_AKTKEA202_04667_BABYOPOOPO_000_140","src":"adbc9e8eb0db1164","status":"draft","text":"Uk?"}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_149","src":"553e59579224887d","status":"draft","text":"\\<menghela napas> Memang tak diminta, tapi aku tak menyesal mengatakannya. Dia perlu mendengarnya."}
+{"key":"TEXT_AKTKEA202_04667_DERYK_000_150","src":"221cfa78f04f6ab3","status":"draft","text":"Nah, ayo, <split(<string(gstr1)>, ,1)>. Kali ini giliranmu mengambil keterangannya."}
+{"key":"TEXT_AKTKEA202_04667_SYSTEM_000_151","src":"657dae0a42c299e7","status":"draft","text":"Alat itu bergetar cepat!"}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_152","src":"c60a4be6d22133de","status":"draft","text":"Maafkan aku, <split(<string(gstr1)>, ,1)>. Aku khawatir telah merepotkanmu."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_153","src":"515d05fa43086b15","status":"draft","text":"Aku lega mendengarnya. Engkau sungguh kuat, jiwa dan raga."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_154","src":"e329c2bfc303774e","status":"draft","text":"Aku tak berhak meminta ini darimu, tetapi kumohon, jangan menyimpan dendam kepada anak itu."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_155","src":"360fbe1316d3b3a2","status":"draft","text":"Kami tak ingin keberadaan kami mendatangkan duka bagi anak-anak kami."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_156","src":"c4c07f7c3ac5edd5","status":"draft","text":"Namun apa pun imannya, kami menjadi seperti ini karena mereka yang percaya kepada kami."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_157","src":"c31d888919e33f6d","status":"draft","text":"Anjingku pun demikian. Ia lahir ketika manusia mulai memuja benda yang dilontarkan leluhur mereka ke langit."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_158","src":"d871ef34038ec857","status":"draft","text":"Kami tidak mahakuasa. Kami tak bisa mengabulkan semua keinginan manusia."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_159","src":"3736d755d6452de9","status":"draft","text":"Meski begitu, kami selalu─<italic(1)>selalu<italic(0)>─mendengar kalian. Tiada harapan yang terlalu kecil, tiada doa yang terlalu lirih."}
+{"key":"TEXT_AKTKEA202_04667_MENPHINA_000_160","src":"ba46fcf044ca42ad","status":"draft","text":"Aku hanya ingin engkau tahu itu. Jangan lupa, kami amat mencintai umat manusia!"}

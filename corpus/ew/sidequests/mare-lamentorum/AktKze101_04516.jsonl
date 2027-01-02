@@ -1,0 +1,58 @@
+{"key":"TITLE","src":"3c0b56d0e6b28cdc","status":"draft","text":" Way Ini Bernama Mimpi"}
+{"key":"TEXT_AKTKZE101_04516_SEQ_00","src":"052aee917d9b98bb","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Knockingway ingin kamu menjenguk seorang temannya."}
+{"key":"TEXT_AKTKZE101_04516_SEQ_01","src":"cf6be884edebb70c","status":"draft","text":"Knockingway menjelaskan bahwa temannya, Dreamingway, murung sejak bangun dari hibernasi. Karena dia yakin Loporrit yang sedih itu lebih mau terbuka kepada seorang wakil Etheirys, kamu setuju untuk menemuinya dan menanyakan apa masalahnya.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_AKTKZE101_04516_SEQ_02","src":"e6b2fcdc87292950","status":"draft","text":"Setelah memperkenalkan diri kepada Dreamingway, kamu mengetahui bahwa namanyalah sumber kerisauannya. Terilhami orang-orang Etheirys, dia ingin menggapai impiannya sendiri─tetapi sama sekali tak tahu apa yang harus dikejar. Mungkin, seperti harapannya, Loporrit lain bisa menunjukkan arah yang tepat."}
+{"key":"TEXT_AKTKZE101_04516_SEQ_03","src":"178dad8e7ff30a1d","status":"draft","text":"Kamu berbicara dengan kenalan-kenalan Dreamingway, dan meski semuanya hanya memuji teman mereka itu, tak seorang pun bisa mengatakan bidang apa yang paling cocok baginya. Dia pasti akan kecewa, tetapi Dreamingway tentu ingin tahu bahwa kalian harus mencari jalan lain."}
+{"key":"TEXT_AKTKZE101_04516_SEQ_04","src":"4c1e122ef9188d41","status":"draft","text":"Dreamingway sedih, meski tidak heran, mendengar jawaban teman-temannya sesama Loporrit. Namun, kamu tak rela membiarkannya putus harapan secepat itu, dan menyemangatinya untuk terus mencari. Dengan bantuanmu, mungkin dia akan menemukan makna namanya."}
+{"key":"TEXT_AKTKZE101_04516_TODO_00","src":"ae4d29a34900cc0a","status":"draft","text":"Bicara dengan Dreamingway."}
+{"key":"TEXT_AKTKZE101_04516_TODO_01","src":"3156626a971a504b","status":"draft","text":"Bicara dengan kenalan-kenalan Dreamingway."}
+{"key":"TEXT_AKTKZE101_04516_TODO_02","src":"4968a05978438ee8","status":"draft","text":"Lapor kepada Dreamingway."}
+{"key":"TEXT_AKTKZE101_04516_KNOCKINGWAY_000_000","src":"07dc0dad8c536556","status":"draft","text":"Salam, manusia! Ya, kamu! Ada waktu sebentar?"}
+{"key":"TEXT_AKTKZE101_04516_KNOCKINGWAY_000_001","src":"9d84974004c88a8c","status":"draft","text":"Begini, sejak kami bangun untuk pemeriksaan, seorang temanku bertingkah agak aneh. Malah lebih aneh daripada biasanya! Helaan napasnya terdengar sampai ke sini."}
+{"key":"TEXT_AKTKZE101_04516_KNOCKINGWAY_000_002","src":"3b9d3050292d61af","status":"draft","text":"Aku ingin mengetuk pintunya─sesuai namaku─tapi dia selalu bersikeras nggak ada apa-apa..."}
+{"key":"TEXT_AKTKZE101_04516_KNOCKINGWAY_000_004","src":"69058c61c8a51825","status":"draft","text":"Tapi kurasa dia nggak akan tahan untuk nggak curhat padamu. Dari dulu dia suka sekali pada manusia. Maukah kamu meminjaminya telinga, satu atau dua?"}
+{"key":"TEXT_AKTKZE101_04516_KNOCKINGWAY_000_005","src":"980c5749e9515280","status":"draft","text":"Terima kasih banyak! Nama temanku “Dreamingway”, dan dia mestinya ada di dekat sini─ikuti saja bunyi sedu-sedannya yang memilukan."}
+{"key":"TEXT_AKTKZE101_04516_KNOCKINGWAY_000_006","src":"3417a57668ed1996","status":"draft","text":"Aku cukup yakin mendengar suara orang merana dari arah kuadran timur..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_010","src":"5f090b831cbf9c9c","status":"draft","text":"\\<menghela napas> ...Jangan melamun, Dreamingway! Memang, kamu bukan Workingway, tapi..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_011","src":"f8455122f33d466f","status":"draft","text":"Oh! Oh, astaga."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_012","src":"572b040b072760c8","status":"draft","text":"Kamu bukan Loporrit..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_013","src":"fd4203045c991cdb","status":"draft","text":"Apa aku bermimpi? Apa hari itu akhirnya tiba? Apa aku benar-benar sedang bicara dengan tamu dari Etheirys!?"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_014","src":"2ec452a803e0b31e","status":"draft","text":"A-Apa yang bisa kubantu, <if(gnum4,Nona,Tuan)> yang baik?"}
+{"key":"TEXT_AKTKZE101_04516_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZE101_04516_A1_000_001","src":"bf4afca524b5bb49","status":"draft","text":"Seorang temanmu memintaku menengokmu."}
+{"key":"TEXT_AKTKZE101_04516_A1_000_002","src":"277671f7182e772d","status":"draft","text":"Mestinya aku yang bertanya begitu padamu."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_015","src":"88920e3f0cc97db8","status":"draft","text":"S-Siapa yang menyuruhmu berbuat begitu!?"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_016","src":"89e3082025d108e7","status":"draft","text":"B-Bagaimana kamu bisa tahu!?"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_017","src":"8cb471dc4d60842a","status":"draft","text":"...P-Pokoknya, mana mungkin aku merepotkan tamu kehormatan dengan masalah konyolku."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_018","src":"3c6df7055c5d0f0a","status":"draft","text":"Kalau kamu memaksa... Mungkin boleh kubagi segigit dari isi pikiranku."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_019","src":"eeba1b5f8ae611ac","status":"draft","text":"Ah, tapi pertama-tama─boleh kutahu namamu?"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_020","src":"ca55bced7d8587a3","status":"draft","text":"<string(gstr1)>? Nama yang sungguh menakjubkan! Aku yakin nama itu mencerminkan watakmu, entah bagaimana caranya..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_021","src":"0460cdeaf158d2c4","status":"draft","text":"\\<menghela napas> Andai saja aku bisa bilang begitu soal namaku..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_022","src":"ecbd6b06b5bb6bfa","status":"draft","text":"Mungkin keliru waktu kupilih “dream”, mimpi, dari buku tebal penuh kata itu, sebab sekeras apa pun aku mencoba, aku tak punya mimpi! Dan melihat semua yang lain hidup sesuai nama mereka sejak kami bangun membuatku makin sadar akan hal itu."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_100_022","src":"1433116631b38433","status":"draft","text":"Orang Etheirys, di cakar yang lain, sepertinya banyak sekali bermimpi. Apa kamu punya saran untukku?"}
+{"key":"TEXT_AKTKZE101_04516_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZE101_04516_A2_000_001","src":"5923e055308032aa","status":"draft","text":"Kejar saja hal yang kamu suka."}
+{"key":"TEXT_AKTKZE101_04516_A2_000_002","src":"34c45ca5bba0c116","status":"draft","text":"Kejar saja hal yang kamu kuasai."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_023","src":"79c9332cc58d3251","status":"draft","text":"T-Tapi justru itu masalahnya─aku sama sekali nggak tahu apa itu!"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_024","src":"ec4678813dcdd712","status":"draft","text":"...Tapi mungkin teman-teman Loporrit-ku tahu. Aku kenal mereka sejak...yah, sejak kami diciptakan, jadi mungkin mereka melihat sesuatu dalam diriku yang tak bisa kulihat."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_025","src":"4d84362d4e36ac69","status":"draft","text":"Dengan bantuan mereka, kamu pasti bisa menemukan mimpi yang secara objektif pantas kukejar! Kamulah yang paling tahu apa yang berguna bagi umat manusia, 'kan."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_026","src":"78a6ed19ab6d0322","status":"draft","text":"Aku siap mendengarkan dengan sepenuh telinga, jadi beri tahu aku begitu kamu menemukan sesuatu─apa saja!"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_027","src":"f5467490db5c4fd4","status":"draft","text":"Semoga yang lain punya sesuatu untuk dikatakan soal aku..."}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITA04517_000_030","src":"aad3121588d74a25","status":"draft","text":"Dreamingway? Dia bisa melakukan apa saja kalau sudah berniat. Dia juga nggak pernah mengeluh kalau cakarnya kotor!"}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITA04517_000_031","src":"4a0b3a978944bcad","status":"draft","text":"Tapi, aku nggak yakin bisa menyebutkan satu hal yang bakatnya <italic(1)>benar-benar<italic(0)> menonjol..."}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITB04517_000_032","src":"a336a3eed9f583e7","status":"draft","text":"Hmm... Dia bukan pemalas, itu pasti! Selalu senang mengulurkan cakar kalau ada pekerjaan."}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITB04517_000_033","src":"cfe872549f0f37cf","status":"draft","text":"Dibanding beberapa yang lain... Yah, sebut saja dia sangat membantu!"}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITC04517_000_034","src":"01b5e9619901d15d","status":"draft","text":"Kamu ingin tahu soal Dreamingway?"}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITC04517_000_035","src":"6925e832f1f27600","status":"draft","text":"Aku nggak bisa bilang kenal dekat dengannya─dia selalu bergegas ke tugas baru begitu yang lama selesai. Tapi menurutku dari dulu dia baik."}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITA04517_000_036","src":"5681d9bf0207ea8d","status":"draft","text":"Kurasa nggak ada yang <italic(1)>nggak<italic(0)> bisa dia kerjakan, sungguh."}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITB04517_000_037","src":"39b5afd540f0037d","status":"draft","text":"Dreamingway nggak pernah berdiri bengong memainkan cakarnya! Nggak seperti beberapa yang lain..."}
+{"key":"TEXT_AKTKZE101_04516_LOPORRITC04517_000_038","src":"39bcdf95a429c44f","status":"draft","text":"Dreamingway selalu ada saat kuperlukan─dan selalu bergegas ke hal lain yang menarik matanya saat tidak."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_040","src":"8d6fc2946d6ecfcd","status":"draft","text":"Ada yang menarik dari mereka? Tolong bilang ada..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_041","src":"98a88e7e521ed5d2","status":"draft","text":"...Kurang lebih sama dengan dugaanku, kurasa. “Lumayan baik, tapi sama sekali tak berbakat.” \\<menghela napas>"}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_042","src":"36ce75436bf18a1f","status":"draft","text":"Mungkin aku memang tak ditakdirkan untuk bermimpi..."}
+{"key":"TEXT_AKTKZE101_04516_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZE101_04516_A3_000_001","src":"359cfdf520d72fed","status":"draft","text":"Tak pernah ada kata terlambat untuk bermimpi!"}
+{"key":"TEXT_AKTKZE101_04516_A3_000_002","src":"0748e5084a87327f","status":"draft","text":"Jangan khawatir─kita pasti menemukan mimpimu."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_043","src":"21b4909bccec18e0","status":"draft","text":"K-Kamu sungguh berpikir begitu? Astaga, manusia ternyata benar-benar sebaik yang dikatakan orang..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_044","src":"f62b097a106016ca","status":"draft","text":"Kalau begitu, aku janji nggak akan menyerah sampai kita menemukan mimpiku! Meski itu hal terakhir yang kulakukan sebelum mati..."}
+{"key":"TEXT_AKTKZE101_04516_DREAMINGWAY_000_045","src":"dab34622f66cff90","status":"draft","text":"...Hah, kok jadi suram. Kita habiskan dulu pilihan lain sebelum mencoba yang mungkin mematikan, ya?"}

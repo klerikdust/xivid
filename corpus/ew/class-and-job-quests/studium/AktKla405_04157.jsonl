@@ -1,0 +1,108 @@
+{"key":"TITLE","src":"3cb211f2dcd80cfb","status":"draft","text":"Hinageshi di Hingashi"}
+{"key":"TEXT_AKTKLA405_04157_SEQ_00","src":"4520190685343080","status":"draft","text":"Hinageshi sedang senang sekali."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_01","src":"6862d474060152e0","status":"draft","text":"Tunggu di tempat yang ditentukan di Pier #2."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_02","src":"f69750448b127118","status":"draft","text":"Bicara dengan Tankin."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_03","src":"fb873429a69041f5","status":"draft","text":"Tanyai warga setempat tentang keberadaan Hinageshi."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_04","src":"2ac23367b6d3e47c","status":"draft","text":"Amati tempat yang ditentukan."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_05","src":"c4a77d9986fb8c8e","status":"draft","text":"Antarkan hairpin material kepada Tankin."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_06","src":"f69750448b127118","status":"draft","text":"Bicara dengan Tankin."}
+{"key":"TEXT_AKTKLA405_04157_SEQ_07","src":"9ba2af998ad72aef","status":"draft","text":"Bicara dengan Hinageshi di Searchers' Meet."}
+{"key":"TEXT_AKTKLA405_04157_TODO_00","src":"6862d474060152e0","status":"draft","text":"Tunggu di tempat yang ditentukan di Pier #2."}
+{"key":"TEXT_AKTKLA405_04157_TODO_01","src":"f69750448b127118","status":"draft","text":"Bicara dengan Tankin."}
+{"key":"TEXT_AKTKLA405_04157_TODO_02","src":"fb873429a69041f5","status":"draft","text":"Tanyai warga setempat tentang keberadaan Hinageshi."}
+{"key":"TEXT_AKTKLA405_04157_TODO_03","src":"bf6b5379cfd501d4","status":"draft","text":"Cari Hinageshi di tempat yang ditentukan."}
+{"key":"TEXT_AKTKLA405_04157_TODO_04","src":"a7d732763ca661c4","status":"draft","text":"<if([gnum68==16],<if([lnum1<lnum2],Tambang <ennoun(Item,3,35847,1,1)> di Hells' Lid.,Antarkan <ennoun(Item,3,35847,1,1)> dari Hells' Lid kepada Tankin.)>,<if([gnum68==17],<if([lnum1<lnum2],Kumpulkan <ennoun(Item,3,35847,1,1)> di Onokoro.,Antarkan <ennoun(Item,3,35847,1,1)> dari Onokoro kepada Tankin.)>,Sebagai botanist atau miner\\, antarkan <ennoun(Item,3,35847,1,1)> kepada Tankin.)>)>"}
+{"key":"TEXT_AKTKLA405_04157_TODO_05","src":"f69750448b127118","status":"draft","text":"Bicara dengan Tankin."}
+{"key":"TEXT_AKTKLA405_04157_TODO_06","src":"3d9fda389ab7eba2","status":"draft","text":"Bicara dengan Hinageshi."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_010","src":"5cf9fc9f6afdec65","status":"draft","text":"Saya penasaran budaya apa yang akan kita teliti berikutnya. Setelah tahu bulan pun bisa dihuni, kemungkinannya seakan tak terbatas."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_020","src":"65263631178bd499","status":"draft","text":"Aku membawa kabar baik─izin untuk perjalanan kita sudah diberikan."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_021","src":"b5bef11f12ec04d3","status":"draft","text":"Kuputuskan sudah waktunya kita pergi dan mengalami budaya lain secara langsung, bukan meniru-nirunya di bengkel kita ini."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_022","src":"8b438ca63e8a2cd1","status":"draft","text":"Gagasan yang luar biasa! Ke mana kita akan pergi, Profesor?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_023","src":"26b0143663cc57a0","status":"draft","text":"Hingashi. Tepatnya Kugane."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_024","src":"fa7bace80c793151","status":"draft","text":"Oh, menyenangkan sekali!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_025","src":"33f02dc31a4f9cb5","status":"draft","text":"Meski perjalanan kita sudah disetujui, kita tak boleh berlama-lama. Waktu yang diizinkan untuk tinggal di sana cuma singkat."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_026","src":"56007ee6abf80464","status":"draft","text":"Apa kau, barangkali, mengenal Far East dengan baik?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_026","src":"5efa24a17283aabe","status":"draft","text":"Kalau begitu, bolehkah kami memintamu menjadi pemandu?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_027","src":"e1b753ac47afdcc9","status":"draft","text":"Terima kasih banyak."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_027","src":"bee6e5396bb03001","status":"draft","text":"Setiba di Kugane, kami akan sampai di Pier #2. Temui kami di sana kalau kau sudah siap."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_030","src":"2c0c0b577bf8add0","status":"draft","text":"Andai saja kami bisa bepergian lewat aetheryte. Barangkali waktu untuk riset akan lebih banyak. Sayang..."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_031","src":"7e669a1eb6e7e231","status":"draft","text":"Saya hampir tak percaya. Liburan pert─maksud saya, perjalanan riset pertama kami berdua!"}
+{"key":"TEXT_AKTKLA405_04157_SYSTEM_000_040","src":"ae27ee04a99fc656","status":"draft","text":"Beberapa waktu kemudian..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_041","src":"dbfdc5d3dd05522f","status":"draft","text":"Kami memberanikan diri memakai aetheryte percobaan, lalu datang lewat Radz<-->at<-->Han. Betapa senang dan terkejutnya kami, ternyata mereka menyewakan pakaian setempat, dan mana mungkin kulewatkan kesempatan mengenakan busana Hingashi asli."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_042","src":"27c5f996e813bf33","status":"draft","text":"Saya masih belum percaya bisa berada di negeri asing ini bersama Profesor!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_043","src":"4de424e974fd552b","status":"draft","text":"Nah, di mana Kugane Castle...?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_044","src":"ac50441a01c3bdd2","status":"draft","text":"Di mana pun itu, sepertinya tak kelihatan dari sini. Apa kau tahu tempat yang lebih baik untuk menikmati kemegahannya?"}
+{"key":"TEXT_AKTKLA405_04157_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA405_04157_A1_000_001","src":"4f1d587632db10dc","status":"draft","text":"Atap Shiokaze Hostelry pas sekali."}
+{"key":"TEXT_AKTKLA405_04157_A1_000_002","src":"fbb7887aa57f7225","status":"draft","text":"Bagaimana kalau Tasogare Bridge?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_045","src":"8135bb50e638a658","status":"draft","text":"Tunggu sebentar. Apa pelancong biasa seperti kita boleh naik ke atap penginapan itu? Aku suka pemandangan indah seperti siapa pun, tapi aku lebih suka tidak menjadi penjahat..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_046","src":"3e5cda968536afef","status":"draft","text":"Mungkin Tasogare Bridge pilihan yang lebih baik. Kalau tak salah, letaknya dekat sini. Bagaimana kalau kita lihat dari sana?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_047","src":"8098b274f5800ca5","status":"draft","text":"Tasogare. Aku suka bunyinya. Baiklah, tunjukkan jalannya."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_048","src":"4f8181454c578c3f","status":"draft","text":"Benteng yang sungguh tangguh. Sama-sama pulau seperti Sharlayan, tapi jelas sekali budaya kita bagai siang dan malam."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_049","src":"c09f93c8c80299bd","status":"draft","text":"Tapi kita harus ingat, Kugane belum tentu mencerminkan kehidupan Hingashi yang sebenarnya."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_050","src":"fbaa33db0576a862","status":"draft","text":"Bagaimanapun, kota pelabuhan ini cuma bagian kecil dari wilayah yang lebih besar, dan sayangnya satu-satunya yang terbuka bagi dunia luar."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_050","src":"3a85a647c7b7c4e5","status":"draft","text":"Kalau mau mendapat gambaran yang benar-benar tepat, kita harus berbicara dengan warga setempat."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_051","src":"caddaa211d396907","status":"draft","text":"Omong-omong, tempat ini ternyata tenang sekali, mengingat kejadian belakangan ini."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_051","src":"b302cf9f7959a095","status":"draft","text":"Kalangan penguasa pasti mengatur kabar apa saja yang boleh masuk. Maka timbul pertanyaan: seberapa banyak orang di sini tahu tentang keadaan dunia di luar? Mungkin mereka yakin cukup kuat untuk menghadapi badai apa pun sendirian..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_110_051","src":"ccf51782eca402e5","status":"draft","text":"Bagaimanapun, pekerjaan kita di sini pasti akan membuka banyak wawasan. Belum apa-apa aku sudah bersyukur atas perjalanan ini."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_052","src":"ed16b7051ab15625","status":"draft","text":"Ahem, Profesor. Kalau boleh, saya ingin sekali mampir ke Umineko Teahouse dan mencicipi dangonya. Katanya enak sekali!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_053","src":"796ca370a0bc463b","status":"draft","text":"Hinageshi... Jangan lupa kenapa kita di sini. Kita ini peneliti, bukan pelancong. Sebaiknya kau ingat itu."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_054","src":"b809eef9fd198d50","status":"draft","text":"Mohon maaf, Profesor..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_055","src":"dc2e77d6854998b6","status":"draft","text":"Maafkan aku, aku tak bermaksud membuatmu sedih. Kurasa perjalanan panjang ini membuatku mudah gusar. Kugane memang hidup dari wisatawan, dan kau tak salah kalau menganggap sisi budaya itu layak diselidiki."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_056","src":"9092ba9e7ee1e550","status":"draft","text":"Anda baik sekali, Profesor."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_057","src":"af447258ccf7ca10","status":"draft","text":"Nah, mari kita kunjungi Pier #1 dan melihat gudang-gudangnya, lalu ke Kokajiya."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_060","src":"d8876b9ead8693be","status":"draft","text":"Ah, panasnya. Mungkin lebih panas daripada pemanas Garlemald. Suatu kehormatan bisa menyaksikan penempaan katana Kugane yang termasyhur."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_061","src":"71321adbe3005632","status":"draft","text":"Ah, tapi jangan sampai kita lupa tujuan kita ke sini. Kurasa sekarang giliran Hinageshi yang menegurku."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_062","src":"dfd66760416527d9","status":"draft","text":"...Hinageshi? Ke mana dia?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_063","src":"d3473f72c508eecc","status":"draft","text":"Aku begitu terpukau oleh pemandangan dan suara kota ini, sampai tak ingat kapan terakhir kali melihatnya."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_064","src":"3df15694a2982477","status":"draft","text":"Mari kita berpencar dan mencarinya. Tolong kauperiksa Ijin District, aku akan mencari di Kogane Dori."}
+{"key":"TEXT_AKTKLA405_04157_SEKISEIGUMIBLADE_000_080","src":"c80a8ba468f8957e","status":"draft","text":"Seorang wanita tersesat di jalan, kata Anda?"}
+{"key":"TEXT_AKTKLA405_04157_SEKISEIGUMIBLADE_000_081","src":"9fab3975361986c5","status":"draft","text":"Pelancong tak punya alasan datang ke arah sini. Lebih baik Anda mencari di dekat gerbang Kugane Castle. Dari sana sebagian besar kota terlihat."}
+{"key":"TEXT_AKTKLA405_04157_SEKISEIGUMIBLADE_000_082","src":"075a03c1eb2c8487","status":"draft","text":"Nah, saya permisi."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_090","src":"d3684f2005bd78b6","status":"draft","text":"Hinageshi! \\<terengah> \\<terengah> Akhirnya kau ketemu juga!"}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_091","src":"6c2662172f59e599","status":"draft","text":"Profesor! Oh, syukurlah."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_092","src":"8423b9a3eb8ec768","status":"draft","text":"Saya pikir kalau menunggu cukup lama di sini, pada akhirnya Anda akan datang."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_093","src":"1ef513c48b01a5ac","status":"draft","text":"Ya, kita memang berencana mengunjungi kastel ini. Mestinya kuduga kau hafal jadwal perjalanan kita."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_094","src":"96e8a406c0e92d5c","status":"draft","text":"Tapi apa yang terjadi? Aku yakin betul kau tadi tepat di belakangku."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_095","src":"0f56f60d65904cf1","status":"draft","text":"Begini, saat kita menuju Pier #1, seorang pedagang menghampiri saya di Kogane Dori. Saya berhenti untuk bilang tidak berminat, dan waktu saya berbalik, Anda sudah tak kelihatan..."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_096","src":"4eaf35fd4dc212a7","status":"draft","text":"Semestinya saya tak seceroboh itu. Anda sudah memperingatkan saya supaya jangan bersikap seperti pelancong..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_097","src":"a754d80badc59a70","status":"draft","text":"Tidak, akulah yang seharusnya lebih memperhatikan. Kalau sedang tenggelam dalam pekerjaan, sekelilingku seakan lenyap."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_098","src":"12bc622c8f0335c4","status":"draft","text":"Membayangkan kau tersesat, berkeliaran tanpa arah di jalanan Kugane... Jantungku serasa mau pecah."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_099","src":"ad8674f43d3a1c9b","status":"draft","text":"Tapi melihatmu di sini, selamat... Kata-kata tak cukup menggambarkan kelegaanku. Bisa kubayangkan betapa cemasnya kau tadi."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_100","src":"2f84da31914b47aa","status":"draft","text":"Oh, Profesor. Saya..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_100","src":"ea0d2b87da8fb38d","status":"draft","text":"Apa yang bisa kulakukan untuk menghiburnya?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_110_100","src":"71c238d0d7db2f80","status":"draft","text":"Itu dia!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_101","src":"941324ae6288382c","status":"draft","text":"Maaf sekali harus memintamu, tapi aku ingin membuatkan tusuk konde untuk Hinageshi agar hatinya terhibur. Bolehkah aku merepotkanmu untuk mencarikan bahannya?"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_101","src":"efbe58bac7815b49","status":"draft","text":"Konon Ruby Sea itu gudang harta alam. Mungkin kau bisa menemukan sesuatu di tepi pantainya atau di bawah ombaknya."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_102","src":"142b0b0f92e5cec3","status":"draft","text":"Terima kasih. Bodoh kalau aku meninggalkannya sendirian, jadi aku akan menunggu di sini bersamanya sampai kau kembali."}
+{"key":"TEXT_AKTKLA405_04157_SYSTEM_100_102","src":"2ef5a422ab238819","status":"draft","text":"Hairpin material yang kamu perlukan bisa ditemukan di Hells' Lid."}
+{"key":"TEXT_AKTKLA405_04157_SYSTEM_110_102","src":"158e35abf63d1c87","status":"draft","text":"Hairpin material yang kamu perlukan bisa ditemukan di Onokoro."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_110","src":"63a0404b0a86669c","status":"draft","text":"Saya benar-benar minta maaf atas semua ini. Kunjungan kita mestinya singkat, tapi saya malah membuang begitu banyak waktu Anda..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_120","src":"98fd4196278627f4","status":"draft","text":"Konon Ruby Sea itu gudang kekayaan alam. Aku yakin kau bisa menemukan yang kubutuhkan di sana."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_130","src":"f52ad450bd334ca0","status":"draft","text":"Sungguh indah!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_100_130","src":"5081532dc28b7dd1","status":"draft","text":"Akan segera kubawa ini kepada perajin. Tolong temani Hinageshi di sini selama aku pergi."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_131","src":"fd88c60a24e25faa","status":"draft","text":"Ke mana kira-kira Profesor pergi? \\<menghela napas> Sudahlah, tak penting. Kalau saya ikut pun, saya cuma akan merepotkan beliau."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_132","src":"a14883d73b1296c7","status":"draft","text":"Maaf aku menghilang seperti itu. Aku pergi sebentar untuk memesankan ini untukmu, Hinageshi."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_133","src":"a33a3c987997cdbf","status":"draft","text":"Tunggu. Bunga pada tusuk konde ini..."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_134","src":"998d4ccea8dbb583","status":"draft","text":"Kau memang jeli! Benar, itu bunga yang oleh orang sini disebut “hinageshi”. Kupikir sayang kalau kita pulang dari perjalanan ini dengan tangan kosong."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_135","src":"1e2aea6140870eab","status":"draft","text":"Semoga...kau menyukainya."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_136","src":"99d6ccf051731c82","status":"draft","text":"Ini sempurna..."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_137","src":"d54009b2ad78d1f3","status":"draft","text":"Terima kasih, Profesor! Akan saya jaga baik-baik seumur hidup saya!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_138","src":"66d1ee0452ba72ca","status":"draft","text":"Aneh... Perjalanan ke negeri lain selalu cukup menegangkan bagiku. Tapi dengan adanya Hinageshi di sini, semuanya...berbeda."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_139","src":"087e72057eda7e6e","status":"draft","text":"Ahem. Tapi sekarang bukan waktunya merenungi diri! Kita harus segera meninjau bagian kota yang lain. Mari kita ke Rakuza District, lalu ke Bokairo Inn."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_140","src":"d3585d937f4a0202","status":"draft","text":"Ah, tapi tunggu. Sebelum semua itu, kita harus mampir ke Umineko Teahouse untuk mencicipi dango dan teh terbaik mereka."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_141","src":"76cbaae220ce7231","status":"draft","text":"Terima kasih, Profesor. Saya sudah tak sabar!"}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_150","src":"8d9ccc0015260c55","status":"draft","text":"Barusan saya asyik sekali mengobrol dengan para tamu pemandian air panas."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_160","src":"bc0b277ce891ba68","status":"draft","text":"Pemandiannya luar biasa, tapi pemandangannyalah yang membuatku terpana."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_161","src":"2098552223397382","status":"draft","text":"Masih sulit kupercaya bahwa di seberang lautan ini terletak Doma, dan Azim Steppe, tanah leluhurku."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_162","src":"394b274fa867511c","status":"draft","text":"Betapa aku ingin pergi ke sana, sekali saja, untuk melihat langsung bagaimana para pengembara hidup."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_163","src":"4c9ec72ab477253b","status":"draft","text":"Anda akan ke sana, Profesor. Suatu hari nanti. Dan saya akan berada di samping Anda!"}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_164","src":"58b06bccc80e54ca","status":"draft","text":"Aku akan senang sekali."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_165","src":"f98b57956cba0fda","status":"draft","text":"...Sayang, sudah waktunya kami kembali ke Sharlayan."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_166","src":"f8128a5853290d0b","status":"draft","text":"Mampirlah ke Searchers' Meet setelah kau kembali. Aku ingin memberimu imbalan atas kerjamu di sini."}
+{"key":"TEXT_AKTKLA405_04157_TANKIN_000_170","src":"cf54f30b85f102ba","status":"draft","text":"Perjalanan yang sungguh bermanfaat. Tapi aku masih heran akan perasaan hangat dan nyaman yang kurasakan di Kugane. Kalau aku bisa menemukan sebabnya, aku yakin itu akan sangat berguna bagi riset kami."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_180","src":"048087dc52f8bdaf","status":"draft","text":"Ah, senangnya kembali ke rumah. Bepergian memang menyenangkan, tapi seperti semua hal baik, paling nikmat kalau secukupnya."}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_181","src":"0a271dcd717e6df7","status":"draft","text":"Saya harap Anda pun punya tempat yang bisa disebut rumah?"}
+{"key":"TEXT_AKTKLA405_04157_HINAGESHI_000_182","src":"54f14251c9fdde65","status":"draft","text":"Kalau begitu, pulanglah ke sana dan beristirahatlah, Anda pantas mendapatkannya. Saya akan menghubungi Anda lagi begitu kami siap melanjutkan pekerjaan."}
+{"key":"TEXT_AKTKLA405_04157_SYSTEM_000_190","src":"6d3f3991d2ba8b32","status":"draft","text":"Quest berikutnya dari Hinageshi akan tersedia setelah kamu mencapai level 88 sebagai miner atau botanist."}
+{"key":"TEXT_AKTKLA405_04157_SYSTEM_000_200","src":"75943124b4025844","status":"draft","text":"Untuk menjalankan quest selanjutnya, selesaikan dulu quest skenario utama “Lapar di Taman”."}

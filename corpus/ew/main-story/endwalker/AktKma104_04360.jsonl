@@ -1,0 +1,115 @@
+{"key":"TITLE","src":"bc3d8923d5c4f153","status":"draft","text":"Satu Kursi di Last Stand"}
+{"key":"TEXT_AKTKMA104_04360_SEQ_00","src":"5ed88b38ea91e520","status":"draft","text":"Alisaie tampaknya sangat butuh jeda dari belajar."}
+{"key":"TEXT_AKTKMA104_04360_TODO_00","src":"e3c7d064c060f686","status":"draft","text":"Bicara dengan Alisaie."}
+{"key":"TEXT_AKTKMA104_04360_TODO_01","src":"8b30893211409f50","status":"draft","text":"Bicara dengan pelanggan Last Stand bersama Alisaie."}
+{"key":"TEXT_AKTKMA104_04360_TODO_02","src":"438d79715da0c5fb","status":"draft","text":"Bicara dengan Dickon bersama Alisaie."}
+{"key":"TEXT_AKTKMA104_04360_TODO_03","src":"018ed295ac628daf","status":"draft","text":"Letakkan hidangan yang tepat di meja pelanggan pertama."}
+{"key":"TEXT_AKTKMA104_04360_TODO_04","src":"29501a969643ed84","status":"draft","text":"Letakkan hidangan yang tepat di meja pelanggan kedua."}
+{"key":"TEXT_AKTKMA104_04360_TODO_05","src":"e46c0c0850fe39ab","status":"draft","text":"Letakkan hidangan yang tepat di meja pelanggan ketiga."}
+{"key":"TEXT_AKTKMA104_04360_TODO_06","src":"e3c7d064c060f686","status":"draft","text":"Bicara dengan Alisaie."}
+{"key":"TEXT_AKTKMA104_04360_TODO_07","src":"1275dfdf15164127","status":"draft","text":"Bicara lagi dengan Alisaie."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_000","src":"002bdcc9221c60a6","status":"draft","text":"Siap istirahat minum teh, <split(<string(gstr1)>, ,1)>? Aku sih sudah."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_001","src":"8c663c1bb2ffcf2b","status":"draft","text":"Sungguh, leher dan bahuku bisa membatu kalau aku tak meluruskan kaki dan berjalan-jalan sebentar..."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_002","src":"39e0a033bc195d8f","status":"draft","text":"Kau tahu Last Stand di pelabuhan, 'kan? Temui aku di dekat meja-meja luarnya, nanti kutraktir kopi mereka. Lumayan enak, lho!"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_010","src":"4ef17285b113b2a9","status":"draft","text":"Ramai seperti biasa, rupanya. Khas Sharlayan sekali, tak ada kafe enak lain yang muncul untuk berebut pelanggan..."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_011","src":"5828ab860c3ad381","status":"draft","text":"Sebenarnya, keramaian ini memberiku ide: sebelum memesan, bagaimana kalau kita bertanya-tanya sedikit untuk menjajaki suasana hati kota ini?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_012","src":"8795fb0c9e3a03ed","status":"draft","text":"Aku ingin tahu apa kata warga biasa soal Telophoroi. Bisa jadi kita malah mendapat hal baru. Patut dicoba, 'kan?"}
+{"key":"TEXT_AKTKMA104_04360_SYSTEM_000_013","src":"4250acdc812c60e9","status":"draft","text":"Alisaie kini menemanimu. Pastikan dia tetap di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKMA104_04360_SYSTEM_000_014","src":"b7d0fd7ada98c2c4","status":"draft","text":"Kamu bisa meninggalkan Alisaie dengan memasuki area lain, atau dengan berbicara dengannya dan memilih opsi untuk berpisah."}
+{"key":"TEXT_AKTKMA104_04360_SYSTEM_000_015","src":"34a9e46dbd3614a2","status":"draft","text":"Kalau ingin Alisaie menemanimu lagi, kembalilah dan bicara dengannya di tempat semula."}
+{"key":"TEXT_AKTKMA104_04360_Q1_000_020","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_AKTKMA104_04360_A1_000_021","src":"b541efe842efdfa7","status":"draft","text":"Bicara."}
+{"key":"TEXT_AKTKMA104_04360_A1_000_022","src":"e99db771f619340e","status":"draft","text":"Berpisah."}
+{"key":"TEXT_AKTKMA104_04360_A1_000_023","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_025","src":"9b82563da7ec00e3","status":"draft","text":"Mestinya ada orang di kafe ini yang mau bicara dengan kita. Ayo tanya-tanya!"}
+{"key":"TEXT_AKTKMA104_04360_Q2_000_030","src":"7118821a83e6c5e5","status":"draft","text":"Apakah kamu yakin ingin berpisah dengan Alisaie?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_031","src":"8854b45558c86165","status":"draft","text":"Pahlawan memang tak kenal istirahat, ya? Lakukan saja yang perlu. Kutunggu kau di Last Stand."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_035","src":"1180987c030e5e54","status":"draft","text":"Baik. Siap melanjutkan dari yang tadi?"}
+{"key":"TEXT_AKTKMA104_04360_SYSTEM_000_040","src":"dcec984e711c30bd","status":"draft","text":"Alisaie belum tiba. Pastikan dia berada di sisimu sebelum mencoba melanjutkan."}
+{"key":"TEXT_AKTKMA104_04360_SYSTEM_000_049","src":"98cd3cf31e4d9b9c","status":"draft","text":"Alisaie ingin mendengar apa kata warga. Ajak dia sebelum mencoba mengobrol dengan mereka."}
+{"key":"TEXT_AKTKMA104_04360_HILDOISE_000_050","src":"6364dc26f5ea79a4","status":"draft","text":"Ya? Rasanya kita belum pernah berkenalan...?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_051","src":"61c2428a3c5aba9a","status":"draft","text":"Maaf mengganggu, tapi kami berharap Anda mau berbagi pendapat tentang Telophoroi dan rencana biadab mereka..."}
+{"key":"TEXT_AKTKMA104_04360_HILDOISE_000_052","src":"814ca6b803fa2a85","status":"draft","text":"Astaga, ternyata Nona muda Leveilleur."}
+{"key":"TEXT_AKTKMA104_04360_HILDOISE_000_053","src":"78938189014fa017","status":"draft","text":"Mohon maaf, tapi saya bekerja di kantor Forum, dan kalau sampai terdengar Tuan Fourchenault bahwa saya membantu Anda..."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_054","src":"6279dd96ce83c81f","status":"draft","text":"Begitu... Maaf kami sudah mengganggu."}
+{"key":"TEXT_AKTKMA104_04360_HILDOISE_000_060","src":"ed9bf3f8bdda2920","status":"draft","text":"Saya tidak bermaksud menyinggung, tapi teman Anda itu sosok terkenal di kota ini, dan siapa tahu ada yang sedang memperhatikan..."}
+{"key":"TEXT_AKTKMA104_04360_PIRONDIERRE_000_065","src":"db033e2332ced14a","status":"draft","text":"Apa, apa─ada apa? Tak bolehkah orang menikmati waktu senggangnya sendirian? Kalau Anda mencari teman semeja, dengan hormat saya minta Anda cari di tempat lain."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_066","src":"59652ef3797d6ac8","status":"draft","text":"Anda salah paham, Tuan─kami hanya ingin tahu apakah Anda pernah mendengar tentang Telophoroi. Musuh perdamaian ini berjanji mengakhiri segala yang kita cintai, dan─"}
+{"key":"TEXT_AKTKMA104_04360_PIRONDIERRE_000_067","src":"7ef742d84a8b09ef","status":"draft","text":"Tunggu. Anda gadis House Leveilleur itu, bukan?"}
+{"key":"TEXT_AKTKMA104_04360_PIRONDIERRE_000_068","src":"2f283cee13c89be0","status":"draft","text":"Dan orang yang bersama Anda ini jelas orang asing. Hmph. Saya dengar Anda tak lagi diakui karena membantu orang luar menuruti ulah barbar mereka, dan sekarang Anda sendiri membenarkan gosip itu..."}
+{"key":"TEXT_AKTKMA104_04360_PIRONDIERRE_000_069","src":"a262c664a3981aff","status":"draft","text":"Tolong biarkan saya sendiri. Tak ada yang ingin saya katakan kepada orang macam Anda."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_070","src":"09be4ac175d09bb5","status":"draft","text":"Wah! Aku harus minta maaf. Bodoh sekali aku, mengharapkan satu onze sopan santun dari orang yang begitu tercerahkan. Ayo, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_AKTKMA104_04360_PIRONDIERRE_000_075","src":"6e1a538927b22a5e","status":"draft","text":"Kurang jelaskah kata-kata saya? Pergi sana, biarkan saya makan dengan tenang."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_080","src":"086a49b60d5347db","status":"draft","text":"Yah, para pelanggannya jelas tak mau bekerja sama. Mungkin pelayannya lebih bersedia menjawab pertanyaan kita."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_090","src":"00fc29904fba8093","status":"draft","text":"Selamat datang, <if(gnum4,Nona,Tuan)>! Apa yang bisa saya hidangkan hari ini?"}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_091","src":"8229ad32d78955d6","status":"draft","text":"Lho, itu Nona Alisaie, ya!? Astaga, sudah berapa lama ini!?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_092","src":"27cb812dc7f3df47","status":"draft","text":"Terlalu lama..."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_093","src":"513325f95cbb3641","status":"draft","text":"Kenalkan, ini Dickon, pemilik Last Stand. Dulu aku kadang mampir ke kafenya, di sela-sela pelajaran di Studium."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_094","src":"3f795cd28dce981b","status":"draft","text":"Rasanya seperti sudah seabad. Saya ingat mendengar Anda dan Tuan Alphinaud berlayar ke Eorzea, tapi lalu tak pernah kembali."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_095","src":"a305d53134eb1ad0","status":"draft","text":"Belakangan ada gosip bahwa ayah Anda tak lagi mengakui Anda berdua. Di rumah baik-baik saja?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_096","src":"d386c7447e1b2a5a","status":"draft","text":"Itu...rumit. Dan tak kusangka orang yang sama sekali asing bisa begitu cepat tahu keadaan kami. Semua orang punya pendapat, rupanya..."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_097","src":"a125e5a8aa70c680","status":"draft","text":"Yah, ini <italic(1)>kan<italic(0)> House Leveilleur. Serapat apa pun Tuan Fourchenault menutupinya, kabar tentang keluarga Anda tak pernah lama jadi rahasia."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_098","src":"eeeaef51bf36fdda","status":"draft","text":"Dengan keadaan seperti ini, apa yang membawa Anda kembali ke kota, justru sekarang?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_099","src":"4ef5436195970e60","status":"draft","text":"Kami punya pertanyaan, dan hanya Sharlayan yang punya jawabannya. Katakan, Tuan Dickon: apa kau pernah mendengar tentang kiamat yang disebut Final Days?"}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_100","src":"d489962a7925f0c3","status":"draft","text":"Apa, semacam akhir dunia? Sayangnya belum pernah. Jadi itu yang Anda cari di sini? Keterangan tentang...kiamat ini?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_101","src":"a8702142f3485b65","status":"draft","text":"Ya, apa pun yang bisa kami ketahui. Sayangnya, para pelangganmu sepertinya enggan bicara denganku."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_102","src":"0f4e76bde8251183","status":"draft","text":"Andai ada yang bisa saya bantu lagi..."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_103","src":"1863f896a06a685e","status":"draft","text":"Hm, tapi mungkin ada. Anda pendatang di Sharlayan, 'kan?"}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_104","src":"c9bc30273ec55ad2","status":"draft","text":"Kalau begitu, tak banyak yang mengenal wajah Anda. Anda bisa menyamar jadi pelayan, dan takkan ada yang curiga."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_105","src":"e15ca272b2e97bc5","status":"draft","text":"Beberapa pesanan baru saja siap. Ajak pelanggan mengobrol ramah sambil menghidangkan makanannya, dan mungkin Anda akan mendapat jawaban yang Anda cari."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_106","src":"30068e98697dcb8a","status":"draft","text":"Bukan ide buruk. Aku tak enak memintanya, tapi...bagaimana menurutmu?"}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_107","src":"87c0f2ace9bd3653","status":"draft","text":"Nah, begitu dong semangatnya! Sekarang perhatikan baik-baik, akan saya jelaskan ke mana tiap hidangan ini harus diantar."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_108","src":"7b7033c0ae819fae","status":"draft","text":"Set teh untuk rombongan yang asyik mengobrol di tepi air."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_109","src":"36ea5096af7cdf81","status":"draft","text":"Omelet untuk salah satu pelanggan tetap kami─perempuan Highlander bernama Gisla. Dia duduk di meja luar bersama temannya."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_110","src":"1b71fe91d9c3e111","status":"draft","text":"Di belakang mereka, mestinya ada seorang pria Miqo'te. Dia memesan lobster panggang oven."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_111","src":"ab46f6ca75ffb6c8","status":"draft","text":"Sudah ingat semua? Kalau ragu, tanya saja, nanti saya jelaskan lagi. Semoga berhasil!"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_120","src":"e7b5d1ab31f74931","status":"draft","text":"Kurasa kau lebih aman kalau aku tetap di sini, tak terlihat. Cari tahu sebisamu, dan secangkir kopi panas akan menantimu."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_125","src":"6beb1a579b6b3c12","status":"draft","text":"Ada masalah? Ingat: set teh untuk rombongan di tepi air."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_126","src":"801ae02140c98d95","status":"draft","text":"Omelet untuk Gisla, perempuan Highlander yang duduk di luar bersama temannya."}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_127","src":"2ff5d7f44e57fde7","status":"draft","text":"Dan yang terakhir, lobster kami yang terkenal untuk pria Miqo'te yang duduk tepat di belakang kedua perempuan itu."}
+{"key":"TEXT_AKTKMA104_04360_Q3_000_130","src":"58269e6b5004d361","status":"draft","text":"Apa yang akan kamu sajikan?"}
+{"key":"TEXT_AKTKMA104_04360_A3_000_131","src":"75aea116e23379d8","status":"draft","text":"Set teh."}
+{"key":"TEXT_AKTKMA104_04360_A3_000_132","src":"7a2cc96616e80460","status":"draft","text":"Omelet."}
+{"key":"TEXT_AKTKMA104_04360_A3_000_133","src":"05a73ed8e33f9875","status":"draft","text":"Lobster panggang oven."}
+{"key":"TEXT_AKTKMA104_04360_A3_000_134","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_AKTKMA104_04360_Q4_000_135","src":"51f08cb6483a52a4","status":"draft","text":"Angkat hidangan ini?"}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_136","src":"9642544e59dc30bb","status":"draft","text":"Oh, set teh saya! Cantik sekali, terima kasih!"}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_137","src":"1eab5ed3b7a72b45","status":"draft","text":"...Telopho-siapa? Maaf, saya tak pernah mendengar tentang mereka, atau “hari akhir” mereka."}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_138","src":"6c3401e304b6924e","status":"draft","text":"Saya dan teman-teman agak ketinggalan soal peristiwa terkini. Nah, kalau Anda mau mendengar tentang praktik ritual gaib dari Sixth Astral Era─yang lazim maupun yang langka─dengan senang hati saya mengoceh sampai telinga Anda panas..."}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_139","src":"11d8b3431e289286","status":"draft","text":"Permisi, saya tidak memesan ini! Mana set teh saya?"}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_140","src":"15bd4b942362c3bc","status":"draft","text":"Anda bekerja di sini, 'kan? Saya masih menunggu set teh mungil yang cantik itu..."}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_141","src":"2b57f570db7bad75","status":"draft","text":"Ehem, saya hanya memesan <italic(1)>set teh<italic(0)>. Mana mungkin saya menghabiskan ini juga, jadi kalau Anda berkenan...?"}
+{"key":"TEXT_AKTKMA104_04360_HERMENJART_000_142","src":"81f330f6c626b8be","status":"draft","text":"Saya selalu suka memesan ini kalau sedang membahas teori sihir dengan rekan-rekan saya. Ini camilan favorit saya!"}
+{"key":"TEXT_AKTKMA104_04360_Q5_000_150","src":"58269e6b5004d361","status":"draft","text":"Apa yang akan kamu sajikan?"}
+{"key":"TEXT_AKTKMA104_04360_A5_000_151","src":"7a2cc96616e80460","status":"draft","text":"Omelet."}
+{"key":"TEXT_AKTKMA104_04360_A5_000_152","src":"05a73ed8e33f9875","status":"draft","text":"Lobster panggang oven."}
+{"key":"TEXT_AKTKMA104_04360_A5_000_153","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_154","src":"d340f87c580baf65","status":"draft","text":"Ah, akhirnya! Dua, empat, enam, delapan!♪<br>Mari makan, jangan ditahan─♪"}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_155","src":"cd459b2c2d5133f7","status":"draft","text":"Apa? Telophoroi? Ah, ya! Aku ingat melihat nama itu di surat kabar terbaru."}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_156","src":"3792b860c48cbe38","status":"draft","text":"Itu dan gembar-gembor soal hari kiamat. Provokasi perang tanpa akal, sama seperti dulu. Kapan orang-orang bodoh itu bosan saling menumpahkan darah?"}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_157","src":"f1ccc1867aad9161","status":"draft","text":"Paling baik jangan ikut campur, kataku. Forum memilih dengan tepat, dan aku mendukung penuh keputusan kami untuk tetap netral!"}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_158","src":"d824f9e769515fa6","status":"draft","text":"Apa ini gratis? Soalnya aku takkan membayar lobster panggang oven yang tak kupesan. Nah, mana omeletku?"}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_159","src":"1cdf283379062bb0","status":"draft","text":"Demi para dewa, aku kelaparan! Belum pernah pelayanannya selambat ini..."}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_160","src":"0faeaba2817577bc","status":"draft","text":"Aku tahu aku tak memesan ini, tapi aku mulai menyesal tak memesannya. Aromanya surgawi..."}
+{"key":"TEXT_AKTKMA104_04360_GISLA_000_161","src":"39e518fc88acc8cf","status":"draft","text":"Omelet Last Stand memang yang terbaik di dunia. Telurnya paling lembut. Sausnya paling asam segar. Aku bisa memakannya setiap hari selama setahun!"}
+{"key":"TEXT_AKTKMA104_04360_Q6_000_170","src":"58269e6b5004d361","status":"draft","text":"Apa yang akan kamu sajikan?"}
+{"key":"TEXT_AKTKMA104_04360_A6_000_171","src":"05a73ed8e33f9875","status":"draft","text":"Lobster panggang oven."}
+{"key":"TEXT_AKTKMA104_04360_A6_000_172","src":"07ed7c2252fd62b0","status":"draft","text":"Basa-basi elegan sambil tersenyum."}
+{"key":"TEXT_AKTKMA104_04360_A6_000_173","src":"19b2968909917c72","status":"draft","text":"Batal."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_174","src":"282aa4c9ba732300","status":"draft","text":"Akhirnya, lobster panggang oven ini milikku! Kau tak tahu berapa lama aku berhemat, menabung, dan menderita demi hidangan surgawi ini..."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_175","src":"5f44c564f827035f","status":"draft","text":"Final Days? Baru kali ini aku mendengarnya."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_176","src":"4481aa68aefb98a5","status":"draft","text":"Tapi itu <italic(1)>memang<italic(0)> bisa menjelaskan kenapa temanku sibuk sampai tak sempat duduk. Pasti masa yang repot untuk menjadi gleaner."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_177","src":"21807a55dbfd3587","status":"draft","text":"Hm? Kau tak tahu apa itu gleaner? Mereka...semacam pengumpul. Berkeliling dunia mencari barang yang tak ada di Sharlayan─buku tak ternilai, spesimen hidup yang langka, dan sebagainya."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_178","src":"a2e7ce60bebb9701","status":"draft","text":"Namanya diambil dari orang yang mengikuti para penuai di ladang, memunguti setiap butir gandum yang tertinggal. Ya, kata orang, pekerjaan gleaner itu menuntut ketelitian dan tenaga luar biasa."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_179","src":"8c05650613197ed6","status":"draft","text":"Kalau Telophoroi ini sampai mewujudkan ancaman lancang mereka, banyak benda langka yang belum tercatat bisa hilang selamanya. Apa lagi sebabnya para gleaner sibuk kalang kabut begitu?"}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_180","src":"7657b11894696562","status":"draft","text":"Amati saja pelabuhan, nanti kau paham─sepanjang hari mereka mengangkut muatan dari dermaga. Belum pernah sesibuk ini. Tak pernah seperti ini."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_181","src":"e758a925b8c99991","status":"draft","text":"Eh, kau tak perlu menyanjungku, lho... Aku sudah memesan salah satu menu termahal."}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_182","src":"0b1d944f249d8c6d","status":"draft","text":"Ya dewa, aku tak sabar lagi... Kudengar lumer di mulut seperti daging panggang paling empuk yang pernah ada!"}
+{"key":"TEXT_AKTKMA104_04360_SMITUTIA_000_183","src":"dcf278771b655f04","status":"draft","text":"Aku ingin mencoba hidangan ini sejak melihatnya dihidangkan di meja lain. Ah, aromanya saja sudah sepadan dengan setiap gil yang kukumpulkan!"}
+{"key":"TEXT_AKTKMA104_04360_DICKON_000_190","src":"e64a2d5c97b8474a","status":"draft","text":"Semoga Anda dan Nona Alisaie mendapat yang dicari! ...Dia pasti suka pada Anda, ya? Setahu saya, dia belum pernah mengajak siapa pun ke kafe ini."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_200","src":"71c1b2bd360618a5","status":"draft","text":"Ada masalah dengan pelanggannya? Ada yang mau bicara?"}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_201","src":"e392b79243dc1190","status":"draft","text":"Menarik... Mereka sepertinya tak tahu soal Final Days, selain kabar samar yang dimuat surat kabar."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_202","src":"4df9430dc1561543","status":"draft","text":"Dickon pun tak tahu apa-apa, padahal dia sumber gosip terbaik di kota. Hmmm... Kalau Forum memang menyimpan rahasia, hebat juga mereka, bisa memastikan tak ada yang membisikkannya ke telinga yang salah."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_203","src":"721337b359d29e96","status":"draft","text":"Pokoknya, terima kasih sudah memainkan peranmu dengan begitu baik! Ini─secangkir kopi yang kujanjikan."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_204","src":"8f4aa915217ea2cf","status":"draft","text":"Tapi kita minum di tempat lain saja, ya? Mungkin di belakang peristyle, jauh dari para penggosip dan lidah mereka yang tak bertulang..."}
+{"key":"TEXT_AKTKMA104_04360_ALISAIE_000_210","src":"ac61c7cf0eca56cf","status":"draft","text":"Ya, di sini pas sekali. Tak kena angin, dan tak terlihat orang."}

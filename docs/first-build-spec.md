@@ -160,6 +160,40 @@ And outside the quests:
 
 The 89 lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and the older texts that name one of these quests now use its Indonesian title. The lists of critical engagements, duels, field records and Stone, Sky, Sea needed entries of their own in `Packs/Corpus.cs`. The names of critical engagements stay English, like those of FATEs.
 
+### Endwalker
+
+Endwalker is complete in the same way, from 6.0 to 6.55, as drafts. 653 quests, besides those that start in Ishgard, in the lands of Stormblood or in Norvrandt (see below):
+
+| Group | Quests | Lines | English words |
+|---|---|---|---|
+| Main story | 149 | 12,033 | 211,800 |
+| Chronicles of a New Era (Pandæmonium, Myths of the Realm, Omega: Beyond the Rift, Tales of Newfound Adventure) | 30 | 3,754 | 75,700 |
+| Side stories (Hildibrand, Manderville weapons, Tataru's Grand Endeavor, variant dungeons, island sanctuary, Eureka Orthos, Cosmic Exploration) | 61 | 6,595 | 132,200 |
+| Class and job quests (role quests, reaper, sage, Studium deliveries) | 73 | 6,330 | 134,200 |
+| Allied societies (Arkasodara, Omicrons, Loporrits and their shared quests) | 104 | 4,628 | 93,700 |
+| Sidequests | 230 | 7,566 | 150,500 |
+| Quests the journal does not list | 6 | 91 | 1,900 |
+| **Total** | **653** | **40,997** | **800,100** |
+
+And outside the quests:
+
+| Content | Lines |
+|---|---|
+| NPC talk, services, shouts and speech balloons, travel | 7,440 |
+| Subtitles of voiced cutscenes | 7,261 |
+| Talk and objectives in duties | 2,785 |
+| Items and fish | 1,416 |
+| FATEs | 757 |
+| Windows and lists of the island sanctuary, notebook of the variant dungeons | 731 |
+| List of quests in the Unending Journey, copies of the titles | 660 |
+| Levequests | 240 |
+| Help pages | 236 |
+| Unending Codex | 106 |
+| Duty actions | 93 |
+| Sightseeing log | 92 |
+
+The lines of its New Game+ chapters are in the pack of A Realm Reborn that holds that window, and the older texts that name one of these quests now use its Indonesian title. The quests of Cosmic Exploration carry the tag of Endwalker and are translated; the lists of its missions and windows belong to Dawntrail and are not.
+
 ### Later quests in finished lands
 
 Later expansions also have quests that start in Ishgard. These 36 are translated too, 3,102 lines in six packs under `corpus/sb`, `corpus/shb` and `corpus/dt`: the job quests of machinists, dark knights, astrologians, samurai, red mages and gunbreakers that begin there, the Skysteel tools, the later quests of the Firmament, and the tank role quests of Dawntrail.
@@ -168,12 +202,14 @@ The same is true of the lands of Stormblood. The 39 later quests that start ther
 
 And 23 later quests start in Norvrandt, 1,802 lines under `corpus/ew` and `corpus/dt`: the Splendorous tools, Pilgrim's Traverse, three sidequests, one of Hildibrand's and four of the main story of Endwalker and its patches. Three of them have voiced cutscenes; their subtitles are translated too, 188 lines.
 
-Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 355,625 lines in 306 packs.
+In the lands of Endwalker, 13 quests of Dawntrail start, 1,024 lines under `corpus/dt`: the role quests in Thavnair, a quest at the start of its main story and four after it, and three of the variant dungeons. The subtitles of their voiced cutscenes are 312 lines more.
+
+Besides these, the corpus covers skills, effects, the interface, notifications and the descriptions of duties, as described below. With those it has 419,830 lines in 350 packs.
 
 Not included:
 
-- the quests, cutscenes, NPCs, items and duties of the expansions after Shadowbringers, apart from the quests that start in Ishgard, in the lands of Stormblood or in Norvrandt. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward, Stormblood, Shadowbringers and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward, Stormblood and Shadowbringers are packs of their own;
-- large separate features of later expansions, such as the island sanctuary, Cosmic Exploration and Eureka Orthos;
+- the quests, cutscenes, NPCs, items and duties of Dawntrail, apart from the quests that start in the lands of the older expansions. Where one of the game's lists mixes all expansions, only the rows of A Realm Reborn, Heavensward, Stormblood, Shadowbringers, Endwalker and those without an expansion are translated. Some lists go further and are complete, because most of their rows carry no expansion: the conditions of achievements, and the texts of minions, mounts, key items, fish, Triple Triad cards and deep dungeon items. Items of A Realm Reborn are those that need no level above 50 and have an item level of 130 at most; those of Heavensward, Stormblood, Shadowbringers and Endwalker are packs of their own;
+- large separate features of Dawntrail, such as the missions and windows of Cosmic Exploration;
 - names: of FATEs, items, enemies, places, people, duties, achievements, and the titles that achievements give;
 - the dictionary of the auto-translate function, and the words that text commands accept.
 

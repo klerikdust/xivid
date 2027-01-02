@@ -1,0 +1,57 @@
+{"key":"TITLE","src":"9c80ee795f8b6251","status":"draft","text":" Tur Anagnorisis, Bagian II"}
+{"key":"TEXT_AKTKZG102_04508_SEQ_00","src":"d414e3a0457d8275","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Sokles masih memandangmu dengan rasa ingin tahu yang menyala-nyala."}
+{"key":"TEXT_AKTKZG102_04508_SEQ_01","src":"d2e431dcafdef70b","status":"draft","text":"Sokles dan Charmion ingin sekali menggali cara pandangmu yang “unik” tentang dunia. Ikuti Charmion ke sisi selatan Anagnorisis dan perdalam saling pengertian kalian.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_AKTKZG102_04508_SEQ_02","src":"c7b753931fe41e4b","status":"draft","text":"Kamu melihat “bird of Elpis” yang megah dan didesak menyampaikan kesan pertamamu. Charmion, yang tampak terpukau oleh setiap ucapanmu, membawamu lebih jauh ke selatan menuju pemandangan dan diskusi menarik berikutnya."}
+{"key":"TEXT_AKTKZG102_04508_SEQ_03","src":"5d1974e99b8b73c4","status":"draft","text":"Charmion menunjuk sebuah pulau di kejauhan dan menjelaskan pekerjaan beberapa peneliti yang “tak lazim”. Jawabanmu tampaknya membuatnya menyadari sesuatu tentang dirinya. Untuk beristirahat dan merenung sejenak, Charmion melanjutkan perjalanan ke taman Mourning Dew yang tenteram."}
+{"key":"TEXT_AKTKZG102_04508_SEQ_04","src":"c4739eed552f4639","status":"draft","text":"Suasana di sekitarmu menenangkan, tetapi Charmion justru tak henti-hentinya bertanya. Namun, setelah tampaknya puas dengan jawabanmu, dia akhirnya membiarkanmu duduk dan menikmati ketenangan yang dijanjikan. Untuk sementara, setidaknya."}
+{"key":"TEXT_AKTKZG102_04508_TODO_00","src":"ace9810cd953813a","status":"draft","text":"Bicara dengan Charmion."}
+{"key":"TEXT_AKTKZG102_04508_TODO_01","src":"24bb375de9bd66d4","status":"draft","text":"Bicara lagi dengan Charmion."}
+{"key":"TEXT_AKTKZG102_04508_TODO_02","src":"53808449ef4b11ef","status":"draft","text":"Bicara sekali lagi dengan Charmion."}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_000","src":"5333e5bf80a7e7b2","status":"draft","text":"<split(<string(gstr1)>, ,1)>! Apa kabar kawan familiar kami yang menarik?"}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_001","src":"f842fb4f329e7d89","status":"draft","text":"Apa gerangan pada dirimu yang membakar jiwa pengamatku? Nah, karena sekarang kita sudah berkenalan, mungkin kau mau bercerita lebih banyak?"}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_002","src":"85c797dc635c437d","status":"draft","text":"Ya, aku ingin sekali tahu bagaimana kau melihat dunia; bagaimana segala sesuatu, besar ataupun kecil, tampak di matamu."}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_003","src":"232e05f228fd080b","status":"draft","text":"Kalau kau setuju, ikutlah Charmion dalam tur berikutnya─kali ini untuk melihat fasilitas di sekitar sini secara lebih luas."}
+{"key":"TEXT_AKTKZG102_04508_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZG102_04508_A1_000_001","src":"680ee03f5d5493f7","status":"draft","text":"Aku juga ingin belajar tentang kalian."}
+{"key":"TEXT_AKTKZG102_04508_A1_000_002","src":"e3f16174164cc1f7","status":"draft","text":"Kurasa aku bisa meluangkan waktu."}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_004","src":"fa7e61ff1185c512","status":"draft","text":"Begitu! Kalau begitu, dengan senang hati kita saling mengajari."}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_005","src":"21b81f47013103e3","status":"draft","text":"Hah! Familiar yang memikirkan waktu? Hebat. Kau sungguh harta yang langka."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_006","src":"b85371bdf196cc54","status":"draft","text":"...Tapi mulai dari mana? Fasilitas mana yang Anda sarankan, Pengawas?"}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_007","src":"1bc8fdae6a8bb76f","status":"draft","text":"Hm? Oh, mana saja yang menurutmu paling bisa memancing tanggapan dari tamu kita."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_008","src":"16d45605d22ed99a","status":"draft","text":"B-Baik! Ya! Tentu saja..."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_009","src":"09d02e5a411dfbdc","status":"draft","text":"Kalau begitu, <split(<string(gstr1)>, ,1)>─ikutlah denganku, kita kunjungi makhluk-makhluk gaib di sisi selatan Anagnorisis."}
+{"key":"TEXT_AKTKZG102_04508_SOKLES_000_020","src":"52fcef804dd0e6c6","status":"draft","text":"Pergilah! Amati! Pelajari!"}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_025","src":"8b5b01c0723486b9","status":"draft","text":"Kehadiranmu sungguh menggelitik rasa ingin tahu! Tolong, tinggallah sebentar, dan bagikan lagi pikiranmu kepada kami."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_030","src":"e9571cc0ec252767","status":"draft","text":"Kami belum mendaftarkan nama resmi untuk spesimen ini, jadi kami menyebutnya “bird of Elpis” saja. Apa yang pertama terlintas di pikiranmu saat melihat makhluk megah ini?"}
+{"key":"TEXT_AKTKZG102_04508_Q2_000_000","src":"342004006474279f","status":"draft","text":"Apa yang pertama terlintas di pikiranmu?"}
+{"key":"TEXT_AKTKZG102_04508_A2_000_001","src":"26d79792ac899d99","status":"draft","text":"Aku ingin menungganginya ke langit."}
+{"key":"TEXT_AKTKZG102_04508_A2_000_002","src":"1f5f5d33de7f9996","status":"draft","text":"Aku ingin bertarung dengannya."}
+{"key":"TEXT_AKTKZG102_04508_A2_000_003","src":"f6785ddae7fe277f","status":"draft","text":"Aku pernah melihatnya entah di mana..."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_031","src":"58de67f487ac1665","status":"draft","text":"Menarik sekali... Bayangkan, familiar yang menutupi kekurangannya dengan menunggangi makhluk berkemampuan yang dibutuhkan─dalam hal ini, terbang!"}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_032","src":"ff7fdf8d08c8f96c","status":"draft","text":"Oh, kau juga dibekali untuk bertempur!? Pantas saja...kau membawa weapon."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_033","src":"f1ea1823d9370b61","status":"draft","text":"Pernah? Tapi...penilaiannya saja belum kami selesaikan, apalagi mendaftarkan konsepnya ke Bureau of the Architect. Apa kau kenal dengan penciptanya?"}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_034","src":"57a87824f759d825","status":"draft","text":"Bagaimanapun, aku tak sabar mendengar tanggapanmu yang lain. Kau sungguh berbeda dari semua makhluk ciptaan yang pernah kutemui, familiar ataupun bukan."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_035","src":"32ac2eb56ade90ce","status":"draft","text":"Kita lanjut ke selatan, ya? Aku ingin mendengar pendapatmu tentang fasilitas berikutnya."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_040","src":"89108d4c0253410c","status":"draft","text":"Bangunan di sana itu menampung beberapa peneliti kami yang “tak lazim”. Alih-alih merajut sihir penciptaan, mereka mengawinkan spesimen yang sudah ada dengan harapan melahirkan galur dan spesies baru."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_041","src":"8c7fdee0f04fb83e","status":"draft","text":"Metodenya tidak akurat; hasilnya tak pasti. Di mataku, penelitian seperti itu egois sekali─sekadar cara memuaskan rasa ingin tahu sendiri."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_042","src":"fa1347cafb48c10f","status":"draft","text":"Tujuan hidup kami adalah membuat Etheirys <italic(1)>lebih baik<italic(0)>. Menurutku, kami harus menjauhi teknik yang memberi hasil cacat."}
+{"key":"TEXT_AKTKZG102_04508_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZG102_04508_A3_000_001","src":"99c370d8f5d218f6","status":"draft","text":"Jadi, bagi kalian ciptaan “cacat” tak berguna?"}
+{"key":"TEXT_AKTKZG102_04508_A3_000_002","src":"b3ca38de1ed9b18a","status":"draft","text":"Bagaimana kalau hasilnya justru hebat─di luar yang bisa kaubayangkan?"}
+{"key":"TEXT_AKTKZG102_04508_A3_000_003","src":"81748cddd321d12f","status":"draft","text":"Cara pandangmu aneh bagiku."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_043","src":"299289b75beb6a74","status":"draft","text":"Dan itu mengganggumu? Apa kau takut dinilai lalu dianggap tak layak? Tak pernah terpikir olehku dari sisi itu..."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_044","src":"712f5f4afbbee97b","status":"draft","text":"Penemuan tak terduga? Kurasa itu <italic(1)>memang<italic(0)> mungkin..."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_045","src":"f9ea867870e84998","status":"draft","text":"Ya, kurasa begitu. Sama seperti cara pandang para peneliti itu aneh bagiku... Mungkin aku terlalu cepat menghakimi."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_046","src":"660f6c9493d8ac10","status":"draft","text":"Terima kasih. Tadinya aku berniat memperluas wawasanmu, tapi sekarang aku malah sadar betapa sempitnya pandanganku sendiri─bukan sifat yang baik untuk seorang pengamat."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_047","src":"f1242edd4faf8539","status":"draft","text":"Saatnya istirahat dan merenung sebentar. Kita ke Mourning Dew, ya? Banyak pengamat menyukai tempat itu karena ketenangannya."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_050","src":"c968839003cbec24","status":"draft","text":"Selamat datang di taman peristirahatan kami! Nanti kita bisa menjelajahinya lebih jauh, tapi pertama-tama..."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_051","src":"96dcd3ecfa2bc537","status":"draft","text":"Aku ingin mendengar lebih banyak pikiranmu. Tentang orang-orang. Tentang kami."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_052","src":"27244e1b73a742d0","status":"draft","text":"Aku sering duduk di sini, merenungkan hakikat ciptaan kami, dan bertanya-tanya bagaimana seekor familiar memandang penciptanya."}
+{"key":"TEXT_AKTKZG102_04508_Q4_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZG102_04508_A4_000_001","src":"b74b7d9e8eedc01b","status":"draft","text":"Kalian seperti dewa."}
+{"key":"TEXT_AKTKZG102_04508_A4_000_002","src":"6e94220b64c5c8aa","status":"draft","text":"Kita tidak begitu berbeda."}
+{"key":"TEXT_AKTKZG102_04508_A4_000_003","src":"0fadbcb927ea0a6a","status":"draft","text":"Aku sama sekali tak memahami kalian."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_053","src":"04a8079c673078c5","status":"draft","text":"Dewa? Ah, salah satu “makhluk mahakuasa” kiasan yang dikarang para pendebat untuk argumen mereka. Aku heran kau tahu kata itu..."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_054","src":"d31611627521e356","status":"draft","text":"Hah! Mungkin itu benar! Kodratmu memang tampak jauh lebih dekat dengan kami dibanding kebanyakan familiar lain."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_055","src":"e10bb99633b18935","status":"draft","text":"Hm, kurasa wajar saja. Ini soal yang rumit, dan silakan bertanya lebih banyak kalau kau mau menyelidikinya lebih dalam."}
+{"key":"TEXT_AKTKZG102_04508_CHARMION_000_056","src":"0c8cad7f33ac4704","status":"draft","text":"Nah, mari kita kesampingkan dulu renungan itu, dan nikmati ketenangan Mourning Dew!"}

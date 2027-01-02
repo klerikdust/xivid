@@ -1,0 +1,21 @@
+{"key":"TITLE","src":"607dd21b7e964e43","status":"draft","text":" Transaksi di Dermaga"}
+{"key":"TEXT_BANARK102_04552_SEQ_00","src":"f261e74b695b736a","status":"draft","text":"Maru menilaimu dengan tatapan yang bikin tak enak.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini. Selain itu, kamu tidak bisa melanjutkan dengan class atau job yang berbeda dari saat quest ini diterima."}
+{"key":"TEXT_BANARK102_04552_TODO_00","src":"dabcbe045e58cb6f","status":"draft","text":"Antarkan dompet elegan kepada Khanga."}
+{"key":"TEXT_BANARK102_04552_TODO_01","src":"c2337809a609c1e0","status":"draft","text":"Antarkan kantong berisi bahan kering misterius kepada Lominsan visitor."}
+{"key":"TEXT_BANARK102_04552_TODO_02","src":"1016762f3e62264d","status":"draft","text":"Antarkan peti kayu yang tak asing kepada Maru."}
+{"key":"TEXT_BANARK102_04552_MARU_000_001","src":"8615e4b5b89d024a","status":"draft","text":"Eh, <split(<string(gstr1)>, ,1)>─kau dari Eorzea, 'kan?"}
+{"key":"TEXT_BANARK102_04552_MARU_000_002","src":"ae6a3af823043464","status":"draft","text":"Kebetulan kami ada transaksi sama pedagang Eorzea, tapi... Pokoknya kami nggak mau ada masalah. Kau nggak keberatan jadi perantaraku, 'kan?"}
+{"key":"TEXT_BANARK102_04552_MARU_000_003","src":"0d062d801c132d15","status":"draft","text":"Nah, kau ambil dulu barang bagian kami dari nelayan bernama Khanga di Akyaali. Kasih dia ini─dia tahu harus apa."}
+{"key":"TEXT_BANARK102_04552_MARU_000_004","src":"46967f8fb97f11cb","status":"draft","text":"Bawa barang dari dia ke pedagang Eorzea di dermaga Yedlihmad, terus lapor lagi ke sini bawa barangnya kalau sudah selesai. Gampang, 'kan?"}
+{"key":"TEXT_BANARK102_04552_KHANGA_000_010","src":"946f5efa0a109416","status":"draft","text":"Hm? Ada apa kemari?"}
+{"key":"TEXT_BANARK102_04552_KHANGA_000_011","src":"88c41bcedcf697b3","status":"draft","text":"Ah. “Titipan” Maru, ya... Kulihat bayarannya lunas."}
+{"key":"TEXT_BANARK102_04552_KHANGA_000_012","src":"82398a8cf0870509","status":"draft","text":"Dia ingin ini sampai dengan selamat ke tangan seorang tamu dari Limsa Lominsa. Kurasa sisanya bisa kupercayakan kepadamu?"}
+{"key":"TEXT_BANARK102_04552_KHANGA_000_013","src":"d80ea47428a8627e","status":"draft","text":"Bukankah kau punya barang yang harus diantar?"}
+{"key":"TEXT_BANARK102_04552_LIMSAMARINER04552_000_020","src":"2fbe40ebf50d1cd1","status":"draft","text":"Halo, yang di sana! Apakah Anda rekan Tuan Maru?"}
+{"key":"TEXT_BANARK102_04552_LIMSAMARINER04552_000_021","src":"f138e54807129347","status":"draft","text":"Oh, bagus! Saya sudah tak sabar menunggu Anda, <if(gnum4,Nona,Tuan)>. Ini transaksi terakhir saya, jadi setelah ini saya kembali ke permata Laut Rhotano."}
+{"key":"TEXT_BANARK102_04552_LIMSAMARINER04552_000_022","src":"92490a4c0dbd5020","status":"draft","text":"Ini? Wah, ini bahan kering terbaik di sisi Bounty sebelah sini! Kaldunya luar biasa...dan harganya pun luar biasa. Bagaimanapun, Limsa Lominsa itu ibu kota kuliner. Para kokinya hanya puas dengan yang terbaik."}
+{"key":"TEXT_BANARK102_04552_LIMSAMARINER04552_000_023","src":"27c16b8602dd732e","status":"draft","text":"Nah, senang berbisnis dengan Anda! Peti ini berisi barang Tuan Maru─sampaikan salam saya kepadanya, ya?"}
+{"key":"TEXT_BANARK102_04552_MARU_000_030","src":"402759de28d5f2e3","status":"draft","text":"Transaksinya lancar?"}
+{"key":"TEXT_BANARK102_04552_MARU_000_031","src":"41f8e9cd00f8748e","status":"draft","text":"Hebat! Aku tahu kau orang yang tepat buat kerjaan ini. Kurasa nakhoda itu bisa-bisa langsung kabur kalau salah satu dari kami yang datang menggeruduk, biarpun bawa ikannya..."}
+{"key":"TEXT_BANARK102_04552_MARU_000_032","src":"1a22fe9f39127b35","status":"draft","text":"Oh, ini? Ini purwarupa roda jenis baru. Ada perusahaan ternama di Limsa yang lagi bikin peningkatan buat kereta kami."}
+{"key":"TEXT_BANARK102_04552_MARU_000_033","src":"f2652e0b807361ec","status":"draft","text":"Kami harus siap melewati jalan apa saja, soalnya sekarang kami jalan ke seluruh pulau. Nggak sabar mau coba putar ini..."}

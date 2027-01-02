@@ -1,0 +1,83 @@
+{"key":"TITLE","src":"21190ef79f7a5b11","status":"draft","text":"Mencari Azdaja"}
+{"key":"TEXT_AKTKMI101_04592_SEQ_00","src":"fe2fa7d99378c0dd","status":"draft","text":"Varshahn membawa kabar gembira."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_01","src":"302e61f1ea27893b","status":"draft","text":"Dengan nada penuh harap, Varshahn memberitahumu bahwa sisik pelindung yang diperkuat dan Atomos buatan telah selesai. Kalau keduanya berfungsi sebagaimana mestinya, semuanya sudah siap untuk pencarian Azdaja, kakaknya, di Thirteenth. Maka kamu berangkat untuk bergabung dengan kawan-kawanmu di Great Work."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_02","src":"ed11dadf10f3f3dc","status":"draft","text":"Kalian memeriksa segala yang diperlukan untuk perjalanan, dan sebagai kejutan, Varshahn diberi wadah baru yang lebih cocok menghadapi bahaya di depan. Kamu pun mendapat semacam hadiah, yaitu kristal penunjuk jalan Hydaelyn; relik yang menyimpan kekuatan Cahaya itu bisa sangat membantu misimu. Karena tak ada lagi yang perlu dibicarakan, kalian menuju Akyaali, tempat kapal kalian menunggu."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_03","src":"f6222247a1dddd94","status":"draft","text":"Kapal membawa kalian ke Alzadaal's Legacy, dan kalian turun ke ruangan voidgate. Di sana, semua yang hadir menahan napas saat Varshahn melangkah maju untuk membuka segelnya.<br><br>※Kalau meninggalkan Weaver's Warding, kamu bisa masuk lagi dengan berbicara dengan veteran Radiant di Akyaali."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_04","src":"c8d55faa6fdc173a","status":"draft","text":"Atas nama Alzadaal III, voidgate itu disingkapkan, lalu dilebarkan oleh Atomos hingga cukup untuk dilewati manusia. Akhirnya jalan terbuka. Di seberangnya berdiri kastel yang penuh voidsent, dan tugas pertama kalian setibanya di sana adalah menghadapi makhluk-makhluk yang menyerang.<br><br>※Untuk mengajak rekan NPC dalam duty ini, bicaralah dengan mereka di dekat pintu masuk atau buka Duty Support lewat menu utama. Gunakan Duty Finder kalau ingin menyelesaikannya bersama pemain lain."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_05","src":"ebd035f42184d8e5","status":"draft","text":"Setelah melesat menembus kehampaan celah dimensi, kalian muncul di perut kastel yang telah disebut-sebut itu. Para penghuninya bernafsu melahap aether kalian, dan kalian harus melawan mereka agar pencarian ini tidak berakhir terlalu cepat.<br><br>※Kalau meninggalkan Troia Castle, kamu bisa kembali lewat Weaver's Warding."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_06","src":"498104bcc42754f6","status":"draft","text":"Pertempuran berbelok tak terduga ketika nyonya kastel dilahap voidsent mengerikan bernama Scarmiglione, tetapi sesama tamu tak diundang itu segera tumbang di tanganmu. Setelah tempat itu aman, kamu dan kawan-kawanmu membicarakan langkah berikutnya."}
+{"key":"TEXT_AKTKMI101_04592_SEQ_07","src":"5b5f85c26be79415","status":"draft","text":"Dalam waktu singkat di Thirteenth, kamu jadi sadar betapa sedikit yang kamu ketahui tentang voidsent. Kalau ingin bertahan di dunia mereka, kamu harus mempelajari cara hidup mereka."}
+{"key":"TEXT_AKTKMI101_04592_TODO_00","src":"df559eb42d852c14","status":"draft","text":"Bicara dengan Y'shtola di Great Work."}
+{"key":"TEXT_AKTKMI101_04592_TODO_01","src":"07677cd4387462cf","status":"draft","text":"Bicara dengan veteran Radiant."}
+{"key":"TEXT_AKTKMI101_04592_TODO_02","src":"5460630a944d9567","status":"draft","text":"Bicara dengan Varshahn."}
+{"key":"TEXT_AKTKMI101_04592_TODO_03","src":"511abca38fbe35a0","status":"draft","text":"Masuki Fell Court of Troia."}
+{"key":"TEXT_AKTKMI101_04592_TODO_04","src":"511abca38fbe35a0","status":"draft","text":"Masuki Fell Court of Troia."}
+{"key":"TEXT_AKTKMI101_04592_TODO_05","src":"aeb0b1f6f5cfdbee","status":"draft","text":"Bicara dengan Y'shtola."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_001","src":"1545c8d307794138","status":"draft","text":"Ah, tepat waktu, <split(<string(gstr1)>, ,1)>. Baru saja aku menerima kabar dari Ironworks."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_100_001","src":"ee4267775ccb8f0c","status":"draft","text":"Tugas mereka sudah selesai, dan mereka sedang dalam perjalanan membawa sisik pelindung yang diperkuat."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_002","src":"f1bfdced65be3772","status":"draft","text":"Para alkemis kami pun berhasil menciptakan Atomos buatan."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_003","src":"6dca3a06489fd46f","status":"draft","text":"Semuanya sudah siap untuk perjalanan kita ke void."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_004","src":"19ca3de9df38249a","status":"draft","text":"Kawan-kawan kita sudah kuminta berkumpul di Great Work. Mari kita segera ke sana."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_100","src":"e6d94628d16a7e7d","status":"draft","text":"Kawan-kawan kita sudah di sini, tapi orang-orang Ironworks belum tiba."}
+{"key":"TEXT_AKTKMI101_04592_ESTINIEN_000_105","src":"6526fa75feb1717d","status":"draft","text":"Menciptakan voidsent seperti ini... Alkemis Radz-at-Han memang secerdik mereka berani."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_110","src":"0c9375e5902595ff","status":"draft","text":"Akhirnya kau datang, <split(<string(gstr1)>, ,1)>."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_111","src":"d0419289d0401774","status":"draft","text":"Kupersembahkan buah kerja keras para alkemis: Atomos buatan."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_112","src":"ce2ec5af218025cd","status":"draft","text":"Memang belum kita uji, tapi aether-nya praktis sama dengan yang asli. Prestasi yang sungguh luar biasa dalam waktu sesingkat itu."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_113","src":"358de2219ffeb8e4","status":"draft","text":"Ya, para alkemis kami sekali lagi melampaui diri mereka. Pantas saja mereka kebanggaan Radz-at-Han."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_114","src":"2b6f3a327765d9d3","status":"draft","text":"Aku ingin berterima kasih kepada Nidhana...tapi rupanya dia tidak ada di sini."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_115","src":"2824a7f719d96326","status":"draft","text":"Dia bergegas pergi setelah mengantar Atomos, karena ada tugas mendesak, tapi katanya dia akan kembali sebelum kita berangkat."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_116","src":"4ce6bbebfc0d1d20","status":"draft","text":"Artinya tak lama setelah teman-teman kita dari Ironworks tiba membawa sisik pelindungnya..."}
+{"key":"TEXT_AKTKMI101_04592_CID_000_117","src":"2423d0e0da3061f9","status":"draft","text":"Ada yang menyebut sisik pelindung? Kebetulan sekali, kami membawanya."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_118","src":"22cae9ea62377dd4","status":"draft","text":"Pas sekali waktunya. Senang bertemu kalian semua lagi."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_100_118","src":"085314a0ea750e38","status":"draft","text":"Tapi sampai presidennya sendiri yang datang... Ingin sekali menyaksikan percobaan kecil kami, ya?"}
+{"key":"TEXT_AKTKMI101_04592_CID_000_119","src":"366d30c222a6e9b7","status":"draft","text":"Kau tahu sendiri. Jangan lupa, aku ada di sana waktu di Crystal Tower. Ini tak akan kulewatkan demi apa pun."}
+{"key":"TEXT_AKTKMI101_04592_CID_000_120","src":"3f4678782a79fa30","status":"draft","text":"Kalian tak keberatan kalau kami ikut mengantar keberangkatan kalian, 'kan? Berkat mereka bertigalah pekerjaannya bisa selesai secepat itu."}
+{"key":"TEXT_AKTKMI101_04592_NERO_000_121","src":"2e051d43ccf04172","status":"draft","text":"Dataku yang kukumpulkan dengan susah payahlah yang memungkinkan penguatan itu."}
+{"key":"TEXT_AKTKMI101_04592_NERO_000_122","src":"e256318ecc01a372","status":"draft","text":"Sisik-sisik itu akan bertahan sepuluh tahun penuh di void tanpa sedikit pun tanda kerusakan."}
+{"key":"TEXT_AKTKMI101_04592_BIGGS_000_123","src":"37568c09f0eee15b","status":"draft","text":"Dan kami, yang <italic(1)>sebenarnya<italic(0)> mengerjakan penguatannya, juga menjamin mutunya. Kalian akan aman."}
+{"key":"TEXT_AKTKMI101_04592_WEDGE_000_124","src":"0441e3818d73dd71","status":"draft","text":"Sudah cukup pamernya─ini sisiknya!"}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_125","src":"d85f8cd9ad7fc4d9","status":"draft","text":"Dengan ini, kita bisa mencari kakakku tanpa takut tercemar. Aku tak tahu bagaimana membalas kebaikan kalian."}
+{"key":"TEXT_AKTKMI101_04592_CID_000_126","src":"bc57826509a1ffa0","status":"draft","text":"Tak usah dipikirkan. Midgardsormr pernah menolong kami di celah dimensi. Membantu anak-anaknya itu hal paling kecil yang bisa kami lakukan."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_127","src":"8569efc4ed5a6273","status":"draft","text":"Terima kasih."}
+{"key":"TEXT_AKTKMI101_04592_CID_000_128","src":"602d67cdf42c886d","status":"draft","text":"Nah, kawan, satu-satunya penyesalanku adalah aku tak bisa menemanimu dalam petualangan besar yang satu ini."}
+{"key":"TEXT_AKTKMI101_04592_NIDHANA_000_130","src":"34621f0d50c83c4d","status":"draft","text":"Tunggu!"}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_131","src":"4252db92141208b8","status":"draft","text":"Nidhana... Ada masalah apa?"}
+{"key":"TEXT_AKTKMI101_04592_NIDHANA_000_132","src":"7339e38b7d446722","status":"draft","text":"Sebelum berangkat, Yang Mulia, ada yang ingin kami persembahkan kepada Anda."}
+{"key":"TEXT_AKTKMI101_04592_NIDHANA_100_132","src":"c0015bc705498064","status":"draft","text":"Sudikah Anda ikut dengan saya?"}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_133","src":"8c0af7f281fbad58","status":"draft","text":"Kau tak akan menahan kami tanpa alasan yang baik. Baiklah."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_134","src":"bb98b201733575fc","status":"draft","text":"Maafkan aku, kawan-kawan, tapi aku perlu waktu sebentar."}
+{"key":"TEXT_AKTKMI101_04592_NERO_000_135","src":"d65542f125444209","status":"draft","text":"...Lama sekali dia. Hadiah besar macam apa yang butuh waktu selama ini untuk diterima?"}
+{"key":"TEXT_AKTKMI101_04592_CID_000_136","src":"f3cb8d7cfc992ad9","status":"draft","text":"Yang akan membantunya di void, kurasa."}
+{"key":"TEXT_AKTKMI101_04592_CID_100_136","src":"85af0ea017822e0b","status":"draft","text":"Di tempat terkutuk itu, dia akan butuh segala bantuan yang bisa didapat. Tapi kau yang paling tahu soal itu, 'kan?"}
+{"key":"TEXT_AKTKMI101_04592_NIDHANA_000_200","src":"157d7a9215622171","status":"draft","text":"Sejak rakyat tahu yang sebenarnya tentang Tuan Vrtra, saya terus berpikir alangkah baiknya kalau beliau punya beberapa wadah. Rasanya inilah saat yang tepat untuk membuatnya."}
+{"key":"TEXT_AKTKMI101_04592_NIDHANA_000_205","src":"c51f6964bfe9e8ba","status":"draft","text":"Rekan-rekan saya memang membantu, tapi semua orang sibuk mengerjakan Atomos, jadi waktunya terpakai sampai detik terakhir. Sayangnya, ramuan untuk menambah jam dalam sehari belum ada...untuk saat ini."}
+{"key":"TEXT_AKTKMI101_04592_NIDHANA_000_210","src":"67b4e6ebbd6fee3f","status":"draft","text":"Meski begitu, kami berhasil menyelesaikan Atomos sekaligus wadah untuk Tuan Vrtra yang memuaskan hati kami!"}
+{"key":"TEXT_AKTKMI101_04592_WARRIOR04532_000_220","src":"4f2fe784606fd44b","status":"draft","text":"Satrap dan kawan-kawan Anda sudah berangkat ke ruang harta. Anda sudah siap berangkat?"}
+{"key":"TEXT_AKTKMI101_04592_SYSTEM_000_221","src":"8c58fe8ad9d073b2","status":"draft","text":"Menuju Weaver's Warding?"}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_300","src":"72fbe3ae71603ff7","status":"draft","text":"Bagi penelitianku tentang perjalanan lintas celah dimensi, inilah saat penentuan. Demi semua yang membantu kita sampai sejauh ini, semoga kita berhasil."}
+{"key":"TEXT_AKTKMI101_04592_ESTINIEN_000_305","src":"254851573e26c47e","status":"draft","text":"Mereka memperkuat para penjaga ruang harta supaya sanggup melawan voidsent. Pekerjaannya jadi lebih mudah berkat banyaknya unit rusak yang tersisa.  "}
+{"key":"TEXT_AKTKMI101_04592_ESTINIEN_000_306","src":"5ee6840d0a9d3d8e","status":"draft","text":"...Bisa dibilang aku berjasa kepada mereka."}
+{"key":"TEXT_AKTKMI101_04592_NAHBDEEN_000_310","src":"c3cf42bd30420349","status":"draft","text":"Harus kuakui, aku mulai merasa gugup!"}
+{"key":"TEXT_AKTKMI101_04592_CID_000_315","src":"fa773c0194464bc6","status":"draft","text":"Bukan cuma kami yang menyemangati kalian, tapi para alkemis zaman dulu juga. Mana mungkin kalian gagal."}
+{"key":"TEXT_AKTKMI101_04592_NERO_000_320","src":"d9d13cec381b833e","status":"draft","text":"Ruang harta bawah laut yang dikawal penjaga alkimia... Tempat seperti ini ideal untuk menguji ciptaan-ciptaan baru."}
+{"key":"TEXT_AKTKMI101_04592_BIGGS_000_325","src":"2513b77839dafd9e","status":"draft","text":"Seperti kami, para alkemis itu mencintai pekerjaannya dengan luar biasa. Kalau kami bekerja sama, kurasa kami bisa mencapai hal-hal hebat!"}
+{"key":"TEXT_AKTKMI101_04592_WEDGE_000_330","src":"9bb59b9593e691bf","status":"draft","text":"Ya ampun, harta di sini banyak sekali! Kalau aku pencuri, voidgate menggigit pantatku pun tak akan kusadari!"}
+{"key":"TEXT_AKTKMI101_04592_Q1_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_AKTKMI101_04592_A1_000_001","src":"d2daf48ac66b1ace","status":"draft","text":"Mengobrol."}
+{"key":"TEXT_AKTKMI101_04592_A1_000_002","src":"a3a4f4b688f5148d","status":"draft","text":"Bentuk party dan masuki Fell Court of Troia."}
+{"key":"TEXT_AKTKMI101_04592_A1_000_003","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_405","src":"b044ea4f3eaae2c9","status":"draft","text":"Benar kata teman-teman kita, sisik pelindung ini sudah sangat diperkuat. Kita tak perlu takut tercemar sekalipun dilukai voidsent."}
+{"key":"TEXT_AKTKMI101_04592_ESTINIEN_000_410","src":"3c4ea8f79af08d24","status":"draft","text":"Pertama kali ke cerminan atau bukan, aku tak merasa gugup. Tidak setelah pergi sampai ke ujung keberadaan."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_415","src":"afd50f2ebdacf2cc","status":"draft","text":"Tak ada lagi menoleh ke belakang... Mataku akan terus menatap ke depan, dan Radz-at-Han kupercayakan kepada rakyatku."}
+{"key":"TEXT_AKTKMI101_04592_NAHBDEEN_000_420","src":"f90482b2d3a97f34","status":"draft","text":"Selama voidgate terbuka, kami harus tetap waspada. Satu voidsent yang lolos pun sudah terlalu banyak!"}
+{"key":"TEXT_AKTKMI101_04592_CID_000_425","src":"ae9a1fbb32bf2613","status":"draft","text":"Begitu kalian berangkat, kami akan pamit. Jangan sampai kami menghalangi para prajurit kalau sampai terjadi pertempuran."}
+{"key":"TEXT_AKTKMI101_04592_CID_000_426","src":"697d07889720abbd","status":"draft","text":"Di void nanti berbahaya, tapi kau pernah ke sana dan pulang dengan selamat. Kami percaya kau akan melakukannya lagi."}
+{"key":"TEXT_AKTKMI101_04592_NERO_000_430","src":"77fb7a9833b90ace","status":"draft","text":"Aku menunggu laporan lengkap sekembalinya kalian. Itu balasan paling sedikit atas sumbanganku yang tak ternilai."}
+{"key":"TEXT_AKTKMI101_04592_BIGGS_000_435","src":"4a607c262eec6d1b","status":"draft","text":"Menciptakan voidsent untuk melebarkan voidgate... Gagasan cemerlang seperti inilah yang membuat hal mustahil jadi mungkin!"}
+{"key":"TEXT_AKTKMI101_04592_WEDGE_000_440","src":"7cfcfafed8136aad","status":"draft","text":"Syukurlah kami bisa melepas kalian dengan layak─tidak seperti waktu kau tiba-tiba diseret ke First. Pokoknya, hati-hati, ya!"}
+{"key":"TEXT_AKTKMI101_04592_ESTINIEN_000_700","src":"a8c4647d8c6b10d7","status":"draft","text":"Para antek itu tampaknya menjaga jarak untuk saat ini. Kita lanjutkan."}
+{"key":"TEXT_AKTKMI101_04592_VARSHAHN_000_705","src":"2a9d7e47ae305ab1","status":"draft","text":"Tak pernah kubayangkan aku akan sampai sejauh ini. Aku sungguh berterima kasih atas bantuan kalian semua."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_710","src":"7cfc0d1066228599","status":"draft","text":"Kastel ini bisa jadi markas kita untuk sementara."}
+{"key":"TEXT_AKTKMI101_04592_YSHTOLA_000_712","src":"a4c1d8438cce8902","status":"draft","text":"Sebelum mengarahkan pandangan ke tempat lain, mari kita lihat apa yang bisa dipelajari di sini."}
+{"key":"TEXT_AKTKMI101_04592_SYSTEM_000_713","src":"feb94d323467a7da","status":"draft","text":"Mulai dari sini, kamu tidak akan menemukan aetheryte untuk beberapa lama. Kalau meninggalkan Troia Castle, kamu bisa kembali ke sini lewat Weaver's Warding."}
+{"key":"TEXT_AKTKMI101_04592_SYSTEM_000_714","src":"25c716193737988e","status":"draft","text":"Selain itu, kini kamu bisa memasuki Fell Court of Troia bersama party berisi avatar NPC. Untuk memakai fitur ini, buka jendela <colortype(500)><edgecolortype(501)>Trust<edgecolortype(0)><colortype(0)> di bagian <colortype(500)><edgecolortype(501)>Duty<edgecolortype(0)><colortype(0)> pada menu utama."}

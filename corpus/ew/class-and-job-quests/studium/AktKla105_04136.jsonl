@@ -1,0 +1,68 @@
+{"key":"TITLE","src":"f3672edc8af26716","status":"draft","text":"Pilihan Boric"}
+{"key":"TEXT_AKTKLA105_04136_SEQ_00","src":"2398a68c146ac5f4","status":"draft","text":"Rurusha ingin meminta sesuatu darimu."}
+{"key":"TEXT_AKTKLA105_04136_TODO_00","src":"ce7f65e85e4678b7","status":"draft","text":"Bicara dengan sang pedagang."}
+{"key":"TEXT_AKTKLA105_04136_TODO_01","src":"557c1947e51f202a","status":"draft","text":"Bicara dengan Rurusha."}
+{"key":"TEXT_AKTKLA105_04136_TODO_02","src":"71362ae85ca2f6df","status":"draft","text":"<if([lnum1<lnum2],Buat gold core <sheet(Addon,9,0)>,Antarkan gold core <sheet(Addon,9,0)> kepada Rurusha)>."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_001","src":"64d8c8ad766e26a3","status":"draft","text":"Selamat datang kembali, <split(<string(gstr1)>, ,1)>. Senang sekali bertemu lagi denganmu."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_002","src":"bff9b9da443692e4","status":"draft","text":"Kami baru dapat kabar bahwa kiriman bahan untuk intinya sudah tiba di pelabuhan."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_003","src":"52dffffbe5d6d32b","status":"draft","text":"Boric baru saja mau pergi mengambilnya, tapi karena kau sudah di sini, maukah kau menemaninya? Aku ingin memastikan mutu barangnya, dan aku percaya pada mata jeli seorang perajin sepertimu."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_004","src":"a671c35424caff47","status":"draft","text":"Luar biasa! Nah, cepatlah berangkat, kalian berdua."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_005","src":"5b9902de2cfd9dee","status":"draft","text":"Kalau begitu, mari kita berangkat. Kata pedagangnya, dia akan menunggu kita di Scholar's Harbor."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_010","src":"27109efe4e884fed","status":"draft","text":"Maaf langsung menyuruhmu pergi padahal kau baru datang, tapi aku tak mau mengambil risiko dengan bahan-bahan ini."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_011","src":"965b706edfdc9a9e","status":"draft","text":"Ah, <split(<string(gstr1)>, ,1)>! Ini pedagang yang saya ceritakan tadi."}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_000_015","src":"29c1ed9712ba4275","status":"draft","text":"Halo, halo! Apa kabar di hari secerah ini? Kalian berdua dari Studium, 'kan?"}
+{"key":"TEXT_AKTKLA105_04136_BORIC_100_015","src":"21d6a8e9e04c3289","status":"draft","text":"Oh ya, benar. Kami diutus Profesor Rurusha untuk─"}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_000_016","src":"d20bf5518e1fa545","status":"draft","text":"Ah, berarti kalian mau ambil mineralnya. Coba lihat-lihat dulu, kasih tahu aku kalau sudah cocok."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_017","src":"80c976f554f5eca8","status":"draft","text":"Yah, sepertinya memang ini yang kami pesan. Bagaimana menurut Anda, <split(<string(gstr1)>, ,1)>?"}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_018","src":"a15ba51ede3f468d","status":"draft","text":"Oh, syukurlah! Lega sekali."}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_000_020","src":"e545488c2a2da127","status":"draft","text":"Senang berbisnis dengan kalian!"}
+{"key":"TEXT_AKTKLA105_04136_NAMONOTAYAMONO_000_021","src":"44310cde171ee1ad","status":"draft","text":"Apa buku yang belum lama ini saya pesan untuk Studium sudah ada? Pesanannya atas nama Namono Tayamono."}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_000_022","src":"257816cf77dafb89","status":"draft","text":"Ah, Profesor Namono! Selalu senang ketemu Profesor. Tentu saja ada!"}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_100_022","src":"59c4c56918ffb643","status":"draft","text":"Ini dia. Semoga cocok sama selera Profesor."}
+{"key":"TEXT_AKTKLA105_04136_NAMONOTAYAMONO_000_023","src":"7ae431e1abc1137f","status":"draft","text":"Ya, ini memang yang saya minta, meski harus saya katakan isinya tampak agak kurang."}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_100_023","src":"eaa8dd828b6339a1","status":"draft","text":"Aduh, gawat! Jadi mau dikembalikan?"}
+{"key":"TEXT_AKTKLA105_04136_NAMONOTAYAMONO_000_024","src":"9a80245e36d48bd5","status":"draft","text":"Tidak, tidak. Anda sudah menjalankan tugas Anda dan layak dibayar."}
+{"key":"TEXT_AKTKLA105_04136_MERCHANT04136_000_025","src":"e14fd381cb240d05","status":"draft","text":"Makasih banyak. Kalau nggak ada lagi, aku jalan dulu."}
+{"key":"TEXT_AKTKLA105_04136_NAMONOTAYAMONO_000_026","src":"18b71f3f6b78ba67","status":"draft","text":"Ini, mungkin dari sini kau bisa belajar sesuatu tentang riset yang benar-benar berharga."}
+{"key":"TEXT_AKTKLA105_04136_NAMONOTAYAMONO_000_027","src":"ea3bd2d77638b58d","status":"draft","text":"Kalau kau tertarik, silakan datang ke ruang kerja saya. Dengan senang hati saya menerima orang segigih kau di tim saya; kami butuh tambahan tenaga."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_100_027","src":"9c0bcbc78f9d0031","status":"draft","text":"Kumpulan penelitian bahasa. Saya khawatir isinya di luar kemampuan saya."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_027","src":"f447dbef64a20ca2","status":"draft","text":"Bidang yang saya minati memang selalu arkeologi. Tapi nilai-nilai saya di sekolah sering kali mengecewakan... Menyebut saya peneliti kelas dua pun sudah terlalu memuji."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_028","src":"534c292535cd25b3","status":"draft","text":"Tapi bagi Profesor Rurusha, itu bukan soal. Beliau membimbing saya meski saya banyak kekurangan, dan berkat didikannya kemampuan saya maju pesat."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_029","src":"e4743d0c8d0267a8","status":"draft","text":"Saking majunya, saya sempat ditawari pekerjaan di Saint Coinach's Find setelah lulus. Tapi saya tak bisa menerimanya─utang budi saya kepada Profesor terlalu besar. Selama beliau membutuhkan saya, saya akan tetap di sisinya."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_030","src":"964c5aa2d11754b2","status":"draft","text":"Sayangnya, belakangan ini saya merasa tak banyak membantunya. Mungkin sebaiknya saya mengerjakan beberapa tugas kecil untuk Profesor Namono. Setidaknya dengan begitu saya punya sumbangsih di bidang ini, sekecil apa pun..."}
+{"key":"TEXT_AKTKLA105_04136_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA105_04136_A1_000_001","src":"fb49ad3ac514bc54","status":"draft","text":"Nanti Profesor Rurusha sendirian."}
+{"key":"TEXT_AKTKLA105_04136_A1_000_002","src":"84500e92ba96d78e","status":"draft","text":"Cuma kau yang bisa menentukan jalan hidupmu."}
+{"key":"TEXT_AKTKLA105_04136_A1_000_003","src":"918b877bf9fc5503","status":"draft","text":"Namono bakal memeras tenagamu, tahu."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_031","src":"2b2c3ed96e5c34f6","status":"draft","text":"Ugh, Anda benar... Keputusan seperti ini tak bisa diambil sembarangan."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_032","src":"cad43d898de46c5c","status":"draft","text":"Maaf, saya jadi mengoceh. Anda kan tidak datang jauh-jauh untuk mendengar keluh kesah saya."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_033","src":"59f6e7735e05341e","status":"draft","text":"Ayo, kita kembali ke Profesor."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_035","src":"4762cddfb3075293","status":"draft","text":"Semoga relik itu lekas pulih... Saya takut mati gara-gara tekanan proyek ini."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_040","src":"c10806c9ca38b233","status":"draft","text":"Selamat datang kembali, kalian berdua. Semuanya lancar, 'kan?"}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_041","src":"70c5958a2548088a","status":"draft","text":"Syukurlah! Sekali lagi terima kasih sudah meminjamkan mata jelimu."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_042","src":"a1d8b2e1d51b56b4","status":"draft","text":"Omong-omong, Boric, buku apa yang kaubawa itu?"}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_043","src":"9e7d1bac2952124b","status":"draft","text":"Oh, ini? Em, begini, kami kebetulan berpapasan dengan Profesor Namono waktu menemui pedagang itu, lalu..."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_044","src":"501a69ab773e39f8","status":"draft","text":"...Buku pesanannya rupanya mengecewakan, jadi beliau menjejalkannya ke tangan saya. Beliau, em, juga bertanya apakah saya mau mempertimbangkan bekerja untuknya."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_045","src":"1e69d9177587795a","status":"draft","text":"Wah, lihat dirimu! Diincar profesor lain. Kau mulai naik daun, Boric."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_046","src":"18b9bf763921f94e","status":"draft","text":"Sayangnya, beliau cuma ingin saya membantu pekerjaan remeh. Mana mungkin saya sanggup membantu orang memecahkan bahasa kuno, Anda sendiri tahu itu..."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_046","src":"72546935c89df4a6","status":"draft","text":"Andai saja dia tak merendahkan diri seperti ini. Paling tidak, sumbangannya dalam pekerjaanku lebih dari yang seharusnya. Tapi kita kesampingkan dulu. Sekarang waktunya kau menggarap intinya."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_047","src":"e5220778b7ae02c3","status":"draft","text":"Kalau kau butuh bahan tambahan, Boric akan menyediakannya."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_050","src":"97b4391ca8395d21","status":"draft","text":"Saya sengaja memesan sedikit lebih banyak dari yang dibutuhkan, untuk berjaga-jaga kalau terjadi hal seperti ini. Silakan!"}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_051","src":"32fc5c1b6d5fe841","status":"draft","text":"Ini...indah. Pergilah, tunjukkan kepada Profesor!"}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_052","src":"c4a21f4f580beb65","status":"draft","text":"Kita sudah dekat, dekat sekali. Kabari aku kalau intinya sudah jadi."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_055","src":"fb460f57675932f1","status":"draft","text":"Fiuh, tadi itu menegangkan, tapi inti lamanya sudah berhasil kuganti dengan yang baru buatanmu. Sekarang tinggal berdoa semoga berhasil..."}
+{"key":"TEXT_AKTKLA105_04136_SYSTEM_000_056","src":"d8cee2a8a9f7eb28","status":"draft","text":"Sekejap saja, Golden Dhyata terbang! Sayangnya, ia langsung jatuh ke meja. Kini terdengar bunyi berkelotakan dari dalamnya."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_057","src":"ccfc83eb9868aa32","status":"draft","text":"Wah, siapa sangka? Ternyata dia <italic(1)>memang<italic(0)> bisa terbang seperti kapal udara!"}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_058","src":"a81d0a06d0847a8c","status":"draft","text":"Saya hampir tak percaya pada mata saya sendiri! Apa Anda yakin ini bukan buatan Allag? Saya tak bisa memikirkan peradaban kuno lain yang mampu membuat mammet seperti ini."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_059","src":"183cebd048e08359","status":"draft","text":"Hmm... Tapi aneh, semua komponennya sudah diganti, kok kerjanya masih tetap buruk."}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_060","src":"35ee86a853883e3e","status":"draft","text":"Jadi yang kita punya sekarang pada dasarnya cuma hiasan yang luar biasa mahal."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_061","src":"0350e00e64099541","status":"draft","text":"Kuakui, hasil kita sejauh ini memang agak kurang memuaskan, tapi ini bukan alasan untuk panik."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_062","src":"ba6de2ab8dd0e6b2","status":"draft","text":"Arkeologi justru paling menarik saat kita terbentur rintangan seperti ini!"}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_063","src":"308c4aaf5b95fb5c","status":"draft","text":"Bukankah menyenangkan ditantang memecahkan misteri yang bagus?"}
+{"key":"TEXT_AKTKLA105_04136_BORIC_000_064","src":"5af35db6f8fe39ad","status":"draft","text":"Yah..."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_065","src":"11214f7132d8f082","status":"draft","text":"Hanya waktu yang akan menjawab apakah Golden Dhyata benar-benar mammet, atau cuma mainan lama milik seseorang. Tapi aku takkan bisa memaafkan diriku kalau beralih ke proyek lain sebelum semua rahasia kawan kita ini terungkap."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_066","src":"6dd2756d23491dbf","status":"draft","text":"Coba ingat seperti apa keadaannya waktu ditemukan, dan sekarang dia bisa terbang, demi para dewa! Kemajuan kita luar biasa."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_067","src":"8d9189cb40c1642a","status":"draft","text":"Tapi bunyi kelotakan barusan memang membuatku cemas. Mungkin aku salah waktu memasang komponen barunya. Kita perlu membongkarnya sekali lagi dan mencari tahu letak kesalahannya."}
+{"key":"TEXT_AKTKLA105_04136_RURUSHA_000_068","src":"30fd87dfb6fd142e","status":"draft","text":"Sampai saat itu, beristirahatlah. Begitu kami selesai, kau langsung kukabari."}
+{"key":"TEXT_AKTKLA105_04136_SYSTEM_000_069","src":"533b42e275bea8a8","status":"draft","text":"Quest berikutnya dari Rurusha akan tersedia setelah kamu mencapai level 88 sebagai blacksmith, armorer, atau goldsmith."}
+{"key":"TEXT_AKTKLA105_04136_SYSTEM_100_070","src":"d3c13dd66b4a3777","status":"draft","text":"Item bermutu biasa yang dibuat selama quest ini tidak ada gunanya dan tidak bisa dijual. Sebaiknya dibuang."}

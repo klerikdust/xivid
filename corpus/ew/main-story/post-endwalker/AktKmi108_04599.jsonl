@@ -1,0 +1,149 @@
+{"key":"TITLE","src":"f14bc26feb3ad257","status":"draft","text":"Dunia yang Terang dan Hidup"}
+{"key":"TEXT_AKTKMI108_04599_SEQ_00","src":"d8fa294258f07cef","status":"draft","text":"Y'shtola, yang tak pernah mau berpangku tangan, hendak mengurus sesuatu."}
+{"key":"TEXT_AKTKMI108_04599_TODO_00","src":"8ff166e7560b8665","status":"draft","text":"Bicara dengan Mehryde."}
+{"key":"TEXT_AKTKMI108_04599_TODO_01","src":"cd49d9e7bb68d643","status":"draft","text":"Bicara dengan Meghaduta attendant."}
+{"key":"TEXT_AKTKMI108_04599_TODO_02","src":"a2d4f091e788e96d","status":"draft","text":"Bicara dengan Zero dan ajak dia menemanimu."}
+{"key":"TEXT_AKTKMI108_04599_TODO_03","src":"7c0ec14c241ff59f","status":"draft","text":"Bicara dengan Mihleel selagi ditemani Varshahn dan Zero."}
+{"key":"TEXT_AKTKMI108_04599_TODO_04","src":"ec5c4377640b1869","status":"draft","text":"Pergi ke Balshahn Bazaar bersama Varshahn dan Zero, lalu bicara dengan Zero di tempat yang ditentukan."}
+{"key":"TEXT_AKTKMI108_04599_TODO_05","src":"17a95b46841c8483","status":"draft","text":"Bicara dengan Isu selagi ditemani Varshahn dan Zero."}
+{"key":"TEXT_AKTKMI108_04599_TODO_06","src":"6ab1011db684f8bc","status":"draft","text":"Pergi ke Windweft bersama Varshahn dan Zero, lalu bicara dengan Zero di tempat yang ditentukan."}
+{"key":"TEXT_AKTKMI108_04599_TODO_07","src":"69650563080ee545","status":"draft","text":"Bicara dengan Zero."}
+{"key":"TEXT_AKTKMI108_04599_ESTINIEN_000_001","src":"49608426774bee17","status":"draft","text":"Kamarku kurang lebih sama dengan yang ini. Terlalu mewah untuk seleraku, tapi setidaknya ada tempat untuk berlatih."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_005","src":"badbaf95ef99516c","status":"draft","text":"Keadaannya tampak lebih baik di sini. Terpujilah para Sister..."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_010","src":"11e0e4f5433ec157","status":"draft","text":"Napas Zero tampaknya tidak seberat waktu di Thirteenth."}
+{"key":"TEXT_AKTKMI108_04599_MEGHADUTAEMPLOYEE_000_015","src":"cebe27cb17cf9e7a","status":"draft","text":"Ah, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>. Silakan ikuti saya, akan saya antar ke kamar tamu."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_020","src":"edc23132c3993400","status":"draft","text":"Menuju kamar tamu Meghaduta?"}
+{"key":"TEXT_AKTKMI108_04599_YSHTOLA_000_030","src":"1fe1fa6f9f506bd0","status":"draft","text":"Kalau boleh aku pamit, aku ingin berkunjung ke High Crucible."}
+{"key":"TEXT_AKTKMI108_04599_YSHTOLA_000_031","src":"fe5e957c9999ab6f","status":"draft","text":"Sisik-sisik itu memang berfungsi sangat baik, tapi sebaiknya diperiksa kalau-kalau ada tanda keausan."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_032","src":"5dcb9aa4db355d8f","status":"draft","text":"Silakan. Aku pun akan memeriksakan wadahku ini."}
+{"key":"TEXT_AKTKMI108_04599_ESTINIEN_000_033","src":"c41682a25637e9c6","status":"draft","text":"Kalau begitu, aku akan menemui para prajurit. Membagikan apa yang kupelajari dari melawan voidsent di Thirteenth."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_034","src":"56ac91c453811a4a","status":"draft","text":"Bagaimana denganmu, kawanku? Apakah kau punya rencana dalam waktu dekat?"}
+{"key":"TEXT_AKTKMI108_04599_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKMI108_04599_A1_000_001","src":"d05863b57df03305","status":"draft","text":"Tidak ada yang khusus."}
+{"key":"TEXT_AKTKMI108_04599_A1_000_002","src":"8dc88d708714d91f","status":"draft","text":"Aku cuma khawatir soal Zero."}
+{"key":"TEXT_AKTKMI108_04599_A1_000_003","src":"24d4ed25839835ae","status":"draft","text":"Mungkin aku akan mengurus pulauku."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_036","src":"43e673c8643b5b4b","status":"draft","text":"Kalau begitu, bolehkah aku merepotkanmu dengan satu tugas kecil?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_037","src":"43e673c8643b5b4b","status":"draft","text":"Kalau begitu, bolehkah aku merepotkanmu dengan satu tugas kecil?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_038","src":"d3917c9f019b5395","status":"draft","text":"Sungguh? Andai aku tahu kau punya minat seperti itu, mungkin sudah kupercayakan kepadamu pembangunan pulau-pulau di dekat sini untuk menarik pengunjung."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_100_038","src":"46502178d91397f1","status":"draft","text":"Bagaimanapun, kalau kau tidak terburu-buru, bolehkah aku merepotkanmu dulu dengan satu tugas kecil?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_039","src":"e2867285540541e7","status":"draft","text":"Begini, aku ingin ada makanan siap untuk Zero saat dia bangun. Maukah kau pergi ke Mehryde's Meyhane dan meminta hidangan yang cocok?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_041","src":"bb5906817c86e4e9","status":"draft","text":"Bagus sekali. Sementara itu, Nidhana akan menjaga Zero. Dia sudah dalam perjalanan kemari."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_042","src":"40f25d19df668a20","status":"draft","text":"Kalau begitu, mari kita urus keperluan masing-masing, lalu segera berkumpul lagi."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_100","src":"6ee32f2fde0e6a91","status":"draft","text":"Selamat datang di Mehryde's Meyhane! Silakan, anggap seperti rumah sendiri."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_101","src":"b7a3bc89f2d114b5","status":"draft","text":"Apa? Tamu sang satrap pingsan karena kelaparan?"}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_102","src":"4577f8bf0d53a3c5","status":"draft","text":"Tentu saja saya senang membantu. Katakan saja apa yang Anda inginkan."}
+{"key":"TEXT_AKTKMI108_04599_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKMI108_04599_A3_000_001","src":"59fd5e8763914a23","status":"draft","text":"Hidangan termahalmu, sekalian biar mantap."}
+{"key":"TEXT_AKTKMI108_04599_A3_000_002","src":"621bd79776e68478","status":"draft","text":"Sesuatu yang ringan dan segar. Buah, mungkin."}
+{"key":"TEXT_AKTKMI108_04599_A3_000_003","src":"d21bc1c2ee9adc29","status":"draft","text":"Hidangan berat yang mengenyangkan, banyak dagingnya."}
+{"key":"TEXT_AKTKMI108_04599_A3_000_004","src":"8aba218278827f68","status":"draft","text":"Sedikit aether makhluk fana yang masih hidup sudah cukup."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_100_102","src":"4017193581e15c9b","status":"draft","text":"Itu tentu bisa disiapkan, tapi saya khawatir terlalu berat untuk orang yang baru bangun dari tidur panjang."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_101_102","src":"bb9b4d1eace3040d","status":"draft","text":"Saran saya sesuatu yang lebih ramah di perut, seperti apel-apel ini. Manis, berair, dan bergizi!"}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_110_102","src":"9f7bf5d4eb468afe","status":"draft","text":"Ah ya, itu cocok sekali untuk orang yang baru bangun dari tidur panjang. Kalau begitu, silakan bawa apel-apel ini. Baru saja datang, dan saya jamin kesegarannya."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_120_102","src":"eeae7e9be5c37f2d","status":"draft","text":"Itu mungkin cocok untuk petualang yang bersiap menjarah ruang harta, tapi saya khawatir terlalu berat untuk orang yang baru bangun dari tidur panjang."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_121_102","src":"31e11d9b855707a7","status":"draft","text":"Saran saya sesuatu yang lebih ramah di perut, seperti apel-apel ini. Baru saja datang, dan saya jamin kesegarannya."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_130_102","src":"c51dc3518411f26d","status":"draft","text":"Eh, maaf, kami tidak menyediakan...hidangan istimewa yang satu itu..."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_131_102","src":"439aba505f81dec9","status":"draft","text":"Kalau boleh, saran saya sesuatu yang ramah di perut, seperti apel-apel ini. Baru saja datang, dan saya jamin kesegarannya."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_103","src":"19c89a452454c2f1","status":"draft","text":"Setelah itu, kalau tamu Anda sudah baikan, dia boleh mencicipi apa saja yang kami punya. Beri tahu saja saya!"}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_200","src":"9ef2faca1a3bd9f7","status":"draft","text":"Oh, ini sudah agak lama, tapi Profesor Jalheen dan Azahma gembira sekali waktu tahu Anda pulang dengan selamat dari ruang harta. Jadi mereka merayakannya, dan hampir semua pengunjung lain ikut terseret."}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_205","src":"ae6edb7975d91570","status":"draft","text":"Sudah lama meyhane ini tidak seramai itu. Mihleel dan saya sampai kewalahan menjaga ketertiban, tapi kami pun ikut merasakan kegembiraan mereka."}
+{"key":"TEXT_AKTKMI108_04599_MEGHADUTAEMPLOYEE_000_210","src":"8fa4a70af5fd1b61","status":"draft","text":"Ah, selamat datang kembali. Supaya Anda tidak khawatir, Nona Nidhana merawat tamu kita dengan baik."}
+{"key":"TEXT_AKTKMI108_04599_MEGHADUTAEMPLOYEE_100_210","src":"70fc8746a39323e3","status":"draft","text":"Apakah Anda ingin menemui mereka sekarang?"}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_211","src":"edc23132c3993400","status":"draft","text":"Menuju kamar tamu Meghaduta?"}
+{"key":"TEXT_AKTKMI108_04599_YSHTOLA_000_300","src":"94d232cb122480df","status":"draft","text":"Selagi di High Crucible, aku membicarakan Zero dengan para alkemis. Kalau kau butuh bantuan, jangan ragu memberi tahu mereka."}
+{"key":"TEXT_AKTKMI108_04599_ESTINIEN_000_305","src":"76c2600286f3579c","status":"draft","text":"Thirteenth jauh lebih dingin daripada Thavnair. Semoga Zero tidak pingsan lagi karena kepanasan..."}
+{"key":"TEXT_AKTKMI108_04599_NIDHANA_000_310","src":"73f2f84dfd60b170","status":"draft","text":"Kalau berjalan kaki terlalu melelahkan, selalu ada Aethernet. Mestinya dia tidak akan kesulitan memakainya."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_315","src":"4495bd2a22672d83","status":"draft","text":"Dulu aku senang sekali menunjukkan kota ini kepadamu saat kau pertama kali tiba. Aku pasti akan menikmati melakukan hal yang sama untuk Zero."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_320","src":"fc365fb3d153be89","status":"draft","text":"Dunia ini penuh aether... Berdiri saja di tengah angin sepoi, badanku sudah terasa segar."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_321","src":"0a5005587a040289","status":"draft","text":"Aku senang mendengarnya. Nah─apakah ada tempat tertentu yang ingin kaulihat?"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_323","src":"2f0750b9da159add","status":"draft","text":"Mungkin tempat asal makanan itu─apel, ya? Kurasa aku tak akan pingsan lagi, tapi ada baiknya tahu di mana bisa kudapatkan lagi kalau perlu."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_324","src":"7d8dc9ada9a95f93","status":"draft","text":"Kalau begitu, ke Mehryde's Meyhane. Akan kuperkenalkan kau kepada kepala pelayannya, Mihleel."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_325","src":"f6d42fb5039991a1","status":"draft","text":"Varshahn dan Zero kini menemanimu. Pastikan mereka tetap di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_326","src":"a8f6feb8acbb689b","status":"draft","text":"Kamu bisa meninggalkan rekan quest-mu dengan memasuki area lain, atau dengan berbicara dengan mereka dan memilih untuk berpisah."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_327","src":"6648d9905e8336d8","status":"draft","text":"Kalau ingin ditemani rekan-rekanmu lagi, kembalilah dan bicara dengan mereka di tempat semula."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_400","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_401","src":"d2daf48ac66b1ace","status":"draft","text":"Mengobrol santai."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_402","src":"e99db771f619340e","status":"draft","text":"Berpisah."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_403","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_405","src":"aee691433a6a5f30","status":"draft","text":"Selama terikat pada Zenos, aku tak pernah melihat kota semarak seperti ini. Hanya tempat-tempat hancur, tak jauh beda dari void."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_406","src":"90776c4d6ae5b422","status":"draft","text":"Kau ingat waktu kita pergi bersama ke pos terdepan? Kalau tur kita sampai ke luar kota, kita harus memakai hamsa lagi."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_411","src":"cb347be0732e9c8d","status":"draft","text":"Apakah kamu yakin ingin berpisah dengan rekan-rekanmu?"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_412","src":"95e16421ca2c3a00","status":"draft","text":"Terserah kau, tapi syaratnya kau menemaniku. Aku akan kembali ke istana."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_413","src":"9bb7e073f1357d07","status":"draft","text":"Kau ada urusan mendesak? Baiklah, kami akan menunggumu di Meghaduta."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_414","src":"72987278abb81df7","status":"draft","text":"Kau datang. Bagus. Kita bisa berangkat lagi."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_415","src":"1651b67b88616330","status":"draft","text":"Kalau urusanmu sudah selesai, mari kita lanjutkan tur kita."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_404","src":"78c717fec96dbd82","status":"draft","text":"<colortype(548)>Bicarakan Mehryde's Meyhane.<colortype(0)>"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_100_407","src":"e78fdf034d2286d6","status":"draft","text":"Ini tempatnya? Udaranya berbeda di sini, dan bukan soal panasnya."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_110_407","src":"db9c198fed091b1f","status":"draft","text":"Ada teksturnya─semacam kepekatan─yang tak ada di tempat lain."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_120_407","src":"3035ec98e87d6545","status":"draft","text":"Kurasa yang kaucium itu aroma masakan. Masakan Radz-at-Han sangat harum─dan lezat, semoga kau sependapat."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_409","src":"1932c7487546a481","status":"draft","text":"Kita bisa mencoba memperkenalkan Zero kepada Mehryde sendiri, tapi Mihleel lebih mungkin sedang luang."}
+{"key":"TEXT_AKTKMI108_04599_MIHLEEL_000_416","src":"5d6666dfdc95b816","status":"draft","text":"Selamat datang di Mehryde's Meyhane! Anda sendirian saja <if([gnum11<12],<if([gnum11<4],malam ini,hari ini)>,<if([gnum11<17],hari ini,malam ini)>)>?"}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_417","src":"652e30c1d3038531","status":"draft","text":"Kamu harus ditemani Varshahn dan Zero, dan mereka harus berada di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKMI108_04599_SYSTEM_000_418","src":"4ce2f3099558c816","status":"draft","text":"Teman seperjalananmu belum tiba. Pastikan mereka ada di sisimu sebelum mencoba melanjutkan."}
+{"key":"TEXT_AKTKMI108_04599_MIHLEEL_000_419","src":"0d15143ffd546c5c","status":"draft","text":"Selamat datang di Mehryde's Meyhane!"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_420","src":"e562e755e7cb7603","status":"draft","text":"Salam, Mihleel. Izinkan aku memperkenalkan Zero. Dia tamu kehormatan, dan kuminta kau mengurus makannya selama dia di sini."}
+{"key":"TEXT_AKTKMI108_04599_MIHLEEL_000_421","src":"1ab4d13b645843c7","status":"draft","text":"Ah, ya, Mehryde sudah menceritakan semuanya! Silakan datang kapan pun Anda lapar. Kami akan mengurus Anda."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_422","src":"5af06883792f7047","status":"draft","text":"Di sinilah <split(<string(gstr1)>, ,1)> mendapatkan apel itu."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_100_422","src":"762483646db1322a","status":"draft","text":"Para juru masak istana bisa menyiapkan apa pun yang kauinginkan, tapi apel memang makanan yang cepat dan praktis."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_100_422","src":"452e8564db05502b","status":"draft","text":"Akan kuingat."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_423","src":"85f82b5fefcf8953","status":"draft","text":"...Siapa mereka yang menggerak-gerakkan badan di sana? Apa itu semacam ritual yang berkaitan dengan makan?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_426","src":"a9be444a7ed213ed","status":"draft","text":"Para penari? Mereka menggerakkan tubuh untuk menyenangkan yang menonton."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_427","src":"c8aaf969fdaf96f8","status":"draft","text":"Itu salah satu bentuk hiburan. Bagian dari budaya kami."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_428","src":"1768bb396f18de6d","status":"draft","text":"Rumit tanpa perlu. Kami kaum voidsent lebih suka kesenangan yang sederhana."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_429","src":"a58ef22173b73cd5","status":"draft","text":"Mungkin sekarang begitu, tapi duniamu pun dulu pasti punya hiburan “rumit” seperti ini."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_430","src":"8e4240467cb92ab0","status":"draft","text":"...Aku tak ingat."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_431","src":"c19fdf48c9280a2f","status":"draft","text":"Baiklah, mari kita lanjut. Usulku, kita mengunjungi Balshahn Bazaar. Di sana ada barang dari seluruh penjuru dunia."}
+{"key":"TEXT_AKTKMI108_04599_MIHLEEL_000_500","src":"59424a57315b3b06","status":"draft","text":"Makanan, minuman, atau penari, kami hanya menyajikan yang terbaik untuk Anda nikmati!"}
+{"key":"TEXT_AKTKMI108_04599_MEHRYDE_000_505","src":"7fa4c5ce5bdde6c1","status":"draft","text":"Saya senang melihat tamu Yang Mulia sudah pulih. Dia selalu diterima di sini, begitu juga Anda."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_510","src":"f790818b01961ddf","status":"draft","text":"Semua benda ini untuk apa? Apa yang kalian lakukan di sini?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_511","src":"b47b9727a82f9f36","status":"draft","text":"Ini pasar─tempat orang membeli dan menjual barang. Sejak awal berdirinya, Radz-at-Han menjadi pusat perdagangan, dan di sini kau bisa menemukan bukan hanya hasil setempat, tapi juga barang dari negeri-negeri jauh."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_512","src":"296294cacd570d0e","status":"draft","text":"Perlu kusampaikan, para penjual umumnya hanya menerima pembayaran dengan koin atau tomestone. Kalau ada yang kauinginkan, biar aku yang mengurusnya."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_513","src":"160016817d650492","status":"draft","text":"Jadi itu gunanya tomestone... Kadang ada voidsent yang pulang membawanya, tapi aku tak pernah tahu untuk apa."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_514","src":"46bdebc9f10d01f5","status":"draft","text":"Di mataku itu cuma pernak-pernik tak berguna, dan aku tak mengerti kenapa kalian begitu tergila-gila padanya."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_515","src":"c092232b3eef7c04","status":"draft","text":"Soal itu, tampaknya tak ada toko di Thirteenth. Apakah kalian tak pernah membuat kesepakatan untuk bertukar barang?"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_516","src":"b5ad76442ff81767","status":"draft","text":"Pernah, tapi jarang. Kami membuat kesepakatan kalau ingin sesuatu dikerjakan. Kalau menginginkan benda, kami bunuh pemiliknya."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_517","src":"dbd72f40c99672d8","status":"draft","text":"Begitu, begitu. Kesepakatan kalian rupanya mirip dengan mempekerjakan orang. Akan kuingat itu."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_519","src":"35d2371b7d61e660","status":"draft","text":"Nah, mari kita lanjutkan. Usulku, kita menuju High Crucible of Al-Kimiya."}
+{"key":"TEXT_AKTKMI108_04599_ISU_000_600","src":"b1e91ea08018f98d","status":"draft","text":"Kami dengar sang satrap punya tamu istimewa. Dia tidak bersama Anda?"}
+{"key":"TEXT_AKTKMI108_04599_ISU_000_601","src":"7b720d1eefc52a1b","status":"draft","text":"Wah, Tuan Vrtra! Apa yang bisa kami lakukan untuk Anda <if([gnum11<12],<if([gnum11<4],malam,pagi)>,<if([gnum11<17],siang,malam)>)> ini? Kalau Anda datang untuk wadah Anda, maaf, kami masih mengerjakannya..."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_602","src":"d53166562907cf1f","status":"draft","text":"Tidak, tidak, tak perlu terburu-buru. Silakan ambil waktu sebanyak yang kalian perlukan. Aku percaya sepenuhnya pada pekerjaan kalian."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_605","src":"a3cf55ff36788cb9","status":"draft","text":"High Crucible adalah tempat para alkemis terbaik. Merekalah yang menciptakan tubuh-tubuhku, dan mereka juga bisa menyembuhkanmu."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_606","src":"30bc3d3ffd954a3c","status":"draft","text":"Hmmm... Kalau kupikir-pikir, kau sama sekali tidak terkejut waktu aku berganti wujud. Apakah sejak awal kau sudah tahu hakikatku─bahwa aku jiwa yang menghuni wadah yang bukan tubuhku?"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_607","src":"c981155e694930ca","status":"draft","text":"Di dunia kami itu biasa saja. Kalau ada kesempatan, banyak yang menanggalkan tubuhnya demi merebut tubuh yang lebih kuat."}
+{"key":"TEXT_AKTKMI108_04599_ISU_000_609","src":"e0e745fc0f878d2a","status":"draft","text":"Oh, Anda pasti tamu yang dibicarakan itu! Kami sudah tak sabar ingin bertemu Anda!"}
+{"key":"TEXT_AKTKMI108_04599_ISU_000_610","src":"0d31d6f226daa90e","status":"draft","text":"Kalau ada waktu, maukah Anda tinggal sebentar untuk minum teh? Para Sister tahu betapa kami ingin mendengar kisah Anda!"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_611","src":"b55a823ed5de9533","status":"draft","text":"Tidak. Makananku cukup untuk sekarang, dan aku selalu bisa mendapatkannya lagi tanpa perlu obrolan kosong."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_612","src":"5b63177535471d21","status":"draft","text":"Nah, nah, tak perlu menolak mentah-mentah. Kurasa kau lelah, jadi kita tunda untuk lain waktu dan kembali ke Meghaduta. Kalau ada yang menarik perhatianmu di jalan, jangan ragu mengatakannya."}
+{"key":"TEXT_AKTKMI108_04599_ISU_000_700","src":"a60cdec72e3ee5d0","status":"draft","text":"Voidsent buatan adalah konsep yang kami pahami betul, tapi voidsent <italic(1)>separuh<italic(0)>─nah, itu menjungkirbalikkan teori-teori mapan kami! Saya sungguh berharap kami bisa berbincang panjang dengannya. Dan mungkin melakukan beberapa pengujian..."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_710","src":"faa72f4de763dd19","status":"draft","text":"...Semacam buah? Tapi kecil-kecil sekali. Kurasa kau harus makan banyak supaya puas."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_711","src":"31ca548c4cc3e4e8","status":"draft","text":"Ini pohon murbei. Buahnya memang bisa dimakan, tapi yang lebih penting daunnya, yang kami berikan kepada ulat sutra. Tanpa makhluk itu, kami tak akan punya sutra untuk membuat tenunan Thavnair yang termasyhur."}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_712","src":"7f2bd4349aa1323c","status":"draft","text":"Selain itu, kulit pohonnya pun berkhasiat obat. Sulit mencari tanaman yang lebih berguna."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_713","src":"1d417a1a64dd7d4c","status":"draft","text":"Begitu, ya... Selain sebagai makanan, tak terpikir olehku ada kegunaan lain."}
+{"key":"TEXT_AKTKMI108_04599_MEHRAHD_000_714","src":"275284689f8757a9","status":"draft","text":"(-Familiar Boy's Voice-)\\<terkesiap> Tuan Vrtra! Dan <split(<string(gstr1)>, ,1)> juga!"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_715","src":"2abde9b0ba1dfe7b","status":"draft","text":"Wah, ini si kecil Mehrahd. Dan itu pasti adikmu, Yahsra. Apakah semua baik-baik saja di panti asuhan?"}
+{"key":"TEXT_AKTKMI108_04599_MEHRAHD_000_716","src":"2e17d795c7c8959a","status":"draft","text":"Baik, Yang Mulia. Anak-anak lain baik sekali, dan kami semua saling menjaga."}
+{"key":"TEXT_AKTKMI108_04599_YAHSRA_000_717","src":"043b11edbe12f339","status":"draft","text":"Oh, oh! Baru-baru ini Estinien datang menengok kami! Semuanya senang sekali!"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_718","src":"153e9098c189586c","status":"draft","text":"Sungguh? <italic(1)>Estinien<italic(0)> mengunjungi kalian?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_100_718","src":"45f0ee837c18daa3","status":"draft","text":"...Syukurlah."}
+{"key":"TEXT_AKTKMI108_04599_MEHRAHD_000_719","src":"fbdba04e81288152","status":"draft","text":"Dia teman baru?"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_720","src":"ce47e1ec346eff2c","status":"draft","text":"Teman... Kalian tahu apa itu?"}
+{"key":"TEXT_AKTKMI108_04599_MEHRAHD_000_721","src":"53c9ed0ca07c3780","status":"draft","text":"Apa!? Jadi Kakak <italic(1)>tidak tahu<italic(0)>!?"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_722","src":"899d6a056bf37ad2","status":"draft","text":"Begini, dia tamu dari negeri yang jauh, dan masih belum terbiasa dengan bahasa kita."}
+{"key":"TEXT_AKTKMI108_04599_YAHSRA_000_723","src":"19432ce3dedf22e5","status":"draft","text":"Kalau begitu, kami ajari! Teman itu orang yang kamu suka ajak main!"}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_724","src":"3d46a1742231642d","status":"draft","text":"Ajak main..."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_725","src":"a8690b36fca91d80","status":"draft","text":"Zenos tampak bersenang-senang waktu bertarung denganmu. Apa itu sama?"}
+{"key":"TEXT_AKTKMI108_04599_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKMI108_04599_A2_000_001","src":"c182ce6037482894","status":"draft","text":"Kurang lebih."}
+{"key":"TEXT_AKTKMI108_04599_A2_000_002","src":"20301a8edcdafbcc","status":"draft","text":"Sama sekali tidak."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_100_725","src":"17a1d150bcaa34ad","status":"draft","text":"Begitu. Tapi...apakah punya teman bermain memang begitu berarti? Aku masih tak mengerti kenapa."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_110_725","src":"b9174422ea462d30","status":"draft","text":"Kalau begitu, aku tetap belum paham."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_728","src":"7d06d5ea4958ee39","status":"draft","text":"Kenapa dia melintasi hamparan luas itu─kenapa dia mempertaruhkan nyawanya...demi kau..."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_729","src":"0affa2c1537f941d","status":"draft","text":"...Tapi percuma memikirkan hal seperti itu. Aku bukan Zenos. Tak ada untungnya bagiku mengetahui isi hatinya."}
+{"key":"TEXT_AKTKMI108_04599_YAHSRA_000_730","src":"e94b76ad0a07123d","status":"draft","text":"Maaf, aku nggak bisa menjelaskannya dengan baik..."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_731","src":"8a9e6819237218cd","status":"draft","text":"Tak perlu minta maaf. Bukan salahmu, tapi salahku karena gagal memahami kata-katamu."}
+{"key":"TEXT_AKTKMI108_04599_MEHRAHD_000_732","src":"c6750f3509659420","status":"draft","text":"Yah, kami harus melanjutkan tugas kami."}
+{"key":"TEXT_AKTKMI108_04599_YAHSRA_000_733","src":"9f21857ef12b1ef4","status":"draft","text":"Dadah! Senang bertemu Kakak!"}
+{"key":"TEXT_AKTKMI108_04599_VARSHAHN_000_800","src":"dcc72fb96ba77645","status":"draft","text":"Apa itu teman? Pertanyaan yang tampak sederhana, tapi jawabannya sama sekali tidak. Hanya anak kecil yang polos dan murni yang bisa menjawab tanpa ragu sedikit pun."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_810","src":"0b0b0a2a7441ea91","status":"draft","text":"Lewat Zenos, kukira aku memahami cara hidup di dunia kalian."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_811","src":"fcdc74d31d535ffd","status":"draft","text":"Tapi makin banyak yang kupelajari, makin kusadari betapa sedikit yang kutahu. Semuanya begitu aneh─tingkah laku dan alasan kalian. Di setiap langkah aku dibuat bingung."}
+{"key":"TEXT_AKTKMI108_04599_MYSTERIOUSPERSON_000_812","src":"bdf0864fdeb7b5eb","status":"draft","text":"...Tapi rasanya tidak buruk. Aku...belajar, sedikit demi sedikit. Bergabung dengan kalian keputusan yang tepat."}

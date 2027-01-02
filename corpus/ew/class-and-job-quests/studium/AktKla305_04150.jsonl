@@ -1,0 +1,131 @@
+{"key":"TITLE","src":"9997e92cc95b89fb","status":"draft","text":"Hidup Masakan Lezat!"}
+{"key":"TEXT_AKTKLA305_04150_SEQ_00","src":"944f339b2085ad71","status":"draft","text":"Debroye meluap-luap dengan tekad dan semangat."}
+{"key":"TEXT_AKTKLA305_04150_TODO_00","src":"143409d4b64aae2d","status":"draft","text":"Bicara dengan Debroye di Yedlihmad."}
+{"key":"TEXT_AKTKLA305_04150_TODO_01","src":"9087db772f4e0d43","status":"draft","text":"Bicara dengan Debroye di balik pintu masuk Radz<-->at<-->Han."}
+{"key":"TEXT_AKTKLA305_04150_TODO_02","src":"a90714c04d23cd27","status":"draft","text":"Tanyai alchemist High Crucible bersama Debroye."}
+{"key":"TEXT_AKTKLA305_04150_TODO_03","src":"1f5d790a7304ddbe","status":"draft","text":"Tanyai alchemist High Crucible yang lain bersama Debroye."}
+{"key":"TEXT_AKTKLA305_04150_TODO_04","src":"7e34adc7c84cfa70","status":"draft","text":"Bersama Debroye, bicara dengannya di Mehryde's Meyhane."}
+{"key":"TEXT_AKTKLA305_04150_TODO_05","src":"a0f96d12619cf26f","status":"draft","text":"<if([lnum1<lnum2],Buat golden spice <sheet(Addon,9,0)>,Antarkan golden spice <sheet(Addon,9,0)> kepada Debroye)>."}
+{"key":"TEXT_AKTKLA305_04150_TODO_06","src":"de49debdca59c4a1","status":"draft","text":"Bicara dengan Debroye di Makers' Meet."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_100_000","src":"45118bb440b61af9","status":"draft","text":"Untuk menjalankan quest ini, selesaikan dulu quest skenario utama “Di Bawah Naungan Sayapnya”."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_000","src":"93a1fbe8b9a6377c","status":"draft","text":"Seperti yang ditunjukkan Profesor Galveroche dengan penuh semangat, Mervynbread kita belum bisa disebut “makanan sempurna” sebelum mengandung cukup asam askorbat."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_001","src":"e811e48f1bf7d91e","status":"draft","text":"Masalahnya, semua jenis sitrus yang ditanam di Labyrinthos kandungan zat pentingnya ini menyedihkan. Katanya karena matahari buatan tak bisa sepenuhnya menggantikan pengaruh sinar matahari alami."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_002","src":"2ce4c6813d49b03c","status":"draft","text":"Jadi untuk keperluan kita, kadar asam askorbat Mervynbread tak mungkin meningkat hanya dengan menambahkan satu-dua jeruk Labyrinthos ke daftar bahan."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_003","src":"8ed776ae82c0cd82","status":"draft","text":"Padahal Profesor mengaku berhasil melakukannya. Pertanyaannya, bagaimana...?"}
+{"key":"TEXT_AKTKLA305_04150_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA305_04150_A1_000_001","src":"f28537f50563529a","status":"draft","text":"Dia membuat sendiri asamnya?"}
+{"key":"TEXT_AKTKLA305_04150_A1_000_002","src":"4616c6b828cb525b","status":"draft","text":"Dia bohong soal memakai hasil bumi dari Labyrinthos?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_004","src":"d2772e5eb8cf4593","status":"draft","text":"Ya, itu sangat mungkin. Bisa jadi beliau membuat zat itu dari unsur yang disarikan dari hasil bumi yang mudah didapat di Labyrinthos."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_005","src":"bfa344d68672fb4b","status":"draft","text":"Saya sangat meragukannya. Meski keras kepala, Profesor bukan orang yang memelintir fakta kalau menyangkut metode ilmiah."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_006","src":"def0fdef7e45d8b0","status":"draft","text":"Saya rasa lebih mungkin beliau membuat sumbernya sendiri, dari unsur yang disarikan dari bahan yang tersedia."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_007","src":"58c496dd5f35e4c9","status":"draft","text":"Tapi proses yang beliau pakai masih misteri."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_008","src":"e2b0994656d56db6","status":"draft","text":"Saya butuh <italic(1)>berbulan-bulan<italic(0)> untuk meneliti cara membuatnya dari nol, padahal kita tak boleh membiarkan Profesor mengajukan panaloafnya tanpa saingan. Kita perlu berkonsultasi dengan ahli lain!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_009","src":"e0046f0628b61df1","status":"draft","text":"Radz<-->at<-->Han adalah kampung halaman alkimia, dan salah satu praktisinya yang ternama, Master Jalvaaz, adalah pakar ilmu gizi paling terkemuka di Near East."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_010","src":"dc43b20eeb74f1f6","status":"draft","text":"Saya sendiri belum pernah bertemu beliau, tapi mungkin beliau mau menerima kita kalau kita muncul di depan pintunya!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_011","src":"3df7f13bda79093f","status":"draft","text":"Aetheryte baru itu memungkinkan kita langsung ke Thavnair, jadi bisa menghemat waktu. Ayo bergerak cepat! Dan tepat! ...Soal “efisien”, mungkin masih perlu kita latih."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_020","src":"8b52abaab3b4775e","status":"draft","text":"\\<mengerang>"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_021","src":"a8711a29e1d1de99","status":"draft","text":"Ugh, perut saya mual sekali... Tapi ini tak ada apa-apanya dibanding mual setelah segigit panaloaf Profesor."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_022","src":"0906bd649bb1a1c1","status":"draft","text":"Ayo. Kita cari Master Jalvaaz di dalam kota."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_030","src":"774bfaac6bd36457","status":"draft","text":"Jadi inilah kota Radz<-->at<-->Han yang termasyhur. Lebih semarak daripada yang saya bayangkan!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_031","src":"40daa4ea19212070","status":"draft","text":"...Ya, ini kunjungan pertama saya ke Thavnair. Sejujurnya, baru kali ini saya meninggalkan Sharlayan."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_032","src":"ef3a251ec6ec9c25","status":"draft","text":"Bagaimana dengan Anda, <split(<string(gstr1)>, ,1)>? Pernah ke sini?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_033","src":"5e22b7b090928c52","status":"draft","text":"Kalau begitu, Anda saja yang memimpin jalan. Saya sudah mempelajari denah tempat ini luar dalam di atas kertas, tapi kalau langsung begini, belum sepuluh langkah pun kita pasti sudah tersesat."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_034","src":"1000340ff419ebb3","status":"draft","text":"Dokumen yang saya baca menyebut Master Jalvaaz bekerja di High Crucible of Al-Kimiya. Tapi entahlah... Beliau mestinya sudah berumur, dan bisa jadi sudah pensiun."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_035","src":"ceb8a38e3cf85183","status":"draft","text":"Setidaknya itu titik awal. Mari kita ke sana sekarang dan melihat apa beliau masih ada."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_036","src":"f5c6b39627e81e40","status":"draft","text":"Debroye kini menemanimu. Pastikan dia tetap di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_037","src":"60874c46a1980361","status":"draft","text":"Kamu bisa meninggalkan Debroye dengan memasuki area lain, atau dengan berbicara dengannya dan memilih untuk berpisah."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_038","src":"9032e37a3a7f904c","status":"draft","text":"Kalau ingin ditemani Debroye lagi, kembalilah dan bicara dengannya di tempat semula."}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTA_100_040","src":"b17615c77fc927ce","status":"draft","text":"Memangnya Anda boleh masuk ke sini...?"}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTB_100_041","src":"421a8a8702535c54","status":"draft","text":"Datang untuk melihat kuali besarnya, ya?"}
+{"key":"TEXT_AKTKLA305_04150_Q2_000_000","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_AKTKLA305_04150_A2_000_001","src":"6c0676fc6823b2d9","status":"draft","text":"Bicara dengan Debroye."}
+{"key":"TEXT_AKTKLA305_04150_A2_000_002","src":"05edad63aef72c74","status":"draft","text":"Berpisah dengan Debroye."}
+{"key":"TEXT_AKTKLA305_04150_A2_000_003","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_060","src":"52e401cb01785f00","status":"draft","text":"Ke mana pun mata memandang, selalu ada lagi pemandangan yang memukau indra..."}
+{"key":"TEXT_AKTKLA305_04150_A2_100_004","src":"834a3cff3b2bab9e","status":"draft","text":"<colortype(548)>Bicarakan kuali besar.<colortype(0)>"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_061","src":"bbc9ff66327de319","status":"draft","text":"Nah, itu baru peralatan alkimia yang mengesankan! Saya berani taruhan, mereka bisa meracik hampir apa saja di tungku semegah itu."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_063","src":"3c978f63146bf37b","status":"draft","text":"Maaf, cuma sisa mabuk aether... Mari kita lanjutkan."}
+{"key":"TEXT_AKTKLA305_04150_A2_100_005","src":"fe34d09c7b336a27","status":"draft","text":"<colortype(548)>Bicarakan alkimia.<colortype(0)>"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_100_063","src":"02ec21eff7f5307d","status":"draft","text":"Biaya sama sekali bukan soal di fasilitas ini... Dalam bidang alkimia, rupanya Radz<-->at<-->Han jauh melampaui siapa pun─termasuk para profesor Sharlayan yang terpelajar."}
+{"key":"TEXT_AKTKLA305_04150_A2_100_006","src":"5a2c14a0d0cb9e66","status":"draft","text":"<colortype(548)>Bicarakan kuliner setempat.<colortype(0)>"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_064","src":"595d45d1faec2667","status":"draft","text":"Astaga, kari asli Radz-at-Han! Aroma rempahnya menggiurkan sekali!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_065","src":"df5482bb89e52a0b","status":"draft","text":"Tapi sebesar apa pun keinginan saya mencicipi semua makanan di sini, riset kuliner saya harus menunggu..."}
+{"key":"TEXT_AKTKLA305_04150_A2_100_007","src":"44372fac8f18369a","status":"draft","text":"<colortype(548)>Bicarakan barang dagangan setempat.<colortype(0)>"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_066","src":"3a748fba66193865","status":"draft","text":"Banyak sekali peralatan alkimia. Meski sudah lama di Fakultas Kedokteran, separuh alat ini pun belum pernah saya lihat... Mungkin sebaiknya saya belajar di Thavnair sebentar."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_070","src":"477849aab929e0f3","status":"draft","text":"Apakah kamu yakin ingin berpisah dengan Debroye?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_071","src":"f502dbeeab5c0c77","status":"draft","text":"Ada urusan mendesak? Silakan selesaikan dulu, nanti kita bertemu lagi di dekat pintu masuk kota. Saya takkan kesulitan mencari kesibukan sementara itu."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_080","src":"dc2c10e7c8ad6c00","status":"draft","text":"Selamat datang kembali! Kalau sekarang Anda ada waktu, mari kita tanyakan Master Jalvaaz. Para alkemis di High Crucible pasti tahu keberadaan beliau."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_100_081","src":"57f90db0f4b6a8f4","status":"draft","text":"Selamat datang kembali! Jadi, mari kita lihat apa Master Jalvaaz ada di Mehryde's Meyhane?"}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_085","src":"0a01672770519bf8","status":"draft","text":"Kamu harus ditemani Debroye dan dia harus berada di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_100_085","src":"9dad85bf1ffd8847","status":"draft","text":"Debroye belum tiba. Pastikan dia ada di sisimu sebelum mencoba melanjutkan."}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTA_000_090","src":"9b76c77ba2b4a922","status":"draft","text":"Jalvaaz? Saya tak pernah mendengar nama itu. Mungkin dulu dia pernah bekerja di sini, tapi di antara rekan saya sekarang tak ada yang bernama begitu."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_091","src":"743de76e482c0ae7","status":"draft","text":"Kalau begitu, rupanya beliau memang sudah pensiun. Malah, mengingat usianya, tak ada jaminan beliau masih..."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_092","src":"10acbf1f01c3159b","status":"draft","text":"Ahem, untuk sementara anggap saja beliau masih ada di antara kita. Bagaimana kalau kita lanjut bertanya di lantai bawah?"}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTA_000_095","src":"2b4605be14eb40e6","status":"draft","text":"Sudah saya bilang, tak ada Jalvaaz di sini."}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTB_000_100","src":"3550d6c65e7ff5de","status":"draft","text":"Anda mencari “Jalvaaz”? Sang alkemis? Itu buyut saya, tapi sudah lama sekali beliau tak bekerja di sini..."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_101","src":"aadb05e1811f962e","status":"draft","text":"Buyut...Anda. Beliau, eh, semasa hidupnya orang hebat..."}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTB_000_102","src":"ce16fb1764c57919","status":"draft","text":"Sekarang pun masih! Umurnya lewat seratus, dan tetap segar bugar."}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTB_000_103","src":"cf2d9d4559cc743d","status":"draft","text":"Sebagai pakar gizi dan kesehatan ternama, beliau selalu mengamalkan ajarannya sendiri. Beliau bahkan masih cukup lincah untuk sesekali ke kedai. Kalau Anda ke Mehryde's Meyhane, siapa tahu beliau ada di sana."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_104","src":"7dca0d9f77845212","status":"draft","text":"Itu kabar yang luar biasa, terima kasih! Saya sudah tak sabar bertemu beliau!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_105","src":"8ea88227d08f4128","status":"draft","text":"Nah, begitulah, <split(<string(gstr1)>, ,1)>. Tujuan kita berikutnya Mehr─ \\<mengerang>"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_106","src":"5417da83ad0f4992","status":"draft","text":"Ugh...aduh. Perjalanan lewat aetheryte sungguh <italic(1)>tak<italic(0)> cocok untuk saya. Ahem. Tarik napas dalam-dalam, dan mari kita ke Mehryde's Meyhane!"}
+{"key":"TEXT_AKTKLA305_04150_ALCHEMISTB_000_108","src":"52b78e893c3689ef","status":"draft","text":"Waktu saya bilang buyut saya sesekali ke kedai, maksud saya sebenarnya “setiap saat”. ...Tapi apa teman Anda yakin cukup sehat untuk itu?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_110","src":"833e6f095109ce46","status":"draft","text":"Saya tak melihat siapa pun yang mirip lukisan di buku...wajar saja, karena di gambar itu beliau masih muda sekali. Kira-kira...seperti...apa..."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_111","src":"8b52abaab3b4775e","status":"draft","text":"\\<mengerang>"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_100_111","src":"8e683935ad608c9b","status":"draft","text":"(-???-)Nona...?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_112","src":"869169f4495ecbd5","status":"draft","text":"(-Booming Bystander-)Ah... Jangan khawatir, Nona muda! Akan kuracikkan obat yang membuatmu segar lagi dalam sekejap mata!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_113","src":"1d89bf930279d4e7","status":"draft","text":"Terima kasih, Tuan, saya merasa jauh lebih baik. Baru kali ini saya tahu mabuk aether bisa selama itu..."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_114","src":"5429ae88bd97f02f","status":"draft","text":"(-Booming Bystander-)Oh, bukan, Nona, kau jelas menderita anemia parah. Semua gejalanya menunjuk pada kekurangan asam askorbat."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_115","src":"7736fa5f2e262899","status":"draft","text":"(-Booming Bystander-)Tanpa zat itu, tubuhmu sulit menyerap zat besi, dan akibatnya darah menipis, wajah pucat pasi, dan badan luar biasa lelah."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_116","src":"6b1522c320f93290","status":"draft","text":"(-Booming Bystander-)Obat yang kuberikan akan mengatasi gejalanya, tapi kusarankan sungguh-sungguh, perbaiki kebiasaan makanmu. Kita tak mau masa muda yang cerah ini direnggut skorbut, 'kan?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_117","src":"13b4c3310e010b99","status":"draft","text":"Kalau dipikir-pikir, sejak kita memulai semua ini, yang saya makan cuma sampel panaloaf."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_118","src":"f1efbf57e2e3709f","status":"draft","text":"Masuk akal kalau makanan kita yang belum sempurna membuat saya kekurangan asam askorbat. Thaliak, lindungilah saya, hampir saja saya mengulangi kesalahan Mervyn..."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_119","src":"1d6d5c57a2e12758","status":"draft","text":"Pengetahuan Anda tentang ilmu gizi sangat mengesankan, Master...?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_120","src":"60ecc3f9b972701b","status":"draft","text":"Hm? Oh, sekarang cukup “Jalvaaz” saja, Nona. Aku sudah pensiun, tapi bertahun-tahun ini aku belajar sedikit-banyak soal makan sehat dan panjang umur."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_121","src":"0144a72bb6922b82","status":"draft","text":"Jadi Anda <italic(1)>memang<italic(0)> Jalvaaz! Sudah saya duga!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_122","src":"3137f21e94dce63c","status":"draft","text":"Nama saya Debroye, mahasiswi ilmu gizi di Studium, Sharlayan. Saya datang mencari ilmu dari pakar nomor satu di bidang ini─yaitu Anda, tentu saja!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_123","src":"2e3080ee52c135e6","status":"draft","text":"Kalau Anda tahu cara yang andal untuk membuat asam askorbat di laboratorium, dengan segala hormat saya mohon ajarilah saya prosesnya."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_124","src":"7ddecbda3ce95b42","status":"draft","text":"Wah, kebetulan sekali! Belum lama ini ada profesor dari Studium kalian yang menemuiku untuk memecahkan persoalan yang sama persis."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_125","src":"9e21de8bc53dc661","status":"draft","text":"Ya, aku tahu caranya─akulah yang menemukannya! Tapi hasil keringatku ada harganya, Nona Debroye, dan harganya cukup mahal."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_126","src":"41680501e5fbdf56","status":"draft","text":"Seberapa mahal...?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_127","src":"74469623c3d20457","status":"draft","text":"Profesor itu membayarnya tanpa mengangkat alis sedikit pun, tapi kurasa biaya jasaku di luar jangkauan kantong mahasiswa biasa."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_128","src":"9666a19955c1be96","status":"draft","text":"Meski begitu, rasanya tak adil menolakmu di depan gerbang. Begini saja, bagaimana kalau kita buat kesepakatan?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_129","src":"8e026d980dd5c4f1","status":"draft","text":"Kau tahu, aku ini dari dulu pencinta kari. Tapi kalau sudah makan sebanyak aku, lama-lama bosan juga dengan rasa khas Radz-at-Han yang itu-itu saja."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_130","src":"41e78e1abcc80fbe","status":"draft","text":"Lalu belum lama ini aku mendengar tentang kari ala Eorzea, dan aku penasaran setengah mati ingin mencobanya."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_131","src":"62b1f7d067e4f077","status":"draft","text":"Resepnya kudapat dari seorang pedagang, dan bahan-bahannya pun sudah kukumpulkan supaya juru masak di sini bisa mencoba membuatnya."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_132","src":"23ec5222b3cdc514","status":"draft","text":"Tapi sekarang takdir berkenan menjatuhkan sepasang pelancong Barat ke pangkuanku. Siapa lagi yang lebih pas memasak hidangan Barat daripada orang asli sana, hah?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_133","src":"46e0acb863fe4aa0","status":"draft","text":"Jadi ini tawaranku: kalian buatkan karinya, dan kuajarkan caranya...asalkan lidahku benar-benar dimanjakan."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_134","src":"21214ac4c9f2d8a9","status":"draft","text":"Kami terima! Saya janji, kami akan membuat kari terlezat yang pernah Anda cicipi!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_135","src":"a0f04026f3cfcd24","status":"draft","text":"Tamu yang satu lagi itu hampir pasti Profesor Galveroche. Artinya, proses yang beliau pelajari bisa dikerjakan dengan bahan dari Labyrinthos!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_136","src":"8026ec9d236519be","status":"draft","text":"Dan lagi, kari Eorzea adalah salah satu hidangan paling terkenal di Last Stand. Saya sudah sering membuatnya."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_137","src":"56098af7f6e4f6e5","status":"draft","text":"Pertama, bawang bombainya dikaramelkan supaya manisnya keluar, tambahkan kaldu, potong dadu daging pilihan, lalu rebus sampai empuk, oh, dan jangan lupa buang busa yang mengapung, tentu saja, lalu..."}
+{"key":"TEXT_AKTKLA305_04150_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA305_04150_A3_000_001","src":"9bff2222bf73d8a8","status":"draft","text":"Debroye, simpan dulu untuk di dapur!"}
+{"key":"TEXT_AKTKLA305_04150_A3_000_002","src":"d55c1ce990ed3dc8","status":"draft","text":"Eh, aku nggak bisa mengikuti..."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_138","src":"b25a4c240f71bf35","status":"draft","text":"Maaf, saya melakukannya lagi, ya?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_139","src":"da5922ad9e5556a9","status":"draft","text":"Pokoknya ya, saya tahu semua langkahnya...kecuali meracik “bumbu emas”. Bahan itu selalu disiapkan sendiri oleh Master Dickon."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_140","src":"f483e6cab7899198","status":"draft","text":"Kalau Anda bisa mengurus bagian itu, sisanya dengan senang hati saya kerjakan."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_141","src":"84412406f9fe9312","status":"draft","text":"Seperti kataku, semua bahan yang kalian butuhkan sudah ada, lebih malah. Silakan memasak, dan bilang saja kalau ada yang kurang! Ah, air liurku sudah menetes..."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_150","src":"c36451ecec84063f","status":"draft","text":"Kau yang bertugas menyiapkan bumbunya, 'kan? Ambil apa saja yang kaubutuhkan untuk kari itu, dan jangan segan-segan membuatnya pedas!"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_100_151","src":"35769d9cc14e4217","status":"draft","text":"Bumbu segitu sudah cukup untuk satu porsi. ...Lho, kau mau membuatku mati kelaparan dulu? Serahkan kepada temanmu itu, dan ayo kita cicipi karinya!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_160","src":"dc5d94fca39887e6","status":"draft","text":"Bagaimana racikan bumbunya?"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_161","src":"072ee4e07951b321","status":"draft","text":"Mmm, wanginya luar biasa! Ini akan memberi kari kita cita rasa tajam yang pas..."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_162","src":"10ed23aeea1bdd33","status":"draft","text":"Hmmm, jadi beginilah kari Eorzea─warnanya, aromanya, beda sekali dengan yang dihidangkan di sini. Nah, sekarang yang terpenting, rasanya..."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_163","src":"f6116f3216880550","status":"draft","text":"Apakah...apakah sesuai selera Anda, Tuan?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_164","src":"99178c83f0dcbb8f","status":"draft","text":"...Hebat! Semakin dimakan, semakin lapisan rasanya berpadu menjadi orkestra kelezatan yang selaras!"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_165","src":"7695ceaa0dbc861b","status":"draft","text":"Kata orang, niat juru masak bisa terasa dalam masakannya, dan tekadmu untuk memukauku meresap di setiap suapan."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_167","src":"e299ba69acaa9aba","status":"draft","text":"Kalau begitu, Anda mau membagikan caranya kepada kami...?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_168","src":"36c01b35af8c26ab","status":"draft","text":"Tentu saja! Hidangan seperti itu lebih berharga daripada emas seberat badan orang!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_169","src":"054e585123af9eae","status":"draft","text":"...Jadi, kuncinya santan."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_170","src":"a6579b9fe346d072","status":"draft","text":"Terima kasih banyak, Tuan Jalvaaz!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_171","src":"7fadac3ba5d46aff","status":"draft","text":"Ahem, <italic(1)>masih ada<italic(0)> satu hal lagi yang ingin saya tanyakan, kalau boleh. Menurut Anda, apa rahasia terbesar hidup sehat dan panjang umur?"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_172","src":"6940b60b6398338f","status":"draft","text":"Makanan yang seimbang itu penting, tak diragukan lagi, tapi menurutku kau juga harus menikmati apa yang kaumakan."}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_000_173","src":"8ff15aec755a49df","status":"draft","text":"Dari dulu aku merasa, semakin nikmat orang menyantap makanannya, semakin lancar pencernaannya. Dan semakin lancar pencernaannya, semakin banyak gizi yang diserap tubuh!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_174","src":"2cc2c0c1ca5d0b07","status":"draft","text":"Tepat sekali! Saya sendiri sering berpikir begitu."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_175","src":"0fd25c02ba46f399","status":"draft","text":"Anda sudah sangat membantu kami, Tuan. Semoga Anda terus sehat bertahun-tahun lagi!"}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_176","src":"9557f47f2688080f","status":"draft","text":"Saya ingin sekali menjelajahi kuliner lezat Radz<-->at<-->Han lebih lama, tapi kita harus bergegas kembali ke Sharlayan. Mungkin lain kali!"}
+{"key":"TEXT_AKTKLA305_04150_JALVAAZ_100_178","src":"9c8899e2909b2807","status":"draft","text":"Ah, hidangan yang sungguh luar biasa! Kalau rasa nikmat benar-benar menyehatkan, barusan umurku pasti bertambah sepuluh tahun."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_180","src":"f79904af2f2ea370","status":"draft","text":"Terima kasih, <split(<string(gstr1)>, ,1)>, sudah menemani saya sejauh ini, mendadak pula! Tanpa bantuan Anda, belum tentu saya bisa mendapatkan proses alkimia itu dari Jalvaaz."}
+{"key":"TEXT_AKTKLA305_04150_DEBROYE_000_181","src":"48ceae47a07f0392","status":"draft","text":"Tapi sekarang setelah kita memilikinya, Mervynbread berikutnya akan benar-benar sempurna! ...Kali ini! ...Pasti!"}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_182","src":"828430e15dd56db7","status":"draft","text":"Quest berikutnya dari Debroye akan tersedia setelah kamu mencapai level 88 sebagai alchemist atau culinarian."}
+{"key":"TEXT_AKTKLA305_04150_SYSTEM_000_190","src":"d3c13dd66b4a3777","status":"draft","text":"Item bermutu biasa yang dibuat selama quest ini tidak ada gunanya dan tidak bisa dijual. Sebaiknya dibuang."}

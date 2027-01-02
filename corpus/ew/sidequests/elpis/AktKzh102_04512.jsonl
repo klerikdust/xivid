@@ -1,0 +1,50 @@
+{"key":"TITLE","src":"b0c2fbbeaef830d5","status":"draft","text":" Batrachoi yang Lebih Baik"}
+{"key":"TEXT_AKTKZH102_04512_SEQ_00","src":"1eff4e0744c8798f","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Kleon menatapmu penuh harap."}
+{"key":"TEXT_AKTKZH102_04512_SEQ_01","src":"8a897e98f4e15aae","status":"draft","text":"Kleon menjelaskan bahwa dia mengkhawatirkan nasib ciptaannya─yaitu sebuah konsep yang dia namai “batrachoi”. Tampaknya kamu harus mengikuti tamu dari Amaurot itu ke Rumination's Ramble, tempat kakak Maira, Alkaios, merawat subjek pengamatan tersebut.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_AKTKZH102_04512_SEQ_02","src":"47c15cf3ba25eb7f","status":"draft","text":"Kamu menemukan Alkaios bersama batrachoi, tapi dia pesimistis soal penilaian akhir makhluk itu. Untuk menunjukkan alasannya, dia memintamu mencolek batrachoi itu keras-keras."}
+{"key":"TEXT_AKTKZH102_04512_SEQ_03","src":"0c5452391acde2b1","status":"draft","text":"Meski dirancang sebagai penjaga perairan, batrachoi ternyata luar biasa jinak, terbukti dari tiadanya reaksi terhadap pancinganmu yang disengaja. Kleon hancur hati membayangkan harus meninggalkan konsep kesayangannya, tapi saranmu untuk memberi makhluk itu serangan yang agresif mungkin baru saja menyelamatkannya dari penghapusan."}
+{"key":"TEXT_AKTKZH102_04512_SEQ_04","src":"7cc371afeeb1ec72","status":"draft","text":"Kleon berterima kasih dengan penuh semangat atas bantuanmu, dan berharap kamu tetap tinggal untuk membantunya dengan ciptaannya yang lain. Sementara itu, kamu berusaha tak terlalu memikirkan kenyataan bahwa kamu mungkin ikut menimpakan leluhur gigantoad kepada dunia..."}
+{"key":"TEXT_AKTKZH102_04512_TODO_00","src":"085877ad5f9bde6a","status":"draft","text":"Bicara dengan Alkaios."}
+{"key":"TEXT_AKTKZH102_04512_TODO_01","src":"bcf8db76276f6fcc","status":"draft","text":"Lakukan /poke keras-keras pada batrachoi."}
+{"key":"TEXT_AKTKZH102_04512_TODO_02","src":"b48b86f95e7407e4","status":"draft","text":"Bicara dengan Kleon."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_000","src":"96c3e52b1eb36cc3","status":"draft","text":"Terima kasih sudah bersedia menemani kami, <split(<string(gstr1)>, ,1)>. Kita berangkat?"}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_001","src":"17cc234cbe7c132f","status":"draft","text":"Tentu. Nah, siapa tadi nama ciptaanmu...?"}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_002","src":"983d0d441aea0e77","status":"draft","text":"“Batrachoi”! Makhluk bulat kenyal seperti puding yang menggemaskan!"}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_003","src":"452ec66ead18c213","status":"draft","text":"Ah ya, yang ada di Rumination's Ramble! Kakakku, Alkaios, yang bertugas merawatnya. Silakan, lewat sini."}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_009","src":"89b1f681079427e5","status":"draft","text":"Terima kasih atas bantuanmu yang tak putus-putus."}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_010","src":"5db5a95fc995890a","status":"draft","text":"Ini kakakku, Alkaios. Dia mungkin terlihat agak ketus, tapi jangan tertipu─jarang ada yang selembut dan sebaik dia."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_015","src":"2eb84608d4dea47c","status":"draft","text":"Itu dia batrachoi-ku tersayang! Kira-kira dia merindukanku tidak, ya!?"}
+{"key":"TEXT_AKTKZH102_04512_SYSTEM_000_016","src":"228c110212b624e8","status":"draft","text":"Makhluk mirip kodok itu dengan tenang membiarkan dirinya kamu amati."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_020","src":"5318048d66c062d8","status":"draft","text":"Kau pasti <split(<string(gstr1)>, ,1)>. Maira sudah bercerita begitu banyak tentangmu...dalam waktu yang luar biasa singkat."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_021","src":"03a3bd4d8e7678b8","status":"draft","text":"Seperti yang mungkin sudah kausimpulkan, aku kakaknya, Alkaios."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_022","src":"25e725e0b767b9cb","status":"draft","text":"Dan kau Kleon, ya? Perancang “batrachoi”, begitu kau menyebutnya?"}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_023","src":"33ddaa4f5ca48d80","status":"draft","text":"Ya, ya, benar! Menurutmu mereka sudah siap dilepas? Aku ingin sekali melihat tubuh bundar mereka yang menggemaskan melompat-lompat bebas di alam!"}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_024","src":"d26dc623ee1d035c","status":"draft","text":"Laporanku untuk kriteria penilaian utama sudah selesai. Keputusan akhir akan diambil setelah sebuah komite membahas hasilnya, tapi berdasarkan pengamatan pribadiku...? Tidak, mereka belum siap."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_025","src":"964492ca4d5f82bd","status":"draft","text":"Belum!? Boleh aku tahu kenapa!?"}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_026","src":"258c9948fdd1e1ca","status":"draft","text":"<split(<string(gstr1)>, ,1)>? Maukah kau berbaik hati mencolek batrachoi ini keras-keras? Makhluk ini belum mengenalmu, jadi itu akan membantu membuktikan maksudku."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_030","src":"5fc1a1070f9bcef4","status":"draft","text":"Ayo, lakukan. Sebelum ia melompat pergi."}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_035","src":"1221f69cf2150ed9","status":"draft","text":"Alkaios tak akan pernah meminta kalau dia pikir kau bisa terluka, tapi hati-hati dengan jari kakimu─dengan ukuran sebesar itu, makhluk yang pasif pun bisa berbahaya bagi sekitarnya."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_040","src":"c654f1ca623814a1","status":"draft","text":"Lakukan seperti katanya, <split(<string(gstr1)>, ,1)>, tapi...jangan terlalu keras!"}
+{"key":"TEXT_AKTKZH102_04512_SYSTEM_000_050","src":"935528ffb4c4e002","status":"draft","text":"Kamu merasakan tatapan Alkaios, menghakimi dalam diam...<br>Mungkin sebaiknya kamu cukup melakukan <colortype(500)><edgecolortype(501)>poke<edgecolortype(0)><colortype(0)> pada batrachoi itu."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_051","src":"8b62acd4b43ab22d","status":"draft","text":"Kaulihat? Tak ada reaksi terhadap rangsangan luar. Makhluk ini terlalu tenang."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_052","src":"e601a024948f9f4e","status":"draft","text":"Apa gagasan di balik batrachoi? Pelindung sumber air?"}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_053","src":"4e18c067f96b7e1d","status":"draft","text":"Dalam wujudnya yang sekarang, ia tak punya naluri maupun sarana untuk membela diri, apalagi mengusir pihak yang berniat mengotori perairan."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_054","src":"1d2509394a63c517","status":"draft","text":"Nuraniku tak mengizinkanku mengesahkan subjek yang bekalnya begitu kurang untuk menjalankan tujuan penciptaannya. Malah, kusarankan kau merancang ulang konsepmu sepenuhnya."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_055","src":"3b50143a0ba1cf6d","status":"draft","text":"Terima kasih atas kejujuranmu. \\<menghela napas> Padahal hatiku sudah begitu terpaut pada gumpalan daging gembul tersayang ini. Sayang sekali..."}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_056","src":"ded1bec4eedc095e","status":"draft","text":"<split(<string(gstr1)>, ,1)>, sebagai familiar Azem, kau pasti sudah banyak melihat dunia dan penghuninya."}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_057","src":"5adac84aa61254b0","status":"draft","text":"Tanpa mengubah wujud fisiknya, menurutmu apa yang bisa dilakukan batrachoi supaya jadi penjaga yang lebih andal?"}
+{"key":"TEXT_AKTKZH102_04512_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZH102_04512_A1_000_001","src":"e183cad6292d1331","status":"draft","text":"Ia bisa membelit lawan dengan lidahnya."}
+{"key":"TEXT_AKTKZH102_04512_A1_000_002","src":"a961cb96a2ea00fb","status":"draft","text":"Ia bisa mengeluarkan lendir pelumpuh."}
+{"key":"TEXT_AKTKZH102_04512_A1_000_003","src":"5da04201f458764e","status":"draft","text":"Ia bisa memakai bobotnya untuk melempar apa saja."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_058","src":"d88ba80fbf865d6d","status":"draft","text":"Cemerlang! Sungguh pikiran yang penuh terobosan, <split(<string(gstr1)>, ,1)>!"}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_059","src":"ec312eeac0ac6ded","status":"draft","text":"Ya, itu mungkin cukup. Adanya cara menyerang yang ampuh sangat mungkin menggeser timbangan ke arah penilaian yang baik."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_060","src":"c00322debe841f76","status":"draft","text":"Sungguh!? Kalau begitu, akan segera kuubah konsepku!"}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_061","src":"3fd37e30dbed8e67","status":"draft","text":"Bolehkah yang satu ini kuikat dan kubawa pulang? Setelah semua penyesuaian yang perlu selesai, akan kuajukan lagi permohonan pengamatan dan penilaiannya."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_062","src":"728d9a30dec57cfd","status":"draft","text":"Tentu, silakan lakukan sesukamu. Akan kucatat dalam logku."}
+{"key":"TEXT_AKTKZH102_04512_ALKAIOS_000_070","src":"6653367b4046f8d6","status":"draft","text":"Kurasa saranmu itu berdasarkan pengalaman pribadi─sumber kebijaksanaan yang paling berharga."}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_075","src":"4330ff4310380088","status":"draft","text":"Bagus sekali, <split(<string(gstr1)>, ,1)>. Familiar yang sungguh suka menolong!"}
+{"key":"TEXT_AKTKZH102_04512_MAIRA_000_076","src":"048505a6143e780d","status":"draft","text":"Kleon tampak senang sekali."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_080","src":"5070f1a1aa2594a7","status":"draft","text":"Terima kasih atas bantuan kreatifmu, <split(<string(gstr1)>, ,1)>. Sudah kuduga, mengajakmu memang ide bagus!"}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_081","src":"d804a134891124be","status":"draft","text":"Wah, rasanya aku hampir ingin memilikimu sebagai familiar-ku sendiri! Sayang Azem belum mengumumkan konsepmu supaya seluruh dunia bisa melihatnya..."}
+{"key":"TEXT_AKTKZH102_04512_KLEON_000_082","src":"3d7b4f853bec7da0","status":"draft","text":"Tapi mumpung kau di sini, keberatankah kau meminjamkan bakatmu kepadaku sedikit lebih lama? Ada satu lagi ciptaanku yang kurasa bisa terbantu oleh sudut pandangmu yang unik."}

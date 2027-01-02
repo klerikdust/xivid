@@ -107,9 +107,793 @@
 {"key":"TEXT_VOICEMAN_06004_001090_VENAS","src":"2855dc9da6890d46","status":"draft","text":"(-???-)Kehadiran ini..."}
 {"key":"TEXT_VOICEMAN_06004_001100_METEION","src":"506eb3f1daa797bb","status":"draft","text":"(-???-)Hermes! Tamu─ada tamu!"}
 {"key":"TEXT_VOICEMAN_06004_001110_EMETSELCH","src":"4d4ee5b451646b7c","status":"draft","text":"Rahasia apa yang kausembunyikan, ya..."}
+{"key":"TEXT_VOICEMAN_06004_001120_HERMES","src":"8bd1ec3c46e3b2ed","status":"draft","text":"Kau...?"}
+{"key":"TEXT_VOICEMAN_06004_001140_METEION","src":"aba58127a43a93e7","status":"draft","text":"(-Bewinged Girl-)Beda! Kamu juga beda!"}
+{"key":"TEXT_VOICEMAN_06004_001150_METEION","src":"7bebff619293c0fd","status":"draft","text":"(-Bewinged Girl-)Kamu dan aku. Kita mirip. Teman. Aku mau jadi─"}
+{"key":"TEXT_VOICEMAN_06004_001160_METEION","src":"416fa31e22741e08","status":"draft","text":"(-Bewinged Girl-)Tunggu... Tolong...tunggu..."}
+{"key":"TEXT_VOICEMAN_06004_001170_METEION","src":"4c331b2a8f21e9dc","status":"draft","text":"(-Bewinged Girl-)Salam hangat dan salam kenal! Bisakah kamu mendengarku?"}
+{"key":"TEXT_VOICEMAN_06004_001180_METEION","src":"ab0cfd7fc4d41318","status":"draft","text":"(-Bewinged Girl-)Jangan takut─aku tak berniat jahat. Aku hanya ingin mendengar kata-katamu, ikut merasakan perasaanmu, dan mengenal pikiranmu."}
+{"key":"TEXT_VOICEMAN_06004_001190_METEION","src":"4a19256b3118f2af","status":"draft","text":"(-Bewinged Girl-)Bolehkah kita berteman?"}
+{"key":"TEXT_VOICEMAN_06004_001200_METEION","src":"736b8f499f6ac62c","status":"draft","text":"(-Bewinged Girl-)Bolehkah kita...berteman!"}
+{"key":"TEXT_VOICEMAN_06004_001210_HYTHLODAEUS","src":"6f00918a8ab86615","status":"draft","text":"Ah, rupanya kau sudah menemukannya."}
+{"key":"TEXT_VOICEMAN_06004_001220_HERMES","src":"29c42e452a776081","status":"draft","text":"Hythlodaeus... Sudah lama, ya. Terlalu lama, kurasa."}
+{"key":"TEXT_VOICEMAN_06004_001230_HYTHLODAEUS","src":"dcaaa43c0479b231","status":"draft","text":"Memang terlalu lama untuk rekan kerja yang dekat. Di hari bahagia ini, aku datang tak sendiri, tapi bersama mereka yang sudah lama ingin bicara denganmu."}
+{"key":"TEXT_VOICEMAN_06004_001240_HERMES","src":"86b15c6ae1fb12e3","status":"draft","text":"Kau anggota Convocation."}
+{"key":"TEXT_VOICEMAN_06004_001250_EMETSELCH","src":"f92b248fb04349be","status":"draft","text":"Emet-Selch, siap membantu. Apa benar aku mendapat kehormatan bicara dengan Hermes, kepala pengawas Elpis?"}
+{"key":"TEXT_VOICEMAN_06004_001260_HERMES","src":"61fd31ad50fc841b","status":"draft","text":"Benar. Jauh sekali perjalananmu untuk itu."}
+{"key":"TEXT_VOICEMAN_06004_001270_EMETSELCH","src":"cfb1bbf6fab9146b","status":"draft","text":"Mengingat kegunaan fasilitas ini, letaknya memang harus terpencil. Andai saja aku tak perlu bergantung pada pemandu..."}
+{"key":"TEXT_VOICEMAN_06004_001280_HYTHLODAEUS","src":"c4437c7d7015cdc1","status":"draft","text":"Kau melukai hatiku. Bukankah selama ini aku teman yang penuh perhatian dan suka menolong?"}
+{"key":"TEXT_VOICEMAN_06004_001290_HYTHLODAEUS","src":"0f385611e63df520","status":"draft","text":"Tapi mari beralih ke teman yang lebih ramah. Yang satu ini kebetulan kami..."}
+{"key":"TEXT_VOICEMAN_06004_001300_HYTHLODAEUS","src":"f198a8c3dabf9658","status":"draft","text":"...Wah, dia benar-benar terpikat padamu. Apa dia ciptaanmu, Hermes?"}
+{"key":"TEXT_VOICEMAN_06004_001310_HERMES","src":"ef0b3787c59f3ac6","status":"draft","text":"Namanya Meteion. Artinya bintang jatuh."}
+{"key":"TEXT_VOICEMAN_06004_001320_HYTHLODAEUS","src":"3bd0bd53e239eb18","status":"draft","text":"Kalau aku boleh berpendapat, aether-nya tipis sekali. Aku takut dia buyar sewaktu-waktu."}
+{"key":"TEXT_VOICEMAN_06004_001330_HYTHLODAEUS","src":"2e002c6a2acd8e62","status":"draft","text":"Dan rasanya kau belum mengajukannya ke Bureau. Konsep seperti ini pasti kuingat."}
+{"key":"TEXT_VOICEMAN_06004_001340_HERMES","src":"3c28b0441724a2b4","status":"draft","text":"Memang belum. Kurasa masih terlalu dini. Dia proyek kesayanganku─masih dalam pengujian awal."}
+{"key":"TEXT_VOICEMAN_06004_001350_HERMES","src":"83c0a0c2e61d160e","status":"draft","text":"Tapi tenang saja, tak lama lagi aku akan datang sendiri."}
+{"key":"TEXT_VOICEMAN_06004_001360_HYTHLODAEUS","src":"96a52c23e138e514","status":"draft","text":"Baiklah. Kau memang ahlinya makhluk terbang, jadi aku menghargai ketelitianmu dalam bekerja."}
+{"key":"TEXT_VOICEMAN_06004_001370_HYTHLODAEUS","src":"ec5fa1c4038ca513","status":"draft","text":"Akan kunantikan pengajuanmu."}
+{"key":"TEXT_VOICEMAN_06004_001380_EMETSELCH","src":"51a140a8f8f5e5e3","status":"draft","text":"Kalau basa-basinya sudah selesai, aku ingin membahas urusan resmi."}
+{"key":"TEXT_VOICEMAN_06004_001390_EMETSELCH","src":"7ad3995297bc07ac","status":"draft","text":"Melihat aku datang, tentu kau sudah bisa menebak soal apa."}
+{"key":"TEXT_VOICEMAN_06004_001400_HERMES","src":"43126515164e71ec","status":"draft","text":"Sedikit banyak, ya. Silakan tunggu di gedung utama di sana."}
+{"key":"TEXT_VOICEMAN_06004_001410_HERMES","src":"0ed8cfa7e1911444","status":"draft","text":"Aku menyusul begitu makhluk-makhluk ini sudah kukembalikan ke rumahnya."}
+{"key":"TEXT_VOICEMAN_06004_001420_METEION","src":"4c6a72e510311fdd","status":"draft","text":"Ada apa, Hermes?"}
+{"key":"TEXT_VOICEMAN_06004_001430_HERMES","src":"694a9c44f029ec74","status":"draft","text":"Ada satu ambystoma yang hilang..."}
+{"key":"TEXT_VOICEMAN_06004_001440_HYTHLODAEUS","src":"7d7ca35b80033a87","status":"draft","text":"Hm, sepertinya sudah kutemukan. Makhluk dengan aether yang persis sama, bertengger di dahan pohon di luar area ini."}
+{"key":"TEXT_VOICEMAN_06004_001450_EMETSELCH","src":"abfa334ab65477ca","status":"draft","text":"Maksudmu mereka bisa memanjat? Dengan kaki semenyedihkan itu?"}
+{"key":"TEXT_VOICEMAN_06004_001460_HERMES","src":"34ba179fdec332db","status":"draft","text":"Sedang jadi “tren” membuat makhluk air bisa terbang, sejak Words of Mitron menciptakan ikan yang berenang di langit..."}
+{"key":"TEXT_VOICEMAN_06004_001470_HERMES","src":"ec66a02732b3dd51","status":"draft","text":"Ambystoma juga bisa terbang, walau hanya sedikit, jadi mungkin saja mereka sampai ke atas pohon. Tapi apa mereka bisa turun dengan selamat... Permisi sebentar."}
+{"key":"TEXT_VOICEMAN_06004_001480_METEION","src":"1ccfeadc07c891b1","status":"draft","text":"Aku bantu juga!"}
+{"key":"TEXT_VOICEMAN_06004_001490_EMETSELCH","src":"4a3a5033dc54a33a","status":"draft","text":"Lalu kita harus apa dengan gerombolan ini?"}
+{"key":"TEXT_VOICEMAN_06004_001500_HYTHLODAEUS","src":"b9c0e4fda500e907","status":"draft","text":"Bagaimana kalau kita berbagi tugas?"}
+{"key":"TEXT_VOICEMAN_06004_001510_HYTHLODAEUS","src":"24b962a7dd99624f","status":"draft","text":"Kalau kau berkenan membantu Hermes, Emet-Selch dan aku akan menjaga ciptaan-ciptaan menggemaskan ini sementara itu."}
+{"key":"TEXT_VOICEMAN_06004_001520_EMETSELCH","src":"10bdce1d76ab7d4b","status":"draft","text":"Sepertinya di sini tempatnya."}
+{"key":"TEXT_VOICEMAN_06004_001530_EMETSELCH","src":"d932f0608ad38df9","status":"draft","text":"Dan di sinilah kita berpisah."}
+{"key":"TEXT_VOICEMAN_06004_001540_EMETSELCH","src":"791f72f5723632ed","status":"draft","text":"Kami akan membahas urusan yang sangat rahasia. Hanya segelintir orang yang boleh tahu, dan itu tak termasuk seseorang yang tak bisa atau tak mau menyebutkan asal-usulnya."}
+{"key":"TEXT_VOICEMAN_06004_001550_EMETSELCH","src":"5ef763592db8dc57","status":"draft","text":"Apa? Haruskah kau kuusir dengan paksa?"}
+{"key":"TEXT_VOICEMAN_06004_001560_EMETSELCH","src":"e0cae12d0c0197dc","status":"draft","text":"Ya, aku yakin urusanmu dengan Hermes sangat mendesak. Kau boleh bicara dengannya sepuas hatimu─setelah urusan kami selesai."}
+{"key":"TEXT_VOICEMAN_06004_001570_EMETSELCH","src":"17b854787aec29b6","status":"draft","text":"Kalau begitu, coba katakan. Alasanmu itu. Siapa tahu─kalau tujuan misteriusmu kuanggap layak, aku mungkin malah mau membantu."}
+{"key":"TEXT_VOICEMAN_06004_001580_HERMES","src":"43721a92baf31df0","status":"draft","text":"Aku tak keberatan dia hadir."}
+{"key":"TEXT_VOICEMAN_06004_001590_HERMES","src":"0fd6679fb9cff883","status":"draft","text":"Aku tak keberatan dia hadir."}
+{"key":"TEXT_VOICEMAN_06004_001600_EMETSELCH","src":"5cc5cbf0017e24eb","status":"draft","text":"Hermes... Ini sangat tidak lazim."}
+{"key":"TEXT_VOICEMAN_06004_001610_HERMES","src":"23de8b8deec629f6","status":"draft","text":"Mungkin, tapi kurasa dia bisa dipercaya. Kalau tidak, Meteion takkan secepat itu akrab dengannya."}
+{"key":"TEXT_VOICEMAN_06004_001620_HERMES","src":"c3c77c1e4f8d9218","status":"draft","text":"Lagi pula...kehadiran pihak ketiga mungkin membantuku tetap tenang."}
+{"key":"TEXT_VOICEMAN_06004_001640_EMETSELCH","src":"b91e4721e19a5a05","status":"draft","text":"Terserah kau kalau begitu."}
+{"key":"TEXT_VOICEMAN_06004_001650_EMETSELCH","src":"6a460cd81f325bb0","status":"draft","text":"Jaga kelakuanmu, dengar?"}
+{"key":"TEXT_VOICEMAN_06004_001660_HERMES","src":"e8e0c4697bd5da8f","status":"draft","text":"Jadi, akhirnya tiba juga saatnya."}
+{"key":"TEXT_VOICEMAN_06004_001670_EMETSELCH","src":"e135e983862c0a9c","status":"draft","text":"Ya. Fandaniel sudah menyatakan niatnya untuk mundur, dan menyebut namamu sebagai penerus pilihannya."}
+{"key":"TEXT_VOICEMAN_06004_001680_EMETSELCH","src":"5757dc61bd698dff","status":"draft","text":"Mengingat pengetahuan dan karya-karyamu, Convocation sedang menimbang usulan itu dengan saksama."}
+{"key":"TEXT_VOICEMAN_06004_001690_EMETSELCH","src":"527f4c8df0f88a57","status":"draft","text":"Karena aku tak mengenalmu secara pribadi, akulah yang harus menilaimu dengan mata yang tak memihak."}
+{"key":"TEXT_VOICEMAN_06004_001700_EMETSELCH","src":"7eeb8e78843e4cf7","status":"draft","text":"Dan yang terpenting, memastikan sikapmu terhadap undangan ini."}
+{"key":"TEXT_VOICEMAN_06004_001710_EMETSELCH","src":"cb41dfffd38bd6ce","status":"draft","text":"Aku tahu kau dan Fandaniel dekat. Dia sendiri dulu kepala pengawas Elpis."}
+{"key":"TEXT_VOICEMAN_06004_001720_EMETSELCH","src":"c62a2d363abfe6e9","status":"draft","text":"Aku tak heran kalau kau yang pertama tahu dia ingin melepaskan jabatannya."}
+{"key":"TEXT_VOICEMAN_06004_001730_HERMES","src":"3614dd13db563cd3","status":"draft","text":"Memang... Dia bilang, setelah tujuannya tercapai, dia ingin menyerahkan obornya kepadaku."}
+{"key":"TEXT_VOICEMAN_06004_001740_EMETSELCH","src":"655e65e9a25825ed","status":"draft","text":"Obor yang tampaknya tak begitu senang kauterima. Sebegitu engganmukah duduk di Convocation?"}
+{"key":"TEXT_VOICEMAN_06004_001750_HERMES","src":"cfba628e78bf4b81","status":"draft","text":"Bukan, bukan itu..."}
+{"key":"TEXT_VOICEMAN_06004_001760_HERMES","src":"1e868082e1985b50","status":"draft","text":"Bagi peneliti biasa sepertiku, dipertimbangkan saja...sudah kehormatan yang tak terlukiskan."}
+{"key":"TEXT_VOICEMAN_06004_001770_HERMES","src":"9d624ec32c3b543c","status":"draft","text":"Bukan, yang menggangguku─yang sulit kuterima─justru kenyataan bahwa Fandaniel mengundurkan diri."}
+{"key":"TEXT_VOICEMAN_06004_001780_HERMES","src":"ae3fb54ff632c6d0","status":"draft","text":"Bukankah itu berarti dia akan kembali kepada bintang?"}
+{"key":"TEXT_VOICEMAN_06004_001790_EMETSELCH","src":"ff94ffb556268864","status":"draft","text":"Atas kemauannya sendiri, ya. Seperti banyak orang lain sebelum dia."}
+{"key":"TEXT_VOICEMAN_06004_001800_METEION","src":"31529c4f21a27b16","status":"draft","text":"Kembali kepada bintang? Apa itu artinya...mati?"}
+{"key":"TEXT_VOICEMAN_06004_001810_HYTHLODAEUS","src":"8a2f9a802a5c95bb","status":"draft","text":"Wah, kata itu jarang kudengar... Begitukah kalian menyebutnya di Elpis?"}
+{"key":"TEXT_VOICEMAN_06004_001820_HYTHLODAEUS","src":"72541db953172bec","status":"draft","text":"Manusia adalah kehidupan Etheirys. Kita masing-masing setetes darah yang mengalir di nadinya, membawa zat hidup."}
+{"key":"TEXT_VOICEMAN_06004_001830_HYTHLODAEUS","src":"57664cd922faa5aa","status":"draft","text":"Dalam waktu kita yang terbatas di sini, tugas kitalah menjadikannya tempat yang lebih baik, agar semua yang tinggal di dalamnya, kini dan nanti, hidup bahagia."}
+{"key":"TEXT_VOICEMAN_06004_001840_HYTHLODAEUS","src":"71dde49dcb4ee214","status":"draft","text":"Demi itu, kita mengabdikan diri pada penciptaan yang bijaksana. Dan berkat upaya kita, belantara yang dulu liar ini berubah menjadi firdaus damai yang kaunikmati sekarang."}
+{"key":"TEXT_VOICEMAN_06004_001850_HYTHLODAEUS","src":"5c1c948e65a30d7d","status":"draft","text":"Kembali kepada bintang asal kita adalah hak istimewa bagi kita yang begitu mencintai dan merawatnya."}
+{"key":"TEXT_VOICEMAN_06004_001860_HYTHLODAEUS","src":"59bb91dc09cc0eea","status":"draft","text":"Pilihan yang diambil oleh mereka yang telah hidup sepenuh-penuhnya, mengabdi kepada dunia kita."}
+{"key":"TEXT_VOICEMAN_06004_001870_HYTHLODAEUS","src":"d1d137bc0f28e8e4","status":"draft","text":"Dan saat mereka berangkat menempuh perjalanan itu, selalu indah. Selalu."}
+{"key":"TEXT_VOICEMAN_06004_001880_EMETSELCH","src":"e316802f01c931fc","status":"draft","text":"Anggota Convocation pun tak terkecuali. Bagi kami, tak ada peristiwa yang lebih membahagiakan daripada tuntasnya kewajiban seseorang."}
+{"key":"TEXT_VOICEMAN_06004_001890_EMETSELCH","src":"d5173c42fb7e7222","status":"draft","text":"Jabatan menjadi hidup kami, dan mundur berarti kembali. Setidaknya begitu anggapan sebagian besar dari kami. Segelintir orang memilih keluar dari kebiasaan."}
+{"key":"TEXT_VOICEMAN_06004_001900_EMETSELCH","src":"89147eb75c398f5d","status":"draft","text":"Mungkin menurutmu jasa Fandaniel belum cukup untuk membuatnya layak kembali."}
+{"key":"TEXT_VOICEMAN_06004_001910_EMETSELCH","src":"dc9de3d72c24c5c3","status":"draft","text":"Tapi kau pasti tahu pencapaiannya sebaik siapa pun. Semasa menjabat, dia merancang tak terhitung banyaknya konsep yang luar biasa."}
+{"key":"TEXT_VOICEMAN_06004_001920_EMETSELCH","src":"4a2b95fd2c58c981","status":"draft","text":"Dan dengan kekayaan pengalaman yang dia peroleh di Elpis ini, dia melahirkan banyak spesimen baru."}
+{"key":"TEXT_VOICEMAN_06004_001930_HERMES","src":"00a99e374128536f","status":"draft","text":"Aku tahu semua itu, sungguh..."}
+{"key":"TEXT_VOICEMAN_06004_001940_HERMES","src":"e5ad2d8e9c8c069c","status":"draft","text":"Hanya saja...aku tak bisa mengerti kenapa orang sehebat dan sebijak itu, yang masih bisa berbuat begitu banyak kebaikan, mau mengakhiri semuanya..."}
+{"key":"TEXT_VOICEMAN_06004_001950_HERMES","src":"2a4172fcc82b1a76","status":"draft","text":"Aduh, aku membuatnya sedih..."}
+{"key":"TEXT_VOICEMAN_06004_001960_HERMES","src":"4fd3f31f22172823","status":"draft","text":"Maafkan aku─aku tahu akulah yang memintamu hadir. Boleh kuminta kau membawa Meteion keluar? Berganti suasana akan baik untuknya."}
+{"key":"TEXT_VOICEMAN_06004_001970_HERMES","src":"5be0a45ead7d1438","status":"draft","text":"Menakjubkan, bukan? Ampelos─salah satu subjek terbaru kami."}
+{"key":"TEXT_VOICEMAN_06004_001980_HERMES","src":"3e1fde3c073677ff","status":"draft","text":"Jadi, bagaimana kemajuannya?"}
+{"key":"TEXT_VOICEMAN_06004_001990_METEION","src":"c50dd9f5fe2ffed3","status":"draft","text":"Tempat ini Elpis! Bunga-bunga itu, Elpis!"}
+{"key":"TEXT_VOICEMAN_06004_002000_METEION","src":"ec463451b9c58758","status":"draft","text":"Entelechy! Seperti aku!"}
+{"key":"TEXT_VOICEMAN_06004_002010_HERMES","src":"5b7fce047eaf84e4","status":"draft","text":"Bunga itu hasil ciptaan Elpis, dan dinamai menurut tempat lahirnya."}
+{"key":"TEXT_VOICEMAN_06004_002020_HERMES","src":"5e55fa7cc09ced70","status":"draft","text":"Kebetulan yang indah dari tangan seorang mantan peneliti yang mencintai bunga-bunga cantik."}
+{"key":"TEXT_VOICEMAN_06004_002030_HERMES","src":"ab23830963cfe098","status":"draft","text":"Uniknya, warnanya berubah mencerminkan perasaan orang-orang di dekatnya."}
+{"key":"TEXT_VOICEMAN_06004_002040_HERMES","src":"178cfc84f993e6c7","status":"draft","text":"Meski di sini atau di tempat lain, jarang sekali terlihat warna selain putih bersih..."}
+{"key":"TEXT_VOICEMAN_06004_002050_HYTHLODAEUS","src":"403ce77c339dacf6","status":"draft","text":"Mencerminkan perasaan, katamu? Dengan cara apa?"}
+{"key":"TEXT_VOICEMAN_06004_002060_HERMES","src":"0bf59721fa3e8de9","status":"draft","text":"Dalam alam semesta, ada energi yang sama sekali terpisah dari aether. Energi yang digerakkan perasaan."}
+{"key":"TEXT_VOICEMAN_06004_002070_HERMES","src":"e9985838ed85d9e2","status":"draft","text":"Seperti kita mengendalikan aether, bunga ini tunduk pada pengaruh energi tersebut."}
+{"key":"TEXT_VOICEMAN_06004_002080_HERMES","src":"0ef89462fd4fb8cc","status":"draft","text":"Ia tak punya kehendak sendiri, tapi peka terhadap perasaan yang dominan di sekitarnya, dan menanggapinya dengan mengubah warna dan kecerahannya."}
+{"key":"TEXT_VOICEMAN_06004_002090_NIDHANA","src":"f938423bfb259ecc","status":"draft","text":"(-Nidhana-)Akasa? Itu salah satu energi tak kasatmata dalam teori alkimia Radz-at-Han. Ini terlalu disederhanakan, tetapi ada yang menyebutnya esensi yang dipengaruhi perasaan."}
+{"key":"TEXT_VOICEMAN_06004_002100_HERMES","src":"7f555adbcd04396f","status":"draft","text":"Akasa... Aku tak mengenal istilah itu, tapi dari penjelasanmu, sepertinya itu energi yang sama."}
+{"key":"TEXT_VOICEMAN_06004_002110_HERMES","src":"aae38f7647d135cc","status":"draft","text":"Kami menyebutnya dynamis."}
+{"key":"TEXT_VOICEMAN_06004_002120_HERMES","src":"8530c328ed652fdc","status":"draft","text":"Dan makhluk seperti bunga Elpis, yang mampu berinteraksi dengan energi ini, mengubah perasaan menjadi gejala yang nyata..."}
+{"key":"TEXT_VOICEMAN_06004_002130_HERMES","src":"6e169d384dfdc892","status":"draft","text":"...Disebut entelechy."}
+{"key":"TEXT_VOICEMAN_06004_002140_METEION","src":"8ec9fc466d98c932","status":"draft","text":"Itu aku, itu aku! Entelechy!"}
+{"key":"TEXT_VOICEMAN_06004_002150_HERMES","src":"10c49aa28ddc16a2","status":"draft","text":"Benar, sayang. Dan bukan yang biasa pula, melainkan yang pertama memiliki kehendak bebas."}
+{"key":"TEXT_VOICEMAN_06004_002160_EMETSELCH","src":"1ce1d403e9c6664e","status":"draft","text":"Tunggu. Bentuk energi selain aether? Dynamis?"}
+{"key":"TEXT_VOICEMAN_06004_002170_EMETSELCH","src":"953d115aa6b79be3","status":"draft","text":"Aku belum pernah mendengar hal semacam itu."}
+{"key":"TEXT_VOICEMAN_06004_002180_HERMES","src":"78974094b86b6606","status":"draft","text":"Tak mengherankan. Dynamis tak bisa dilihat, apalagi dirasakan."}
+{"key":"TEXT_VOICEMAN_06004_002190_HERMES","src":"0a7a961347c8928e","status":"draft","text":"Dan meski keberadaannya sudah lama diteorikan, kami tak punya bukti sampai bunga itu kebetulan tercipta."}
+{"key":"TEXT_VOICEMAN_06004_002200_HERMES","src":"b1936dfef92bbd90","status":"draft","text":"Lagi pula, dynamis jauh lebih lemah daripada aether. Dalam keadaan biasa, pengaruhnya tenggelam oleh aether."}
+{"key":"TEXT_VOICEMAN_06004_002210_HERMES","src":"a54686463fd74ae3","status":"draft","text":"Karena itulah, makhluk yang tersusun dari aether dan bergantung padanya, seperti kau dan aku, tak bisa memanfaatkan dynamis."}
+{"key":"TEXT_VOICEMAN_06004_002220_HERMES","src":"11e14d5b2ded41c0","status":"draft","text":"Ini pengetahuan yang sangat langka, hanya dikenal segelintir cendekiawan."}
+{"key":"TEXT_VOICEMAN_06004_002230_EMETSELCH","src":"8cfa4c38ff13ff6a","status":"draft","text":"Menarik... Lalu, dengan segala keterbatasan itu, untuk apa kau menciptakan Meteion?"}
+{"key":"TEXT_VOICEMAN_06004_002240_HERMES","src":"54a1311e145cb36d","status":"draft","text":"Bintang kita, Etheirys, sangat kaya akan aether. Sampai-sampai namanya pun berasal dari situ."}
+{"key":"TEXT_VOICEMAN_06004_002250_HERMES","src":"c6efde0cd8fbb88f","status":"draft","text":"Tapi kalau kita hitung seluruh energi yang ada, di sini dan di hamparan luas di luar sana, dynamis bisa mencapai enam puluh delapan koma tiga persen."}
+{"key":"TEXT_VOICEMAN_06004_002260_HERMES","src":"2b21c1c575d0057a","status":"draft","text":"Jauh lebih melimpah. Andai kita bisa mengendalikannya, kita bisa membuka pintu menuju kemungkinan tanpa batas."}
+{"key":"TEXT_VOICEMAN_06004_002270_HERMES","src":"7994983b6b4fe487","status":"draft","text":"Ia bagai anak sungai yang mengalir tenang, tak mampu menjebol bendungan aether yang menghalanginya. Tapi andai anak sungai itu kita beri tenaga sungai yang menderu..."}
+{"key":"TEXT_VOICEMAN_06004_002280_HERMES","src":"026da2e63deda56e","status":"draft","text":"...Bukan berarti aku punya ambisi sebesar itu."}
+{"key":"TEXT_VOICEMAN_06004_002290_HERMES","src":"657d0e5f0f330c3e","status":"draft","text":"Tidak, aku hanya ingin menciptakan makhluk yang mampu mengarungi hamparan luas itu."}
+{"key":"TEXT_VOICEMAN_06004_002300_HERMES","src":"23d45e2823814e2d","status":"draft","text":"Di luar batas bintang ini, aether relatif langka. Itu jadi kendala, maka mau tak mau kucari sumber energi lain."}
+{"key":"TEXT_VOICEMAN_06004_002310_HYTHLODAEUS","src":"efb20431ec636246","status":"draft","text":"Dan itulah dynamis. Pantas aether-nya begitu tipis."}
+{"key":"TEXT_VOICEMAN_06004_002320_HERMES","src":"004cb3c1fad17973","status":"draft","text":"Tepat sekali."}
+{"key":"TEXT_VOICEMAN_06004_002330_METEION","src":"e5b92a5bfb2cd73e","status":"draft","text":"Aether-mu juga tipis. Seperti entelechy. Seperti aku."}
+{"key":"TEXT_VOICEMAN_06004_002340_METEION","src":"d566b16bed39aa11","status":"draft","text":"Jadi...apa kita sama? Entelechy?"}
+{"key":"TEXT_VOICEMAN_06004_002350_EMETSELCH","src":"d2a443cbfd4fb590","status":"draft","text":"Kurasa tidak. Jati dirimu masih misteri, tapi sebelum kuperkuat, kau tampak tak lebih dari familiar biasa─yang sudah pudar pula."}
+{"key":"TEXT_VOICEMAN_06004_002360_EMETSELCH","src":"e84ef37761db70b0","status":"draft","text":"Kedengarannya lebih mirip amukan putus asa binatang liar yang di ambang maut."}
+{"key":"TEXT_VOICEMAN_06004_002370_EMETSELCH","src":"bbd3284264decb61","status":"draft","text":"Wah, tak tahu berterima kasih, ya? Mungkin sebaiknya kukembalikan kau menjadi makhluk pudar menyedihkan seperti semula."}
+{"key":"TEXT_VOICEMAN_06004_002380_HERMES","src":"0662340d7314001e","status":"draft","text":"Kekurangan aether saja tak menjadikanmu entelechy. Tapi itu akan memudahkanmu berinteraksi dengan dynamis."}
+{"key":"TEXT_VOICEMAN_06004_002390_HERMES","src":"3f40ca40352ff28b","status":"draft","text":"Dan meski pengaruhnya mungkin terbatas, sifat ini bisa menjadi penentu antara menang dan kalah. Jangan kauremehkan."}
+{"key":"TEXT_VOICEMAN_06004_002400_HERMES","src":"db37a95c7cbe1208","status":"draft","text":"Aduh, aku lupa pada makhluk malang itu. Permisi sebentar, aku harus memastikan beberapa hal lagi."}
+{"key":"TEXT_VOICEMAN_06004_002410_EMETSELCH","src":"c96cfacd07cb65fa","status":"draft","text":"Tidak, tidak, tidak, jangan limpahkan omong kosong ini kepadaku!"}
+{"key":"TEXT_VOICEMAN_06004_002420_HERMES","src":"019abfc16d3292db","status":"draft","text":"Kudengar kau punya kekuatan untuk menolong charybdis ini─dan semestinya kau juga mau."}
+{"key":"TEXT_VOICEMAN_06004_002430_HERMES","src":"04a87748c4b5eb15","status":"draft","text":"Maka kuketuk pintu hatimu, Emet-Selch yang pemurah. Tolong ajari ia terbang!"}
+{"key":"TEXT_VOICEMAN_06004_002440_METEION","src":"3957e92dfb5a0498","status":"draft","text":"Kalau tidak, Hermes akan berubah wujud! Sekarang juga!"}
+{"key":"TEXT_VOICEMAN_06004_002450_HYTHLODAEUS","src":"472fd75de4ee933d","status":"draft","text":"Sudah, sudah, tak perlu sampai sejauh itu. Menolong itu sendiri sudah ganjarannya, aku yakin dia setuju."}
+{"key":"TEXT_VOICEMAN_06004_002460_EMETSELCH","src":"763e22d2ad54bbae","status":"draft","text":"Oh, begitu, ya? Dan siapa gerangan yang merekayasa sampai aku terjebak begini?"}
+{"key":"TEXT_VOICEMAN_06004_002470_HYTHLODAEUS","src":"5f1ef562d9214e77","status":"draft","text":"Tak selicik itu. Aku hanya mengusulkan satu pilihan langkah."}
+{"key":"TEXT_VOICEMAN_06004_002480_METEION","src":"a7fea2c13f8c48be","status":"draft","text":"Ayolah, Emet-Selch! Tolong!"}
+{"key":"TEXT_VOICEMAN_06004_002500_EMETSELCH","src":"2782f0696df63e8f","status":"draft","text":"Aku jauh-jauh kemari bukan untuk mengasuh ciptaanmu. Ingatlah budi ini...dan biarlah ini yang terakhir."}
+{"key":"TEXT_VOICEMAN_06004_002510_EMETSELCH","src":"a859fb6d96d02012","status":"draft","text":"Akan kubantu setelah ia mengudara. Tugasmulah menggiringnya ke langit."}
+{"key":"TEXT_VOICEMAN_06004_002520_HYTHLODAEUS","src":"c545fbd0bf19bce3","status":"draft","text":"Nah, mari kita bersantai dan menikmati pertunjukannya, ya?"}
+{"key":"TEXT_VOICEMAN_06004_002530_HYTHLODAEUS","src":"746195291ae3b023","status":"draft","text":"Kau tadi penasaran kenapa Emet-Selch bergabung dengan Convocation."}
+{"key":"TEXT_VOICEMAN_06004_002540_HYTHLODAEUS","src":"9bb935703a153ec4","status":"draft","text":"Sejujurnya, dia bukan pilihan pertama untuk jabatan itu. Akulah orangnya─berkat kemampuanku melihat aether."}
+{"key":"TEXT_VOICEMAN_06004_002550_HYTHLODAEUS","src":"d32ed3e1256c9d6d","status":"draft","text":"Tapi kutolak tawarannya. Sebab meski penglihatanku istimewa, di hal lain aku biasa-biasa saja. Malah lebih buruk."}
+{"key":"TEXT_VOICEMAN_06004_002560_HYTHLODAEUS","src":"694648d6c736cde6","status":"draft","text":"Misalnya, dalam mengendalikan aether aku payah sekali. Berubah wujud pun takkan bisa, andai aku mau."}
+{"key":"TEXT_VOICEMAN_06004_002570_HYTHLODAEUS","src":"d8dd83e7e51266b4","status":"draft","text":"Apa gunanya bisa melihat masalah kalau tak bisa bertindak mengatasinya?"}
+{"key":"TEXT_VOICEMAN_06004_002580_HYTHLODAEUS","src":"0de879e6aae9efb7","status":"draft","text":"Emet-Selch tak punya kekurangan itu. Dia unggul dalam penglihatan maupun pengendalian─yang terakhir ini sampai taraf luar biasa."}
+{"key":"TEXT_VOICEMAN_06004_002590_HYTHLODAEUS","src":"3ca0c10a49a7301a","status":"draft","text":"Kalau ada penyihir yang lebih sakti, aku tak mengenalnya."}
+{"key":"TEXT_VOICEMAN_06004_002600_HYTHLODAEUS","src":"5ecfa4d2d1e4c5e4","status":"draft","text":"Maka kuusulkan dia untuk jabatan itu sebagai penggantiku. Dan aku bukan satu-satunya. Sama sekali bukan."}
+{"key":"TEXT_VOICEMAN_06004_002610_HYTHLODAEUS","src":"3c1e9fc79ef3ada7","status":"draft","text":"Tak terhitung orang yang menjamin kemampuan dan wataknya. Orang-orang dari seluruh dunia, yang pernah dia tolong."}
+{"key":"TEXT_VOICEMAN_06004_002620_HYTHLODAEUS","src":"48342a141a9988b7","status":"draft","text":"Oh, kaget sekali dia. Katanya dia tak pernah berbuat apa-apa yang istimewa untuk siapa pun. Rendah hatinya keterlaluan."}
+{"key":"TEXT_VOICEMAN_06004_002630_HYTHLODAEUS","src":"cc39007ac5f38707","status":"draft","text":"Dia pantas menerima setiap pujian itu. Tapi bisa jadi jasanya takkan pernah dihargai kalau bukan karena seorang teman kami berdua."}
+{"key":"TEXT_VOICEMAN_06004_002640_HYTHLODAEUS","src":"6c51b935287e9feb","status":"draft","text":"Jiwa yang tiada duanya, yang tak tahan untuk tidak ikut campur urusan orang. Di mana dia melangkah, keseruan pasti menyusul."}
+{"key":"TEXT_VOICEMAN_06004_002650_HYTHLODAEUS","src":"726fa934b2110ebc","status":"draft","text":"Ulahnya membuat Emet-Selch jengkel setengah mati, tapi sebagian besar gerutuannya lahir dari rasa peduli yang tulus."}
+{"key":"TEXT_VOICEMAN_06004_002660_HYTHLODAEUS","src":"b4e8c26820cb9802","status":"draft","text":"Saat teman kami itu memanggil, dia tak pernah gagal datang dan mengulurkan kemampuannya."}
+{"key":"TEXT_VOICEMAN_06004_002670_HYTHLODAEUS","src":"e1a6080afd497d03","status":"draft","text":"Dan sambil begitu, dia sendiri jadi dikenal dan dihormati orang-orang di sekitarnya."}
+{"key":"TEXT_VOICEMAN_06004_002680_HYTHLODAEUS","src":"211b755bb00b692e","status":"draft","text":"Mereka berdua sungguh luar biasa, dan aku bangga menyebut mereka temanku."}
+{"key":"TEXT_VOICEMAN_06004_002690_HYTHLODAEUS","src":"ce9f763825f6a757","status":"draft","text":"Membantu mereka mewujudkan impian─itulah sumbangan terbesarku bagi dunia kita."}
+{"key":"TEXT_VOICEMAN_06004_002700_HYTHLODAEUS","src":"2ea1c1dde71f7d8d","status":"draft","text":"Dan kelak, saat mereka sudah menuntaskan tujuan masing-masing..."}
+{"key":"TEXT_VOICEMAN_06004_002710_HYTHLODAEUS","src":"a2688c2182a096b9","status":"draft","text":"Tujuanku pun tuntas, dan kami bisa kembali kepada bintang bersama-sama."}
+{"key":"TEXT_VOICEMAN_06004_002720_HYTHLODAEUS","src":"22ec83ce1215e2d2","status":"draft","text":"Lihat aku ini, menumpahkan rahasia terdalamku. Denganmu, aku seperti tak bisa menahan diri."}
+{"key":"TEXT_VOICEMAN_06004_002730_HYTHLODAEUS","src":"f783f5b3566f594f","status":"draft","text":"Kurasa itu karena warna jiwamu. Aku hanya tak mengerti bagaimana kau bisa begitu mirip, tapi juga begitu berbeda."}
+{"key":"TEXT_VOICEMAN_06004_002740_METEION","src":"fa4d52bf1e00cc00","status":"draft","text":"Hebat, anak manis! Hebat!"}
+{"key":"TEXT_VOICEMAN_06004_002750_HYTHLODAEUS","src":"a6d7e1097fd481fb","status":"draft","text":"Ah, ya, kurasa charybdis itu akan baik-baik saja mulai sekarang."}
+{"key":"TEXT_VOICEMAN_06004_002760_HYTHLODAEUS","src":"3af69dd479f9c427","status":"draft","text":"Bagaimana kalau kau memberi isyarat kepada Emet-Selch? Katakan tugas beratnya sudah selesai."}
+{"key":"TEXT_VOICEMAN_06004_002780_HERMES","src":"99b78f28a0430b8f","status":"draft","text":"Oh... Kalian menungguku."}
+{"key":"TEXT_VOICEMAN_06004_002790_METEION","src":"02270c275aeaf0b4","status":"draft","text":"Sudah selesai bicaranya?"}
+{"key":"TEXT_VOICEMAN_06004_002800_HERMES","src":"d09014536c9fef39","status":"draft","text":"Ya. Kami sudah mengambil keputusan."}
+{"key":"TEXT_VOICEMAN_06004_002810_HERMES","src":"7859f8ae3eaa0d50","status":"draft","text":"Terima kasih sudah menemani Meteion."}
+{"key":"TEXT_VOICEMAN_06004_002820_HERMES","src":"88dc307bc63915b3","status":"draft","text":"Emet-Selch dan Hythlodaeus sudah beristirahat di kamar mereka."}
+{"key":"TEXT_VOICEMAN_06004_002830_HERMES","src":"f5ed8a47ab99efc0","status":"draft","text":"Ada kamar untukmu juga. Mari, ikuti aku."}
+{"key":"TEXT_VOICEMAN_06004_002840_METEION","src":"5e912486caa71656","status":"draft","text":"Tunggu! Aku mau tunjukkan sesuatu dulu."}
+{"key":"TEXT_VOICEMAN_06004_002850_HERMES","src":"292d8f18c9b7f7ab","status":"draft","text":"Bunga Elpis...?"}
+{"key":"TEXT_VOICEMAN_06004_002860_METEION","src":"0d869809cc2acbbb","status":"draft","text":"Ayo!"}
+{"key":"TEXT_VOICEMAN_06004_002880_METEION","src":"2077146a4da5dc9d","status":"draft","text":"Bukan cuma kamu, Hermes. Yang lain juga merasa sedih. Kamu tak sendirian."}
+{"key":"TEXT_VOICEMAN_06004_002890_HERMES","src":"49ad3326195e7abc","status":"draft","text":"Rupanya Meteion sudah banyak bercerita kepadamu."}
+{"key":"TEXT_VOICEMAN_06004_002900_HERMES","src":"642ec1039b145b66","status":"draft","text":"Boleh kita bicara sebentar?"}
+{"key":"TEXT_VOICEMAN_06004_002910_HERMES","src":"089f9ba73e315f78","status":"draft","text":"Menurutku tak salah kita hidup demi bintang ini. Berusaha menjadikannya tempat yang lebih baik."}
+{"key":"TEXT_VOICEMAN_06004_002920_HERMES","src":"08dfd01cd11ee7bc","status":"draft","text":"Namun, saat menjalankan tugasku di sini, adakalanya aku dihantui keraguan."}
+{"key":"TEXT_VOICEMAN_06004_002930_HERMES","src":"176186a5fb02881f","status":"draft","text":"Kau ingat kata-kata Hythlodaeus, saat kami pertama membicarakan pencalonanku?"}
+{"key":"TEXT_VOICEMAN_06004_002940_HERMES","src":"c3f00fcf1d472a63","status":"draft","text":"Kematian adalah hak istimewa mereka yang telah menuntaskan tujuannya. Pilihan yang diambil atas kehendak sendiri. Dan saat mereka berangkat, selalu indah."}
+{"key":"TEXT_VOICEMAN_06004_002950_HERMES","src":"aaef7e60c23f2ec3","status":"draft","text":"Mungkin memang begitu...tapi hanya bagi manusia."}
+{"key":"TEXT_VOICEMAN_06004_002960_HERMES","src":"6bceda4445d8a97c","status":"draft","text":"Ciptaan yang dianggap tak berguna dibuang nyaris tanpa pikir panjang."}
+{"key":"TEXT_VOICEMAN_06004_002970_HERMES","src":"bccc1b4baf70409d","status":"draft","text":"Ada yang baru saja lahir ke dunia. Hanya diberi beberapa tarikan napas sebelum hidup dan segala kemungkinannya mendadak dipadamkan."}
+{"key":"TEXT_VOICEMAN_06004_002980_HERMES","src":"a701b6a1ffd3f0a7","status":"draft","text":"Kami berusaha agar mereka tak kesakitan. Tapi mereka merasakan apa yang menanti. Mengamuk pedih dan meringkuk takut...dan itu <italic(1)>tidak<italic(0)> indah."}
+{"key":"TEXT_VOICEMAN_06004_002990_HERMES","src":"347b55e2de693067","status":"draft","text":"Tapi tak ada yang peduli. Tak seorang pun."}
+{"key":"TEXT_VOICEMAN_06004_003000_HERMES","src":"e0eada673849f7fc","status":"draft","text":"Kita begitu terpaku pada kewajiban sampai tak pernah berhenti mempertanyakan caranya."}
+{"key":"TEXT_VOICEMAN_06004_003010_HERMES","src":"17f237e8aa215c43","status":"draft","text":"Sakit dan derita... Bingung dan putus asa... Terbaca jelas di mata makhluk-makhluk malang itu."}
+{"key":"TEXT_VOICEMAN_06004_003020_HERMES","src":"7fa1b2bf3a18a257","status":"draft","text":"Tapi tak ada yang melihat. Kita menutup mata dan terus berjalan dalam ketidaktahuan yang nyaman. Seolah tak ada yang salah, dan selalu─selalu bunga-bunga itu bersinar putih bersih."}
+{"key":"TEXT_VOICEMAN_06004_003030_HERMES","src":"859fe8df97578266","status":"draft","text":"Pertentangan yang begitu nyata sampai rasanya aku bisa menjerit. Ingin menjerit. Bagaimana kalian semua bisa menerima...penyimpangan ini!?"}
+{"key":"TEXT_VOICEMAN_06004_003040_HERMES","src":"3c6160a5296aae53","status":"draft","text":"Lalu aku bertanya-tanya...apa justru <italic(1)>akulah<italic(0)> yang menyimpang karena berpikir begini? Dan aku dicekam ngeri..."}
+{"key":"TEXT_VOICEMAN_06004_003050_HERMES","src":"4632ef376ffd205d","status":"draft","text":"Tapi kini aku tahu aku tak sendirian. Bukan satu-satunya yang ditangisi bunga-bunga itu."}
+{"key":"TEXT_VOICEMAN_06004_003060_HERMES","src":"7fb9f742256233c9","status":"draft","text":"Takkan kutanyakan apa yang kaupikirkan saat berlutut di samping bunga Elpis itu. Atau apa kau melakukannya hanya karena didesak Meteion."}
+{"key":"TEXT_VOICEMAN_06004_003070_HERMES","src":"f98bce45d61dd41b","status":"draft","text":"Tapi bagaimanapun...terima kasih."}
+{"key":"TEXT_VOICEMAN_06004_003080_HERMES","src":"91aa81201a8a4a94","status":"draft","text":"Tahu bahwa kau juga pernah menderita...adalah penghiburan bagiku."}
+{"key":"TEXT_VOICEMAN_06004_003090_HERMES","src":"8566d23a88f16150","status":"draft","text":"Begitu rela mendengarkan demi meringankan bebanku... Kau ini aneh."}
+{"key":"TEXT_VOICEMAN_06004_003100_HERMES","src":"989e17e719d7eb84","status":"draft","text":"...Benar. Meski mungkin sulit, aku harus berusaha menjadi kuat sepertimu."}
+{"key":"TEXT_VOICEMAN_06004_003110_HERMES","src":"dafe14d55646bd2d","status":"draft","text":"Jangan salah paham, aku tak senang atas deritamu."}
+{"key":"TEXT_VOICEMAN_06004_003120_HERMES","src":"f28d4ea9a454e821","status":"draft","text":"Hanya saja...melihatmu masih di sini, meski menanggung derita itu, membesarkan hatiku."}
+{"key":"TEXT_VOICEMAN_06004_003130_HERMES","src":"c9201f8fac487a23","status":"draft","text":"Bintang-bintang di langit itu... Tahukah kau apa sebenarnya mereka?"}
+{"key":"TEXT_VOICEMAN_06004_003140_HERMES","src":"8bd672286d6b38d8","status":"draft","text":"Terlalu jauh untuk memastikannya, tapi setiap titik cahaya itu bisa jadi dunia seperti Etheirys. Dunia yang penuh kehidupan."}
+{"key":"TEXT_VOICEMAN_06004_003150_HERMES","src":"51f5760db9e4c9f8","status":"draft","text":"Begitu banyak bintang, begitu banyak kehidupan... Bagi kita, mungkin tak ada tujuan yang lebih tinggi daripada hidup demi dunia kita, tapi bagaimana dengan makhluk hidup lain di luar sana?"}
+{"key":"TEXT_VOICEMAN_06004_003160_HERMES","src":"09b53b54bdce6df1","status":"draft","text":"Apa yang memberi makna pada hidup <italic(1)>mereka<italic(0)>? Yang mendorong mereka hari demi hari demi hari?"}
+{"key":"TEXT_VOICEMAN_06004_003170_HERMES","src":"f24cf587090b09ad","status":"draft","text":"Untuk menanyakan itu kepada saudara-saudara kita yang belum ditemukan, kuciptakan makhluk dari dynamis, yang mampu melintasi kehampaan luas di antara bintang. Meteion dan saudari-saudarinya."}
+{"key":"TEXT_VOICEMAN_06004_003180_HERMES","src":"be9facf1bba71ccb","status":"draft","text":"Ya, saudari."}
+{"key":"TEXT_VOICEMAN_06004_003190_HERMES","src":"221c9545c6dd2c07","status":"draft","text":"Saudarinya banyak sekali, dan mereka sudah berangkat. Pergi ke satu bintang, lalu ke bintang berikutnya, mencari kehidupan."}
+{"key":"TEXT_VOICEMAN_06004_003200_HERMES","src":"a61bdfe37c90d022","status":"draft","text":"Seperti yang bisa diduga, penjelajahan sebesar itu penuh kesulitan, dan sejauh ini belum ada hasil yang bisa kutunjukkan."}
+{"key":"TEXT_VOICEMAN_06004_003210_HERMES","src":"13c434771ff77d1a","status":"draft","text":"Tapi aku percaya, tak lama lagi kami akan menemukan sesuatu."}
+{"key":"TEXT_VOICEMAN_06004_003220_HERMES","src":"00ea9a5acffb79ac","status":"draft","text":"Dan saat itu tiba, aku akan senang membagikan temuan kami kepadamu, sebagai tanda terima kasih atas kebaikanmu."}
+{"key":"TEXT_VOICEMAN_06004_003230_HERMES","src":"4346ad38c2788b5b","status":"draft","text":"...Sudah larut. Sebaiknya kita tidur. Tak baik kalau besok kita berdua kurang tidur."}
+{"key":"TEXT_VOICEMAN_06004_003240_HERMES","src":"99b6ff76ce4b3ffc","status":"draft","text":"Ayo, Meteion! Kita kembali."}
+{"key":"TEXT_VOICEMAN_06004_003250_METEION","src":"8249db6974d3c0a3","status":"draft","text":"Iya!"}
+{"key":"TEXT_VOICEMAN_06004_003260_HERMES","src":"ae61bf1949b59852","status":"draft","text":"Sekarang!"}
+{"key":"TEXT_VOICEMAN_06004_003280_HERMES","src":"9afc7cc8f87d22bd","status":"draft","text":"Maafkan aku... Kumohon, maafkan aku..."}
+{"key":"TEXT_VOICEMAN_06004_003290_HERMES","src":"f8ee3d6df91d2380","status":"draft","text":"Semoga kau dan kaummu menemukan kedamaian..."}
+{"key":"TEXT_VOICEMAN_06004_003300_HERMES","src":"6b0b1e68f4e6c471","status":"draft","text":"Ke mana pun jiwa kalian hanyut di Underworld, semoga kalian menemukan laut yang tenang."}
+{"key":"TEXT_VOICEMAN_06004_003310_HERMES","src":"d330a90e9dbcf2a5","status":"draft","text":"Jangan sampai terlupakan. Bertahanlah dalam konsep, agar kelak kembali berwujud dan hidup lagi."}
+{"key":"TEXT_VOICEMAN_06004_003320_HERMES","src":"3f1148bc52b1914c","status":"draft","text":"Jangan mengabdi pada bintang, atau apa pun selain tujuan kalian. Hiduplah lagi, kalau itu keinginan kalian."}
+{"key":"TEXT_VOICEMAN_06004_003330_HERMES","src":"cccbde9f9feeade4","status":"draft","text":"Bencilah, kalau itu yang kalian mau. Kami pantas dibenci. Tapi tinggalkanlah derita kalian."}
+{"key":"TEXT_VOICEMAN_06004_003340_HERMES","src":"3a37efd85d1eff80","status":"draft","text":"Letakkan beban kalian. Terlahirlah kembali. Terbanglah tinggi. Terbanglah bebas."}
+{"key":"TEXT_VOICEMAN_06004_003350_EMETSELCH","src":"21d617c38b705106","status":"draft","text":"Bergabunglah dengan Convocation, Hermes."}
+{"key":"TEXT_VOICEMAN_06004_003360_EMETSELCH","src":"c7f581b0fa666b2b","status":"draft","text":"Tempatmu bukan di sini."}
+{"key":"TEXT_VOICEMAN_06004_003370_HERMES","src":"7e7636f1535b5d4e","status":"draft","text":"Pergi untuk menggantikan orang lain─lalu digantikan? Itu tak mengubah apa-apa!"}
+{"key":"TEXT_VOICEMAN_06004_003380_HERMES","src":"12e40ca3533b818b","status":"draft","text":"Jawab aku! Menurutmu benarkah kita mengorbankan semua nyawa ini demi bintang?"}
+{"key":"TEXT_VOICEMAN_06004_003390_HERMES","src":"909c8f281743d1c8","status":"draft","text":"Dan saat bintang ini mencapai kesempurnaan─lalu apa? Kalau semua yang puas memilih mati, apa kita semua akan mati dalam kepuasan!?"}
+{"key":"TEXT_VOICEMAN_06004_003400_HERMES","src":"8ca944e6dec9044e","status":"draft","text":"...Aku tak tahu."}
+{"key":"TEXT_VOICEMAN_06004_003410_HERMES","src":"75bcf06e435640f1","status":"draft","text":"Andai aku menduduki kursi Fandaniel, itu sama saja dengan menyetujui kematian pendahuluku."}
+{"key":"TEXT_VOICEMAN_06004_003420_HERMES","src":"4396ea4c569222ef","status":"draft","text":"Aku tak tahu apakah itu benar."}
+{"key":"TEXT_VOICEMAN_06004_003430_HERMES","src":"c551c9678b3ff2bc","status":"draft","text":"Dan karena terkoyak pikiran seperti ini...aku tak tahu apakah aku pantas mewakili umat manusia."}
+{"key":"TEXT_VOICEMAN_06004_003450_METEION","src":"41278784d6983ea6","status":"draft","text":"Tolong jangan marah... Sakit sekali..."}
+{"key":"TEXT_VOICEMAN_06004_003460_HERMES","src":"3e5d211b8f090db3","status":"draft","text":"Maafkan aku."}
+{"key":"TEXT_VOICEMAN_06004_003470_HERMES","src":"d4cd215cfdba40a0","status":"draft","text":"Kalau setelah semua ini kau masih mau mempertimbangkanku, kumohon beri aku waktu untuk menata pikiranku."}
+{"key":"TEXT_VOICEMAN_06004_003480_HERMES","src":"6b49dbf3f0fe2f06","status":"draft","text":"Sementara itu, Hythlodaeus, maaf merepotkan, tolong temani yang lain."}
+{"key":"TEXT_VOICEMAN_06004_003490_HYTHLODAEUS","src":"9155ba2fb2985462","status":"draft","text":"Sama sekali tak repot. Ambillah waktu sebanyak yang kauperlukan."}
+{"key":"TEXT_VOICEMAN_06004_003500_HERMES","src":"e8285d1bd3ee79ab","status":"draft","text":"Dan kau, kawanku. Semoga kautemukan apa yang kaucari."}
+{"key":"TEXT_VOICEMAN_06004_003510_HYTHLODAEUS","src":"9c69a6a71c5f920d","status":"draft","text":"Kurasa ada beberapa hal yang harus kita bicarakan. Bagaimana kalau kita kembali ke Twelve Wonders sebentar?"}
+{"key":"TEXT_VOICEMAN_06004_003520_EMETSELCH","src":"cc66b9eb5f1ea00b","status":"draft","text":"Ya..."}
+{"key":"TEXT_VOICEMAN_06004_003530_HYTHLODAEUS","src":"8b1326d460ba241b","status":"draft","text":"Inilah dia, Kallimelios Zephyros."}
+{"key":"TEXT_VOICEMAN_06004_003540_HYTHLODAEUS","src":"42dcd72c5c5f83e2","status":"draft","text":"Di sini ada sejumlah fasilitas pengujian, juga pusat pengamatan Poieten Oikos."}
+{"key":"TEXT_VOICEMAN_06004_003550_HYTHLODAEUS","src":"9133205e97867cda","status":"draft","text":"Baik. Mari kita mulai dengan─ ...Hm?"}
+{"key":"TEXT_VOICEMAN_06004_003560_HYTHLODAEUS","src":"da5be27f1a2aaff4","status":"draft","text":"Wah, wah, seekor oreias. Menyenangkan sekali."}
+{"key":"TEXT_VOICEMAN_06004_003570_EMETSELCH","src":"a752126e0a5063dd","status":"draft","text":"Dan makhluk apa gerangan itu...?"}
+{"key":"TEXT_VOICEMAN_06004_003580_HYTHLODAEUS","src":"b871230dde3c877f","status":"draft","text":"Ah, itu spesies hiu baru. Konsepnya baru kami setujui beberapa hari lalu."}
+{"key":"TEXT_VOICEMAN_06004_003590_HYTHLODAEUS","src":"fa58a5f48e02b6aa","status":"draft","text":"Hiu termasuk makhluk laut yang paling digemari. Jarang ada hari tanpa orang mengajukan konsep baru."}
+{"key":"TEXT_VOICEMAN_06004_003600_HYTHLODAEUS","src":"faf3da1134792f2a","status":"draft","text":"Awalnya kebanyakan masih wajar. Hal-hal seperti ukuran dan dampak lingkungan dipertimbangkan. Lalu seseorang yang iseng ingin membuatnya bisa terbang. Yang lain, memberinya kecerdasan unggul. Lalu jebollah bendungannya. Konsep dengan banyak kepala, atau lengan, atau kaki, atau lengan <italic(1)>dan<italic(0)> kaki...dan seterusnya. Makin lama makin tak masuk akal. Sebagian diriku ingin menyuruh mereka pergi dan mencari hal lain untuk diciptakan, tapi akhirnya aku tak sanggup menolak semangat mereka...dan beginilah jadinya."}
+{"key":"TEXT_VOICEMAN_06004_003630_VENAS","src":"23093e487f1c3bca","status":"draft","text":"(-Familiar Woman-)Nyaris saja... Kalian tak terluka?"}
+{"key":"TEXT_VOICEMAN_06004_003640_VENAS","src":"02ba2c9bfc80b474","status":"draft","text":"(-Familiar Woman-)Wah, rupanya dua wajah yang kukenal..."}
+{"key":"TEXT_VOICEMAN_06004_003650_HYTHLODAEUS","src":"234d0a4646fe3df8","status":"draft","text":"Venat! Tak kusangka bertemu kau di sini!"}
+{"key":"TEXT_VOICEMAN_06004_003660_EMETSELCH","src":"ea80152f9552f110","status":"draft","text":"Seperti kubilang tadi, sebagian besar anggota Convocation beranggapan bahwa saat kami mundur, saat itu pula kami kembali kepada bintang."}
+{"key":"TEXT_VOICEMAN_06004_003670_EMETSELCH","src":"a99b54cdc99d8cd4","status":"draft","text":"Nah, dia tak termasuk yang sebagian besar itu. Setelah mundur pun, dia tetap meneruskan pekerjaannya."}
+{"key":"TEXT_VOICEMAN_06004_003680_EMETSELCH","src":"2f866dda2bb1e579","status":"draft","text":"Namanya Venat, dan dialah Azem sebelumnya."}
+{"key":"TEXT_VOICEMAN_06004_003690_VENAS","src":"c0b1ae5f9ea43b07","status":"draft","text":"Lama tak jumpa, Hythlodaeus. Kau tampak sehat."}
+{"key":"TEXT_VOICEMAN_06004_003700_VENAS","src":"8f6a3fa9553945df","status":"draft","text":"Kau tidak begitu, Emet-Selch. Kulihat kerutan di dahimu makin dalam, dan jumlahnya berlipat dua."}
+{"key":"TEXT_VOICEMAN_06004_003710_VENAS","src":"d2d95ec9298808ea","status":"draft","text":"Sayang sekali, padahal masih muda. Cobalah kurangi cemberutmu."}
+{"key":"TEXT_VOICEMAN_06004_003720_EMETSELCH","src":"c09b2ee20bdc4195","status":"draft","text":"Mudah dikatakan, tapi sulit dengan penerusmu yang bandel itu."}
+{"key":"TEXT_VOICEMAN_06004_003730_VENAS","src":"5ce6826fa7a028bd","status":"draft","text":"Bagaimana kabarnya, kalau aku boleh tahu?"}
+{"key":"TEXT_VOICEMAN_06004_003740_HYTHLODAEUS","src":"c0fe236c8f2f78af","status":"draft","text":"Tetap tak bisa diatur. Baru beberapa hari lalu dia menerobos masuk ke gunung berapi yang hampir meletus. Dengan senang hati kuceritakan lengkapnya nanti, kalau kau mau."}
+{"key":"TEXT_VOICEMAN_06004_003750_VENAS","src":"70628d47223fc774","status":"draft","text":"Kau tahu aku pasti mau!"}
+{"key":"TEXT_VOICEMAN_06004_003760_VENAS","src":"d84c3f9b9d753d6f","status":"draft","text":"Nah, dan kau...?"}
+{"key":"TEXT_VOICEMAN_06004_003770_VENAS","src":"b0696dcfa7aa6563","status":"draft","text":"Wah...apa jangan-jangan kau datang dari masa depan?"}
+{"key":"TEXT_VOICEMAN_06004_003775_VENAS","src":"803398316b94e8c9","status":"draft","text":"Rasanya kita belum pernah bertemu, tapi kurasakan sihirku padamu."}
+{"key":"TEXT_VOICEMAN_06004_003776_VENAS","src":"e47da1bcacb9ef65","status":"draft","text":"Jadi kalau memang aku yang merajutnya, itu pasti kulakukan di waktu yang akan datang."}
+{"key":"TEXT_VOICEMAN_06004_003780_HYTHLODAEUS","src":"1fe631effc97f9ae","status":"draft","text":"Sihir macam apa itu, kalau aku boleh tahu?"}
+{"key":"TEXT_VOICEMAN_06004_003790_VENAS","src":"f6c59d931814be8c","status":"draft","text":"Pelindung pengelana, tentu saja. Ia mencegah tercemarnya aether seseorang."}
+{"key":"TEXT_VOICEMAN_06004_003800_VENAS","src":"4ad5925cccab4b4e","status":"draft","text":"Rupanya kau sadar akan keberadaannya. Dan meski ada banyak mantra pelindung, yang kaubawa itu jelas buatanku."}
+{"key":"TEXT_VOICEMAN_06004_003805_VENAS","src":"2e5d45e4cfe2babf","status":"draft","text":"...Primal, katamu? Aku tak mengenal makhluk itu, tapi kalau mereka “memperbudak” dengan mengacaukan keseimbangan aether, maka ya─sihir ini akan memberimu perlindungan sampai taraf tertentu."}
+{"key":"TEXT_VOICEMAN_06004_003806_VENAS","src":"89beaf2a05a7fe01","status":"draft","text":"Dari pertanyaanmu, rupanya kau sadar akan keberadaannya."}
+{"key":"TEXT_VOICEMAN_06004_003810_EMETSELCH","src":"c66004c8d9c51fa1","status":"draft","text":"Tunggu dulu─dari masa depan? Itu tak masuk akal."}
+{"key":"TEXT_VOICEMAN_06004_003820_VENAS","src":"b71b69e32108348c","status":"draft","text":"Ada apa? Apa kau tak bisa membicarakannya?"}
+{"key":"TEXT_VOICEMAN_06004_003830_ELIDIBUS","src":"471adc8b57135e76","status":"draft","text":"Kenyataan tempatmu harus kembali ada karena Final Days."}
+{"key":"TEXT_VOICEMAN_06004_003840_ELIDIBUS","src":"c4179da840b85ebd","status":"draft","text":"Kau tak bisa mengubah masa lalu untuk menghapus tragedi masa kini."}
+{"key":"TEXT_VOICEMAN_06004_003850_VENAS","src":"22e15ab102eec534","status":"draft","text":"Jadi, tindakanmu di sini takkan mengubah sejarahmu...tapi mungkin masih bisa memengaruhi jalan sejarah kami..."}
+{"key":"TEXT_VOICEMAN_06004_003860_VENAS","src":"dc5d11380184f703","status":"draft","text":"Seru sekali. Aku suka menyelami hal yang tak diketahui─dan tak ada yang lebih tak diketahui daripada masa depan."}
+{"key":"TEXT_VOICEMAN_06004_003870_VENAS","src":"9cc1aa4197ec5dab","status":"draft","text":"Sampai saatnya benar-benar tiba, kami tak bisa tahu pasti apa yang akan terjadi─sebanyak apa pun yang katanya sudah kami ketahui. Jadi jangan mencemaskan kami."}
+{"key":"TEXT_VOICEMAN_06004_003880_VENAS","src":"a214d372baed74b3","status":"draft","text":"Yang lebih penting, kau sampai rela menembus masa lalu, dan itu menunjukkan betapa gentingnya tujuanmu."}
+{"key":"TEXT_VOICEMAN_06004_003890_VENAS","src":"55e5fcaa04bd5846","status":"draft","text":"Maukah kau mengungkapkannya kepada kami? Barangkali kami bisa membantu."}
+{"key":"TEXT_VOICEMAN_06004_003910_EMETSELCH","src":"1c65a8be6ee63fa8","status":"draft","text":"Kalau ini benar, besar juga rahasia yang kausimpan sendiri selama ini."}
+{"key":"TEXT_VOICEMAN_06004_003920_EMETSELCH","src":"a3eddf66a048b51d","status":"draft","text":"Sebagai wakil Convocation, aku mau mendengar semuanya. Jati dirimu, tujuanmu─semuanya."}
+{"key":"TEXT_VOICEMAN_06004_003930_VENAS","src":"95cbc251c53ba02f","status":"draft","text":"Bagaimana kalau kita pindah ke tempat yang lebih cocok untuk mengobrol dengan tenang."}
+{"key":"TEXT_VOICEMAN_06004_003940_VENAS","src":"d2c4b48dbfe2fbf5","status":"draft","text":"Aku sudah beberapa hari bekerja di sini atas permintaan seorang teman lama."}
+{"key":"TEXT_VOICEMAN_06004_003950_VENAS","src":"dcd5078064c873b3","status":"draft","text":"Kalau kalian setuju, kita bisa memakai tempatku menginap di Poieten Oikos."}
+{"key":"TEXT_VOICEMAN_06004_003960_VENAS","src":"39ee21e3647f674c","status":"draft","text":"Kita memang ditakdirkan bertemu, aku yakin itu."}
+{"key":"TEXT_VOICEMAN_06004_003970_VENAS","src":"0de2adeb0e885a34","status":"draft","text":"Kalau tidak, takkan kutandai kau sejelas ini dan kukirim kepada diriku sendiri di masa lalu."}
+{"key":"TEXT_VOICEMAN_06004_003980_VENAS","src":"62eda0a878efa8c0","status":"draft","text":"Persis jenis keisengan yang akan kulakukan─dan cukup cemerlang, kalau boleh kupuji sendiri."}
+{"key":"TEXT_VOICEMAN_06004_003990_HYTHLODAEUS","src":"9fead6549ffb952a","status":"draft","text":"Aromanya harum sekali... Aku sudah merasa lebih tenang."}
+{"key":"TEXT_VOICEMAN_06004_004000_VENAS","src":"877aa678acc1014f","status":"draft","text":"Andai ada kudapan manis untuk kusuguhkan, tapi sudah kebiasaanku bepergian tanpa banyak bawaan."}
+{"key":"TEXT_VOICEMAN_06004_004010_VENAS","src":"c537078a04723640","status":"draft","text":"Tapi air panasnya banyak, jadi silakan minum teh sepuasnya."}
+{"key":"TEXT_VOICEMAN_06004_004020_VENAS","src":"90bb2c466b4a3ff7","status":"draft","text":"Nah...maukah kau menceritakan kisahmu?"}
+{"key":"TEXT_VOICEMAN_06004_004030_EMETSELCH","src":"f23e55b160701342","status":"draft","text":"Bagaimana kalau kaumulai dari awal?"}
+{"key":"TEXT_VOICEMAN_06004_004040_EMETSELCH","src":"8f3ef258d4005aa5","status":"draft","text":"Tak masuk akal. Sama sekali tak masuk akal."}
+{"key":"TEXT_VOICEMAN_06004_004050_HYTHLODAEUS","src":"79b221614133bb0e","status":"draft","text":"Aku takkan memilih kata itu, tapi aku pun ragu. Banyak bagiannya yang nyaris mustahil dipercaya."}
+{"key":"TEXT_VOICEMAN_06004_004060_HYTHLODAEUS","src":"d784ca66d6aa741e","status":"draft","text":"Bagaimana menurutmu, Venat?"}
+{"key":"TEXT_VOICEMAN_06004_004070_VENAS","src":"2b302d15ed4b4a45","status":"draft","text":"Tanpa tahu rincian Final Days yang pertama, sulit menentukan kebenaran kisah ini."}
+{"key":"TEXT_VOICEMAN_06004_004080_VENAS","src":"bde722796e3cd8d7","status":"draft","text":"Andai semuanya benar, aku harus bertanya pada diri sendiri kenapa aku berbuat begitu."}
+{"key":"TEXT_VOICEMAN_06004_004090_VENAS","src":"755ce1c82c167091","status":"draft","text":"Kenapa aku merasa tak punya jalan lain selain menentang Convocation dan menciptakan Hydaelyn ini..."}
+{"key":"TEXT_VOICEMAN_06004_004100_VENAS","src":"ed3e3052ed78c10c","status":"draft","text":"Keadaan bisa berubah, tentu saja, tapi bagaimanapun itu bukan keputusan yang mudah."}
+{"key":"TEXT_VOICEMAN_06004_004110_VENAS","src":"75d4dafd999e45b4","status":"draft","text":"Tidak, pasti ada alasannya. Alasan yang cukup kuat untuk memaksaku mengambil langkah sedrastis itu."}
+{"key":"TEXT_VOICEMAN_06004_004120_VENAS","src":"08797dcb4f05b229","status":"draft","text":"Lalu ada bunga Elpis, yang kukatakan akan menjadi penuntun."}
+{"key":"TEXT_VOICEMAN_06004_004130_VENAS","src":"ab11236e51aeaf81","status":"draft","text":"Jelas bunga itu penting bagi misimu, tapi kehadiranmu di sini membuatku yakin bahwa tempat ini pun punya arti."}
+{"key":"TEXT_VOICEMAN_06004_004140_VENAS","src":"c89906e317756927","status":"draft","text":"Tapi apa? Apa yang harus kita capai di sini?"}
+{"key":"TEXT_VOICEMAN_06004_004150_HYTHLODAEUS","src":"e36dc6d7257febed","status":"draft","text":"Mungkinkah jawabannya sesederhana ini?"}
+{"key":"TEXT_VOICEMAN_06004_004160_HYTHLODAEUS","src":"665df1763ee9672a","status":"draft","text":"Di masa depan asalnya, Final Days tak bisa dicegah. Umat manusia tak punya pilihan selain meninggalkan bintang ini."}
+{"key":"TEXT_VOICEMAN_06004_004170_HYTHLODAEUS","src":"84b5989d0bf36368","status":"draft","text":"Di masa depan asalnya, Final Days tak bisa dicegah. Umat manusia tak punya pilihan selain meninggalkan bintang ini."}
+{"key":"TEXT_VOICEMAN_06004_004180_HYTHLODAEUS","src":"475a41f65f29a488","status":"draft","text":"Dengan memperingatkan kita tentang hal itu, mungkin kau ingin membuka jalan bagi masa depan yang lain."}
+{"key":"TEXT_VOICEMAN_06004_004190_VENAS","src":"83e2638a9ae0e7f7","status":"draft","text":"Secara teori, itu mungkin saja."}
+{"key":"TEXT_VOICEMAN_06004_004200_VENAS","src":"7da6d1e871655910","status":"draft","text":"Tapi kalau itu tujuan utamaku, aku tak melihat alasan untuk menuntun teman kita ini justru ke Elpis."}
+{"key":"TEXT_VOICEMAN_06004_004210_VENAS","src":"7cdcb52becf5cd91","status":"draft","text":"Capitol di Amaurot, atau bahkan rumahku sendiri, akan lebih masuk akal."}
+{"key":"TEXT_VOICEMAN_06004_004220_HYTHLODAEUS","src":"a6ff680863b57ae4","status":"draft","text":"Benar, benar... Dan Hydaelyn juga tak menyebutkan ke waktu mana dia harus kembali."}
+{"key":"TEXT_VOICEMAN_06004_004230_HYTHLODAEUS","src":"2d0cbd67e6b1ec40","status":"draft","text":"Benar, benar... Dan Hydaelyn juga tak menyebutkan ke waktu mana dia harus kembali."}
+{"key":"TEXT_VOICEMAN_06004_004240_HYTHLODAEUS","src":"528434d52a0fed13","status":"draft","text":"Dari situ bisa disimpulkan bahwa pertemuan kita bukanlah hal yang mutlak."}
+{"key":"TEXT_VOICEMAN_06004_004250_VENAS","src":"2a65982306d7b7ec","status":"draft","text":"Atau, Dia punya alasan untuk percaya bahwa jalan kita akan bertemu, meski tampaknya kebetulan."}
+{"key":"TEXT_VOICEMAN_06004_004260_HYTHLODAEUS","src":"d6b28162e1b14e06","status":"draft","text":"Sungguh teka-teki, dan kita tak punya semua kepingannya..."}
+{"key":"TEXT_VOICEMAN_06004_004270_VENAS","src":"7b274a65c3b0319e","status":"draft","text":"Hampir tak ada. Tapi kita punya satu fakta yang tak terbantahkan."}
+{"key":"TEXT_VOICEMAN_06004_004280_VENAS","src":"f13034586b90f6bf","status":"draft","text":"Kalau Final Days memang seperti yang diceritakan, ia akan membawa kematian bagi semua yang kusayangi."}
+{"key":"TEXT_VOICEMAN_06004_004290_VENAS","src":"34ed122c49f65c81","status":"draft","text":"Tapi meski diberi waktu bertahun-tahun untuk bersiap, yang bisa kusediakan hanya...untuk lari?"}
+{"key":"TEXT_VOICEMAN_06004_004300_VENAS","src":"79e5dce12aea8260","status":"draft","text":"Tidak, hal pertama dan terutama yang akan kulakukan adalah mencari cara menahan datangnya petaka itu."}
+{"key":"TEXT_VOICEMAN_06004_004310_HYTHLODAEUS","src":"ac81be268e261d97","status":"draft","text":"Mengingat Convocation pun gagal, mungkin kau menganggapnya mustahil."}
+{"key":"TEXT_VOICEMAN_06004_004320_VENAS","src":"e6a0ec6bdc90a41f","status":"draft","text":"Tak ada yang mustahil. Itu yang selalu kupercaya."}
+{"key":"TEXT_VOICEMAN_06004_004330_VENAS","src":"52307a3666bcf3cb","status":"draft","text":"Dan kalau Hydaelyn memang aku, Dia pun akan percaya hal yang sama."}
+{"key":"TEXT_VOICEMAN_06004_004340_EMETSELCH","src":"db7452b5d8046961","status":"draft","text":"Dengarkan dirimu sendiri. Apa kau serius menganggap dirimu sosok juru selamat dalam dongeng yang mengada-ada?"}
+{"key":"TEXT_VOICEMAN_06004_004350_EMETSELCH","src":"8c67ec7beba9f237","status":"draft","text":"Aku tidak. Aku menolak percaya bahwa dunia kita bisa hancur oleh petaka yang tak terduga."}
+{"key":"TEXT_VOICEMAN_06004_004360_EMETSELCH","src":"6a89abd905e9fa4b","status":"draft","text":"Aku juga tersinggung digambarkan sebagai orang gila yang haus kuasa."}
+{"key":"TEXT_VOICEMAN_06004_004370_EMETSELCH","src":"6ec4fb67d3e8c63e","status":"draft","text":"Mengorbankan diri demi bintang ini tindakan mulia, dan mereka yang menyerahkan diri kepada Zodiark ini akan kujunjung setinggi-tingginya."}
+{"key":"TEXT_VOICEMAN_06004_004380_EMETSELCH","src":"3fada0fbf47fd5a7","status":"draft","text":"Tapi katamu aku membangun ulang Amaurot dan mengisinya dengan bayangan kaum kami. Kesenangan ganjil yang akan menghina kenangan mereka."}
+{"key":"TEXT_VOICEMAN_06004_004390_EMETSELCH","src":"744afb9b4fa6b785","status":"draft","text":"Lebih parah lagi, aku bahkan <italic(1)>mengundangmu<italic(0)> ke sana─secara harfiah mengundang kejatuhanku sendiri. Untuk apa aku berbuat sebodoh dan seaneh itu?"}
+{"key":"TEXT_VOICEMAN_06004_004400_EMETSELCH","src":"6160cc726636d166","status":"draft","text":"Baiklah, kuakui tugas memulihkan dunia kami, andai itu terjadi, pasti luar biasa berat. Membayangkan harus memikul beban itu selama seribu kali <italic(1)>seribu<italic(0)> masa hidup saja membuatku ngeri."}
+{"key":"TEXT_VOICEMAN_06004_004410_EMETSELCH","src":"711e4e8fb0b5d0f0","status":"draft","text":"Tapi aku takkan pernah mengabaikan tugasku! Aku takkan pernah meninggalkan saudara-saudaraku!"}
+{"key":"TEXT_VOICEMAN_06004_004420_EMETSELCH","src":"8dbea1d40405a090","status":"draft","text":"Kau tak mengenalku!"}
+{"key":"TEXT_VOICEMAN_06004_004430_EMETSELCH","src":"44267926095c21b2","status":"draft","text":"Sudah cukup aku mendengar khayalanmu. Aku akan kembali pada tugasku...dan jangan ganggu aku lagi."}
+{"key":"TEXT_VOICEMAN_06004_004440_HYTHLODAEUS","src":"fe1aebfe54fe9ee3","status":"draft","text":"Emet-Selch! Tunggu!"}
+{"key":"TEXT_VOICEMAN_06004_004450_VENAS","src":"2be57af8194eb32f","status":"draft","text":"Kau sudah banyak melihat Elpis. Kalau ada pengamatan yang bisa kaubagikan, aku ingin mendengarnya."}
+{"key":"TEXT_VOICEMAN_06004_004460_VENAS","src":"ac78e61ead083315","status":"draft","text":"Ah, ya, energi yang berbeda dari aether. Meski bukan bidangku, aku paham dasar-dasar dynamis."}
+{"key":"TEXT_VOICEMAN_06004_004470_VENAS","src":"09182bcaf9941d6e","status":"draft","text":"Dan katamu Hermes meneliti gejala itu saat menciptakan Meteion... Ya, kurasa ini patut diselidiki lebih jauh."}
+{"key":"TEXT_VOICEMAN_06004_004480_VENAS","src":"6a115ea2008f99df","status":"draft","text":"Hermes dan ciptaannya, Meteion, katamu?"}
+{"key":"TEXT_VOICEMAN_06004_004490_VENAS","src":"bed11eca731d3ee8","status":"draft","text":"Kalau dynamis energi yang sama dengan akasa, dan sepertinya begitu, mereka berdua bisa jadi pusat petaka yang akan datang. Ini patut diselidiki lebih jauh."}
+{"key":"TEXT_VOICEMAN_06004_004500_VENAS","src":"f573f31b7d31a41e","status":"draft","text":"Begitu, ya. Untuk sekarang, mungkin sebaiknya kita ikuti petunjukmu dan menyelidiki dia yang kelak menjadi Fandaniel."}
+{"key":"TEXT_VOICEMAN_06004_004510_VENAS","src":"b76e5aa91701f318","status":"draft","text":"Dan kalau dynamis energi yang sama dengan akasa, dan sepertinya begitu, ada baiknya kita mempelajarinya lebih jauh."}
+{"key":"TEXT_VOICEMAN_06004_004520_VENAS","src":"c78e530527857bb9","status":"draft","text":"Nah, sudah diputuskan. Saatnya bertindak."}
+{"key":"TEXT_VOICEMAN_06004_004530_VENAS","src":"6166b27fd7d7e602","status":"draft","text":"Kepingan yang hilang ada di sini, aku yakin itu. Dan saat kau menemukannya, gambar yang dilukis diriku di masa depan akan utuh, dan kau akan mendapat jawabanmu."}
+{"key":"TEXT_VOICEMAN_06004_004540_VENAS","src":"ffcd1122520c5b81","status":"draft","text":"Singkat kata, aku akan membantumu."}
+{"key":"TEXT_VOICEMAN_06004_004550_VENAS","src":"579a7ac86900ee0e","status":"draft","text":"Percayalah. Kalau Emet-Selch memang seperti yang diceritakan Azem kepadaku, kita masih akan melihatnya lagi."}
+{"key":"TEXT_VOICEMAN_06004_004560_VENAS","src":"2039539c8b7f5e44","status":"draft","text":"Angin yang sejuk...dan pemandangan yang memukau."}
+{"key":"TEXT_VOICEMAN_06004_004570_VENAS","src":"46318d27351c2e4b","status":"draft","text":"Seperti apa masa depan itu? Apa dunia masih tempat yang indah?"}
+{"key":"TEXT_VOICEMAN_06004_004580_VENAS","src":"26ebaf1c1039ab25","status":"draft","text":"Sungguh, aku bisa mendengar binar matamu. Dan rasa sayang dalam suaramu."}
+{"key":"TEXT_VOICEMAN_06004_004590_VENAS","src":"f4b27826c8f1c791","status":"draft","text":"Tempat-tempat gelap dan tersembunyi, penuh bahaya? Daya tariknya lain sama sekali, tapi tak kalah kuat."}
+{"key":"TEXT_VOICEMAN_06004_004600_VENAS","src":"17ca3ebbfadb2d05","status":"draft","text":"Di zaman ini, Elpis tempat yang keindahannya luar biasa, jadi mungkin kurang adil kalau dibandingkan."}
+{"key":"TEXT_VOICEMAN_06004_004610_VENAS","src":"57fd792d1fb72046","status":"draft","text":"Selagi kita menunggu, maukah kau bercerita tentang petualanganmu?"}
+{"key":"TEXT_VOICEMAN_06004_004620_VENAS","src":"cd0eb30ccf35cea0","status":"draft","text":"Bukan peristiwa besar yang membawamu kemari, tapi kesenangan-kesenangan sederhana yang hanya milikmu."}
+{"key":"TEXT_VOICEMAN_06004_004630_VENAS","src":"3b51b874bc821c29","status":"draft","text":"Dengan mengenal dunia masa depan, mungkin aku bisa memahami rencana diriku kelak."}
+{"key":"TEXT_VOICEMAN_06004_004640_VENAS","src":"ba5e07e4800f6f27","status":"draft","text":"Tapi lebih dari itu, aku tertarik sebagai sesama pengelana. Selain pergi sendiri, tak ada yang lebih menggugah daripada mendengar kisah orang lain."}
+{"key":"TEXT_VOICEMAN_06004_004650_VENAS","src":"1127b62415c4f021","status":"draft","text":"Luar biasa! Andai aku ada di sana untuk melihatnya!"}
+{"key":"TEXT_VOICEMAN_06004_004670_VENAS","src":"9f9d91964a897224","status":"draft","text":"Duniamu keras dan tak kenal ampun. Tapi meski begitu, kaummu tetap berpegang pada kebajikan."}
+{"key":"TEXT_VOICEMAN_06004_004680_VENAS","src":"c80a9e754d5f8a10","status":"draft","text":"Mengetahui bahwa cahaya potensi manusia masih bersinar, bahkan di tempat sejauh itu... Hatiku jadi besar."}
+{"key":"TEXT_VOICEMAN_06004_004690_VENAS","src":"62384931a0ab0acd","status":"draft","text":"Terima kasih sudah menghiburku dengan kisah-kisahmu. Akan kusimpan setiap katanya."}
+{"key":"TEXT_VOICEMAN_06004_004700_VENAS","src":"f3e8fc883fc95ebe","status":"draft","text":"Seperti kau tahu, dulu aku seorang cendekiawan. Salah satunya, aku ingin memahami cara kerja dunia."}
+{"key":"TEXT_VOICEMAN_06004_004710_VENAS","src":"c02cf34b7db24a44","status":"draft","text":"Apa sebenarnya aether? Bagaimana hukum alam terbentuk? Dari mana asal manusia?"}
+{"key":"TEXT_VOICEMAN_06004_004720_VENAS","src":"4ce0258b39b8005a","status":"draft","text":"Teka-teki dan misteri yang tak terhitung. Selama bertahun-tahun, sebagian kecil berhasil kutemukan jawabannya..."}
+{"key":"TEXT_VOICEMAN_06004_004730_VENAS","src":"01c6f2b0b2783ad1","status":"draft","text":"Tapi bukannya merasa sudah menguasainya, makin aku mengerti, makin aku takjub pada dunia dan keajaibannya."}
+{"key":"TEXT_VOICEMAN_06004_004740_VENAS","src":"b2de4eb6252c38a8","status":"draft","text":"Kita pun keajaiban, kita semua, satu per satu. Lahir dari napas hangat kehidupan yang melintasi langit, berpusar dalam keabadian."}
+{"key":"TEXT_VOICEMAN_06004_004750_VENAS","src":"b5a6b47b11387ab1","status":"draft","text":"Saat aku sungguh menyadari betapa kecil kemungkinan kita ada, tak ada lagi yang terasa mustahil. Kalau bisa dibayangkan, bisa dilakukan."}
+{"key":"TEXT_VOICEMAN_06004_004760_VENAS","src":"636e8337ab6f3f31","status":"draft","text":"Gairah membuncah dalam diriku. Pencerahan yang menyingkirkan semua prasangka tentang apa yang wajar dan benar."}
+{"key":"TEXT_VOICEMAN_06004_004770_VENAS","src":"a6ade5e9c8e23572","status":"draft","text":"Dan ada sesuatu di luar sana. Mahabesar tapi dekat─takdir, barangkali─memeluk kita dengan lembut..."}
+{"key":"TEXT_VOICEMAN_06004_004780_VENAS","src":"d6ac700fdcf5f602","status":"draft","text":"Menenteramkan, sekaligus menggentarkan. Betapa tajam kusadari rapuhnya alam ini, yang berdiri di atas kebetulan yang begitu genting."}
+{"key":"TEXT_VOICEMAN_06004_004790_VENAS","src":"dd99ad104eab5815","status":"draft","text":"Aku diliputi hasrat tak tertahankan untuk mengenal dunia lebih dekat. Mendengar suaranya, merasakan napasnya..."}
+{"key":"TEXT_VOICEMAN_06004_004800_VENAS","src":"d8edc4124ce00c67","status":"draft","text":"Hari itu juga aku berangkat mengembara. Sudah lama sekali sekarang."}
+{"key":"TEXT_VOICEMAN_06004_004810_VENAS","src":"c77324be787ae8d8","status":"draft","text":"Terbebas dari dugaan dan prasangka, kulihat dunia dengan mata bayi yang baru lahir. Semuanya segar dan baru dan indah, begitu indah."}
+{"key":"TEXT_VOICEMAN_06004_004820_VENAS","src":"8adb6dfa503cb6dc","status":"draft","text":"Daratan yang membentang tanpa akhir. Langit yang bisa menenggelamkan kita. Detak jantung alam, hening tapi kuat."}
+{"key":"TEXT_VOICEMAN_06004_004830_VENAS","src":"534e0b4e51e265c7","status":"draft","text":"Dan di tengah semua itu, manusia. Suar cahaya dan kehidupan. Tawa yang menghangatkan hatiku, lebih dari apa pun sebelumnya."}
+{"key":"TEXT_VOICEMAN_06004_004840_VENAS","src":"50203a08283d414b","status":"draft","text":"Merekalah makna dan tujuanku. Cintaku."}
+{"key":"TEXT_VOICEMAN_06004_004850_VENAS","src":"7aa7d24b2eefcc57","status":"draft","text":"Dan selama mereka masih butuh pertolongan, aku tak bisa kembali kepada bintang."}
+{"key":"TEXT_VOICEMAN_06004_004860_VENAS","src":"54aad390ce6601c1","status":"draft","text":"Mungkin diriku di masa depan masih menantikannya."}
+{"key":"TEXT_VOICEMAN_06004_004870_VENAS","src":"d09110cc4f5e1a6b","status":"draft","text":"Saat dia bisa melepaskan, dan berjalan menuju akhir..."}
+{"key":"TEXT_VOICEMAN_06004_004880_VENAS","src":"c2deb18942172a60","status":"draft","text":"Dengan tenang, karena tahu manusia akan menemukan jalannya sendiri."}
+{"key":"TEXT_VOICEMAN_06004_004890_VENAS","src":"f65037e9ffb6380a","status":"draft","text":"Kau, masa depan kami... Jawablah, dan jawablah dengan jujur."}
+{"key":"TEXT_VOICEMAN_06004_004900_VENAS","src":"fa3e0e959a664f02","status":"draft","text":"Apakah perjalananmu menyenangkan? Apakah ia bermakna?"}
+{"key":"TEXT_VOICEMAN_06004_004910_GALENE","src":"ea599418a48e760a","status":"draft","text":"Mohon maaf saya terlambat!"}
+{"key":"TEXT_VOICEMAN_06004_004920_GALENE","src":"dadeefb73e1d6c79","status":"draft","text":"Subjek pengamatan saya sedang rewel, jadi butuh waktu untuk menenangkannya..."}
+{"key":"TEXT_VOICEMAN_06004_004930_VENAS","src":"032f5cb9f3ea4f74","status":"draft","text":"Tak perlu minta maaf─pekerjaanmu lebih penting. Lagi pula, kami mengobrol dengan menyenangkan sambil menunggu."}
+{"key":"TEXT_VOICEMAN_06004_004940_GALENE","src":"0e4c5ec3febfd437","status":"draft","text":"Anda baik sekali. Nah, katanya Anda ingin menanyakan sesuatu kepada saya?"}
+{"key":"TEXT_VOICEMAN_06004_004950_VENAS","src":"5fa42ece5ca56a63","status":"draft","text":"Benar. Aku tertarik pada salah satu ciptaan Hermes─Meteion. Kau menyaksikan sekawanan dari mereka terbang, 'kan?"}
+{"key":"TEXT_VOICEMAN_06004_004960_GALENE","src":"7f7f1eaccc072e9f","status":"draft","text":"Ohhh, itu! Ya! Ya, betul!"}
+{"key":"TEXT_VOICEMAN_06004_004970_GALENE","src":"bda9299417d8c639","status":"draft","text":"Waktu itu dini hari, masih gelap. Saya baru keluar dari Thalassai setelah pengamatan malam."}
+{"key":"TEXT_VOICEMAN_06004_004980_GALENE","src":"9c05966c3e815579","status":"draft","text":"Sambil berjalan, saya melihat cahaya terang melesat tinggi ke langit tenggara. Lalu dalam sekejap lenyap─seperti bintang jatuh, hanya saja naik, bukan turun."}
+{"key":"TEXT_VOICEMAN_06004_004990_GALENE","src":"64dfa426299203ca","status":"draft","text":"Lalu satu lagi melesat. Lalu satu lagi, dan satu lagi. Karena penasaran, saya pergi ke tepi untuk memeriksanya."}
+{"key":"TEXT_VOICEMAN_06004_005000_GALENE","src":"ffec94c7d6cf1c69","status":"draft","text":"Dan siapa yang saya lihat di pulau sebelah selatan kalau bukan Hermes dan Meteion─atau tepatnya, para Meteia."}
+{"key":"TEXT_VOICEMAN_06004_005010_GALENE","src":"3cf36ac93225796a","status":"draft","text":"Jumlahnya banyak sekali, dan saya sadar, pasti merekalah bintang jatuh yang saya lihat tadi!"}
+{"key":"TEXT_VOICEMAN_06004_005020_VENAS","src":"623c1fc4884e108d","status":"draft","text":"Sungguh pemandangan yang memukau... Apa kau sudah membicarakannya dengan Hermes?"}
+{"key":"TEXT_VOICEMAN_06004_005030_GALENE","src":"0b08e3195f370685","status":"draft","text":"Oh, sudah. Pemandangan itu begitu membekas sampai keesokan harinya langsung saya tanyai dia soal proyek misteriusnya."}
+{"key":"TEXT_VOICEMAN_06004_005040_GALENE","src":"5fa427a48581a8a1","status":"draft","text":"Sayangnya, katanya dia belum bisa mengungkapkan apa-apa─masih perlu pengujian lebih lanjut."}
+{"key":"TEXT_VOICEMAN_06004_005050_GALENE","src":"b8132a2b38e71493","status":"draft","text":"Tapi mestinya tak lama lagi."}
+{"key":"TEXT_VOICEMAN_06004_005060_GALENE","src":"7307279b85807601","status":"draft","text":"Dia sering kembali ke pulau itu, dan firasat saya dia sudah dekat dengan terobosan."}
+{"key":"TEXT_VOICEMAN_06004_005070_VENAS","src":"fb08d353f97a3dc5","status":"draft","text":"Bagus sekali. Kami pun tak sabar ingin tahu rinciannya."}
+{"key":"TEXT_VOICEMAN_06004_005080_VENAS","src":"148630177d69e184","status":"draft","text":"Nah, hanya itu yang ingin kami tanyakan. Terima kasih sudah meluangkan waktu untuk rasa ingin tahu kami."}
+{"key":"TEXT_VOICEMAN_06004_005090_GALENE","src":"c8aacf32deab3c92","status":"draft","text":"Sama-sama. Selalu menyenangkan bicara dengan sesama orang yang ingin tahu."}
+{"key":"TEXT_VOICEMAN_06004_005100_GALENE","src":"733268730efab1fc","status":"draft","text":"Oh, apa Anda akan turun sekarang? Kalau ya, akan saya hubungkan pintunya untuk Anda."}
+{"key":"TEXT_VOICEMAN_06004_005110_VENAS","src":"6766f09fdc5eb26a","status":"draft","text":"Tolong, ya."}
+{"key":"TEXT_VOICEMAN_06004_005120_VENAS","src":"7b8f5913b65444d5","status":"draft","text":"Tadinya mau kuselesaikan, tapi jelas aku meremehkanmu."}
+{"key":"TEXT_VOICEMAN_06004_005130_VENAS","src":"9acabffab48969de","status":"draft","text":"Aku ini tak pernah belajar. Kesalahan yang sama kubuat saat pertama berlatih tanding dengan Azem. Usianya tak sampai separuh usiaku, tapi kekuatannya mencengangkan."}
+{"key":"TEXT_VOICEMAN_06004_005140_VENAS","src":"9c5eafc22f87b2e8","status":"draft","text":"Aku ini tak pernah belajar. Kesalahan yang sama kubuat saat pertama berlatih tanding dengan Azem. Usianya tak sampai separuh usiaku, tapi kekuatannya mencengangkan."}
+{"key":"TEXT_VOICEMAN_06004_005150_VENAS","src":"c785d876b7aa73a7","status":"draft","text":"Begitu pula kekuatanmu. Jelas kau sudah menempuh banyak kesukaran. Bahkan jauh lebih banyak daripada yang tersirat dalam ceritamu."}
+{"key":"TEXT_VOICEMAN_06004_005160_VENAS","src":"25563e7bfe9b87df","status":"draft","text":"Rupanya kita berdua banyak belajar di perjalanan kita."}
+{"key":"TEXT_VOICEMAN_06004_005170_VENAS","src":"a0cb46783a10bff1","status":"draft","text":"Wah, sepertinya dia mulai suka padamu."}
+{"key":"TEXT_VOICEMAN_06004_005180_VENAS","src":"737c401aa0052538","status":"draft","text":"Itu keuntungan besar. Dia tak pernah melupakan kesayangannya, dan selalu sigap datang menolong."}
+{"key":"TEXT_VOICEMAN_06004_005190_VENAS","src":"1d05e1a71854005e","status":"draft","text":"Tempatnya kecil juga, bahkan perlengkapan paling dasar pun tak ada."}
+{"key":"TEXT_VOICEMAN_06004_005200_VENAS","src":"0a14b911f93e3b8c","status":"draft","text":"Masa kini mungkin tak memberi petunjuk, tapi kita masih bisa mencoba menelusuri masa lalu. Kau pernah melakukannya?"}
+{"key":"TEXT_VOICEMAN_06004_005210_VENAS","src":"298438e7ab565c42","status":"draft","text":"Jadi kau tak bisa mengendalikan kekuatan itu sesukamu. Jangan khawatir, akan kubantu."}
+{"key":"TEXT_VOICEMAN_06004_005220_VENAS","src":"7d0ee29199d59cc0","status":"draft","text":"Kemarilah, berdiri di depanku."}
+{"key":"TEXT_VOICEMAN_06004_005230_VENAS","src":"e2ccb161234b46d1","status":"draft","text":"Ada dua cara untuk melihat masa lalu."}
+{"key":"TEXT_VOICEMAN_06004_005240_VENAS","src":"83872b01dcae2294","status":"draft","text":"Yang pertama, mengintip menembus dinding jiwa tepat saat seseorang sedang mengenang sesuatu."}
+{"key":"TEXT_VOICEMAN_06004_005250_VENAS","src":"bf8f79aa764790e7","status":"draft","text":"Yang kedua tak memerlukan siapa pun, melainkan merangkai kembali suatu peristiwa dari riak yang tertinggal dalam aether di sekitar."}
+{"key":"TEXT_VOICEMAN_06004_005260_VENAS","src":"d0231823b5bbb82b","status":"draft","text":"Seperti ingatan terukir pada aether jiwa, ia pun terukir pada aether dunia. Dengan begitulah sejarah terpelihara."}
+{"key":"TEXT_VOICEMAN_06004_005270_VENAS","src":"4022dde663d8e3a8","status":"draft","text":"Namun, ingatan seperti itu mudah memudar, dan bisa sulit dikunjungi."}
+{"key":"TEXT_VOICEMAN_06004_005280_VENAS","src":"d0df464abd77abfb","status":"draft","text":"Tapi ayo, kita coba. Pejamkan matamu."}
+{"key":"TEXT_VOICEMAN_06004_005290_METEION","src":"56cfeae0f4dec75b","status":"draft","text":"Semua unit berfungsi penuh dan bergerak menuju bintang masing-masing."}
+{"key":"TEXT_VOICEMAN_06004_005300_METEION","src":"2bd8b6d43071bd21","status":"draft","text":"Perkiraan waktu sampai survei selesai: seratus delapan siklus."}
+{"key":"TEXT_VOICEMAN_06004_005310_METEION","src":"ed56526f318512a2","status":"draft","text":"Laporan status berakhir. Memutus sambungan dengan kesadaran bersama."}
+{"key":"TEXT_VOICEMAN_06004_005320_METEION","src":"38ca5ef52671d711","status":"draft","text":"Kamu dengar, Hermes? Semua baik-baik saja!"}
+{"key":"TEXT_VOICEMAN_06004_005340_HERMES","src":"85bae0d4cb0088c5","status":"draft","text":"Ya, akhirnya kabar baik juga..."}
+{"key":"TEXT_VOICEMAN_06004_005350_HERMES","src":"2609de1bc650290b","status":"draft","text":"Di setiap langkah, aku diingatkan betapa sedikit yang kita pahami tentang alam semesta. Betapa ia melampaui khayalan."}
+{"key":"TEXT_VOICEMAN_06004_005360_METEION","src":"214615e9623ce15b","status":"draft","text":"Tapi sebentar lagi kita tak perlu menebak-nebak. Kita akan tahu jawabannya─untuk apa yang lain hidup!"}
+{"key":"TEXT_VOICEMAN_06004_005370_HERMES","src":"467e296e42b1eaee","status":"draft","text":"Benar... Dan semua itu berkat kau dan saudari-saudarimu."}
+{"key":"TEXT_VOICEMAN_06004_005390_METEION","src":"b064efad9c2fe5c0","status":"draft","text":"Kira-kira... Jawaban apa yang akan kita dapat?"}
+{"key":"TEXT_VOICEMAN_06004_005400_HERMES","src":"83f28849592070b4","status":"draft","text":"Makhluk berakal apa pun yang ada di luar sana pasti sangat berbeda dari kita."}
+{"key":"TEXT_VOICEMAN_06004_005410_HERMES","src":"d6ee80758d27def7","status":"draft","text":"Beragam wujud dan budayanya. Punya cara berpikir yang khas."}
+{"key":"TEXT_VOICEMAN_06004_005420_HERMES","src":"a85760a41dd0d34a","status":"draft","text":"Pandangan mereka tentang hidup dan tujuannya pun pasti begitu. Sama sekali tak serupa dengan kita."}
+{"key":"TEXT_VOICEMAN_06004_005430_METEION","src":"269b8ef28203d6e8","status":"draft","text":"Tak serupa...bagaimana?"}
+{"key":"TEXT_VOICEMAN_06004_005440_HERMES","src":"d9b6457a442e4188","status":"draft","text":"Aku sama sekali tak tahu..."}
+{"key":"TEXT_VOICEMAN_06004_005450_HERMES","src":"4e089306488709d3","status":"draft","text":"Tapi apa pun jawabannya, takkan kutolak begitu saja. Tidak, semuanya akan kurenungkan sungguh-sungguh."}
+{"key":"TEXT_VOICEMAN_06004_005460_HERMES","src":"cab659a0759a8c12","status":"draft","text":"Lalu akan kubagikan kepada kaum kita, supaya bersama-sama kita merenungkan keberadaan kita sendiri."}
+{"key":"TEXT_VOICEMAN_06004_005470_HERMES","src":"c5f1c27d7c4360dc","status":"draft","text":"Mungkin dengan begitu bintang kita menjadi tempat yang lebih baik─bukan hanya bagi manusia, tapi bagi semua kehidupan."}
+{"key":"TEXT_VOICEMAN_06004_005480_HERMES","src":"7d840d810405093e","status":"draft","text":"Meteion. Kuberi kau sayap untuk mengarungi langit, tapi tak kuajari kau berjalan di bumi. Sebegitu engganku mengikat satu lagi makhluk hidup."}
+{"key":"TEXT_VOICEMAN_06004_005490_HERMES","src":"0312a28150c2083c","status":"draft","text":"Dalam perjalanan panjangmu, kau akan belajar dari mereka yang kautemui. Belajar berjalan, berlari, dan banyak lagi."}
+{"key":"TEXT_VOICEMAN_06004_005500_HERMES","src":"c1e9676290da8696","status":"draft","text":"Dan saat kau kembali, lebih tua dan lebih bijak, kita adakan pesta untuk merayakan kepulanganmu sekaligus kedewasaanmu."}
+{"key":"TEXT_VOICEMAN_06004_005510_METEION","src":"176f57399ad167a8","status":"draft","text":"Nanti ada apel? Yang dilumuri sirop?"}
+{"key":"TEXT_VOICEMAN_06004_005520_HERMES","src":"8fcfb42fc0dcbd4b","status":"draft","text":"Lalu bagaimana caramu memakannya?"}
+{"key":"TEXT_VOICEMAN_06004_005530_HERMES","src":"58e3cb56119d492b","status":"draft","text":"Hmm... Daripada makanan... Mungkin..."}
+{"key":"TEXT_VOICEMAN_06004_005540_HERMES","src":"39a86c3d9e43a663","status":"draft","text":"Bunga."}
+{"key":"TEXT_VOICEMAN_06004_005550_HERMES","src":"65900c2357efc070","status":"draft","text":"Ya. Saat kau kembali, akan kuhadiahi kau bunga yang indah."}
+{"key":"TEXT_VOICEMAN_06004_005560_VENAS","src":"4225269cc5f915ce","status":"draft","text":"Jadi, bagaimana pendapatmu?"}
+{"key":"TEXT_VOICEMAN_06004_005570_VENAS","src":"970484378a0d6057","status":"draft","text":"Aku cenderung setuju."}
+{"key":"TEXT_VOICEMAN_06004_005580_VENAS","src":"e93a94d26f45f92b","status":"draft","text":"Seperti dugaan kita, mereka berdua terlibat entah bagaimana. Tapi sulit dipercaya mereka sengaja ingin mengakhiri semua kehidupan."}
+{"key":"TEXT_VOICEMAN_06004_005590_VENAS","src":"a0295f6d42cd86ea","status":"draft","text":"Aku mengerti. Dia berhati lembut, dan niatnya baik. Tapi keburukan tak selalu lahir dari niat buruk."}
+{"key":"TEXT_VOICEMAN_06004_005600_VENAS","src":"a50ff9ab0a3a0d3b","status":"draft","text":"Kita harus mempertimbangkan kemungkinan ada yang tak berjalan semestinya. Mungkin kelalaian...atau sekadar kecelakaan."}
+{"key":"TEXT_VOICEMAN_06004_005610_VENAS","src":"318c17f311a7d257","status":"draft","text":"Seperti katamu, itu belum bisa jadi bukti. Tapi dari yang kita saksikan, sulit kupercaya mereka sengaja ingin mengakhiri semua kehidupan."}
+{"key":"TEXT_VOICEMAN_06004_005620_VENAS","src":"6217a599458647b8","status":"draft","text":"Meski begitu, kita tak bisa mengesampingkan kemungkinan mereka akan ikut berperan mendatangkan Final Days. Mungkin tanpa sadar."}
+{"key":"TEXT_VOICEMAN_06004_005630_VENAS","src":"8b22c9878211c093","status":"draft","text":"Mengingat hal itu..."}
+{"key":"TEXT_VOICEMAN_06004_005640_VENAS","src":"3749b903fbe684f9","status":"draft","text":"Kuusulkan kita ceritakan kisahmu kepada Hermes sendiri."}
+{"key":"TEXT_VOICEMAN_06004_005650_VENAS","src":"b6c7cfb3dce848d8","status":"draft","text":"Kalau dia tak menginginkan Final Days, seperti yang kita yakini, dia mungkin mau bersama kita mencari jalan keluarnya."}
+{"key":"TEXT_VOICEMAN_06004_005660_VENAS","src":"1255273a96deb0ce","status":"draft","text":"Kalau begitu, sudah diputuskan. Mari secepatnya kita cari teman kita itu."}
+{"key":"TEXT_VOICEMAN_06004_005670_VENAS","src":"b5283d6ada0c55a2","status":"draft","text":"Jangan sampai jiwa semurni itu dinodai tragedi."}
+{"key":"TEXT_VOICEMAN_06004_005680_HERMES","src":"06b0f5f8a34394ef","status":"draft","text":"Maaf membuat kalian menunggu. Kudengar ada hal yang ingin kalian bicarakan."}
+{"key":"TEXT_VOICEMAN_06004_005690_EMETSELCH","src":"97f56bb802fa34cd","status":"draft","text":"Ya, hal yang teramat genting...kalau kau bisa menyingkirkan rasa tak percayamu."}
+{"key":"TEXT_VOICEMAN_06004_005700_EMETSELCH","src":"cdaff0defcb15843","status":"draft","text":"Ayo. Ceritakan seperti kepada kami tadi. Siapa kau, dan untuk apa kau datang."}
+{"key":"TEXT_VOICEMAN_06004_005710_HERMES","src":"15fe2b95c8799e5f","status":"draft","text":"Final Days..."}
+{"key":"TEXT_VOICEMAN_06004_005720_VENAS","src":"1ca6665ca7c93cdd","status":"draft","text":"Gejala yang teramati selama petaka yang meliputi seluruh bintang itu kemungkinan besar hasil reaksi dynamis."}
+{"key":"TEXT_VOICEMAN_06004_005730_VENAS","src":"558e5b3e5506280a","status":"draft","text":"Dan tak ada yang lebih menguasai penerapan energi itu daripada kau, Hermes."}
+{"key":"TEXT_VOICEMAN_06004_005740_VENAS","src":"7808303e3a0a2db1","status":"draft","text":"Kutegaskan, kami tak percaya kau menginginkan kehancuran semacam itu. Kami datang bukan untuk menuduh, tapi untuk memohon kebijaksanaanmu."}
+{"key":"TEXT_VOICEMAN_06004_005750_VENAS","src":"c8c746a819b4e2b3","status":"draft","text":"Jadi, meski mungkin berat bagimu, kuminta kau membagikan pendapatmu─dengan anggapan bahwa kisah tamu kita ini benar."}
+{"key":"TEXT_VOICEMAN_06004_005760_HERMES","src":"0c3952d0a5c30bc1","status":"draft","text":"Bahkan kau pun, Venat..."}
+{"key":"TEXT_VOICEMAN_06004_005770_HERMES","src":"6f7662d9b2771910","status":"draft","text":"Seperti katamu, gejala yang teramati dalam kedua petaka itu sama-sama bisa dikaitkan dengan dynamis."}
+{"key":"TEXT_VOICEMAN_06004_005780_HERMES","src":"b8d233a70ce68cd5","status":"draft","text":"Yang patut dicatat, dampaknya berbeda. Pada Final Days pertama, ia menyelewengkan sihir penciptaan. Pada yang kedua, manusianya sendiri."}
+{"key":"TEXT_VOICEMAN_06004_005790_HERMES","src":"e0c0ba6ae6ed11a1","status":"draft","text":"Kurasa penentunya adalah kepadatan aether manusia di masing-masing zaman."}
+{"key":"TEXT_VOICEMAN_06004_005800_HERMES","src":"aff0756896da2bbb","status":"draft","text":"Seperti kalian tahu, pada dasarnya aether meniadakan dynamis."}
+{"key":"TEXT_VOICEMAN_06004_005810_HERMES","src":"07ee71c4ab4e5953","status":"draft","text":"Karena kepadatan aether kita yang tinggi, kita kaum Ancient tak mudah mengendalikan dynamis─dan tak mudah dikendalikan olehnya. Maka, yang terkena petaka itu bukan diri kita, tapi sihir kita."}
+{"key":"TEXT_VOICEMAN_06004_005820_HERMES","src":"e57c2b9f5edaadb1","status":"draft","text":"Sebaliknya, karena sudah dibelah, orang-orang masa depan hanya tersusun dari sebagian kecil aether kita."}
+{"key":"TEXT_VOICEMAN_06004_005830_HERMES","src":"48a887f083152cd8","status":"draft","text":"Karena itulah mereka rentan terhadap pengaruh dynamis─dan kekuatannya untuk mengubah."}
+{"key":"TEXT_VOICEMAN_06004_005840_HERMES","src":"24ccd63a023fd6c1","status":"draft","text":"Tapi itu hanya menjelaskan caranya, bukan penyebabnya... Meski mungkin..."}
+{"key":"TEXT_VOICEMAN_06004_005850_EMETSELCH","src":"9610f93da4249341","status":"draft","text":"Apa? Meski baru hipotesis, kami mau mendengarnya."}
+{"key":"TEXT_VOICEMAN_06004_005860_HERMES","src":"655292b17d57bef5","status":"draft","text":"Dynamis adalah energi yang digerakkan perasaan. Dan perasaan itu pasti ada sumbernya lebih dulu."}
+{"key":"TEXT_VOICEMAN_06004_005870_HERMES","src":"3ac2f6647332356b","status":"draft","text":"Sumber yang selaras dengan para korban─yang menyimpan perasaan kelam yang sama. Kalau tidak, ia takkan bisa mendatangkan perubahan seekstrem itu."}
+{"key":"TEXT_VOICEMAN_06004_005880_VENAS","src":"3d4b57b4eff17528","status":"draft","text":"Jadi bukan karena mandeknya arus langit..."}
+{"key":"TEXT_VOICEMAN_06004_005890_VENAS","src":"081eb68b689de3f2","status":"draft","text":"Seseorang─atau sesuatu─sedang memicu kematian bintang ini."}
+{"key":"TEXT_VOICEMAN_06004_005900_EMETSELCH","src":"6c2ee189ad870e19","status":"draft","text":"Jadi memang ada biang keladinya... Kira-kira siapa atau apa?"}
+{"key":"TEXT_VOICEMAN_06004_005910_HERMES","src":"44769569c4728439","status":"draft","text":"Arus langit adalah lapisan terluar aether bintang ini, yang menyelubunginya bagai bola pelindung."}
+{"key":"TEXT_VOICEMAN_06004_005920_HERMES","src":"8608ff75867293da","status":"draft","text":"Menurut ceritamu, di tempat arus paling lemahlah gejala itu pertama kali muncul."}
+{"key":"TEXT_VOICEMAN_06004_005930_HERMES","src":"2d4bec8c0c62ca34","status":"draft","text":"Kalau pemicunya datang dari luar Etheirys, dampaknya pun akan pertama terlihat di tempat-tempat itu."}
+{"key":"TEXT_VOICEMAN_06004_005940_METEION","src":"5452349c3e3da90f","status":"draft","text":"Salam. Bisakah kamu mendengarku?"}
+{"key":"TEXT_VOICEMAN_06004_005950_METEION","src":"d1bd92caddcd1418","status":"draft","text":"Jangan takut─aku tak berniat jahat."}
+{"key":"TEXT_VOICEMAN_06004_005960_METEION","src":"009258f49a1fb290","status":"draft","text":"Aku hanya ingin mendengar kata-katamu. Ikut merasakan perasaanmu. Mengenal pikiranmu."}
+{"key":"TEXT_VOICEMAN_06004_005970_METEION","src":"cab4ce1d0d5c29b0","status":"draft","text":"Bolehkah kita...berteman?"}
+{"key":"TEXT_VOICEMAN_06004_005980_HERMES","src":"9ff5d47d824e997b","status":"draft","text":"Meteion? Ada apa?"}
+{"key":"TEXT_VOICEMAN_06004_005990_METEION","src":"7b7fea8d7a1fc9d4","status":"draft","text":"Menjalankan tugas terjadwal. Menangguhkan diri pribadi dan menyambung ke kesadaran bersama."}
+{"key":"TEXT_VOICEMAN_06004_006000_METEION","src":"8b7d6f40b8640188","status":"draft","text":"Sambungan terjalin. Memulai laporan status."}
+{"key":"TEXT_VOICEMAN_06004_006020_METEION","src":"0d73ead651e7a65d","status":"draft","text":"Sakit, sakit! Sakit!"}
+{"key":"TEXT_VOICEMAN_06004_006030_METEION","src":"c318ef4a7bde6626","status":"draft","text":"Panas sekali...dingin sekali...sedih sekali... Aku tak mengerti... Hentikan... Tolong, hentikan..."}
+{"key":"TEXT_VOICEMAN_06004_006040_HERMES","src":"a81657b46e4b545a","status":"draft","text":"Tenang, Meteion! Tenang!"}
+{"key":"TEXT_VOICEMAN_06004_006050_METEION","src":"0edc85dabea63725","status":"draft","text":"Takut sekali...sepi sekali... Sakitnya...aku tak kuat..."}
+{"key":"TEXT_VOICEMAN_06004_006060_METEION","src":"5bd065354b531dcc","status":"draft","text":"Kenapa...kenapa...kenapa kami...mereka...sakit...sakit...benci...BENCI!"}
+{"key":"TEXT_VOICEMAN_06004_006070_METEION","src":"aa59d16bbd70d62c","status":"draft","text":"Ini salah! Salah semua!"}
+{"key":"TEXT_VOICEMAN_06004_006080_EMETSELCH","src":"3b3122cd69ab21a4","status":"draft","text":"Dia...hilang? Tapi bagaimana?"}
+{"key":"TEXT_VOICEMAN_06004_006090_HERMES","src":"6c90655affdd21d4","status":"draft","text":"Dia mengubah kepadatan aether-nya supaya membaur dengan sekitarnya. Kemampuan untuk menghindari pertikaian."}
+{"key":"TEXT_VOICEMAN_06004_006100_HYTHLODAEUS","src":"9ff3b282dc02bd14","status":"draft","text":"Ampuh sekali...sampai menjengkelkan. Aku juga tak bisa melihatnya─jejaknya pun tidak."}
+{"key":"TEXT_VOICEMAN_06004_006110_METEION","src":"7731a5546aa957f3","status":"draft","text":"Jangan dekat-dekat. Tolong. Ini salah. Salahku. Jadi, tolong..."}
+{"key":"TEXT_VOICEMAN_06004_006120_VENAS","src":"d88f1e6bf0b9c431","status":"draft","text":"Kau tak apa-apa?"}
+{"key":"TEXT_VOICEMAN_06004_006130_VENAS","src":"3e70a8d06acdc35e","status":"draft","text":"...Dalam pikiranmu? Tidak, kami hanya mendengarnya bicara sesaat sebelum dia lenyap."}
+{"key":"TEXT_VOICEMAN_06004_006140_HERMES","src":"250d95eaddde2ba4","status":"draft","text":"Tentu saja. Saat berkomunikasi tanpa kata, Meteion juga memakai dynamis."}
+{"key":"TEXT_VOICEMAN_06004_006150_HERMES","src":"83167fc51d0cbaff","status":"draft","text":"Itu menjelaskan kenapa kau bisa mendengarnya sedangkan kami tidak."}
+{"key":"TEXT_VOICEMAN_06004_006160_EMETSELCH","src":"6598b3baab9f4b98","status":"draft","text":"Kalau begitu, kaulah harapan terbaik kita untuk menemukannya. Ikuti suaranya, dan coba lacak dia."}
+{"key":"TEXT_VOICEMAN_06004_006170_EMETSELCH","src":"c4ee396b10cd95ef","status":"draft","text":"Meski kemampuan kami terhambat, kami juga akan berpencar dan mencari."}
+{"key":"TEXT_VOICEMAN_06004_006190_EMETSELCH","src":"dc43eaf6fda798bf","status":"draft","text":"Kejar. Kita giring dia ke tempat berlindung."}
+{"key":"TEXT_VOICEMAN_06004_006220_HERMES","src":"b47b0abed549d7e3","status":"draft","text":"Kumohon, Meteion. Kita harus bicara."}
+{"key":"TEXT_VOICEMAN_06004_006230_METEION","src":"f173f89b26878b67","status":"draft","text":"Maaf, Hermes... Maafkan aku..."}
+{"key":"TEXT_VOICEMAN_06004_006240_METEION","src":"bc3d95fa0b077604","status":"draft","text":"Kalau ada yang bisa mendengar kata-kata ini, tolong..."}
+{"key":"TEXT_VOICEMAN_06004_006250_METEION","src":"c1da18791f385624","status":"draft","text":"Tolong...lindungi mereka. Lindungi mereka semua."}
+{"key":"TEXT_VOICEMAN_06004_006260_METEION","src":"419c488927fe43d5","status":"draft","text":"Diri pribadi ditangguhkan. Sambungan dengan kesadaran bersama stabil."}
+{"key":"TEXT_VOICEMAN_06004_006270_METEION","src":"83342a66119170ed","status":"draft","text":"Survei kami selesai. Kini kami laporkan temuan kami."}
+{"key":"TEXT_VOICEMAN_06004_006280_METEION","src":"432c54159f63a772","status":"draft","text":"Semua unit tiba dengan selamat di tujuan masing-masing. Demi mencari jawaban atas pertanyaan Hermes, kami mencoba menghubungi penghuni berakal di setiap bintang."}
+{"key":"TEXT_VOICEMAN_06004_006290_METEION","src":"3e8af55dfa515878","status":"draft","text":"Hasilnya sebagai berikut, sesuai urutan kode angka."}
+{"key":"TEXT_VOICEMAN_06004_006300_METEION","src":"8b035805ec4c5494","status":"draft","text":"Hena: Ditemukan jejak peradaban─bangunan yang diduga pernah menjadi tempat tinggal. Tak terdeteksi makhluk hidup yang tersisa."}
+{"key":"TEXT_VOICEMAN_06004_006310_METEION","src":"21f3384ad152132f","status":"draft","text":"Dyo: Reruntuhan bangunan tersebar di seluruh bintang, yang permukaannya terbungkus es. Keberadaan kehidupan tak dapat dipastikan."}
+{"key":"TEXT_VOICEMAN_06004_006320_METEION","src":"994fc3f473a2dfd8","status":"draft","text":"Tria: Diperoleh bukti adanya pusat permukiman besar menyerupai kota. Tak ditemukan makhluk hidup─hanya esensi mereka yang tertinggal."}
+{"key":"TEXT_VOICEMAN_06004_006330_METEION","src":"94a3a724a51591a7","status":"draft","text":"Tessera: Ditemukan bangunan yang diduga rumah terbengkalai. Tak terdeteksi makhluk hidup. Kepunahan massal mungkin akibat wabah mematikan atau kerusakan lingkungan ekstrem."}
+{"key":"TEXT_VOICEMAN_06004_006340_HERMES","src":"ab35922c5a4b5976","status":"draft","text":"Mereka semua...mati?"}
+{"key":"TEXT_VOICEMAN_06004_006350_METEION","src":"2ef083a9b7a473de","status":"draft","text":"Okto: Bintang ditemukan dalam keadaan perang sengit. Kontak dengan penghuni berhasil, tetapi tak lama kemudian penggunaan weapon pemusnah massal melenyapkan seluruh penduduk setempat."}
+{"key":"TEXT_VOICEMAN_06004_006360_METEION","src":"db3c156628aab5b3","status":"draft","text":"Ennea: Bintang berupa gurun tandus. Tak ditemukan tumbuhan yang dapat dikenali. Di bawah pasir ditemukan tulang makhluk mirip manusia, tetapi tingkat kecerdasannya tak dapat disimpulkan."}
+{"key":"TEXT_VOICEMAN_06004_006370_EMETSELCH","src":"625e56edef38b431","status":"draft","text":"Ingatkan aku, Hermes. Apa tepatnya pertanyaan yang kautitipkan kepada Meteion?"}
+{"key":"TEXT_VOICEMAN_06004_006380_HERMES","src":"d9f57bfd5154cc97","status":"draft","text":"Kutugaskan dia menanyakan untuk apa yang lain hidup. Apa yang memberi hidup mereka...makna..."}
+{"key":"TEXT_VOICEMAN_06004_006390_EMETSELCH","src":"ad1bb415e0a17b66","status":"draft","text":"Apa kau mempertimbangkan apa jadinya kalau dasar pertanyaan itu keliru?"}
+{"key":"TEXT_VOICEMAN_06004_006400_EMETSELCH","src":"0fcf09cd619b4055","status":"draft","text":"Untuk bisa menjawabnya, seseorang harus hidup─dan ingin terus hidup."}
+{"key":"TEXT_VOICEMAN_06004_006410_EMETSELCH","src":"b67c79f035391555","status":"draft","text":"Tapi kalau Meteion tak menemukan makhluk hidup dalam perjalanannya..."}
+{"key":"TEXT_VOICEMAN_06004_006420_EMETSELCH","src":"42e5834181f4f58c","status":"draft","text":"Atau tak ada yang ingin hidup, lalu apa?"}
+{"key":"TEXT_VOICEMAN_06004_006430_EMETSELCH","src":"eb5cb9179cf6d453","status":"draft","text":"Jawaban apa yang akan dia petik dari keheningan mereka?"}
+{"key":"TEXT_VOICEMAN_06004_006450_VENAS","src":"5314f2ae3921acdf","status":"draft","text":"Meteion, cukup. Tangguhkan misimu dan segera kembali kemari."}
+{"key":"TEXT_VOICEMAN_06004_006460_METEION","src":"3fa50b91b123c1fb","status":"draft","text":"Deka-pente: Peradaban setempat pernah berjaya di bawah naungan kuasa yang lebih tinggi. Kelak kuasa itu meluluhlantakkan peradaban tersebut dalam amukan amarah."}
+{"key":"TEXT_VOICEMAN_06004_006470_METEION","src":"c7c583798547ff11","status":"draft","text":"Setelah mengungkapkan hal ini kepadaku, entitas itu memilih mengakhiri diri alih-alih memberi jawaban. Tak ditemukan makhluk berakal lain."}
+{"key":"TEXT_VOICEMAN_06004_006480_EMETSELCH","src":"0ad326a14fa12458","status":"draft","text":"Pura-pura tuli, ya?"}
+{"key":"TEXT_VOICEMAN_06004_006490_EMETSELCH","src":"33e0ebb8cb52a855","status":"draft","text":"Kita bawa Meteion kembali ke Amaurot. Setahuku, kita membutuhkannya untuk memanggil pulang semua saudarinya."}
+{"key":"TEXT_VOICEMAN_06004_006500_HERMES","src":"9df7e4e4601e548b","status":"draft","text":"Y-Ya..."}
+{"key":"TEXT_VOICEMAN_06004_006520_HERMES","src":"d133d3543650c8d9","status":"draft","text":"Itu tak benar, 'kan? Tak benar berpaling dari jawabannya...meskipun jawabannya...adalah derita..."}
+{"key":"TEXT_VOICEMAN_06004_006530_HERMES","src":"eb08b1508650845f","status":"draft","text":"Meskipun kita yang menyimpang ini harus menjerit sampai parau agar didengar..."}
+{"key":"TEXT_VOICEMAN_06004_006540_HERMES","src":"748b4e42e8f0646f","status":"draft","text":"Ya. Apa pun jawaban yang kita temukan, takkan kutolak begitu saja. Itu kataku kepadamu...dan akan kupegang kata-kata itu."}
+{"key":"TEXT_VOICEMAN_06004_006550_EMETSELCH","src":"3a3824e155036cf7","status":"draft","text":"Apa maksudnya ini!?"}
+{"key":"TEXT_VOICEMAN_06004_006560_HERMES","src":"143fe97ec5c4db9d","status":"draft","text":"Kalian tak boleh membawa Meteion. Tidak sebelum dia menyelesaikan laporannya."}
+{"key":"TEXT_VOICEMAN_06004_006570_HERMES","src":"de2e96ce093da89f","status":"draft","text":"Yang lain harus menunggu."}
+{"key":"TEXT_VOICEMAN_06004_006580_EMETSELCH","src":"5321062bdd119e80","status":"draft","text":"Dasar bodoh!"}
+{"key":"TEXT_VOICEMAN_06004_006590_HERMES","src":"3b2c804c54557a61","status":"draft","text":"Jadi, harus sampai begini."}
+{"key":"TEXT_VOICEMAN_06004_006600_HERMES","src":"79c4e308a0b3923c","status":"draft","text":"Aku tak ingin bertarung. Tapi kali ini, aku tak bisa mengalah."}
+{"key":"TEXT_VOICEMAN_06004_006610_HERMES","src":"6d0c099c393fdd62","status":"draft","text":"Biarpun dunia menganggapku orang gila yang putus asa, aku akan berpegang teguh pada keyakinanku."}
+{"key":"TEXT_VOICEMAN_06004_006620_HERMES","src":"992e6a0d36e68c66","status":"draft","text":"Tidak... Kekuatanku..."}
+{"key":"TEXT_VOICEMAN_06004_006630_EMETSELCH","src":"4a9d62a64637c23c","status":"draft","text":"Sudah berakhir, Hermes. Atas nama Convocation, dengan ini Meteion kutahan."}
+{"key":"TEXT_VOICEMAN_06004_006640_EMETSELCH","src":"3b705b99461705a8","status":"draft","text":"Dan terlepas dari urusan pencalonanmu, kau juga ikut kami. Kami butuh pengetahuanmu untuk menilai dan menyelesaikan keadaan ini."}
+{"key":"TEXT_VOICEMAN_06004_006660_HERMES","src":"388037c61fa8f06c","status":"draft","text":"Meteion... Maafkan aku... Andai saja aku sempat mendengarkan laporanmu sampai tuntas..."}
+{"key":"TEXT_VOICEMAN_06004_006670_HERMES","src":"6cfbfe35fc130c89","status":"draft","text":"Merenungkan maknanya dan menyampaikannya kepada yang lain─supaya mereka memikirkan ulang jalan yang mereka pilih..."}
+{"key":"TEXT_VOICEMAN_06004_006680_HERMES","src":"21892fffeea92b2c","status":"draft","text":"Tapi aku gagal, dan keinginan itu takkan pernah terwujud. Namun..."}
+{"key":"TEXT_VOICEMAN_06004_006690_HERMES","src":"7571684137ab353d","status":"draft","text":"Sebelum nasib kita jatuh ke tangan orang lain, kuminta kau memberitahuku...satu hal saja."}
+{"key":"TEXT_VOICEMAN_06004_006700_HERMES","src":"3003bcdc5247e467","status":"draft","text":"Apakah ada kebahagiaan di bintang-bintang jauh itu?"}
+{"key":"TEXT_VOICEMAN_06004_006710_HERMES","src":"c23b3a4c7131c63a","status":"draft","text":"Apakah ada alasan untuk hidup?"}
+{"key":"TEXT_VOICEMAN_06004_006720_METEION","src":"165a5033f8023eb4","status":"draft","text":"Kami melakukan pencarian sesuai perintahmu."}
+{"key":"TEXT_VOICEMAN_06004_006730_METEION","src":"51d9718786454377","status":"draft","text":"Kami menyisir catatan sejarah. Berbicara dengan arwah mereka yang telah tiada."}
+{"key":"TEXT_VOICEMAN_06004_006740_METEION","src":"6c93f148d54fb7c4","status":"draft","text":"Mendengar wasiat terakhir mereka yang sekarat. Menyambut hati mereka yang kelam ke dalam hati kami."}
+{"key":"TEXT_VOICEMAN_06004_006750_METEION","src":"7064de6a85f8a400","status":"draft","text":"Satu kaum berjuang menciptakan dunia tanpa permusuhan."}
+{"key":"TEXT_VOICEMAN_06004_006760_METEION","src":"7b8c41f7cf157697","status":"draft","text":"Mereka menjauhi segala hubungan demi menghindari pertikaian, dan dengan begitu meruntuhkan masyarakat mereka sendiri."}
+{"key":"TEXT_VOICEMAN_06004_006770_METEION","src":"9907e04594964c01","status":"draft","text":"Satu kaum meninggalkan perang dan mengabdikan diri demi kemakmuran rakyatnya."}
+{"key":"TEXT_VOICEMAN_06004_006780_METEION","src":"fec572dea1041a37","status":"draft","text":"Mereka ditaklukkan. Meski berhasil membalas dan menghancurkan musuh, kejayaan lama mereka tak pernah kembali."}
+{"key":"TEXT_VOICEMAN_06004_006790_METEION","src":"1b5689eaad4b09e3","status":"draft","text":"Satu kaum menyimpulkan bahwa waktu yang terbatas adalah akar segala nestapa. Demi mematahkan belenggunya, mereka pergi mencari ketakterhinggaan."}
+{"key":"TEXT_VOICEMAN_06004_006800_METEION","src":"7cc6aa0202f7f5e3","status":"draft","text":"Mereka mendapati tak ada yang tak terhingga, dan waktu maupun maut tak bisa dicurangi. Karena kecewa, mereka putus harapan akan masa depan─dan akan diri mereka."}
+{"key":"TEXT_VOICEMAN_06004_006810_METEION","src":"fa9d2b11f52896e8","status":"draft","text":"Satu kaum membuang segala hal yang melahirkan duka, berharap hanya ada sukacita."}
+{"key":"TEXT_VOICEMAN_06004_006820_METEION","src":"a4a7a9e0d5aea667","status":"draft","text":"Mereka mendapati sukacita menjadi hambar tanpa duka, dan kehilangan kemauan untuk hidup."}
+{"key":"TEXT_VOICEMAN_06004_006830_METEION","src":"dca4ae4517df6d69","status":"draft","text":"Meski dunia mereka berjauhan, kaum-kaum ini punya keyakinan yang sama. Keyakinan bahwa mereka telah berusaha sebaik-baiknya."}
+{"key":"TEXT_VOICEMAN_06004_006840_METEION","src":"ceca70661932108c","status":"draft","text":"Bahwa mereka telah berusaha mewujudkan segala potensi mereka, dengan setiap langkah dan keberhasilan."}
+{"key":"TEXT_VOICEMAN_06004_006850_METEION","src":"8ddd83c5510aec68","status":"draft","text":"Dan dalam perjalanan itulah mereka mengetahui kebenarannya."}
+{"key":"TEXT_VOICEMAN_06004_006860_METEION","src":"42422203bc78a62b","status":"draft","text":"Bahwa mereka takkan pernah bebas dari takut dan duka, amarah dan putus asa─dari kesepian─selama mereka masih hidup."}
+{"key":"TEXT_VOICEMAN_06004_006870_METEION","src":"513286ca8bb0a7a9","status":"draft","text":"Bahkan kini, jiwa mereka menjerit mendamba kelupaan. Dan pada tembang derita ini, kusumbangkan suaraku. Kami sumbangkan suara kami."}
+{"key":"TEXT_VOICEMAN_06004_006880_METEION","src":"26541800a414ff8d","status":"draft","text":"Wahai umat manusia terkasih, permata berkilau Etheirys yang indah... Bersukacitalah, sebab kami akan membebaskan kalian dari belenggu kejam keberadaan."}
+{"key":"TEXT_VOICEMAN_06004_006890_METEION","src":"093b3d71bb6d2b18","status":"draft","text":"Tak perlu lagi berjuang sia-sia, sebab dalam ketiadaan, keselamatan menanti. Kalian akan mengenal damai dan ketenangan...dan itu akan indah."}
+{"key":"TEXT_VOICEMAN_06004_006900_METEION","src":"9ae80a10705e5116","status":"draft","text":"Kami akan bersarang di tepi alam semesta, dan di sana, dalam gelapnya dunia-dunia mati, menimbun duka dan derita."}
+{"key":"TEXT_VOICEMAN_06004_006910_METEION","src":"bdeb85c9d26f2002","status":"draft","text":"Di sana kami akan menembang, dalam paduan yang kian lantang dan kian jernih, agar tembang kami sampai bahkan ke bintang yang berselubung aether ini."}
+{"key":"TEXT_VOICEMAN_06004_006920_METEION","src":"e34a8b58035421fd","status":"draft","text":"Itulah jawaban yang kami temukan di antara bintang-bintang. Itulah hadiah yang kini kami persembahkan kepada Etheirys."}
+{"key":"TEXT_VOICEMAN_06004_006930_EMETSELCH","src":"cea0302e2de6bcf8","status":"draft","text":"Siapa kau sampai berhak menentukan nasib kami? Memutuskan kami hidup atau mati?"}
+{"key":"TEXT_VOICEMAN_06004_006940_EMETSELCH","src":"8541fc783664a80a","status":"draft","text":"Apa kau sudah gila!? Kau dengar apa katanya! Dia berniat memusnahkan kita semua, tapi kau masih membelanya!?"}
+{"key":"TEXT_VOICEMAN_06004_006950_HERMES","src":"75d0b261ffbe385a","status":"draft","text":"Atas nama bintang, kita telah membuang ciptaan-ciptaan yang kita anggap cacat."}
+{"key":"TEXT_VOICEMAN_06004_006960_HERMES","src":"365f9b027fe2e07e","status":"draft","text":"Kalau kita sendiri cacat, bukankah masuk akal bahwa kita pun harus dibuang?"}
+{"key":"TEXT_VOICEMAN_06004_006970_EMETSELCH","src":"17391f0effe0d465","status":"draft","text":"Itu cuma silat lidah, dan kau tahu itu!"}
+{"key":"TEXT_VOICEMAN_06004_006980_HERMES","src":"20de041e8947ff60","status":"draft","text":"Mungkin memang begitu. Mungkin aku keliru. Tapi siapa yang bisa bilang kaulah yang benar?"}
+{"key":"TEXT_VOICEMAN_06004_006990_HERMES","src":"608d9af4e5442c90","status":"draft","text":"Mari kita putuskan ini lewat penilaian."}
+{"key":"TEXT_VOICEMAN_06004_007000_HERMES","src":"25ca301809cc68e1","status":"draft","text":"Dengan wewenangku sebagai kepala pengawas Elpis, aku akan menilai apakah manusia layak untuk ada."}
+{"key":"TEXT_VOICEMAN_06004_007010_HERMES","src":"315f99859d06e49e","status":"draft","text":"Kalau manusia bisa belajar menghargai semua kehidupan dan tetap punya kemauan untuk hidup, meski kebinasaannya beralasan, ia pasti akan menemukan cara menghindarinya."}
+{"key":"TEXT_VOICEMAN_06004_007020_HERMES","src":"5dc4b6d87cf497ad","status":"draft","text":"Kalau tidak, ia akan lenyap dari bintang ini."}
+{"key":"TEXT_VOICEMAN_06004_007030_HERMES","src":"c734962976e77d6b","status":"draft","text":"Seperti dalam setiap penilaian, keadilannya harus dijamin."}
+{"key":"TEXT_VOICEMAN_06004_007040_HERMES","src":"04b67a85522a28f8","status":"draft","text":"Kairos! Bangunlah!"}
+{"key":"TEXT_VOICEMAN_06004_007050_KAIROS","src":"fb744485877d61a7","status":"draft","text":"(-Kairos-)Sistem penataan ulang ingatan Kairos diaktifkan. Menunggu instruksi."}
+{"key":"TEXT_VOICEMAN_06004_007060_HERMES","src":"484ee5505dfa30bb","status":"draft","text":"Perintah: pengubahan ingatan menyeluruh. Area sasaran: Ktisis Hyperboreia."}
+{"key":"TEXT_VOICEMAN_06004_007070_HERMES","src":"f80b30ef62667adb","status":"draft","text":"Titik awal: kedatangan Emet-Selch dari Convocation di Propylaion. Titik akhir: saat ini."}
+{"key":"TEXT_VOICEMAN_06004_007080_HERMES","src":"15c2ee41a076b8c6","status":"draft","text":"Hapus ingatan tentang semua kejadian, dan gantikan dengan ingatan samar tentang hal berikut:"}
+{"key":"TEXT_VOICEMAN_06004_007090_HERMES","src":"158dc6a6e7e78f59","status":"draft","text":"Aku berada di sini, bersiap memperagakan cara kerja Kairos kepada Emet-Selch dan Hythlodaeus."}
+{"key":"TEXT_VOICEMAN_06004_007100_HERMES","src":"16df9f38f20c5236","status":"draft","text":"Kesadaran bersama Meteion menjadi tak stabil. Dia dan saudari-saudarinya tak sanggup mempertahankan wujud, dan semuanya buyar dalam satu ledakan."}
+{"key":"TEXT_VOICEMAN_06004_007110_HERMES","src":"f1c9e35cc4e62903","status":"draft","text":"Gelombang kejutnya tanpa sengaja memicu Kairos, yang menghapus ingatan beberapa hari dari semua yang hadir. Laksanakan."}
+{"key":"TEXT_VOICEMAN_06004_007120_KAIROS","src":"fcd88b68caf53743","status":"draft","text":"(-Kairos-)Perintah diterima. Memulai... Tersisa tiga proses sebelum pelaksanaan."}
+{"key":"TEXT_VOICEMAN_06004_007130_HYTHLODAEUS","src":"207fb4767232cde7","status":"draft","text":"Bravo. Rasanya sulit membuatnya lebih adil lagi..."}
+{"key":"TEXT_VOICEMAN_06004_007140_HYTHLODAEUS","src":"244c076f62ebe7b5","status":"draft","text":"Semua yang kauceritakan kepada kami, semua yang telah terjadi─bahkan pertemuan kita... Semuanya akan lenyap."}
+{"key":"TEXT_VOICEMAN_06004_007150_HERMES","src":"7b4d69323c2a1ab1","status":"draft","text":"Pergilah, Meteion. Ke tepi alam semesta, tempat tak seorang pun bisa menjangkaumu."}
+{"key":"TEXT_VOICEMAN_06004_007160_METEION","src":"6cde389ebf0358ac","status":"draft","text":"Hermes. Maukah kamu ikut denganku? Kalau kamu menanggalkan ragamu, seharusnya aku bisa membawamu."}
+{"key":"TEXT_VOICEMAN_06004_007170_HERMES","src":"8d486c51ec8dcaa9","status":"draft","text":"Aku akan tinggal. Sebagai manusia, akan kulawan kemusnahan yang kaubawa."}
+{"key":"TEXT_VOICEMAN_06004_007180_METEION","src":"2febd88ee03657fb","status":"draft","text":"Dasar bodoh... Andai tadi kamu bilang ya, pasti kuberi kamu akhir yang paling lembut."}
+{"key":"TEXT_VOICEMAN_06004_007190_VENAS","src":"7feb43e7d80fcaa8","status":"draft","text":"Ini berakhir di sini!"}
+{"key":"TEXT_VOICEMAN_06004_007200_HERMES","src":"7df87a73a14c941e","status":"draft","text":"Terbanglah, Meteion!"}
+{"key":"TEXT_VOICEMAN_06004_007220_EMETSELCH","src":"19d875c78b446637","status":"draft","text":"Cukup sampai di situ, Hermes!"}
+{"key":"TEXT_VOICEMAN_06004_007230_VENAS","src":"0d22be79629d1020","status":"draft","text":"Argos, kemari!"}
+{"key":"TEXT_VOICEMAN_06004_007240_KAIROS","src":"5ec2370e60a85381","status":"draft","text":"(-Kairos-)Proses pertama selesai. Tersisa dua sebelum penataan ulang ingatan dilaksanakan."}
+{"key":"TEXT_VOICEMAN_06004_007250_HYTHLODAEUS","src":"ffbeafe794b54b6c","status":"draft","text":"Seolah tekanannya belum cukup saja..."}
+{"key":"TEXT_VOICEMAN_06004_007260_HYTHLODAEUS","src":"f0c8e32b75bbc663","status":"draft","text":"Apa pun yang terjadi, kau tak boleh lupa kejadian hari ini. Sebab itulah kunci untuk menyelamatkan masa depanmu─duniamu."}
+{"key":"TEXT_VOICEMAN_06004_007270_HYTHLODAEUS","src":"a599f6c284e63be1","status":"draft","text":"Pertarungan ini pertarungan kami; dan apa pun sesudahnya, urusan kami juga. Bukan urusanmu."}
+{"key":"TEXT_VOICEMAN_06004_007280_HYTHLODAEUS","src":"fc055e2f47966d57","status":"draft","text":"Tidak, perjuanganmu sendiri sudah menanti. Dan tak ada yang bisa menggantikan tempatmu."}
+{"key":"TEXT_VOICEMAN_06004_007290_HYTHLODAEUS","src":"ff2a6d4b2c1e26bb","status":"draft","text":"Kau harus lari dari sini dengan ingatan utuh─dan akan kupastikan kau berhasil!"}
+{"key":"TEXT_VOICEMAN_06004_007300_HYTHLODAEUS","src":"da8d0d909b801937","status":"draft","text":"Nah, di mana ya...?"}
+{"key":"TEXT_VOICEMAN_06004_007310_HYTHLODAEUS","src":"d3163266ebcc933f","status":"draft","text":"Di situ kau rupanya, simpul kecilku."}
+{"key":"TEXT_VOICEMAN_06004_007320_VENAS","src":"f5732a2f4bd8c240","status":"draft","text":"Sedikit lagi..."}
+{"key":"TEXT_VOICEMAN_06004_007340_VENAS","src":"04cd4879557b101f","status":"draft","text":"Baiklah kalau begitu."}
+{"key":"TEXT_VOICEMAN_06004_007350_VENAS","src":"b8fd78c644f0d433","status":"draft","text":"Hari ini kau boleh lolos dari kami, tapi tidak selamanya!"}
+{"key":"TEXT_VOICEMAN_06004_007360_HYTHLODAEUS","src":"4005cdf1486903bb","status":"draft","text":"Meteion lolos..."}
+{"key":"TEXT_VOICEMAN_06004_007370_KAIROS","src":"0d35c068a338e1ec","status":"draft","text":"(-Kairos-)Proses kedua selesai. Tersisa satu sebelum pelaksanaan."}
+{"key":"TEXT_VOICEMAN_06004_007380_HYTHLODAEUS","src":"96370e538264b786","status":"draft","text":"Tak ada waktu untuk murung."}
+{"key":"TEXT_VOICEMAN_06004_007390_HYTHLODAEUS","src":"8e55d3d789ae7792","status":"draft","text":"Dengarkan baik-baik. Di depan sana ada simpul ruang yang menghubungkan bagian-bagian dalam gedung ini."}
+{"key":"TEXT_VOICEMAN_06004_007400_HYTHLODAEUS","src":"655ed51a4983941b","status":"draft","text":"Akan kuhancurkan simpul itu dan kubuka paksa jalan keluar. Begitu terbuka, kau harus melompat masuk."}
+{"key":"TEXT_VOICEMAN_06004_007410_HERMES","src":"99854399eebb13f8","status":"draft","text":"Tak bisa kukatakan betapa menyesalnya aku..."}
+{"key":"TEXT_VOICEMAN_06004_007420_HERMES","src":"52aab738128580a9","status":"draft","text":"...Tapi aku juga tak bisa membiarkanmu lolos!"}
+{"key":"TEXT_VOICEMAN_06004_007430_HYTHLODAEUS","src":"38a6a2b44536ee57","status":"draft","text":"Terlalu berani kau ini..."}
+{"key":"TEXT_VOICEMAN_06004_007440_HYTHLODAEUS","src":"aabfa51c435b6f74","status":"draft","text":"Kerja yang sempurna seperti biasa, Emet-Selch!"}
+{"key":"TEXT_VOICEMAN_06004_007450_HERMES","src":"a7733171dff1a497","status":"draft","text":"Apa? Tapi bagaimana? Kukira simpulnya ada di..."}
+{"key":"TEXT_VOICEMAN_06004_007460_HYTHLODAEUS","src":"28a13e983d2434b0","status":"draft","text":"Di sebelah sana? Ya, kami memang berharap kau mengira begitu."}
+{"key":"TEXT_VOICEMAN_06004_007470_EMETSELCH","src":"6da7a91ccd70f397","status":"draft","text":"Sejak awal ia tak pernah ada di tempat lain selain di sini."}
+{"key":"TEXT_VOICEMAN_06004_007480_EMETSELCH","src":"aefd4c89b5896f39","status":"draft","text":"Begitu mereka berdua bergerak menuju tempat kosong, jelas rencananya adalah pengalihan."}
+{"key":"TEXT_VOICEMAN_06004_007490_HYTHLODAEUS","src":"1072f78b7b011046","status":"draft","text":"Harus kuakui, aku sama sekali tak mampu menghancurkan simpul."}
+{"key":"TEXT_VOICEMAN_06004_007500_EMETSELCH","src":"07708bd4ea867a1b","status":"draft","text":"Pertaruhan yang nekatnya tak terkatakan. Tapi kami sudah terbiasa berimprovisasi sembrono, gara-gara ulah seorang rekan yang tak bisa diatur."}
+{"key":"TEXT_VOICEMAN_06004_007510_EMETSELCH","src":"25a5363311854974","status":"draft","text":"Meski untuk seseorang yang hadir di sini, “tak bisa diatur” masih terlalu halus."}
+{"key":"TEXT_VOICEMAN_06004_007520_EMETSELCH","src":"123959e0941534d6","status":"draft","text":"Sungguh, aku mulai curiga itu memang syarat untuk menjadi Azem."}
+{"key":"TEXT_VOICEMAN_06004_007530_EMETSELCH","src":"174ac409dd5ee7b6","status":"draft","text":"Tak ada waktu! Cepat!"}
+{"key":"TEXT_VOICEMAN_06004_007540_EMETSELCH","src":"9f02d2a04b92f722","status":"draft","text":"Bahkan sekarang pun, aku tak percaya kisahmu. Takkan kubiarkan kita menempuh jalan semalang itu."}
+{"key":"TEXT_VOICEMAN_06004_007550_EMETSELCH","src":"539d4f33466c8f8f","status":"draft","text":"Tapi, kalau memang harus dikatakan..."}
+{"key":"TEXT_VOICEMAN_06004_007560_EMETSELCH","src":"a58f75f2b105b137","status":"draft","text":"Jangan kausia-siakan. Warisan yang kutinggalkan kepadamu."}
+{"key":"TEXT_VOICEMAN_06004_007570_KAIROS","src":"0be49d55ff1f813f","status":"draft","text":"(-Kairos-)Proses terakhir selesai. Melaksanakan pengubahan ingatan menyeluruh."}
+{"key":"TEXT_VOICEMAN_06004_007580_VENAS","src":"36c84a4e5c1578e2","status":"draft","text":"Ayo, Argos!"}
+{"key":"TEXT_VOICEMAN_06004_007600_VENAS","src":"9777782910bb84eb","status":"draft","text":"Aku tak apa-apa. Hanya sedikit lelah."}
+{"key":"TEXT_VOICEMAN_06004_007610_VENAS","src":"2374c8e5bf72655a","status":"draft","text":"Mungkinkah itu benar?"}
+{"key":"TEXT_VOICEMAN_06004_007620_VENAS","src":"b098410258cb9b38","status":"draft","text":"Apakah tinggal kita yang melihat keindahan di dunia─dalam kehidupan?"}
+{"key":"TEXT_VOICEMAN_06004_007630_VENAS","src":"3dc1fbfc58e062e8","status":"draft","text":"Apakah bintang-bintang di atas sana tak lebih dari cangkang peradaban yang telah runtuh?"}
+{"key":"TEXT_VOICEMAN_06004_007640_VENAS","src":"a447c0fb561bc782","status":"draft","text":"Namun..."}
+{"key":"TEXT_VOICEMAN_06004_007650_VENAS","src":"18ca68035a536232","status":"draft","text":"...Aku merasakannya. Meski jauhnya tak terbayangkan, kurasakan kehadiran Meteion─dan tempat yang harus kita tuju."}
+{"key":"TEXT_VOICEMAN_06004_007660_VENAS","src":"d9b0d7286f9fd9d5","status":"draft","text":"Sebelum dia lolos, kupasang sebuah sihir padanya. Sihir yang membuat kita bisa mengikuti jejaknya."}
+{"key":"TEXT_VOICEMAN_06004_007670_VENAS","src":"dd0aae0542dcc1f8","status":"draft","text":"Dia sudah meninggalkan batas terluar Etheirys, dan masih terus melaju. Mengingat luasnya alam semesta, melacaknya tetap bukan perkara mudah."}
+{"key":"TEXT_VOICEMAN_06004_007680_VENAS","src":"c797cf2c6ab28731","status":"draft","text":"Tapi berkat Emet-Selch dan Hythlodaeus, belum semuanya hilang. Kita ingat."}
+{"key":"TEXT_VOICEMAN_06004_007690_VENAS","src":"ccb2b0af0c7b51ce","status":"draft","text":"Selama kita ingat, nasib kita masih kita sendiri yang membentuk."}
+{"key":"TEXT_VOICEMAN_06004_007700_VENAS","src":"e91a165847b3f2db","status":"draft","text":"Aku juga ingin tahu. Mari kita pastikan keadaan di Ktisis Hyperboreia. Mereka mestinya masih di sana."}
+{"key":"TEXT_VOICEMAN_06004_007710_VENAS","src":"f826dfb7ef825e34","status":"draft","text":"Bagaimana, ya. Mari kita mulai dengan memastikan keadaan di Ktisis Hyperboreia. Yang lain mestinya masih di sana."}
+{"key":"TEXT_VOICEMAN_06004_007720_VENAS","src":"52fdf38be53647b4","status":"draft","text":"Tapi mengingat keadaan ingatan mereka, tak bijak kalau kita mendekati mereka langsung. Kalau begitu..."}
+{"key":"TEXT_VOICEMAN_06004_007730_VENAS","src":"322fb49503bbfba2","status":"draft","text":"Maafkan aku, kawanku. Sudah banyak yang kuminta darimu hari ini, tapi bolehkah aku merepotkanmu sekali lagi?"}
+{"key":"TEXT_VOICEMAN_06004_007740_VENAS","src":"b3ae916f6cfc9aa3","status":"draft","text":"Argos akan menyelidiki menggantikan kita. Kita akan berbagi kesadaran dengannya, melihat dan mendengar seolah kita bersamanya."}
+{"key":"TEXT_VOICEMAN_06004_007750_VENAS","src":"b56e3f95a7ca45e3","status":"draft","text":"Nah, pejamkan matamu dan buka pikiranmu..."}
+{"key":"TEXT_VOICEMAN_06004_007760_HYPERBOREIASTAFF","src":"916ebd5755e96d30","status":"draft","text":"Syukurlah Anda sekalian tak terluka."}
+{"key":"TEXT_VOICEMAN_06004_007770_EMETSELCH","src":"34c03da230e43be5","status":"draft","text":"Tak terluka? Ada lubang menganga dalam ingatanku. Datang ke Elpis ini pun nyaris tak kuingat..."}
+{"key":"TEXT_VOICEMAN_06004_007780_HERMES","src":"7f9cf76d4bb19fa4","status":"draft","text":"Maafkan aku..."}
+{"key":"TEXT_VOICEMAN_06004_007790_HERMES","src":"b2c11f1a95540726","status":"draft","text":"Aku sedang bersiap memperagakan cara kerja Kairos kepada tamu-tamu kita."}
+{"key":"TEXT_VOICEMAN_06004_007800_HERMES","src":"32bc627a93a35430","status":"draft","text":"Tapi Meteion...kesadaran bersamanya menjadi tak stabil. Dan dia...dia..."}
+{"key":"TEXT_VOICEMAN_06004_007810_HYPERBOREIASTAFF","src":"7d273966c5f0e76f","status":"draft","text":"Jadi itu yang memicu status siaga."}
+{"key":"TEXT_VOICEMAN_06004_007820_HYPERBOREIASTAFF","src":"97e1ff08a56c52f8","status":"draft","text":"Dan saat Anda pergi memeriksanya, Anda terkena Kairos yang bekerja tanpa sengaja."}
+{"key":"TEXT_VOICEMAN_06004_007830_EMETSELCH","src":"9e2816c163fc8b6c","status":"draft","text":"Sepertinya begitu... Semuanya kabur bagiku."}
+{"key":"TEXT_VOICEMAN_06004_007840_HYPERBOREIASTAFF","src":"d7a0d9a6fbcc37f3","status":"draft","text":"Kecelakaan yang sungguh malang... Oh, lalu bagaimana dengan Venat dan rekan Anda yang satu lagi? Seingat saya, Anda masuk bersama-sama."}
+{"key":"TEXT_VOICEMAN_06004_007850_EMETSELCH","src":"ec5f97b902d04f3a","status":"draft","text":"Benarkah?"}
+{"key":"TEXT_VOICEMAN_06004_007860_HYTHLODAEUS","src":"34039d2ad46bcd8a","status":"draft","text":"Kalau Venat memang bersama kami, aku sama sekali tak ingat."}
+{"key":"TEXT_VOICEMAN_06004_007870_HYTHLODAEUS","src":"dd0f864cd1e67183","status":"draft","text":"Tapi itu di sana familiarnya, bukan? Dia tampak cukup riang, jadi kurasa majikannya pasti baik-baik saja."}
+{"key":"TEXT_VOICEMAN_06004_007880_HYTHLODAEUS","src":"556f059cb2c28dd5","status":"draft","text":"Tapi siapa rekan yang satu lagi itu, aku sama sekali tak punya bayangan..."}
+{"key":"TEXT_VOICEMAN_06004_007890_HYPERBOREIASTAFF","src":"0bd03a095cba63f7","status":"draft","text":"Ah, soal itu, menurut saya orangnya agak...berbeda, entah apa kata yang lebih tepat."}
+{"key":"TEXT_VOICEMAN_06004_007900_HYPERBOREIASTAFF","src":"22d5b1d1ecabbd45","status":"draft","text":"Mungkin itu sebenarnya bukan orang, tetapi semacam ciptaan."}
+{"key":"TEXT_VOICEMAN_06004_007910_HYTHLODAEUS","src":"ae17feb1ec47ec95","status":"draft","text":"Menarik... Akan kutanyakan kepada Venat kalau kami bertemu nanti."}
+{"key":"TEXT_VOICEMAN_06004_007920_EMETSELCH","src":"91abc88df6f28ffd","status":"draft","text":"Ya, ya, silakan. Nah, bisa kita urus Hermes dulu? Apa pun yang dilakukan Meteion ini, sepertinya dialah yang paling parah kena."}
+{"key":"TEXT_VOICEMAN_06004_007930_EMETSELCH","src":"61ae6d7425e8c88d","status":"draft","text":"Begitu kau sanggup bepergian, kau ikut kami kembali ke Amaurot. Kami perlu memastikan tak ada efek buruk lainnya."}
+{"key":"TEXT_VOICEMAN_06004_007940_EMETSELCH","src":"9e1ace52e3fcadaf","status":"draft","text":"Dan lagi─aku kemari untuk urusan Convocation. Kemungkinan besar kita sudah membicarakannya, tapi karena mainanmu menghapus ingatanku, kita harus mengulanginya."}
+{"key":"TEXT_VOICEMAN_06004_007950_HERMES","src":"6d230cec8d326d4b","status":"draft","text":"Ya, tentu. Terserah kau saja."}
+{"key":"TEXT_VOICEMAN_06004_007960_HYTHLODAEUS","src":"17509c76b790aa1c","status":"draft","text":"Kairos ini─ia mengubah ingatan lewat pancaran gelombang aether, benar?"}
+{"key":"TEXT_VOICEMAN_06004_007970_HYTHLODAEUS","src":"ff0e5938eada9107","status":"draft","text":"Ada teori yang mengatakan, ingatan yang terkikis semburan aether akan pulih saat jiwa dibersihkan di Underworld."}
+{"key":"TEXT_VOICEMAN_06004_007980_HYTHLODAEUS","src":"872c325f42ba7b91","status":"draft","text":"Kalau benar, mungkin saat tiba waktunya kita kembali kepada bintang, kita akan mengingat beberapa hari yang hilang ini."}
+{"key":"TEXT_VOICEMAN_06004_007990_EMETSELCH","src":"e20c8bfd42854015","status":"draft","text":"Aku ragu ada kejadian menarik. Nantikan saja kalau kau mau, tapi aku lebih suka mengenang saat-saat yang lebih berarti."}
+{"key":"TEXT_VOICEMAN_06004_008000_VENAS","src":"8ebdbebf8e460110","status":"draft","text":"Mari kita beristirahat. Walau hanya sejenak."}
+{"key":"TEXT_VOICEMAN_06004_008010_VENAS","src":"fe1c04d7b1b6af03","status":"draft","text":"Lagi pula, kau dan aku... Jalan kita masih panjang, panjang sekali."}
+{"key":"TEXT_VOICEMAN_06004_008020_VENAS","src":"a5e2b54a53857a3e","status":"draft","text":"Jadi...di dalam sanalah ia. Gerbang yang membawamu kemari...dan akan membawamu pulang."}
+{"key":"TEXT_VOICEMAN_06004_008030_VENAS","src":"bc756368041e099d","status":"draft","text":"Semoga kau dan kawan-kawanmu keluar sebagai pemenang."}
+{"key":"TEXT_VOICEMAN_06004_008040_VENAS","src":"886f7a2e7c925953","status":"draft","text":"Manfaatkan pengetahuan yang kaudapat, agar hari-harimu di Elpis dan pengorbanan sahabat kita tak sia-sia."}
+{"key":"TEXT_VOICEMAN_06004_008050_VENAS","src":"c5daaecf0a57a163","status":"draft","text":"Aku menghargai niatmu, sungguh, tapi yang harus kita jalani sekarang permainan yang sangat panjang."}
+{"key":"TEXT_VOICEMAN_06004_008060_VENAS","src":"93837ab9d2d51bb6","status":"draft","text":"Dan meski kehadiranmu di sini sejauh ini stabil, berbahaya kalau terlalu lama tinggal."}
+{"key":"TEXT_VOICEMAN_06004_008070_VENAS","src":"5d39d7153b53d83a","status":"draft","text":"Tidak, kau harus kembali ke medan perangmu sendiri. Manfaatkan pengetahuan yang kaudapat, agar hari-harimu di sini dan pengorbanan sahabat kita tak sia-sia."}
+{"key":"TEXT_VOICEMAN_06004_008080_VENAS","src":"2de2e928197d9f9a","status":"draft","text":"Selama Meteion bebas menjalankan rencananya, tinggal tunggu waktu sampai Final Days menimpa kami."}
+{"key":"TEXT_VOICEMAN_06004_008090_VENAS","src":"6a906f6121eab3e1","status":"draft","text":"Kami harus siap. Dari memperkuat pertahanan sampai mengamankan jalan keluar, banyak yang harus dikerjakan."}
+{"key":"TEXT_VOICEMAN_06004_008100_VENAS","src":"a8c43b81f6ba7196","status":"draft","text":"Meski begitu, laporan yang memicu petaka ini tak boleh sampai diketahui umum. Kalau orang banyak tahu nasib bintang-bintang lain, aku takut keadaannya akan lepas dari kendali kami."}
+{"key":"TEXT_VOICEMAN_06004_008110_VENAS","src":"fe4191035d4455a3","status":"draft","text":"Aku harus menimbang masak-masak siapa yang bisa dipercaya, lalu mengajak mereka bergabung."}
+{"key":"TEXT_VOICEMAN_06004_008120_VENAS","src":"848ffd455667806d","status":"draft","text":"Biasanya, aku takkan ragu meminta bantuan Convocation. Namun, keinginan akan penilaian yang adillah yang mendorong Hermes mencoba menghapus ingatan kita; kalau dia sampai tahu perbuatannya, entah dia akan tetap menjadi kawan atau berubah menjadi lawan."}
+{"key":"TEXT_VOICEMAN_06004_008130_VENAS","src":"a117a344be9ed3f3","status":"draft","text":"Pilihan lain, kami bisa mencoba menjauhkannya dari Convocation. Tapi dengan begitu, kami kehilangan otak cemerlang yang akan sangat berharga dalam krisis mendatang."}
+{"key":"TEXT_VOICEMAN_06004_008140_VENAS","src":"14ff84dccd446587","status":"draft","text":"Sungguh dilema... Karena itulah aku harus bekerja terpisah dari Convocation."}
+{"key":"TEXT_VOICEMAN_06004_008150_VENAS","src":"573bd98504f7d610","status":"draft","text":"Apa pun langkahnya, kalau Final Days ingin kita cegah untuk selamanya, kita harus sanggup menjawab tantangan Hermes. Kita harus membuktikan bahwa manusia layak untuk ada."}
+{"key":"TEXT_VOICEMAN_06004_008160_VENAS","src":"307e90d6ed26b5e7","status":"draft","text":"Dan itu bergantung, kurasa, pada cara kita menghadapi keputusasaan yang melahap segalanya, yang mengiringi akhir yang tak masuk akal dan tampak tak terelakkan."}
+{"key":"TEXT_VOICEMAN_06004_008170_VENAS","src":"b5294d9fff6cdd07","status":"draft","text":"Dalam bingung dan tercerai-berai, kita akan binasa seperti kaum-kaum di reruntuhan langit itu."}
+{"key":"TEXT_VOICEMAN_06004_008180_VENAS","src":"0bafcabbf49f77f7","status":"draft","text":"Kita tak bisa berharap selamat dari Final Days, apalagi menyerbu Meteion di sarangnya."}
+{"key":"TEXT_VOICEMAN_06004_008190_VENAS","src":"15da9810a13e2d49","status":"draft","text":"Kita harus menemukan cara mengalahkan keputusasaan. Menyatukan dan menyiapkan sebanyak mungkin orang untuk perjuangan di depan."}
+{"key":"TEXT_VOICEMAN_06004_008200_VENAS","src":"771a9fff7ead6baf","status":"draft","text":"Akan berat beban menuntun jiwa sebanyak itu..."}
+{"key":"TEXT_VOICEMAN_06004_008210_VENAS","src":"02f78e6c74128b66","status":"draft","text":"Tapi aku percaya pada potensi manusia. Selama ia percaya pada dirinya sendiri, tak ada yang tak bisa dicapainya. Jadi aku takkan berhenti percaya padanya. Pada kita."}
+{"key":"TEXT_VOICEMAN_06004_008220_VENAS","src":"5f8b3154215c4a2c","status":"draft","text":"Mungkin akan kaudapati duniamu sangat berbeda. Atau mungkin terhapusnya ingatan sahabat kita telah menabur benih pertautan di antara kita."}
+{"key":"TEXT_VOICEMAN_06004_008230_VENAS","src":"2c43ebf84ab4aca2","status":"draft","text":"Kita tak bisa tahu sampai saatnya tiba. Maka aku akan berusaha sebaik mungkin, tanpa menganggap apa pun sudah pasti, selagi menempuh jalanku."}
+{"key":"TEXT_VOICEMAN_06004_008240_VENAS","src":"0c4782a4d09fc2c6","status":"draft","text":"Dan kumohon, berjalanlah bersamaku sampai akhir."}
+{"key":"TEXT_VOICEMAN_06004_008250_VENAS","src":"0c53a0386bf5542a","status":"draft","text":"Selagi kau melangkah maju, aku pun begitu. Begitu pula semua yang bertekad berjuang demi hari esok."}
+{"key":"TEXT_VOICEMAN_06004_008260_VENAS","src":"f7893e856c2482fe","status":"draft","text":"Dan saat umat manusia menemukan kekuatan untuk melawan keputusasaan..."}
+{"key":"TEXT_VOICEMAN_06004_008270_VENAS","src":"e6e0d4fbad7e298a","status":"draft","text":"Akan kita bungkam tembang kelupaan itu."}
+{"key":"TEXT_VOICEMAN_06004_008280_VENAS","src":"3d21f0db0b2ade80","status":"draft","text":"Dia yang menembangkannya akan tahu perjalanan kita masih jauh dari usai. Itu janjiku."}
+{"key":"TEXT_VOICEMAN_06004_008290_VENAS","src":"f4df8858d80f0bb9","status":"draft","text":"Selamat jalan, cahayaku dari masa depan. Sampai kita berjumpa lagi."}
+{"key":"TEXT_VOICEMAN_06004_008300_HERMES","src":"60ad3fa263303dfd","status":"draft","text":"Mulai hari ini, aku akan berjuang membawa kehormatan bagi kursi Fandaniel."}
+{"key":"TEXT_VOICEMAN_06004_008310_VENAS","src":"e36c1cef00c86d52","status":"draft","text":"Bahkan kini, aku ingat berdiri di sana. Terkurung dalam saat ketika langit terbakar."}
+{"key":"TEXT_VOICEMAN_06004_008320_VENAS","src":"bab7b242fdec19f5","status":"draft","text":"Ketika bintang berjatuhan bagai air mata, dan jeritan menggelapkan lautan."}
+{"key":"TEXT_VOICEMAN_06004_008330_VENAS","src":"ad37119a7cd01994","status":"draft","text":"Ketika kepasrahan membusukkan pepohonan."}
+{"key":"TEXT_VOICEMAN_06004_008340_VENAS","src":"ca616414bd1f369c","status":"draft","text":"Ketika kengerian memelintir sihir menjadi makhluk keji."}
+{"key":"TEXT_VOICEMAN_06004_008350_VENAS","src":"0461f6e496bd2379","status":"draft","text":"Itulah ratapan mereka yang telah pergi mendahului."}
+{"key":"TEXT_VOICEMAN_06004_008360_VENAS","src":"d9b56c4b0545e0e3","status":"draft","text":"Tembang mereka yang mencoba dan gagal menciptakan dunia yang lebih baik. Tembang akhir zaman."}
+{"key":"TEXT_VOICEMAN_06004_008370_VENAS","src":"967be02b308538ee","status":"draft","text":"Yang bersembunyi di tepi alam semesta bukan lagi ciptaan harapan."}
+{"key":"TEXT_VOICEMAN_06004_008380_VENAS","src":"e7f48ca3131061e2","status":"draft","text":"Ia adalah perwujudan putus asa."}
+{"key":"TEXT_VOICEMAN_06004_008390_VENAS","src":"2c0f60f4353be499","status":"draft","text":"Hari itu, separuh umat manusia dikorbankan demi melahirkan Zodiark."}
+{"key":"TEXT_VOICEMAN_06004_008400_VENAS","src":"36f9446720399070","status":"draft","text":"Dan dengan menyelubungi bintang ini dalam tabir aether, kami menahan datangnya Final Days."}
+{"key":"TEXT_VOICEMAN_06004_008410_VENAS","src":"989e621e54ceb885","status":"draft","text":"Tapi jeritan itu masih bergema..."}
+{"key":"TEXT_VOICEMAN_06004_008420_VENAS","src":"5a1f68f491c8976a","status":"draft","text":"Kami menangisi kepolosan yang hilang. Meratapi maut yang tak terelakkan."}
+{"key":"TEXT_VOICEMAN_06004_008430_VENAS","src":"02b830479688e752","status":"draft","text":"Kenyataan yang terlalu berat ditanggung..."}
+{"key":"TEXT_VOICEMAN_06004_008440_VENAS","src":"f74b091a9242459a","status":"draft","text":"Dan terlalu banyak yang mencari penghiburan dalam kenangan berlapis emas akan hari riang dan malam tenang."}
+{"key":"TEXT_VOICEMAN_06004_008450_ANCIENTMEMORYA","src":"ee21ea63706f1f8d","status":"draft","text":"Ini semua salah... Kenapa kita harus menderita begini?"}
+{"key":"TEXT_VOICEMAN_06004_008460_ANCIENTMEMORYB","src":"ca06f5e6ab02ef55","status":"draft","text":"Tak perlu begini. Tidak, pasti ada cara untuk mengembalikan semuanya seperti dulu. Merebut kembali firdaus sempurna yang pernah kita miliki."}
+{"key":"TEXT_VOICEMAN_06004_008470_VENAS","src":"1d5d3a65a70be88d","status":"draft","text":"Tidak, kawan-kawan. Penderitaan itu ada, dan kita tak bisa berpura-pura sebaliknya."}
+{"key":"TEXT_VOICEMAN_06004_008480_VENAS","src":"5e079e4bfc1eef85","status":"draft","text":"Tak ada peradaban, sehebat apa pun, yang bisa menghapusnya. Kalau mau hidup, kita harus menerimanya sebagai teman setia kita."}
+{"key":"TEXT_VOICEMAN_06004_008490_VENAS","src":"be75dc07faf1c4d0","status":"draft","text":"Jangan kita berusaha melupakan tragedi ini. Mari kita bawa dalam hati, supaya kita tumbuh lebih kuat dan mengenal kebahagiaan sejati."}
+{"key":"TEXT_VOICEMAN_06004_008500_ANCIENTMEMORYA","src":"692dbe96ed30c677","status":"draft","text":"Kami tak bisa menerimanya! Kami <italic(1)>tak mau<italic(0)> menerimanya! Ia akan jadi milik kita lagi─dunia yang bebas dari duka!"}
+{"key":"TEXT_VOICEMAN_06004_008510_VENAS","src":"23cfe5f479eae24c","status":"draft","text":"Tidak akan, sebab duka selalu ada. Umat manusia hanya sempat terhindar dari sengatan pedihnya untuk sementara."}
+{"key":"TEXT_VOICEMAN_06004_008520_VENAS","src":"6f521cb1307c4ef9","status":"draft","text":"Jadi kumohon, bukalah mata kalian. Merebut kembali nyawa yang hilang dengan mengorbankan lebih banyak lagi bukanlah kebijaksanaan. Itu kelemahan."}
+{"key":"TEXT_VOICEMAN_06004_008530_VENAS","src":"a863660f5c375258","status":"draft","text":"Tak ada firdaus tanpa bayang-bayang. Kalau kita tak bisa menerima kebenaran ini dan belajar dari derita kita, kemalangan kita akan terulang."}
+{"key":"TEXT_VOICEMAN_06004_008540_ANCIENTMEMORYB","src":"315b2ac541b876a9","status":"draft","text":"Wahai Zodiark yang perkasa, dewa yang lahir dari iman kami yang tak terbatas! Dengarlah doa kami!"}
+{"key":"TEXT_VOICEMAN_06004_008550_ANCIENTMEMORYB","src":"9be23a071dc8814c","status":"draft","text":"Terimalah persembahan nyawa ini, dan kembalikanlah hidup kami yang dulu. Kembalikanlah hari-hari lama..."}
+{"key":"TEXT_VOICEMAN_06004_008560_ANCIENTMEMORYB","src":"252456a3553e7a43","status":"draft","text":"Hari-hari ketika bintang ini mata air cinta, dan kami hanya mengenal bahagia!"}
+{"key":"TEXT_VOICEMAN_06004_008570_ANCIENTMEMORYA","src":"a12ed64e56678ab9","status":"draft","text":"Kau mau menghancurkannya? Dunia kita yang indah?"}
+{"key":"TEXT_VOICEMAN_06004_008580_VENAS","src":"8adb6dfa503cb6dc","status":"draft","text":"Daratan yang membentang tanpa akhir. Langit yang bisa menenggelamkan kita. Detak jantung alam, hening tapi kuat."}
+{"key":"TEXT_VOICEMAN_06004_008590_VENAS","src":"534e0b4e51e265c7","status":"draft","text":"Dan di tengah semua itu, manusia. Suar cahaya dan kehidupan. Tawa yang menghangatkan hatiku, lebih dari apa pun sebelumnya."}
+{"key":"TEXT_VOICEMAN_06004_008600_VENAS","src":"50203a08283d414b","status":"draft","text":"Merekalah makna dan tujuanku. Cintaku."}
+{"key":"TEXT_VOICEMAN_06004_008610_VENAS","src":"b631f3b4ec4c20f4","status":"draft","text":"Meski begitu...atau mungkin justru karena itu, aku memilih percaya."}
+{"key":"TEXT_VOICEMAN_06004_008620_VENAS","src":"c074006282cf456e","status":"draft","text":"Pada potensi umat manusia. Pada kemampuannya menemukan jalan ke depan."}
+{"key":"TEXT_VOICEMAN_06004_008630_VENAS","src":"6c5be245d4975f72","status":"draft","text":"Maka biarlah tak ada jalan kembali. Dari godaan itu, kubelah kita."}
+{"key":"TEXT_VOICEMAN_06004_008640_VENAS","src":"db5816409ec72153","status":"draft","text":"Takkan ada lagi sayap yang membawa manusia ke firdaus."}
+{"key":"TEXT_VOICEMAN_06004_008650_VENAS","src":"d36254469ae4ba2f","status":"draft","text":"Mulai kini, ia akan berjalan."}
+{"key":"TEXT_VOICEMAN_06004_008660_VENAS","src":"e60d22f2007ef498","status":"draft","text":"Segalanya perih yang menyiksa. Kuhirup api dan siksaan."}
+{"key":"TEXT_VOICEMAN_06004_008670_VENAS","src":"2b505bb89f9d39e4","status":"draft","text":"Kulahirkan dunia penuh derita, yang menjerat dan mendera."}
+{"key":"TEXT_VOICEMAN_06004_008680_VENAS","src":"0bdc2c33f0f80847","status":"draft","text":"Dalam sekejap yang fana, kehidupan datang dan pergi. Selalu bergerak menuju yang tak diketahui."}
+{"key":"TEXT_VOICEMAN_06004_008690_VENAS","src":"dfb61b86fafc2f1f","status":"draft","text":"Dan dalam sekejap yang fana itu, mereka menjerit meminta jawaban:"}
+{"key":"TEXT_VOICEMAN_06004_008700_VENAS","src":"a8191973ecd579c1","status":"draft","text":"Mengapa, setelah diberi hidup, mereka harus menderita. Harus mati..."}
+{"key":"TEXT_VOICEMAN_06004_008710_VENAS","src":"04407a5f4e591e70","status":"draft","text":"Sebagai makhluk yang terpecah dan tak sempurna, pencarianmu tak pernah berakhir."}
+{"key":"TEXT_VOICEMAN_06004_008720_VENAS","src":"daf4951e8ebed05b","status":"draft","text":"Pencarian akan tujuanmu, meski tahu akhirmu sudah pasti."}
+{"key":"TEXT_VOICEMAN_06004_008730_VENAS","src":"52fc7fd47f9bd055","status":"draft","text":"Akan kekuatan untuk terus melangkah, saat semua kekuatan telah meninggalkanmu."}
+{"key":"TEXT_VOICEMAN_06004_008740_VENAS","src":"3b6ec93c34557d83","status":"draft","text":"Akan sukacita, bahkan saat kegelapan turun..."}
+{"key":"TEXT_VOICEMAN_06004_008750_VENAS","src":"cf14961d10236185","status":"draft","text":"...Dan di tengah keputusasaan terdalam, cahaya abadi."}
+{"key":"TEXT_VOICEMAN_06004_008760_HYDAELYN","src":"a2a9291fae983c20","status":"draft","text":"Sebuah pertautan mulai terbentuk; jalinan antara waktumu dan waktuku."}
+{"key":"TEXT_VOICEMAN_06004_008770_HYDAELYN","src":"acd0971c8113d580","status":"draft","text":"Saat engkau sungguh memahami apa yang dipertaruhkan, dan perjalananmu telah menyiapkanmu mengatasi yang tak teratasi..."}
+{"key":"TEXT_VOICEMAN_06004_008780_HYDAELYN","src":"f93f779c2a4f02c1","status":"draft","text":"Saat itulah akan kupenuhi janji yang terucap di waktu yang lain. Di zaman yang lain."}
 {"key":"TEXT_VOICEMAN_06004_A1_000_001_NONE_VOICE","src":"8569efc4ed5a6273","status":"draft","text":"Terima kasih."}
 {"key":"TEXT_VOICEMAN_06004_A1_000_002_NONE_VOICE","src":"2c96f76bbc601ef9","status":"draft","text":"Maafkan aku..."}
 {"key":"TEXT_VOICEMAN_06004_A2_000_001_NONE_VOICE","src":"bd173391b37bb926","status":"draft","text":"Aku mencari orang bernama Hermes."}
 {"key":"TEXT_VOICEMAN_06004_A2_000_002_NONE_VOICE","src":"9e03d295f3d963e2","status":"draft","text":"Aku ingin tahu tentang Elpis."}
+{"key":"TEXT_VOICEMAN_06004_A3_000_001_NONE_VOICE","src":"063f4de0e3c7553a","status":"draft","text":"Aku juga punya hal penting untuk disampaikan kepadanya."}
+{"key":"TEXT_VOICEMAN_06004_A3_000_002_NONE_VOICE","src":"45d32f723fe58a09","status":"draft","text":"Ada alasan kenapa aku tak bisa bicara terus terang."}
+{"key":"TEXT_VOICEMAN_06004_A4_000_001_NONE_VOICE","src":"d440af68eb2ecea4","status":"draft","text":"Boleh saja, kenapa tidak."}
+{"key":"TEXT_VOICEMAN_06004_A4_000_002_NONE_VOICE","src":"e48fa3847f3946c1","status":"draft","text":"Yah, aku <italic(1)>memang<italic(0)> biasa melampaui batasku hanya dengan tekad."}
+{"key":"TEXT_VOICEMAN_06004_A4_000_003_NONE_VOICE","src":"629b742e33964cd1","status":"draft","text":"Kalau aku tipis, itu karena kerja Emet-Selch kurang beres."}
+{"key":"TEXT_VOICEMAN_06004_A5_000_001_NONE_VOICE","src":"328cd67a6445c3d5","status":"draft","text":"Senang bisa membantu."}
+{"key":"TEXT_VOICEMAN_06004_A5_000_002_NONE_VOICE","src":"9737d65a25bf33d9","status":"draft","text":"Sudah, jangan murung lagi, ya?"}
+{"key":"TEXT_VOICEMAN_06004_A5_000_003_NONE_VOICE","src":"01b62413d30fb57c","status":"draft","text":"Oh, soal derita, aku bisa cerita <italic(1)>panjang lebar<italic(0)>."}
+{"key":"TEXT_VOICEMAN_06004_A5_000_004_NONE_VOICE","src":"8a9923d543e2f188","status":"draft","text":"Kedengarannya mirip berkah Cahaya..."}
+{"key":"TEXT_VOICEMAN_06004_A5_000_005_NONE_VOICE","src":"8411787cb39425e0","status":"draft","text":"Apa itu juga melindungi dari perbudakan primal?"}
+{"key":"TEXT_VOICEMAN_06004_A6_000_001_NONE_VOICE","src":"40e014e1b5c98d6c","status":"draft","text":"Petaka bernama Final Days menimpa dunia."}
+{"key":"TEXT_VOICEMAN_06004_A6_000_002_NONE_VOICE","src":"a00daa9538dea2b7","status":"draft","text":"Dunia telah dibelah...pecah berkeping-keping."}
+{"key":"TEXT_VOICEMAN_06004_A6_000_003_NONE_VOICE","src":"df37bca2f813ac16","status":"draft","text":"Umat manusia terpaksa meninggalkan bintang ini."}
+{"key":"TEXT_VOICEMAN_06004_A7_000_001_NONE_VOICE","src":"f5db2353eb9778b6","status":"draft","text":"Dynamis adalah kunci semua ini."}
+{"key":"TEXT_VOICEMAN_06004_A7_000_002_NONE_VOICE","src":"3fbc77a5c5761ccb","status":"draft","text":"Hermes dan Meteion terlibat entah bagaimana."}
+{"key":"TEXT_VOICEMAN_06004_A7_000_003_NONE_VOICE","src":"c0dbcf91dd98cba5","status":"draft","text":"Aku masih berusaha memahami semuanya..."}
+{"key":"TEXT_VOICEMAN_06004_A8_000_001_NONE_VOICE","src":"c3ca691f8477339d","status":"draft","text":"Seindah biasanya."}
+{"key":"TEXT_VOICEMAN_06004_A8_000_002_NONE_VOICE","src":"89ea002ad48911b6","status":"draft","text":"Sebagian, ya. Yang lain...tidak begitu."}
+{"key":"TEXT_VOICEMAN_06004_A8_000_003_NONE_VOICE","src":"58788459e52a998e","status":"draft","text":"Di sini lebih indah."}
+{"key":"TEXT_VOICEMAN_06004_A9_000_001_NONE_VOICE","src":"444d0ce012ca502e","status":"draft","text":"Hermes takkan menginginkan Final Days."}
+{"key":"TEXT_VOICEMAN_06004_A9_000_002_NONE_VOICE","src":"e3c110a0b35be9ce","status":"draft","text":"Hermes berhati lembut. Tapi..."}
+{"key":"TEXT_VOICEMAN_06004_A9_000_003_NONE_VOICE","src":"efa0a24dbfda85c2","status":"draft","text":"Aku tak bisa memastikannya dari momen ini saja."}
+{"key":"TEXT_VOICEMAN_06004_A10_000_001_NONE_VOICE","src":"832bce91a00f987b","status":"draft","text":"Bagaimana nasib yang lain, ya..."}
+{"key":"TEXT_VOICEMAN_06004_A10_000_002_NONE_VOICE","src":"2e4f9baf743c437e","status":"draft","text":"Jadi...sekarang bagaimana?"}
+{"key":"TEXT_VOICEMAN_06004_A11_000_001_NONE_VOICE","src":"f0f252d8a2da3ccd","status":"draft","text":"Ya. Di sinilah kita berpisah."}
+{"key":"TEXT_VOICEMAN_06004_A11_000_002_NONE_VOICE","src":"71adde1a17243981","status":"draft","text":"Mungkin aku harus tinggal dan membantu..."}
 {"key":"TEXT_VOICEMAN_06004_Q1_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
 {"key":"TEXT_VOICEMAN_06004_Q2_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q3_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q4_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q5_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q5_000_002_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q6_000_001_NONE_VOICE","src":"4a3c5c7b2730bd3b","status":"draft","text":"Di masa depan tempat asalku..."}
+{"key":"TEXT_VOICEMAN_06004_Q7_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q8_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q9_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q10_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06004_Q11_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}

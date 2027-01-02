@@ -1,0 +1,14 @@
+{"key":"TITLE","src":"c03a7fbc56e77f35","status":"draft","text":"Hadiah dari House Leveilleur"}
+{"key":"TEXT_SUBCTS672_04525_SEQ_00","src":"41aaefbbf92b2749","status":"draft","text":"Tatapan Meryld yang selalu awas tertuju kepadamu, dengan senyum di wajahnya yang mengingatkan pada Tataru sampai membuatmu agak gelisah."}
+{"key":"TEXT_SUBCTS672_04525_TODO_00","src":"396c8faaf4ef419a","status":"draft","text":"Bicara dengan House Leveilleur maidservant."}
+{"key":"TEXT_SUBCTS672_04525_MERYLD_000_001","src":"7e1e97a3f45c1f34","status":"draft","text":"<if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>, sungguh kejutan yang menyenangkan. Seperti biasa, Anda datang di saat yang sangat tepat."}
+{"key":"TEXT_SUBCTS672_04525_MERYLD_000_002","src":"0cbb630e5e3b52a9","status":"draft","text":"Nyonya Ameliance menitipkan hadiah untuk Anda─satu setel pakaian yang beliau harap sesuai dengan selera Anda."}
+{"key":"TEXT_SUBCTS672_04525_MERYLD_000_003","src":"dc678df7cd60babd","status":"draft","text":"Sebelum menyerahkan pakaian ini kepada Anda, saya rasa sebaiknya dipastikan dulu ukurannya pas. Mohon maaf sekali atas kerepotannya, tapi bolehkah saya meminta Anda bicara dengan pelayan di sebelah sana? "}
+{"key":"TEXT_SUBCTS672_04525_MERYLD_000_004","src":"1bde80beb41def57","status":"draft","text":"Hadiah ini tentu saja tanda penghargaan Nyonya Ameliance atas jasa Anda─tapi saya harap Anda juga menerimanya sebagai tanda terima kasih dari kami para pelayan."}
+{"key":"TEXT_SUBCTS672_04525_MERYLD_000_005","src":"a002f2dbc53676bf","status":"draft","text":"Dan kalau boleh saya tambahkan satu hal...tolong terus jaga Tuan Alphinaud dan Nona Alisaie."}
+{"key":"TEXT_SUBCTS672_04525_MERYLD_000_010","src":"93153ea0bdeef075","status":"draft","text":"Bila Anda sempat, temuilah pelayan itu untuk penyesuaian pakaian yang mungkin diperlukan."}
+{"key":"TEXT_SUBCTS672_04525_HOUSEMAID04524_000_020","src":"7b75bac2a05c18f9","status":"draft","text":"Salam, <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)>. Pakaian Anda ada pada saya."}
+{"key":"TEXT_SUBCTS672_04525_HOUSEMAID04524_000_021","src":"af9671f238bc5eae","status":"draft","text":"Mata Nyonya Ameliance memang jeli soal ukuran, tapi izinkan saya memastikan tak ada lagi yang perlu disesuaikan."}
+{"key":"TEXT_SUBCTS672_04525_HOUSEMAID04524_000_022","src":"84da049e2c5cf8d4","status":"draft","text":"Hmmm...ya, bahunya mestinya pas...dan panjang lengannya pun tak akan jadi masalah."}
+{"key":"TEXT_SUBCTS672_04525_HOUSEMAID04524_000_023","src":"755b9b2be36e3964","status":"draft","text":"Dengan kata lain: sempurna!"}
+{"key":"TEXT_SUBCTS672_04525_HOUSEMAID04524_000_024","src":"98d8683fa4c8ff5e","status":"draft","text":"Kalau begitu, rasanya saya sudah cukup banyak menyita waktu Anda. Atas nama seluruh staf House Leveilleur, saya doakan perjalanan Anda selamat!"}

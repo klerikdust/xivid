@@ -1,0 +1,85 @@
+{"key":"TITLE","src":"1ddbd9b5f47bb343","status":"draft","text":" Matanga di Sepanjang Jalan"}
+{"key":"TEXT_AKTKZA202_04490_SEQ_00","src":"c4e4b6687b62d10c","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Kancana memandangmu penuh harap."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_01","src":"1a7a4c30726fd42b","status":"draft","text":"Senang karena kamu mau mengambil pekerjaan lagi, Kancana menawarimu tugas membantu seorang nelayan setempat yang punya masalah dengan monster. Ogul setengah menyeretmu ikut dengannya ke pantai barat untuk mencari majikan Arkasodara kalian yang berikutnya.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_02","src":"6b73166243045b2e","status":"draft","text":"Kamu menemui sang nelayan Arkasodara, yang menjelaskan bahwa jalur darat kini tak aman karena monster di daerah itu makin banyak. Dia memintamu lebih dulu berbicara dengan warga sekitar agar lebih memahami keadaan, tetapi rupanya Ogul tak akan sanggup melakukannya tanpa kamu di sisinya..."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_03","src":"bdfa846844519e39","status":"draft","text":"Kamu menyatakan siap membantu Ogul bertanya-tanya, dan raut wajahnya berubah penuh tekad.<br><br>※Kamu harus ditemani Ogul untuk menyelesaikan tugas ini. Kalau terpisah, bicaralah lagi dengannya."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_04","src":"002ebd58b78e72b3","status":"draft","text":"Kamu menanyai warga sekitar dan mengetahui bahwa binatang buas berlidah panjang telah meneror jalanan. Kembalilah kepada sang nelayan Arkasodara dengan keterangan itu."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_05","src":"104f8f9acc61a95d","status":"draft","text":"Sang nelayan menyebut makhluk ganas itu “pisaca”. Biasanya mereka hidup lebih jauh di pedalaman, tetapi karena patroli belakangan jarang, mereka berani memperluas wilayah─serbuan yang harus dibalas dengan tegas. Ogul yang bersemangat langsung bergegas berburu, meninggalkanmu untuk menyusul."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_06","src":"e079e1bc53d03705","status":"draft","text":"Kamu menemukan Ogul berdiri di atas bangkai pisaca yang telah dia bunuh. Dia memintamu mengejar kawanannya yang kabur ke barat laut, sementara dia menyeret bangkai buruannya kepada sang nelayan."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_07","src":"7fa2294a1e685e24","status":"draft","text":"Kamu telah membunuh dua pisaca yang tersisa. Kembalilah kepada majikanmu dan laporkan hasilnya."}
+{"key":"TEXT_AKTKZA202_04490_SEQ_08","src":"ccb9803ef59249fc","status":"draft","text":"Saat kamu kembali, sang nelayan berbagi pandangannya tentang kesucian hidup, dan menjelaskan bagaimana sisa tubuh pisaca itu akan dimanfaatkan. Ogul terkejut sekaligus senang melihat kemiripannya dengan adat sukunya sendiri. Sedikit demi sedikit, tampaknya dia belajar memisahkan perasaannya terhadap Arkasodara dari ketakutannya terhadap kerabat mereka yang kejam, Gajasura."}
+{"key":"TEXT_AKTKZA202_04490_TODO_00","src":"e89e30dbfef78bb6","status":"draft","text":"Bicara dengan Arkasodara fisherman."}
+{"key":"TEXT_AKTKZA202_04490_TODO_01","src":"9996feda9116ac9d","status":"draft","text":"Bicara dengan Ogul dan ajak dia menemanimu."}
+{"key":"TEXT_AKTKZA202_04490_TODO_02","src":"087d9b26381eeb87","status":"draft","text":"Bicara dengan para nelayan setempat sambil ditemani Ogul."}
+{"key":"TEXT_AKTKZA202_04490_TODO_03","src":"e89e30dbfef78bb6","status":"draft","text":"Bicara dengan Arkasodara fisherman."}
+{"key":"TEXT_AKTKZA202_04490_TODO_04","src":"b7647747cf2d7bf3","status":"draft","text":"Cari Ogul."}
+{"key":"TEXT_AKTKZA202_04490_TODO_05","src":"3e7512d40495661f","status":"draft","text":"Amati daerah itu dan bunuh monster yang kamu temui."}
+{"key":"TEXT_AKTKZA202_04490_TODO_06","src":"b789014888f6b18e","status":"draft","text":"Lapor kepada Arkasodara fisherman."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_000","src":"cc4a69f3cc2c3dee","status":"draft","text":"Sungguh, aku tak punya masalah begini di Doma atau Kugane. Ini...lain."}
+{"key":"TEXT_AKTKZA202_04490_KANCANA_000_001","src":"3afe2703425ccc29","status":"draft","text":"Siap mengerjakan tugas lain? Yang ini didaftarkan seorang nelayan setempat, yang minta bantuan menghadapi monster perusuh."}
+{"key":"TEXT_AKTKZA202_04490_KANCANA_000_002","src":"8945790d42e70c75","status":"draft","text":"Biasanya Radiant Host menjaga agar binatang buas tak merajalela, tapi belakangan ini jumlah prajuritnya tak cukup untuk ke sana..."}
+{"key":"TEXT_AKTKZA202_04490_KANCANA_000_003","src":"36e3dd65b8ae7948","status":"draft","text":"Soal rinciannya, tanyakan langsung kepada si nelayan─aku tak bisa membaca cakar ayam yang dia tinggalkan sebagai nama, tapi dia seorang Arkasodara, dan biasanya memancing di pantai barat."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_004","src":"04ef5f35fe38bb97","status":"draft","text":"T-Tunggu, Matanga <italic(1)>lagi<italic(0)>!?"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_005","src":"757f9b582b531f2f","status":"draft","text":"<split(<string(gstr1)>, ,1)>, uang tambahan selalu berguna, 'kan? Sebab aku jelas butuh ditemani orang yang bijak dan berpengalaman sepertimu!"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_006","src":"fa2bcaaf44762724","status":"draft","text":"Kita akan jadi pasangan pemburu yang hebat! Ayo, kita bicara dengan si...nelayan Arkasodara ini."}
+{"key":"TEXT_AKTKZA202_04490_KANCANA_000_007","src":"d067af6b50472300","status":"draft","text":"Semoga temanmu bisa mengatasi rasa takutnya pada kami─pasti tak enak sekali hidup dalam ketakutan terus-menerus."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_008","src":"53a306dc59a4db1b","status":"draft","text":"Aku h-harus mengatasinya..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_010","src":"207452bc59160a31","status":"draft","text":"Datang untuk membereskan monster, ya? Akhirnya datang juga."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_011","src":"2668682eeb91c679","status":"draft","text":"Di atas air, tentu saja kami aman. Tapi nelayan pun sesekali harus berjalan di darat, dan jalan setapak makin hari makin berbahaya."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_012","src":"c0e8a532e4540947","status":"draft","text":"Sejauh ini aku berhasil menyelinap tanpa lecet, tapi teman-temanku tak seberuntung itu. Bicaralah dengan yang lain di sekitar sini, mereka akan cerita."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_013","src":"bb9f1c54efc29501","status":"draft","text":"Mungkin aku butuh bantuanmu, <split(<string(gstr1)>, ,1)>. Bicara dengan Arkasodara masih...cukup berat...bagiku."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_014","src":"2b5e04291614a1c3","status":"draft","text":"Dengarkan dulu beberapa cerita, supaya kau tahu apa yang kauhadapi."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_100_015","src":"f156fc7d7a14ce01","status":"draft","text":"Jadi, kita lakukan berdua? Y-Ya! Baik! Ide bagus!"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANB04490_000_020","src":"bd21104714375324","status":"draft","text":"Jangan sekarang, Kawan, aku perlu istirahat..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANB04490_000_021","src":"7ae210b6826f58a9","status":"draft","text":"Mau dengar soal monster? Aku lihat tiga binatang besar waktu jalan dari Akyaali ke Yedlihmad. Belum pernah kulihat yang seperti itu di sekitar sini."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANC04490_000_022","src":"2afb6b04f84218dd","status":"draft","text":"Apa seorang gadis tak boleh tenang sebentar untuk berpikir?"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANC04490_000_023","src":"1f56a264e460f889","status":"draft","text":"Diserang binatang buas? Oh ya, waktu aku mengangkut hasil tangkapan ke kota─kujatuhkan semuanya dan aku lari menyelamatkan diri. Dulu jalanan cukup aman, tapi sekarang..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMAND04490_000_024","src":"767d56d9423f21da","status":"draft","text":"\\<menguap> Uh, aku butuh tidur siang..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMAND04490_000_025","src":"d64aafdc2a9480ba","status":"draft","text":"Mau dengar cerita? Waktu meninggalkan Akyaali tempo hari, aku nyaris menabrak makhluk berlidah sepanjang lenganku. Hampir saja aku dilahap di tempat."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_026","src":"4f565ef08050ab22","status":"draft","text":"Kurasa kita sudah cukup mendengar. Mari tunjukkan kepada majikan kita bahwa kita sudah paham keadaannya."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANB04490_000_027","src":"72bb280972567c8c","status":"draft","text":"Kembali kerja, deh."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANC04490_000_028","src":"afcdd34058a0fdf4","status":"draft","text":"Pasti ada cara menangkap lebih banyak ikan dalam sehari!"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMAND04490_000_029","src":"91e80a5584f5f2ef","status":"draft","text":"Mungkin aku bisa meringkuk di haluan..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_100_030","src":"ac9a4f60d98b6a66","status":"draft","text":"Kau yakin temanmu memperhatikan? Aku tak mau harus menjelaskan dua kali."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_030","src":"2e6bf8d5fc242855","status":"draft","text":"Nah. Sekarang kalian paham kenapa kami harus minta bantuan?"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_031","src":"8e23fc019f8efcfb","status":"draft","text":"Aku paham bahwa kalian punya masalah dengan binatang buas berlidah panjang yang meneror jalanan kalian!"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_032","src":"5fb465bc10c7dc9e","status":"draft","text":"Makhluk itu kami sebut “pisaca”. Karena tentara tak lagi berpatroli secara rutin, rupanya monster dari pedalaman mulai memperluas wilayah."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_033","src":"0e1f0903d9f13641","status":"draft","text":"Mereka sudah lupa takut pada kita, dan kalau sudah begitu, orang mulai mati. Kalian harus mengingatkan mereka."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_034","src":"ccd0ffa2ab9d63f6","status":"draft","text":"Setelah kalian temukan dan bunuh pisaca yang kelewat berani itu, bawakan aku salah satu bangkainya─ada yang ingin kucari tahu."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_035","src":"3e637db65eb0cf5b","status":"draft","text":"Baiklah. Bagaimana kalau kita jadikan ini perlombaan? Yang pertama merobohkan “pisaca” menang!"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_036","src":"8d031953bc6bf2df","status":"draft","text":"Belum pernah kulihat orang begitu bersemangat menerjunkan diri ke rahang pisaca... Bukannya kau harus mengejarnya?"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_037","src":"3be4a71807127fe3","status":"draft","text":"Tak terlalu peduli menang lomba, ya? Aku tak bisa menyalahkanmu..."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_040","src":"45c257c510ababc1","status":"draft","text":"Hah! Buruan pertama milikku! Nenek selalu bilang, pemburu harus secepat yol yang menukik!"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_041","src":"8578240eacedb2b9","status":"draft","text":"Bisa kaulacak dua yang lain? Begitu melihat nasib temannya, mereka kabur ke barat laut. Biar kuseret bongkahan ini ke pantai selagi kau menuntaskan perburuan."}
+{"key":"TEXT_AKTKZA202_04490_Q1_000_042","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZA202_04490_A1_000_001","src":"c45e076405f6c66a","status":"draft","text":"Kau bakal berdua saja dengan Arkasodara, lho..."}
+{"key":"TEXT_AKTKZA202_04490_A1_000_002","src":"9c74dba66f1c0f53","status":"draft","text":"Kalau kau memang ingin pingsan..."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_043","src":"d04ae10a53f9cdd3","status":"draft","text":"Pah! K-Ketakutanku pada Matanga sudah mulai surut...sedikit. Pergilah, sebelum ada orang malang lain yang berpapasan dengan monster-monster itu!"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_044","src":"74cc2482ed734676","status":"draft","text":"Cepatlah! Jejaknya keburu dingin!"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_045","src":"49fbde5076218800","status":"draft","text":"Uf, berat sekali tadi..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_050","src":"b45efa80420f80b4","status":"draft","text":"Ah, kau datang. Temanmu lebih kuat daripada kelihatannya─bangkai itu sampai harus kami naikkan ke perahu untuk diangkut."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_051","src":"cc89fa1dbe938ad4","status":"draft","text":"Bagaimana dengan kawanan pisaca itu? Kautemukan?"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_052","src":"6e4ecf758c48a26f","status":"draft","text":"Dua-duanya mati, ya! Bagus."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_053","src":"fa26351f5257f661","status":"draft","text":"Tentu saja dia membunuh mereka! Kisah kepahlawanan <split(<string(gstr1)>, ,1)> dinyanyikan di seluruh Steppe!"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_054","src":"c5700eaff517bad5","status":"draft","text":"Tapi lenganku yang pegal ini ingin tahu kenapa kau minta bangkainya..."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_055","src":"81fb129f0d7cdfdf","status":"draft","text":"Kenapa lagi? Untuk dimanfaatkan. Sisiknya bisa dipintal jadi perak, dagingnya mengisi panci kami; tulang dan giginya bisa kami jadikan kail dan alat lain."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_056","src":"e204a34afda0b78a","status":"draft","text":"Kami tak pernah membunuh demi membunuh─bahkan monster pembunuh sekalipun. Dua bangkai yang kautinggalkan akan jadi peringatan bagi sesamanya. Kalau mereka jadi menjauh, tak perlu ada lagi darah yang tumpah."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_057","src":"fb2e6d30eb889344","status":"draft","text":"Hmmm. Rupanya suku kita punya adat serupa soal memanfaatkan setiap bagian buruan. Seperti kata Nenek, “Jangan sia-siakan nyawa yang kauambil untuk menyambung nyawamu.” ...Kalian sungguh berbeda dari kerabat kalian, Gajasura."}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_058","src":"6dad0adde2bf7139","status":"draft","text":"Oho, jadi itu sebabnya kau menghindari tatapanku. Kalau yang pernah kaukenal cuma sepupu kami yang brutal, Arkasodara pasti terasa menyenangkan. Siapa tahu malah dapat teman, eh?"}
+{"key":"TEXT_AKTKZA202_04490_FISHERMANA04490_000_059","src":"317142bf821e9252","status":"draft","text":"Ini upah kalian. Dan memang pantas kalian terima."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_060","src":"53005023f838d451","status":"draft","text":"Satu pekerjaan lagi selesai─kita harus lapor kepada Kancana, supaya dia bisa mencoretnya dari daftar. Kabari aku kalau kau sudah puas menikmati keberhasilan perburuan kita, lalu kita kembali ke Yedlihmad."}
+{"key":"TEXT_AKTKZA202_04490_SYSTEM_000_070","src":"bfb3fccff969d629","status":"draft","text":"Ogul kini menemanimu. Pastikan dia tetap di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKZA202_04490_SYSTEM_000_071","src":"c45f91846e5db037","status":"draft","text":"Kamu bisa meninggalkan Ogul dengan memasuki area lain, atau dengan berbicara dengannya dan memilih untuk berpisah."}
+{"key":"TEXT_AKTKZA202_04490_SYSTEM_000_072","src":"f450e7adeeb59f67","status":"draft","text":"Kalau ingin Ogul menemanimu lagi, kembalilah dan bicara dengannya di tempat semula."}
+{"key":"TEXT_AKTKZA202_04490_Q2_000_073","src":"e570aa3a6406876d","status":"draft","text":"Apa yang akan kamu lakukan?"}
+{"key":"TEXT_AKTKZA202_04490_A2_000_001","src":"b541efe842efdfa7","status":"draft","text":"Bicara."}
+{"key":"TEXT_AKTKZA202_04490_A2_000_002","src":"e99db771f619340e","status":"draft","text":"Berpisah."}
+{"key":"TEXT_AKTKZA202_04490_A2_000_003","src":"9cc3e24fe9d0a9d8","status":"draft","text":"Tidak ada."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_074","src":"d7f354b426e63f14","status":"draft","text":"Aku tak perlu digandeng cuma untuk mengajukan beberapa pertanyaan sederhana! ...Tapi aku tak akan menolak ditemani kalau ada Matanga."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_075","src":"4d50053f3261e8ba","status":"draft","text":"Kira-kira ikan apa yang bisa ditangkap di sini, ya? Apa enak kalau digarami lalu dipanggang di atas api, seperti di kampung halaman kami?"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_076","src":"351860340f1b962b","status":"draft","text":"Aku penasaran ingin melihat “monster” yang mereka ceritakan. Ayo, kita dengarkan sisa ceritanya, lalu mulai berburu!"}
+{"key":"TEXT_AKTKZA202_04490_Q2_000_077","src":"1b36ffa728cdfc34","status":"draft","text":"Apakah kamu yakin ingin berpisah dengan Ogul?"}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_078","src":"427f1ac1e6ef8049","status":"draft","text":"Kau pergi...? Sekarang!? Kalau begitu, aku menunggumu kembali di dekat majikan kita."}
+{"key":"TEXT_AKTKZA202_04490_OGUL_000_079","src":"3c390842f2736593","status":"draft","text":"Sang pendekar perkasa telah kembali! Ayo, kita lanjutkan."}
+{"key":"TEXT_AKTKZA202_04490_SYSTEM_000_080","src":"240bf03a641be3fe","status":"draft","text":"Kamu harus ditemani Ogul dan dia harus berada di sisimu untuk melanjutkan tujuan quest."}
+{"key":"TEXT_AKTKZA202_04490_SYSTEM_100_080","src":"39cb27e2476a430f","status":"draft","text":"Ogul belum tiba. Pastikan dia ada di sisimu sebelum mencoba melanjutkan."}

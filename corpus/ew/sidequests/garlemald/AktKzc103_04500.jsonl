@@ -1,0 +1,55 @@
+{"key":"TITLE","src":"2a67653641b4f4fd","status":"draft","text":" Operasi: Reaktivasi"}
+{"key":"TEXT_AKTKZC103_04500_SEQ_00","src":"94a48807df776b6b","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Tak disangka, kini Rimelnaud sendiri ingin sekali anjungan itu berjalan lagi."}
+{"key":"TEXT_AKTKZC103_04500_SEQ_01","src":"aa2fd304d77dab55","status":"draft","text":"Rimelnaud mengajakmu menemui Esdelot, kepala perbekalan, untuk menyampaikan rencana menghidupkan kembali Juturna Platform G. Kamu setuju, dengan harapan akhirnya terwujud cita-cita Appius mengembalikan sedikit kehangatan ke tanah airnya.<br><br>※Tingkat kesulitan quest ini disesuaikan dengan level-mu saat ini."}
+{"key":"TEXT_AKTKZC103_04500_SEQ_02","src":"df498f40c734365a","status":"draft","text":"Esdelot menyatakan kontingen hanya akan membantu memulihkan anjungan itu kalau kamu memastikan dulu bahwa itu mungkin dilakukan dalam keadaan sekarang. Maka sekali lagi Appius mengajukan namamu untuk menembus salju dan memeriksa keadaan Juturna Platform G."}
+{"key":"TEXT_AKTKZC103_04500_SEQ_03","src":"4360dc2873f476c2","status":"draft","text":"Appius memintamu tetap di luar dan berjaga dari ancaman selagi dia memeriksa fasilitas anjungan. Entah apa gunanya Rimelnaud dalam pertempuran, tetapi dia tinggal untuk menemanimu."}
+{"key":"TEXT_AKTKZC103_04500_SEQ_04","src":"7ea7c4fb0647fb05","status":"draft","text":"Appius kembali membawa kabar buruk: kunci identifikasi yang dibutuhkan untuk menghidupkan anjungan rupanya ada pada bekas atasannya, Frontinus, yang telah menghilang. Meski awalnya dia patah semangat, kamu mendorongnya agar tak menyerah sebelum memastikan tak ada cara lain untuk menghidupkan anjungan itu."}
+{"key":"TEXT_AKTKZC103_04500_TODO_00","src":"fe09d0c0d7647691","status":"draft","text":"Bicara dengan Esdelot."}
+{"key":"TEXT_AKTKZC103_04500_TODO_01","src":"e0690fb3abf32b6e","status":"draft","text":"Bicara dengan Appius di Juturna Platform G."}
+{"key":"TEXT_AKTKZC103_04500_TODO_02","src":"920071de3f3e7b61","status":"draft","text":"Tunggu Appius kembali di tempat yang ditentukan."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_001","src":"eb4f55fe5d636924","status":"draft","text":"Mungkin sebaiknya aku jangan terlalu berharap...atau lebih baik tetap optimistis? Cepat, katakan, raut muka mana yang lebih membuatmu bersimpati pada perjuanganku!"}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_002","src":"898bd2d3f07750e6","status":"draft","text":"Kalau tak ada keberatan, saya akan segera bicara dengan kepala perbekalan soal tenaga dan perbekalan yang diperlukan untuk operasi ini. Posnya di paviliun sebelah sana."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_003","src":"a292022ce92e0d2b","status":"draft","text":"Bolehkah saya merepotkan Anda untuk ikut? Mungkin akan membantu kalau ada orang lain yang bisa menjamin ketulusan dan kecakapan Appius."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_004","src":"ff9772faa46a1ae4","status":"draft","text":"Ide bagus! Tunggu apa lagi?"}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_005","src":"8c318939bc64ee6a","status":"draft","text":"Orang akan mengira dia tak punya beban sama sekali... Semoga Esdelot terhibur, bukannya kesal."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_010","src":"7a4074f9f61cf8a9","status":"draft","text":"Fiuh! Sekarang aku benar-benar mulai gugup..."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_011","src":"710a8bf0b326f92d","status":"draft","text":"Ini kepala perbekalan kami, Esdelot. Kalian berdua belum pernah bertemu?"}
+{"key":"TEXT_AKTKZC103_04500_ESDELOT_000_012","src":"7f6498345a2ece92","status":"draft","text":"Ah, Rimelnaud. Kulihat kau membawa <if(gnum4,Nona,Tuan)> <split(<string(gstr1)>, ,2)> dan...apakah itu utusan dari Tapper's Den?"}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_013","src":"d773a0d71c5fbd93","status":"draft","text":"Er...ya? Begini, Pak, semuanya berawal dari Appius ini..."}
+{"key":"TEXT_AKTKZC103_04500_ESDELOT_000_014","src":"553e82fedfba3a86","status":"draft","text":"Begitu... Pulihnya anjungan itu tentu akan sangat menguntungkan kita."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_015","src":"37e3cbc7f34344b9","status":"draft","text":"Pasti! Jadi...Anda setuju membantu?"}
+{"key":"TEXT_AKTKZC103_04500_ESDELOT_000_016","src":"61ff20c875955b23","status":"draft","text":"Dengan satu syarat─pastikan dulu bahwa anjungan itu memang <italic(1)>bisa<italic(0)> dihidupkan lagi."}
+{"key":"TEXT_AKTKZC103_04500_ESDELOT_000_017","src":"13c78e67b39e8e0c","status":"draft","text":"Tenaga dan sumber daya kami tidak berlimpah─itulah sebabnya sejak awal kami menghubungi para penyadap. Kami tak bisa membuang waktu dan tenaga untuk operasi yang kecil kemungkinannya berhasil."}
+{"key":"TEXT_AKTKZC103_04500_ESDELOT_000_018","src":"79a50bba3fd4109c","status":"draft","text":"Rimelnaud, kau kutugasi menilai keadaan Juturna Platform G saat ini, beserta rincian sumber daya yang harus kita kerahkan untuk menghidupkannya. Aku baru akan mengambil keputusan akhir setelah memahami keadaannya sepenuhnya."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_019","src":"7e69d6282965e4f8","status":"draft","text":"Siap, Pak!"}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_020","src":"ef73895ea747a989","status":"draft","text":"Kalau begitu, <split(<string(gstr1)>, ,1)> dan aku akan menemanimu!"}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_021","src":"ea8cb67a774f1df3","status":"draft","text":"Anda sungguh harus berhenti mengambil keputusan atas nama <split(<string(gstr1)>, ,1)>... Tapi saya senang kalau ditemani."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_022","src":"bfed3046624f89dc","status":"draft","text":"Kalau berkenan, temui kami di Juturna Platform G. Appius bisa membantu saya membawa peralatannya..."}
+{"key":"TEXT_AKTKZC103_04500_ESDELOT_000_023","src":"059da3ef344282c6","status":"draft","text":"Kalau bisa dihidupkan lagi, anjungan itu akan berperan penting dalam membuat negeri ini layak dihuni kembali. Semoga Anda pulang membawa kabar baik."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_030","src":"52b054c8d0153f94","status":"draft","text":"Jelas sekali ini fasilitas kekaisaran. Norak, kalau menurut saya..."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_031","src":"6b2edb38b0b265f1","status":"draft","text":"Ah, aku rindu sekali masa-masa awak kami masih lengkap! Memompa, mengutak-atik, menjalankan mesin berat dalam keadaan kurang tidur..."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_032","src":"362fddae35aa49b2","status":"draft","text":"Saya memang penasaran apa sebenarnya yang Anda ocehkan, tapi kita tak punya waktu untuk bernostalgia. Kita di sini untuk satu tujuan─dan <italic(1)>hanya<italic(0)> satu tujuan."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_033","src":"a00289d7cccc60aa","status":"draft","text":"Aku tahu, aku tahu... Setidaknya bagian luarnya tampak utuh. Aku akan masuk dan melihat-lihat─bisakah kalian berdua tinggal di sini dan memastikan tak ada makhluk besar dan lapar yang menungguku waktu aku keluar?"}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_034","src":"d03f332cd2170f1e","status":"draft","text":"Kedengarannya masuk akal. <split(<string(gstr1)>, ,1)>, mari kita tetap waspada..."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_035","src":"3ff11934dbfa0198","status":"draft","text":"Bagus! Sampai nanti, kalian berdua."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_036","src":"19f455fdd65cc2bb","status":"draft","text":"Di luar sini tidak bisa dibilang hangat, ya? Meski begitu, kita harus tetap fokus..."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_040","src":"1fcf37fcd47f32e6","status":"draft","text":"Ah, Appius. Bagaimana keadaannya?"}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_041","src":"5c4105d7a68d8c6a","status":"draft","text":"Peralatannya tampak tak rusak, tapi suhunya begitu rendah sehingga kita harus hati-hati waktu menyalakan semuanya lagi. Hanya saja..."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_042","src":"90d856a410c1fb9f","status":"draft","text":"Apa? Ada masalah lain?"}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_043","src":"6e936aeadf42c590","status":"draft","text":"Singkatnya, ya. Aku tak menemukan kunci identifikasinya. Tanpa kunci itu, anjungan ini tak bisa dihidupkan, sekalipun keadaannya sempurna..."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_044","src":"baf57fc422394383","status":"draft","text":"...Dan kenapa tepatnya anjungan ini dirancang dengan cacat sejelas itu?"}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_045","src":"69b266127dd15a94","status":"draft","text":"Cacat!? Juturna Platform G pemasok ceruleum utama ibu kota. Gawat kalau sembarang orang bisa menyalakan dan mematikannya, bukan?"}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_046","src":"066a63efb4b0de53","status":"draft","text":"Kunci itu selalu disimpan dengan aman, dan hanya dua orang yang bisa membuka wadah penyimpanannya─aku dan Kepala Frontinus."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_047","src":"f5579d1a612e82bd","status":"draft","text":"Aku belum melihatnya sejak perang terkutuk ini pecah, tapi kurasa dia ada di luar sana, entah di mana, dengan kunci di tangan."}
+{"key":"TEXT_AKTKZC103_04500_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZC103_04500_A1_000_001","src":"fcaac9e6f991f763","status":"draft","text":"Menurutmu dia yang mengambilnya?"}
+{"key":"TEXT_AKTKZC103_04500_A1_000_002","src":"5b859d9a974142a2","status":"draft","text":"Berarti dia lolos dari tempering."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_049","src":"0a618f54e0f9aeb0","status":"draft","text":"Aku belum pernah bertemu orang yang sesetia Kepala Frontinus kepada Kekaisaran. Mungkin kuncinya dia ambil supaya tak ada yang menyalahgunakan anjungan ini..."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_050","src":"6a2253b5066f4cec","status":"draft","text":"Kalau begitu, menurut saya tujuannya tercapai. Selama ini anjungannya tetap mati, dan tak jatuh ke tangan pihak-pihak yang bertikai."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_051","src":"7f600a0397432bcb","status":"draft","text":"Memang. Sekarang tinggal mencari tahu di mana dia..."}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_052","src":"b759ff006d19191b","status":"draft","text":"\\<menghela napas> Maaf sudah membuang waktu kalian. Mustahil kita bisa menjalankan tempat ini tanpa kunci itu."}
+{"key":"TEXT_AKTKZC103_04500_RIMELNAUD_000_053","src":"77711048f30f9e07","status":"draft","text":"Jangan bilang Anda mau menyerah! Begitu saja?"}
+{"key":"TEXT_AKTKZC103_04500_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKZC103_04500_A2_000_001","src":"47dd0b0dde5dc601","status":"draft","text":"Ayo cari cara lain untuk menghidupkannya."}
+{"key":"TEXT_AKTKZC103_04500_A2_000_002","src":"8074b336aa79ab6c","status":"draft","text":"Setelah kucarikan <italic(1)>karburator<italic(0)>? Enak saja!"}
+{"key":"TEXT_AKTKZC103_04500_APPIUS_000_055","src":"31b7df91de3dd7b2","status":"draft","text":"Hmm... Kurasa kau benar. Kalau kita bertiga bersama-sama, pasti ada jalan yang terpikir!"}

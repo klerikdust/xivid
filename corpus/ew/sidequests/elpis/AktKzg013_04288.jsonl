@@ -1,0 +1,28 @@
+{"key":"TITLE","src":"9637567ba13a292c","status":"draft","text":" Kamu dan si Ailouros"}
+{"key":"TEXT_AKTKZG013_04288_SEQ_00","src":"269b1394e0dba64b","status":"draft","text":"<colortype(508)><edgecolortype(509)> Sinkron Quest<edgecolortype(0)><colortype(0)><br>Di sisi Hippothoe ada makhluk yang tak asing."}
+{"key":"TEXT_AKTKZG013_04288_TODO_00","src":"5c93517750a9b2e8","status":"draft","text":"Bicara dengan ailouros dan ikuti dia."}
+{"key":"TEXT_AKTKZG013_04288_TODO_01","src":"fed8639bb942c40d","status":"draft","text":"Taklukkan makhluk-makhluk yang berkelahi."}
+{"key":"TEXT_AKTKZG013_04288_TODO_02","src":"3f23091dc0c09349","status":"draft","text":"Bicara dengan ailouros."}
+{"key":"TEXT_AKTKZG013_04288_TODO_03","src":"cf2d65484284393c","status":"draft","text":"Bicara dengan Hippothoe."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_000","src":"781189ab03212e24","status":"draft","text":"Wah, aura yang familier sekali! Seperti aura familiar...kalau kau familier dengan konsep itu?"}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_001","src":"de4e1da9ce591fd4","status":"draft","text":"Oh, cuma gurauan kecilku. <split(<string(gstr1)>, ,1)>, ya? Aku Hippothoe."}
+{"key":"TEXT_AKTKZG013_04288_GEALCAT04288_000_002","src":"4ce8462aa1ed6e87","status":"draft","text":"(-Ailouros-)Meeeong. Meong!"}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_003","src":"d045f6770edc50df","status":"draft","text":"Ya, ya, sabar, ini baru mau kusampaikan. <split(<string(gstr1)>, ,1)>, ucapkan “halo” kepada kawan kita yang familier ini. Dia seekor ailouros."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_004","src":"1f9254edf9467ace","status":"draft","text":"Ailouros salah satu ciptaan terbaru kami, sangat peka terhadap keganjilan di lingkungannya. Begitu mencium ancaman, mereka akan membunyikan tanda bahaya─maksudku, “mengeong keras-keras”."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_005","src":"7a16fb940662a003","status":"draft","text":"Kami berusaha sebaik mungkin mengamati semua ciptaan kami, tapi Elpis terlalu luas untuk terus-menerus mengawasi setiap spesies yang pemarah. Kami perlu cara yang lebih efisien untuk mendeteksi pertikaian antarmakhluk."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_006","src":"f122eec13ed80578","status":"draft","text":"Karena itulah ailouros ini kuasuh, untuk mengembangkan kemampuannya di bidang ini. Dan dia memang suka jalan-jalan kecil kami."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_007","src":"34851acb6edd04f4","status":"draft","text":"<if([gnum11<12],<if([gnum11<4],Malam ini,Pagi ini)>,<if([gnum11<17],Hari ini,Malam ini)>)>, kami menguji kemampuannya menemukan lokasi pertikaian. Kau mau melihatnya?"}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_008","src":"cd54664553cf9f63","status":"draft","text":"Bilang saja kepadanya bahwa tugasnya dimulai, dan dia akan berusaha sekuat tenaga menemukan makhluk pembuat onar."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_009","src":"303380790e0404bd","status":"draft","text":"Kalau sudah ketemu, tolong taklukkan subjek yang tak mau diatur. Jangan sampai ada hewan mengamuk!"}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_020","src":"389149b70a6d246d","status":"draft","text":"Jangan khawatir─dia cukup fasih memahami bahasa kita. Beri tahu saja dia untuk mulai."}
+{"key":"TEXT_AKTKZG013_04288_GEALCAT04288_000_025","src":"f117f850e7515751","status":"draft","text":"Meong?"}
+{"key":"TEXT_AKTKZG013_04288_GEALCAT04288_000_030","src":"11c3d47dd461b785","status":"draft","text":"Meong, meong!"}
+{"key":"TEXT_AKTKZG013_04288_SYTEM_000_031","src":"08cc60e14b48807a","status":"draft","text":"Ikuti ailouros dan jangan sampai tertinggal."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_035","src":"30523dd7bc7be8b9","status":"draft","text":"Ailouros-ku tak akan pernah menyesatkanmu─setidaknya secara teori."}
+{"key":"TEXT_AKTKZG013_04288_GEALCAT04288_000_040","src":"3addc81a7ca3273a","status":"draft","text":"Mrrr... Meong!!!"}
+{"key":"TEXT_AKTKZG013_04288_SYTEM_000_041","src":"7e6bf26e3f19e8c5","status":"draft","text":"Ailouros memberi tahu ada dua makhluk di dekat situ yang sedang berhadap-hadapan, lalu menatapmu penuh harap."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_060","src":"d19c16f2e23c30a7","status":"draft","text":"Dia tampak cukup puas, tapi demi ilmu pengetahuan─bagaimana hasilnya?"}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_061","src":"ff0571c3350711d2","status":"draft","text":"Sesuai dugaanku. Kerja bagus, si kecil!"}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_062","src":"fe4980540a544d81","status":"draft","text":"Kalian berdua makhluk yang luar biasa. Sayang sekali kami tak bisa memberimu sepasang sayap mungil dan lonceng juga, tapi itu melanggar aturan."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_063","src":"ad984e106b635164","status":"draft","text":"Ailouros diberi sihir sayap dan lonceng itu sejak lahir, supaya mereka bisa membiasakan diri dengan baik."}
+{"key":"TEXT_AKTKZG013_04288_HIPPOTHOE_000_064","src":"7ea48784e048733e","status":"draft","text":"Tapi aku yakin kau punya potensi unikmu sendiri yang bisa digali. Malah─bagaimana kalau kau ikut kami dalam tahap pengujian berikutnya?"}

@@ -1,0 +1,911 @@
+{"key":"TEXT_VOICEMAN_06000_000010_THANCRED","src":"939ce2133082bb63","status":"draft","text":"Muatan kita hampir selesai dinaikkan. Katanya, kita bisa berangkat tepat sesuai jadwal."}
+{"key":"TEXT_VOICEMAN_06000_000020_YSHTOLA","src":"122b8fcd44b3294e","status":"draft","text":"Bagus. Setidaknya, senang rasanya mengawali perjalanan dengan lancar."}
+{"key":"TEXT_VOICEMAN_06000_000030_THANCRED","src":"8d1ca37b90bd0d7e","status":"draft","text":"Lucu juga..."}
+{"key":"TEXT_VOICEMAN_06000_000040_THANCRED","src":"fd2927ce1a17ec68","status":"draft","text":"Master Louisoix datang ke sini dengan kapal yang mirip sekali dengan ini."}
+{"key":"TEXT_VOICEMAN_06000_000050_THANCRED","src":"329417fe00882fd9","status":"draft","text":"Dan kini, bertahun-tahun kemudian, bocah jalanan yang hari itu menjadi kawannya berlayar ke tanah air sang guru. Bersama cucu-cucu gurunya pula."}
+{"key":"TEXT_VOICEMAN_06000_000060_URIANGER","src":"961dc94f6758d868","status":"draft","text":"Benar, kala direnungkan, barulah tiap kelok sungai waktu dan ulah sang nasib tampak nan jelas."}
+{"key":"TEXT_VOICEMAN_06000_000070_URIANGER","src":"eb2730efe43d5e6e","status":"draft","text":"Engkau telah jauh lebih matang sejak masa itu. Bukankah dahulu engkau tertangkap hendak meringankan Master Louisoix dari dompetnya, hanya sesaat setelah beliau menjejak dermaga ini?"}
+{"key":"TEXT_VOICEMAN_06000_000080_ALISAIE","src":"ec839a6350a85547","status":"draft","text":"Oh, ya? Nah, cerita itu ingin sekali kudengar!"}
+{"key":"TEXT_VOICEMAN_06000_000090_ALPHINAUD","src":"4138de0ec926fcb0","status":"draft","text":"Apakah ini kunjungan pertamamu ke Sharlayan, Ser Estinien?"}
+{"key":"TEXT_VOICEMAN_06000_000120_ESTINIEN","src":"5f7cb5663449854c","status":"draft","text":"Apa kita baru berkenalan? Kenapa kaku begitu?"}
+{"key":"TEXT_VOICEMAN_06000_000130_ALPHINAUD","src":"3bc32ba59c6d8027","status":"draft","text":"Aku...ah...hanya bermaksud sopan secara profesional, sebab sekarang kita resmi menjadi rekan..."}
+{"key":"TEXT_VOICEMAN_06000_000140_ESTINIEN","src":"38ac8065edb366af","status":"draft","text":"Buang saja “Ser” itu, apalagi kalau sedang di antara kita."}
+{"key":"TEXT_VOICEMAN_06000_000150_ESTINIEN","src":"dfa20d7023e52fbf","status":"draft","text":"Atau terpaksa kubalas dengan cara yang sama. “Tuan Muda Alphinaud.”"}
+{"key":"TEXT_VOICEMAN_06000_000160_ALPHINAUD","src":"05c8eac39ab56aa4","status":"draft","text":"Maksudmu sudah kutangkap, Estinien. Sampai perih rasanya."}
+{"key":"TEXT_VOICEMAN_06000_000170_ESTINIEN","src":"532070814ac971d6","status":"draft","text":"Lebih baik."}
+{"key":"TEXT_VOICEMAN_06000_000180_GRAHATIA","src":"fdc09d6d4cde33f3","status":"draft","text":"Kau baik-baik saja, Tataru? Kau kelihatan gundah sekali."}
+{"key":"TEXT_VOICEMAN_06000_000190_TATARU","src":"db43a79a77f400a6","status":"draft","text":"Gundah? Aku? Jangan konyol! Aku ikut senang mereka bisa melihat kampung halaman."}
+{"key":"TEXT_VOICEMAN_06000_000200_TATARU","src":"d71383bb8f97bf09","status":"draft","text":"Cuma...kita sedang melawan rencana pasukan yang mati-matian ingin menghancurkan dunia."}
+{"key":"TEXT_VOICEMAN_06000_000210_TATARU","src":"2d203736c05355c5","status":"draft","text":"Dan lagi-lagi aku harus tinggal, cemas kalau-kalau ini terakhir kalinya aku bertemu teman-temanku..."}
+{"key":"TEXT_VOICEMAN_06000_Q1_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A1_000_001_NONE_VOICE","src":"9d32b7a2d28a871f","status":"draft","text":"Akan kubawa mereka pulang dengan selamat. Janji."}
+{"key":"TEXT_VOICEMAN_06000_A1_000_002_NONE_VOICE","src":"27e40fbf2e225e64","status":"draft","text":"Tak ada gunanya mencemaskan hal yang tak bisa kita ubah."}
+{"key":"TEXT_VOICEMAN_06000_000220_TATARU","src":"a1795735111dd725","status":"draft","text":"Kupegang janjimu!"}
+{"key":"TEXT_VOICEMAN_06000_000230_TATARU","src":"1b73b4d8cf405f5a","status":"draft","text":"Wah, itu sama sekali tak menghibur!"}
+{"key":"TEXT_VOICEMAN_06000_000240_HOARYBOULDER","src":"db6ca4247cbcf314","status":"draft","text":"Ah, syukurlah, kalian masih di sini!"}
+{"key":"TEXT_VOICEMAN_06000_000250_ALISAIE","src":"185b2a74f687893a","status":"draft","text":"Hoary! Coultenet! Ada apa kalian jauh-jauh kemari?"}
+{"key":"TEXT_VOICEMAN_06000_000260_HOARYBOULDER","src":"018520e24667990f","status":"draft","text":"Kami akan membantu Maelstrom dan kaum kobold dalam operasi lunar primal, jadi kami mau melepas kalian dulu sebelum ke menara."}
+{"key":"TEXT_VOICEMAN_06000_000270_HOARYBOULDER","src":"0d150d7faf07742d","status":"draft","text":"F'lhaminn dan yang lain mendoakan perjalanan kalian selamat, dan berjanji menjaga semuanya di sini sampai kalian kembali."}
+{"key":"TEXT_VOICEMAN_06000_000280_HOARYBOULDER","src":"70de0a69ca0e389d","status":"draft","text":"Kami juga, tentu saja! Ya, kami rekan kalian di Scions of the Seventh Dawn akan memastikan kiamat tak terjadi selama kami berjaga!"}
+{"key":"TEXT_VOICEMAN_06000_000290_LINERCREW","src":"7598165fdd7bb2c3","status":"draft","text":"Kita siap berlayar! Semua naik, tujuan Sharlayan!"}
+{"key":"TEXT_VOICEMAN_06000_000300_THANCRED","src":"8b5040ccf684ac9e","status":"draft","text":"Sudah waktunya."}
+{"key":"TEXT_VOICEMAN_06000_000310_ALPHINAUD","src":"2c240e71e8bc1733","status":"draft","text":"Kalau begitu, jangan kita tunda lagi. Kami akan mengabarimu begitu tahu sesuatu yang berharga. Doakan kami."}
+{"key":"TEXT_VOICEMAN_06000_000320_TATARU","src":"021e3ecf44bec0a3","status":"draft","text":"Selamat jalan! Dan tolong, <italic(1)>tolong<italic(0)>, hati-hati!"}
+{"key":"TEXT_VOICEMAN_06000_000330_EMETSELCH","src":"67e998c508c47de3","status":"draft","text":"Maka berangkatlah kau menuju yang tak dikenal."}
+{"key":"TEXT_VOICEMAN_06000_000340_EMETSELCH","src":"55a0b20e0566eb06","status":"draft","text":"Takdir di balik cakrawala yang tak bisa diramalkan. Masa depan yang belum berbentuk dan terus berubah."}
+{"key":"TEXT_VOICEMAN_06000_000350_EMETSELCH","src":"e4b8924dcdfaba66","status":"draft","text":"Di masa yang tak pasti, hanya petuah paling sederhana yang memadai."}
+{"key":"TEXT_VOICEMAN_06000_000360_EMETSELCH","src":"7ef8328359f834c8","status":"draft","text":"Yang hidup ditakdirkan mati. Cinta berujung kehilangan. Setiap awal punya akhir."}
+{"key":"TEXT_VOICEMAN_06000_000370_EMETSELCH","src":"7ad633fe8184465a","status":"draft","text":"Hargai setiap saat, setiap langkah dalam perjalananmu turun."}
+{"key":"TEXT_VOICEMAN_06000_000380_EMETSELCH","src":"d3d94b5ad99b7d9f","status":"draft","text":"Dan di kedalaman sana, tempat jiwa dan bintang beristirahat─temukan kebenaranmu."}
+{"key":"TEXT_VOICEMAN_06000_000390_HYDAELYN","src":"51420f99a72f6d69","status":"draft","text":"Dengar..."}
+{"key":"TEXT_VOICEMAN_06000_000400_HYDAELYN","src":"6a6348b9bc74ca2f","status":"draft","text":"Rasakan..."}
+{"key":"TEXT_VOICEMAN_06000_000410_HYDAELYN","src":"a5c312ec14db1565","status":"draft","text":"Pikirkan..."}
+{"key":"TEXT_VOICEMAN_06000_000420_GRAHATIA","src":"f0c71c227c35a0c8","status":"draft","text":"Fajar baru saja merekah, rekanku sesama yang bangun pagi."}
+{"key":"TEXT_VOICEMAN_06000_000430_GRAHATIA","src":"55df36250589afb0","status":"draft","text":"Tapi bukan cuma kita yang begitu. Mereka pasti iri pada yang masih tidur nyenyak."}
+{"key":"TEXT_VOICEMAN_06000_000440_GRAHATIA","src":"a8b4c32f5120820b","status":"draft","text":"Ada yang memanggilmu, katamu? Hmm. Aku sendiri tak mendengar apa-apa."}
+{"key":"TEXT_VOICEMAN_06000_000450_GRAHATIA","src":"974116d611cf455c","status":"draft","text":"Bagaimanapun, udara laut pasti baik untukmu. Bagaimana kalau kau menyusul yang lain di geladak? Sebentar lagi Sharlayan pasti terlihat."}
+{"key":"TEXT_VOICEMAN_06000_000460_HYDAELYN","src":"e0e1da6a9c379397","status":"draft","text":"(-???-)Suaraku masih sampai kepadamu. Aku bahagia."}
+{"key":"TEXT_VOICEMAN_06000_000470_HYDAELYN","src":"77d37bb5f8afb498","status":"draft","text":"(-???-)Dengar, rasakan, pikirkan..."}
+{"key":"TEXT_VOICEMAN_06000_000480_HYDAELYN","src":"0b15a90ec3ed9b45","status":"draft","text":"Maka akhirnya kita bertemu muka. Warrior of Light-ku, yang dituntun sang Kristal."}
+{"key":"TEXT_VOICEMAN_06000_Q2_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A2_000_001_NONE_VOICE","src":"117c58047a517fbb","status":"draft","text":"Kenapa sekarang, Hydaelyn?"}
+{"key":"TEXT_VOICEMAN_06000_A2_000_002_NONE_VOICE","src":"cf6cbf491303cd21","status":"draft","text":"Aku tak bisa lagi memercayai kata-katamu."}
+{"key":"TEXT_VOICEMAN_06000_000490_HYDAELYN","src":"9c581183569efb7e","status":"draft","text":"Setelah persinggahanmu di First, kurasa jawabannya telah ada padamu..."}
+{"key":"TEXT_VOICEMAN_06000_000500_HYDAELYN","src":"b78bbca7afab64b8","status":"draft","text":"Engkau telah mengunjungi First. Engkau...berhak berkata begitu."}
+{"key":"TEXT_VOICEMAN_06000_000510_HYDAELYN","src":"6e95ddad19a1aa3e","status":"draft","text":"Kini engkau memahami apa diriku sebenarnya. Apa Hydaelyn sejak semula. Sebuah primal."}
+{"key":"TEXT_VOICEMAN_06000_000520_HYDAELYN","src":"4d7c69658e3f8554","status":"draft","text":"Zodiark diciptakan untuk menahan kiamat yang mengancam dunia purba. Dan aku dilahirkan untuk membelenggu-Nya."}
+{"key":"TEXT_VOICEMAN_06000_000530_HYDAELYN","src":"32714361897f28bc","status":"draft","text":"Namun tujuh kali sudah, mereka yang hendak mengembalikan zaman silam itu menyatukan kembali sebuah pecahan dengan dewa yang telah kubelah."}
+{"key":"TEXT_VOICEMAN_06000_000540_HYDAELYN","src":"a584c87227cf2077","status":"draft","text":"Makin besar kekuatan-Nya, makin cepat kekuatanku susut. Menarik kesadaranmu ke celah dimensi pun tak lagi sanggup kulakukan."}
+{"key":"TEXT_VOICEMAN_06000_000550_HYDAELYN","src":"725ba0ba1379a324","status":"draft","text":"Meski ini sangat menguras tenagaku, kata-kata ini tak boleh kubiarkan tak terucap."}
+{"key":"TEXT_VOICEMAN_06000_000560_HYDAELYN","src":"e2f5700378eadb19","status":"draft","text":"Tanpa tuntunanku pun, engkau dan kawan-kawanmu telah memikul beban masa lalu bintang ini yang kelam. Sebuah pertautan mulai terbentuk; jalinan antara waktumu dan waktuku."}
+{"key":"TEXT_VOICEMAN_06000_000570_HYDAELYN","src":"9f7cd057d1c121d0","status":"draft","text":"Roda bergetar dan berputar. Pertarungan membayang─mahadahsyat─yang akan menentukan nasib dunia ini dan segala yang hidup di atasnya."}
+{"key":"TEXT_VOICEMAN_06000_000580_HYDAELYN","src":"acd0971c8113d580","status":"draft","text":"Kelak, bila engkau sungguh memahami apa yang dipertaruhkan, dan perjalananmu telah menyiapkanmu mengatasi yang mustahil..."}
+{"key":"TEXT_VOICEMAN_06000_000590_HYDAELYN","src":"f93f779c2a4f02c1","status":"draft","text":"Saat itulah akan kupenuhi janji yang diikrarkan di masa lain. Di zaman lain."}
+{"key":"TEXT_VOICEMAN_06000_000600_LINERCREW","src":"50f55b3b0d6cd80b","status":"draft","text":"Arahkan mata kalian ke haluan, semuanya! Sharlayan sudah di depan sana!"}
+{"key":"TEXT_VOICEMAN_06000_000610_HYDAELYN","src":"28470e5fa7b11498","status":"draft","text":"Aku takkan menahanmu lebih lama. Hati pengembaramu pasti rindu memandang negeri asing ini."}
+{"key":"TEXT_VOICEMAN_06000_000620_HYDAELYN","src":"0f0a1add6c9bc745","status":"draft","text":"Kita akan bertemu lagi...tak lama lagi."}
+{"key":"TEXT_VOICEMAN_06000_000640_ALISAIE","src":"79e0b126b048e79d","status":"draft","text":"Pagi yang indah. Uh. Tapi badanku masih agak kaku."}
+{"key":"TEXT_VOICEMAN_06000_000650_ALPHINAUD","src":"59d8029ddca0fc29","status":"draft","text":"Selamat pagi juga untukmu. Sudah melihat pulaunya?"}
+{"key":"TEXT_VOICEMAN_06000_000660_ALISAIE","src":"55176ca56b0539cd","status":"draft","text":"Kalau begitu ayo, ayo! Kalau beruntung, masih ada tempat di haluan."}
+{"key":"TEXT_VOICEMAN_06000_000670_THANCRED","src":"8f52c9665be69a47","status":"draft","text":"Ah! Para penidur sudah bangun!"}
+{"key":"TEXT_VOICEMAN_06000_000680_THANCRED","src":"9900969de529ac04","status":"draft","text":"Itu dia. Sharlayan tercinta."}
+{"key":"TEXT_VOICEMAN_06000_000690_ALPHINAUD","src":"56bce3cd21297d38","status":"draft","text":"Oh, aku melihatnya!"}
+{"key":"TEXT_VOICEMAN_06000_000700_ALISAIE","src":"4fb9963d0b21e5a6","status":"draft","text":"Pulang. Akhirnya pulang. Yah...mungkin tidak di mata Ayah...tapi kami akan bertahan sendiri, kalau terpaksa."}
+{"key":"TEXT_VOICEMAN_06000_000710_ESTINIEN","src":"21dbab7fe79cfedd","status":"draft","text":"Kalian tahu kalian tidak sendirian, 'kan?"}
+{"key":"TEXT_VOICEMAN_06000_000720_URIANGER","src":"c748d4da2c228db1","status":"draft","text":"Sungguh, seperti tutur Ser Estinien. Janganlah lupakan kawan-kawan yang menaiki kapal ini di sisi kalian."}
+{"key":"TEXT_VOICEMAN_06000_000730_ALPHINAUD","src":"c2d782f8cb2d226e","status":"draft","text":"Terima kasih, kawan-kawan. Kami selalu bersyukur atas dukungan kalian yang teguh."}
+{"key":"TEXT_VOICEMAN_06000_000740_YSHTOLA","src":"4424d992b01e31c4","status":"draft","text":"Setibanya nanti, kita akan turun langsung di jantung kota Sharlayan."}
+{"key":"TEXT_VOICEMAN_06000_000750_YSHTOLA","src":"264c803232d3fc51","status":"draft","text":"Di seluruh dunia, tak ada tempat yang lebih kaya akan kearifan. Aku yakin, di suatu sudut pusat pengetahuan itu, kita akan menemukan jawaban yang kita cari."}
+{"key":"TEXT_VOICEMAN_06000_000760_EMETSELCH","src":"ac4ec338fec0cfe7","status":"draft","text":"Sharlayan, negeri pulau yang menyendiri di laut utara."}
+{"key":"TEXT_VOICEMAN_06000_000770_EMETSELCH","src":"245ef232b796ffd9","status":"draft","text":"Di bawah tatapan Thaliak, dewa pelindung kaum cendekia, para akademisi menimbun segala macam pengetahuan dan rahasia."}
+{"key":"TEXT_VOICEMAN_06000_000780_EMETSELCH","src":"d91a9158beb3934f","status":"draft","text":"Dulu, mereka berkenan menerima pelajar asing di sebuah koloni jauh di Dravanian Hinterlands."}
+{"key":"TEXT_VOICEMAN_06000_000790_EMETSELCH","src":"397952f163258c6c","status":"draft","text":"Betapa cepat koloni itu mereka tinggalkan begitu sepatu bot Garlean pertama menginjak tanah Ala Mhigo."}
+{"key":"TEXT_VOICEMAN_06000_000800_EMETSELCH","src":"a6cdc3e0bfc2c4fc","status":"draft","text":"Begitu enggan berperang, kaum arif ini. Calon sekutumu..."}
+{"key":"TEXT_VOICEMAN_06000_000810_THANCRED","src":"49031a109f7f557f","status":"draft","text":"Kukira kita takkan pernah diizinkan turun dari kapal... Jadi, apa berikutnya? Permohonan masuk?"}
+{"key":"TEXT_VOICEMAN_06000_000820_YSHTOLA","src":"eff3917133b553dd","status":"draft","text":"Semoga mereka tak menemukan alasan untuk menolak kita."}
+{"key":"TEXT_VOICEMAN_06000_000830_ESTINIEN","src":"6ce0369224ae4a72","status":"draft","text":"Bukankah Sharlayan nyaris memutus hubungan dengan negara asing? Yang tak punya ikatan langsung─termasuk aku─bisa saja langsung ditolak..."}
+{"key":"TEXT_VOICEMAN_06000_000840_YSHTOLA","src":"1426d781f58e3f4e","status":"draft","text":"Memang benar, sebagai negara, Sharlayan hanya berdagang dengan segelintir negara netral pilihan."}
+{"key":"TEXT_VOICEMAN_06000_000850_YSHTOLA","src":"80ac3c4551c8ef09","status":"draft","text":"Tapi secara praktis, sebuah pulau tak bisa terlalu ketat menjaga perbatasannya. Apalagi kalau penduduknya mengabdikan seluruh hidup untuk menghimpun pengetahuan."}
+{"key":"TEXT_VOICEMAN_06000_000860_YSHTOLA","src":"c1411e4510f92a01","status":"draft","text":"Dengan dokumen yang benar, serta bukti identitas dan tujuan yang memadai, orang asing boleh jadi diberi izin masuk."}
+{"key":"TEXT_VOICEMAN_06000_000870_ESTINIEN","src":"5e895153eafa8d2c","status":"draft","text":"...“Boleh jadi.”"}
+{"key":"TEXT_VOICEMAN_06000_000880_YSHTOLA","src":"8ec00c6d37676282","status":"draft","text":"Persis. Jadi, mari kita perjelas dulu hal-hal ini sebelum melangkah."}
+{"key":"TEXT_VOICEMAN_06000_000890_YSHTOLA","src":"7ad29dc6f7697f07","status":"draft","text":"Petugas imigrasi akan menanyakan organisasi dan tujuan kunjungan kalian. Mengingat pandangan Sharlayan soal campur tangan, kusarankan kita sama sekali tak menyebut Scions."}
+{"key":"TEXT_VOICEMAN_06000_000900_YSHTOLA","src":"7fd6cd632c28a3dc","status":"draft","text":"Krile sudah mengatur agar kita masuk sebagai rekan Students of Baldesion, dan alasan resmi kita di sini adalah membantu memulihkan organisasi itu."}
+{"key":"TEXT_VOICEMAN_06000_000910_YSHTOLA","src":"ddfb801e816fb8e4","status":"draft","text":"G'raha Tia, urusan kita mungkin lebih cepat kalau rombongan ini dikepalai anggota Students sungguhan. Maukah kau memimpin jalan?"}
+{"key":"TEXT_VOICEMAN_06000_000920_GRAHATIA","src":"2da66dc33783a7cc","status":"draft","text":"Tentu. Seingatku kantor imigrasi ke arah sini. Mari?"}
+{"key":"TEXT_VOICEMAN_06000_000930_GRAHATIA","src":"e5612948db28b323","status":"draft","text":"Salam! Kami baru saja tiba, dan tak sabar ingin masuk ke kota. Sudikah Anda memproses permohonan masuk kami?"}
+{"key":"TEXT_VOICEMAN_06000_000940_IMMIGRATIONCONTROLSTAFF","src":"c6ee33bf9d90bc1a","status":"draft","text":"Tentu. Melihat tanda itu, Anda seorang Archon?"}
+{"key":"TEXT_VOICEMAN_06000_000950_GRAHATIA","src":"d3ec823d656098c1","status":"draft","text":"Benar. G'raha Tia dari Students of Baldesion, siap melayani."}
+{"key":"TEXT_VOICEMAN_06000_000960_GRAHATIA","src":"c66ed2c612b4e23b","status":"draft","text":"Saya sempat ditugaskan dalam tim survei di Eorzea, tapi kembali untuk membantu menata ulang organisasi kami. Rekan-rekan saya ini akan turut membantu."}
+{"key":"TEXT_VOICEMAN_06000_000970_IMMIGRATIONCONTROLSTAFF","src":"21787417e97bedcb","status":"draft","text":"Baik. Saya punya dokumen tentang rombongan Anda dan jadwal kedatangannya hari ini."}
+{"key":"TEXT_VOICEMAN_06000_000980_IMMIGRATIONCONTROLSTAFF","src":"badd68d33834d100","status":"draft","text":"Rupanya beberapa rekan Anda juga Archon. Silakan maju, permohonan mereka bisa kami proses lebih dulu."}
+{"key":"TEXT_VOICEMAN_06000_001000_ALISAIE","src":"be428e08ef986093","status":"draft","text":"Lihat cahayanya? Daftar itu terhubung lewat aether dengan catatan warga yang disimpan di repositori utama."}
+{"key":"TEXT_VOICEMAN_06000_001010_IMMIGRATIONCONTROLSTAFF","src":"0666fbee6761205b","status":"draft","text":"Status Anda sekalian sebagai Archon sudah saya pastikan, dan catatan perjalanannya sudah diperbarui. Selamat datang kembali."}
+{"key":"TEXT_VOICEMAN_06000_001020_IMMIGRATIONCONTROLSTAFF","src":"6a292093b997ab6d","status":"draft","text":"Nah, siapa berikutnya...?"}
+{"key":"TEXT_VOICEMAN_06000_001040_ALISAIE","src":"2871f0907422db35","status":"draft","text":"Dan Alisaie Leveilleur."}
+{"key":"TEXT_VOICEMAN_06000_001050_IMMIGRATIONCONTROLSTAFF","src":"19fcc1437315dc09","status":"draft","text":"Permohonan kalian berdua juga disetujui. Namun..."}
+{"key":"TEXT_VOICEMAN_06000_001060_IMMIGRATIONCONTROLSTAFF","src":"76d3dbd50992e5e1","status":"draft","text":"Seisi kota ramai membicarakan kepala House Leveilleur yang memutus hubungan dengan anak-anaknya."}
+{"key":"TEXT_VOICEMAN_06000_001070_IMMIGRATIONCONTROLSTAFF","src":"165fb19bcb252671","status":"draft","text":"Urusan pribadi semacam itu memang bukan alasan untuk menolak kalian, tapi saya minta jangan...memperkeruh keadaan. Zaman ini sudah cukup kacau."}
+{"key":"TEXT_VOICEMAN_06000_001080_ALPHINAUD","src":"78703a00f8ad5f01","status":"draft","text":"Akan kami ingat itu."}
+{"key":"TEXT_VOICEMAN_06000_001090_GRAHATIA","src":"d2efa3046f958a28","status":"draft","text":"Dua orang terakhir ini bukan warga Sharlayan, tapi dokumen mereka lengkap. Permohonannya sudah diajukan sebelumnya..."}
+{"key":"TEXT_VOICEMAN_06000_001100_IMMIGRATIONCONTROLSTAFF","src":"82908a3b2cc58c47","status":"draft","text":"Hmph. Nama dan pekerjaan?"}
+{"key":"TEXT_VOICEMAN_06000_Q3_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A3_000_001_NONE_VOICE","src":"080fbb96f1f989a1","status":"draft","text":"<string(gstr1)>. Petualang."}
+{"key":"TEXT_VOICEMAN_06000_A3_000_002_NONE_VOICE","src":"f950c6bb321e5146","status":"draft","text":"<string(gstr1)>. Perajin."}
+{"key":"TEXT_VOICEMAN_06000_A3_000_003_NONE_VOICE","src":"7332bc277c1d8f71","status":"draft","text":"<string(gstr1)>. Pahlawan Eorzea."}
+{"key":"TEXT_VOICEMAN_06000_001110_IMMIGRATIONCONTROLSTAFF","src":"d98071d3680b2df0","status":"draft","text":"“Petualang”... Yah, di Eorzea asal Anda itu rupanya dianggap pekerjaan yang sah, dan memang cocok dengan profil yang kami terima. Silakan masuk."}
+{"key":"TEXT_VOICEMAN_06000_001120_IMMIGRATIONCONTROLSTAFF","src":"3a698e4a8a74e39b","status":"draft","text":"Benar... Profil Anda menyebut “petualang”, tapi juga terlatih di bidang yang jauh lebih bermanfaat: pengadaan bahan dan produksi. Silakan masuk."}
+{"key":"TEXT_VOICEMAN_06000_001130_GRAHATIA","src":"416d6cc3dbc599a3","status":"draft","text":"Dan title itu memang layak disandangnya, percayalah!"}
+{"key":"TEXT_VOICEMAN_06000_001140_IMMIGRATIONCONTROLSTAFF","src":"1554d1c2d1a0bf32","status":"draft","text":"Di dokumen Anda tertulis “petualang”. Title yang satu ini tak disebut─Anda sematkan sendiri, ya? Tapi atasan Anda tampaknya bersedia menjamin Anda, jadi saya─dengan berat hati─mengizinkan Anda masuk. “Pahlawan.”"}
+{"key":"TEXT_VOICEMAN_06000_001150_IMMIGRATIONCONTROLSTAFF","src":"c2af38405c431659","status":"draft","text":"Dan Anda, Tuan?"}
+{"key":"TEXT_VOICEMAN_06000_001160_ESTINIEN","src":"50e9a8adbdea2628","status":"draft","text":"Estinien Varlineau. Mantan anggota Order of the Knights Dragoon di Ishgard."}
+{"key":"TEXT_VOICEMAN_06000_001170_IMMIGRATIONCONTROLSTAFF","src":"6655f91d289665b0","status":"draft","text":"Syukurlah, “mantan”. Lalu apa gerangan “profesi” Anda sekarang?"}
+{"key":"TEXT_VOICEMAN_06000_001180_KRILE","src":"ef1db69ac313615a","status":"draft","text":"(-???-)Izinkan saya menjelaskan!"}
+{"key":"TEXT_VOICEMAN_06000_001190_KRILE","src":"eff7dbb5913029f7","status":"draft","text":"Rekan saya ini tentara bayaran, disewa karena kemahirannya bertarung! Anda pasti tahu bahaya yang sering kami hadapi di alam liar, 'kan?"}
+{"key":"TEXT_VOICEMAN_06000_001200_IMMIGRATIONCONTROLSTAFF","src":"724f876f9cb8d51d","status":"draft","text":"Nona Baldesion. Kalau Anda berkeras menjaminnya, baiklah."}
+{"key":"TEXT_VOICEMAN_06000_001210_IMMIGRATIONCONTROLSTAFF","src":"d9565d597869690f","status":"draft","text":"Saya paham masa sulit menuntut tindakan nekat, tapi pilihan rekan Anda mengkhawatirkan. Ingat, satu kesalahan saja bisa berakibat berat bagi organisasi Anda."}
+{"key":"TEXT_VOICEMAN_06000_001220_KRILE","src":"6be94bc7708f7029","status":"draft","text":"Saya percaya penuh pada rekan-rekan pilihan saya, kawan-kawan yang terkasih dan tepercaya ini. Tapi terima kasih atas perhatiannya."}
+{"key":"TEXT_VOICEMAN_06000_001230_ALPHINAUD","src":"05aaffd6f549e531","status":"draft","text":"Krile, senang bertemu denganmu."}
+{"key":"TEXT_VOICEMAN_06000_001240_KRILE","src":"84966f7e3357a16c","status":"draft","text":"Aku juga! Meski pelayarannya panjang, kalian semua tampak segar bugar."}
+{"key":"TEXT_VOICEMAN_06000_001250_KRILE","src":"c31a70e702ffa6db","status":"draft","text":"Banyak yang harus dibicarakan, tapi bukan di sini tempatnya. Kita jalan dulu, ya?"}
+{"key":"TEXT_VOICEMAN_06000_001270_KRILE","src":"3e2606fdc1e21a63","status":"draft","text":"Selamat datang di Sharlayan, kawan-kawan!"}
+{"key":"TEXT_VOICEMAN_06000_001280_ESTINIEN","src":"b75192fa1f9ec51f","status":"draft","text":"Sebagai “tentara bayaranmu”, kuharap sambutannya termasuk gaji besar."}
+{"key":"TEXT_VOICEMAN_06000_001290_KRILE","src":"6606f23fcb4cc6e3","status":"draft","text":"Aku kan harus bilang sesuatu, Ser Irit Bicara!"}
+{"key":"TEXT_VOICEMAN_06000_001300_URIANGER","src":"de00c6acac85887f","status":"draft","text":"Maafkanlah aku. Aku tertahan..."}
+{"key":"TEXT_VOICEMAN_06000_001310_YSHTOLA","src":"1dc3f5e53997c5a5","status":"draft","text":"Tak apa, Urianger. Sekarang kita sudah lengkap."}
+{"key":"TEXT_VOICEMAN_06000_001320_KRILE","src":"c51b8044ad12d13b","status":"draft","text":"Kalau begitu, langsung ke urusannya saja, ya?"}
+{"key":"TEXT_VOICEMAN_06000_001330_KRILE","src":"99bc4959618b701f","status":"draft","text":"Apa pun yang terjadi, rencana Telophoroi harus kita gagalkan. Saat ini, kulihat ada dua jalan untuk mengumpulkan informasi yang bisa membantu kita."}
+{"key":"TEXT_VOICEMAN_06000_001340_KRILE","src":"7cdc3ecb4de1fbda","status":"draft","text":"Yang pertama, menyelidiki perubahan yang terjadi di Sharlayan, juga tingkah Forum belakangan ini yang sulit dimengerti."}
+{"key":"TEXT_VOICEMAN_06000_001350_KRILE","src":"ec881f452bab4e70","status":"draft","text":"Seperti yang sebagian besar kalian tahu, kesembilan puluh sembilan anggota Forum dipilih dari rakyat. Itu saja sudah menjamin beragamnya pendapat soal politik luar negeri."}
+{"key":"TEXT_VOICEMAN_06000_001360_KRILE","src":"0c860a2f892dbfcc","status":"draft","text":"Kaum Bibliothecs, misalnya, adalah kelompok konservatif yang ingin Sharlayan mencatat sejarah saja, tanpa ikut campur sedikit pun dalam membuatnya."}
+{"key":"TEXT_VOICEMAN_06000_001370_KRILE","src":"d7cab4acfa801175","status":"draft","text":"Di ujung lainnya ada pendukung diplomasi aktif dan campur tangan langsung. Kakekku, Galuf, salah satunya, begitu juga Archon Louisoix."}
+{"key":"TEXT_VOICEMAN_06000_001380_KRILE","src":"1b04fa2cb3393f7e","status":"draft","text":"Namun, meski golongan dan pandangan kami beragam, baru-baru ini permintaan bantuan Eorzea ditolak dengan suara bulat."}
+{"key":"TEXT_VOICEMAN_06000_001390_KRILE","src":"7a4bb35fff4c5500","status":"draft","text":"Yang lebih meresahkan, banyak yang beralasan ada tugas lain yang lebih mendesak."}
+{"key":"TEXT_VOICEMAN_06000_001400_GRAHATIA","src":"2b6ca83811d5a6c9","status":"draft","text":"Penolakan Fourchenault di Gridania juga bernada sama. Seolah, setelah menatap kiamat tanpa berkedip, dia berpaling begitu saja demi mengejar sesuatu yang lebih penting. Tapi apa kiranya itu?"}
+{"key":"TEXT_VOICEMAN_06000_001410_KRILE","src":"a554dab52ae552a1","status":"draft","text":"Itulah misterinya, dan aku minta bantuan kalian memecahkannya. Masa depan kita mungkin bergantung padanya."}
+{"key":"TEXT_VOICEMAN_06000_001420_KRILE","src":"8c46b8332c726ac3","status":"draft","text":"Jalan kedua menyangkut sebuah permintaan yang langsung ditujukan kepada Students of Baldesion."}
+{"key":"TEXT_VOICEMAN_06000_001430_KRILE","src":"a816850707b5aadb","status":"draft","text":"Organisasi kami didirikan terutama untuk meneliti gejala aneh yang belum terjelaskan di seluruh dunia. Relik dan reruntuhan misterius, gangguan sihir, dan semacamnya."}
+{"key":"TEXT_VOICEMAN_06000_001440_KRILE","src":"a9845627ecd95737","status":"draft","text":"Dibanding rekan-rekan Sharlayan yang lebih suka menutup diri, hubungan kami dengan luar negeri erat─terutama dengan para cendekiawan yang sama-sama mencintai hal-hal tak dikenal."}
+{"key":"TEXT_VOICEMAN_06000_001450_KRILE","src":"17a853a9bd7df730","status":"draft","text":"Permintaan ini datang dari salah satu kenalan semacam itu─Nidhana, alkemis yang tinggal nun jauh di Thavnair."}
+{"key":"TEXT_VOICEMAN_06000_001460_KRILE","src":"0682eb818632fede","status":"draft","text":"Suratnya menceritakan sebuah menara yang muncul tiba-tiba, disusul pemanggilan sesuatu yang kuduga adalah lunar primal."}
+{"key":"TEXT_VOICEMAN_06000_001470_KRILE","src":"cf2719e0d8fc5d74","status":"draft","text":"Menanggapi ancaman itu, satrap Radz-at-Han─orang yang memerintah negara-kota itu─memerintahkan para alkemis mencari cara mengatasi menara tersebut."}
+{"key":"TEXT_VOICEMAN_06000_001480_URIANGER","src":"b58cfce9551615a0","status":"draft","text":"Para perajin negeri itu mewarisi tradisi kuno─yang tak serupa dengan tradisi rekan mereka di Ul'dah."}
+{"key":"TEXT_VOICEMAN_06000_001490_URIANGER","src":"e918ff241db6799a","status":"draft","text":"Mungkin─tidak, besar kemungkinannya─mereka telah menggali kebenaran yang tak terjangkau Eorzea maupun sekutunya di Far East."}
+{"key":"TEXT_VOICEMAN_06000_001500_KRILE","src":"ab1a00e302d64c58","status":"draft","text":"Mereka memang sudah punya siasat, meski masih perlu diteliti lebih lanjut. Untuk itu, mereka minta diperkenalkan dengan seorang pejuang tangguh yang dilindungi berkah Cahaya."}
+{"key":"TEXT_VOICEMAN_06000_001510_YSHTOLA","src":"a3fdfb41ed5776c2","status":"draft","text":"Kalau kita membagi kekuatan untuk menempuh kedua jalan Krile, sudah jelas kau sebaiknya ikut kelompok yang ke Thavnair."}
+{"key":"TEXT_VOICEMAN_06000_001520_YSHTOLA","src":"d433ef11e2ba30a2","status":"draft","text":"Tapi penyelidikan di Sharlayan juga sangat penting. Kurasa sama pentingnya dengan yang di Thavnair, sebab nasib dunia mungkin bergantung pada hasil keduanya."}
+{"key":"TEXT_VOICEMAN_06000_001530_KRILE","src":"ff71cca1f71ce707","status":"draft","text":"Ya, memang dilema."}
+{"key":"TEXT_VOICEMAN_06000_001540_KRILE","src":"690a78f2ac776a34","status":"draft","text":"Ini permintaan yang berat─dan sudah terlalu sering─tapi peluang kita lebih besar kalau kau memimpin di kedua medan."}
+{"key":"TEXT_VOICEMAN_06000_001550_KRILE","src":"d9cf4e7649dcce76","status":"draft","text":"Kau memang pahlawan kami. Soal mana yang didahulukan, kami serahkan padamu. Sekarang mari kita tentukan pembagian tugas yang lain."}
+{"key":"TEXT_VOICEMAN_06000_001560_KRILE","src":"e56083cbf903ce63","status":"draft","text":"Aku sendiri akan melanjutkan yang sudah kumulai di Sharlayan. Aku juga ingin meminjam jasa satu-dua Archon."}
+{"key":"TEXT_VOICEMAN_06000_001570_YSHTOLA","src":"eec851aed8b12197","status":"draft","text":"Dengan begitu kau bisa mengakses bahan bacaan yang lebih luas. Aku akan membantu soal itu."}
+{"key":"TEXT_VOICEMAN_06000_001580_GRAHATIA","src":"59819d4d37d8a61b","status":"draft","text":"Izinkan aku ikut membantu. Aku punya sedikit pengalaman di bidang penelitian."}
+{"key":"TEXT_VOICEMAN_06000_001590_ALPHINAUD","src":"17d9b0c1f0dd709d","status":"draft","text":"Alisaie dan aku juga ingin membantu, kalau kau berkenan."}
+{"key":"TEXT_VOICEMAN_06000_001600_ALISAIE","src":"5692c6649b1feec6","status":"draft","text":"Apa saja, asal bisa memahami sedikit isi kepala ayah kami dan Forum."}
+{"key":"TEXT_VOICEMAN_06000_001610_KRILE","src":"36e3045f2b7e9abb","status":"draft","text":"Tentu, makin ramai makin baik!"}
+{"key":"TEXT_VOICEMAN_06000_001620_THANCRED","src":"d39c8e3e46f1cc9e","status":"draft","text":"Baik, kami sisanya akan pergi ke Thavnair."}
+{"key":"TEXT_VOICEMAN_06000_001630_THANCRED","src":"edabd08de108e517","status":"draft","text":"Ada pendapat? Keberatan?"}
+{"key":"TEXT_VOICEMAN_06000_001640_ESTINIEN","src":"495a47b208681032","status":"draft","text":"Aku pernah melewati Thavnair saat hendak menyusup ke Kekaisaran. Aku tak cakap jadi pemandu wisata, tapi cukup tahu letak tempat-tempatnya."}
+{"key":"TEXT_VOICEMAN_06000_001650_THANCRED","src":"73b0d390a1fcf884","status":"draft","text":"Kalau begitu, dengan senang hati kau kuajak. Jadi kelompok ini kau, aku, dan Urianger."}
+{"key":"TEXT_VOICEMAN_06000_001660_KRILE","src":"d91a81864e6689f7","status":"draft","text":"Setelah ini beri aku waktu sebentar, akan kusampaikan semua rincian permintaan Nidhana."}
+{"key":"TEXT_VOICEMAN_06000_001670_KRILE","src":"238095f92f51abcd","status":"draft","text":"Anggap aula ini titik temu kita begitu tugas masing-masing selesai. Semoga penyelidikan kita membuahkan hasil!"}
+{"key":"TEXT_VOICEMAN_06000_001680_ALISAIE","src":"31214bf1e468e174","status":"draft","text":"Waktu Ayah memutus hubungan dengan kami, aku tak percaya apa yang kudengar."}
+{"key":"TEXT_VOICEMAN_06000_001690_ALISAIE","src":"7264203414b1daa5","status":"draft","text":"Baru lama setelahnya kata-kata itu meresap. Baru saat itu kurasakan betapa berat artinya."}
+{"key":"TEXT_VOICEMAN_06000_001700_ALISAIE","src":"09f29fb753137aa6","status":"draft","text":"Kau ingat waktu kita memutuskan pergi ke Sharlayan?"}
+{"key":"TEXT_VOICEMAN_06000_001710_ALISAIE","src":"7c3f4e34770dd84d","status":"draft","text":"Kata G'raha, Forum bertekad merahasiakan semuanya dari kita, dan “sandiwara” Ayah yang berbisa itu bagian dari siasatnya. Supaya kita menjaga jarak."}
+{"key":"TEXT_VOICEMAN_06000_001720_ALISAIE","src":"5d3d72b05447e788","status":"draft","text":"Mungkin memang begitu. Ayah sering berdebat dengan Kakek, tapi tak pernah dengan...penghinaan sedingin itu."}
+{"key":"TEXT_VOICEMAN_06000_001730_ALISAIE","src":"51d394869bc7288a","status":"draft","text":"Dan...waktu dia menuntut apa yang membenarkan pengorbanan kita dalam perang...sejujurnya aku tak tahu harus menjawab apa."}
+{"key":"TEXT_VOICEMAN_06000_001740_ALISAIE","src":"37266fbe08bc5b86","status":"draft","text":"Alphinaud juga tidak, aku tahu, tapi...tak pernah sekejap pun aku mengira pilihan kami salah. Jadi aku cuma bisa marah dalam diam."}
+{"key":"TEXT_VOICEMAN_06000_001750_ALISAIE","src":"68346bebd34a7728","status":"draft","text":"Baru setelahnya aku sadar betapa kekanak-kanakannya aku. Keras kepala dan merasa paling benar rupanya turunan keluarga."}
+{"key":"TEXT_VOICEMAN_06000_001760_ALISAIE","src":"b8660edd3ff5848b","status":"draft","text":"Andai saja waktu itu aku bisa menjawab dengan sopan, mungkin semuanya akan lain..."}
+{"key":"TEXT_VOICEMAN_06000_001770_ALISAIE","src":"e4ed786f72407296","status":"draft","text":"Mereka pasti mengangkut barang ke Labyrinthos."}
+{"key":"TEXT_VOICEMAN_06000_001780_ALISAIE","src":"226baf124c568e5a","status":"draft","text":"Kompleks raksasa di bawah pulau ini."}
+{"key":"TEXT_VOICEMAN_06000_001790_ALISAIE","src":"aeaefebf8793f72d","status":"draft","text":"Sharlayan terkenal mengarsipkan pengetahuan dari seluruh dunia. Nah, pengetahuan itu tak cuma disimpan dalam buku berdebu dan spesimen kering."}
+{"key":"TEXT_VOICEMAN_06000_001800_ALISAIE","src":"28a964c0e595e11a","status":"draft","text":"Perpustakaan “hidup” kami─segala macam flora dan fauna─dipelihara dan dipelajari di fasilitas bawah tanah itu."}
+{"key":"TEXT_VOICEMAN_06000_001810_ALISAIE","src":"37b94a5f4cc42974","status":"draft","text":"...Tapi kiriman tadi rasanya luar biasa besar. Waktu aku tinggal di sini, kargo seperti itu jarang sekali terlihat diangkut perahu."}
+{"key":"TEXT_VOICEMAN_06000_001820_ALISAIE","src":"7d8773d0db40112b","status":"draft","text":"Tunggu. Bukankah di Last Stand kau dengar para gleaner lebih sering keluar masuk daripada biasanya?"}
+{"key":"TEXT_VOICEMAN_06000_001830_ALISAIE","src":"71091cfe5adf712e","status":"draft","text":"Kurasa merekalah yang tadi mengawaki perahu-perahu itu. Dan gleaner tunduk kepada Forum..."}
+{"key":"TEXT_VOICEMAN_06000_001840_ALISAIE","src":"c795650e4f150aef","status":"draft","text":"Kalau munculnya Telophoroi yang memicu kesibukan mendadak ini, mungkin di Labyrinthos ada petunjuk tentang rencana Forum!"}
+{"key":"TEXT_VOICEMAN_06000_001850_EMETSELCH","src":"8c564f9c9325cc7a","status":"draft","text":"Jauh di bawah kota kaum cendekia, matahari palsu bersinar di langit buatan."}
+{"key":"TEXT_VOICEMAN_06000_001860_EMETSELCH","src":"95237d993edc5099","status":"draft","text":"Di zaman mana pun ada orang yang menganggap lantai sebagai sambungan rak bukunya, dan para arsitek ruang simpan ini pasti termasuk golongan istimewa itu."}
+{"key":"TEXT_VOICEMAN_06000_001870_EMETSELCH","src":"b74ec1f646849c60","status":"draft","text":"Kalau tumpukannya terlalu tinggi, buat yang baru. Kalau tak ada ruang lagi, buat ruang baru."}
+{"key":"TEXT_VOICEMAN_06000_001880_EMETSELCH","src":"83900f68ef44d661","status":"draft","text":"Mulanya jalan keluar yang sederhana. Lalu, sedikit demi sedikit...perubahan yang mendalam."}
+{"key":"TEXT_VOICEMAN_06000_001890_EMETSELCH","src":"ddc3722a04d92c9a","status":"draft","text":"Pengetahuan terkubur di bawah pengetahuan─labirin yang terus tumbuh dan merayap, tanpa jalan keluar."}
+{"key":"TEXT_VOICEMAN_06000_001900_KRILE","src":"67ccc4b124fda4ee","status":"draft","text":"Tak seperti yang kalian bayangkan? Harus kuakui, tiruannya sangat meyakinkan."}
+{"key":"TEXT_VOICEMAN_06000_001910_KRILE","src":"d6b193dcd908867b","status":"draft","text":"Tapi percayalah, kita ada tepat di bawah Sharlayan. Angin yang kalian rasakan, gemericik air yang kalian dengar─semua buatan manusia."}
+{"key":"TEXT_VOICEMAN_06000_001920_YSHTOLA","src":"bcef5a71501f3294","status":"draft","text":"Pulau ini vulkanis, dan dahulu kala rongga raksasa ini pasti penampung magma."}
+{"key":"TEXT_VOICEMAN_06000_001930_YSHTOLA","src":"164a51ad32ad06ab","status":"draft","text":"Rongga ini ditemukan sekitar empat ratus tahun lalu, lalu dijadikan tempat menyimpan gulungan, spesimen, dan semacamnya. Sejak itu renovasinya nyaris tak pernah berhenti, dan lapisan bawahnya masih terus diperluas."}
+{"key":"TEXT_VOICEMAN_06000_001940_ALISAIE","src":"a15a0217bc794f9e","status":"draft","text":"Bukankah orang-orang itu gleaner?"}
+{"key":"TEXT_VOICEMAN_06000_001950_ALPHINAUD","src":"7e6037497a6a5ba8","status":"draft","text":"Ya, kalau melihat pakaiannya. Biasanya mereka bekerja sendiri-sendiri, tapi tampaknya hari ini aturan itu dilanggar dengan penuh semangat."}
+{"key":"TEXT_VOICEMAN_06000_001960_ALPHINAUD","src":"688d86d3b0a74db4","status":"draft","text":"Mungkin dugaanmu benar─mereka sedang mengerjakan tugas di luar kebiasaan."}
+{"key":"TEXT_VOICEMAN_06000_001970_ALISAIE","src":"e764b2852d42df54","status":"draft","text":"Kalau begitu, ayo berpencar dan cari jawaban!"}
+{"key":"TEXT_VOICEMAN_06000_001990_KRILE","src":"45b42d6272df8ef7","status":"draft","text":"Apa barusan kau memanggilku?"}
+{"key":"TEXT_VOICEMAN_06000_002000_KRILE","src":"04fde475787713cc","status":"draft","text":"Tidak? Aneh. Aku pasti agak pusing karena perjalanan turun tadi."}
+{"key":"TEXT_VOICEMAN_06000_002010_KRILE","src":"8a326d5083fad821","status":"draft","text":"A-Aku pasti baik-baik saja. Ayo mulai bekerja, ya?"}
+{"key":"TEXT_VOICEMAN_06000_002020_ERENVILLE","src":"99f468ae4331638f","status":"draft","text":"Bidikan lumayan."}
+{"key":"TEXT_VOICEMAN_06000_002030_ERENVILLE","src":"ac689bea8311b7d4","status":"draft","text":"Kerja bagus! Biar kuikat dulu yang satu ini, nanti aku ke tempatmu."}
+{"key":"TEXT_VOICEMAN_06000_002040_KRILE","src":"a4523fdde6d40eb8","status":"draft","text":"Di situ kau rupanya. Ada temuan baru?"}
+{"key":"TEXT_VOICEMAN_06000_002050_ALISAIE","src":"8f559c6758a27855","status":"draft","text":"Jadi kau bertemu gleaner itu lagi, kali ini untuk...menangkap burung enggang?"}
+{"key":"TEXT_VOICEMAN_06000_002060_ALISAIE","src":"368b84636abcc697","status":"draft","text":"Menangkap dan membawa masuk makhluk dari luar, aku paham, tapi apa gunanya mengejar yang sudah ada di sini?"}
+{"key":"TEXT_VOICEMAN_06000_002070_ERENVILLE","src":"c8cd7cf62f4f4e1e","status":"draft","text":"Oh, sederhana saja sebenarnya."}
+{"key":"TEXT_VOICEMAN_06000_002080_ERENVILLE","src":"b500a741c98b7caf","status":"draft","text":"Kadang kami mengeluarkan spesimen yang tak lagi diperlukan untuk penelitian, atau yang sulit dipelihara. Tapi kami tak bisa melepasnya begitu saja."}
+{"key":"TEXT_VOICEMAN_06000_002090_ERENVILLE","src":"f5d896f7b2788a6c","status":"draft","text":"Memulangkan makhluk seperti itu dengan selamat ke habitat asalnya juga tugas seorang gleaner."}
+{"key":"TEXT_VOICEMAN_06000_002100_ERENVILLE","src":"724bd0fbe49a2cb9","status":"draft","text":"Tapi yang ini lain, sayangnya. Aku diminta membawa burung ini ke “bawah”."}
+{"key":"TEXT_VOICEMAN_06000_002110_YSHTOLA","src":"61149bbe50189dae","status":"draft","text":"Bagian terlarang di lapisan bawah Labyrinthos. Hanya terbuka bagi segelintir peneliti pilihan Forum."}
+{"key":"TEXT_VOICEMAN_06000_002120_YSHTOLA","src":"bedd0761debfffd1","status":"draft","text":"Proyek di bawah sana jadi bahan desas-desus. Sihir terlarang. Teknologi maju yang tak boleh jatuh ke tangan orang luar. Archon pun tak diberi tahu kebenarannya."}
+{"key":"TEXT_VOICEMAN_06000_002130_YSHTOLA","src":"9e1a316c50234c70","status":"draft","text":"Mereka yang tahu─para peneliti yang terlibat dalam kerja rahasia ini─tak boleh bebas berjalan di kota, dan diharuskan tinggal di tempat terpencil."}
+{"key":"TEXT_VOICEMAN_06000_002140_ALPHINAUD","src":"d46a3f50e4ac6aba","status":"draft","text":"Untuk apa fasilitas dengan keamanan seketat itu memerlukan burung enggang? Untuk...untuk percobaan?"}
+{"key":"TEXT_VOICEMAN_06000_002150_ERENVILLE","src":"10cdbcc2236f505f","status":"draft","text":"Mungkin. Aku tak diberi penjelasan."}
+{"key":"TEXT_VOICEMAN_06000_002160_ERENVILLE","src":"28c5f1dcc6c78817","status":"draft","text":"Tapi melihat daftar permintaan untukku dan rekan-rekanku, kuragu ini untuk penelitian canggih apa pun."}
+{"key":"TEXT_VOICEMAN_06000_002170_ERENVILLE","src":"f4e55137ef57b3f1","status":"draft","text":"Aku lebih percaya kami sedang bersiap pindah ke selatan. Ke Meracydia atau sekitarnya."}
+{"key":"TEXT_VOICEMAN_06000_002180_ALISAIE","src":"af24820175750e23","status":"draft","text":"Apa? Kenapa kau bilang begitu?"}
+{"key":"TEXT_VOICEMAN_06000_002190_ERENVILLE","src":"011fcc69873f275f","status":"draft","text":"Banyak flora dan fauna yang harus kami kumpulkan bisa jadi sumber pangan yang andal."}
+{"key":"TEXT_VOICEMAN_06000_002200_ERENVILLE","src":"40f6e44621c5f180","status":"draft","text":"Spesiesnya juga relatif tangguh. Tahan iklim keras. Dan beberapa di antaranya dikenal ampuh menyuburkan tanah dan memurnikan air."}
+{"key":"TEXT_VOICEMAN_06000_002210_ALISAIE","src":"0a0546ff7a5afa79","status":"draft","text":"Kalau begitu penjelasannya, pindah memang terdengar masuk akal."}
+{"key":"TEXT_VOICEMAN_06000_002220_ERENVILLE","src":"aeb7bc561cfc4f36","status":"draft","text":"Tapi itu cuma dugaan. Lewat tugas kami, gleaner hanya melihat sepotong-sepotong rencana Forum."}
+{"key":"TEXT_VOICEMAN_06000_002230_ERENVILLE","src":"a3dbad5d6c0c5661","status":"draft","text":"Yang utama bagi kami, semua yang kami kumpulkan, hidup atau tidak, terjaga baik demi pengetahuan generasi mendatang."}
+{"key":"TEXT_VOICEMAN_06000_002240_ERENVILLE","src":"a304383200847eb4","status":"draft","text":"Nah, aku benar-benar harus pergi. Sayang aku tak bisa memberimu imbalan yang pantas."}
+{"key":"TEXT_VOICEMAN_06000_002250_YSHTOLA","src":"6f7b358d8467ebb1","status":"draft","text":"Kalau begitu, mungkin ada imbalan dalam bentuk lain? Kami harus mencapai lapisan bawah."}
+{"key":"TEXT_VOICEMAN_06000_002260_YSHTOLA","src":"0e815c67c0ecd54b","status":"draft","text":"Dan karena kau toh akan turun membawa muatanmu, barangkali kami bisa ikut sebagai...asistenmu?"}
+{"key":"TEXT_VOICEMAN_06000_002270_ERENVILLE","src":"a44f8edd355173ac","status":"draft","text":"Sayangnya tak bisa. Begitu hewannya siap diangkut, kami menurunkannya secara terpisah lewat lift."}
+{"key":"TEXT_VOICEMAN_06000_002280_ERENVILLE","src":"30c1c6fcea81829c","status":"draft","text":"Aku memang akan menyusul untuk melapor, tapi mana mungkin kalian kusebut kuli angkut kalau tak ada lagi yang diangkut."}
+{"key":"TEXT_VOICEMAN_06000_002290_YSHTOLA","src":"4f505d93f2e42cd6","status":"draft","text":"...Benar juga. Lupakan saja ucapanku."}
+{"key":"TEXT_VOICEMAN_06000_002300_ERENVILLE","src":"5a95621d503a4675","status":"draft","text":"Bagaimana kalau memanjat? Kalau kalian cukup kuat dan berani, ada jalan lain ke bawah."}
+{"key":"TEXT_VOICEMAN_06000_002310_ERENVILLE","src":"e9e911af15ec9c54","status":"draft","text":"Jalan ini menuju facet ketiga puluh tiga─terowongan yang digali saat salah satu perluasan Labyrinthos."}
+{"key":"TEXT_VOICEMAN_06000_002320_ERENVILLE","src":"04571f34d4bc3202","status":"draft","text":"Aku tak bisa menjamin jalurnya aman dilalui, tapi seharusnya tembus ke Medial Circuit di bawah."}
+{"key":"TEXT_VOICEMAN_06000_002330_KRILE","src":"fa441a23bb110147","status":"draft","text":"Aku bahkan tak pernah tahu ada tempat seperti itu! Terima kasih, ini jalan keluar yang sempurna."}
+{"key":"TEXT_VOICEMAN_06000_002340_ERENVILLE","src":"b2646463b23b1021","status":"draft","text":"Sama-sama, tapi kalian sudah kuperingatkan. Kalau jalannya terlalu berbahaya, sebaiknya berbalik. Selamat siang."}
+{"key":"TEXT_VOICEMAN_06000_002350_ALISAIE","src":"a484e62b0d0027ff","status":"draft","text":"Yah, berbalik jelas bukan pilihan, setelah kita sampai sejauh ini. Ayo kita lihat terowongan itu."}
+{"key":"TEXT_VOICEMAN_06000_002360_BOTANISTMAN","src":"b1134b4525884bff","status":"draft","text":"(-???-)Sulit mengalihkan mata, ya?"}
+{"key":"TEXT_VOICEMAN_06000_002370_BOTANISTMAN","src":"85e7e37b401c1b34","status":"draft","text":"Tapi mereka bukan sekadar bunga cantik. “Heartbloom” peka terhadap emosi di sekitarnya."}
+{"key":"TEXT_VOICEMAN_06000_002390_BOTANISTMAN","src":"aa05168f8db7576c","status":"draft","text":"Anda tampak tak yakin. Tapi percayalah, itu benar."}
+{"key":"TEXT_VOICEMAN_06000_002400_BOTANISTMAN","src":"c177d7275155f85b","status":"draft","text":"Warna kelabu ini, misalnya. Ia mencerminkan kecemasan dan ketergesaan orang-orang di sekitar sini yang dikejar perintah mendadak."}
+{"key":"TEXT_VOICEMAN_06000_002410_BOTANISTMAN","src":"c8fefadf332ef105","status":"draft","text":"Perasaan kuat seperti itu membuat kelopaknya berubah warna. Cerah dan berpendar saat ada kegembiraan. Gelap dan redup saat ada rasa frustrasi atau putus asa."}
+{"key":"TEXT_VOICEMAN_06000_002420_BOTANISTMAN","src":"136a8ed6121487fa","status":"draft","text":"Namun, dengan seluruh kearifan Sharlayan pun, kami belum menemukan asas yang mendasari daya empati ini."}
+{"key":"TEXT_VOICEMAN_06000_002430_BOTANISTMAN","src":"c726b9f5b0fe07db","status":"draft","text":"Dan masih ada misteri lain. Bunga ini luar biasa panjang umur, tapi sangat jarang berkembang biak, sehingga populasi muda di alam liar sulit ditemukan."}
+{"key":"TEXT_VOICEMAN_06000_002440_BOTANISTMAN","src":"6e56761701be1c17","status":"draft","text":"Karena terlalu jarang terlihat untuk dipetakan sebarannya, dan tak ada kerabat dekat yang bisa dilacak, kami belum bisa menentukan tanah asalnya."}
+{"key":"TEXT_VOICEMAN_06000_002450_BOTANISTMAN","src":"ee0711fd011dd0ea","status":"draft","text":"Lebih rumit lagi, setiap budaya yang samar-samar mengenalnya memberinya nama dan mitos yang berbeda. Upaya kami menelusurinya lewat catatan sejarah cuma berbuah frustrasi."}
+{"key":"TEXT_VOICEMAN_06000_002460_BOTANISTMAN","src":"0385f25a40c7e01e","status":"draft","text":"Sebagai pencinta botani, suatu hari saya ingin menyingkap rahasia heartbloom...tapi sayangnya tugas lain harus didahulukan. Silakan lanjutkan renungan Anda."}
+{"key":"TEXT_VOICEMAN_06000_002470_YSHTOLA","src":"0872f4c1f6cbf4de","status":"draft","text":"Apa ada hal menarik yang kauketahui?"}
+{"key":"TEXT_VOICEMAN_06000_002480_YSHTOLA","src":"a0b48295bb20b725","status":"draft","text":"Bunga yang bereaksi terhadap perasaan? Aneh... Harus kuakui, aku belum pernah mendengar hal semacam itu."}
+{"key":"TEXT_VOICEMAN_06000_002490_ALISAIE","src":"c7364cc709986898","status":"draft","text":"Semua ini menarik sekali, tapi sejauh ini kita belum mendapat petunjuk berarti tentang rencana Forum."}
+{"key":"TEXT_VOICEMAN_06000_002500_ALPHINAUD","src":"45198be34d1bbfa3","status":"draft","text":"Benar... Kesibukan di sini memang cukup untuk mendukung dugaan Erenville bahwa peningkatan produksi pangan sedang diutamakan..."}
+{"key":"TEXT_VOICEMAN_06000_002510_ALPHINAUD","src":"3ed313063efbad6c","status":"draft","text":"Sayangnya bagi penyelidikan kita, para pekerja ini tak pernah diberi tahu apa peran tugas mereka dalam rencana besarnya."}
+{"key":"TEXT_VOICEMAN_06000_002520_ALISAIE","src":"c1b3ca57824fe870","status":"draft","text":"Ugh. Andai saja kita bisa langsung menginterogasi anggota Forum."}
+{"key":"TEXT_VOICEMAN_06000_002530_ALISAIE","src":"bec65b3393645b41","status":"draft","text":"Bukankah itu pintu masuk Archeion?"}
+{"key":"TEXT_VOICEMAN_06000_002540_ALISAIE","src":"6d07eae4d06de989","status":"draft","text":"Lihat, di sana... Kurasa itu Erenville."}
+{"key":"TEXT_VOICEMAN_06000_002550_ALPHINAUD","src":"5c6ab7d95ca990e0","status":"draft","text":"Agak sulit dipastikan dari sini, tapi...tapi kurasa kau benar. Dia memang bilang akan turun untuk melapor."}
+{"key":"TEXT_VOICEMAN_06000_002560_YSHTOLA","src":"58584af9733569e6","status":"draft","text":"Erenville menerima perintah dari Forum. Bukankah berarti atasan yang dilaporinya itu anggota Forum─atau setidaknya orang dekat mereka?"}
+{"key":"TEXT_VOICEMAN_06000_002570_ALPHINAUD","src":"ecc16f23444a1bf4","status":"draft","text":"Maksudmu kita menguping pembicaraan mereka!? Bagaimana dengan risikonya?"}
+{"key":"TEXT_VOICEMAN_06000_002580_YSHTOLA","src":"8d028efbfb8e429f","status":"draft","text":"Hanya kita yang menanggungnya. Kita takkan mengganggu kerja Erenville, dan dia takkan terseret sebagai kaki tangan."}
+{"key":"TEXT_VOICEMAN_06000_002590_YSHTOLA","src":"840c2fd28e699030","status":"draft","text":"Kalau kalian keberatan ikut, aku bisa melakukannya sendiri."}
+{"key":"TEXT_VOICEMAN_06000_002600_ALPHINAUD","src":"e4a0a4757f25dce9","status":"draft","text":"Tidak. Aku sendiri yang bilang ingin tahu niat Ayah. Dan jawabannya takkan datang hanya dengan bertanya baik-baik."}
+{"key":"TEXT_VOICEMAN_06000_002610_ALISAIE","src":"9bbd432660b47fb0","status":"draft","text":"Kita bisa minta maaf nanti kalau perlu. Sekarang, kita butuh remah informasi sekecil apa pun. Masa bodoh dengan akibatnya."}
+{"key":"TEXT_VOICEMAN_06000_002620_YSHTOLA","src":"df0bd9a1752f5a9a","status":"draft","text":"Mungkin sebaiknya kau ikut juga. Malah, kita semua sebaiknya..."}
+{"key":"TEXT_VOICEMAN_06000_002650_KRILE","src":"bc6c316c2b9bda7b","status":"draft","text":"Oh! Ya! Itu memang rencana yang bagus!"}
+{"key":"TEXT_VOICEMAN_06000_002660_YSHTOLA","src":"3dea449f262da6c8","status":"draft","text":"Syukurlah kau setuju..."}
+{"key":"TEXT_VOICEMAN_06000_002670_ALISAIE","src":"10c20a25026c7478","status":"draft","text":"Cepat, Erenville bergerak. Kita harus mendekat sebelum kehilangan dia!"}
+{"key":"TEXT_VOICEMAN_06000_002680_KRILE","src":"2ad1e0aa7d72f385","status":"draft","text":"Sedikit lagi. Aku hampir bisa menggapaimu..."}
+{"key":"TEXT_VOICEMAN_06000_002700_REQUESTEDLEGISLATOR","src":"06a65147ec15a7a9","status":"draft","text":"Saya yakin imbalannya akan lebih dari memuaskan. Kami ingin menegaskan bahwa kami senang dengan kerja Anda yang cepat dan teliti."}
+{"key":"TEXT_VOICEMAN_06000_002710_REQUESTEDLEGISLATOR","src":"93c0cadfc6ec04ef","status":"draft","text":"Begitu senangnya, sampai kami datang membawa tugas baru yang memerlukan tangan cakap Anda."}
+{"key":"TEXT_VOICEMAN_06000_002720_ERENVILLE","src":"c81b04f41d9f16e6","status":"draft","text":"Daftar panjang lagi."}
+{"key":"TEXT_VOICEMAN_06000_002730_ERENVILLE","src":"20d277757aa5594b","status":"draft","text":"Izinkan aku bicara terus terang. Para gleaner sudah hampir tumbang karena permintaan Anda yang tak ada habisnya."}
+{"key":"TEXT_VOICEMAN_06000_002740_ERENVILLE","src":"a0552d6ecf661e59","status":"draft","text":"Kami bukan familiar yang bisa diperas. Kami cendekiawan Sharlayan, dan kami berhak atas penjelasan untuk perlakuan tak pantas ini. Apa yang semendesak itu?"}
+{"key":"TEXT_VOICEMAN_06000_002750_REQUESTEDLEGISLATOR","src":"db0503feda400d30","status":"draft","text":"...Di zaman yang telah lama silam, Sharlayan diserahi sebuah tugas mahapenting."}
+{"key":"TEXT_VOICEMAN_06000_002760_REQUESTEDLEGISLATOR","src":"d2b1dd4101553f9e","status":"draft","text":"Dan kini, saat kabar tentang Final Days menggantung berat di udara, tiba waktunya kita menunaikan tugas itu."}
+{"key":"TEXT_VOICEMAN_06000_002770_REQUESTEDLEGISLATOR","src":"2608ba617026de45","status":"draft","text":"Saya tak bisa berkata lebih, tapi saya berjanji: semuanya akan dibuka pada waktunya. Dan saat itu, Anda akan mengerti bahwa jerih payah Anda adalah demi kebaikan tertinggi."}
+{"key":"TEXT_VOICEMAN_06000_002780_ERENVILLE","src":"66738b4fd169589a","status":"draft","text":"Kalau begitu, akan kulaksanakan. Untuk saat ini."}
+{"key":"TEXT_VOICEMAN_06000_002790_ERENVILLE","src":"8864f49b7dc88049","status":"draft","text":"Tapi kalau Anda tak mau para gleaner bangkit memprotes, kusarankan kondisi kerja kami diperbaiki secara nyata. Janji akan membuka semuanya tak menyelesaikan keadaan sekarang."}
+{"key":"TEXT_VOICEMAN_06000_002800_REQUESTEDLEGISLATOR","src":"990eb329229d181b","status":"draft","text":"Masuk akal. Keluhan Anda akan disampaikan kepada Forum."}
+{"key":"TEXT_VOICEMAN_06000_002810_ERENVILLE","src":"2eeab7bac2e05ed2","status":"draft","text":"Kuharap itu cukup jelas. Anggap utangku pada kalian sudah lunas."}
+{"key":"TEXT_VOICEMAN_06000_002820_ERENVILLE","src":"4d8a39f4aaec4c27","status":"draft","text":"Aku memang punya keraguan soal Forum, tapi aku ingin percaya mereka memikirkan yang terbaik bagi kami."}
+{"key":"TEXT_VOICEMAN_06000_002830_ERENVILLE","src":"ae7fa5348d490cef","status":"draft","text":"Karena itu aku lega kalian sibuk mengendus kebenarannya. Kita tak bisa mempertaruhkan segalanya pada satu hal─rencana besar mereka─tanpa memahami dulu risikonya."}
+{"key":"TEXT_VOICEMAN_06000_002840_ALISAIE","src":"096a9c7f762b1244","status":"draft","text":"Tunggu, dari mana kau tahu itu kami?"}
+{"key":"TEXT_VOICEMAN_06000_002850_ERENVILLE","src":"76324170d1acc7c4","status":"draft","text":"Kalau mau menyamar jadi katak, pelajari dulu yang asli. Dan jangan coba menipu ahlinya."}
+{"key":"TEXT_VOICEMAN_06000_002860_KRILE","src":"704ecd94a3ff4cdf","status":"draft","text":"Untukmu. Spell ini akan menjaganya agar tak layu."}
+{"key":"TEXT_VOICEMAN_06000_002870_KRILE","src":"afe9b90cb1db1ab7","status":"draft","text":"Kata-Nya, kau akan membutuhkannya dalam perjalanan nanti."}
+{"key":"TEXT_VOICEMAN_06000_002880_KRILE","src":"ee98e0db8d687a40","status":"draft","text":"Maukah kau bicara dengan-Nya sekarang? Tentu aku tak bisa sejernih Minfilia, tapi..."}
+{"key":"TEXT_VOICEMAN_06000_002890_KRILE","src":"ce2fb03fea6af2b8","status":"draft","text":"(-Hydaelyn-)...Terima kasih."}
+{"key":"TEXT_VOICEMAN_06000_002900_HYDAELYN","src":"ce2fb03fea6af2b8","status":"draft","text":"(-Hydaelyn-)...Terima kasih."}
+{"key":"TEXT_VOICEMAN_06000_002910_HYDAELYN","src":"8e366a5af84ee69d","status":"draft","text":"(-Hydaelyn-)Jangan khawatir. Dia meminjamkan tubuhnya kepadaku hanya sejenak."}
+{"key":"TEXT_VOICEMAN_06000_002920_HYDAELYN","src":"0b6a89bc266d006a","status":"draft","text":"(-Hydaelyn-)Sebagaimana aku tak sanggup menyelamatkan First dari Flood of Light, kini berat bagiku menyentuh dunia jasmani tanpa bantuan."}
+{"key":"TEXT_VOICEMAN_06000_002930_HYDAELYN","src":"87a4bdf51516fcae","status":"draft","text":"(-Hydaelyn-)Meski aku bisa bercakap denganmu sesaat, wujud rohani yang kupakai di kapal takkan mampu merapal sihir paling sederhana sekalipun."}
+{"key":"TEXT_VOICEMAN_06000_002940_HYDAELYN","src":"e9eaa3f2cb1873b0","status":"draft","text":"(-Hydaelyn-)Di kedalaman lautan aether─tempat segala kehidupan kembali─di situlah pengaruhku terbesar."}
+{"key":"TEXT_VOICEMAN_06000_002950_HYDAELYN","src":"5ba2faa92a6c892f","status":"draft","text":"(-Hydaelyn-)Setelah pengorbanan Minfilia di First, ke lautan itulah, di Source ini, jiwanya kuantarkan. Kuingin jiwa nan lembut itu beristirahat di dunia yang begitu dicintainya."}
+{"key":"TEXT_VOICEMAN_06000_002960_HYDAELYN","src":"f2da4ec707d5d7d0","status":"draft","text":"(-Hydaelyn-)Dia...dan seorang lagi yang mungkin masih punya peran. Namun itu akan bergantung padamu."}
+{"key":"TEXT_VOICEMAN_06000_002970_HYDAELYN","src":"6cc9ebd6b0b93c5e","status":"draft","text":"(-Hydaelyn-)Ambillah bunga itu. Berjalanlah dengan bebas. Sebab engkau bebas─pergi ke mana engkau ingin. Percaya pada apa yang engkau mau."}
+{"key":"TEXT_VOICEMAN_06000_002980_HYDAELYN","src":"3c8b61485448ec73","status":"draft","text":"(-Hydaelyn-)Bunga itu akan menjadi penuntunmu. Ujian dan bukti keyakinanmu."}
+{"key":"TEXT_VOICEMAN_06000_002990_HYDAELYN","src":"5608e598ecca5dd2","status":"draft","text":"(-Hydaelyn-)Dalam kegelapan, carilah sukacita. Jangan menyerah pada duka, dan pandanglah melampaui keputusasaan. Berjalanlah dengan bebas, dan bawalah cahaya untuk diikuti yang lain."}
+{"key":"TEXT_VOICEMAN_06000_003000_HYDAELYN","src":"1df47812f3ac0a45","status":"draft","text":"(-Hydaelyn-)Bersama, angkatlah ia tinggi-tinggi dan biarkan bersinar. Hingga akhir, menyilaukan dan cemerlang."}
+{"key":"TEXT_VOICEMAN_06000_003010_KRILE","src":"7f6feeab236f360a","status":"draft","text":"Itu tadi...terlalu singkat. Dia sudah terasa begitu jauh..."}
+{"key":"TEXT_VOICEMAN_06000_003020_KRILE","src":"19897c8a09466c84","status":"draft","text":"Maaf kalau aku mengagetkanmu. Sejak kita mulai turun ke Labyrinthos, kurasakan kehendak lain yang berusaha keras menggapai."}
+{"key":"TEXT_VOICEMAN_06000_003030_KRILE","src":"b0b52aeb56a768a9","status":"draft","text":"Tapi, dengan bakat khususku pun, mulanya aku tak bisa tersambung. Begitu lemah dan rapuhnya..."}
+{"key":"TEXT_VOICEMAN_06000_003040_KRILE","src":"cf0d606fd558d695","status":"draft","text":"Begitu benang halus itu kupegang, bayangkan betapa terkejutnya aku, ternyata itu Hydaelyn sendiri! Jelas lebih bijak kalau kita gali dulu sebisanya sebelum melepasnya."}
+{"key":"TEXT_VOICEMAN_06000_003050_KRILE","src":"9a4abccfaa2848a2","status":"draft","text":"Jawaban-Nya lebih samar daripada yang kuharapkan... Tapi setidaknya Dia meninggalkan semacam penuntun─bunga yang tak biasa itu."}
+{"key":"TEXT_VOICEMAN_06000_003060_KRILE","src":"5016042f885bd803","status":"draft","text":"Ya, kita jelas membuat kemajuan!"}
+{"key":"TEXT_VOICEMAN_06000_003070_ALISAIE","src":"cdd8394f9ab6fd0a","status":"draft","text":"Yang benar saja! Kami tak berbuat salah apa-apa!"}
+{"key":"TEXT_VOICEMAN_06000_003080_KRILE","src":"1ad86c398e7083a1","status":"draft","text":"Tuan Fourchenault!? Apa urusan Forum dengan kami?"}
+{"key":"TEXT_VOICEMAN_06000_003090_YSHTOLA","src":"3579cef3c8220712","status":"draft","text":"Menghalangi dan membungkam, rupanya."}
+{"key":"TEXT_VOICEMAN_06000_003100_FOURCHENAULT","src":"5f271ef7a6fe0f24","status":"draft","text":"Nona Baldesion. Menurut catatan kami, Anda memuluskan masuknya para Scion ke Sharlayan dengan menyebut mereka asisten organisasi Anda."}
+{"key":"TEXT_VOICEMAN_06000_003110_FOURCHENAULT","src":"000a5cfb55b25a81","status":"draft","text":"Kami tahu soal “penyelidikan” kalian. Setelah memperingatkan lembaga-lembaga utama akan adanya calon pengacau, kami menerima kabar dari penjaga Archeion."}
+{"key":"TEXT_VOICEMAN_06000_003120_FOURCHENAULT","src":"ce5dc98f1492b7c9","status":"draft","text":"Sekelompok orang yang berlindung di balik nama Students mengendap-endap di Labyrinthos dan bertingkah sembunyi-sembunyi."}
+{"key":"TEXT_VOICEMAN_06000_003130_ALPHINAUD","src":"a7098c3c20057814","status":"draft","text":"“Sembunyi-sembunyi”? Kami memang tak masuk ke Sharlayan sebagai Scion, tapi jati diri kami tak pernah kami tutupi."}
+{"key":"TEXT_VOICEMAN_06000_003140_ALPHINAUD","src":"cf67c4427b7adb6e","status":"draft","text":"Satu-satunya tujuan kami di kota ini adalah mencari kebenaran. Tak terpikir olehku alasan mengapa Forum harus turun tangan."}
+{"key":"TEXT_VOICEMAN_06000_003150_FOURCHENAULT","src":"5f2fa01a6fd55eeb","status":"draft","text":"Bukan kebiasaan kami menghalangi pencarian pengetahuan. Tapi waktunya harus dipertimbangkan, belum lagi dampaknya."}
+{"key":"TEXT_VOICEMAN_06000_003160_FOURCHENAULT","src":"ec25dbbb33231399","status":"draft","text":"Saat dunia dilanda kekacauan, kami, penjaga sejati kearifan, telah mengabdikan diri pada sebuah tugas yang menuntut kerahasiaan mutlak."}
+{"key":"TEXT_VOICEMAN_06000_003170_FOURCHENAULT","src":"487720e66c48506d","status":"draft","text":"Dan kami takkan mempertaruhkan keberhasilannya dengan menutup mata terhadap unsur asing yang mengganggu di tengah kami."}
+{"key":"TEXT_VOICEMAN_06000_003180_YSHTOLA","src":"5ff60857e1a98d52","status":"draft","text":"Lalu, apa nasib kami? Akan Anda naikkan kami ke kapal kembali ke Eorzea?"}
+{"key":"TEXT_VOICEMAN_06000_003190_FOURCHENAULT","src":"a8916d12e070784e","status":"draft","text":"Forum akan bersidang untuk memeriksa perkara kalian. Hasil sidang itu akan menentukan masa depan kalian di kota ini."}
+{"key":"TEXT_VOICEMAN_06000_003200_FOURCHENAULT","src":"27a15514e9e25c3d","status":"draft","text":"Adapun rekan kalian yang tak hadir, dia sudah ditahan."}
+{"key":"TEXT_VOICEMAN_06000_003210_ALISAIE","src":"e729e9143d280e1a","status":"draft","text":"G'raha!? Tapi kenapa? Apa membaca juga kejahatan sekarang!?"}
+{"key":"TEXT_VOICEMAN_06000_003220_FOURCHENAULT","src":"25e6b412b5bb7da5","status":"draft","text":"Membaca itu dianjurkan. Bahkan dirayakan. Tapi bukan membaca buku-buku di bagian terlarang perpustakaan."}
+{"key":"TEXT_VOICEMAN_06000_003230_YSHTOLA","src":"80269b1bed16c562","status":"draft","text":"Menolak hanya akan memperburuk keadaan. Lebih baik kita anggap ini kesempatan membuka dialog dengan Forum."}
+{"key":"TEXT_VOICEMAN_06000_003240_FOURCHENAULT","src":"cb596ec61a4ff2df","status":"draft","text":"Diam sering kali pembelaan terbaik. Saya sarankan jangan memperpanjang sidang dengan ocehan yang tak perlu."}
+{"key":"TEXT_VOICEMAN_06000_003250_FOURCHENAULT","src":"ed1f51de90e8572f","status":"draft","text":"Cukup─ini bukan tempat berdebat. Rostra sudah menunggu."}
+{"key":"TEXT_VOICEMAN_06000_003260_GRAHATIA","src":"0cb11239ab4e4fcf","status":"draft","text":"Maafkan aku. Aku ceroboh..."}
+{"key":"TEXT_VOICEMAN_06000_003270_YSHTOLA","src":"853bd5d087757b0f","status":"draft","text":"Kita tetap akan ditahan juga. Setidaknya, dengan begini kita bisa tetap bersama."}
+{"key":"TEXT_VOICEMAN_06000_003280_YSHTOLA","src":"d107cee7d2fc272c","status":"draft","text":"Semoga waktumu di arsip terlarang itu tak sia-sia?"}
+{"key":"TEXT_VOICEMAN_06000_003290_BARNIER","src":"1e55f31013397510","status":"draft","text":"Forum harap tenang!"}
+{"key":"TEXT_VOICEMAN_06000_003300_BARNIER","src":"6ec66e99ad51fdb7","status":"draft","text":"Sidang ini dibuka. Selaku Ketua Terpilih, saya akan memimpin jalannya sidang hari ini."}
+{"key":"TEXT_VOICEMAN_06000_003310_BARNIER","src":"9daec3ac8191609c","status":"draft","text":"Tuan Fourchenault. Sudikah Anda mengulangi perkara yang membuat Anda memanggil rekan-rekan Anda dengan begitu mendesak?"}
+{"key":"TEXT_VOICEMAN_06000_003320_FOURCHENAULT","src":"7d674e1bc7eda6be","status":"draft","text":"Seperti yang Anda sekalian ketahui, belum lama ini kita menolak permintaan bantuan Eorzea kepada Sharlayan."}
+{"key":"TEXT_VOICEMAN_06000_003330_FOURCHENAULT","src":"fb5ef16d9eccd2c6","status":"draft","text":"Sejak itu, pihak-pihak tertentu yang tak puas dengan keputusan kita bertindak sendiri mengganggu pekerjaan kita."}
+{"key":"TEXT_VOICEMAN_06000_003340_FOURCHENAULT","src":"cb7f9be8ada4d02f","status":"draft","text":"Mereka memasuki negeri kita dengan menyamar sebagai rekan Students of Baldesion, tapi para perusuh ini lebih dikenal sebagai Scions of the Seventh Dawn."}
+{"key":"TEXT_VOICEMAN_06000_003350_FOURCHENAULT","src":"36939d33fa2db77e","status":"draft","text":"Kaum militan ini berpengaruh dalam aliansi Eorzea maupun aliansi Timur, dan terlibat erat dalam krisis yang kini melanda seluruh dunia."}
+{"key":"TEXT_VOICEMAN_06000_003360_FOURCHENAULT","src":"5097c2bd955624b7","status":"draft","text":"Berkeliaran di kota kita, para penghasut perang ini berusaha mencampuri dan membongkar rahasia negara. Apa namanya kalau bukan ancaman besar yang harus diusir!?"}
+{"key":"TEXT_VOICEMAN_06000_003370_LEGISLATORA","src":"5c1d9219f369abe6","status":"draft","text":"Kalian telah mencoreng nama baik Students. Galuf pasti malu..."}
+{"key":"TEXT_VOICEMAN_06000_003380_KRILE","src":"c1cbc94a75ca9557","status":"draft","text":"Galuf Baldesion tak pernah menelantarkan sesamanya."}
+{"key":"TEXT_VOICEMAN_06000_003390_KRILE","src":"fc7e2ed567a1b7a2","status":"draft","text":"Andai negeri ini menutup semua pintu dan mundur dari dunia pun, beliau pasti menemukan cara membantu para Scion─membantu setiap jiwa di bintang ini─melawan malapetaka yang akan datang."}
+{"key":"TEXT_VOICEMAN_06000_003400_YSHTOLA","src":"10459c370b1c7b71","status":"draft","text":"Musuh yang mengerikan siap menghancurkan segala yang kita sayangi. Di tengah kegilaan itu, Eorzea mengulurkan tangan kepada Sharlayan, sekutu yang dihormati, dengan harapan membentuk barisan bersama."}
+{"key":"TEXT_VOICEMAN_06000_003410_YSHTOLA","src":"fdd32376c226c79b","status":"draft","text":"Benarkah penolakan ketus itu yang terbaik dari kalian?"}
+{"key":"TEXT_VOICEMAN_06000_003420_YSHTOLA","src":"c9b3c05276cc1e6e","status":"draft","text":" Atau kalian begitu sibuk dengan “tugas mahapenting dari zaman yang telah lama silam” itu, sampai akhir dunia pun tak layak diperhatikan?"}
+{"key":"TEXT_VOICEMAN_06000_003430_GRAHATIA","src":"b5e6430f36382ed3","status":"draft","text":"Dari mana kau tahu itu?"}
+{"key":"TEXT_VOICEMAN_06000_003440_YSHTOLA","src":"c5ba179bdb7f1014","status":"draft","text":"Dari mulut seorang anggota Forum yang kebetulan terdengar olehku."}
+{"key":"TEXT_VOICEMAN_06000_003450_YSHTOLA","src":"c5ba179bdb7f1014","status":"draft","text":"Dari mulut seorang anggota Forum yang kebetulan terdengar olehku."}
+{"key":"TEXT_VOICEMAN_06000_003460_GRAHATIA","src":"0b2e20009c1fb7c6","status":"draft","text":"Kalau begitu, temuanmu mendukung temuanku..."}
+{"key":"TEXT_VOICEMAN_06000_003470_GRAHATIA","src":"082fd0c0170cf7f1","status":"draft","text":"Aku mendatangi rak terlarang untuk mempelajari catatan penyusunan kebijakan Forum. Untuk lebih memahami arah sejarah di balik keputusan-keputusan terbesar mereka."}
+{"key":"TEXT_VOICEMAN_06000_003480_GRAHATIA","src":"f8d1730040b069b3","status":"draft","text":"Sekilas, sikap netral dalam perang dan penghimpunan pengetahuan di atas segalanya tampak tetap dan ajek─pilar kokoh masyarakat Sharlayan."}
+{"key":"TEXT_VOICEMAN_06000_003490_GRAHATIA","src":"f68728e4febc0bbc","status":"draft","text":"Dulu, mungkin aku akan berhenti di situ. Tapi belakangan ini aku lebih peka terhadap seluk-beluk pemerintahan, jadi kutemukan sesuatu yang...ganjil."}
+{"key":"TEXT_VOICEMAN_06000_003500_GRAHATIA","src":"6449d61d13ecfc41","status":"draft","text":"Sejak suatu titik waktu tertentu, tujuan kebijakan-kebijakan ini bergeser."}
+{"key":"TEXT_VOICEMAN_06000_003510_GRAHATIA","src":"1a4b2dc98668188b","status":"draft","text":"Pengetahuan tak lagi dilestarikan demi kepentingan masyarakat. Sebaliknya, masyarakat perlahan dibentuk ulang demi melestarikan pengetahuan."}
+{"key":"TEXT_VOICEMAN_06000_003520_GRAHATIA","src":"0c8dce60a79a856c","status":"draft","text":"Perubahan yang paling mencolok dan sarat makna terjadi pada Labyrinthos. Dulunya tak lebih dari gudang raksasa, kucuran dana luar biasa mengubahnya menjadi fasilitas penelitian dan arsip yang maju."}
+{"key":"TEXT_VOICEMAN_06000_003530_GRAHATIA","src":"29c8ac866ae148fa","status":"draft","text":"Aku juga menemukan catatan menarik tentang keuangan koloni kita di Dravania."}
+{"key":"TEXT_VOICEMAN_06000_003540_GRAHATIA","src":"77dce5c161dc1a3c","status":"draft","text":"Permukiman itu menarik pelajar dari segala penjuru, dan jaringan serta uang kuliah yang didapat disalurkan untuk memperbaiki arsip lebih jauh."}
+{"key":"TEXT_VOICEMAN_06000_003550_GRAHATIA","src":"8af17f070827a516","status":"draft","text":"Tak diragukan, kemajuan negeri kita terikat pada pencarian kearifan. Tapi sumber daya sebesar itu untuk tujuan ini sudah hampir keterlaluan."}
+{"key":"TEXT_VOICEMAN_06000_003560_GRAHATIA","src":"73d554fc9343b5dd","status":"draft","text":"Tapi kembali ke soal kapan─arah kita tampaknya berubah sekitar dua ratus tujuh puluh tahun yang lalu..."}
+{"key":"TEXT_VOICEMAN_06000_003570_YSHTOLA","src":"e600cf419dfa9cbd","status":"draft","text":"Tepat pada masa para cendekiawan Sharlayan di Hinterlands mulai meneliti lautan aether secara resmi!"}
+{"key":"TEXT_VOICEMAN_06000_003580_YSHTOLA","src":"35658ed0077d1b1d","status":"draft","text":"Kalian menemukan sesuatu, bukan? Dan apa pun itu, dari situlah lahir tugas kalian yang teramat penting..."}
+{"key":"TEXT_VOICEMAN_06000_003590_LEGISLATORB","src":"e44a895bdf1dbb74","status":"draft","text":"Jaga bicara Anda, Archon! Andai Anda melihat─!"}
+{"key":"TEXT_VOICEMAN_06000_003600_FOURCHENAULT","src":"04e655c6758fc41a","status":"draft","text":"Ya, kami terikat tugas yang tak bisa kami abaikan."}
+{"key":"TEXT_VOICEMAN_06000_003610_FOURCHENAULT","src":"b27d1461aae3d7da","status":"draft","text":"Setelah tahu itu, kalian mau kami berbuat apa? Meninggalkan kerja penting kami dan ikut kalian ke medan perang?"}
+{"key":"TEXT_VOICEMAN_06000_003620_FOURCHENAULT","src":"1d00eac2a9f961e1","status":"draft","text":"Kami takkan pernah memilih jalan pedang. Tugas kami akan kami tunaikan bukan lewat pertikaian dan pertumpahan darah, melainkan dengan bertahan hidup."}
+{"key":"TEXT_VOICEMAN_06000_003630_FOURCHENAULT","src":"c25c25731c2a1383","status":"draft","text":"Apa pun yang terjadi, kami akan terus hidup. Harus."}
+{"key":"TEXT_VOICEMAN_06000_003640_YSHTOLA","src":"55c49c62a0e68bdb","status":"draft","text":"Kalau begitu, lakukan yang harus kalian lakukan. Tapi kami para Scion akan bertarung─sampai langit runtuh, sampai napas terakhir."}
+{"key":"TEXT_VOICEMAN_06000_003650_FOURCHENAULT","src":"49fbc0c0d9c70b9d","status":"draft","text":"Semangat yang salah arah..."}
+{"key":"TEXT_VOICEMAN_06000_003660_ALPHINAUD","src":"eab7ffbdd23cadcb","status":"draft","text":"Ayah, aku... Tuan Fourchenault."}
+{"key":"TEXT_VOICEMAN_06000_003670_ALPHINAUD","src":"0a60fc28dda08329","status":"draft","text":"Aku tak bisa memahami sikap yang Anda ambil. Tapi aku pun belum menemukan jawaban yang meyakinkan atas tantangan Anda kepada kami di Gridania."}
+{"key":"TEXT_VOICEMAN_06000_003680_ALPHINAUD","src":"bc334ec95f9c50ab","status":"draft","text":"Namun, di tengah kebimbanganku..."}
+{"key":"TEXT_VOICEMAN_06000_003690_ALPHINAUD","src":"bab104beb51795a7","status":"draft","text":"Aku harus percaya pada diriku sendiri untuk berbuat benar. Seperti orang lain telah memilih percaya kepadaku."}
+{"key":"TEXT_VOICEMAN_06000_003700_ALPHINAUD","src":"6177845b0225a77b","status":"draft","text":"Jadi aku akan terus seperti selama ini, menimbang akibat setiap tindakanku, dan membiarkan harapanku akan masa depan menuntun keputusanku."}
+{"key":"TEXT_VOICEMAN_06000_003710_MONTICHAIGNE","src":"cd458e83affd8d46","status":"draft","text":"Sudah, cukup! Apa kalian semua lupa untuk apa sidang ini digelar?"}
+{"key":"TEXT_VOICEMAN_06000_003720_ALISAIE","src":"57cc8ac1a8f8729d","status":"draft","text":"Scholarch Montichaigne. Dia kepala Studium, dan teman lama kakekku."}
+{"key":"TEXT_VOICEMAN_06000_003730_MONTICHAIGNE","src":"9a0e0294447523e3","status":"draft","text":"Astaga, setiap diskusi selalu merosot jadi perdebatan tak berujung. Kebiasaan buruk. Mari kembali ke pokok masalah, hm?"}
+{"key":"TEXT_VOICEMAN_06000_003740_MONTICHAIGNE","src":"d149f36103d5ab14","status":"draft","text":"Menurut pengakuan mereka sendiri, para Scion ini bertekad berjuang bersama negara-negara Eorzea melawan malapetaka yang kian dekat."}
+{"key":"TEXT_VOICEMAN_06000_003750_MONTICHAIGNE","src":"f4b9a63c187e28ec","status":"draft","text":"Tapi tak ada bukti mereka mencoba menghasut warga kita untuk ikut serta."}
+{"key":"TEXT_VOICEMAN_06000_003760_MONTICHAIGNE","src":"cd8f3b4a0daf4ac7","status":"draft","text":"Lagi pula, keputusan kita boleh jadi memang benar, tapi kita tak bisa main seruduk menghadapi perbedaan pendapat tanpa mengundang keraguan atau keberatan."}
+{"key":"TEXT_VOICEMAN_06000_003770_MONTICHAIGNE","src":"97b881bf5552de65","status":"draft","text":"Bayangkan jadi mereka! Siapa di antara kalian yang akan membiarkan sebuah buku tertutup, kalau seorang tetua melarang membacanya tanpa alasan?"}
+{"key":"TEXT_VOICEMAN_06000_003780_MONTICHAIGNE","src":"e3e5f827bc41b411","status":"draft","text":"Tidak, kalau ingin meredam ketidakpuasan, kita harus menutup perkara ini dengan adil dan bijak."}
+{"key":"TEXT_VOICEMAN_06000_003790_BARNIER","src":"420a37554b284243","status":"draft","text":"Tenang! Harap tenang!"}
+{"key":"TEXT_VOICEMAN_06000_003800_BARNIER","src":"ea598573a9700995","status":"draft","text":"Tuan Montichaigne mengemukakan beberapa hal yang tepat. Dengan mengingat semua itu, saya usulkan kita memberlakukan langkah-langkah berikut."}
+{"key":"TEXT_VOICEMAN_06000_003810_BARNIER","src":"a6776dae765bf930","status":"draft","text":"Sampai pemberitahuan lebih lanjut, Students of Baldesion harus menghentikan semua kegiatan di wilayah Sharlayan."}
+{"key":"TEXT_VOICEMAN_06000_003820_BARNIER","src":"08f8225f99f70dd0","status":"draft","text":"Kalian juga tak boleh lagi menyelidiki keputusan dan tugas Forum. Jika larangan ini dilanggar, rekan-rekan Scion kalian akan segera diusir."}
+{"key":"TEXT_VOICEMAN_06000_003830_BARNIER","src":"ce43e2d1c190bac0","status":"draft","text":"Mari kita putuskan lewat pemungutan suara. Yang setuju, angkat tangan!"}
+{"key":"TEXT_VOICEMAN_06000_003840_BARNIER","src":"8948584c0fb99993","status":"draft","text":"Saya hitung lima puluh satu setuju, empat puluh delapan menolak. Usulan diterima."}
+{"key":"TEXT_VOICEMAN_06000_003850_BARNIER","src":"6e285fd4d8b4c31c","status":"draft","text":"Students, Scions, kalian telah mendengar putusan Forum. Patuhilah, atau tanggung akibatnya."}
+{"key":"TEXT_VOICEMAN_06000_003860_BARNIER","src":"f3c091456f3a23a1","status":"draft","text":"Para anggota yang terhormat, terima kasih atas waktunya. Sidang ditutup!"}
+{"key":"TEXT_VOICEMAN_06000_003870_EMPLOYEEMAN","src":"69884809123b0232","status":"draft","text":"Selamat datang kembali, Nona."}
+{"key":"TEXT_VOICEMAN_06000_003880_EMPLOYEEWOMAN","src":"69884809123b0232","status":"draft","text":"Selamat datang kembali, Nona."}
+{"key":"TEXT_VOICEMAN_06000_003890_ALISAIE","src":"2a4cf9bae4484aea","status":"draft","text":"Apa? Kenapa kau melongo begitu?"}
+{"key":"TEXT_VOICEMAN_06000_Q4_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A4_000_001_NONE_VOICE","src":"aa115f8c72691278","status":"draft","text":"House Leveilleur dengan segala kemegahannya!"}
+{"key":"TEXT_VOICEMAN_06000_A4_000_002_NONE_VOICE","src":"4db5e674d4d852a0","status":"draft","text":"Markas Scions pasti terasa kumuh sekali..."}
+{"key":"TEXT_VOICEMAN_06000_A4_000_003_NONE_VOICE","src":"d4caad272c53e22c","status":"draft","text":"Cuma mengagumi pengerjaannya."}
+{"key":"TEXT_VOICEMAN_06000_003900_ALISAIE","src":"772342669e4dfaa3","status":"draft","text":"Aduh, tolong jangan! Aku jadi merasa seperti putri manja."}
+{"key":"TEXT_VOICEMAN_06000_003910_ALISAIE","src":"75ab8517d468d1fe","status":"draft","text":"Asal kau tahu, aku suka sekali Rising Stones!"}
+{"key":"TEXT_VOICEMAN_06000_003920_ALISAIE","src":"13f305b715996878","status":"draft","text":"Oh, aku...kurasa aku tak pernah memikirkan dekorasinya. Syukurlah kalau kau suka. Mungkin."}
+{"key":"TEXT_VOICEMAN_06000_003930_AMELIANCE","src":"d12fb39bf75a114a","status":"draft","text":"Lord Fourchenault tak boleh tahu soal kunjungan ini."}
+{"key":"TEXT_VOICEMAN_06000_003940_AMELIANCE","src":"53852953d4d8063c","status":"draft","text":"Dan aku juga ingin anak-anak menerima hadiah mereka sebelum suamiku pulang."}
+{"key":"TEXT_VOICEMAN_06000_003950_EMPLOYEEMAN","src":"f11c7327a589abf7","status":"draft","text":"Baik, Nyonya."}
+{"key":"TEXT_VOICEMAN_06000_003960_EMPLOYEEWOMAN","src":"4bfd0c3f6a9017e0","status":"draft","text":"Tuan Muda Alphinaud, Nona Alisaie, silakan ikut saya ke atas...?"}
+{"key":"TEXT_VOICEMAN_06000_003970_ALPHINAUD","src":"ddb3b8bce145fe17","status":"draft","text":"Kami takkan lama."}
+{"key":"TEXT_VOICEMAN_06000_003980_AMELIANCE","src":"d0afb731a97a9bab","status":"draft","text":"Si kembar sesekali mengirim surat ke rumah, menceritakan petualangan terbaru mereka."}
+{"key":"TEXT_VOICEMAN_06000_003990_AMELIANCE","src":"87f02928e6a94c17","status":"draft","text":"Aku yakin ada hal-hal yang mereka simpan, tentu saja. Supaya aku tak cemas..."}
+{"key":"TEXT_VOICEMAN_06000_004000_AMELIANCE","src":"78ca7c19da92d7cc","status":"draft","text":"Tapi seorang ibu tetap saja cemas. Terutama di masa-masa awal, aku membantu mereka sebisaku, mengirim uang dan sumbangan lain kepada Scions."}
+{"key":"TEXT_VOICEMAN_06000_004010_AMELIANCE","src":"07c468255fa2ab0c","status":"draft","text":"Untunglah, mereka selalu menemukan kekuatan mengatasi kesulitan. Kata-kata mereka makin mantap di setiap surat, cerita mereka makin hidup."}
+{"key":"TEXT_VOICEMAN_06000_004020_AMELIANCE","src":"09ac424eabfaa31a","status":"draft","text":"Kemenangan dan kekalahan. Suka dan duka. Jelas bahwa mereka kini menemukan makna dalam setiap pengalaman."}
+{"key":"TEXT_VOICEMAN_06000_004030_AMELIANCE","src":"2540c5993c2f1c57","status":"draft","text":"Tapi dari semua yang mereka hargai, tampaknya pertemuan denganmulah yang paling membekas. Sejak hari penting itu, rasanya tak ada satu surat pun yang tak menyebut namamu!"}
+{"key":"TEXT_VOICEMAN_06000_004050_AMELIANCE","src":"019f20e6acaa0a8a","status":"draft","text":"Jelas sekali mereka menyayangimu. Dan aku senang ada kawan seteguh dirimu yang menjaga mereka."}
+{"key":"TEXT_VOICEMAN_06000_004060_AMELIANCE","src":"d4624593c91a3de0","status":"draft","text":"Biasanya kamu akan kusuguhi teh, tapi sayang, keadaan ini jauh dari biasa. Bagaimana kalau kamu menemaniku sambil menunggu anak-anakku kembali? Mungkin kamu mau bercerita satu-dua kisah petualanganmu?"}
+{"key":"TEXT_VOICEMAN_06000_004070_ALISAIE","src":"4a21949ecd832270","status":"draft","text":"Waktu Ibu menyebut hadiah, aku tak tahu harus mengharapkan apa."}
+{"key":"TEXT_VOICEMAN_06000_004080_ALISAIE","src":"0891d003e8183487","status":"draft","text":"Ibu, aku..."}
+{"key":"TEXT_VOICEMAN_06000_004090_AMELIANCE","src":"b4425f6ac3671fc1","status":"draft","text":"Oh, lihat, pas sekali di badanmu! Dan modelnya kamu suka?"}
+{"key":"TEXT_VOICEMAN_06000_004100_ALISAIE","src":"34f61a03d12c74db","status":"draft","text":"Sempurna─persis seperti yang akan kupilih sendiri! Tapi tolong, katakan Ibu membuat yang berbeda untuk Alphinaud..."}
+{"key":"TEXT_VOICEMAN_06000_004110_AMELIANCE","src":"d6d89ef51c322980","status":"draft","text":"Tentu saja! Kalian kan bukan anak kecil lagi."}
+{"key":"TEXT_VOICEMAN_06000_004120_AMELIANCE","src":"1d41fe2daf088532","status":"draft","text":"Aku akan rindu memakaikan kalian baju kembar yang manis itu, tapi aku harus menghormati kalian sebagai dua pribadi yang telah tumbuh."}
+{"key":"TEXT_VOICEMAN_06000_004130_AMELIANCE","src":"97982719e6de8be5","status":"draft","text":"Lihat saja sendiri!"}
+{"key":"TEXT_VOICEMAN_06000_004140_ALPHINAUD","src":"c07d2d00d61a3c3e","status":"draft","text":"Terima kasih atas pakaian yang indah ini, Ibu. Bergaya, nyaman, dan sangat praktis!"}
+{"key":"TEXT_VOICEMAN_06000_004150_AMELIANCE","src":"c7e5009d5a2f5ac9","status":"draft","text":"Aku senang sekali kalian suka. Tapi masih kurang satu sentuhan terakhir."}
+{"key":"TEXT_VOICEMAN_06000_004160_EMPLOYEEWOMAN","src":"fb6fd78c8fbbd9f0","status":"draft","text":"Izinkan saya, Tuan Muda Alphinaud..."}
+{"key":"TEXT_VOICEMAN_06000_004170_ALPHINAUD","src":"b48e748a7ffd9c0f","status":"draft","text":"Tunggu, apakah ini...!?"}
+{"key":"TEXT_VOICEMAN_06000_004180_AMELIANCE","src":"3967c98ff9359963","status":"draft","text":"...Perangkat seorang sage. Dulu milik ayahmu."}
+{"key":"TEXT_VOICEMAN_06000_004190_AMELIANCE","src":"996a69b3ea4b4417","status":"draft","text":"Sekarang dia seolah dirantai di meja kerjanya, tapi semasa mahasiswa, dia sering diminta turun ke lapangan."}
+{"key":"TEXT_VOICEMAN_06000_004200_AMELIANCE","src":"83c5a208dd35ae75","status":"draft","text":"Dia memakainya, untuk menyembuhkan dan melukai, dalam tak sedikit pertempuran. Mungkin tak sesengit yang kalian lalui, tapi tetap pertempuran."}
+{"key":"TEXT_VOICEMAN_06000_004210_AMELIANCE","src":"e610eacb2ee385f5","status":"draft","text":"Karena itu kukeluarkan dari penyimpanan─supaya kalian tahu dia tak selalu menjadi orang yang kini menentang kalian sekeras itu."}
+{"key":"TEXT_VOICEMAN_06000_004220_AMELIANCE","src":"3c0c47315547cdb0","status":"draft","text":"Dan juga karena sayang sekali menyia-nyiakan karya seni yang mahalnya keterlaluan, pesanan khusus House Leveilleur."}
+{"key":"TEXT_VOICEMAN_06000_004230_AMELIANCE","src":"e92c64fb0850c378","status":"draft","text":"Katanya alat ini cukup sulit dikuasai, tapi orang yang berpengalaman sepertimu pasti segera bisa membuatnya melesat dengan anggun dan mantap."}
+{"key":"TEXT_VOICEMAN_06000_004240_AMELIANCE","src":"ca2ba77b435c0f0c","status":"draft","text":"Semoga kearifan dalam kristal itu berguna bagimu. Dan tolong, cobalah mencari titik temu dengan ayah kalian, supaya kalian bisa keluar masuk tanpa perlu main sembunyi begini."}
+{"key":"TEXT_VOICEMAN_06000_004250_ALPHINAUD","src":"8a47b4e01763af8d","status":"draft","text":"Pasti, Ibu, kami janji!"}
+{"key":"TEXT_VOICEMAN_06000_004260_AMELIANCE","src":"1300de4f14a31834","status":"draft","text":"Hadiah terakhirku sebelum kalian pergi: satu pengamatan dan satu saran."}
+{"key":"TEXT_VOICEMAN_06000_004270_AMELIANCE","src":"e5dd7235704749c0","status":"draft","text":"Pertama, Fourchenault memang selalu serius, tapi baru setelah kalian lahir dia benar-benar tenggelam dalam pekerjaannya."}
+{"key":"TEXT_VOICEMAN_06000_004280_AMELIANCE","src":"9cb5ff2696aa0e0b","status":"draft","text":"Aku mungkin tak tahu seluk-beluk Forum, tapi aku tahu ayah kalian. Waktu terjadinya perubahan itu pasti ada artinya."}
+{"key":"TEXT_VOICEMAN_06000_004290_AMELIANCE","src":"bf0328bd2fee3059","status":"draft","text":"Kedua, jangan mencoba mengalahkan ayah kalian dengan kata-kata."}
+{"key":"TEXT_VOICEMAN_06000_004300_AMELIANCE","src":"bcc24c5f12b535c1","status":"draft","text":"Jauh lebih baik tunjukkan saja─biar dia menemukan nilai tindakan kalian <italic(1)>setelah<italic(0)> semuanya tak bisa dibatalkan!"}
+{"key":"TEXT_VOICEMAN_06000_004310_ALISAIE","src":"505a7790c950d00d","status":"draft","text":"Oh, Ibu..."}
+{"key":"TEXT_VOICEMAN_06000_004320_ALPHINAUD","src":"7a598c3b62e0966c","status":"draft","text":"Nasihat Ibu akan kami simpan di hati. Terima kasih sekali lagi atas hadiahnya, dan sampai jumpa!"}
+{"key":"TEXT_VOICEMAN_06000_004330_AMELIANCE","src":"f61a7f82bf7011b8","status":"draft","text":"Selamat jalan, anak-anakku. Makan yang baik, jaga badan tetap hangat, dan jangan jauh dari teman-teman kalian."}
+{"key":"TEXT_VOICEMAN_06000_004340_KYTTE","src":"a8ce00c5b1b9169b","status":"draft","text":"Nah, semuanya siap!"}
+{"key":"TEXT_VOICEMAN_06000_004350_KYTTE","src":"14e5d6ee9e6a8a43","status":"draft","text":"Hanya berempat, 'kan?"}
+{"key":"TEXT_VOICEMAN_06000_004360_ESTINIEN","src":"a9ad74d673b42f42","status":"draft","text":"Bertiga. Aku sudah selaras dengan kristal di Thavnair."}
+{"key":"TEXT_VOICEMAN_06000_004370_KYTTE","src":"6eb3258ac80ed535","status":"draft","text":"Sudah? Oh. Padahal saya ingin lebih banyak subjek uji..."}
+{"key":"TEXT_VOICEMAN_06000_004380_KYTTE","src":"a84cdba4f68acd4d","status":"draft","text":"Ya sudahlah. Ketiga pelancong kita, silakan berbaris di sini?"}
+{"key":"TEXT_VOICEMAN_06000_004390_KYTTE","src":"4432e72f980f7e81","status":"draft","text":"Ya, di situ saja! Tarik napas dalam-dalam, sebentar lagi kalian akan melayang menembus aether."}
+{"key":"TEXT_VOICEMAN_06000_004400_KYTTE","src":"a92f593d4178d182","status":"draft","text":"Oh, dan satu hal lagi!"}
+{"key":"TEXT_VOICEMAN_06000_004410_KYTTE","src":"194afa1f003af14e","status":"draft","text":"Kalian mungkin akan mengalami secuil mabuk aether yang dahsyat. Semoga berhasil!"}
+{"key":"TEXT_VOICEMAN_06000_004420_THANCRED","src":"0a5ab3c7ea37a3e0","status":"draft","text":"Ap─?"}
+{"key":"TEXT_VOICEMAN_06000_004430_EMETSELCH","src":"7ee30a9426e594de","status":"draft","text":"Thavnair, tempat berdirinya negara-kota Radz<-->at<-->Han."}
+{"key":"TEXT_VOICEMAN_06000_004440_EMETSELCH","src":"323a12e93e37e185","status":"draft","text":"Menjulang di perairan tenggara Bounty, pulau yang makmur ini pernah menjadi medan pertikaian dua bangsa."}
+{"key":"TEXT_VOICEMAN_06000_004450_EMETSELCH","src":"24ae5fd11188c9a0","status":"draft","text":"Budaya mereka saling meresap, hingga dari kekacauan itu tersuling paduan yang unik, tak beda dengan alkimia kebanggaan mereka."}
+{"key":"TEXT_VOICEMAN_06000_004460_EMETSELCH","src":"f556b502b90b7654","status":"draft","text":"Setelah menyatu sebagai satu negara, sikap netral yang teguh menahan para penyerbu. Untuk sementara."}
+{"key":"TEXT_VOICEMAN_06000_004470_EMETSELCH","src":"a6fb9080c4917007","status":"draft","text":"Kini di pulau yang semarak ini merayap kabut kedengkian. Apa pilihanmu..."}
+{"key":"TEXT_VOICEMAN_06000_004480_EMETSELCH","src":"a542b010f3816d90","status":"draft","text":"...apa peluangmu..."}
+{"key":"TEXT_VOICEMAN_06000_004490_EMETSELCH","src":"34ef5b3a6f6f8df4","status":"draft","text":"...melawan musuh yang selicik itu?"}
+{"key":"TEXT_VOICEMAN_06000_004500_ESTINIEN","src":"b70b3b3e8be9e9c4","status":"draft","text":"Orang keracunan kerang pun wajahnya lebih segar."}
+{"key":"TEXT_VOICEMAN_06000_004510_ESTINIEN","src":"664589df16225048","status":"draft","text":"Kuambilkan minuman. Itu akan menenangkan perut kalian."}
+{"key":"TEXT_VOICEMAN_06000_004520_THANCRED","src":"2e399eeb57c8df35","status":"draft","text":"Ada catatan...bersama petunjuk Krile..."}
+{"key":"TEXT_VOICEMAN_06000_004530_THANCRED","src":"31daee97a0b99877","status":"draft","text":"Jangan biarkan Estinien keluyuran sendiri di pasar... Dia payah sekali soal uang..."}
+{"key":"TEXT_VOICEMAN_06000_004560_ESTINIEN","src":"4161bec1ff4100ae","status":"draft","text":"Apa yang terjadi di sini?"}
+{"key":"TEXT_VOICEMAN_06000_004570_THANCRED","src":"f3cef216547e9af6","status":"draft","text":"Dari pakaiannya, mereka alkemis. Tak ada tanda luka atau racun."}
+{"key":"TEXT_VOICEMAN_06000_004580_URIANGER","src":"81458f54e5800100","status":"draft","text":"Menurutmu, mereka hanya terlelap?"}
+{"key":"TEXT_VOICEMAN_06000_004590_THANCRED","src":"56191cc5b6b7a371","status":"draft","text":"Kurasa begitu. Apakah itu <italic(1)>kemauan<italic(0)> mereka sendiri, itu soal lain."}
+{"key":"TEXT_VOICEMAN_06000_004600_VARSHAHN","src":"4c579de40e3ae18a","status":"draft","text":"(-???-)Oh, kita kedatangan tamu."}
+{"key":"TEXT_VOICEMAN_06000_004610_VARSHAHN","src":"bbc139e938fc19f2","status":"draft","text":"(-???-)Maafkan sambutan yang kurang layak ini. Hari yang panjang dan malam yang lebih panjang telah menguras mereka, seperti yang kalian lihat..."}
+{"key":"TEXT_VOICEMAN_06000_004620_VARSHAHN","src":"2c2400687410fad2","status":"draft","text":"Aku Varshahn. Pelayan sang satrap. Kebetulan tugasku memang membangunkan orang-orang baik ini. Permisi sebentar."}
+{"key":"TEXT_VOICEMAN_06000_004630_VARSHAHN","src":"5fbce97ede273f67","status":"draft","text":"Wahai warga Great Work! Aku membawa sisik baru!"}
+{"key":"TEXT_VOICEMAN_06000_004640_NIDHANA","src":"444a144a3ec8b2e6","status":"draft","text":"(-Arkasodara Alchemist-)Mmm... Sisik...?"}
+{"key":"TEXT_VOICEMAN_06000_004650_NIDHANA","src":"87fc28ce64e4d242","status":"draft","text":"(-Arkasodara Alchemist-)Ada sisik baru!?"}
+{"key":"TEXT_VOICEMAN_06000_004660_VARSHAHN","src":"b6f5d98fdaa5f07c","status":"draft","text":"Ya, kawan-kawan. Berkumpullah. Semuanya ada di sini."}
+{"key":"TEXT_VOICEMAN_06000_004670_ALCHEMISTOFTHEGREATWORKA","src":"5fe62a1666241069","status":"draft","text":"Oh, hari bahagia! Sekarang percobaanku bisa kulanjutkan!"}
+{"key":"TEXT_VOICEMAN_06000_004680_ALCHEMISTOFTHEGREATWORKB","src":"59e2531cde2eb9d8","status":"draft","text":"Terima kasih banyak!"}
+{"key":"TEXT_VOICEMAN_06000_004690_ALCHEMISTOFTHEGREATWORKC","src":"a11e651eebc6080e","status":"draft","text":"Satu untukku!"}
+{"key":"TEXT_VOICEMAN_06000_004700_ESTINIEN","src":"12d8c3bcbba7857f","status":"draft","text":"Itu sisik naga."}
+{"key":"TEXT_VOICEMAN_06000_004710_VARSHAHN","src":"7f1848be36ee14ce","status":"draft","text":"Ya─bahan ini sangat penting bagi penelitian mereka yang paling mendesak."}
+{"key":"TEXT_VOICEMAN_06000_004720_NIDHANA","src":"fc0ad7b72a02fb72","status":"draft","text":"(-Arkasodara Alchemist-)Dan kami beruntung memilikinya. Percobaan kami sudah hampir membuahkan hasil..."}
+{"key":"TEXT_VOICEMAN_06000_004730_NIDHANA","src":"6f5d60bf6028e3b5","status":"draft","text":"(-Arkasodara Alchemist-)Sebentar lagi kami punya jimat yang bisa menangkal pancaran aether dari menara terkutuk itu!"}
+{"key":"TEXT_VOICEMAN_06000_004740_NIDHANA","src":"87c06c55f88d101a","status":"draft","text":"(-Arkasodara Alchemist-)Apa...apa saya salah bicara? Bukankah kalian datang bersama Varshahn? Tunggu, kalian ini <italic(1)>siapa<italic(0)>?"}
+{"key":"TEXT_VOICEMAN_06000_004750_NIDHANA","src":"5f4a547031ab7188","status":"draft","text":"(-Arkasodara Alchemist-)Tentu saja! Andalah yang dikirim Krile─“Warrior of Light” yang kami tunggu-tunggu!"}
+{"key":"TEXT_VOICEMAN_06000_004760_ALCHEMISTOFTHEGREATWORKA","src":"df024c68a23227eb","status":"draft","text":"Hari ini hari perayaan! Terpujilah Cinduruva!"}
+{"key":"TEXT_VOICEMAN_06000_004770_ALCHEMISTOFTHEGREATWORKB","src":"2b9607af0eacd818","status":"draft","text":"Arah angin sudah berubah. Aku merasakannya! Akhir jerih payah kita sudah dekat!"}
+{"key":"TEXT_VOICEMAN_06000_004780_ALCHEMISTOFTHEGREATWORKC","src":"45dc210cb24568ae","status":"draft","text":"Aku juga merasakannya. Sudah berhari-hari kepalaku tak sejernih ini..."}
+{"key":"TEXT_VOICEMAN_06000_004790_ESTINIEN","src":"50033d6e057b657a","status":"draft","text":"Katakan, dari mana kaudapat sisik-sisik itu?"}
+{"key":"TEXT_VOICEMAN_06000_004800_VARSHAHN","src":"8b2577f1e1db597e","status":"draft","text":"Menarik, kau begitu memedulikannya."}
+{"key":"TEXT_VOICEMAN_06000_004810_VARSHAHN","src":"fc64e3ef1245afcb","status":"draft","text":"Tapi jangan khawatir. Sisik itu diberikan dengan sukarela oleh naga yang mengikat perjanjian sah dengan satrap kami."}
+{"key":"TEXT_VOICEMAN_06000_004820_ESTINIEN","src":"45f0ee837c18daa3","status":"draft","text":"...Baguslah."}
+{"key":"TEXT_VOICEMAN_06000_004830_ALCHEMISTOFTHEGREATWORKA","src":"424c81bf4bbf71d4","status":"draft","text":"Anda pasti sangat mengenal kaum naga, ya?"}
+{"key":"TEXT_VOICEMAN_06000_004840_ALCHEMISTOFTHEGREATWORKB","src":"ea0732d841d8ed0c","status":"draft","text":"Apakah ini darah mereka yang membeku di weapon Anda?"}
+{"key":"TEXT_VOICEMAN_06000_004850_ALCHEMISTOFTHEGREATWORKC","src":"a79e1cc28cb5525b","status":"draft","text":"Hrm... Bicara soal darah naga...tubuh Anda sendiri teresapi darah itu, bukan?"}
+{"key":"TEXT_VOICEMAN_06000_004860_ALCHEMISTOFTHEGREATWORKC","src":"09a2a94bf0207f02","status":"draft","text":"Kalau benar, saya ingin mengambil satu-dua tabung!"}
+{"key":"TEXT_VOICEMAN_06000_004870_ESTINIEN","src":"2aa7424a84bbb029","status":"draft","text":"Hei, tunggu dulu...!"}
+{"key":"TEXT_VOICEMAN_06000_004880_ALCHEMISTOFTHEGREATWORKA","src":"0d0f587da7a45f24","status":"draft","text":"Mari, mari! Anda <italic(1)>harus<italic(0)> mengunjungi laboratorium kami!"}
+{"key":"TEXT_VOICEMAN_06000_004890_ESTINIEN","src":"3723503a325de25a","status":"draft","text":"Berhenti mendorong, atau kuhajar...!"}
+{"key":"TEXT_VOICEMAN_06000_004900_NIDHANA","src":"1ebf818a66520f8d","status":"draft","text":"(-Arkasodara Alchemist-)Aduh, kasihan kawan kalian. Ada sisik baru, lalu kalian datang tepat waktu, jadi rekan-rekan saya agak mabuk kegirangan."}
+{"key":"TEXT_VOICEMAN_06000_004910_NIDHANA","src":"f92bb6621e47a4a0","status":"draft","text":"(-Arkasodara Alchemist-)Dia takkan diapa-apakan, saya janji! Sementara itu, bagaimana kalau kita cari tempat tenang untuk bicara?"}
+{"key":"TEXT_VOICEMAN_06000_004920_NIDHANA","src":"ebe8aa92dc1d8ed3","status":"draft","text":"Seperti yang mungkin sudah kalian duga, saya Nidhana─alkemis yang mengirim permintaan kepada Nona Krile. Bengkel-bengkel kami di seluruh negeri bekerja sama dalam penelitian ini, tapi di sinilah─di Great Work─hasilnya saya himpun."}
+{"key":"TEXT_VOICEMAN_06000_004930_NIDHANA","src":"ea738d0746901bb7","status":"draft","text":"Mari ikut saya, kalian semua, akan saya jelaskan inti persoalannya."}
+{"key":"TEXT_VOICEMAN_06000_004940_NIDHANA","src":"0f750c29b1a7707a","status":"draft","text":"Ya, itu Radz<-->at<-->Han. Hampir tak ada yang boleh masuk atau keluar sejak masalah menara itu dimulai."}
+{"key":"TEXT_VOICEMAN_06000_004950_NIDHANA","src":"0fe7db5f31552290","status":"draft","text":"Warga yang ketakutan meringkuk di balik tembok kota, dan perdagangan nyaris lumpuh. Saya kasihan membayangkan beban yang harus ditanggung sang satrap."}
+{"key":"TEXT_VOICEMAN_06000_Q5_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A5_000_001_NONE_VOICE","src":"d327449b7f046b70","status":"draft","text":"Seperti apa satrap itu?"}
+{"key":"TEXT_VOICEMAN_06000_A5_000_002_NONE_VOICE","src":"3a17db44db7b5b8f","status":"draft","text":"Apa kau percaya pada satrap itu?"}
+{"key":"TEXT_VOICEMAN_06000_004960_NIDHANA","src":"bf27e70df6c69f0e","status":"draft","text":"Yah, beliau... Beliau orang terpenting di Radz<-->at<-->Han."}
+{"key":"TEXT_VOICEMAN_06000_004970_NIDHANA","src":"88ab7acbae4ee0a2","status":"draft","text":"Sepenuhnya! Tanpa sang satrap dan garis keturunannya, Radz<-->at<-->Han takkan ada."}
+{"key":"TEXT_VOICEMAN_06000_004980_NIDHANA","src":"e40311daaf18fe1a","status":"draft","text":"Dahulu kala, pulau ini dihuni dua suku Matanga─Gajasura dan Arkasodara."}
+{"key":"TEXT_VOICEMAN_06000_004990_NIDHANA","src":"a4986262522c8993","status":"draft","text":"Ketika kaum Au Ra mendarat di sini, dengan Arkasodara-lah mereka bersekutu. Bersama, mereka mengalahkan Gajasura yang gemar berperang dan memaksanya angkat kaki dari Thavnair."}
+{"key":"TEXT_VOICEMAN_06000_005000_NIDHANA","src":"e3b05bda6ce07b9a","status":"draft","text":"Masa damai dan makmur pun berlangsung, sampai satu klan Hyur dari daratan utama memutuskan ingin memiliki pulau ini."}
+{"key":"TEXT_VOICEMAN_06000_005010_NIDHANA","src":"e59fbf3a4a298392","status":"draft","text":"Leluhur langsung satrap yang sekaranglah yang menengahi pertikaian itu, dan menyatukan pihak-pihak yang berperang menjadi negara yang kita kenal kini."}
+{"key":"TEXT_VOICEMAN_06000_005020_NIDHANA","src":"7eca11da1972e5d1","status":"draft","text":"Sejak itu, jabatan yang cukup unik ini diwariskan dalam garis keturunan terhormat tersebut. Umumnya negara dijalankan rakyat, tapi kalau timbul masalah, sang satraplah yang mencari jalan tengahnya."}
+{"key":"TEXT_VOICEMAN_06000_005030_NIDHANA","src":"78e8629abf03cd94","status":"draft","text":"Berkat kestabilan yang diberikan sang satrap, Radz<-->at<-->Han bisa makmur selama bertahun-tahun."}
+{"key":"TEXT_VOICEMAN_06000_005040_NIDHANA","src":"5605f9832f4c676d","status":"draft","text":"Dan sang satrap sendirilah yang memercayakan tugas ini kepada kami. Kami takkan mengecewakan beliau, juga rakyat kami!"}
+{"key":"TEXT_VOICEMAN_06000_005050_ALCHEMISTOFTHEGREATWORKA","src":"8ed3f554785c9f7a","status":"draft","text":"Kenapa bejananya lama sekali!? Sudah kubilang, aku perlu menyesuaikan takarannya!"}
+{"key":"TEXT_VOICEMAN_06000_005060_FANDANIEL","src":"f7d5f9821c8872dc","status":"draft","text":"Aku datang jauh-jauh mengagumi salah satu menaraku yang indah, dan apa yang kutemukan? Orang-orang dungu yang mencoba menangkal pengaruh tempering-nya dengan pernak-pernik sihir."}
+{"key":"TEXT_VOICEMAN_06000_005070_FANDANIEL","src":"ad00894c44a60187","status":"draft","text":"Rasanya dulu sekali pernah ada percobaan serupa. <italic(1)>Siapa<italic(0)> nama orang itu, ya...?"}
+{"key":"TEXT_VOICEMAN_06000_005080_FANDANIEL","src":"d8736cbe868c3848","status":"draft","text":"“O” apa begitu... Oween?"}
+{"key":"TEXT_VOICEMAN_06000_005090_FANDANIEL","src":"3102116d5efc3f78","status":"draft","text":"Tubuh lain, masa lain. Siapa pula yang bisa mengingat setiap hal remeh..."}
+{"key":"TEXT_VOICEMAN_06000_005100_AMON","src":"3102116d5efc3f78","status":"draft","text":"Tubuh lain, masa lain. Siapa pula yang bisa mengingat setiap hal remeh..."}
+{"key":"TEXT_VOICEMAN_06000_005110_AMON","src":"1eb2c199d86833c0","status":"draft","text":"Hmmm. Membiarkan mereka membuat jimat sepraktis itu akan merugikan rencanaku..."}
+{"key":"TEXT_VOICEMAN_06000_005120_AMON","src":"52c2f0a92c043937","status":"draft","text":"Tapi aku penasaran setengah mati. Bagaimana <italic(1)>caranya<italic(0)> mereka mewujudkannya dengan pengetahuan dan bahan seterbatas itu?"}
+{"key":"TEXT_VOICEMAN_06000_005130_AMON","src":"91f9963ff7df4f31","status":"draft","text":"Persetan dengan kerumitannya. Sebab kita tak bisa lari dari kodrat jiwa kita. Dan aku, seperti biasa, musuh terburuk bagi diriku sendiri."}
+{"key":"TEXT_VOICEMAN_06000_005140_THANCRED","src":"f4a9cb1419de5ddc","status":"draft","text":"Rupanya kau juga diberi istirahat sejenak oleh para mandor kita."}
+{"key":"TEXT_VOICEMAN_06000_005150_THANCRED","src":"95d712d43d12fa60","status":"draft","text":"Harus diakui, para alkemis ini hebat─mereka bertekad usaha ini berhasil."}
+{"key":"TEXT_VOICEMAN_06000_005160_THANCRED","src":"d177918c13b36c8f","status":"draft","text":"Aku tak pernah suka optimisme buta, tapi aku sungguh merasa mereka sudah dekat dengan terobosan."}
+{"key":"TEXT_VOICEMAN_06000_005170_ESTINIEN","src":"c5a8968a9647a799","status":"draft","text":"Sebaiknya begitu, atau semua kerja keras ini sia-sia..."}
+{"key":"TEXT_VOICEMAN_06000_005180_URIANGER","src":"98ff7cdece0ac8aa","status":"draft","text":"Bangsa-bangsa Eorzea, Far East, dan Thavnair... Anak-anak bintang ini bersatu dalam satu tujuan melawan ancaman nan ngeri."}
+{"key":"TEXT_VOICEMAN_06000_005190_URIANGER","src":"e491f2ed84cf165b","status":"draft","text":"Namun sebelum takluk pada kegilaan ingin mati, bukankah kaum Telophoroi lahir dari tubuh-Nya, sama seperti kita?"}
+{"key":"TEXT_VOICEMAN_06000_005200_URIANGER","src":"790c25af7c64f0bd","status":"draft","text":"Mereka yang berpegang pada hidup dan janji fajar esok hari, melawan mereka yang mendambakan maut dan akhir yang mereka gubah sendiri."}
+{"key":"TEXT_VOICEMAN_06000_005210_URIANGER","src":"71fff191b2f093a8","status":"draft","text":"Hanya pemenang perang inilah yang berhak menjawab pertanyaan tentang keberadaan. Tentang maknanya, dan nilainya."}
+{"key":"TEXT_VOICEMAN_06000_005220_THANCRED","src":"3109b8fec23fa887","status":"draft","text":"Puitis, dan muramnya keterlaluan. Tapi kalau ini perdebatan soal makna hidup, argumen kita mungkin tak semeyakinkan yang kaukira."}
+{"key":"TEXT_VOICEMAN_06000_005230_THANCRED","src":"6971d3ea75958327","status":"draft","text":"Fandaniel ingin mati, dan menyeret semua orang bersamanya dalam pesta derita. Gagasan yang keji dan tak termaafkan."}
+{"key":"TEXT_VOICEMAN_06000_005240_THANCRED","src":"505c5f963e017e91","status":"draft","text":"Tapi, saat diludahi nasib dan meratap di dasar jurang keputusasaan, siapa di antara kita yang bisa bilang tak pernah berpikiran serupa?"}
+{"key":"TEXT_VOICEMAN_06000_005250_THANCRED","src":"5b027bad6fa8eafe","status":"draft","text":"Ada malam-malam yang hitam pekat. Tanpa harapan. Saat tak ada kata penghiburan yang sampai padamu, dan kau cuma bisa mengertakkan gigi dan menelan kepahitan."}
+{"key":"TEXT_VOICEMAN_06000_005260_ESTINIEN","src":"c458dcadaf50df53","status":"draft","text":"Makin banyak ketidakadilan hidup yang kaulihat dan kaualami, makin sulit menanggungnya."}
+{"key":"TEXT_VOICEMAN_06000_005270_ESTINIEN","src":"fe5f49caada189ec","status":"draft","text":"Dendam tumbuh di tanah yang serupa. Amarahmu memang lebih luas sasarannya, tapi rasanya sama saja: hasrat membara untuk menghancurkan orang lain; melihat mereka tenggelam dalam siksa, seperti dirimu."}
+{"key":"TEXT_VOICEMAN_06000_005280_THANCRED","src":"f1b4515ca477cd1a","status":"draft","text":"Kira-kira begitulah. Keinginan bertahan tak selalu sekuat dorongan membakar semuanya sampai jadi tanah tandus, persetan dengan hidup. Itu pergulatan─sering kali sengit dan kejam."}
+{"key":"TEXT_VOICEMAN_06000_005290_URIANGER","src":"89108b8ecd82b11a","status":"draft","text":"Sungguh... Maka aku akan berdoa agar pada akhirnya hiduplah yang lebih memikat."}
+{"key":"TEXT_VOICEMAN_06000_005300_THANCRED","src":"f01c0590f7027d1e","status":"draft","text":"Aku juga. Lagi pula, peluang kita jauh lebih baik kalau ditemani orang lain yang sama-sama memilih hidup. Dragoon pendendam kita ini buktinya."}
+{"key":"TEXT_VOICEMAN_06000_005310_THANCRED","src":"d9b3343b18b9a5ca","status":"draft","text":"Ada apa? Apa yang kaulihat?"}
+{"key":"TEXT_VOICEMAN_06000_005320_THANCRED","src":"3196821923742dd5","status":"draft","text":"Fandaniel? Kau yakin? Kalau dia tahu kita sedang membuat penangkalnya..."}
+{"key":"TEXT_VOICEMAN_06000_005330_ALCHEMISTOFTHEGREATWORKA","src":"6e00076a7a8284e0","status":"draft","text":"Bertahan...bejananya bertahan! Inilah dia."}
+{"key":"TEXT_VOICEMAN_06000_005340_ALCHEMISTOFTHEGREATWORKB","src":"44971ed2d36ab278","status":"draft","text":"Akhirnya!"}
+{"key":"TEXT_VOICEMAN_06000_005350_NIDHANA","src":"6c9fcb29ff5ec1a8","status":"draft","text":"Lihat! Akhirnya kami berhasil membuat jimat yang cukup kuat menahan percobaan kami!"}
+{"key":"TEXT_VOICEMAN_06000_005360_NIDHANA","src":"9bd714fc018046b0","status":"draft","text":"Kami menamainya “sisik pelindung”─untuk sementara ini. Dengan membawanya, jiwa kalian semestinya terlindung sepenuhnya dari aether yang merusak."}
+{"key":"TEXT_VOICEMAN_06000_005370_URIANGER","src":"5f8dc4d6b43d5590","status":"draft","text":"Dengan perlindungan demikian, siapa pun dari kita dapat mendekati menara tanpa gentar. Terimalah kekagumanku─penemuan ini sungguh bersejarah."}
+{"key":"TEXT_VOICEMAN_06000_005380_NIDHANA","src":"6b09fdbc985dc571","status":"draft","text":"Terima kasih atas pujiannya! Tapi sebaiknya disimpan dulu sampai khasiat jimat ini kami uji di lapangan."}
+{"key":"TEXT_VOICEMAN_06000_005390_NIDHANA","src":"12279946cda7c973","status":"draft","text":"Untuk tahap berikutnya inilah Anda kami undang sejak awal: menemani saya ke Tower of Zot."}
+{"key":"TEXT_VOICEMAN_06000_005400_NIDHANA","src":"f32503fbeb0201aa","status":"draft","text":"Kalau sisik ini ampuh─dan saya sangat berharap begitu─tak banyak yang perlu Anda lakukan. Tapi kalau khasiatnya lebih lemah dari perkiraan, tolong tahan saya. Atau pukul saya sampai pingsan."}
+{"key":"TEXT_VOICEMAN_06000_Q6_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A6_000_001_NONE_VOICE","src":"1bd71bc1cf8b5dd9","status":"draft","text":"Semoga tak sampai begitu."}
+{"key":"TEXT_VOICEMAN_06000_A6_000_002_NONE_VOICE","src":"835d43ff58600e82","status":"draft","text":"Oh, tak perlu diminta."}
+{"key":"TEXT_VOICEMAN_06000_005410_NIDHANA","src":"1d3b6c0df4099e78","status":"draft","text":"Bagaimanapun, kami beruntung Anda ada bersama kami."}
+{"key":"TEXT_VOICEMAN_06000_005420_ALCHEMISTOFTHEGREATWORKC","src":"59b212b3506517c4","status":"draft","text":"Nidhana, aku... Kau yakin mau melakukannya?"}
+{"key":"TEXT_VOICEMAN_06000_005430_NIDHANA","src":"9f34b66f9401eb46","status":"draft","text":"Kalau orang lain harus memercayai buatan kita, kita dulu yang harus memercayainya. Dan sebagai peneliti senior, akulah yang harus memberi contoh."}
+{"key":"TEXT_VOICEMAN_06000_005440_NIDHANA","src":"f16f4572fd8dc9b7","status":"draft","text":"Tapi...kalau aku tak kembali, petiklah pelajaran dari percobaan ini dan terapkan pada yang berikutnya. Kerja kita harus berlanjut. Jelas?"}
+{"key":"TEXT_VOICEMAN_06000_005450_THANCRED","src":"8de21532a2caa69e","status":"draft","text":"Kami akan mengawasi tempat ini selama kalian pergi."}
+{"key":"TEXT_VOICEMAN_06000_005460_THANCRED","src":"b1bee5a639a1c6a5","status":"draft","text":"Kalau Fandaniel memang berkeliaran, entah ulah apa yang dia siapkan untuk kami─atau kalian. Waspadalah."}
+{"key":"TEXT_VOICEMAN_06000_005470_NIDHANA","src":"c6df8659fe9275aa","status":"draft","text":"Mari berangkat? Akan saya minta prajurit di tempat penetasan menyiapkan perahu, lalu kita bertolak dari pantai utara. Sampai bertemu di sana."}
+{"key":"TEXT_VOICEMAN_06000_005480_NIDHANA","src":"8246d12d8d393385","status":"draft","text":"Tak lama lagi kita melewati batas pengaruh menara..."}
+{"key":"TEXT_VOICEMAN_06000_005490_NIDHANA","src":"2cecf012b03504f1","status":"draft","text":"Sebentar lagi..."}
+{"key":"TEXT_VOICEMAN_06000_005500_NIDHANA","src":"dd11449254248a03","status":"draft","text":"Berhasil!"}
+{"key":"TEXT_VOICEMAN_06000_005510_NIDHANA","src":"9b746b32fe51d9b1","status":"draft","text":"Dan Anda─Anda masih diri Anda sendiri? Kalau begitu, saya ingin melihat ketahanannya lebih dekat ke menara, kalau boleh."}
+{"key":"TEXT_VOICEMAN_06000_005520_NIDHANA","src":"31ebf62ecfd407b7","status":"draft","text":"Sejauh ini aman. Perlindungan sisiknya tampaknya bertahan. Kalau saja kita bisa mencapai pintu masuk menara..."}
+{"key":"TEXT_VOICEMAN_06000_005530_NIDHANA","src":"d4ac0af48ce12ee2","status":"draft","text":"Beberapa langkah lagi!"}
+{"key":"TEXT_VOICEMAN_06000_005540_NIDHANA","src":"b4a5ef1b6c8ead16","status":"draft","text":"Terpujilah para Sister! Kita sampai! Dan sisik ini terbukti persis seperti yang kami harapkan."}
+{"key":"TEXT_VOICEMAN_06000_005550_NIDHANA","src":"aafb068c82e36b47","status":"draft","text":"Sekarang kami bisa memusatkan diri pada produksinya. Begitu satu tim survei penuh kami bekali dan bawa kemari, ancaman ini akan segera membuka rahasianya!"}
+{"key":"TEXT_VOICEMAN_06000_005560_NIDHANA","src":"07d44ad528bc3d0f","status":"draft","text":"Apa─!?"}
+{"key":"TEXT_VOICEMAN_06000_005580_NIDHANA","src":"d5fcbefb9fb8f7e3","status":"draft","text":"Lepaskan aku! ...<italic(1)>Lepaskan<italic(0)>! Rrrgh!"}
+{"key":"TEXT_VOICEMAN_06000_005590_FANDANIEL","src":"e6448ffa0b77a62a","status":"draft","text":"Oh, tenanglah. Meronta-ronta begitu cuma akan melukai dirimu sendiri."}
+{"key":"TEXT_VOICEMAN_06000_005600_NIDHANA","src":"3c2bc2132705d1f3","status":"draft","text":"Hentikan! Jangan lakukan ini! Kumohon!"}
+{"key":"TEXT_VOICEMAN_06000_005610_FANDANIEL","src":"fb1474a9699b4f55","status":"draft","text":"Sudah agak terlambat untuk jadi pahlawan, sayangnya."}
+{"key":"TEXT_VOICEMAN_06000_005620_FANDANIEL","src":"1d0fa0cb50b23483","status":"draft","text":"Hmm...miripnya mencolok sekali."}
+{"key":"TEXT_VOICEMAN_06000_005630_FANDANIEL","src":"840fd5eb458a7323","status":"draft","text":"Wah, wah, <italic(1)>galak<italic(0)> sekali. Belum pernah karya seniku begitu tak disukai."}
+{"key":"TEXT_VOICEMAN_06000_005640_FANDANIEL","src":"64400d89737156b1","status":"draft","text":"Para patronku dulu pasti sudah menjerit kegirangan! Walau, antara kita saja, pujian berlebihan itu melelahkan."}
+{"key":"TEXT_VOICEMAN_06000_Q7_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A7_000_001_NONE_VOICE","src":"a937a4d604c6fcc6","status":"draft","text":"Patronmu dulu?"}
+{"key":"TEXT_VOICEMAN_06000_A7_000_002_NONE_VOICE","src":"046accd1beaddf0f","status":"draft","text":"Kau ini bicara apa?"}
+{"key":"TEXT_VOICEMAN_06000_005650_FANDANIEL","src":"de25b56a233243eb","status":"draft","text":"Izinkan aku bercerita. Kau pasti belum pernah dengar kisah Fandaniel, Ascian yang terbelah."}
+{"key":"TEXT_VOICEMAN_06000_005660_FANDANIEL","src":"dd6b6640dcc6a37c","status":"draft","text":"Aku mewarisi kursi─dan jiwa─Fandaniel yang duduk di Convocation pada masa Final Days. Secara teori."}
+{"key":"TEXT_VOICEMAN_06000_005670_FANDANIEL","src":"64353c330521b91d","status":"draft","text":"Secara praktik, fakta itu tak ada artinya! Aku lahir dan hidup sebagai...yah. Aku."}
+{"key":"TEXT_VOICEMAN_06000_005680_FANDANIEL","src":"b297db1a2d3dd7ba","status":"draft","text":"Lalu aku direkrut menjadi Ascian dan diisi pengetahuan serta ingatan Fandaniel terdahulu, tapi tak pernah kurasa semua itu sungguh bagian dari diriku."}
+{"key":"TEXT_VOICEMAN_06000_005690_FANDANIEL","src":"be7b71e101408d2a","status":"draft","text":"Bagaimana menjelaskannya, ya? Mungkin kalau kuceritakan siapa aku sebelum dirangkul kaum Ascian. Meski babak itu pun masa lalu yang sudah lama kubuang."}
+{"key":"TEXT_VOICEMAN_06000_005700_FANDANIEL","src":"2a8ea9ebdd613306","status":"draft","text":"Aku tahu dari sumber tepercaya, kau pernah mengendus-endus satu-dua reruntuhan Allag, ya?"}
+{"key":"TEXT_VOICEMAN_06000_005710_FANDANIEL","src":"6a1b9c09816e7eba","status":"draft","text":"Berarti kau pasti pernah dengar tentangku. Aku yang dulu."}
+{"key":"TEXT_VOICEMAN_06000_005720_FANDANIEL","src":"6cccb726beb54d6f","status":"draft","text":"Amon, siap melayani Anda."}
+{"key":"TEXT_VOICEMAN_06000_005730_AMON","src":"6cccb726beb54d6f","status":"draft","text":"Amon, siap melayani Anda."}
+{"key":"TEXT_VOICEMAN_06000_005740_AMON","src":"0c1bcf5c4e95d52d","status":"draft","text":"Bayangkan negeri dengan kemakmuran tanpa batas."}
+{"key":"TEXT_VOICEMAN_06000_005750_AMON","src":"6ffe3801915e70da","status":"draft","text":"Setiap kebutuhan, terpenuhi; hari demi hari damai tanpa putus, tanpa goyah."}
+{"key":"TEXT_VOICEMAN_06000_005760_AMON","src":"2dc79eff41447b87","status":"draft","text":"Kehidupan, terpuaskan."}
+{"key":"TEXT_VOICEMAN_06000_005770_AMON","src":"612fce3b51ba63be","status":"draft","text":"Dan ranum untuk membusuk."}
+{"key":"TEXT_VOICEMAN_06000_005780_ALLAGMAN","src":"0e58d51b27eac709","status":"draft","text":"Kau jenius tanpa tanding, Amon. Dari mana kaudapat gagasan percobaan selucu itu?"}
+{"key":"TEXT_VOICEMAN_06000_005790_ALLAGMAN","src":"43fb28ba4afe6e5b","status":"draft","text":"Si tolol itu panik setengah mati waktu terbangun dengan kepala banteng! Teriakan minta tolongnya pun keluar sebagai lenguhan!"}
+{"key":"TEXT_VOICEMAN_06000_005800_ALLAGMAN","src":"8879688b428ca3b3","status":"draft","text":"Oh, kalau ingat itu... Haha, aduh, perutku! Aku dan teman-temanku tertawa sampai susah bernapas!"}
+{"key":"TEXT_VOICEMAN_06000_005810_AMON","src":"1df307d9be71e79c","status":"draft","text":"Cuma hiburan bagi para pemalas bosan yang buta akan nilainya. Karya yang menyita seluruh hidupku..."}
+{"key":"TEXT_VOICEMAN_06000_005820_AMON","src":"f4142f6d3ce35fae","status":"draft","text":"Tapi itu bukan satu-satunya kesenangan mereka."}
+{"key":"TEXT_VOICEMAN_06000_005830_AMON","src":"44ab082187c027e5","status":"draft","text":"Sebab mereka selalu lapar rangsangan. Diperbudak isyarat hiburan sekecil apa pun."}
+{"key":"TEXT_VOICEMAN_06000_005840_AMON","src":"e13bc647bcd09770","status":"draft","text":"Negeri kami sakit...tapi aku bertekad mengeluarkan racunnya."}
+{"key":"TEXT_VOICEMAN_06000_005850_AMON","src":"9b2d2e003be9e68c","status":"draft","text":"Kubangkitkan sebuah legenda─kaisar kami yang pertama dan terbesar."}
+{"key":"TEXT_VOICEMAN_06000_005860_AMON","src":"1afeb749213878f7","status":"draft","text":"Dan seperti rencanaku, dia mengembalikan kekaisaran kami yang sesat ke jalan penaklukan."}
+{"key":"TEXT_VOICEMAN_06000_005870_AMON","src":"260f305108c9d08d","status":"draft","text":"Ambisi yang tak pernah habis membawa kami maju, terus maju."}
+{"key":"TEXT_VOICEMAN_06000_005880_AMON","src":"5e76102b857623f7","status":"draft","text":"Namun dia yang memberi kami kejayaan itu tak kunjung puas."}
+{"key":"TEXT_VOICEMAN_06000_005890_XANDE","src":"031b477563f2eaf4","status":"draft","text":"Dengarkan aku, Amon."}
+{"key":"TEXT_VOICEMAN_06000_005900_XANDE","src":"15c5a56bfc63e41c","status":"draft","text":"Seluas apa pun kekaisaran, sepenuh apa pun ruang harta, kematian membuat semuanya tak bermakna."}
+{"key":"TEXT_VOICEMAN_06000_005910_XANDE","src":"762e4ae3809e74de","status":"draft","text":"Pada akhirnya, semuanya hilang..."}
+{"key":"TEXT_VOICEMAN_06000_005920_EMETSELCH","src":"d3153805891fcefc","status":"draft","text":"Kau dan aku sama-sama tahu sang kaisar akan kalah dalam perang ini. Maka aku datang menjemputmu."}
+{"key":"TEXT_VOICEMAN_06000_005930_EMETSELCH","src":"f8228081985ca1cd","status":"draft","text":"Sebab meski caramu kurang terpuji, hasil kerjamu tak bisa kami sangkal."}
+{"key":"TEXT_VOICEMAN_06000_005940_EMETSELCH","src":"7b7f99fc3b18a1fa","status":"draft","text":"Dan kebetulan, kursi Fandaniel─kursi yang memang hakmu─kosong dan menanti. Ambillah tempatmu di antara sesamamu, daripada mati sia-sia di tengah abu negerimu yang runtuh."}
+{"key":"TEXT_VOICEMAN_06000_005950_EMETSELCH","src":"72b4f3a21cea9b02","status":"draft","text":"Kirim salah satu klonamu ke Crystal Tower, supaya kau melihatnya sendiri."}
+{"key":"TEXT_VOICEMAN_06000_005960_EMETSELCH","src":"99b6db8514a18821","status":"draft","text":"Lihatlah apa yang menanti di depan..."}
+{"key":"TEXT_VOICEMAN_06000_005970_AMON","src":"5a81203f37955861","status":"draft","text":"Runtuhnya kekaisaran menegaskan kebenaran itu. Megah dan tragis...seperti yang diramalkan sang kaisar."}
+{"key":"TEXT_VOICEMAN_06000_005980_AMON","src":"767af07f729b2c0c","status":"draft","text":"Bersiasatlah sesukamu, bangunlah semaumu. Tak ada yang abadi."}
+{"key":"TEXT_VOICEMAN_06000_005990_AMON","src":"16a516b64356b1be","status":"draft","text":"Apa itu hidup, selain tamasya singkat yang berujung hampa?"}
+{"key":"TEXT_VOICEMAN_06000_006000_FANDANIEL","src":"4fcae5e4b768abd2","status":"draft","text":"(-Fandaniel-)Mudah sekali teralihkan! Wah, hampir saja aku pergi tanpa pamit."}
+{"key":"TEXT_VOICEMAN_06000_006010_FANDANIEL","src":"67b6b6923d7d555e","status":"draft","text":"(-Fandaniel-)Soal temanmu, jangan khawatir─pion-pion ini jauh lebih berguna bagiku hidup-hidup, sebagai bahan bakar para primal."}
+{"key":"TEXT_VOICEMAN_06000_006020_FANDANIEL","src":"bb19c7c0d7bf28ef","status":"draft","text":"(-Fandaniel-)Eit, eit, eit! Kalau kau mencoba mencabut mereka, mereka <italic(1)>akan<italic(0)> mati, jadi─selamat memecahkan teka-teki itu bersama kawan-kawanmu!"}
+{"key":"TEXT_VOICEMAN_06000_006030_FANDANIEL","src":"338a4e36d7b686a0","status":"draft","text":"(-Fandaniel-)Kita akan bertemu lagi! Bukan di menara kecil seperti ini, oh tidak, tapi di tempat yang lebih pantas megahnya. Teman main kesayanganmu sudah tak sabar bertemu denganmu."}
+{"key":"TEXT_VOICEMAN_06000_006040_EMETSELCH","src":"54383cece3d53262","status":"draft","text":"Sebongkah batu raksasa bertengger di Thavnair, dan pada permukaannya melekat kota Radz<-->at<-->Han."}
+{"key":"TEXT_VOICEMAN_06000_006050_EMETSELCH","src":"a3c3d5ecce1cacb5","status":"draft","text":"Siapa pun yang masuk ke sini tunduk pada tatapan para dewa─mata gerbang yang selalu waspada."}
+{"key":"TEXT_VOICEMAN_06000_006060_EMETSELCH","src":"7b026f6baa534b6b","status":"draft","text":"Bola mata yang memandang kebenaran segala sesuatu."}
+{"key":"TEXT_VOICEMAN_06000_006070_EMETSELCH","src":"e6d7dae6fe844718","status":"draft","text":"Lewati tatapannya yang panas dan menusuk, menghunjam bagai matahari siang kedua."}
+{"key":"TEXT_VOICEMAN_06000_006080_EMETSELCH","src":"f4068eeac091f9c3","status":"draft","text":"Kabut harum, campuran dupa manis dan asap tajam. Teriakan pedagang dulu berbaur di sini dengan alunan riang dan hentakan kaki penari."}
+{"key":"TEXT_VOICEMAN_06000_006090_EMETSELCH","src":"0ca5396b72595efa","status":"draft","text":"Para pelancong yang terpikat suara dan warna dulu ditelan jalanan yang bertambal sulam."}
+{"key":"TEXT_VOICEMAN_06000_006100_EMETSELCH","src":"f97a8d22c0331702","status":"draft","text":"Tapi kini tak ada pemandangan seperti itu untuk dinikmati. Masa kini semuram apa yang disaksikan mata dewa itu?"}
+{"key":"TEXT_VOICEMAN_06000_006110_VARSHAHN","src":"f83ff7abf6efa610","status":"draft","text":"Kita sampai: Meghaduta."}
+{"key":"TEXT_VOICEMAN_06000_006120_VARSHAHN","src":"df7059380f2093c6","status":"draft","text":"Sayang aku harus membawa kalian langsung ke sini. Dalam keadaan biasa, dengan senang hati akan kutunjukkan keindahan kota ini."}
+{"key":"TEXT_VOICEMAN_06000_006130_THANCRED","src":"b0f7e12b9bb6bc2c","status":"draft","text":"Dan kami pun akan senang hati melihatnya. Sayang, tur kota kita harus menunggu."}
+{"key":"TEXT_VOICEMAN_06000_006140_VARSHAHN","src":"643a8b9563cddb33","status":"draft","text":"Sayangnya begitu. Mari, kita masuk."}
+{"key":"TEXT_VOICEMAN_06000_006150_VARSHAHN","src":"19d876dea05538a7","status":"draft","text":"Yang Mulia, inilah tamu-tamu kehormatan kita."}
+{"key":"TEXT_VOICEMAN_06000_006160_AWAHEEN","src":"86bb909ad03df998","status":"draft","text":"(-His Excellency-)Ah, bagus, bagus sekali!"}
+{"key":"TEXT_VOICEMAN_06000_006170_AWAHEEN","src":"f7d978cae117d2ba","status":"draft","text":"Izinkan saya memperkenalkan diri. Saya Ahewann, satrap Radz-at-Han."}
+{"key":"TEXT_VOICEMAN_06000_006180_AWAHEEN","src":"10cf894b510bcb63","status":"draft","text":"Para alkemis kami bercerita bahwa bantuan kalian tak ternilai dalam pembuatan sisik pelindung."}
+{"key":"TEXT_VOICEMAN_06000_006190_AWAHEEN","src":"1c3b2949495384b2","status":"draft","text":"Jasa seperti itu patut dihargai secara langsung, maka saya suruh Varshahn muda segera membawa kalian kemari. Atas nama rakyat saya, terimalah rasa terima kasih kami yang tulus."}
+{"key":"TEXT_VOICEMAN_06000_Q8_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A8_000_001_NONE_VOICE","src":"f0a3d8073811f474","status":"draft","text":"Tapi Nidhana, dia dibawa pergi..."}
+{"key":"TEXT_VOICEMAN_06000_A8_000_002_NONE_VOICE","src":"aa106c879464f115","status":"draft","text":"Tidak semuanya sesuai rencana."}
+{"key":"TEXT_VOICEMAN_06000_006200_AWAHEEN","src":"79b77ea123a2ec9c","status":"draft","text":"Kejadian yang sungguh disesalkan."}
+{"key":"TEXT_VOICEMAN_06000_006210_AWAHEEN","src":"a55c1803f2092512","status":"draft","text":"Anda bicara tentang Nidhana, saya kira? Kejadian yang sungguh disesalkan."}
+{"key":"TEXT_VOICEMAN_06000_006220_AWAHEEN","src":"ca8f810d61c84596","status":"draft","text":"Rekan-rekannya berkeras agar kita menghormati keinginannya dan percaya pada jimat itu─bahwa itulah kunci menyelamatkan Nidhana dan yang lain."}
+{"key":"TEXT_VOICEMAN_06000_006230_AWAHEEN","src":"4e087442b49aa816","status":"draft","text":"Saya ingin sekali mendengar pendapat kalian soal ini, jadi mari kita lupakan basa-basi. Silakan duduk."}
+{"key":"TEXT_VOICEMAN_06000_006240_ESTINIEN","src":"ae72c2dd0a88d8be","status":"draft","text":"Tidak usah."}
+{"key":"TEXT_VOICEMAN_06000_006250_ESTINIEN","src":"82b8c10799bdcc81","status":"draft","text":"Sandiwara ini sudah terlalu lama. Tunjukkan dirimu."}
+{"key":"TEXT_VOICEMAN_06000_006260_AWAHEEN","src":"695a5af4b122733c","status":"draft","text":"Maaf, apakah Anda mengharapkan pemusik? Saat ini tak ada penampil yang menunggu di balik layar, tapi bisa kami atur kalau Anda mau─"}
+{"key":"TEXT_VOICEMAN_06000_006270_VRITRA","src":"1618c34cb0a6cd1a","status":"draft","text":"(-???-)Tidak, dia benar─waktu untuk berpura-pura telah lewat. Singkapkan tirainya."}
+{"key":"TEXT_VOICEMAN_06000_006280_AWAHEEN","src":"bb4c5f3714954e89","status":"draft","text":"Sesuai titah Anda."}
+{"key":"TEXT_VOICEMAN_06000_006290_VRITRA","src":"62d95fbae224ece9","status":"draft","text":"(-???-)Kalian bepergian sebagai asisten Students of Baldesion, tapi aku mengenal kalian."}
+{"key":"TEXT_VOICEMAN_06000_006300_VRITRA","src":"6a3daef902f80d20","status":"draft","text":"(-???-)Sampai ke sini pun telah kami dengar nama Scions of the Seventh Dawn."}
+{"key":"TEXT_VOICEMAN_06000_006310_VRITRA","src":"347446f5d6c629d8","status":"draft","text":"Akulah Vrtra, dan selama tahun yang tak terhitung, pulau ini menjadi tempat tinggalku."}
+{"key":"TEXT_VOICEMAN_06000_006320_URIANGER","src":"fd5e6a433f329e8c","status":"draft","text":"Vrtra! Sang keturunan pertama, saudara Hraesvelgr dan Nidhogg!"}
+{"key":"TEXT_VOICEMAN_06000_006330_VRITRA","src":"db326a6677254d26","status":"draft","text":"Benar, mereka kakak-kakakku. Dari semua anak Midgardsormr, akulah yang terakhir menetas."}
+{"key":"TEXT_VOICEMAN_06000_006340_THANCRED","src":"abf1135c4f185b9a","status":"draft","text":"Wah, ini kejutan! Kata orang, Radz<-->at<-->Han bersekutu dengan seekor naga, tapi tak ada yang bilang seekor great wyrm duduk di aula sang satrap sendiri..."}
+{"key":"TEXT_VOICEMAN_06000_006350_AWAHEEN","src":"78d31db440fb5f2c","status":"draft","text":"Tipu daya yang perlu, dan kisah sejati negeri kami paling jelas menunjukkan sebabnya."}
+{"key":"TEXT_VOICEMAN_06000_006360_AWAHEEN","src":"7331966c2fa1480b","status":"draft","text":"Pada mulanya, batu tempat kota kami berdiri adalah rumah Vrtra, dan Vrtra seorang."}
+{"key":"TEXT_VOICEMAN_06000_006370_AWAHEEN","src":"89ebfa15bf05c17c","status":"draft","text":"Lalu leluhur kaum Matanga datang ke pulau ini dan menetap, tapi tak pernah mereka berani mengusik sarang sang wyrm."}
+{"key":"TEXT_VOICEMAN_06000_006380_AWAHEEN","src":"da8e25bc447e7bd8","status":"draft","text":"Berikutnya datang kaum Au Ra. Mengikuti teladan sekutu Arkasodara mereka, mereka pun memperlakukan Vrtra dengan takzim dan hormat."}
+{"key":"TEXT_VOICEMAN_06000_006390_AWAHEEN","src":"d80727bef775a1a9","status":"draft","text":"Dan selama bertahun-tahun, saling pengertian antara leluhur kami dan sang great wyrm terus terjaga..."}
+{"key":"TEXT_VOICEMAN_06000_006400_AWAHEEN","src":"e9004cc7a220b179","status":"draft","text":"...Sampai para perampok Hyur dari daratan utama datang, mengancam kedamaian dan ketenteraman kami."}
+{"key":"TEXT_VOICEMAN_06000_006410_AWAHEEN","src":"4c0274219f50bf8a","status":"draft","text":"Ketika segalanya seakan hendak tenggelam dalam darah, Vrtra sendiri keluar dan memadamkan pertikaian itu."}
+{"key":"TEXT_VOICEMAN_06000_006420_AWAHEEN","src":"16c6cf5781284785","status":"draft","text":"Perdamaian tercapai, dan sumpah diikrarkan atas nama Vrtra. Demikianlah sang naga mulai memerintah negeri muda yang kelak tumbuh menjadi Radz<-->at<-->Han."}
+{"key":"TEXT_VOICEMAN_06000_006430_THANCRED","src":"6bef60af33bb0e0b","status":"draft","text":"Tapi... Kalau Vrtra masih di sini, berarti jabatan Anda sebagai satrap cuma..."}
+{"key":"TEXT_VOICEMAN_06000_006440_AWAHEEN","src":"d55c13e2631b9fa8","status":"draft","text":"...“Sandiwara”? Ya, dan keluarga saya telah memerankannya dengan setia turun-temurun."}
+{"key":"TEXT_VOICEMAN_06000_006450_VRITRA","src":"a2dbdb53991e6f93","status":"draft","text":"Banyak yang iri akan kekuatan para great wyrm. Andai diketahui bahwa aku memerintah di sini, api perang akan berkobar tanpa akhir."}
+{"key":"TEXT_VOICEMAN_06000_006460_VRITRA","src":"95dcdecf67d8df4c","status":"draft","text":"Aku tak mau menjadi api yang melahap rakyatku. Maka segelintir orang yang bersamaku meletakkan dasar negeri ini terpaksa disumpah untuk merahasiakannya."}
+{"key":"TEXT_VOICEMAN_06000_006470_ESTINIEN","src":"24b08d58c95f6a75","status":"draft","text":"Matamu. Diambil orang?"}
+{"key":"TEXT_VOICEMAN_06000_006480_VARSHAHN","src":"8fc473fc69605d10","status":"draft","text":"Ada di sini. Tertanam dalam raga tiruan ini."}
+{"key":"TEXT_VOICEMAN_06000_006490_VARSHAHN","src":"a8430e57da30b82e","status":"draft","text":"Tubuh di hadapanmu ini hanyalah tiruan, buatan perajin terbaik Radz<-->at<-->Han. Dengan mataku tersimpan di dalamnya, ia menjadi wadah kehendakku yang tak mencolok."}
+{"key":"TEXT_VOICEMAN_06000_006500_ESTINIEN","src":"bf937ab105da907f","status":"draft","text":"Ah. Pantas aku merasakan kehadiran naga saat kita pertama bertemu."}
+{"key":"TEXT_VOICEMAN_06000_006510_VARSHAHN","src":"16dccce9e0a5190e","status":"draft","text":"Tubuhku dijalin dengan pelindung yang dirancang untuk mengelabui indra gaib semacam itu."}
+{"key":"TEXT_VOICEMAN_06000_006520_VARSHAHN","src":"dcd6fa7d9d65735f","status":"draft","text":"Meski hanya sebentar, penyatuanmu dengan kakakku rupanya telah banyak mengubahmu, Estinien Wyrmblood."}
+{"key":"TEXT_VOICEMAN_06000_006530_VARSHAHN","src":"201a190658ee7ecc","status":"draft","text":"Sejak awal kita telah saling merasakan hakikat masing-masing. Namun tak satu pun dari kita memamerkan taring."}
+{"key":"TEXT_VOICEMAN_06000_006540_VARSHAHN","src":"b7f82142677cf20e","status":"draft","text":"Hanya itu yang perlu kuketahui tentangmu untuk saat ini."}
+{"key":"TEXT_VOICEMAN_06000_006550_VRITRA","src":"ffebf1ee8c7e771a","status":"draft","text":"Karena rahasiaku telah tersingkap, aku punya tawaran bagi kalian. Bukan sebagai wyrm keturunan pertama, melainkan sebagai penguasa Radz<-->at<-->Han."}
+{"key":"TEXT_VOICEMAN_06000_006560_VRITRA","src":"20e466d460965663","status":"draft","text":"Secepat mungkin kita harus membawa jimat yang telah jadi dan menerobos menara keji itu. Lalu, kalau mampu, kita enyahkan pengaruh jahatnya."}
+{"key":"TEXT_VOICEMAN_06000_006570_VRITRA","src":"a1e4c141c7b2ca5a","status":"draft","text":"Namun, dengan jaminan sisik pelindung pun, sempitnya ruang menara membatasi jumlah pasukan kita."}
+{"key":"TEXT_VOICEMAN_06000_006580_URIANGER","src":"21ad54b177e06685","status":"draft","text":"Maka, tanpa kekuatan jumlah, engkau mesti memilih prajuritmu dengan cermat."}
+{"key":"TEXT_VOICEMAN_06000_006590_VRITRA","src":"57edadfccf28f27a","status":"draft","text":"Tepat sekali. Radiant Host kami memang tangguh, namun kulihat jalan yang lebih pasti di hadapanku."}
+{"key":"TEXT_VOICEMAN_06000_006600_VRITRA","src":"c554936960979619","status":"draft","text":"Engkau dan kawan-kawanmu telah melawan banyak primal. Kudengar, belum lama ini engkau merobohkan dewa-dewa palsu di Paglth'an dan Carteneau."}
+{"key":"TEXT_VOICEMAN_06000_006610_VRITRA","src":"5db75df0d1897899","status":"draft","text":"Pada kekuatan itulah aku ingin berharap. Para Scion telah terbukti sangat cakap, dan aku meminta kalian menjadi ujung tombak kami."}
+{"key":"TEXT_VOICEMAN_06000_006620_VRITRA","src":"5d5ce694de558ddb","status":"draft","text":"Tentu saja, jimat akan disediakan bagi setiap kawanmu."}
+{"key":"TEXT_VOICEMAN_06000_006630_VRITRA","src":"42d444b3c77209b5","status":"draft","text":"Dan kalau kalian menyanggupi tugas ini, akan kuberikan lebih banyak lagi untuk kalian pakai sesuka kalian."}
+{"key":"TEXT_VOICEMAN_06000_006640_THANCRED","src":"111589357ff15f7b","status":"draft","text":"Tak bisa disangkal, ini tawaran berbahaya, tapi hasilnya mungkin jauh melebihi risikonya. Bayangkan apa yang bisa kita capai kalau semua sekutu kita punya sisik pelindung."}
+{"key":"TEXT_VOICEMAN_06000_006650_THANCRED","src":"d9d04a75c9a7b803","status":"draft","text":"Tapi aku khawatir kami berempat pun terlalu sedikit untuk rencana ini. Bolehkah kami berkumpul dulu dengan teman-teman kami untuk membahasnya?"}
+{"key":"TEXT_VOICEMAN_06000_006660_VRITRA","src":"96a35964a0e56e84","status":"draft","text":"Bukan tugas enteng yang kuletakkan di hadapan kalian. Pergilah, teguhkan hati dan matangkan rencana─selama itu, kami akan membuatkan jimat pelindung kalian."}
+{"key":"TEXT_VOICEMAN_06000_006670_THANCRED","src":"20c128d3d902b9da","status":"draft","text":"Kelihatannya kita perlu pulang sebentar ke Sharlayan..."}
+{"key":"TEXT_VOICEMAN_06000_006680_VRITRA","src":"b80b2964537118d6","status":"draft","text":"Tidakkah engkau mau meminjamkan bantuanmu?"}
+{"key":"TEXT_VOICEMAN_06000_006690_ESTINIEN","src":"5247a158dfa52a5f","status":"draft","text":"Entah kau meminta sebagai great wyrm atau penguasa Radz<-->at<-->Han, aku tak melihat alasan untuk menolak. Dan aku takkan menolak."}
+{"key":"TEXT_VOICEMAN_06000_006700_VRITRA","src":"344b8665072195c6","status":"draft","text":"Aku berutang budi padamu."}
+{"key":"TEXT_VOICEMAN_06000_006710_KRILE","src":"9f50656d688c7db1","status":"draft","text":"Waktu kalian di Thavnair sungguh penuh kejadian."}
+{"key":"TEXT_VOICEMAN_06000_006720_KRILE","src":"e96afbf195e43833","status":"draft","text":"Menurutku, memenuhi permintaan Vrtra dan menyerbu Tower of Zot harus jadi prioritas utama kita."}
+{"key":"TEXT_VOICEMAN_06000_006730_YSHTOLA","src":"11364b5e1f8d5759","status":"draft","text":"Aku setuju. Aku masih punya pertanyaan tentang Forum dan tugas besar mereka, tapi jalan penyelidikan kita nyaris habis."}
+{"key":"TEXT_VOICEMAN_06000_006740_YSHTOLA","src":"b816a5ea2700fb07","status":"draft","text":"Mendesak mereka lebih keras hampir pasti membuat kita diusir. Karena itu kusarankan kita telusuri kaitannya dengan lautan aether lewat surat kepada Master Matoya, lalu berangkat ke Thavnair."}
+{"key":"TEXT_VOICEMAN_06000_006750_ALPHINAUD","src":"47efc018ae17229e","status":"draft","text":"Aku bertanya-tanya... Meski dilindungi jimat-jimat ini, apa yang bisa kita capai begitu berada di dalam menara?"}
+{"key":"TEXT_VOICEMAN_06000_006760_ALPHINAUD","src":"2ab80415b3838a7a","status":"draft","text":"Menurut laporan Arenvald dan Fordola, mereka tak bisa membebaskan para Amalj'aa. Lebih buruk lagi, upaya mereka memicu pertahanan menara, yang berujung pada pemanggilan Lunar Ifrit."}
+{"key":"TEXT_VOICEMAN_06000_006770_YSHTOLA","src":"33ad183c9dea82c2","status":"draft","text":"Apa artinya kalau menara itu sampai punya pertahanan seperti itu?"}
+{"key":"TEXT_VOICEMAN_06000_006780_YSHTOLA","src":"1246d144476ef363","status":"draft","text":"Menarik tawanan dari dinding saja sudah mematikan, jadi cara langsung pasti gagal sejak awal. Langkah tambahan untuk mencegahnya rasanya...tak perlu."}
+{"key":"TEXT_VOICEMAN_06000_006790_YSHTOLA","src":"06e2921a4de1eef9","status":"draft","text":"Kecuali, tentu saja, memang <italic(1)>ada<italic(0)> cara membebaskan mereka tanpa membunuh. Kalau begitu, wajar saja setiap penyusup disambut dengan kekuatan penuh."}
+{"key":"TEXT_VOICEMAN_06000_006800_URIANGER","src":"34854837fcf482f0","status":"draft","text":"Menara-menara itu muncul di seluruh dunia hanya dalam sekejap mata. Kiranya dengan sihirlah bangunan itu ditegakkan."}
+{"key":"TEXT_VOICEMAN_06000_006810_URIANGER","src":"7072efc89184d35c","status":"draft","text":"Menara yang tercipta demikian tentu harus dipelihara, dan kuduga sebuah katalis sihir─semacam “inti”─tersembunyi di dalamnya."}
+{"key":"TEXT_VOICEMAN_06000_006820_URIANGER","src":"25ce06c1437536dc","status":"draft","text":"Hancurkan intinya, dan menara pun lenyap...sehingga para tawanan bebas tanpa cedera!"}
+{"key":"TEXT_VOICEMAN_06000_006830_YSHTOLA","src":"d489f6040eb9ce1f","status":"draft","text":"Semoga begitu. Dan aku lebih suka memasuki menara dengan sebuah teori daripada tanpa rencana sama sekali."}
+{"key":"TEXT_VOICEMAN_06000_006840_THANCRED","src":"5f50d5bf6955acd5","status":"draft","text":"Kalau penalaran Y'shtola benar, peluang pertahanannya tetap diam nyaris tak ada."}
+{"key":"TEXT_VOICEMAN_06000_006850_THANCRED","src":"ca77e98a76d44c24","status":"draft","text":"Setiap primal harus dihadapi, dan mengalahkan satu mungkin hanya memicu pemanggilan yang lain. Setiap kemenangan kita cuma menambah derita para tawanan."}
+{"key":"TEXT_VOICEMAN_06000_006860_GRAHATIA","src":"97f9ee57f244b5d5","status":"draft","text":"Kalau begitu, bukankah kita bisa membagi kekuatan?"}
+{"key":"TEXT_VOICEMAN_06000_006870_GRAHATIA","src":"841095e76031c5b3","status":"draft","text":"Yang mahir menyembuhkan akan menjaga para tawanan tetap hidup. Tugas itu bisa diemban Urianger, Krile, Y'shtola, dan aku."}
+{"key":"TEXT_VOICEMAN_06000_006880_GRAHATIA","src":"4d14826952c28475","status":"draft","text":"Scion lainnya akan terus mencari intinya. Memang, siasat ini menambah risiko bagi kedua kelompok, tapi peluang kita menyelamatkan para Arkasodara jadi jauh lebih besar."}
+{"key":"TEXT_VOICEMAN_06000_Q9_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A9_000_001_NONE_VOICE","src":"026a4569d6e25cb3","status":"draft","text":"Kau yakin Alphinaud di kelompok yang tepat?"}
+{"key":"TEXT_VOICEMAN_06000_A9_000_002_NONE_VOICE","src":"2c1a980813ab7139","status":"draft","text":"Bagaimana dengan Alisaie? Dia tahu satu-dua spell penyembuh."}
+{"key":"TEXT_VOICEMAN_06000_A9_000_003_NONE_VOICE","src":"650fa14c7974652f","status":"draft","text":"Bukankah ada yang kaulupakan!?"}
+{"key":"TEXT_VOICEMAN_06000_006890_GRAHATIA","src":"29369338983afefd","status":"draft","text":"Kalau kalian akan melawan primal, sebaiknya ada setidaknya satu penyembuh bersama kalian."}
+{"key":"TEXT_VOICEMAN_06000_006900_ALPHINAUD","src":"ade10381c4321263","status":"draft","text":"Dan aku dengan senang hati mengisi peran itu. Perangkat sage ternyata cukup mudah kupahami, dan aku tak sabar mengujinya melawan musuh yang lebih tangguh."}
+{"key":"TEXT_VOICEMAN_06000_006910_GRAHATIA","src":"2b26c736360287e9","status":"draft","text":"Memang, tapi kurasa Alisaie sendiri akan berkata bahwa dia paling hebat kalau sedang menerjang ke garis depan."}
+{"key":"TEXT_VOICEMAN_06000_006920_GRAHATIA","src":"29ff1b5b4bc1a035","status":"draft","text":"Dan seingatku dari Grand Cosmos, langkahnya jadi lebih ringan saat bertarung di sisimu."}
+{"key":"TEXT_VOICEMAN_06000_006930_ALISAIE","src":"174a736c4af96054","status":"draft","text":"Ya ampun, apa itu akan terus kauungkit selamanya? Percayalah, aku akan melakukan tugasku, siapa pun yang kebetulan berdiri di sampingku!"}
+{"key":"TEXT_VOICEMAN_06000_006940_GRAHATIA","src":"004d7a6a536ff848","status":"draft","text":"Tentu tidak! Sebagai penyembuh kami yang paling berbakat, kau harus memimpin di depan, melawan primal di garis terdepan."}
+{"key":"TEXT_VOICEMAN_06000_006950_KRILE","src":"1667da9fa9dcbe3b","status":"draft","text":"Rupanya kita sudah punya rencana; tinggal melaksanakannya. Akan kukabari Radz<-->at<-->Han soal gerakan kita, jadi mari bersiap dan berkumpul di dekat menara."}
+{"key":"TEXT_VOICEMAN_06000_006960_THANCRED","src":"aa6b82bc7b4b48ee","status":"draft","text":"Pos militer di sisa-sisa Hamsa Hatchery bisa jadi titik kumpul yang praktis."}
+{"key":"TEXT_VOICEMAN_06000_006970_KRILE","src":"41f627d4aa49d445","status":"draft","text":"Sempurna! Dan ingat: aetheryte eksperimental di Confluence tersedia bagi yang perlu, jadi tak ada alasan terlambat!"}
+{"key":"TEXT_VOICEMAN_06000_006980_KRILE","src":"644b249a045cfe17","status":"draft","text":"Semuanya baik-baik saja!?"}
+{"key":"TEXT_VOICEMAN_06000_006990_GRAHATIA","src":"5df8d06ec680b706","status":"draft","text":"Kami sudah menguatkan para tawanan dengan sihir sebisa kami. Apa pertahanannya sudah dilumpuhkan? Untuk saat ini semuanya tampak tenang..."}
+{"key":"TEXT_VOICEMAN_06000_007000_KRILE","src":"9cc80f21972da1ca","status":"draft","text":"Lantai-lantai bawah sudah cukup meresahkan, tapi tempat ini terasa...tak beres. Aethernya berat dan pekat. Seperti mengarungi rawa lumpur..."}
+{"key":"TEXT_VOICEMAN_06000_007010_URIANGER","src":"dc3430919b76ec3b","status":"draft","text":"Kukira kita berdiri di jantung menara yang berdetak. Bagaimana pendapatmu, Y'shtola...?"}
+{"key":"TEXT_VOICEMAN_06000_007020_YSHTOLA","src":"394dabaa81354d05","status":"draft","text":"Aku melihatnya. Aether yang disedot dari tanah naik menembus menara, mengalir ke satu titik..."}
+{"key":"TEXT_VOICEMAN_06000_007030_YSHTOLA","src":"0a03cb6f946aeb28","status":"draft","text":"Inilah inti yang kita cari."}
+{"key":"TEXT_VOICEMAN_06000_007040_YSHTOLA","src":"8f730463723dac25","status":"draft","text":"Tapi ada yang...janggal. Sebesar apa pun bangunan ini, aether yang disedotnya jauh melebihi yang diperlukan."}
+{"key":"TEXT_VOICEMAN_06000_007050_YSHTOLA","src":"f89d4eddae416cb9","status":"draft","text":"Seolah inti ini memakan energinya. Melahapnya. Aku perlu melihat lebih dekat..."}
+{"key":"TEXT_VOICEMAN_06000_007060_YSHTOLA","src":"28797598237447ee","status":"draft","text":"...Aneh. Ada sesuatu di sana, tertanam di dalam inti."}
+{"key":"TEXT_VOICEMAN_06000_007070_YSHTOLA","src":"ef8e7307bf2e7465","status":"draft","text":"Anggota tubuh manusia..."}
+{"key":"TEXT_VOICEMAN_06000_007080_ESTINIEN","src":"05a6d4068f35454e","status":"draft","text":"Ini yang harus kita hancurkan?"}
+{"key":"TEXT_VOICEMAN_06000_007090_YSHTOLA","src":"7deea4ca449055b7","status":"draft","text":"Ya. Sudikah kau melakukannya?"}
+{"key":"TEXT_VOICEMAN_06000_007110_ALPHINAUD","src":"da2bd9575711387b","status":"draft","text":"Nah, semestinya selesai sudah!"}
+{"key":"TEXT_VOICEMAN_06000_007120_ALISAIE","src":"b84e2c0daff8bad6","status":"draft","text":"Ugh, apa lagi sekarang!?"}
+{"key":"TEXT_VOICEMAN_06000_007130_URIANGER","src":"04114b81303ec972","status":"draft","text":"Teoriku bahwa menara ini mungkin runtuh setelah intinya hancur tampaknya terbukti benar."}
+{"key":"TEXT_VOICEMAN_06000_007140_ALISAIE","src":"f69b79fd5bd71287","status":"draft","text":"Hebat sekali kau! Lalu bagaimana kita bisa selamat dari jatuhnya!?"}
+{"key":"TEXT_VOICEMAN_06000_007150_GRAHATIA","src":"941f1e442be873a4","status":"draft","text":"Bagaimana dengan para tawanan di bawah...!"}
+{"key":"TEXT_VOICEMAN_06000_007160_YSHTOLA","src":"43d53705e93ddd95","status":"draft","text":"Lantai di bawah kaki kita melebur. Bersiaplah!"}
+{"key":"TEXT_VOICEMAN_06000_007170_GRAHATIA","src":"fd8c18a7b617f299","status":"draft","text":"Semoga aku belum terlambat!"}
+{"key":"TEXT_VOICEMAN_06000_007180_ALISAIE","src":"84b4514d6cb014c1","status":"draft","text":"Apa yang terjadi? Di mana kita?"}
+{"key":"TEXT_VOICEMAN_06000_007190_ALPHINAUD","src":"9c08acfd0305c1b5","status":"draft","text":"Menurutku, kita masih di pulau tempat menara itu berdiri, tapi...seakan menara itu tak pernah ada."}
+{"key":"TEXT_VOICEMAN_06000_007200_ALPHINAUD","src":"369fd5afbe016ac1","status":"draft","text":"Hampir tanpa goresan. Tapi bagaimana...?"}
+{"key":"TEXT_VOICEMAN_06000_007210_KRILE","src":"28a078470bcb22b7","status":"draft","text":"G'raha merapal spell melayang di saat terakhir. Rupanya cukup luas untuk menangkap semua orang."}
+{"key":"TEXT_VOICEMAN_06000_007220_THANCRED","src":"060f73748bc1f52b","status":"draft","text":"Pantas tak ada yang terlihat terluka."}
+{"key":"TEXT_VOICEMAN_06000_007230_KRILE","src":"11142c9bfc450914","status":"draft","text":"Mengerahkan aether sebanyak itu menguras tenaganya. Dia perlu banyak istirahat, tapi selain itu dia akan baik-baik saja."}
+{"key":"TEXT_VOICEMAN_06000_007240_THANCRED","src":"576b96779c148a87","status":"draft","text":"Kalau begitu, masalah kita sekarang: bagaimana dengan teman-teman baru kita ini."}
+{"key":"TEXT_VOICEMAN_06000_007250_THANCRED","src":"b2a856e19694efc6","status":"draft","text":"Waktu mereka di menara pasti banyak mengubah mereka. Tubuh mereka mungkin utuh, tapi kuragu pikiran mereka juga begitu."}
+{"key":"TEXT_VOICEMAN_06000_007260_ALISAIE","src":"9154bb89ad9dba43","status":"draft","text":"Angelo dan aku akan mengurusnya."}
+{"key":"TEXT_VOICEMAN_06000_007270_THANCRED","src":"ec63d8ae051d9272","status":"draft","text":"Aku percaya penuh padamu, Alisaie, tapi mereka terlalu banyak untuk kautangani sendiri."}
+{"key":"TEXT_VOICEMAN_06000_007280_YSHTOLA","src":"5b035d2b6087b099","status":"draft","text":"Kita segera minta porxie tambahan dari Eorzea, dan meminta para penyihir setempat ikut membantu."}
+{"key":"TEXT_VOICEMAN_06000_007290_VARSHAHN","src":"d09b0742101ea676","status":"draft","text":"Salam, para Scion!"}
+{"key":"TEXT_VOICEMAN_06000_007300_VARSHAHN","src":"59243e2afcea2a64","status":"draft","text":"Kami sedang mengamati menara itu, lalu tiba-tiba ia...lenyap. Apa yang terjadi di sini?"}
+{"key":"TEXT_VOICEMAN_06000_007310_URIANGER","src":"5477f4f7e5082ca3","status":"draft","text":"Ancamannya telah sirna, dan rakyatmu telah dibebaskan. Namun mereka memerlukan perawatan, dan kami memerlukan tempat aman serta tangan-tangan yang membantu merawat mereka."}
+{"key":"TEXT_VOICEMAN_06000_007320_VARSHAHN","src":"2144c2de2fbda385","status":"draft","text":"Semua itu akan kalian dapatkan, dan lebih lagi. Mari, kita bawa jiwa-jiwa malang ini ke kota."}
+{"key":"TEXT_VOICEMAN_06000_007330_THANCRED","src":"7a912b9ff5d71fb6","status":"draft","text":"...Apa kami yang terakhir datang? Semoga kalian tak lama menunggu!"}
+{"key":"TEXT_VOICEMAN_06000_007340_AWAHEEN","src":"3640596e226c2267","status":"draft","text":"Sama sekali tidak. Semoga kawan kalian sudah membaik?"}
+{"key":"TEXT_VOICEMAN_06000_007350_GRAHATIA","src":"215434d76ae56ad3","status":"draft","text":"Jauh lebih baik, terima kasih. Obat Radz-at-Han memang manjur─dalam lebih dari satu arti."}
+{"key":"TEXT_VOICEMAN_06000_007360_AWAHEEN","src":"dd202bed5d0d12fe","status":"draft","text":"Lama-lama terbiasa dengan rasanya, meski saya harap Anda tak pernah perlu terbiasa. Silakan beristirahat."}
+{"key":"TEXT_VOICEMAN_06000_007370_GRAHATIA","src":"886e0ee6353b349f","status":"draft","text":"Aku senang sekali melihat kalian semua selamat."}
+{"key":"TEXT_VOICEMAN_06000_007380_VRITRA","src":"3c8caaef9c1aa2eb","status":"draft","text":"Para Scion yang gagah berani. Atas kepahlawanan kalian, rasa terima kasihku tak terhingga."}
+{"key":"TEXT_VOICEMAN_06000_007390_VRITRA","src":"5d5e747305607d12","status":"draft","text":"Kalian merobohkan menara ngeri itu dan membebaskan para tawanannya yang malang. Kalian membersihkan jiwa mereka dari pengaruhnya yang merusak."}
+{"key":"TEXT_VOICEMAN_06000_007400_VRITRA","src":"a29acba3e909d61e","status":"draft","text":"Tak ada kata terima kasih yang cukup. Sebagai ganti kata-kata kosong, kupersembahkan sisik pelindung yang melimpah."}
+{"key":"TEXT_VOICEMAN_06000_007410_VRITRA","src":"9b190483682fa8a8","status":"draft","text":"Terimalah imbalan yang menjadi hak kalian, beserta niat baik Radz<-->at<-->Han."}
+{"key":"TEXT_VOICEMAN_06000_007420_AWAHEEN","src":"543196e5513a6418","status":"draft","text":"Para alkemis di seluruh negeri dikerahkan untuk menempa jimat kalian. Yang sudah jadi telah dikumpulkan, dan kini menunggu kalian di High Crucible of Al-Kimiya."}
+{"key":"TEXT_VOICEMAN_06000_007430_AWAHEEN","src":"edef08a78afdb91a","status":"draft","text":"Tunjukkan surat ini kalau kalian sudah siap mengambilnya."}
+{"key":"TEXT_VOICEMAN_06000_007440_ALPHINAUD","src":"058491ff0ae9d12d","status":"draft","text":"Kami tersentuh oleh kemurahan hati Anda. Ketahuilah, kearifan dan daya cipta Radz<-->at<-->Han akan sangat penting dalam memulihkan ketenteraman bintang kita."}
+{"key":"TEXT_VOICEMAN_06000_007450_ALISAIE","src":"7cdea190afba1669","status":"draft","text":"Semua sisik itu berasal dari Anda, 'kan? Anda pasti masih sangat kesakitan..."}
+{"key":"TEXT_VOICEMAN_06000_007460_VRITRA","src":"8a5abf07e7861534","status":"draft","text":"Itu tak berarti. Hanya gangguan kecil dibanding derita ngeri yang menimpa negeri ini dan rakyatnya."}
+{"key":"TEXT_VOICEMAN_06000_007470_ALPHINAUD","src":"12aa7f110edd345c","status":"draft","text":"Meski singkat, keterlibatanku dalam Dragonsong War memperlihatkan kepadaku sekelumit duka yang melahap naga dan manusia."}
+{"key":"TEXT_VOICEMAN_06000_007480_ALPHINAUD","src":"344422c47fadc20d","status":"draft","text":"Anda memang berada di belahan dunia lain, tapi tragedi yang menimpa kerabat Anda pasti sangat membekas."}
+{"key":"TEXT_VOICEMAN_06000_007490_ALPHINAUD","src":"93bd26c64a2939ba","status":"draft","text":"Namun Anda memilih hidup di antara manusia."}
+{"key":"TEXT_VOICEMAN_06000_007500_VRITRA","src":"638104072e656415","status":"draft","text":"Di masa ketika perang itu pertama merekah, pilihanku sudah kubuat."}
+{"key":"TEXT_VOICEMAN_06000_007510_VRITRA","src":"cc3958518e15d715","status":"draft","text":"Di tempat nun jauh, manusia membunuh naga, dan naga membantai manusia. Namun tak bisa aku membenci wajah-wajah tersenyum yang menantikan tuntunanku."}
+{"key":"TEXT_VOICEMAN_06000_007520_VRITRA","src":"16a62cc5b0a993f9","status":"draft","text":"Bahkan amarah kakakku yang beralasan pun tak mampu menarikku ke pihaknya. Aku meringkuk di sini, diam tersembunyi, tetap berharap meski nyaris mustahil, agar yang telah kubangun tak tersentuh kekacauan dan pembantaian."}
+{"key":"TEXT_VOICEMAN_06000_007530_YSHTOLA","src":"026d9da48caa29d9","status":"draft","text":"Rupanya kita mendambakan perdamaian yang sama, Vrtra yang agung. Karena itu, bolehkah kami merepotkan Anda dengan satu pertanyaan lagi."}
+{"key":"TEXT_VOICEMAN_06000_007540_YSHTOLA","src":"6a9b78f6b8ac6746","status":"draft","text":"Telophoroi bertekad mengulang Final Days, kiamat yang kami tahu terjadi sebelum pembelahan bintang ini."}
+{"key":"TEXT_VOICEMAN_06000_007550_YSHTOLA","src":"22d7edb2175452df","status":"draft","text":"Sebagai yang paling panjang umur di antara kita, apakah Anda tahu sesuatu tentang malapetaka itu?"}
+{"key":"TEXT_VOICEMAN_06000_007560_VRITRA","src":"105a6124d8a7a0ae","status":"draft","text":"Tidak. Ketika perang dan pertikaian mengusir ayahku dari rumahnya, beliau mengarungi hamparan luas dengan hanya ditemani telur-telur kami yang belum menetas."}
+{"key":"TEXT_VOICEMAN_06000_007570_VRITRA","src":"32731a7e1b2c3577","status":"draft","text":"Beliau mendarat di Source yang telah pecah, ketiga belas cerminannya telah lama tercerai-berai di balik celah dimensi."}
+{"key":"TEXT_VOICEMAN_06000_007580_VRITRA","src":"e8c44365fe00ca0e","status":"draft","text":"Tentang peristiwa sebelum kedatangannya, beliau tak tahu apa-apa selain yang berkenan diungkapkan Hydaelyn."}
+{"key":"TEXT_VOICEMAN_06000_007590_YSHTOLA","src":"1a50a8a10c133cdd","status":"draft","text":"Begitu... Jadi sekali lagi, kepada Hydaelyn yang penuh teka-tekilah kita harus mencari jawaban."}
+{"key":"TEXT_VOICEMAN_06000_007600_VRITRA","src":"c023deed98619325","status":"draft","text":"Kalian ingin menyelami kehendak bintang ini? Kalau begitu, aku punya kisah yang mungkin sedikit menghibur kalian."}
+{"key":"TEXT_VOICEMAN_06000_007610_VRITRA","src":"47be8a97f79ad1ea","status":"draft","text":"Ini kisah masa mudaku, bertahun-tahun silam... Kepada ayahku, pernah kutanyakan, “Di antara semua bintang di langit, mengapa Ayah memilih yang ini?”"}
+{"key":"TEXT_VOICEMAN_06000_007620_VRITRA","src":"1f7ab7031be37d8a","status":"draft","text":"Dan Midgardsormr menjawab, “Sebab inilah benteng harapan yang terakhir.”"}
+{"key":"TEXT_VOICEMAN_06000_007630_VRITRA","src":"47432f0041fe4b89","status":"draft","text":"Beliau percaya, selama Hydaelyn bertahan, kaum naga pun akan bertahan."}
+{"key":"TEXT_VOICEMAN_06000_007640_VRITRA","src":"cf686d8dd5802616","status":"draft","text":"Kata-katanya khidmat dan penuh firasat. Makna yang lebih dalam di baliknya tak bisa─tak berani─kukejar. Sejak itu, hal itu tak pernah kuusik lagi."}
+{"key":"TEXT_VOICEMAN_06000_007650_VRITRA","src":"248cee2d812b496a","status":"draft","text":"Namun hiburlah diri kalian dengan ini: apa pun yang diperjuangkan Hydaelyn, itulah cita-cita yang telah memenangkan keyakinan ayahku."}
+{"key":"TEXT_VOICEMAN_06000_007660_YSHTOLA","src":"1253fc2e3bcc9bbe","status":"draft","text":"Terima kasih, Vrtra. Anda memberi kami kehangatan di dunia yang dicengkeram dinginnya ketidakpastian."}
+{"key":"TEXT_VOICEMAN_06000_007670_THANCRED","src":"f196c985fd932d13","status":"draft","text":"Kita semua pasti masih punya banyak pertanyaan, tapi kurasa sudah waktunya kita mengambil jimat dan berangkat. Perjuangan kita melawan Telophoroi masih jauh dari selesai."}
+{"key":"TEXT_VOICEMAN_06000_007680_KRILE","src":"0e1367a3b404a93a","status":"draft","text":"Kami harus pamit, tapi kabari kami kalau masih ada yang bisa kami bantu."}
+{"key":"TEXT_VOICEMAN_06000_007690_VRITRA","src":"1d2744c1de88fd3a","status":"draft","text":"Kumohon, sebentar."}
+{"key":"TEXT_VOICEMAN_06000_007700_VRITRA","src":"b5b1c3b84dc0b6b4","status":"draft","text":"Ada seorang yang dinilai ayahku layak dihormati dan dimuliakan─yang dikenal manusia sebagai pahlawan Eorzea. Pahlawan yang masyhur dan jadi buah bibir itu...engkaulah orangnya."}
+{"key":"TEXT_VOICEMAN_06000_Q10_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A10_000_001_NONE_VOICE","src":"103902cc61cd2e04","status":"draft","text":"Ya, Midgardsormr dan aku pernah bertemu."}
+{"key":"TEXT_VOICEMAN_06000_A10_000_002_NONE_VOICE","src":"3137a5788573bf14","status":"draft","text":"Sudah lama aku tak bicara dengan ayahmu..."}
+{"key":"TEXT_VOICEMAN_06000_A10_000_003_NONE_VOICE","src":"77537cbd0f69fd80","status":"draft","text":"Andai saja beliau ada di sini bersama kita..."}
+{"key":"TEXT_VOICEMAN_06000_007710_VRITRA","src":"d17c1c5b2f209f65","status":"draft","text":"Sudah kuduga. Dari manusia maupun naga, telah kudengar sepak terjangmu."}
+{"key":"TEXT_VOICEMAN_06000_007720_VRITRA","src":"a8cac2f22570ddf4","status":"draft","text":"Sesuai perjanjiannya dengan Hydaelyn, menjaga bintang ini selalu menjadi tujuan hidupnya. Diamnya di hadapan perbuatanmu adalah tanda restu yang terbesar."}
+{"key":"TEXT_VOICEMAN_06000_007730_VRITRA","src":"84f2a7fba905ced5","status":"draft","text":"Aku tahu pertarungannya dengan Omega, dan tidur panjang yang menjadi harganya."}
+{"key":"TEXT_VOICEMAN_06000_007740_VRITRA","src":"8515157ae24eb898","status":"draft","text":"Namun, meski terpejam dalam tidur, mata ayahku jauh dari buta. Beliau mengawasimu; mengawasi dunia ini."}
+{"key":"TEXT_VOICEMAN_06000_007750_VRITRA","src":"803f0d95a9fe4feb","status":"draft","text":"Sungguh membahagiakan mengetahui bahwa engkau─seorang anak manusia─telah meraih kepercayaan Midgardsormr. Namun di samping sukacitaku mengalir pula setitik rasa gentar."}
+{"key":"TEXT_VOICEMAN_06000_007760_VRITRA","src":"4b3e4081580ff98c","status":"draft","text":"Sebab pada gelendong hidupmu tergulung terlalu banyak benang. Takdir. Kekuatan. Bahagia, berjalin dengan lara."}
+{"key":"TEXT_VOICEMAN_06000_007770_VRITRA","src":"3ee9691cd36a67b5","status":"draft","text":"Di tengah simpul kusut ini, engkau takkan mengenal istirahat. Kekuatan-kekuatan bertemu tanpa akhir; pergulatan tanpa jeda."}
+{"key":"TEXT_VOICEMAN_06000_007780_VRITRA","src":"e1f90282a374b75a","status":"draft","text":"Yang lebih ngeri lagi, kawan-kawanmulah yang perlahan terkikis, saat mereka tersapu badai keberadaanmu."}
+{"key":"TEXT_VOICEMAN_06000_007790_VRITRA","src":"4fe75b968832ecf9","status":"draft","text":"Kuatkan hatimu, dan lindungilah mereka. Merekalah kekuatan dan keselamatanmu. Harapan yang akan engkau perlukan saat akhir tiba."}
+{"key":"TEXT_VOICEMAN_06000_007800_VRITRA","src":"cbafb2afc8de76ce","status":"draft","text":"Meski meringkuk di balik tirai, aku tahu derita mereka yang kuat. Telah kusaksikan saudara-saudaraku menjadi gila karena kehilangan."}
+{"key":"TEXT_VOICEMAN_06000_007810_VRITRA","src":"8d38e61f4a697ecc","status":"draft","text":"Maka kumohon kepadamu, kerahkan segalanya untuk menjaga keselamatan orang-orang yang engkau kasihi."}
+{"key":"TEXT_VOICEMAN_06000_007820_ALPHINAUD","src":"86fa0754830fea9b","status":"draft","text":"Ah, maaf. Kami tak bermaksud menyela."}
+{"key":"TEXT_VOICEMAN_06000_007830_ALISAIE","src":"79d94721e45750d3","status":"draft","text":"Cuma, kami <italic(1)>memang<italic(0)> punya riwayat mendadak tumbang, dan waktu kau tak ikut keluar..."}
+{"key":"TEXT_VOICEMAN_06000_007840_VRITRA","src":"b6e076bc6084ff6e","status":"draft","text":"Akulah yang harus minta maaf. Aku menahan pahlawan kalian terlalu lama dengan obrolan kosong."}
+{"key":"TEXT_VOICEMAN_06000_007850_VRITRA","src":"0ad1810255358a7c","status":"draft","text":"Pergilah. Semoga di akhir perang, kusambut engkau kembali di aulaku, tempat kalian bersukacita bersama dan bersulang atas kemenangan."}
+{"key":"TEXT_VOICEMAN_06000_007860_ALISAIE","src":"9ef045da38898dee","status":"draft","text":"Ini jimat yang dijanjikan kepada kita?"}
+{"key":"TEXT_VOICEMAN_06000_007870_YSHTOLA","src":"cbf8c43d7526281a","status":"draft","text":"Ya, dan sudah kuhitung sekilas: jumlahnya jauh melebihi yang bisa kita harapkan."}
+{"key":"TEXT_VOICEMAN_06000_007880_YSHTOLA","src":"05539b05b02b24c9","status":"draft","text":"Bahkan cukup untuk membekali satu kompi prajurit. Mengingat rumitnya proses itu, membuat sebanyak ini dalam waktu sesingkat itu sungguh tak kurang dari mukjizat."}
+{"key":"TEXT_VOICEMAN_06000_007890_ALPHINAUD","src":"e1d2c06398a25dbf","status":"draft","text":"Begitu kita bagikan kepada sekutu kita di Eorzea dan Far East, kita punya peluang nyata untuk merobohkan menara-menara lain─seperti Tower of Zot."}
+{"key":"TEXT_VOICEMAN_06000_007900_YSHTOLA","src":"fe9ce798ce992a39","status":"draft","text":"Atau, kita bisa memakainya untuk menyerbu Garlemald, dan langsung menghantam markas Telophoroi..."}
+{"key":"TEXT_VOICEMAN_06000_007910_YSHTOLA","src":"91edbd03bb7f44f0","status":"draft","text":"Tentu saja, kita harus berunding dengan para pemimpin Aliansi sebelum langkah sedrastis itu bisa dipertimbangkan."}
+{"key":"TEXT_VOICEMAN_06000_007920_YSHTOLA","src":"7898ae04c6081e1c","status":"draft","text":"Untuk itu, aku bisa segera berangkat dan menyampaikan gagasan ini langsung kepada setiap sekutu kita."}
+{"key":"TEXT_VOICEMAN_06000_007930_URIANGER","src":"db70b4ae09d2aa3d","status":"draft","text":"Izinkanlah aku menempuh sebagian perjalanan itu. Hatiku gelisah, dan memerlukan tugas yang bermakna."}
+{"key":"TEXT_VOICEMAN_06000_007940_THANCRED","src":"4690e50f26163d3f","status":"draft","text":"Aku bisa ke timur. Bozja dan Dalmasca tak jauh dari sini, dan jaringan shinobi Doma pasti berguna untuk meneruskan kabar."}
+{"key":"TEXT_VOICEMAN_06000_007950_YSHTOLA","src":"122f25a2d53379c8","status":"draft","text":"Kalau begitu, kita bagi bebannya."}
+{"key":"TEXT_VOICEMAN_06000_007960_YSHTOLA","src":"0b7c4b6487482c60","status":"draft","text":"Sementara itu, sebaiknya kau dan yang lain membawa jimat-jimat ini kembali ke Baldesion Annex. Kita harus menyimpannya di tempat aman sampai kita putuskan langkah berikutnya."}
+{"key":"TEXT_VOICEMAN_06000_007970_NIDHANA","src":"329e6d9918bf003f","status":"draft","text":"Tunggu, saya harus bicara dengan kalian!"}
+{"key":"TEXT_VOICEMAN_06000_007980_THANCRED","src":"7055c916cc55870c","status":"draft","text":"Nidhana!? Kau sudah sadar!"}
+{"key":"TEXT_VOICEMAN_06000_007990_NIDHANA","src":"8d492a04496f192a","status":"draft","text":"Ya. Perawat di samping tempat tidur saya bercerita bahwa salah satu Scion─seorang wanita muda─telah membersihkan saya dari pengaruh menara."}
+{"key":"TEXT_VOICEMAN_06000_008000_NIDHANA","src":"401b798e8913fa88","status":"draft","text":"Rupanya saya tertidur sejak perawatan itu... Tapi begitu terbangun dan tahu kalian semua masih di sini, saya harus datang."}
+{"key":"TEXT_VOICEMAN_06000_008010_ALISAIE","src":"9538ae41b44ec90b","status":"draft","text":"Seperti katamu, Nidhana baru saja tertangkap."}
+{"key":"TEXT_VOICEMAN_06000_008020_ALISAIE","src":"1bd4ae0a019c073c","status":"draft","text":"Paparan sesingkat itu cepat disembuhkan, jadi dia sudah kurawat sebelum kita berkumpul di Meghaduta."}
+{"key":"TEXT_VOICEMAN_06000_008030_NIDHANA","src":"2c2082f5dd27bcf9","status":"draft","text":"Dan saya sungguh bersyukur! Tak cukup rasanya terima kasih saya kepada Anda..."}
+{"key":"TEXT_VOICEMAN_06000_008040_NIDHANA","src":"bd17f392962c2d62","status":"draft","text":"Kepada kalian semua─atas segala yang kalian lakukan. Menghancurkan menara, menyelamatkan rakyat kami...kalian menyelamatkan Thavnair dari nasib mengerikan!"}
+{"key":"TEXT_VOICEMAN_06000_008050_URIANGER","src":"0520b3843e9b971b","status":"draft","text":"Namun siapakah yang sejatinya menyelamatkan siapa?"}
+{"key":"TEXT_VOICEMAN_06000_008060_URIANGER","src":"40374cef31848ef4","status":"draft","text":"Sebagian besar berkat keberanianmu nan mengilhami, para alkemis berhasil membuat ulang sisik pelindung yang teruji khasiatnya."}
+{"key":"TEXT_VOICEMAN_06000_008070_URIANGER","src":"b4f23563add9c765","status":"draft","text":"Salinan karyamu kini siap mengarungi lautan, menuju tangan mereka yang akan memakainya melawan kejahatan yang bangkit ini."}
+{"key":"TEXT_VOICEMAN_06000_008080_NIDHANA","src":"086905024c19980b","status":"draft","text":"Jimat itu? Benarkah!?"}
+{"key":"TEXT_VOICEMAN_06000_008090_NIDHANA","src":"2f5d6d424bd0866f","status":"draft","text":"Saya masih begitu mengantuk, sampai tak terpikir untuk bertanya."}
+{"key":"TEXT_VOICEMAN_06000_008100_NIDHANA","src":"8bf847c258a81d00","status":"draft","text":"Karya besar kami, dikirim ke seberang lautan..."}
+{"key":"TEXT_VOICEMAN_06000_008110_NIDHANA","src":"22cc1bf827c1bd7e","status":"draft","text":"Tidak sia-sia. Semuanya tidak sia-sia!"}
+{"key":"TEXT_VOICEMAN_06000_008120_KRILE","src":"63ba2d55b8311fcc","status":"draft","text":"Lihat itu! Warnanya berubah sama sekali!"}
+{"key":"TEXT_VOICEMAN_06000_008130_NIDHANA","src":"ae9d4d3ed933d6e0","status":"draft","text":"Apa yang kalian bawa itu...?"}
+{"key":"TEXT_VOICEMAN_06000_008140_NIDHANA","src":"160c92c08fc76489","status":"draft","text":"Tak biasa. Jangan-jangan itu reaksi terhadap akasa."}
+{"key":"TEXT_VOICEMAN_06000_008150_KRILE","src":"1a049db5774b246b","status":"draft","text":"Maaf, aku belum mengenal istilah itu."}
+{"key":"TEXT_VOICEMAN_06000_008160_NIDHANA","src":"d8c07640f575364f","status":"draft","text":"Akasa? Itu salah satu energi tak kasatmata dalam teori alkimia Radz-at-Han."}
+{"key":"TEXT_VOICEMAN_06000_008170_NIDHANA","src":"3c559c3f6581a7fe","status":"draft","text":"Ini penyederhanaan besar, tapi ada yang menggambarkannya sebagai esensi yang dipengaruhi perasaan."}
+{"key":"TEXT_VOICEMAN_06000_008180_ALPHINAUD","src":"68b89b0f34570052","status":"draft","text":"Maksudmu, itu berbeda dari aether?"}
+{"key":"TEXT_VOICEMAN_06000_008190_NIDHANA","src":"7ad5477b13a36505","status":"draft","text":"Cendekiawan asing sering menyamakan keduanya, tapi kami memandangnya sebagai konsep terpisah."}
+{"key":"TEXT_VOICEMAN_06000_008200_NIDHANA","src":"fe45bbb0d24ad0b9","status":"draft","text":"Aether adalah energi yang meresapi alam. Ia ada dalam hewan, benda, bahkan udara yang kita hirup, dan memengaruhi semua yang dialirinya."}
+{"key":"TEXT_VOICEMAN_06000_008210_NIDHANA","src":"a0244eac7d801432","status":"draft","text":"Sedangkan akasa berada di ranah di luar jangkauan kita. Anugerah yang diturunkan dari langit─atau direnggut darinya, menurut beberapa tradisi."}
+{"key":"TEXT_VOICEMAN_06000_008220_NIDHANA","src":"f6c961aa417ae133","status":"draft","text":"Akasa tak bisa diciptakan maupun dimusnahkan. Kita tak mampu mengubah atau mengendalikannya dengan sengaja."}
+{"key":"TEXT_VOICEMAN_06000_008230_NIDHANA","src":"f021d652681f7ff0","status":"draft","text":"Satu-satunya yang teramati memengaruhinya adalah melimpahnya...katakanlah “emosi rohani”."}
+{"key":"TEXT_VOICEMAN_06000_008240_NIDHANA","src":"445980e3d1d2f8f9","status":"draft","text":"Sebagai orang yang kenyang medan perang, Anda pasti pernah mengalami saat terdesak atau bergelora ketika Anda melampaui batas kemampuan yang biasa, bukan?"}
+{"key":"TEXT_VOICEMAN_06000_008250_NIDHANA","src":"e494c8145ce9031a","status":"draft","text":"Itulah perwujudan akasa, esensi tak kasatmata yang digerakkan hati, pikiran, dan semangat pantang menyerah!"}
+{"key":"TEXT_VOICEMAN_06000_008260_YSHTOLA","src":"fbb565c7609dd754","status":"draft","text":"Aku benar-benar harus mendengar lebih banyak tentang teori ini! Seluruh ilmu kami berpijak pada gagasan bahwa aether bentuk dasar segala energi."}
+{"key":"TEXT_VOICEMAN_06000_008270_NIDHANA","src":"90bbb9f6843b4811","status":"draft","text":"Saya senang penjelasan seadanya ini menggugah minat Anda."}
+{"key":"TEXT_VOICEMAN_06000_008280_NIDHANA","src":"1a440d7b9949371c","status":"draft","text":"Tapi bagi kami pun, akasa bidang yang agak abstrak. Karena kurang penerapan praktis, sulit menelitinya secara resmi."}
+{"key":"TEXT_VOICEMAN_06000_008290_NIDHANA","src":"7d6df254884476b3","status":"draft","text":"Karena itu, analisis saya tentang bunga kalian tak lebih dari sekadar dugaan. Maafkan saya..."}
+{"key":"TEXT_VOICEMAN_06000_008300_KRILE","src":"87805763b31c68aa","status":"draft","text":"Ah, tak ada yang perlu dimaafkan. Pandanganmu sangat berharga!"}
+{"key":"TEXT_VOICEMAN_06000_008310_ALPHINAUD","src":"11e216c8ac82d73a","status":"draft","text":"Kalau begitu, mari berangkat ke Sharlayan? Akan kupastikan jimat-jimat ini sampai di annex."}
+{"key":"TEXT_VOICEMAN_06000_008320_THANCRED","src":"fc2e618c47abf36d","status":"draft","text":"Dan kami akan memberi kabar begitu perundingan selesai. Kusarankan kalian istirahat selagi sempat─mulai sekarang, tidur bakal jadi barang langka."}
+{"key":"TEXT_VOICEMAN_06000_008330_VRITRA","src":"c2939f01df4f4e83","status":"draft","text":"Kuatkan hatimu, dan lindungilah mereka."}
+{"key":"TEXT_VOICEMAN_06000_008340_ALISAIE","src":"bf9c7a5d2416473e","status":"draft","text":"Bagus, kau di sini! Kau belum makan, 'kan?"}
+{"key":"TEXT_VOICEMAN_06000_008350_ALISAIE","src":"515fe52ef6e5106e","status":"draft","text":"Kami bawa banyak makanan kalau kau mau. Hanya hidangan terbaik dari Last Stand!"}
+{"key":"TEXT_VOICEMAN_06000_008360_ALPHINAUD","src":"50d62d300b445ee7","status":"draft","text":"Kalau kau bertanya-tanya, kami juga mengundang Estinien."}
+{"key":"TEXT_VOICEMAN_06000_008370_ALPHINAUD","src":"f4f795b32e19feaa","status":"draft","text":"Tapi dia menolak dengan wajah masam, “Tidak, terima kasih.” Kurasa masakan Sharlayan tak cocok di lidahnya..."}
+{"key":"TEXT_VOICEMAN_06000_008380_KRILE","src":"7579fe94de333dba","status":"draft","text":"Oh, entahlah. Mungkin serigala penyendiri kita cuma butuh waktu sendiri."}
+{"key":"TEXT_VOICEMAN_06000_008390_ALISAIE","src":"da3a5cdbc7152fd3","status":"draft","text":"Apa, untuk menyempurnakan tatapan murungnya!?"}
+{"key":"TEXT_VOICEMAN_06000_008400_ALISAIE","src":"5e58f943a8da31cb","status":"draft","text":"Lain kali akan kuseret dia dengan menjewer telinganya, kududukkan di depan jamuan Sharlayan, dan kupastikan dia habiskan sampai suapan terakhir."}
+{"key":"TEXT_VOICEMAN_06000_008410_ALPHINAUD","src":"6f2a86721e4034bb","status":"draft","text":"Gagasan bagus. Justru pejuanglah yang harus makan dan istirahat dengan benar supaya badannya tetap sehat."}
+{"key":"TEXT_VOICEMAN_06000_008420_KRILE","src":"c3193d3f748f3d70","status":"draft","text":"Kasihan Estinien, dikepung dari segala arah."}
+{"key":"TEXT_VOICEMAN_06000_008430_GRAHATIA","src":"30c27454d23d6c92","status":"draft","text":"Omong-omong soal kondisi tubuh, Nona Krile, kudengar belum lama ini kau benar-benar menjadi tuan rumah bagi Hydaelyn..."}
+{"key":"TEXT_VOICEMAN_06000_008440_KRILE","src":"0333103af34864a6","status":"draft","text":"Dan sungguh pengalaman yang luar biasa. Melelahkan, memang, tapi tak ada dampak buruk."}
+{"key":"TEXT_VOICEMAN_06000_008450_KRILE","src":"8d1e2e58a71b713e","status":"draft","text":"Malah, aku ingin bicara lebih lama dengan-Nya... Sejak itu, kehadiran-Nya tak terasa sedikit pun."}
+{"key":"TEXT_VOICEMAN_06000_008460_ALISAIE","src":"6908cf017b8795e3","status":"draft","text":"Hydaelyn menyuruhmu membawa bunga itu, 'kan?"}
+{"key":"TEXT_VOICEMAN_06000_008470_ALISAIE","src":"37b762448f22bd5a","status":"draft","text":"Bunga itu akan menjadi penuntunmu─“ujian dan bukti keyakinanmu”. Lalu sesuatu soal mencari sukacita dalam gelap, ya?"}
+{"key":"TEXT_VOICEMAN_06000_008480_ALISAIE","src":"4f79efe64873418a","status":"draft","text":"Kalau dipikir-pikir... Bukankah itu yang terjadi dengan Nidhana, di Radz<-->at<-->Han?"}
+{"key":"TEXT_VOICEMAN_06000_008490_ALPHINAUD","src":"dad9cff4292db179","status":"draft","text":"Bunga itu memang seakan memancarkan cahaya gembira. Seolah mencerminkan sukacita kita semua. Kelegaan rakyat yang kembali berharap."}
+{"key":"TEXT_VOICEMAN_06000_008500_GRAHATIA","src":"09268ebcee8451cf","status":"draft","text":"Benar. Dan pancaran itu pun membesarkan hatiku. Rasanya seperti melihat suar, lalu tahu kita di jalan yang benar."}
+{"key":"TEXT_VOICEMAN_06000_008510_GRAHATIA","src":"b07e076ee5e1e307","status":"draft","text":"Aku tahu kita belum menang atas Telophoroi, atau mengetahui seluruh rencana Forum..."}
+{"key":"TEXT_VOICEMAN_06000_008520_GRAHATIA","src":"cade6df3f2c62164","status":"draft","text":"Tapi di tengah perjuangan pun, kita menemukan saat-saat kecil penuh sukacita yang menguatkan kita."}
+{"key":"TEXT_VOICEMAN_06000_008530_GRAHATIA","src":"3a057c868ffb9126","status":"draft","text":"Mungkin langka dan sulit diraih. Tapi pencarian kebahagiaan inilah yang memberi kita kekuatan untuk terus melangkah, hari demi hari..."}
+{"key":"TEXT_VOICEMAN_06000_008540_GRAHATIA","src":"ba0f8236898eea41","status":"draft","text":"Hei! Itu punyaku!"}
+{"key":"TEXT_VOICEMAN_06000_008550_ALISAIE","src":"c6a073dc2f737d96","status":"draft","text":"Siapa cepat, dia dapat! Padahal seingatku spell melayangmu itu cukup cepat."}
+{"key":"TEXT_VOICEMAN_06000_008560_GRAHATIA","src":"ef44b7e53ca0e49d","status":"draft","text":"Pas-pasan saja. Dan di saat terbaikku pun, aku masih terlalu lambat untuk memakainya dengan baik dalam pertempuran."}
+{"key":"TEXT_VOICEMAN_06000_008570_GRAHATIA","src":"983f36338d10b8da","status":"draft","text":"Barangkali aku hanya perlu lebih banyak berlatih sihir baru ini..."}
+{"key":"TEXT_VOICEMAN_06000_008580_ALPHINAUD","src":"1dc1ca42ae7b2891","status":"draft","text":"Kau menggalinya dari kedalaman Noumenon, kutebak?"}
+{"key":"TEXT_VOICEMAN_06000_008590_GRAHATIA","src":"745da8e37504de90","status":"draft","text":"Ya, dari segunung buku sihir, malah. Itu...diperlukan untuk memperlancar penjelajahan soloku."}
+{"key":"TEXT_VOICEMAN_06000_008600_ALISAIE","src":"8c6d23646562ca1f","status":"draft","text":"Atau, singkatnya, kau memakainya untuk mengendap-endap di arsip terlarang."}
+{"key":"TEXT_VOICEMAN_06000_008610_GRAHATIA","src":"12a46b36901f9478","status":"draft","text":"Ah, ya, yah...kurang lebih begitu..."}
+{"key":"TEXT_VOICEMAN_06000_008620_GRAHATIA","src":"94fa41e364b183eb","status":"draft","text":"Tinggi sekali, soalnya..."}
+{"key":"TEXT_VOICEMAN_06000_008630_GRAHATIA","src":"32290e8826e617b8","status":"draft","text":"Raknya─raknya terlalu tinggi untukku! Dan mana mungkin kugerakkan platform perpustakaan tanpa menarik perhatian, 'kan!?"}
+{"key":"TEXT_VOICEMAN_06000_Q11_000_001_NONE_VOICE","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_VOICEMAN_06000_A11_000_001_NONE_VOICE","src":"21e2e013396f9a02","status":"draft","text":"Kita begadang sampai fajar?"}
+{"key":"TEXT_VOICEMAN_06000_A11_000_002_NONE_VOICE","src":"02f77e5ff244d45b","status":"draft","text":"Kita sudahi malam ini?"}
+{"key":"TEXT_VOICEMAN_06000_A11_000_003_NONE_VOICE","src":"6380d4e43eb3dc6e","status":"draft","text":"Kalian tahu kan, ini “kamarku”...?"}
+{"key":"TEXT_VOICEMAN_06000_008670_ALPHINAUD","src":"c0bbcb748c6e1fdf","status":"draft","text":"Aku tak seambisius itu. Tapi sesekali menyenangkan juga bersantai menghabiskan waktu."}
+{"key":"TEXT_VOICEMAN_06000_008680_ALISAIE","src":"091a470d8b14bb12","status":"draft","text":"Kalau begitu, secangkir teh terakhir. Kata Dickon, seduhan ini menenangkan pikiran sebelum tidur...dan kita diberi daunnya gratis!"}
+{"key":"TEXT_VOICEMAN_06000_008690_KRILE","src":"a136bd514197ed6f","status":"draft","text":"Memangnya kaukira kenapa kami ada di sini? Pasrahlah pada takdirmu, wahai pahlawan!"}
+{"key":"TEXT_VOICEMAN_06000_008700_AMON","src":"e397cf568c46f695","status":"draft","text":"Ah, rupanya sedang menikmati dingin yang menggigit. Apa Anda tak punya mantel hangat atau jubah? Dari bulu, atau dari kulit musuh-musuh Anda, atau...? Ah, sudahlah."}
+{"key":"TEXT_VOICEMAN_06000_008710_AMON","src":"cfdade5a46a8ca12","status":"draft","text":"Aku datang lagi sebagai pembawa kabar buruk."}
+{"key":"TEXT_VOICEMAN_06000_008720_AMON","src":"b0ec5740a89cd76e","status":"draft","text":"Menara kita di Thavnair telah roboh, dan tak perlu kukatakan oleh siapa."}
+{"key":"TEXT_VOICEMAN_06000_008730_AMON","src":"ac7a73e4ce03d608","status":"draft","text":"Mengingat banyaknya menara yang kita punya, kehilangan satu saja takkan menggagalkan rencana. Tapi laju penyedotan aether kita memang jadi lebih lambat."}
+{"key":"TEXT_VOICEMAN_06000_008740_AMON","src":"479320bf12ad7ce8","status":"draft","text":"Kalau mereka terus sibuk dengan menara, semuanya beres. Tapi kalau musuh kita cukup berani menyerang kita di sini, waktunya jadi...meragukan."}
+{"key":"TEXT_VOICEMAN_06000_008750_ZENOS","src":"da66e5880f3525d4","status":"draft","text":"Musuh kita memang seberani itu. Itu bisa kupastikan."}
+{"key":"TEXT_VOICEMAN_06000_008760_AMON","src":"2ed8c9e1072fe568","status":"draft","text":"Ya, baiklah, kalau begitu... Rasanya aku harus menyiapkan sambutan yang layak."}
+{"key":"TEXT_VOICEMAN_06000_008770_AMON","src":"7478c32a4e137dfa","status":"draft","text":"Jujur saja, hanya obrolan soal musuh bebuyutan Anda yang tampaknya Anda nikmati. Tak adakah hal lain yang memantik minat Anda?"}
+{"key":"TEXT_VOICEMAN_06000_008780_ZENOS","src":"116984f8d8bb74d2","status":"draft","text":"Hmm... Tidak. Selebihnya...sama saja."}
+{"key":"TEXT_VOICEMAN_06000_008790_ZENOS","src":"a050e757aca3dbda","status":"draft","text":"Sama menjemukan. Sama mengecewakan. Dunia ini rawa suam tempat kita tenggelam, terlalu lemah untuk meronta saat lumpur melekat di mata dan memenuhi kerongkongan, sampai kita tersedak dengan nikmat."}
+{"key":"TEXT_VOICEMAN_06000_008800_ZENOS","src":"e91695dc4aeff245","status":"draft","text":"Lalu datanglah cahaya itu. Menyilaukan, murni, dan panas─begitu panas. Cukup untuk membakar jiwaku."}
+{"key":"TEXT_VOICEMAN_06000_008810_ZENOS","src":"40081316eb5b4b75","status":"draft","text":"Aku berjemur dalam sisa pijarnya...sampai kehampaan kembali menganga. Dan saat itu aku tahu lumpur itu takkan pernah menelanku lagi. Tak ada apa-apa lagi di depanku, jadi kututup tirai atas semua yang telah lewat."}
+{"key":"TEXT_VOICEMAN_06000_008820_ZENOS","src":"437b01a92817e361","status":"draft","text":"Terbakarlah, terbakarlah. Biar seluruh bintang ini terbakar. Akan kudapatkan pertarunganku. Akan kurebut kembali saatku."}
+{"key":"TEXT_VOICEMAN_06000_008830_AMON","src":"bc8eaa3add35cbee","status":"draft","text":"Indah sekali, hampanya kematian tak menyurutkan Anda untuk sekali lagi mengabdikan hidup demi mengejarnya."}
+{"key":"TEXT_VOICEMAN_06000_008840_AMON","src":"3ddff4d0720ad758","status":"draft","text":"Entah aku harus iri atau kasihan pada Anda..."}
+{"key":"TEXT_VOICEMAN_06000_008850_ZENOS","src":"1b4ced3c57c5fd21","status":"draft","text":"Kau mempertanyakan ketidakacuhanku, tapi bagaimana denganmu? Di balik tingkahmu yang memuakkan, kurasa kau tak banyak menikmati usaha ini."}
+{"key":"TEXT_VOICEMAN_06000_008860_AMON","src":"fa0f21d233ccea99","status":"draft","text":"Ampun, Tuanku... Sindiran setajam itu dari orang yang nyaris tak mengakui keberadaanku."}
+{"key":"TEXT_VOICEMAN_06000_008870_AMON","src":"7bd029386dc711c2","status":"draft","text":"Meski begitu, Anda keliru, sebab bagian ini cukup kunikmati."}
+{"key":"TEXT_VOICEMAN_06000_008880_AMON","src":"031d2df6d2aa76df","status":"draft","text":"Begini, semasa menjadi manusia fana, aku selalu memimpikan hal yang sama."}
+{"key":"TEXT_VOICEMAN_06000_008890_AMON","src":"674f1f07206fc6bc","status":"draft","text":"Mimpi itu berupa kepingan. Tak bersambungan. Semua wajahnya tak utuh. Tempatnya pun tak kukenal, jadi kukira itu sekadar khayalan benakku yang tertidur."}
+{"key":"TEXT_VOICEMAN_06000_008900_AMON","src":"fd017732c862553f","status":"draft","text":"Sampai suatu hari, aku sadar mimpi itu memperlihatkan kebenaran─seperti mimpi Anda tentang Final Days yang membuka mata Anda."}
+{"key":"TEXT_VOICEMAN_06000_008910_AMON","src":"f6a0507054a2620f","status":"draft","text":"Dan tak lama lagi, tak lama lagi, seluruh dunia pun akan melihat kebenaran mimpiku."}
+{"key":"TEXT_VOICEMAN_06000_008920_AMON","src":"457f73bff69a122f","status":"draft","text":"Ya, kurasa itu sesuatu yang bisa kita nikmati berdua."}

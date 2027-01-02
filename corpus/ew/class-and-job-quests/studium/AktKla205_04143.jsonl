@@ -1,0 +1,94 @@
+{"key":"TITLE","src":"0e4b7abc3947b859","status":"draft","text":"Janji Sepuluh Tahun"}
+{"key":"TEXT_AKTKLA205_04143_SEQ_00","src":"e9979fd69b5fd7df","status":"draft","text":"Jude tampak sangat bertekad."}
+{"key":"TEXT_AKTKLA205_04143_TODO_00","src":"bf8921a8c12bebc1","status":"draft","text":"Cari Jeromere."}
+{"key":"TEXT_AKTKLA205_04143_TODO_01","src":"ef5d3115dfdb0622","status":"draft","text":"<if([lnum1<lnum2],Buat set of writing utensils <sheet(Addon,9,0)>,Antarkan set of writing utensils <sheet(Addon,9,0)> kepada cocksure student)>."}
+{"key":"TEXT_AKTKLA205_04143_TODO_02","src":"f5845a606773c917","status":"draft","text":"Bicara dengan Jeromere."}
+{"key":"TEXT_AKTKLA205_04143_TODO_03","src":"114f7740ce730871","status":"draft","text":"Bicara sekali lagi dengan Jeromere."}
+{"key":"TEXT_AKTKLA205_04143_TODO_04","src":"cc90f04bb0f665a7","status":"draft","text":"Bicara dengan Jude."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_001","src":"49a7db5d3d62f278","status":"draft","text":"Waktu kita terakhir bertemu, aku bilang ada sesuatu yang harus kupastikan dulu sebelum lanjut. Sesuatu itu soal Jeromere."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_002","src":"9bf3e512336d98b3","status":"draft","text":"Sejak masuk Studium, aku belum sempat bicara sungguh-sungguh dengannya."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_003","src":"5f5c0f510dba5c22","status":"draft","text":"Banyak sekali yang ingin kutanyakan, seperti kenapa dia tak mau membicarakan sumpah kami sepuluh tahun lalu, atau kenapa dia begitu ngotot menyuruhku meninggalkan kuliahku."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_004","src":"1ad56de1a29ace6e","status":"draft","text":"Lama sekali aku terlalu takut untuk menanyakannya langsung. Kupikir, kalau dia memang sudah tak tertarik pada astronomi, mungkin tak ada lagi yang menyatukan kami, lalu..."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_005","src":"83da96b856d269d9","status":"draft","text":"Lupakan. Itu sudah tak penting lagi. Berkat kamu dan perjalanan starlens kita, aku jadi cukup percaya diri untuk menghadapi ketakutanku."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_006","src":"277d7a558d269685","status":"draft","text":"Aku berencana menemui Jeromere dan menanyakan nasib janji kami, tepat di tempat kami melihat Azure Star, di Tranquility."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_007","src":"18e4bdf0b5491f7a","status":"draft","text":"Tapi aku yakin, kalau aku yang mengajaknya, Jeromere akan menemukan alasan cerdik lain untuk menghindariku."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_008","src":"a8d3c69e7daeeab7","status":"draft","text":"Tolong, <split(<string(gstr1)>, ,1)>, maukah kamu berbaik hati mengajaknya sebagai gantiku?"}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_009","src":"c5d942e5756fdaaf","status":"draft","text":"Terima kasih! Dia mungkin ada di Auk's Landing, membacakan puisi bersama teman-temannya."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_010","src":"cea961ab3d3bf2f4","status":"draft","text":"Sementara itu, aku akan pergi ke Tranquility dan menunggu kamu dan Jeromere di sana."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_050","src":"baa31f71fad6ad8e","status":"draft","text":"Hei, kau! Kau perajin yang membantu di Fakultas Astronomi, 'kan. Kurasa kau ke sini bukan untuk membaca puisi?"}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_051","src":"745f4309e6b09532","status":"draft","text":"Kau mencari Jeromere? Tentu, bisa kutunjukkan di mana dia, tapi kau harus melakukan sesuatu untukku dulu."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_052","src":"274f44d835929ffb","status":"draft","text":"Jadi begini, ada seorang gadis. Beberapa hari lalu dia menolak cintaku..."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_053","src":"ab53546b5493ef6b","status":"draft","text":"Hm, kulihat kau juga tercengang mendengar dia menolak pemuda segagah diriku!"}
+{"key":"TEXT_AKTKLA205_04143_Q1_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA205_04143_A1_000_001","src":"b444c2b7680476f7","status":"draft","text":"Jadi aku harus berbuat apa?"}
+{"key":"TEXT_AKTKLA205_04143_A1_000_002","src":"cb63e0f7b918a4f5","status":"draft","text":"Cepat bilang apa maumu."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_055","src":"b8b1871df02baa81","status":"draft","text":"Galak sekali, ya? Yah, aku tahu persis apa yang bisa mengangkatku dari sekadar memesona menjadi luar biasa─satu set alat tulis yang berkelas! Aku mau kau membuatkannya untukku."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_100_055","src":"f380b412355ce504","status":"draft","text":"Tentu saja, akan kupastikan kau mendapat semua yang kauperlukan. Lagi pula, perhatian seperti itu ciri utama seorang pria sejati!"}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_056","src":"826bc7df1fbc3f97","status":"draft","text":"Minta saja bahannya kepada anak di sebelahku ini. Dia masih berutang cukup banyak kepadaku, jadi dia yang akan menanggung semua biayamu."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_057","src":"1da9236ab13e1030","status":"draft","text":"Ayo cepat kita bereskan. Aku tak tahan berutang kepadanya sedetik lebih lama lagi!"}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_060","src":"1810c30bf100927b","status":"draft","text":"Hm? Siapa kau? Mau apa dengan kami?"}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_100","src":"3ec4f5eaa9c5c88c","status":"draft","text":"Kalau alat tulisku sudah jadi, kau bisa langsung mengantarkannya kepadaku."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_101","src":"b6d3e0a9ceb1779a","status":"draft","text":"Bagus sekali! Dengan perangkat seindah ini, aku pasti bisa menghasilkan puisi yang melampaui anggota klub biasa! Dia tak akan punya pilihan selain memikirkan ulang keputusan bodohnya!"}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_102","src":"1bed69617e372c00","status":"draft","text":"Ah, benar. Kau ingin tahu di mana Jeromere. Sekitar jam segini dia biasanya ada di Scholar's Harbor."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_103","src":"7efd9c8fb7ed912f","status":"draft","text":"Orang itu perusak suasana, kalau menurutku."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_104","src":"46d3ec74070ee622","status":"draft","text":"Tak perlu bilang begitu. Dia cuma baru bergabung dan belum betah, itu saja."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_105","src":"a40f8d1ffb8a5380","status":"draft","text":"Dia pindahan dari fakultas mana, sih?"}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_106","src":"d1c1961eb8933648","status":"draft","text":"Dia pasti tak senang kalau kuberi tahu. Kau harus tanya orang lain."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_107","src":"47136a7e7dfe6c09","status":"draft","text":"Hm... Kedengarannya dia menyimpan beberapa rahasia, ya."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_108","src":"951ba03195b19c5f","status":"draft","text":"Ya, ya, alat tulis buatanmu hebat. Tapi daripada berlama-lama mengagumi karyamu sendiri, sebaiknya kau bergegas ke Scholar's Harbor kalau mau menemui Jeromere."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_110","src":"cadc2a8c093556e1","status":"draft","text":"Bilang saja kalau kau butuh bahan lagi. \\<menghela napas> Mestinya dari dulu kucari cara mengembalikan gil-nya..."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_111","src":"1f90b95b1878631b","status":"draft","text":"Yah, setidaknya aku berhasil menghindari kebangkrutan..."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_150","src":"74f1b0cede808e17","status":"draft","text":"Oh! Ternyata kau─perajin yang bekerja dengan Jude. Ada yang bisa kubantu?"}
+{"key":"TEXT_AKTKLA205_04143_Q2_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA205_04143_A2_000_001","src":"2297fa60130bab45","status":"draft","text":"Aku mau bicara soal Jude."}
+{"key":"TEXT_AKTKLA205_04143_A2_000_002","src":"66f2d0787e88cfad","status":"draft","text":"Aku perlu bicara denganmu."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_152","src":"067c97761717cef1","status":"draft","text":"Kau mau bicara denganku soal Jude...?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_153","src":"c9ef2f01534adc25","status":"draft","text":"Baiklah. Kurasa aku bisa meluangkan waktu sebentar kalau menyangkut sahabat kita Jude."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_154","src":"bdd606c122522485","status":"draft","text":"Mau bicara di sini, atau di tempat lain yang lebih tertutup?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_155","src":"eab9419e7be4804a","status":"draft","text":"Tranquility? Kalau begitu, aku ke sana sekarang."}
+{"key":"TEXT_AKTKLA205_04143_COOLMALE04143_000_160","src":"7328f24ec6080228","status":"draft","text":"Jangan khawatir! Alat tulisnya di tangan yang tepat. Nah, sebaiknya kau bergegas. Jeromere tak akan lama lagi di Scholar's Harbor."}
+{"key":"TEXT_AKTKLA205_04143_SURROUNDINGS04143_000_165","src":"3f97a44d744f28b5","status":"draft","text":"Misterinya makin dalam. Apa kira-kira yang terjadi pada Jeromere di fakultasnya yang dulu...?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_200","src":"d314558315ced4f3","status":"draft","text":"Jadi, apa sebenarnya yang mau kaubicarakan denganku?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_201","src":"08e9be780ae78089","status":"draft","text":"Begitu... Sudah kuduga."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_202","src":"be521ecf920c4d37","status":"draft","text":"Tentu saja, mestinya aku tahu kamu akan curiga. Kamu memang selalu dua langkah di depanku."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_203","src":"e01686006019d0d0","status":"draft","text":"Meski begitu, kamu tetap datang. Dan ada kata-kata untukmu yang sudah terlalu lama kupendam."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_204","src":"05b21055511d210e","status":"draft","text":"Jeromere, kenapa kamu keluar dari Fakultas Astronomi?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_205","src":"43ca377936dda2da","status":"draft","text":"Jadi kau tahu aku pernah di sana..."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_206","src":"60182d5518a99027","status":"draft","text":"Aneh malah kalau aku tak tahu. Kamu pun pasti sadar kamu tak bisa berpura-pura selamanya. Kutanya sekali lagi: kenapa kamu keluar dari Fakultas Astronomi?"}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_208","src":"748f487e06b596e8","status":"draft","text":"Sepuluh tahun lalu, kita bersumpah tepat di tempat ini. Kita bersumpah akan mencari dan menemukan Azure Star bersama-sama!"}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_209","src":"a93303db464b1e7b","status":"draft","text":"Kenapa sekarang kamu mengingkari janji kita? Apa kamu jadi benci astronomi?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_210","src":"a4614bd172394d99","status":"draft","text":"Aku? Benci astronomi? Ha! Jangan konyol. Menemukan bintang itu segalanya bagiku."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_211","src":"39b898ced1f13ce5","status":"draft","text":"\\<menghela napas> Suatu hari kau juga akan dipaksa menghadapi kenyataan, seperti aku. Izinkan aku memperingatkanmu sebelum terlambat."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_212","src":"72a07639696c0b08","status":"draft","text":"Aku cuma setahun lebih tua darimu. Darah, keringat, dan air mata kucurahkan demi mendapat tempat untuk belajar di Studium."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_213","src":"3ed9b8ad6d7990cb","status":"draft","text":"Aku sengaja tak bilang fakultas mana yang kumasuki, karena aku berharap bisa membuat kemajuan menuju cita-cita kita dan mengejutkanmu saat kau masuk nanti."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_214","src":"52a342245c00db5e","status":"draft","text":"Begitu mendengar para anggotanya bebas memakai teleskop kapan saja, aku bergabung dengan Classical Astronomical Association. Aku berniat mencurahkan semua waktu luangku untuk pencarian kita."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_215","src":"61b665e8ccbcc124","status":"draft","text":"Selama beberapa bulan, hari demi hari, kupakai teleskop itu untuk mengamati setiap sudut langit tanpa pernah absen."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_216","src":"141ab8d5ac1e96c1","status":"draft","text":"Yang membuatku putus asa, aku tak pernah berhasil menemukan Azure Star."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_100_216","src":"30f6757d408e8d98","status":"draft","text":"Meski begitu, aku tak mau menyerah pada impian kita. Kupikir mungkin dibutuhkan teleskop yang lebih kuat, jadi setelah bernegosiasi panjang dengan para profesorku, aku diizinkan memakai peralatan terbaik yang ada di Studium."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_200_216","src":"4644a7f8e476b7c9","status":"draft","text":"Tapi dengan segala usahaku, segala rencanaku...secercah pun tak kutemukan bintang sialan itu di langit malam."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_217","src":"8a4d44b7a2401066","status":"draft","text":"Hari demi hari aku makin letih, sampai akhirnya terpaksa menerima kenyataan yang menyakitkan..."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_218","src":"256438af25f83ce9","status":"draft","text":"Azure Star itu tidak ada. Tak pernah ada. Persis seperti kata para cendekiawan Studium waktu itu, kita cuma berkhayal."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_219","src":"4d4ce8e646bbeff9","status":"draft","text":"Azure Star...tidak ada?"}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_220","src":"d73275f654ada4bc","status":"draft","text":"Kalau...Kalau benar begitu, kenapa kamu tak bilang dari dulu?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_221","src":"ccbc68d87286d4e6","status":"draft","text":"Sama seperti aku, menemukan bintang itu segalanya bagimu. Mana mungkin aku tega mengatakannya..."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_222","src":"c170db4d950a8baf","status":"draft","text":"Kalau Azure Star tidak ada, lalu untuk apa aku berjuang selama ini...?"}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_223","src":"c4fc7c09ad194d7c","status":"draft","text":"Aku memahami perasaanmu lebih dari yang kautahu. Melupakannya butuh waktu, tapi bisa."}
+{"key":"TEXT_AKTKLA205_04143_JEROMERE_000_224","src":"7f4b4eb8db105ee4","status":"draft","text":"Tapi berjanjilah kau tak akan melupakan ini, Jude: aku sahabat dan sekutumu, sekarang dan selamanya."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_225","src":"b02bbdc55f7d2af7","status":"draft","text":"Hidupku─tanpa Azure Star yang memberiku arah dan tujuan─tak ada artinya. Aku harus bagaimana...?"}
+{"key":"TEXT_AKTKLA205_04143_Q3_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA205_04143_A3_000_001","src":"79fb938cbb4e472d","status":"draft","text":"Kau sendiri <italic(1)>mau<italic(0)> apa?"}
+{"key":"TEXT_AKTKLA205_04143_A3_000_002","src":"df0f3aa2dc253ad2","status":"draft","text":"Cuma kau yang bisa memberi arti pada hidupmu."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_227","src":"624731c37b77b2c4","status":"draft","text":"Ya. Kamu benar sekali. Membiarkan seseorang atau sesuatu menentukan jalan hidupku itu cara yang gampang. Cuma aku yang bisa memutuskan apa yang benar untukku."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_228","src":"cc01c720a4d846ff","status":"draft","text":"Mari kita kembali ke Makers' Meet. Ada sesuatu yang ingin kuselidiki."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_250","src":"5820bece7ecbad63","status":"draft","text":"Kalau Jeromere saja tak bisa menemukannya, besar kemungkinan Azure Star memang tak ada..."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_251","src":"e98648ae91d46e37","status":"draft","text":"Tapi ada satu kemungkinan lain. Bisa jadi bintang itu ada di luar sana, hanya saja tak bisa diamati dengan alat yang dia punya waktu itu."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_252","src":"476634aa493366f9","status":"draft","text":"Perjalanan yang akan kita tempuh ini gelap dan tak pasti, seperti terbang di langit malam tanpa bintang."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_253","src":"2b6e6586c7b0dd45","status":"draft","text":"Biarpun begitu, aku tak akan menyerah. Sudah sepuluh tahun aku mengejar impian ini. Aku tak bisa pergi begitu saja tanpa berjuang."}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_254","src":"2e1c8fc6591e18cd","status":"draft","text":"Sendirian, tak ada harapan bagiku untuk meneruskan usaha Jeromere, tapi dengan kamu di sisiku, mungkin aku bisa mencapai apa yang dia sendiri tak bisa! <split(<string(gstr1)>, ,1)>, bolehkah aku terus mengandalkan bantuanmu?"}
+{"key":"TEXT_AKTKLA205_04143_Q4_000_000","src":"3eda146c73b7fe6f","status":"draft","text":"Apa yang akan kamu katakan?"}
+{"key":"TEXT_AKTKLA205_04143_A4_000_001","src":"bd77535a7e1cf815","status":"draft","text":"Akan kutemani petualanganmu sampai akhir."}
+{"key":"TEXT_AKTKLA205_04143_A4_000_002","src":"640e6891bea941de","status":"draft","text":"Yah, aku tak mungkin membiarkanmu sendirian, 'kan?"}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_256","src":"32781717adc86abf","status":"draft","text":"Aku tahu kamu bisa diandalkan! Terima kasih, <split(<string(gstr1)>, ,1)>! Begitu semuanya siap, ayo kita segera mulai membuatnya!"}
+{"key":"TEXT_AKTKLA205_04143_JUDE_000_257","src":"6da779f5b774779a","status":"draft","text":"Dorongannya yang tak putus-putus benar-benar menyulut api di hatiku. Rasanya aku segarang bomb!"}
+{"key":"TEXT_AKTKLA205_04143_SYSTEM_000_258","src":"b28ddec9fe599490","status":"draft","text":"Quest berikutnya dari Jude akan tersedia setelah kamu mencapai level 88 sebagai carpenter, leatherworker, atau weaver."}
+{"key":"TEXT_AKTKLA205_04143_SYSTEM_000_260","src":"d3c13dd66b4a3777","status":"draft","text":"Item bermutu biasa yang dibuat selama quest ini tidak ada gunanya dan tidak bisa dijual. Sebaiknya dibuang."}
