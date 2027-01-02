@@ -1,4 +1,4 @@
-// Copyright (C) 2026 nabil. SPDX-License-Identifier: AGPL-3.0-only
+// Copyright (C) 2026 klerikdust. SPDX-License-Identifier: AGPL-3.0-only
 
 using System;
 using Glasswork;
